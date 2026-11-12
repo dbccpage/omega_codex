@@ -1,0 +1,201 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/NoCloningStorage.lean",
+  "source_sha256": "c325b695834f32cad09fc4b1d525702e0679a860fb83365bcc7e91edd9d9341d",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 52,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "gnorm_gmul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gram_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idempotent_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gzero_gadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ip_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ip_smul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_smul": [
+      "propext"
+    ],
+    "ip_tensor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ip_self_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ip_self_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ip_zero_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ip_conj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ip_vsub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_zero_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_cloning_gram": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_cloning_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conj_mul_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_real": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_gconj": [
+      "propext"
+    ],
+    "scalar_clone_gram": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_cloning_up_to_scalar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_50_34_values": [
+      "propext"
+    ],
+    "pair_50_34_not_clonable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_50_34_not_clonable_up_to_scalar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnot_clones_basis": [
+      "propext"
+    ],
+    "additive_copy_forced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnot_instance": [
+      "propext"
+    ],
+    "basisCloner_not_injective": [],
+    "copy_broadcasts_not_clones": [
+      "propext"
+    ],
+    "xz_completeness_and_clone_defect": [
+      "propext"
+    ],
+    "no_additive_xz_cloner": [
+      "propext"
+    ],
+    "three_states_clonable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cloneZ_facts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "six_state_overlaps": [
+      "propext"
+    ],
+    "six_state_census": [
+      "propext"
+    ],
+    "le_square_endpoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "storage_gap_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slack_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slackSum_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "storage_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identity_storage_not_classical": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z_storage_attains": [],
+    "rotated_storage_attains": [],
+    "refined_storage_attains": [],
+    "y_storage_margin": [],
+    "storage_refusals": [],
+    "mixedTrace_no_common_E": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

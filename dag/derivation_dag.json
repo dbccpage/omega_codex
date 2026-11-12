@@ -10,7 +10,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 400,
+      "count": 407,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -2927,6 +2927,76 @@
       "receipt": "docs/wdp_pointing_floor_verification.json",
       "theorems_checked": 41,
       "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TsirelsonOperatorSOS",
+      "source": "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean",
+      "receipt": "docs/wdp_tsirelson_operator_sos_verification.json",
+      "theorems_checked": 102,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.NoCloningStorage",
+      "source": "lean4/WitnessedDifference/NoCloningStorage.lean",
+      "receipt": "docs/wdp_no_cloning_storage_verification.json",
+      "theorems_checked": 52,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LocalTomographyTensor",
+      "source": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+      "receipt": "docs/wdp_local_tomography_tensor_verification.json",
+      "theorems_checked": 80,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PauliStrings",
+      "source": "lean4/WitnessedDifference/PauliStrings.lean",
+      "receipt": "docs/wdp_pauli_strings_verification.json",
+      "theorems_checked": 38,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CarJordanWigner",
+      "source": "lean4/WitnessedDifference/CarJordanWigner.lean",
+      "receipt": "docs/wdp_car_jordan_wigner_verification.json",
+      "theorems_checked": 66,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DropOneImports",
+      "source": "lean4/WitnessedDifference/DropOneImports.lean",
+      "receipt": "docs/wdp_drop_one_imports_verification.json",
+      "theorems_checked": 52,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ShadowPhaseBlindDescent",
+      "source": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+      "receipt": "docs/wdp_shadow_phase_blind_descent_verification.json",
+      "theorems_checked": 120,
+      "allowed_axioms": [
+        "Quot.sound",
         "propext"
       ]
     }
@@ -33420,6 +33490,749 @@
           "docs/wdp_pointing_floor.md"
         ]
       }
+    },
+    {
+      "id": "DER-257",
+      "code": "WDP-TSIRELSON-OPERATOR-SOS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Tsirelson by an Operator Sum of Hermitian Squares: Landau Identity and 8 - S^2 as Squares in Any Ring with a Star Map, the State Bound for Integer Positive Functionals, the Z[zeta_8] Certificate and the Parallelogram Form",
+      "statement": "In lean4/WitnessedDifference/TsirelsonOperatorSOS.lean (core-only reconstruction of PFP@8050c66900899771766f33e8f5fdd200b7dd9120:code/rust/core_quantum_physics/src/composition_quantum_bound.rs, its test code/rust/tests/core_quantum_physics/composition_quantum_bound.rs and the QM-218 part (b) map code/rust/core_quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs, and of TFQM@127b1519ded2786543d727ecb666dcdf079c1795:code/python/src/qm/page_wootters.py, dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_proofs.md and dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md; layer formal distinction and structural obstruction, no physical reading): in any ring with a star map (StarRingLaws: associative, unital, star additive, product-reversing, star 1 = 1; star (star x) = x is not a law and is not needed; no commutativity, scalars or order), for a_i^2 = 1, b_j^2 = 1 with every a_i commuting with every b_j, S = a0 (b0 + b1) + a1 (b0 - b1) satisfies the Landau identity S^2 + [a0,a1][b0,b1] = 4 (landau_identity) and the i-free, sqrt 2-free sum of hermitian squares S*S + (1 + p)*(1 + p) + (1 - q)*(1 - q) = 8 with p = a0 a1 b0 b1, q = a0 a1 b1 b0 (chsh_sos_eight, tsirelson_sos; star S = S and star(1 + p) = 1 + a1 a0 b1 b0 for hermitian settings, star_chsh, star_sos_words); for a central s with s^2 = 2, ((a0 + a1) - s b0)^2 + ((a0 - a1) - s b1)^2 + 2 s S = 8, the source identity 2 sqrt 2 - B = (1/sqrt 2)(W1^2 + W2^2) with denominators cleared (chsh_sqrt2_sos). For an integer-valued functional phi, additive and nonnegative on every x* x: phi(x)^2 <= phi(1) phi(x^2) for hermitian x (IntState.cauchy_schwarz), phi(S^2) <= 8 phi(1) (tsirelson_state_square), phi(S)^2 <= 8 phi(1)^2 (tsirelson_state_value, the squared form of |<S>| <= 2 sqrt 2), and phi(S) = 4 phi(1) forces phi(1) = 0 (pr_value_refused). Models: Int (classical_values: every +-1 assignment gives +-2), 2 x 2 matrices over any such ring (Mat2, conjugate transpose), so M2(M2(Z)) with integer Pauli settings meets all twelve hypotheses with nonzero local commutators (pauli_settings, pauli_commutators_nonzero) and at Phi- = e00 - e11 has phi(S^2) = 8 phi(1), so tsirelson_state_square is attained, while phi(S) = 4 = 2 phi(1) is the classical value (pauli_square_tight); Alice's permutation matrices of (0 1) and (1 2) in M4(Z), which neither commute nor anticommute, with Bob's 1 and -1, meet the hypotheses and have p' != p (perm_settings, perm_words_differ, perm_sos); Z[sqrt 2] (OmegaCodex.Bridge.Rt2) makes the sqrt 2 identity non-vacuous (sqrt2_pauli_sos). The PFP rational instance with denominators cleared is decided as literals on an explicit operator model: (5 B_j)^2 = 25, the scaled Landau identity, v^T (5S) v = 28 with v^T v = 2 at Phi+, 28 > 20 and 28^2 < 800, that is CHSH 14/5, 14/5 > 2, (14/5)^2 < 8 (rational_instance); Bob's settings there square to 25, so the abstract theorems are not applied to it. Both StarRingLaws instances on Int and on Rt2 are scoped to the namespace. Over Z[zeta_8] = Z[z]/(z^4 + 1) with s2 = z - z^3 (s2_facts; Z8 and its 4 x 4 matrices are not StarRingLaws instances, and every fact there is decided entry by entry), the QM-218 settings A0 = Z x I, A1 = X x I, B_j = I x (Z +- X)/s2 (stored as 2 B_j) are hermitian involutions with commuting legs (zeta8_settings), satisfy the Landau identity (zeta8_landau), the source SOS 4 - s2 B = W1^dagger W1 + W2^dagger W2 scaled by 4 (zeta8_sos) and its integral form with V = s2 W (zeta8_sos_integral), B Phi+ = 2 s2 Phi+, W1 Phi+ = W2 Phi+ = 0, <00|B|00> = s2 (zeta8_bell), and 2B = 2 s2 (Z x Z + X x X), V1 = F0 + F1, V2 = F0 - F1 for ComponentQuantum.chshBs, sosF0, sosF1 (zeta8_bridge), so ComponentQuantum.sos_identity is this certificate divided by sqrt 2. Vector form: the integer dot product satisfies the parallelogram law in every length (parallelogram); squared effect bounds f_i(v)^2 <= c |v|^2 at y0 + y1 and y0 - y1 give S^2 <= 4 c (|y0|^2 + |y1|^2), so S^2 <= 8 for c = 1 and unit states (quad_tsirelson, vector_tsirelson, vector_chsh_correlators); the Euclidean plane effect bound holds with c = |f|^2 (plane_cauchy_schwarz) and is attained (l2_witness_tight). Negative fixtures: a0 = 2 breaks Landau (non_involution_breaks_landau); a0 = Z, b0 = X with the other seven hypotheses true breaks it (noncommuting_legs_break_landau); the non-hermitian involution J = [[1, -3], [0, -1]] as a0 with the other eleven hypotheses true breaks the sum of squares and gives phi(S) = 7, phi(1) = 2 at Phi-, so 49 > 32 (hermiticity_needed); the PR correlator arithmetic 4 and 16 > 8 as literals (pr_box_exceeds; the refusal on states is pr_value_refused); the scalar quadratic step without the parallelogram relation is false, with N0, N1 unconstrained scalars (parallelogram_needed); l1 and l-infinity controls reach S = 4 with parallelogram defect 4 (l1_pr_control, linf_pr_control). scripts/check_tsirelson_sos.py re-checks the Q(i) instance (CHSH 14/5, variance slack 0, operator slack 4/25), the Q(zeta_8) certificate, the l1/l-infinity/l2 witnesses (4, 4, 2 sqrt 2 over Q(sqrt 2)), the deficit 2 sqrt 2 - 14/5 with minimal polynomial 25x^2 + 140x - 4, and sqrt 2 in Q(zeta_n) iff 8 | n for n <= 48 with certificates, and refuses ten adversarial inputs. Task: bound the CHSH value; comparison class: hermitian involution settings with commuting legs in a ring with a star map read by integer-valued positive functionals, or vectors with squared effect bounds; measure: phi(S)^2 against 8 phi(1)^2 and phi(S^2) against 8 phi(1). No minimum is claimed. Admissions: Lean core host; the StarRingLaws ring and star-map laws as data; positivity on hermitian squares as the meaning of a state; integer values for the functional; Z[zeta_8] as integer quadruples. OPEN/OWED: a positivity order on the ring with S^2 <= 8 as an order statement; rational or complex-valued states; the conductor theorem for all n; tensor products derived rather than admitted as commuting legs.",
+      "research_map_refs": [
+        "N14",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean",
+        "lean_module": "WitnessedDifference.TsirelsonOperatorSOS",
+        "receipt_json": "docs/wdp_tsirelson_operator_sos_verification.json",
+        "lean_theorems": [
+          "add_zero",
+          "add_neg_cancel",
+          "neg_add_cancel_left",
+          "add_neg_cancel_left",
+          "add_left_comm",
+          "neg_eq_of_add_eq_zero",
+          "neg_neg",
+          "neg_add",
+          "add_right_cancel",
+          "mul_zero",
+          "zero_mul",
+          "neg_mul",
+          "mul_neg",
+          "star_zero",
+          "star_neg",
+          "par_atoms",
+          "cancel_pair",
+          "mid_swap",
+          "par_involutions",
+          "sum_diff",
+          "diff_sum",
+          "landau_identity",
+          "pair_comm",
+          "chsh_sos_eight",
+          "star_chsh",
+          "star_sos_words",
+          "tsirelson_sos",
+          "sqrt2_square",
+          "chsh_sqrt2_sos",
+          "nsmul_mul",
+          "mul_nsmul",
+          "star_nsmul",
+          "map_zero",
+          "map_neg",
+          "map_nsmul",
+          "one_nonneg",
+          "nsmul_sq",
+          "nsmul_cross",
+          "quad_minus",
+          "quad_plus",
+          "quad_int",
+          "cauchy_schwarz",
+          "map_eight",
+          "tsirelson_state_square",
+          "tsirelson_state_value",
+          "pr_value_refused",
+          "add_a",
+          "add_b",
+          "add_c",
+          "add_d",
+          "mul_a",
+          "mul_b",
+          "mul_c",
+          "mul_d",
+          "mat2_ext",
+          "star_a",
+          "star_b",
+          "star_c",
+          "star_d",
+          "classical_values",
+          "pauli_settings",
+          "pauli_commutators_nonzero",
+          "bellφ_pos",
+          "pauli_square_tight",
+          "pauli_sos",
+          "perm_settings",
+          "perm_words_differ",
+          "perm_sos",
+          "hermiticity_needed",
+          "rational_instance",
+          "non_involution_breaks_landau",
+          "noncommuting_legs_break_landau",
+          "pr_box_exceeds",
+          "add_assoc",
+          "add_comm",
+          "zero_add",
+          "neg_add_cancel",
+          "mul_assoc",
+          "one_mul",
+          "mul_one",
+          "mul_add",
+          "add_mul",
+          "mul_comm",
+          "sqrt2_pauli_sos",
+          "s2_facts",
+          "zeta8_settings",
+          "zeta8_landau",
+          "zeta8_sos",
+          "zeta8_sos_integral",
+          "zeta8_bell",
+          "zeta8_bridge",
+          "dot_add",
+          "dot_sub",
+          "parallelogram",
+          "quad_tsirelson",
+          "vector_tsirelson",
+          "vector_chsh_correlators",
+          "plane_cauchy_schwarz",
+          "l1_pr_control",
+          "linf_pr_control",
+          "l2_witness_tight",
+          "parallelogram_needed"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_tsirelson_operator_sos_mutations.py",
+          "scripts/check_tsirelson_sos.py",
+          "tests/test_tsirelson_sos.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-258",
+      "code": "WDP-NO-CLONING-CLASSICAL-STORAGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "No-Cloning Gram Obstruction over Z[i], Additive and Six-State No-Cloning, and the Sharp 3/4 Bound for Classical Storage of a Qubit",
+      "statement": "In lean4/WitnessedDifference/NoCloningStorage.lean (core-only reconstruction of PFP@8050c66:code/rust/core_quantum_physics/src/no_cloning.rs and classical_storage.rs with their tests code/rust/tests/core_quantum_physics/classical_storage.rs and states_channels_exact_tests.rs, and of TFQM@127b151:dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md (CONDITIONAL sketch), code/python/src/majorana/test_no_cloning.py, dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md and the classical-storage obstruction of dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md; layer structural obstruction, no physical reading): over Z[i] (GaussianInt of GaussianIntQuantumReadout), z z = z m forces z = 0 or z = m (gram_cases; normalised form idempotent_cases, z = z^2 forces z in {0, 1}), using that Z[i] has no zero divisors (gmul_eq_zero via gnorm_gmul). For vectors as lists over Z[i] with the Hermitian inner product ip and the Kronecker product tensor, inner products of Kronecker products factor (ip_tensor). If a map U preserves the inner product of the inputs psi (x) e, phi (x) e and sends them to psi (x) psi, phi (x) phi, then z z = z <e, e> for z = <psi, phi> (no_cloning_gram); if U preserves the Gram matrix of the two inputs and clones both, psi and phi are orthogonal or equal (no_cloning_pair; no linearity or unitarity of U and no normalisation assumed, equal norms are forced); if U preserves the whole Gram matrix of the two inputs, the blank is nonzero and the outputs are alpha (psi (x) psi), beta (phi (x) phi) for any scalars (in particular phases), the squared overlap t is 0 or <psi, psi> <phi, phi>, the cleared form of t (1 - t) = 0 for the transition probability (no_cloning_up_to_scalar). Cleared instance psi = (5, 0), phi = (3, 4): overlap 15, norms 25, 15 * 25 != 15^2, no cloner, and none up to output scalars since t = 225 != 625 (pair_50_34_values, pair_50_34_not_clonable, pair_50_34_not_clonable_up_to_scalar); the CNOT permutation clones the orthogonal pair |0>, |1> (cnot_clones_basis). Linearity: every additive map on Z^4 copying |0>, |1> into the blank |0> sends |+>|0> to |00> + |11>, never a multiple of |+>|+> (additive_copy_forced), with CNOT as instance (cnot_instance) and the legacy toy map shown non-injective (basisCloner_not_injective); the linear classical copy broadcasts (both marginals w) but is not the product clone w (x) w on a mixed weight, and the product clone is quadratic (copy_broadcasts_not_clones). Six Pauli eigenstates: |0><0| + |1><1| = |+><+| + |-><-| and the clone sums differ by -1/2 at (00, 11) and (11, 00) (xz_completeness_and_clone_defect), so no additive map clones |0>, |1>, |+>, |-> (no_additive_xz_cloner, stated for an Int-valued additive Psi = 2 Phi on integer real 2 x 2 matrices with Psi(2 rho) = (2 rho) (x) (2 rho)), while an additive map clones |0>, |1>, |+> (three_states_clonable); Z measure-and-prepare clones the Z basis and preserves trace (cloneZ_facts); squared overlaps are 1, 0, 1/2 (six_state_overlaps); exactly 10 of the 64 subsets are pairwise equal-or-orthogonal, the maximal ones the three antipodal pairs (six_state_census); x <= x^2 on [0, 1] forces x in {0, 1} (le_square_endpoint). Classical storage: for a finite list of letters (effect F_l, preparation s_l, rational entries cleared by common denominators D and E; the cleared effect trace sum T fixes D = T / 2, so the effects are scaled to total trace 2) with positive semidefinite effects and positive semidefinite preparations of common cleared trace E, the average survival S of Phi(rho) = sum_l tr(F_l rho) s_l over Z+, Z-, X+, X- (total = 8 E T S) satisfies 6 E T - total = 2 sum_l D E d_l, that is 3/4 - S = (1/8) sum_l d_l with d_l = w_l - f_X s_X - f_Z s_Z (storage_gap_identity), d_l >= 0 by a square-root-free Cauchy-Schwarz step (slack_nonneg), hence S <= 3/4 (storage_bound), and S = 1 (the identity channel) is out of reach (identity_storage_not_classical). Bound: task, transfer of an unknown qubit through a finite classical alphabet scored on four equiprobable probes; comparison class, all such letter lists (every measure-and-prepare qubit channel with rational data); cost measure, the average survival S (a score); value, max S = 3/4, attained by Z storage (z_storage_attains, survivals 1, 1, 1/2, 1/2) and by rotated projective storage along (3/5) X + (4/5) Z (rotated_storage_attains) and refined letters (refined_storage_attains); Y storage has S = 1/2 (y_storage_margin). Negative fixtures: a nonpositive effect reaches S = 1, a nonpositive preparation exceeds 3/4, and preparations of traces 2 and 1 have no common E and exceed the bound at E = 1 (storage_refusals, mixedTrace_no_common_E); the effect scale is not a refusal, since T fixes D. Differences from the source: the PFP doc states non-clonability by any linear unitary, here only Gram preservation of the two inputs is assumed and vector and ray cloning are separated; source normalisation is dropped; the legacy linearity harness checks one non-injective map, here every additive map; broadcasting is separated from product cloning; the six-state record's note says 13 subsets, the census gives 10; the storage bound needs only the trace of sum_l F_l = I; the six-state no-cloner covers Int-valued Psi on integer real matrices, not Q(i)-valued maps. Python: scripts/check_no_cloning_storage.py replays t(1 - t) = 1/4, 0, 0, the cleared pair, the Gram witness, a noncommuting broadcasting pair (theorem cited), the cited fidelity formula value 5/6, the census and defect, and the storage certificates on explicit channels with refusals. Admissions: Lean core host, the Kronecker list as composite (composite_tensor_pairing_admission), additivity of cloning maps as a hypothesis (frame_additivity_admission), chosen carriers, 2 x 2 positivity as nonnegative diagonal and determinant, the measure-and-prepare form of classical storage taken from the source. OPEN/OWED: the converse for orthogonal families beyond CNOT, the broadcasting theorem, the 5/6 cloning fidelity, complete positivity of the X and Y measure-and-prepare maps, fidelity monotonicity, the operational derivation of the measure-and-prepare form, real or continuum versions.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/NoCloningStorage.lean",
+        "lean_module": "WitnessedDifference.NoCloningStorage",
+        "receipt_json": "docs/wdp_no_cloning_storage_verification.json",
+        "lean_theorems": [
+          "gnorm_gmul",
+          "gnorm_eq_zero",
+          "gmul_eq_zero",
+          "gram_cases",
+          "idempotent_cases",
+          "gzero_gadd",
+          "gadd_assoc",
+          "ip_append",
+          "ip_smul",
+          "length_smul",
+          "ip_tensor",
+          "ip_self_parts",
+          "ip_self_eq_zero",
+          "ip_zero_left",
+          "ip_conj",
+          "ip_vsub",
+          "vsub_zero_eq",
+          "no_cloning_gram",
+          "no_cloning_pair",
+          "conj_mul_self",
+          "gmul_real",
+          "gnorm_gconj",
+          "scalar_clone_gram",
+          "no_cloning_up_to_scalar",
+          "pair_50_34_values",
+          "pair_50_34_not_clonable",
+          "pair_50_34_not_clonable_up_to_scalar",
+          "cnot_clones_basis",
+          "additive_copy_forced",
+          "cnot_instance",
+          "basisCloner_not_injective",
+          "copy_broadcasts_not_clones",
+          "xz_completeness_and_clone_defect",
+          "no_additive_xz_cloner",
+          "three_states_clonable",
+          "cloneZ_facts",
+          "six_state_overlaps",
+          "six_state_census",
+          "le_square_endpoint",
+          "total_cons",
+          "total_aux",
+          "storage_gap_identity",
+          "slack_nonneg",
+          "slackSum_nonneg",
+          "storage_bound",
+          "identity_storage_not_classical",
+          "z_storage_attains",
+          "rotated_storage_attains",
+          "refined_storage_attains",
+          "y_storage_margin",
+          "storage_refusals",
+          "mixedTrace_no_common_E"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_no_cloning_storage_mutations.py",
+          "scripts/check_no_cloning_storage.py",
+          "tests/test_no_cloning_storage.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-259",
+      "code": "WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Local-Tomography Dimension Identity for All n, m, the Real Y (x) Y Witness, Pauli Y Needs i, Bell Witness and Entangling Phase over Z[i], No Signalling, Tensor-Premise Countermodels, and the Kronecker Interface on Bool x Bool",
+      "statement": "In lean4/WitnessedDifference/LocalTomographyTensor.lean (core-only reconstruction of TFQM@127b151:code/rust/src/finite_probability/complex_selection.rs, code/python/src/qm/complex_selection.py, code/lean4/ComplexFieldSelection.lean, code/lean4/BilinearProduct.lean, lean4/TensorProductImport.lean, lean4/FrontierEntanglingPhase.lean, code/rust/src/qm/report_fiber.rs, dag/derivations/27_tensor_composition (TFQ-0410 to TFQ-0416, qm_071) and finite_quantum_foundations_proofs.md, and of PFP@8050c66:code/rust/core_quantum_physics/src/operational_axiom_selection.rs, composition_tomography.rs and the tests descent_census.rs and product_non_factorization.rs; layers formal distinction, structural obstruction and operational specification; no minimum or bound is claimed): with K d n = n + d C(n, 2), equal to DER-72's carrierDimK (K_eq_carrierDimK), 4 (K_d(nm) - K_d(n) K_d(m)) = d (2 - d) n m (n - 1)(m - 1) for all n, m (dimension_identity); for n, m >= 2 multiplicativity holds iff d = 0 or d = 2 (K_mul_iff; the source states the selection for multiplicativity over all n, m >= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity), so among positive d only d = 2 (positive_parameter_selects_two), and der72_case re-derives DER-72's statement; the real deficit is C(n,2) C(m,2) and the quaternionic excess 8 C(n,2) C(m,2) (real_deficit, quaternion_excess), with the table 16/16, 9/10, 36/28, 64/64, 27/36, 216/120 (count_table); for two real qutrits K_1(9) = 45 = 36 + 9 (real_qutrit_deficit). For d in {1, 2} the Kronecker map of local Hermitian spaces is injective, so the count equality is equivalent to the local products filling the composite (cited, not stated; the real 2 x 2 case is hidden_direction_unique); for d = 4 local products are not Hermitian and the count is not the relevant test. Real witness: Delta = Y (x) Y is trace-orthogonal to every A (x) B with A real symmetric (real_product_orthogonality); the scaled states I +- Delta are positive semidefinite by an explicit Gram identity (rho_psd), agree on all such products (rho_same_product_statistics) and give +-4 on Delta (rho_separated); on symmetric 4 x 4 matrices the product pairings determine everything except the Delta coordinate (hidden_direction_unique). An integer 2 x 2 matrix anticommuting with X and Z is skew, so no integer matrix, symmetric or not, squares to k^2 I with k != 0 and anticommutes with X and Z (anticommute_XZ_forces_skew, no_real_pauli_y; the cleared form of: no rational R with R^2 = I anticommutes with X and Z), and sigma_y (x) sigma_y = -Delta over Z[i] (sigmaY_complex_witness). Over Z[i] (cleared Q(i) data): the scaled witness is the Lagrange square |conj a0 b1 - conj a1 b0|^2 on product vectors (witness_on_product), nonnegative on product mixtures (witness_nonneg_on_mixtures) and -2 on the scaled Bell state, which is no positive multiple of a Z[i] product mixture with nonnegative integer weights (bell_not_separable); separability is thus over Q(i) (cleared Q(i)-rational separable decompositions), which is weaker than separability over C; product vectors are taken up to nonzero integer multiples, and a Gaussian multiple lambda reduces to the integer |lambda|^2 by replacing a with conj(lambda) a (cited, not stated); the Bell state and the dephased mixture share their computational table and the witness reads 0 on the mixture (bell_mixture_collision); the uniform-table state (1,1,1,-1)/2 is entangled (uniform_table_entangled); the 2 x 2 product defect is +-det at each cell (table_defect). Premise countermodels: Gamma(2 rho_B) = SWAP, negative on the singlet, block positive on products; the controlled shift maps the separable seed to 2 rho_B and its inverse takes SWAP negative on |-,1> (cone_countermodels, swap_block_positive); the twisted gate Gamma Ad_C Gamma and the dephased gate agree with Ad_C on basis inputs but read 4 versus 0 and 2 versus 4 on coherent product tests, and dephasing identifies 2 rho_B with 2 rho_C (calibration_countermodels). No signalling: for V over Z[i] with V^dagger V = s I and for Kraus families with sum V^dagger V = s I, the reduced state on A is s times the original (no_signalling, no_signalling_channel). Entangling phase: for u = p / q, psi_u is a product iff u = 1 (psiU_product_iff), the squared concurrence formula holds in scaled form (concurrence_formula), diag(1,1,1,u) maps psi_1 to psi_u (phase_gate_entangles), and local maps keep a zero coefficient determinant (local_ops_keep_product_det). On Bool x Bool, an additive map sending Kronecker deltas to Kronecker deltas is the Kronecker product (additive_kronecker_unique, embed_eq_tensor), with homogeneity over Int implied by additivity (additive_int_linear); rivals that drop the delta law, left additivity or covariance exist (dumpRight_rival, gateLeft_rival, sumRival_not_covariant) while the Kronecker product is covariant (tensor_covariant). Python (scripts/check_local_tomography.py, exact Fraction and Q(i)): the span tuples (3,10,9,9,0), (4,16,16,16,0), (6,28,31,28,6), product fiducials, the two-qubit tomographic basis, the doubled hidden-coordinate countermodel, and the Tiles state, which is PPT with range(rho) equal to the orthogonal complement of an unextendible product basis; its entanglement follows from the cited range criterion (product vectors of a separable decomposition lie in the range), which is not checked. Declared: the Kronecker trace pairing of composites (composite_tensor_pairing_admission); rational data only, through cleared denominators.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+        "lean_module": "WitnessedDifference.LocalTomographyTensor",
+        "receipt_json": "docs/wdp_local_tomography_tensor_verification.json",
+        "lean_theorems": [
+          "two_tri_int",
+          "two_tri",
+          "K_eq_carrierDimK",
+          "poly_identity",
+          "dimension_identity",
+          "int_d_two_sub",
+          "K_mul_iff",
+          "K_trivial_factor",
+          "positive_parameter_selects_two",
+          "der72_case",
+          "complex_K",
+          "complex_three_party",
+          "real_deficit",
+          "quaternion_excess",
+          "count_table",
+          "K_ge",
+          "no_real_carrier_of_dim_nine",
+          "no_quaternion_carrier_of_dim_36",
+          "real_qutrit_deficit",
+          "trace_kron",
+          "trace_Y_symmetric",
+          "delta_symmetric_involution",
+          "real_product_orthogonality",
+          "rho_gram",
+          "int_sq_nonneg",
+          "normSqR_nonneg",
+          "rho_psd",
+          "rho_same_product_statistics",
+          "rho_separated",
+          "rho_eighth_pair",
+          "hidden_direction_unique",
+          "anticommute_XZ_forces_skew",
+          "no_real_pauli_y",
+          "real_solution_without_X",
+          "gi_ext",
+          "sigmaY_complex_witness",
+          "witness_on_product",
+          "gtr4_outer",
+          "gtr4_add",
+          "gtr4_nsmul",
+          "witness_nonneg_on_mixtures",
+          "bell_not_separable",
+          "bell_mixture_collision",
+          "product_coeffDet_zero",
+          "uniform_table_entangled",
+          "catalogue_exclusion_not_entanglement",
+          "table_defect",
+          "cone_countermodels",
+          "swap_block_positive",
+          "calibration_countermodels",
+          "ptrace_localB",
+          "ptraceW_scalar",
+          "no_signalling",
+          "ptraceB_add",
+          "ptraceW_add",
+          "ptraceB_kraus",
+          "no_signalling_channel",
+          "det_coeffU",
+          "product_det_zero",
+          "det_gsmul",
+          "psiU_product_iff",
+          "concurrence_formula",
+          "pythagorean_phase",
+          "det2_mul",
+          "det2_transpose",
+          "gmul_comm",
+          "gmul_assoc",
+          "det_local_action",
+          "local_ops_keep_product_det",
+          "phase_gate_entangles",
+          "additive_int_linear",
+          "smul_left_of_add",
+          "smul_right_of_add",
+          "bool_expand",
+          "additive_kronecker_unique",
+          "embed_eq_tensor",
+          "dumpRight_rival",
+          "gateLeft_rival",
+          "sumRival_not_covariant",
+          "tensor_covariant"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_local_tomography_tensor_mutations.py",
+          "scripts/check_local_tomography.py",
+          "tests/test_local_tomography.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-260",
+      "code": "PFP-TFQM-PAULI-STRING-CARRIER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Pauli Strings over Bool with Phases in Fin 4: Faithful Signed-Monomial Action, Symplectic Commutation Sign and Group Laws for Every Length",
+      "statement": "In lean4/WitnessedDifference/PauliStrings.lean (core-only, no imports; reconstruction of the Pauli strings behind PFP@8050c66 code/rust/core_lie_theory/src/clifford.rs (jordan_wigner_operator) and code/rust/core_majorana/src/majorana_fock_algebra.rs, and TFQM@127b151 code/rust/src/majorana/majorana_fock_algebra.rs; layer formal distinction, no physical claim and no Hilbert-space completion). A Pauli string (phase in Fin 4, x and z lists over Bool) denotes i^phase X^x Z^z with Y = i X Z and Z = diag(1,-1). Its action act on a computational basis state (phase, c) is a signed monomial matrix with entries 0, +-1, +-i. For every length n (no size bound): the product mul is the matrix product on every basis state of length n (act_mul), and two strings of length n with the same action are equal (act_faithful); neg and smul k act as the scalars -1 and i^k (act_neg, act_smul); the commutation sign is the symplectic form symp = z_a . x_b + x_a . z_b: b a = a b when symp a b is false and b a = -(a b) when it is true (mul_swap, commute_of_symp_false, anticommute_of_symp_true, anticommute_ne), and symp is additive in each argument (symp_mul_right, symp_mul_left); mul is associative with identity ident n on strings of length n (mul_assoc, mul_ident_left, mul_ident_right, each needing the length hypotheses); a string squares to ident n exactly when it is Hermitian and to -ident n otherwise (mul_self), and adj a = a iff herm a (adj_eq_self_iff). Decided fixtures: Y = i X Z (y_eq_i_x_z), the single-qubit multiplication table and Hermiticity (single_qubit_table, single_qubit_hermitian), the Y matrix (y_matrix), and pinned values of mul, act, adj, herm and symp on two-site strings, including (X Z)(Z Y) = -(Y X) (carrier_fixtures). Admissions: Lean core host, the chosen carrier and its reading, DecidableEq on the carrier. No minimum or bound is claimed. OPEN/OWED: linear combinations of strings, traces and the Clifford group action (later slices).",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PauliStrings.lean",
+        "lean_module": "WitnessedDifference.PauliStrings",
+        "receipt_json": "docs/wdp_pauli_strings_verification.json",
+        "lean_theorems": [
+          "xorL_comm",
+          "xorL_assoc",
+          "length_xorL",
+          "length_xorL_eq",
+          "xorL_self",
+          "xorL_zero_left",
+          "xorL_zero_right",
+          "dot_comm",
+          "dot_zero_left",
+          "dot_zero_right",
+          "dot_xorL_right",
+          "dot_xorL_left",
+          "dot_ones",
+          "dot_ext",
+          "act_smul",
+          "act_neg",
+          "pauli_ext",
+          "mul_swap",
+          "commute_of_symp_false",
+          "anticommute_of_symp_true",
+          "anticommute_ne",
+          "symp_comm",
+          "act_mul",
+          "act_faithful",
+          "sized_mul",
+          "sized_ident",
+          "mul_assoc",
+          "mul_ident_left",
+          "mul_ident_right",
+          "mul_self",
+          "adj_eq_self_iff",
+          "symp_mul_right",
+          "symp_mul_left",
+          "y_eq_i_x_z",
+          "single_qubit_table",
+          "single_qubit_hermitian",
+          "y_matrix",
+          "carrier_fixtures"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_pauli_strings_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-261",
+      "code": "PFP-TFQM-CAR-JORDAN-WIGNER-PARITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "CAR and Jordan-Wigner Parity for Every Number of Modes on Pauli Strings, with Stringless and Superselection Countermodels and the Star-Graph Exchange Sign",
+      "statement": "In lean4/WitnessedDifference/CarJordanWigner.lean (core-only reconstructions of PFP@8050c66 code/rust/tests/core_majorana/majorana_parity_algebra.rs, core_majorana/src/majorana_fock_algebra.rs, core_lie_theory/src/clifford.rs, core_quantum_physics/src/pauli_spin_statistics_graph.rs and TFQM@127b151 code/rust/src/majorana/majorana_fock_algebra.rs, code/python/src/majorana/majorana_modes.py, code/python/src/qm/pauli_spin_stat.py, code/rust/src/fsp/fock.rs, code/rust/src/fsp/witness.rs, code/rust/src/fsp/foliated_fracton_lineon.rs, dag/derivations/independent/fsp-majorana-clifford-parity.md; layer formal distinction with two structural obstructions, no performed witnessing and no physical superselection law). On the Pauli-string carrier of WitnessedDifference.PauliStrings (imported; product = matrix product on basis states, commutation sign = symplectic form), for every number of modes n: the Jordan-Wigner strings jw n (2j) = Z^j X I and jw n (2j+1) = Z^j Y I, together with jw n (2n) = Z^n, anticommute pairwise iff the indices differ (jw_symp), square to I and are Hermitian (jw_clifford, jw_mul_self, jw_hermitian), so {gamma_a, gamma_b} = 2 delta_ab I; the local parity -i gamma_(2j) gamma_(2j+1) is Z on site j (localParity_eq), their ordered product is Z^n (parityProd_eq), which multiplies each basis state by (-1)^(occupied modes) (parity_act), is Hermitian with square I, anticommutes with every Majorana and commutes with every bilinear (parity_anticomm, parity_comm_bilinear), and each parity sector of n+1 modes has 2^n basis states (even_sector_card, odd_sector_card). On occupation lists the sign rule c_j (annihilate mode j with sign (-1)^(occupied modes before j)) and its transpose c_j* (low_cre_transpose) satisfy CAR: for j != k the two orders of any two of c_j, c_j*, c_k, c_k* cancel on every basis state (car_anticommute_ne), c_j^2 = (c_j*)^2 = 0 (car_square_zero), exactly one of c_j c_j*, c_j* c_j keeps each basis state (car_mixed_eq), so {c_j, c_k*} = delta_jk I and {c_j, c_k} = 0 entrywise (car_matrix, car_matrix_same), and c_j* c_j projects onto occupied mode j (number_op); on every basis state 2 c_j = gamma_(2j) + i gamma_(2j+1) and 2 c_j* = gamma_(2j) - i gamma_(2j+1) in Z[i] (two_lowering, two_raising, lowering_gauss, raising_gauss, each with the fact that both Majoranas reach the same basis state). Composition is matrix product for every pair of creation and annihilation operators on two and three modes (matOf_comp_two, matOf_comp_three), and the negation in jw_clifford is the negative matrix (act_neg of PauliStrings). Decided fixtures: pinned values of mul, act, adj, herm, symp (`carrier_fixtures` of PauliStrings) and of the sign rule (op_fixtures); the legacy words for n = 3 (jw_words), gamma_1 = X, gamma_2 = Y, P = diag(1,-1) (one_mode_fixture), no failing pair for n = 1..4 (clifford_failure_none), the stringless family X I, Y I, I X, I Y first fails at 0-based (0,2) where the strings commute (stringless_first_failure), the 2x2 integer CAR with N^2 = N, tr N = 1, det N = 0 (single_mode_car, one_mode_matrix), the TFQM 4x4 two-mode matrices are the sign-rule matrices with all CAR identities and number trace 4 (two_mode_car), one-mode parity superselection is not forced: J = 2 rho = all-ones is symmetric, tr J = 2, J^2 = 2J, J = w w^T, v^T J v = (v0+v1)^2 >= 0, P J - J P = 2[[0,1],[-1,0]] != 0 (superselection_countermodel, rho_psd); the TFQM mask rule on 4 sites is the list rule (mask_rule_matches) with the TFQM sign fixtures (fock_sign_fixtures); on the star K_(1,3) the six CAR hops visit the six two-particle masks once and close with signs (1,-1,1,1,-1,-1), product -1, although the site graph is a tree (star_exchange, star_is_tree); the parity sum stays odd under all 64 vertex gauges, a telescoping fact (star_gauge_invariant); the legacy Y-junction trajectory is a collision-free exchange through exactly these six masks, so its exchange sign is the computed -1 (y_junction_exchange); on a path graph single-particle unit steps without collision keep the order, so no exchange exists (path_order_preserved, path_no_exchange). Python check scripts/check_car_jordan_wigner.py (exact Q(i)): the Euclidean JW Clifford families for n = 1..7 satisfy the anticommutators, the volume element squares to (-1)^(n(n-1)/2) (so -1 exactly for n mod 4 in {2,3}), even families have a chirality and odd ones none, the 2^n ordered products span the full matrix algebra; Minkowski (1,3) has volume square -1; the even two-mode algebra has dimension 8, center dimension 2, minimal central projections (I +- P)/2 with block size 2 and multiplicity 1, and the pinching is idempotent and hides the cross-parity phase; 11 refusal controls. Admissions: Lean core host, the Pauli-string carrier and its reading, occupation lists with true = occupied, the Jordan-Wigner ordering, DecidableEq on the carriers, GaussInt as Int x Int. No minimum or bound is claimed. OPEN/OWED: an abstract Clifford-algebra identification, the exterior-algebra Fock construction, Majorana braids and the Kitaev chain (a later slice).",
+      "research_map_refs": [
+        "N14",
+        "N20",
+        "N23",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CarJordanWigner.lean",
+        "lean_module": "WitnessedDifference.CarJordanWigner",
+        "receipt_json": "docs/wdp_car_jordan_wigner_verification.json",
+        "lean_theorems": [
+          "jw_sized",
+          "parityString_sized",
+          "jw_top",
+          "symp_consZ",
+          "jw_symp",
+          "herm_consZ",
+          "jw_herm",
+          "jw_hermitian",
+          "jw_mul_self",
+          "jw_anticomm",
+          "jw_clifford",
+          "mul_consZ",
+          "smul_consI",
+          "localParity_eq",
+          "mul_consI",
+          "foldr_consI",
+          "foldr_congr_mem",
+          "parityProd_eq",
+          "parity_act",
+          "parity_hermitian",
+          "parity_sq",
+          "parity_anticomm",
+          "parity_comm_bilinear",
+          "allBits_length",
+          "mem_allBits",
+          "sector_counts",
+          "even_sector_card",
+          "odd_sector_card",
+          "op_nil",
+          "comp_succ",
+          "antiCancel_pre",
+          "antiCancel_symm",
+          "car_zero_succ",
+          "car_anticommute_ne",
+          "car_square_zero",
+          "car_mixed_eq",
+          "val_antiCancel",
+          "car_matrix",
+          "car_matrix_same",
+          "number_op",
+          "low_cre_transpose",
+          "act_consZ",
+          "two_lowering",
+          "two_raising",
+          "lowering_gauss",
+          "raising_gauss",
+          "jw_words",
+          "one_mode_fixture",
+          "clifford_failure_none",
+          "stringless_first_failure",
+          "single_mode_car",
+          "superselection_countermodel",
+          "rho_psd",
+          "one_mode_matrix",
+          "op_fixtures",
+          "matOf_comp_two",
+          "matOf_comp_three",
+          "two_mode_car",
+          "mask_rule_matches",
+          "fock_sign_fixtures",
+          "star_exchange",
+          "star_is_tree",
+          "star_gauge_invariant",
+          "y_junction_exchange",
+          "path_order_preserved",
+          "path_no_exchange"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_car_jordan_wigner_mutations.py",
+          "scripts/check_car_jordan_wigner.py",
+          "tests/test_car_jordan_wigner.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-262",
+      "code": "WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Drop-One Witnesses for the Dynamics and Field Imports: Four Gaussian Half Steps of the Toggle and None over Q, a Transition-Preserving F3 Induced by No Unitary, a Conditional-Conjugation Ray Countermodel, Four Collapse Dilations, Inner Derivations at d = 2, the Complex Carrier and Realification",
+      "statement": "In lean4/WitnessedDifference/DropOneImports.lean (core-only reconstruction from the statements of TFQM@127b151: dag/derivations/11_finite_qm_dynamics/sources/clock_tower_finite_map.md Theorem 2.1, code/python/src/qm/clock_tower_control.py, lean4/ContinuousTimeImport.lean with tfq_1034, code/rust/src/qm/finite_wigner.rs and code/python/src/qm/finite_wigner.py, dag/derivations/independent/l1-imp-transition-probability-law.md with lean4/TransitionProbability.lean and tfq_1047, lean4/CptpClassImport.lean and lean4/CollapseDilations.lean with tfq_1033, dag/derivations/11_finite_qm_dynamics/dynamics_hamilton_noether.md with tfq_2619, dag/derivations/08_l1_to_l2/sources/qm_062_the_u1_selector.md, code/rust/src/finite_probability/pfp_realification_j.rs; and of PFP@8050c66: code/rust/tests/core_quantum_physics/dynamics/unitary_finite_shadow.rs; layer formal distinction and structural obstruction, no physical reading): drop-one witnesses for the quantum imports as actual matrices and maps, in place of Boolean flag records. Half step of the toggle: over the Boolean semiring the swap S has no square root and the identity has exactly I and S (bool_swap_no_square_root, bool_identity_square_roots); no rational square root, cleared as no integral M and n != 0 with M^2 = n^2 S (rational_swap_no_square_root; rational stochastic matrices are among these); over Q(i) the four matrices W = e1 (I + S) + i e2 (I - S) satisfy W^2 = 4S and W^H W = 4I, are distinct and each has a non-real diagonal entry (gaussian_half_steps), and every Gaussian-rational square root of S is W/2 for one of them (gaussian_swap_square_roots: W integral, n != 0, W^2 = n^2 S give 2W = n W_k); the scale-4 interpolant and its negative square to 4 swap on every amplitude pair and differ at (1, 0) (interpolants_square_to_scaled_swap, interpolants_differ); over Z[zeta_8] Q = (1 + z) I + (1 - z) S has Q^4 = 16 S and Q^2 = 2 W_1 with i = z^2 (zeta8_quarter_step). Wigner import: F3 = [[1, -1 + i], [1 + i, 1]] has F3^H F3 = 3I (f3_gram), <F3 x, F3 y> = 3 <x, y> (f3_inner) and preserves every transition probability (f3_preserves_transition_probability, cross-multiplied); a linear map sending every vector onto the ray of its F3 image is a multiple of F3 (f3_ray_inducer_is_multiple); (a F3)^H (a F3) = n^2 I forces n = 0 through ComponentQuantum.mod_three_descent (scaled_f3_not_unitary), so no Gaussian-rational unitary induces the ray map of F3 (f3_not_induced_by_unitary), and no nonzero antilinear map does either, without arithmetic (f3_not_induced_by_antilinear); the two finite orthogonality tests force F^H F = d I (orthogonal_calibration). Ray countermodel: T(x) = conj(x) when |x_0|^2 = |x_1|^2, else x, is an involution (condConj_involutive) preserving both coordinate norms (condConj_coordinate_norms), commuting with the report swap (condConj_swap), invisible to real probes (condConj_real_probe), preserving orthogonality in both directions including zero vectors (orthogonal_norm_balance, condConj_orthogonality), a ray map (condConj_ray), passing the calibration tests but not linear (condConj_calibrated_not_linear), and sending p((1, i), (1, 2i)) = 9/10 to 1/10, with the imaginary probe p(a, a) = 1 sent to 0 (condConj_countermodel_values); the invertible stretch diag(1, 2) sends p(e0, (1, 1)) = 1/2 to 1/5 (stretch_changes_transition_probability; no line or subspace-lattice statement). CPTP import: the collapse Bool -> Bool has no left inverse (collapse_not_invertible), its mass image keeps total and nonnegativity (collapse_mass_shadow), and with the ancilla prepared at false exactly four reversible maps on Bool x Bool have the collapse as system output (four_dilations, dilation_census, which needs only a left inverse). Supporting positive facts at d = 2, not drop-one witnesses: a map given on the matrix units satisfying Leibniz is inner, D(E_ij) = [S, E_ij] with S = D(E_00) E_00 + D(E_10) E_01 (inner_derivation; the hypothesis is satisfiable, commutator_is_derivation); for a *-derivation H = i (S - S^H) is Hermitian and 2 D(E_ij) = -i [H, E_ij] (hamiltonian_generator); two Hermitian generators of one derivation differ by a rational multiple of I (hamiltonian_unique). Complex carrier: Z[i] has no zero divisors (gi_mul_eq_zero), split-complex and dual integers have them and contain no rational square root of -1 (split_and_dual_zero_divisors, split_dual_no_root_of_minus_one); J^2 = -I against diag(1, -1)^2 = I (complex_structure_vs_sign); a + bi -> aI + bJ is an injective ring embedding sending conjugation to transpose (cx_mul, cx_add, cx_embedding); a unital ring endomorphism of Z[i] is the identity or conjugation (gaussian_ring_endo, conj_ring_endo; the source forces conjugation through continuity, which is not carried). Realification (supporting positive facts, not drop-one witnesses): a rational M with M^2 = -I commuting with J is +-J (realification_centralizer; [[1, -2], [1, -1]] shows the commutation is needed, noncommuting_root_of_minus_one); M commutes with J iff M = cx z (commutes_J_iff_cx); block realification of 2x2 Gaussian matrices is multiplicative, sends conjugate transpose to transpose, intertwines i with J + J and has trace 2 Re tr (realify_laws), and its image is the commutant of J + J (realify_image). Python (scripts/check_drop_one_imports.py, labelled proxies): the QM-207..211 proxy matrix computed from five models (5 diagonal False, 20 off-diagonal True); only the QM-207 proxy reads shared data (the scalar field is derived from the entries of the matrices the other proxies read), while the QM-208 to QM-211 columns restate the layout of the models (the Born readout is quadratic, so the Sorkin test passes on any grid); the import-bundle matrix witnesses; the noisy-Born pairing Tr(E N(rho)) passing the same finite audit as Born (the product-effect rank 16 is computed from the effects and does not depend on the pairing); and the census of integer roots of -I (10 at bound 2, 26 at bound 7, two commuting with J). Restated: real-valued statements are carried over Q only (cleared denominators); the four-root count is strengthened to all Gaussian-rational roots; the antiunitary half of the F3 claim needs no arithmetic; the U(1) selector is carried as finite facts on three algebras, not as a selection among all real algebras. Admissions: Lean core host, the carriers (Int, GaussInt, Z8, Bool, M2), cleared denominators, the Hermitian form, the ancilla convention, DecidableEq. No minimum or bound is claimed. OPEN/OWED: the quarter-step exclusion over Q(i); continuity and Stone's theorem; the classification of transition-preserving ray maps in general dimension; derivations of M_n for n > 2; the subspace-lattice statement for the stretch; Q8.",
+      "research_map_refs": [
+        "N14",
+        "N23",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DropOneImports.lean",
+        "lean_module": "WitnessedDifference.DropOneImports",
+        "receipt_json": "docs/wdp_drop_one_imports_verification.json",
+        "lean_theorems": [
+          "gnorm_mul",
+          "gnorm_eq_zero",
+          "gi_mul_eq_zero",
+          "gi_sq_eq_int_sq",
+          "gi_sq_eq_neg_int_sq",
+          "bool_swap_no_square_root",
+          "bool_identity_square_roots",
+          "rational_swap_no_square_root",
+          "gaussian_half_steps",
+          "gaussian_swap_square_roots",
+          "interpolants_square_to_scaled_swap",
+          "interpolants_differ",
+          "zeta8_quarter_step",
+          "f3_gram",
+          "f3_inner",
+          "f3_preserves_transition_probability",
+          "f3_ray_inducer_is_multiple",
+          "scaled_f3_not_unitary",
+          "f3_not_induced_by_unitary",
+          "f3_not_induced_by_antilinear",
+          "orthogonal_calibration",
+          "condConj_involutive",
+          "condConj_coordinate_norms",
+          "condConj_swap",
+          "condConj_real_probe",
+          "orthogonal_norm_balance",
+          "condConj_orthogonality",
+          "condConj_ray",
+          "condConj_countermodel_values",
+          "condConj_calibrated_not_linear",
+          "stretch_changes_transition_probability",
+          "collapse_not_invertible",
+          "collapse_mass_shadow",
+          "four_dilations",
+          "dilation_census",
+          "inner_derivation",
+          "commutator_is_derivation",
+          "hamiltonian_generator",
+          "hamiltonian_unique",
+          "split_and_dual_zero_divisors",
+          "split_dual_no_root_of_minus_one",
+          "complex_structure_vs_sign",
+          "cx_mul",
+          "cx_add",
+          "cx_embedding",
+          "gaussian_ring_endo",
+          "conj_ring_endo",
+          "realification_centralizer",
+          "noncommuting_root_of_minus_one",
+          "commutes_J_iff_cx",
+          "realify_laws",
+          "realify_image"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_drop_one_imports_mutations.py",
+          "scripts/check_drop_one_imports.py",
+          "tests/test_drop_one_imports.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-263",
+      "code": "WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Classical Shadow and Phase-Blind Descent: Row-Sparse Descent over Int and Z[i], Population-Kernel Composition Defect, Phase Averages as Dephasing, l1 Contraction, Decoherence Residual, Instrument Forgetting and Lumpability",
+      "statement": "In lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean (core-only reconstruction of TFQM@127b151:dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md, dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md, tfq_0300_descent_compatible_maps_stay_row_sparse.md, tfq_0302_phase_averaged_shadow_under_declared_phases.md, dag/derivations/11_finite_qm_dynamics/tfq_0248_finite_history_decoherence_matrix.md, dag/derivations/12_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md, finite_quantum_foundations_proofs.md sections 3.3 and 3.4, code/rust/src/finite_probability/classical_instrument.rs, and of PFP@8050c66:code/rust/core_quantum_physics/src/phase_blind_quotient.rs, phase_averaged_shadow.rs, population_shadow.rs, core_finite_probability/src/classical_instrument.rs and signed_representation.rs, core_wdp/src/stochastic_package.rs with their tests; layer structural obstruction for the descent statements and formal distinction for the fixtures, no physical reading): Row-sparse descent. For an Int matrix M the squared report u -> (M u)_j^2 is a function of the input squares exactly when every row of M has at most one nonzero entry (descendsSq_iff_rowSparse); over Z[i] with the norm readout the same holds (descendsG_iff_rowSparseG), and the test pairs need the i twist (i_twist_needed); the Hadamard map [[1,1],[1,-1]] sends the equal-square inputs (1,1), (1,-1) to squares (4,0), (0,4) (hadamard_not_descends). The normalised report, with denominators cleared and the zero vector kept as its own point, descends exactly for row-sparse maps (descendsRay_iff_rowSparse); without the zero point [[1,1],[1,1]] descends and is not row-sparse (onesMat_descendsCross_not_rowSparse). Population kernels: diagonal inputs go through popK M = (M_ji^2) (population_action); popK(BA) = popK B popK A when A has one nonzero per column (popK_mul_of_colSparse), and fails for H (popK H popK H = 2 popK H, popK(H^2) = 4 I) and for the rotation [[3,-4],[4,3]] then its transpose ([[337,288],[288,337]] against 625 I) (hadamard_population_composition_fails, rotation_population_composition_fails). Phase averages: summing (sum_j s_j A_j)^2 over all 2^n sign vectors gives 2^n sum_j A_j^2 (rademacher_sign_average); for any list G of unit Gaussian integers with zero sum, the sum of |sum_j g_j a_j|^2 over all |G|^n phase vectors is |G|^n sum_j |a_j|^2 (phase_average_readout, phase_average_inner_product), and the conjugation average of a matrix keeps its diagonal and kills every off-diagonal entry (phase_average_dephases), covering {1,-1} and {1,i,-1,-i}; a single common phase keeps the cross term (196 against 100 at amplitudes (3,4)), and the trivial list does not dephase (correlated_phase_keeps_cross_terms). l1: ||x+y||_1 = ||x||_1 + ||y||_1 iff x_i y_i >= 0 for all i (l1_additive_iff); a nonnegative matrix with column sums d has ||T x||_1 <= d ||x||_1 on signed vectors (stochastic_l1_contraction), strictly for the averaging kernel on (1,-1) (averaging_kernel_strict). Decoherence: for a Hermitian D over Z[i] and Int weights c, sum_jk c_j c_k D_jk is real and exceeds sum_j c_j^2 D_jj by twice the upper sum of c_j c_k Re D_jk (coarse_grain_residual); Re D_jk = 0 off the diagonal makes every coarse-graining additive (weak_decoherence_additive); the Gaussian product identity (i b)(i b') = -b b', nonzero for b, b' != 0, behind the tensor example is stated (weak_decoherence_not_tensor_stable), with no decoherence matrix or Kronecker product formed. Classical instruments: forgetting outcomes commutes with nonadaptive composition, U(L o K) = U(L) U(K) in the column convention (forget_law); a local instrument with column mass d keeps the other marginal (local_instrument_keeps_marginal); the source adaptive fixture differs from each declared continuation (adaptive_differs_from_each_continuation), and a labelled reset followed by outcome-controlled preparation gives the identity, which no matrix L reaches as L U(K) (adaptive_not_of_product_form); postselection changes the marginal (2,1)/3 against (3,3)/6 (postselection_changes_marginal). Mixtures: for any Int matrix T with column sums d, the product weights prod_j T(f j, j) over all functions f sum to d^n (funWeight_total) and their f-mixture reproduces T times d^(n-1) (mixture_of_functions_general), the cleared form of T = sum_f w_f P_f for every size n. Signed hidden models: a signed transfer matrix descends to a map on report blocks iff it is lumpable (descends_iff_lumpable, no representative map assumed; the report map lumpT uses the first member of each hit block), and to a report map with nonnegative transitions iff it is lumpable with nonnegative block row sums (descends_markov_iff); for a signed instrument whose outcomes are lumpable with nonnegative block row sums and whose hidden rows have mass d, each outcome descends to lumpT, the forgotten report map is nonnegative and has row mass d on every hit block (quotient_forgetting_markov); the column shear [[2,1],[-1,0]] preserves mass and has column sums 1 but sends e_0 to (2,-1) (column_shear_mass_not_stochastic); |sum_i w_i f_i| <= B (sum w + 2 N) with N the negative mass (signed_expectation_bound), with a non-lumpable and a fair-report signed fixture (badLump_not_lumpable, signed_hidden_fair_report). Normalisation fibres: nonnegative vectors with nonzero totals have equal normalised reports iff they are positive multiples (normalisation_fibres_are_rays); equal totals force equality (same_normalisation_same_total); |psi| = |phi| over Z[i] iff psi is phi times a unit factor, stated in cleared form (same_norm_iff_unit_factor). Python (scripts/check_shadow_descent.py, exact Fraction and Gaussian rationals, FINITE_COMPUTATION): the Hadamard unitary channel and the completely depolarising channel (the source pair) and Hadamard then dephasing share the population shadow J/2 and act differently; the shadow is the Choi diagonal and depends on the basis; the composition defect 337/288 over 625; the measure-and-prepare lift with Kraus sqrt(K(j|i)) |j><i| for K = (9/25, 16/25 | 0, 1), the Choi-diagonal lift of a general 3 x 3 kernel (diagonal Choi matrix tested PSD exactly, partial trace I), the lift tensored with id_2 (Choi PSD, trace preserving) against the signed column shear tensored with id_2 (not CP); amplitude damping with decay probability 16/25 sends the diagonal (1,-1) of Z to (9/25,-9/25); l1 contraction on 125 signed vectors; mu2 and mu4 averages dephase for n = 1..3; the diagonal map is a bimodule map over diagonal matrices and self-adjoint for the trace pairing; the decoherence functional fixture D = [[2,1],[1,3]], residual 2, positivity through A = sum_j conj(z_j) C_j, and the completeness-premise countermodel with diagonal sum 3; (1/4,3/4) has no Gaussian preimage, (1/3,2/3) has a Gaussian preimage and none in Q^2; eight refusals (leaky Kraus family, signed kernel lifts, float entry, non-unit phase, forged shadow, trivial-group dephasing claim, non-probability vector). Admissions: S0_lean_core_host; chosen carriers (Int and ClassicalCorner.GaussInt, hand-written finite sums), rational data only after clearing denominators, declared sector basis, quadratic readout, declared phase list, declared report map. OPEN/OWED, not carried: descent through the normalised ray over Z[i]; the weak-decoherence tensor example on decoherence matrices with its composite residual -2 b b'; the Haar phase average; that dephasing holds only when the phase list separates coordinates; that medium decoherence is the least tensor-stable condition; stochastic left inverses only for permutations at general n; classical instrument word laws beyond ClassicalPackage; any real or complex version.",
+      "research_map_refs": [
+        "N30",
+        "N31",
+        "N33"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+        "lean_module": "WitnessedDifference.ShadowPhaseBlindDescent",
+        "receipt_json": "docs/wdp_shadow_phase_blind_descent_verification.json",
+        "lean_theorems": [
+          "fsum_congr",
+          "fprod_congr",
+          "fsum_add",
+          "fsum_neg",
+          "fsum_sub",
+          "fsum_mul_left",
+          "fsum_mul_right",
+          "fsum_zero",
+          "fsum_nonneg",
+          "fsum_le",
+          "fsum_eq_zero_iff",
+          "single_le_fsum",
+          "fsum_ite_val",
+          "fsum_single",
+          "fsum_pick",
+          "fsum_comm",
+          "fprod_nonneg",
+          "fprod_mul",
+          "fprod_const",
+          "fprod_mark",
+          "fprod_eq_zero",
+          "lsum_add",
+          "lsum_mul_left",
+          "lsum_mul_right",
+          "lsum_const",
+          "lsum_congr",
+          "ext_castSucc",
+          "ext_last",
+          "fnSum_congr",
+          "fnSum_add",
+          "fnSum_mul_left",
+          "fnSum_const",
+          "fnSum_prod",
+          "fsum_mul_basis",
+          "mv_pairVec",
+          "sq_sum_of_sparse",
+          "descendsSq_of_rowSparse",
+          "pairVec_sameSquares",
+          "rowSparse_of_descendsSq",
+          "descendsSq_iff_rowSparse",
+          "hadamard_not_descends",
+          "gauss_norm_eq_zero",
+          "gauss_norm_mul",
+          "norm_sum_of_sparse",
+          "descendsG_of_rowSparseG",
+          "mvG_pairVecG",
+          "pairVecG_sameNorms",
+          "rowSparseG_of_descendsG",
+          "descendsG_iff_rowSparseG",
+          "i_twist_needed",
+          "pop_nonneg",
+          "rayEq_mv",
+          "pop_mv_of_rowSparse",
+          "descendsRay_of_rowSparse",
+          "rowSparse_of_descendsRay",
+          "descendsRay_iff_rowSparse",
+          "onesMat_descendsCross_not_rowSparse",
+          "population_action",
+          "popK_mul_of_colSparse",
+          "hadamard_population_composition_fails",
+          "rotation_population_composition_fails",
+          "two_mul_helper",
+          "int_one_pow",
+          "rademacher_sign_average",
+          "phase_average_readout",
+          "phase_average_inner_product",
+          "correlated_phase_keeps_cross_terms",
+          "fprod_mark_scale",
+          "fprod_pick",
+          "fprod_pick2",
+          "phase_coefficient",
+          "phase_average_dephases",
+          "iabs_nonneg",
+          "iabs_add_le",
+          "iabs_add_eq_iff",
+          "iabs_fsum_le",
+          "l1_additive_iff",
+          "iabs_mul_nonneg",
+          "stochastic_l1_contraction",
+          "averaging_kernel_strict",
+          "symmetric_double_sum",
+          "antisymmetric_double_sum",
+          "coarse_grain_residual",
+          "weak_decoherence_additive",
+          "weak_decoherence_not_tensor_stable",
+          "forget_law",
+          "colsum_mmul",
+          "local_instrument_keeps_marginal",
+          "adaptive_differs_from_each_continuation",
+          "adaptive_not_of_product_form",
+          "postselection_changes_marginal",
+          "lsum_append",
+          "lsum_map",
+          "lsum_finList",
+          "funWeight_nonneg",
+          "funWeight_total",
+          "mixture_of_functions_general",
+          "fsum_regroup",
+          "blockMass_total",
+          "report_state_iff",
+          "blockMass_push",
+          "findFin_spec",
+          "findFin_isSome",
+          "firstOf_hit",
+          "lumpT_of_first",
+          "lumpT_nonneg",
+          "blockRow_of_descends",
+          "lumpT_descends",
+          "descends_iff_lumpable",
+          "descends_markov_iff",
+          "blockRow_row_mass",
+          "quotient_forgetting_markov",
+          "signed_expectation_bound",
+          "shear_report_fixtures",
+          "column_shear_mass_not_stochastic",
+          "badLump_not_lumpable",
+          "signed_hidden_fair_report",
+          "normalisation_fibres_are_rays",
+          "same_normalisation_same_total",
+          "same_norm_iff_unit_factor"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_shadow_phase_blind_descent_mutations.py",
+          "scripts/check_shadow_descent.py",
+          "tests/test_shadow_descent.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -42284,6 +43097,282 @@
       "to": "DER-331",
       "kind": "derives",
       "note": "imports PointedInitiality and uses PtdRel and Hom: the independence of the pointing is stated as the absence of a morphism between two pointed relations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-257",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "TFQ-0661",
+      "to": "DER-257",
+      "kind": "derives",
+      "note": "imports ComponentQuantum and uses M2.entry, chshBs, sosF0, sosF1, sq_nonneg and the int_ring tactic; zeta8_bridge shows 2B = 2 s2 chshBs, V1 = sosF0 + sosF1, V2 = sosF0 - sosF1, so sos_identity is the Z[zeta_8] Tsirelson certificate divided by sqrt 2."
+    },
+    {
+      "from": "DER-85",
+      "to": "DER-257",
+      "kind": "derives",
+      "note": "imports OmegaCodex.Bridge and uses Rt2, rt2add, rt2mul, rt2zero, rt2one and sqrt2 to build the Z[sqrt 2] model rt2StarRing in which chsh_sqrt2_sos is applied (sqrt2_pauli_sos)."
+    },
+    {
+      "from": "DER-84",
+      "to": "DER-257",
+      "kind": "extends_to",
+      "note": "chsh_sq_le_eight_of_bitClause gives S^2 <= 8 from a bit clause on four integers; quad_tsirelson is the same (p + q)^2 <= 2 (p^2 + q^2) step with the parallelogram relation of an inner product in place of the clause, and tsirelson_state_value gives the bound for operator models. Cited, not imported."
+    },
+    {
+      "from": "TFQ-0595",
+      "to": "DER-257",
+      "kind": "extends_to",
+      "note": "pr_violates_quantum_squared_bound states 16 > 8 as a literal; its content follows from pr_value_refused (a state with phi(S) = 4 phi(1) is zero). rational_quantum_witness_bound states 196 < 200 as a literal; rational_instance re-decides the 14/5 literals on an explicit operator model and does not derive them from the abstract bound (Bob's settings square to 25)."
+    },
+    {
+      "from": "DER-257",
+      "to": "IMG-05",
+      "kind": "extends_to",
+      "note": "supplies the operator Tsirelson bound for two commuting legs; tensor composition itself stays admitted."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-258",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-258",
+      "kind": "derives",
+      "note": "imports GaussianIntQuantumReadout and uses GaussianInt, gadd, gmul, gconj, gnorm, gnorm_nonneg, int_sq_nonneg, gaussian_ext, and the six vectors z0, z1, xPlus, xMinus, yPlus, yMinus with inner2 and overlapSq for the six-state overlaps and census."
+    },
+    {
+      "from": "TFQ-0651",
+      "to": "DER-258",
+      "kind": "extends_to",
+      "note": "CertifiedPreservers.cauchy_schwarz and transition_bounds over GaussianRat; here the Gram argument and a square-root-free Cauchy-Schwarz step on 2 x 2 positive matrices over Int; cited, not imported."
+    },
+    {
+      "from": "TFQ-0695",
+      "to": "DER-258",
+      "kind": "extends_to",
+      "note": "QuantumImports.import6_unforced (an isometry cannot merge orthogonal vectors) is the zero-overlap case of the Gram preservation used by no_cloning_pair; cited, not imported."
+    },
+    {
+      "from": "TFQ-0694",
+      "to": "DER-258",
+      "kind": "extends_to",
+      "note": "InstrumentAdapter has qubit instruments only; the measure-and-prepare letters here are a finite classical-transfer instrument with an exact 3/4 survival bound; cited, not imported."
+    },
+    {
+      "from": "DER-258",
+      "to": "IMG-05",
+      "kind": "extends_to",
+      "note": "Finite core-only models supporting downstream stage IMG-05; the admission itself stays with IMG-05."
+    },
+    {
+      "from": "DER-258",
+      "to": "IMG-04",
+      "kind": "extends_to",
+      "note": "Finite core-only models supporting downstream stage IMG-04; the admission itself stays with IMG-04."
+    },
+    {
+      "from": "DER-72",
+      "to": "DER-259",
+      "kind": "derives",
+      "note": "imports WdpBatch10 and uses carrierDimK: K_eq_carrierDimK identifies K with carrierDimK, and der72_case re-derives (does not invoke) the statement of composite_dimension_multiplicativity_selects_d_eq_two as the n = m = 2 case of K_mul_iff."
+    },
+    {
+      "from": "TFQ-0695",
+      "to": "DER-259",
+      "kind": "extends_to",
+      "note": "cited, not imported: import5_unforced (QuantumImports) records the sum-type split as an unforced tensor import; Part E states which interface laws single out the Kronecker product on Bool x Bool and exhibits rivals for each dropped law."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-259",
+      "kind": "extends_to",
+      "note": "cited, not imported: the Gaussian-integer readout of GaussianIntQuantumReadout (Bell Schmidt determinant) is extended to the coefficient-determinant entanglement test, the Lagrange witness and the entangling-phase gate; GI here is a local copy, not a seam."
+    },
+    {
+      "from": "DER-259",
+      "to": "IMG-05",
+      "kind": "extends_to",
+      "note": "finite constructive discharges for tensor composites and non-factorizable joint states over Z[i]; the conditional reconstruction is a D-mode note under IMG-05 (see d_mode_notes)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-259",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-260",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-260",
+      "kind": "extends_to",
+      "note": "GaussianIntQuantumReadout.xz_anticommutation is the one-qubit case of mul_swap (sign = symplectic form); cited, not imported."
+    },
+    {
+      "from": "TFQ-0661",
+      "to": "DER-260",
+      "kind": "extends_to",
+      "note": "ComponentQuantum.pauli_relations (single-qubit Pauli relations) is the n = 1 case of single_qubit_table and mul_self; cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-261",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-260",
+      "to": "DER-261",
+      "kind": "derives",
+      "note": "imports PauliStrings and uses Pauli, mul, neg, smul, ident, symp, herm, act with act_mul, act_neg, mul_swap, commute_of_symp_false, anticommute_of_symp_true, symp_mul_right and mul_self for the Jordan-Wigner strings, the parity string and the Majorana link."
+    },
+    {
+      "from": "TFQ-0686",
+      "to": "DER-261",
+      "kind": "derives",
+      "note": "imports ClassicalCorner and uses its GaussInt (Int x Int) for the Z[i] entries of 2 c_j = gamma_(2j) + i gamma_(2j+1) in lowering_gauss and raising_gauss."
+    },
+    {
+      "from": "TFQ-0616",
+      "to": "DER-261",
+      "kind": "extends_to",
+      "note": "CARResponseWitness holds eigen-data of one submitted 8x8 CAR matrix; here the CAR, Clifford and parity relations themselves, for every number of modes; cited, not imported."
+    },
+    {
+      "from": "DER-75",
+      "to": "DER-261",
+      "kind": "extends_to",
+      "note": "WdpBatch13.signed_vs_unsigned_trace_discrepancy flips one Jordan-Wigner boundary sign in a 2x2 trace; here the Z string for every mode, with stringless_first_failure showing the strings are needed for anticommutation; cited, not imported."
+    },
+    {
+      "from": "DER-330",
+      "to": "DER-261",
+      "kind": "extends_to",
+      "note": "ExchangeSignCharacter classifies the two exchange characters on a two-point carrier; star_exchange computes the sign character's value -1 for a CAR exchange on a tree graph; cited, not imported."
+    },
+    {
+      "from": "DER-261",
+      "to": "IMG-07",
+      "kind": "extends_to",
+      "note": "finite CAR and Jordan-Wigner parity on Pauli strings are a partial step toward the fermion sectors of finite lattice gauge models of the imagined stage."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-262",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "TFQ-0686",
+      "to": "DER-262",
+      "kind": "derives",
+      "note": "imports ClassicalCorner and uses GaussInt with GaussInt.mul, conj, norm and int_sq_nonneg as the Z[i] carrier."
+    },
+    {
+      "from": "TFQ-0661",
+      "to": "DER-262",
+      "kind": "derives",
+      "note": "imports ComponentQuantum and uses mod_three_descent in scaled_f3_not_unitary."
+    },
+    {
+      "from": "TFQ-0695",
+      "to": "DER-262",
+      "kind": "extends_to",
+      "note": "import6_unforced and import7_unforced (no same-basis isometry, no Bool square root of the toggle) get positive and negative companions: four reversible collapse dilations, no Boolean-semiring or rational half step, exactly four Gaussian-rational ones; cited, not imported."
+    },
+    {
+      "from": "TFQ-0615",
+      "to": "DER-262",
+      "kind": "extends_to",
+      "note": "phaseU_no_square_root is a half-angle obstruction on the rational circle; here the half step of the swap exists over Q(i) and not over Q; cited, not imported."
+    },
+    {
+      "from": "TFQ-0623",
+      "to": "DER-262",
+      "kind": "extends_to",
+      "note": "the two-squares criterion is a premise there; F3 gives a transition-preserving similarity whose scale 3 is not a norm, so no unitary induces it; cited, not imported."
+    },
+    {
+      "from": "TFQ-0651",
+      "to": "DER-262",
+      "kind": "extends_to",
+      "note": "CertifiedPreservers postulates no preserver classification; the conditional-conjugation map is a ray bijection preserving norms, basis and real-probe statistics and orthogonality that does not preserve transition probabilities; cited, not imported."
+    },
+    {
+      "from": "TFQ-0618",
+      "to": "DER-262",
+      "kind": "extends_to",
+      "note": "orthogonal_calibration (finite orthogonality tests force F^H F = d I) sits beside the projective frame rigidity statements; cited, not imported."
+    },
+    {
+      "from": "TFQ-1027",
+      "to": "DER-262",
+      "kind": "extends_to",
+      "note": "the scalar realification of WdpBatch8 is extended to the centralizer lemma and to block realification of 2x2 Gaussian matrices; cited, not imported."
+    },
+    {
+      "from": "DER-61",
+      "to": "DER-262",
+      "kind": "extends_to",
+      "note": "no_rank_one_integer_complex_structure is the rank-one obstruction; here J^2 = -I in M2(Z), the split-complex and dual zero divisors and forced conjugation; cited, not imported."
+    },
+    {
+      "from": "DER-262",
+      "to": "IMG-04",
+      "kind": "extends_to",
+      "note": "finite drop-one witnesses for the continuous-time, CPTP, Wigner and complex-field imports of the finite quantum package, with supporting positive facts at d = 2 (every derivation of M2 is inner with a Hermitian generator; block realification); none derives the imported structure."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-263",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "TFQ-0686",
+      "to": "DER-263",
+      "kind": "derives",
+      "note": "imports ClassicalCorner and uses its GaussInt carrier (norm, mul, conj) for the Z[i] descent, phase averages and decoherence statements."
+    },
+    {
+      "from": "TFQ-0687",
+      "to": "DER-263",
+      "kind": "extends_to",
+      "note": "ClassicalPackage has Markov composition and lumpability on fixtures; here lumpability descent for signed transfer matrices of any size and the forgetting law of instruments; cited, not imported."
+    },
+    {
+      "from": "DER-173",
+      "to": "DER-263",
+      "kind": "extends_to",
+      "note": "RelativePhaseWitness shows weights do not fix the interference readout; here the maps whose squared report descends are characterised (row-sparse), over Int and Z[i]; its Gaussian helpers are reused by scripts/check_shadow_descent.py."
+    },
+    {
+      "from": "TFQ-0694",
+      "to": "DER-263",
+      "kind": "extends_to",
+      "note": "InstrumentAdapter has qubit instruments; here classical instruments with forgetting, adaptive control and postselection; cited, not imported."
+    },
+    {
+      "from": "DER-164",
+      "to": "DER-263",
+      "kind": "extends_to",
+      "note": "negative-mass fixtures; here the general bound |sum w f| <= B (sum w + 2 N) and the lumpability criterion for signed hidden models; cited, not imported."
+    },
+    {
+      "from": "DER-263",
+      "to": "IMG-04",
+      "kind": "extends_to",
+      "note": "Finite core-only models supporting downstream stage IMG-04; the admission itself stays with IMG-04."
     }
   ],
   "admissions_catalog": {

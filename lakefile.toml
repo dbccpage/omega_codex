@@ -330,7 +330,14 @@ roots = [
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
   # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
-  "WitnessedDifference.PointingFloor"
+  "WitnessedDifference.PointingFloor",
+  "WitnessedDifference.TsirelsonOperatorSOS",
+  "WitnessedDifference.NoCloningStorage",
+  "WitnessedDifference.LocalTomographyTensor",
+  "WitnessedDifference.PauliStrings",
+  "WitnessedDifference.CarJordanWigner",
+  "WitnessedDifference.DropOneImports",
+  "WitnessedDifference.ShadowPhaseBlindDescent"
 ]
 
 [[lean_lib]]

@@ -1465,6 +1465,41 @@ MODULES = {
         "imports": ("WitnessedDifference.NineReadings",
                     "WitnessedDifference.PointedInitiality"),
     },
+    "WitnessedDifference.TsirelsonOperatorSOS": {
+        "namespace": "WitnessedDifference.TsirelsonOperatorSOS.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ComponentQuantum", "OmegaCodex.Bridge"),
+    },
+    "WitnessedDifference.NoCloningStorage": {
+        "namespace": "WitnessedDifference.NoCloningStorage.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.GaussianIntQuantumReadout",),
+    },
+    "WitnessedDifference.LocalTomographyTensor": {
+        "namespace": "WitnessedDifference.LocalTomographyTensor.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.WdpBatch10",),
+    },
+    "WitnessedDifference.PauliStrings": {
+        "namespace": "WitnessedDifference.PauliStrings.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.CarJordanWigner": {
+        "namespace": "WitnessedDifference.CarJordanWigner.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.PauliStrings", "WitnessedDifference.ClassicalCorner"),
+    },
+    "WitnessedDifference.DropOneImports": {
+        "namespace": "WitnessedDifference.DropOneImports.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ClassicalCorner", "WitnessedDifference.ComponentQuantum"),
+    },
+    "WitnessedDifference.ShadowPhaseBlindDescent": {
+        "namespace": "WitnessedDifference.ShadowPhaseBlindDescent.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ClassicalCorner",),
+    },
 }
 
 
@@ -1761,6 +1796,13 @@ RECEIPTS = {
     "WitnessedDifference.GammaReconciliation": "docs/wdp_gamma_reconciliation_verification.json",
     "WitnessedDifference.GroupoidCoordinates": "docs/wdp_groupoid_coordinates_verification.json",
     "WitnessedDifference.PointingFloor": "docs/wdp_pointing_floor_verification.json",
+    "WitnessedDifference.TsirelsonOperatorSOS": "docs/wdp_tsirelson_operator_sos_verification.json",
+    "WitnessedDifference.NoCloningStorage": "docs/wdp_no_cloning_storage_verification.json",
+    "WitnessedDifference.LocalTomographyTensor": "docs/wdp_local_tomography_tensor_verification.json",
+    "WitnessedDifference.PauliStrings": "docs/wdp_pauli_strings_verification.json",
+    "WitnessedDifference.CarJordanWigner": "docs/wdp_car_jordan_wigner_verification.json",
+    "WitnessedDifference.DropOneImports": "docs/wdp_drop_one_imports_verification.json",
+    "WitnessedDifference.ShadowPhaseBlindDescent": "docs/wdp_shadow_phase_blind_descent_verification.json",
 }
 
 
