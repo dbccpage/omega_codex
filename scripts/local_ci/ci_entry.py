@@ -20,6 +20,7 @@ import argparse
 import json
 import os
 import re
+import signal
 import subprocess
 import sys
 import threading
@@ -99,14 +100,19 @@ def load_plan(out: Path, sha: str) -> dict:
 
 def plan(args) -> int:
     sync(args.sha)
-    files = None if args.all else subprocess.run(
-        ["git", "diff", "--name-only", f"{args.base}...{args.sha}"], cwd=WORK, check=True,
-        capture_output=True, text=True).stdout.split()
+    files = []
+    if not args.all:
+        sh("git", "fetch", "--quiet", "--no-tags", str(SRC), args.base, cwd=WORK)
+        diff = subprocess.run(
+            ["git", "diff", "--name-only", "-z", f"{args.base}...{args.sha}"],
+            cwd=WORK, check=True, capture_output=True, text=True,
+        ).stdout
+        files = [path for path in diff.split("\0") if path]
     os.environ["OMEGA_ROOT"] = str(WORK)
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import select_checks  # noqa: PLC0415
     select_checks.ROOT = WORK
-    res = select_checks.select(files or [], run_all=args.all, waive=args.waive)
+    res = select_checks.select(files, run_all=args.all, waive=args.waive)
     res.update(sha=args.sha, base=args.base)
     (OUT / "plan.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     return 0
@@ -116,22 +122,31 @@ def run_one(cmd: list[str], env: dict, timeout: int) -> tuple[object, str]:
     """Run, stream output to the console, and keep it for skip detection."""
     lines: list[str] = []
     try:
-        proc = subprocess.Popen(cmd, cwd=WORK, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                                text=True, errors="replace")
-        timed_out = threading.Event()
+        with subprocess.Popen(
+            cmd, cwd=WORK, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+            text=True, errors="replace", start_new_session=True,
+        ) as proc:
+            timed_out = threading.Event()
 
-        def kill() -> None:
-            timed_out.set()
-            proc.kill()
-        timer = threading.Timer(timeout, kill)  # fires even if the check prints nothing
-        timer.start()
-        try:
-            for line in proc.stdout:
-                sys.stdout.write(line)
-                lines.append(line)
-            rc = proc.wait()
-        finally:
-            timer.cancel()
+            def kill() -> None:
+                timed_out.set()
+                try:
+                    if os.name == "posix":
+                        os.killpg(proc.pid, signal.SIGKILL)
+                    else:
+                        proc.kill()
+                except ProcessLookupError:
+                    pass
+
+            timer = threading.Timer(timeout, kill)
+            timer.start()
+            try:
+                for line in proc.stdout:
+                    sys.stdout.write(line)
+                    lines.append(line)
+                rc = proc.wait()
+            finally:
+                timer.cancel()
         return ("TIMEOUT" if timed_out.is_set() else rc), "".join(lines)
     except FileNotFoundError as exc:
         return 127, str(exc)
@@ -171,7 +186,7 @@ def main() -> int:
     sub = ap.add_subparsers(dest="mode", required=True)
     p = sub.add_parser("plan")
     p.add_argument("--sha", required=True)
-    p.add_argument("--base", default="origin/main")
+    p.add_argument("--base", required=True)
     p.add_argument("--all", action="store_true")
     p.add_argument("--waive", nargs="*", default=[])
     r = sub.add_parser("run")

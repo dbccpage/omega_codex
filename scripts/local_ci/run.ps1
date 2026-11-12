@@ -72,11 +72,12 @@ $runId = "{0:yyyyMMdd-HHmmss}-{1}" -f (Get-Date), $PID
 $out = Join-Path ([IO.Path]::GetTempPath()) "omega-ci-out/$runId"
 New-Item -ItemType Directory -Force $out | Out-Null
 
+$dockerfileHash = (Get-FileHash (Join-Path $ctx "Dockerfile") -Algorithm SHA256).Hash
 function Ensure-Image([string]$target) {
-  docker image inspect "omega-ci:$target" *> $null
-  if ($LASTEXITCODE -ne 0) {
-    Write-Host "Building omega-ci:$target (first use only)..."
-    docker build --target $target -t "omega-ci:$target" $ctx
+  $builtHash = docker image inspect --format '{{index .Config.Labels "omega-ci.dockerfile"}}' "omega-ci:$target" 2>$null
+  if ($LASTEXITCODE -ne 0 -or $builtHash -ne $dockerfileHash) {
+    Write-Host "Building omega-ci:$target..."
+    docker build --target $target --label "omega-ci.dockerfile=$dockerfileHash" -t "omega-ci:$target" $ctx
     if ($LASTEXITCODE -ne 0) { throw "image build failed: $target" }
   }
 }
@@ -93,16 +94,25 @@ function Invoke-Ci([string]$image, [string[]]$ciArgs) {
 }
 
 try {
-  $sha = (git rev-parse $Ref).Trim()
+  $sha = git rev-parse --verify --end-of-options "${Ref}^{commit}"
+  if ($LASTEXITCODE -ne 0) { throw "Cannot resolve ref: $Ref" }
+  $sha = $sha.Trim()
+  if (-not $All) {
+    $baseSha = git rev-parse --verify --end-of-options "${Base}^{commit}"
+    if ($LASTEXITCODE -ne 0) { throw "Cannot resolve base: $Base" }
+    $baseSha = $baseSha.Trim()
+  } else {
+    $baseSha = $sha
+  }
   Write-Host "omega_codex local CI run $runId : $Ref = $($sha.Substring(0,10)) vs $Base"
 
   Ensure-Image "py"
-  $planArgs = @("plan", "--sha", $sha, "--base", $Base)
+  $planArgs = @("plan", "--sha", $sha, "--base", $baseSha)
   if ($All) { $planArgs += "--all" }
   if ($Waive.Count) { $planArgs += @("--waive") + $Waive }
   if ((Invoke-Ci "py" $planArgs) -ne 0) { throw "planning failed" }
   $plan = Get-Content (Join-Path $out "plan.json") -Raw | ConvertFrom-Json
-  if ($plan.sha -ne $sha) { throw "plan is for $($plan.sha), expected $sha" }
+  if ($plan.sha -ne $sha -or $plan.base -ne $baseSha) { throw "Plan SHA or base differs from the requested comparison." }
 
   Write-Host ""
   Write-Host ("{0} changed files -> {1} checks" -f @($plan.changed).Count, @($plan.plan).Count)

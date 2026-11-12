@@ -36,6 +36,7 @@ import subprocess
 import sys
 import warnings
 from collections import defaultdict
+from fnmatch import fnmatchcase
 from pathlib import Path
 
 ROOT = Path(os.environ.get("OMEGA_ROOT") or Path(__file__).resolve().parents[2])
@@ -277,7 +278,7 @@ def discover_checks() -> dict[str, dict]:
     checks: dict[str, dict] = {}
     for p in sorted((ROOT / "tests").glob("test_*.py")):
         rel = p.relative_to(ROOT).as_posix()
-        checks[rel] = {"kind": "unittest", "cmd": ["python3", "-m", "unittest", "-v", rel.replace("/", ".")[:-3]]}
+        checks[rel] = {"kind": "unittest", "cmd": ["python3", "-m", "unittest", "discover", "-s", "tests", "-p", p.name, "-v"]}
     for p in sorted((ROOT / "scripts").glob("check_*.py")):
         rel = p.relative_to(ROOT).as_posix()
         checks[rel] = {"kind": "script", "cmd": ["python3", rel]}
@@ -306,11 +307,11 @@ def discover_checks() -> dict[str, dict]:
 
 # ---------------------------------------------------------------- selection
 def changed_files(base: str, head: str = "HEAD", worktree: bool = False) -> list[str]:
-    out = set(git("diff", "--name-only", f"{base}...{head}").split())
+    out = set(git("diff", "--name-only", "-z", f"{base}...{head}").split("\0"))
     if worktree:
-        out |= set(git("diff", "--name-only", "HEAD").split())
-        out |= set(git("ls-files", "--others", "--exclude-standard").split())
-    return sorted(out)
+        out.update(git("diff", "--name-only", "-z", "HEAD").split("\0"))
+        out.update(git("ls-files", "--others", "--exclude-standard", "-z").split("\0"))
+    return sorted(out - {""})
 
 
 def select(changed: list[str], run_all: bool = False, waive: list[str] | None = None) -> dict:
@@ -320,7 +321,7 @@ def select(changed: list[str], run_all: bool = False, waive: list[str] | None = 
         for d in deps:
             rev[d].add(f)
     changed_set = set(changed)
-    reach = closure({f for f in changed_set if f.endswith(".lean")}, lambda f: rev.get(f, set())) | changed_set
+    reach = closure({f for f in changed_set if f in lean_imports}, lambda f: rev.get(f, set())) | changed_set
 
     checks = discover_checks()
     declared = declared_deps()
@@ -355,7 +356,7 @@ def select(changed: list[str], run_all: bool = False, waive: list[str] | None = 
             if chk in checks:
                 why[chk].append(f"DAG {node['id']} -> {touched[0]}")
 
-    lean_targets = sorted({f[len('lean4/'):-len('.lean')].replace('/', '.') for f in reach if f.endswith('.lean')})
+    lean_targets = sorted({f[len('lean4/'):-len('.lean')].replace('/', '.') for f in reach if f in lean_imports})
     plan = []
     for c in sorted(why):
         info = checks[c]
@@ -377,7 +378,7 @@ def select(changed: list[str], run_all: bool = False, waive: list[str] | None = 
     prose = sorted(f for f in unwatched_all if f.lower().endswith(PROSE_SUFFIXES))
     code = sorted(f for f in unwatched_all if not f.lower().endswith(PROSE_SUFFIXES))
     waive = waive or []
-    waived = [f for f in code if any(Path(f).match(g) or f.startswith(g.rstrip("*")) for g in waive)]
+    waived = [f for f in code if any(fnmatchcase(f, glob) for glob in waive)]
     blocking = [f for f in code if f not in waived]
     return {"changed": sorted(changed_set), "lean_build_targets": lean_targets, "plan": plan,
             "unwatched_code_or_data": blocking, "waived": waived, "unwatched_prose": prose,

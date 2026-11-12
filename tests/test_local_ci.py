@@ -11,11 +11,13 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import os
 import re
 import subprocess
 import sys
 import tempfile
 import textwrap
+import time
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -147,6 +149,8 @@ class HonestVerdicts(unittest.TestCase):
             res = selected(["research/loose/tool.py"], root=root, waive=["research/loose/*"])
             self.assertTrue(res["complete"])
             self.assertEqual(res["waived"], ["research/loose/tool.py"])
+            res = selected(["research/loose/tool.py"], root=root, waive=["research/loose/tool"])
+            self.assertFalse(res["complete"])
 
     def test_skips_are_not_passes(self):
         self.assertEqual(entry.classify(0, "Ran 3 tests\n\nOK (skipped=2)\n", False), "SKIPPED")
@@ -172,6 +176,35 @@ class HonestVerdicts(unittest.TestCase):
 
 
 class Isolation(unittest.TestCase):
+    @unittest.skipUnless(os.name == "posix", "requires POSIX process groups")
+    def test_timeout_stops_descendants_holding_stdout(self):
+        with tempfile.TemporaryDirectory() as td, mock.patch.object(entry, "WORK", Path(td)):
+            child = "import time; time.sleep(8)"
+            parent = (
+                "import subprocess, sys; "
+                "subprocess.Popen([sys.executable, '-c', sys.argv[1]]); "
+                "print('child started', flush=True)"
+            )
+            started = time.monotonic()
+            rc, output = entry.run_one([sys.executable, "-c", parent, child], os.environ, 1)
+            self.assertEqual(rc, "TIMEOUT")
+            self.assertIn("child started", output)
+            self.assertLess(time.monotonic() - started, 6)
+
+    def test_changed_files_preserve_spaces_and_unicode(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            subprocess.run(["git", "init", "-q", td], check=True)
+            subprocess.run(
+                ["git", "-C", td, "-c", "user.name=CI", "-c", "user.email=ci@example.org",
+                 "commit", "-q", "--allow-empty", "-m", "base"],
+                check=True,
+            )
+            path = "tests/test space λ.py"
+            write(root, path, "x = 1\n")
+            with mock.patch.object(sel, "ROOT", root):
+                self.assertEqual(sel.changed_files("HEAD", worktree=True), [path])
+
     def test_plan_for_another_commit_is_refused(self):
         with tempfile.TemporaryDirectory() as td:
             out = Path(td)
@@ -197,6 +230,7 @@ class Isolation(unittest.TestCase):
             finally:
                 holder.kill()
                 holder.wait()
+                holder.stdout.close()
             entry.acquire_lock(lock).close()  # released once the holder is gone
 
     def test_run_ps1_isolates_runs_and_mounts_common_git_dir(self):

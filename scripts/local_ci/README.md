@@ -68,13 +68,13 @@ nothing more. An unselected check has not been run.
 
 ## Images and disk
 
-| Target | Contents | Measured size |
-|---|---|---|
-| `omega-ci:py` | `python:3.12-slim` (pinned by digest) plus git, the pinned pytest and numpy, and the selector | 448 MB |
-| `omega-ci:lean` | `py` plus the pinned Lean 4.33.0 tarball, without `Lean`/`Std` libraries, static libs and `.ilean` files (this repo imports only `Init`) | not yet built; the untrimmed release gave 4.3 GB |
-| `omega-ci:rust` | `py` plus Rust 1.99.0, minimal profile | not yet built |
+| Target | Contents |
+|---|---|
+| `omega-ci:py` | `python:3.12-slim` (pinned by digest), git, pinned pytest and numpy, and the selector |
+| `omega-ci:lean` | `py` plus the complete pinned Lean 4.33.0 distribution, including the libraries used by verification scripts |
+| `omega-ci:rust` | `py` plus Rust 1.99.0, minimal profile |
 
-Each image is built the first time a change needs it.
+Each image is built on first use and rebuilt when the Dockerfile changes.
 
 The Docker volume `omega-ci-work` holds a clean LF checkout plus the `.lake` and cargo
 caches. It borrows git objects from your repository through `git clone --shared`.
