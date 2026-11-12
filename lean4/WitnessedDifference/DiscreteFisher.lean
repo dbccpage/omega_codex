@@ -28,6 +28,13 @@ Stated here.
   zero exactly when the second difference is zero, and then the entry is the strict least
   value of the two neighbouring terms.
 * `rho_step`: moving `a j` by `e` moves `rho j` by `e * (2 * a j) + e^2`.
+* `density_coeff_cross`, `density_coeff_all_moves`: the link between the two first-order
+  coefficients, cross-multiplied. An integer `d` is the coefficient of the sum per unit of
+  density exactly when `d * a j` is minus the second difference. `density_coeff_unique` and
+  `density_coeff_zero_iff`: for a nonzero entry there is at most one such `d`, and it is zero
+  exactly when the second difference is. `density_coeff_unique_needs_nonzero`: uniqueness
+  fails without that hypothesis. `density_coeff_not_integral`: for the entries `0, 2, 1` no
+  integer `d` exists, so the coefficient is a fraction in general.
 * `mid_exact`, `forward_split`, `mean_split`, `mean_le`: three ways to write one term of
   the source's sum from the table `rho` alone, compared with `4 * pair`. Dividing by the
   square of the mean of the two square roots gives `4 * pair` exactly. Dividing by the
@@ -115,6 +122,64 @@ theorem amp_step_not_flat (p c q : Int) (h : p + q ≠ 2 * c) :
 
 /-- Moving the square root by `e` moves its square by `e * (2c) + e^2`. -/
 theorem rho_step (c e : Int) : (c + e) * (c + e) = c * c + e * (2 * c) + e * e := by poly
+
+/-- The coefficient per unit of density, cross-multiplied. An integer `d` multiplies the
+first-order coefficient `2 * c` of the density to give the first-order coefficient
+`2 * (2 * c - p - q)` of the two terms exactly when `d * c` is minus the second difference
+`p + q - 2 * c`. No division is carried out. -/
+theorem density_coeff_cross (p c q d : Int) :
+    d * (2 * c) = 2 * (2 * c - p - q) ↔ d * c + (p + q - 2 * c) = 0 := by
+  have h : d * (2 * c) = 2 * (d * c) := Int.mul_left_comm d 2 c
+  rw [h]
+  constructor <;> intro h' <;> omega
+
+/-- The same link for every move: the first-order change `e * (2 * (2 * c - p - q))` of the
+two terms is `d` times the first-order change `e * (2 * c)` of the density, for every integer
+move `e`, exactly when `d * c + (p + q - 2 * c) = 0`. -/
+theorem density_coeff_all_moves (p c q d : Int) :
+    (∀ e : Int, e * (2 * (2 * c - p - q)) = d * (e * (2 * c))) ↔
+      d * c + (p + q - 2 * c) = 0 := by
+  rw [← density_coeff_cross]
+  constructor
+  · intro h
+    have h1 := h 1
+    rw [Int.one_mul, Int.one_mul] at h1
+    exact h1.symm
+  · intro h e
+    rw [Int.mul_left_comm d e, h]
+
+/-- For a nonzero amplitude there is at most one such coefficient. -/
+theorem density_coeff_unique (p c q d1 d2 : Int) (hc : c ≠ 0)
+    (h1 : d1 * c + (p + q - 2 * c) = 0) (h2 : d2 * c + (p + q - 2 * c) = 0) : d1 = d2 :=
+  Int.eq_of_mul_eq_mul_right hc (by omega)
+
+/-- For a nonzero amplitude the coefficient is zero exactly when the second difference is. -/
+theorem density_coeff_zero_iff (p c q d : Int) (hc : c ≠ 0)
+    (h : d * c + (p + q - 2 * c) = 0) : d = 0 ↔ p + q = 2 * c := by
+  constructor
+  · intro hd
+    rw [hd, Int.zero_mul] at h
+    omega
+  · intro hpq
+    have hdc : d * c = 0 := by omega
+    cases Int.mul_eq_zero.1 hdc with
+    | inl hd => exact hd
+    | inr hc0 => exact absurd hc0 hc
+
+/-- The hypothesis `c ≠ 0` of `density_coeff_unique` cannot be dropped: with `c = 0` and
+`p + q = 0` both `d = 0` and `d = 1` satisfy the equation. -/
+theorem density_coeff_unique_needs_nonzero :
+    ¬ ∀ p c q d1 d2 : Int, d1 * c + (p + q - 2 * c) = 0 → d2 * c + (p + q - 2 * c) = 0 →
+      d1 = d2 :=
+  fun h => absurd (h 0 0 0 0 1 (by decide) (by decide)) (by decide)
+
+/-- An integer coefficient need not exist: for `p = 0, c = 2, q = 1` the second difference is
+`-3`, and no integer `d` has `d * 2 = 3`. The coefficient is a fraction in general; the
+integer statement is the cross-multiplied one. -/
+theorem density_coeff_not_integral :
+    ¬ ∃ d : Int, d * 2 + (0 + 1 - 2 * 2) = 0 := by
+  intro ⟨d, h⟩
+  omega
 
 /-- The sum of `pair (a k) (a (k+1))` for `k < n`. -/
 def energy (a : Nat → Int) : Nat → Int

@@ -1,0 +1,23 @@
+[package]
+name = "check_discrete_fisher"
+version = "0.1.0"
+edition = "2021"
+description = "Finite check of the discrete Fisher form (DER-336), Rust version of scripts/check_discrete_fisher.py with the cross-multiplied density coefficient"
+
+# A crate of its own, not a member of any workspace, so it builds without the
+# rest of code/rust.
+[workspace]
+
+[lib]
+name = "check_discrete_fisher"
+path = "src/lib.rs"
+
+[[bin]]
+name = "check_discrete_fisher"
+path = "src/main.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+serde_json = "1"

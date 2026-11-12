@@ -1,9 +1,11 @@
 # A finite Fisher form and its exact change (fourth slice of the three-principles study)
 
 Module: `lean4/WitnessedDifference/DiscreteFisher.lean`, DAG node DER-336.
-Receipt: `docs/wdp_discrete_fisher_verification.json` (26 theorems; 2 use no axiom, 4 use
-`propext`, 20 use `propext` and `Quot.sound`).
-Finite check: `scripts/check_discrete_fisher.py`, label FINITE_COMPUTATION.
+Receipt: `docs/wdp_discrete_fisher_verification.json` (32 theorems; 3 use no axiom, 4 use
+`propext`, 25 use `propext` and `Quot.sound`).
+Finite check: `code/rust/checks/discrete_fisher` (Rust, label FINITE_COMPUTATION), which
+reproduces every count of `scripts/check_discrete_fisher.py` and adds the cross-multiplied
+comparison. The Python script stays until the Rust port of the repository removes it.
 Owed: OWE-116.
 
 This is the fourth slice of the study "Three action principles, one witness?" (2026-11-12).
@@ -48,8 +50,9 @@ Readings chosen here, each a declared assumption:
    different values.
 3. `rho_step`: moving `a j` by `e` moves `rho j` by `e * (2 a_j) + e^2`. With statement 1,
    the first-order change of 4 times the sum per unit change of `rho j` is
-   -4 (second difference of a at j) / a_j. That quotient is written here and computed in the
-   finite check; Lean states the two coefficients, not the quotient.
+   -4 (second difference of a at j) / a_j. The two coefficients and their cross-multiplied
+   link are Lean statements (statement 7); the quotient as a fraction is computed by the Rust
+   check `code/rust/checks/discrete_fisher`.
 4. `mid_exact`: (b^2 - a^2)^2 = (b - a)^2 (a + b)^2. Dividing the squared difference of two
    neighbouring rho values by the square of the mean of their square roots gives
    4 (b - a)^2 with no remainder.
@@ -60,6 +63,21 @@ Readings chosen here, each a declared assumption:
 6. `mean_split`, `mean_le`: 2 (b^2 - a^2)^2 = 4 (b - a)^2 (a^2 + b^2) - 2 (b - a)^4. Dividing
    by the mean of the two rho values leaves a remainder of fourth order that is never
    positive.
+7. The density coefficient, cross-multiplied, over the integers with no division. For a
+   move `e` of the middle entry `c` between neighbours `p` and `q`:
+   - `density_coeff_cross`: `d * (2c) = 2 (2c - p - q)` iff `d c + (p + q - 2c) = 0`;
+   - `density_coeff_all_moves`: `e * (2 (2c - p - q)) = d * (e * (2c))` for every integer
+     `e` iff `d c + (p + q - 2c) = 0`, so the first-order change of the sum is `d` times the
+     first-order change of the density exactly when `d c` is minus the second difference;
+   - `density_coeff_unique`: for `c ≠ 0` at most one such `d`;
+   - `density_coeff_zero_iff`: for `c ≠ 0` such a `d` is zero iff `p + q = 2c`;
+   - `density_coeff_unique_needs_nonzero`: without `c ≠ 0` uniqueness fails (`c = 0`,
+     `p + q = 0`, `d = 0` and `d = 1`);
+   - `density_coeff_not_integral`: for `p = 0, c = 2, q = 1` (second difference -3) no
+     integer `d` has `d * 2 = 3`. The coefficient is a fraction in general; the integer
+     statement is the cross-multiplied one.
+   No limit and no continuum expression is stated (OWE-116), and nothing about the slopes
+   of the forward and mean forms.
 
 Supporting: `sq_nonneg`, `sq_pos`, `bump_at`, `bump_off`, `energy_bump_before`,
 `energy_bump_at`, `energy_bump_after`, and six lemmas that write 2x, 3x, 4x as sums.
@@ -85,8 +103,10 @@ states no limit in which the remainders vanish.
 
 ## Finite check
 
-`python3 scripts/check_discrete_fisher.py`, exact fractions. Rings of N = 3, 4, 5, 6 points
-with entries 1, 2, 3: 1080 rings.
+`cargo run --release --manifest-path code/rust/checks/discrete_fisher/Cargo.toml`, exact
+rationals (the counts below are the same as those of `python3 scripts/check_discrete_fisher.py`,
+except the cross-multiplied lines, which only the Rust check computes). Rings of
+N = 3, 4, 5, 6 points with entries 1, 2, 3: 1080 rings.
 
 - Ring step: 29970 cases (ring, site, move), 0 failures of
   G(a + e at j) - G(a) = -2 e (second difference) + 2 e^2.
@@ -97,9 +117,18 @@ with entries 1, 2, 3: 1080 rings.
   change differs from -4 (second difference) / a by the fraction 7111/532400 of it at
   M = 10, 6105601/41212040000 at M = 100, and 6010506001/4012012004000000 at M = 1000.
   Three values; no limit is claimed.
+- Cross-multiplied, as exact integers, at all 5994 sites: the first-order coefficient of
+  4 G in a_j is -8 (second difference), that of rho_j is 2 a_j, and slope * a_j =
+  -4 (second difference) for the first form, with 0 failures. The slope itself is not an
+  integer at 1332 of the 5994 sites.
 
 ## Mutations
 
 `tests/test_discrete_fisher_mutations.py`, 9 mutants, each fails to compile; 8 of them are
 also refuted in the mutant file by concrete integers. The docstring of the test lists the
 variants left out because the changed statement is still true.
+
+`code/rust/checks/discrete_fisher/tests/mutations.rs`, 6 mutants of the statement-7
+theorems, gated by `OMEGA_TEST_LEAN_MUTATIONS=1`: each fails to compile, and each is refuted
+in the mutant file by concrete integers applied to the mutated theorem. Run with
+`OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --release --manifest-path code/rust/checks/discrete_fisher/Cargo.toml`.
