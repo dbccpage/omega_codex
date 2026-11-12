@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 401 derived results (checked by 8200 constructive Lean 4.33.0 theorems across 288 modules with 100% theorem coverage and Python 3 standard-library check scripts), 63 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 58 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 474-node derivation DAG is explicitly typed as DERIVED (401), OWED (63), or IMAGINED (10), all 8200 theorems across 288 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 402 derived results (checked by 8234 constructive Lean 4.33.0 theorems across 289 modules with 100% theorem coverage and Python 3 standard-library check scripts), 68 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 63 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 480-node derivation DAG is explicitly typed as DERIVED (402), OWED (68), or IMAGINED (10), all 8234 theorems across 289 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 401,
+      "count": 402,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 63,
+      "count": 68,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -2927,6 +2927,16 @@
       "receipt": "docs/wdp_pointing_floor_verification.json",
       "theorems_checked": 41,
       "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LeibnizianGraph",
+      "source": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+      "receipt": "docs/wdp_leibnizian_graph_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
         "propext"
       ]
     },
@@ -33433,6 +33443,220 @@
     },
     {
       "id": "DER-332",
+      "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n",
+      "statement": "In lean4/WitnessedDifference/LeibnizianGraph.lean (new statements for the third slice of the study 'Three action principles, one witness?' of 2026-11-11, revised after the review of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, whose definitions are Supplied from a paraphrase and three short quoted fragments and were not checked against the text word for word, see docs/wdp_leibnizian_graph.md (OWE-111); the statements are formal distinctions on a finite adjacency table; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation, an action or a variation). Declared presentation: a graph is a symmetric Boolean adjacency table on Fin n with a false diagonal; Within G m i v says v is reached from i in at most m steps; the marked m-step neighbourhood of i is read as the induced table on those vertices with i marked; a marked isomorphism of the m-step neighbourhoods of i and j is a pair of maps, inverse to each other on the two neighbourhoods, sending i to j and keeping adjacency (IsNbhdIso, NbhdIso). A symmetry sigma gives a marked isomorphism of the neighbourhoods of i and sigma i at every m (aut_gives_nbhdIso, using IsAut.inv and IsAut.within); when every vertex is within m steps of i and of j, a marked isomorphism at m is a symmetry sending i to j (nbhdIso_gives_aut); a connected graph has one m within which every vertex reaches every vertex (connected_covers, from bound_all and within_add). If every two distinct vertices are told apart at some m, the only symmetry is the identity, with no connectedness assumed (leibnizian_asymmetric); in a connected graph whose only symmetry is the identity every two distinct vertices are told apart (asymmetric_leibnizian); so for a connected graph the two are equivalent (leibnizian_iff_asymmetric). Task, comparison class and cost measure of the one minimum: task: tell vertex i from vertex j; comparison class: all marked isomorphisms between the m-step neighbourhoods of i and j; cost measure: the least m at which none exists (IsK). Zero-step neighbourhoods are always isomorphic (nbhdIso_zero), so a relative indifference is at least 1 (isK_pos) and a pair has at most one (isK_unique). The absolute indifference IsR G i r requires every other vertex to have a relative indifference with i and r to be the largest of them; an absolute indifference is at least 1 (isR_pos). On the path 0 - 1 - 2 the ends are exchanged by a symmetry (path3Flip_aut), so they are never told apart (path3_ends_iso), neither end has an absolute indifference (path3_end_no_R) and the path is not a graph with every pair told apart (path3_not_leibnizian), while K_01 = 1 (path3_K01): without the first clause of IsR the end 0 would get the value 1. Existence: the maps Fin k -> Fin n are listed and every map is in the list (mem_funs), so a marked isomorphism is decided by a search of the list (isNbhdIso_iff, nbhdIso_iff_listed, instances decWithin, decIsNbhdIso, decNbhdIso); a decided property that fails somewhere fails first somewhere (least_failure); so two vertices told apart at some m have a relative indifference (isK_exists, leibnizian_isK), a vertex with another vertex and a relative indifference with each other vertex has an absolute indifference (isR_exists, exists_other), and in a graph on at least two vertices with every pair told apart every vertex has one (leibnizian_isR), chosen one vertex at a time (fin_choice), without Classical.choice. With harm the sum of 1/r over a list kept as (numerator, denominator) without reduction, numerator <= length * denominator and the denominator is positive when every entry is at least 1 (harm_le); so when each vertex i has absolute indifference r i, the sum of the 1/(r i) is at most n (variety_le), and in a graph on at least two vertices with every pair told apart such r exists (leibnizian_variety_le). Not stated: the bound n - 1 on K_ij and a decision procedure faster than the search of n ^ n maps (OWE-112), the equivalence for graphs that are not connected (OWE-113), any relation to the behavioural quotient of DER-39 (OWE-114), any large-n statement about the variety (OWE-115). Finite computation with exact integers and fractions in scripts/check_leibnizian_graph.py: over every graph on 1 to 6 vertices up to relabelling (1, 2, 4, 11, 34, 156 graphs; 1, 1, 2, 6, 21, 112 connected), 'every pair told apart' and 'no symmetry but the identity' never disagree, connected or not; the connected graphs with every pair told apart number 1, 0, 0, 0, 0, 8; at 6 vertices the largest sum of 1/R_i is 6, on one graph; on the path 0 - 1 - 2 the total reading of R refuses both ends and the partial reading gives every vertex 1; on one 12-vertex graph with 3 neighbours at every vertex and no symmetry every pair is told apart while the neighbour-count partition has 1 part and the reach-size reading has 5 parts. Mutations in tests/test_leibnizian_graph_mutations.py: 12 mutants fail to compile, 5 of them refuted inside the mutant by a named counterexample.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+        "lean_module": "WitnessedDifference.LeibnizianGraph",
+        "receipt_json": "docs/wdp_leibnizian_graph_verification.json",
+        "lean_theorems": [
+          "within_zero",
+          "within_succ",
+          "within_add",
+          "IsAut.inv",
+          "IsAut.within",
+          "nbhdIso_zero",
+          "aut_gives_nbhdIso",
+          "nbhdIso_gives_aut",
+          "bound_all",
+          "connected_covers",
+          "leibnizian_asymmetric",
+          "asymmetric_leibnizian",
+          "leibnizian_iff_asymmetric",
+          "isK_pos",
+          "isK_unique",
+          "isR_pos",
+          "mem_funs",
+          "isNbhdIso_iff",
+          "nbhdIso_iff_listed",
+          "least_failure",
+          "isK_exists",
+          "leibnizian_isK",
+          "isR_exists",
+          "exists_other",
+          "leibnizian_isR",
+          "fin_choice",
+          "harm_le",
+          "variety_le",
+          "leibnizian_variety_le",
+          "path3Flip_aut",
+          "path3_ends_iso",
+          "path3_end_no_R",
+          "path3_not_leibnizian",
+          "path3_K01"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_leibnizian_graph.py",
+          "tests/test_check_leibnizian_graph.py",
+          "tests/test_leibnizian_graph_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_leibnizian_graph.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-111",
+      "code": "TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT",
+      "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "statement": "OWED: the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
+      "unpriced_inputs_or_admissions": [
+        "marked_neighbourhood_graph_source_text"
+      ],
+      "defines_admissions": [
+        "marked_neighbourhood_graph_source_text",
+        "marked_neighbourhood_graph_open_items"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "docs/wdp_leibnizian_graph.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-112",
+      "code": "TAW-LEIBNIZIAN-GRAPH-STEP-BOUND",
+      "title": "Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure better than a search of all maps",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "statement": "OWED: DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
+      "unpriced_inputs_or_admissions": [
+        "marked_neighbourhood_graph_step_bound"
+      ],
+      "defines_admissions": [
+        "marked_neighbourhood_graph_step_bound"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "docs/wdp_leibnizian_graph.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-113",
+      "code": "TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED",
+      "title": "Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "statement": "OWED: DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
+      "unpriced_inputs_or_admissions": [
+        "marked_neighbourhood_graph_not_connected"
+      ],
+      "defines_admissions": [
+        "marked_neighbourhood_graph_not_connected"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "docs/wdp_leibnizian_graph.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-114",
+      "code": "TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT",
+      "title": "Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "statement": "OWED: no core Lean statement relates 'told apart by marked neighbourhoods' to a discrete behavioural quotient (DER-39). DER-39 needs one next state per context and a vertex has several neighbours, so a reading must be declared first. The finite check shows for two readings (neighbour counts, reach sizes) that a separate record for every vertex implies 'told apart' on every graph with up to 6 vertices and that the converse fails on one 12-vertex graph. Discharge: a declared reading of a graph as a DER-39 action and readout, with the implication in core Lean.",
+      "unpriced_inputs_or_admissions": [
+        "marked_neighbourhood_graph_behavioural_quotient"
+      ],
+      "defines_admissions": [
+        "marked_neighbourhood_graph_behavioural_quotient"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "docs/wdp_leibnizian_graph.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-115",
+      "code": "TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY",
+      "title": "Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "statement": "OWED: DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
+      "unpriced_inputs_or_admissions": [
+        "marked_neighbourhood_graph_large_n_variety"
+      ],
+      "defines_admissions": [
+        "marked_neighbourhood_graph_large_n_variety"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "docs/wdp_leibnizian_graph.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-335",
       "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
@@ -42370,8 +42594,44 @@
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
     },
     {
+      "from": "DER-332",
+      "to": "OWE-111",
+      "kind": "motivates_bridge",
+      "note": "the definitions are Supplied from a paraphrase of the source."
+    },
+    {
+      "from": "DER-332",
+      "to": "OWE-112",
+      "kind": "motivates_bridge",
+      "note": "K_ij exists by a search of all maps; its bound n - 1 and a faster procedure are open."
+    },
+    {
+      "from": "DER-332",
+      "to": "OWE-113",
+      "kind": "motivates_bridge",
+      "note": "the converse is stated for connected graphs only; the component-extension argument is written, not checked."
+    },
+    {
+      "from": "DER-332",
+      "to": "OWE-114",
+      "kind": "motivates_bridge",
+      "note": "the behavioural-quotient reading is computed for two readings and not stated in Lean."
+    },
+    {
+      "from": "DER-332",
+      "to": "OWE-115",
+      "kind": "motivates_bridge",
+      "note": "only V' <= n is stated; large-n statements and the other variety are open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-335",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
       "from": "DER-102",
-      "to": "DER-332",
+      "to": "DER-335",
       "kind": "derives",
       "note": "imports PointedInitiality and uses its candidates D2 and S2 and its predicate Irrefl; two cells restate d2_initial and s2_no_hom_to_d2 in the unbundled form of the menu, and the conditions NE, I, S, the irreflexive object class and the classification over 32 classes are added; two equivalences tie those cells to the bundled statements of PointedInitiality"
     }
@@ -42454,6 +42714,12 @@
     "complex_matrix_host_admission": "OWE-61",
     "standard_complexity_class_equivalence": "OWE-62",
     "computable_decider_class_bridge": "OWE-63",
-    "exchange_observation_character_connector": "OWE-110"
+    "exchange_observation_character_connector": "OWE-110",
+    "marked_neighbourhood_graph_source_text": "OWE-111",
+    "marked_neighbourhood_graph_step_bound": "OWE-112",
+    "marked_neighbourhood_graph_not_connected": "OWE-113",
+    "marked_neighbourhood_graph_behavioural_quotient": "OWE-114",
+    "marked_neighbourhood_graph_large_n_variety": "OWE-115",
+    "marked_neighbourhood_graph_open_items": "OWE-111"
   }
 }
