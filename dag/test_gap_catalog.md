@@ -1,30 +1,30 @@
-# Two-Person Adversarial Test Gap Catalog across 475 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 477 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 475 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 477 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 475 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 477 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 475 | 100.0% |
-| Unconditionally Perfected Nodes | 394 | 82.9% |
+| Total Derivation DAG Nodes Audited | 477 | 100.0% |
+| Unconditionally Perfected Nodes | 395 | 82.8% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 75 | 15.8% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 76 | 15.9% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2187 | N/A |
-| Total Missing Integration Test Prescriptions | 1713 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1562 | N/A |
-| Total Missing Mutation Test Prescriptions | 1813 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7275** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 135 | not missing |
+| Total Missing Unit Test Prescriptions | 2193 | N/A |
+| Total Missing Integration Test Prescriptions | 1719 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1566 | N/A |
+| Total Missing Mutation Test Prescriptions | 1819 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7297** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 136 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 25 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -5698,7 +5698,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (59 Nodes)
+### Layer: 6_OWED_BRIDGES (60 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -8512,6 +8512,45 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) The equivalence with Connected dropped must be either stated and checked or refuted by a named graph.
 - [Adversary 2 - Mechanization] The equivalence without Connected, stated or refuted.
+
+---
+
+#### `OWE-112` — TAW-DISCRETE-FISHER-OPEN-ITEMS: Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form of the variety, the choice among the three ways of writing a term, and every limit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement. It lists six items DER-333 does not establish: the source equations word for word, the step identity on a closed ring in Lea...
+- Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts ...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['discrete_fisher_form_open_items'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement. It lists six items DER-333 does not establish: the source equations word for word, the step identity on a closed ring in Lean, the quotient by the square root as a Lean statement, the particle form of the variety and its error term, the choice among the three ways of writing a term, and every limit.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.
+- *Boundaries & Assumptions*: Admission: discrete_fisher_form_open_items, defined here. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge it.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['discrete_fisher_form_open_items'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) The ring step as a core Lean statement for one fixed ring size.
+- [Adversary 2 - Mechanization] The ring step as a core Lean statement for one fixed ring size.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) The particle form of the source's variety on a finite set of positions, with its relation to the finite form of DER-333 stated or refused.
+- [Adversary 2 - Mechanization] The particle form of the source's variety on a finite set of positions.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) The exact quotations of the source placed beside each reading in docs/wdp_discrete_fisher.md.
+- [Adversary 2 - Mechanization] Exact source quotations beside each reading of DER-333.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) A price for the forward and mean remainders that a changed remainder formula would fail.
+- [Adversary 2 - Mechanization] A price for the forward and mean remainders.
 
 ---
 
@@ -18270,7 +18309,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (65 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (66 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -21264,6 +21303,53 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-333` — TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS: A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 26 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_discrete_fisher.py', 'tests/test_check_discrete_fisher.py', 'tests/test_discrete_fisher_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). T...
+- Prose vs code gap: Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers. Eqs. (31) and (52) of the source are Supplied from a text extraction.
+- *Prose vs Code*: Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed in the finite check; Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-112).
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] The step identity for a closed ring of a fixed small size as a core Lean statement
+- [Adversary 1 - Formal Soundness] a cross-multiplied Lean form of the first-order change per unit of rho.
+- [Adversary 2 - Mechanization] The step identity on a closed ring of a fixed small size as a core Lean statement.
+- [Adversary 2 - Mechanization] A cross-multiplied Lean form of the first-order change per unit of rho.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice
+- [Adversary 1 - Formal Soundness] a seam to DER-195 on whether the remainders factor through the relative holonomy.
+- [Adversary 2 - Mechanization] Comparison with the statement of the related claim in theory_of_finite_quantum_mechanics.
+- [Adversary 2 - Mechanization] Seam to DER-195 on the remainders of the forward and mean forms.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Cross-check of one ring count of the Python check against a Lean statement.
+- [Adversary 2 - Mechanization] Cross-check of one ring count of the Python check against a Lean statement.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Mutants of bump and of rho_step
+- [Adversary 1 - Formal Soundness] enumeration mutants of scripts/check_discrete_fisher.py.
+- [Adversary 2 - Mechanization] Mutants of bump and of rho_step.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_discrete_fisher.py.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_discrete_fisher_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
 ### Layer: 1_MINIMAL_CHAIN_CORE (4 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
@@ -22673,6 +22759,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 41 | NO | 4 | 4 | 2 | 3 | **13** |
 | `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 4 | 2 | 2 | 4 | **12** |
 | `OWE-111` | `TAW-LEIBNIZIAN-GRAPH-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-333` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 4 | 4 | 2 | 4 | **14** |
+| `OWE-112` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

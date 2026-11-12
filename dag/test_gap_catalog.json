@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 475 Derivation DAG Nodes",
-  "generated_at": "2026-11-12T07:03:53.620599+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 477 Derivation DAG Nodes",
+  "generated_at": "2026-11-12T07:58:57.317967+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 475 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 477 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 475,
-    "perfected_nodes": 394,
+    "total_nodes_audited": 477,
+    "perfected_nodes": 395,
     "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 75,
+    "non_perfected_nodes": 76,
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2187,
-    "total_missing_integration_tests": 1713,
-    "total_missing_end_to_end_tests": 1562,
-    "total_missing_mutation_tests": 1813,
-    "total_missing_test_items": 7275,
-    "existing_tests_with_sufficient_execution_evidence": 135,
+    "total_missing_unit_tests": 2193,
+    "total_missing_integration_tests": 1719,
+    "total_missing_end_to_end_tests": 1566,
+    "total_missing_mutation_tests": 1819,
+    "total_missing_test_items": 7297,
+    "existing_tests_with_sufficient_execution_evidence": 136,
     "existing_tests_with_insufficient_execution_evidence": 25
   },
   "nodes": {
@@ -30378,6 +30378,127 @@
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] (1) The equivalence with Connected dropped must be either stated and checked or refuted by a named graph.",
         "[Adversary 2 - Mechanization] The equivalence without Connected, stated or refuted."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-333": {
+      "id": "DER-333",
+      "code": "TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
+      "current_coverage": {
+        "lean_theorems_count": 26,
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_discrete_fisher.py",
+          "tests/test_check_discrete_fisher.py",
+          "tests/test_discrete_fisher_mutations.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
+        "prose_vs_code": "Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed in the finite check; Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
+        "boundaries_and_assumptions": "Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-112)."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). T...",
+        "Prose vs code gap: Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed ...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] The step identity for a closed ring of a fixed small size as a core Lean statement",
+        "[Adversary 1 - Formal Soundness] a cross-multiplied Lean form of the first-order change per unit of rho.",
+        "[Adversary 2 - Mechanization] The step identity on a closed ring of a fixed small size as a core Lean statement.",
+        "[Adversary 2 - Mechanization] A cross-multiplied Lean form of the first-order change per unit of rho."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice",
+        "[Adversary 1 - Formal Soundness] a seam to DER-195 on whether the remainders factor through the relative holonomy.",
+        "[Adversary 2 - Mechanization] Comparison with the statement of the related claim in theory_of_finite_quantum_mechanics.",
+        "[Adversary 2 - Mechanization] Seam to DER-195 on the remainders of the forward and mean forms."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Cross-check of one ring count of the Python check against a Lean statement.",
+        "[Adversary 2 - Mechanization] Cross-check of one ring count of the Python check against a Lean statement."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Mutants of bump and of rho_step",
+        "[Adversary 1 - Formal Soundness] enumeration mutants of scripts/check_discrete_fisher.py.",
+        "[Adversary 2 - Mechanization] Mutants of bump and of rho_step.",
+        "[Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_discrete_fisher.py."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "tests/test_discrete_fisher_mutations.py",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
+    "OWE-112": {
+      "id": "OWE-112",
+      "code": "TAW-DISCRETE-FISHER-OPEN-ITEMS",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form of the variety, the choice among the three ways of writing a term, and every limit",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Open obligation, no Lean statement. It lists six items DER-333 does not establish: the source equations word for word, the step identity on a closed ring in Lean, the quotient by the square root as a Lean statement, the particle form of the variety and its error term, the choice among the three ways of writing a term, and every limit.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.",
+        "boundaries_and_assumptions": "Admission: discrete_fisher_form_open_items, defined here. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge it."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['discrete_fisher_form_open_items']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Open obligation, no Lean statement. It lists six items DER-333 does not establish: the source equations word for word, the step identity on a closed ring in Lea...",
+        "Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts ...",
+        "Mechanization vulnerability: Missing dedicated executable Python property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['discrete_fisher_form_open_items']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) The ring step as a core Lean statement for one fixed ring size.",
+        "[Adversary 2 - Mechanization] The ring step as a core Lean statement for one fixed ring size."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) The particle form of the source's variety on a finite set of positions, with its relation to the finite form of DER-333 stated or refused.",
+        "[Adversary 2 - Mechanization] The particle form of the source's variety on a finite set of positions."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) The exact quotations of the source placed beside each reading in docs/wdp_discrete_fisher.md.",
+        "[Adversary 2 - Mechanization] Exact source quotations beside each reading of DER-333."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A price for the forward and mean remainders that a changed remainder formula would fail.",
+        "[Adversary 2 - Mechanization] A price for the forward and mean remainders."
       ],
       "existing_tests_execution_evidence": []
     }
