@@ -1,0 +1,11 @@
+[package]
+name = "atlas_receipts"
+version = "0.1.0"
+edition = "2021"
+description = "Receipts tables for the Atlas story (atlas/GENESIS.md, atlas/codex/*.md), generated from dag/derivation_dag.json"
+publish = false
+
+[dependencies]
+serde_json = "1"
+
+[workspace]

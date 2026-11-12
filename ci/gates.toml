@@ -25,3 +25,11 @@ disposition = "ADVISORY"
 run = ["python", "scripts/local_ci/select_checks.py"]
 timeout = 120
 why = "Lists the deeper checks this change reaches and any changed file no check watches. Runs nothing."
+
+[[gate]]
+id = "atlas_receipts"
+disposition = "ADVISORY"
+run = ["cargo", "run", "--quiet", "--manifest-path", "tools/atlas_receipts/Cargo.toml", "--", "--check"]
+paths = ["atlas/GENESIS.md", "atlas/codex/**", "dag/**", "tools/atlas_receipts/**"]
+timeout = 600
+why = "Every node the Atlas story cites exists in the DAG, and each chapter's receipts table matches the DAG."
