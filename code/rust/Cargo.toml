@@ -23,3 +23,37 @@ path = "tests/e2e/test_trimodal_pipeline_e2e.rs"
 [[test]]
 name = "mutation_adversarial"
 path = "tests/mutation/test_adversarial_mutations.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+
+# Temporary gates while the code/python port lands in parallel; removed before the PR.
+[features]
+port_wdp = []
+port_po = []
+port_gb = []
+port_qs = []
+port_sc = []
+
+[[test]]
+name = "port_wdp"
+path = "tests/port/wdp.rs"
+
+[[test]]
+name = "port_po"
+path = "tests/port/po.rs"
+
+[[test]]
+name = "port_genesis_bridges"
+path = "tests/port/genesis_bridges.rs"
+
+[[test]]
+name = "port_quantum_supplements"
+path = "tests/port/quantum_supplements.rs"
+
+[[test]]
+name = "port_standalone_calculi"
+path = "tests/port/standalone_calculi.rs"
