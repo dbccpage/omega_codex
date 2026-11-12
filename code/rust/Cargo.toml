@@ -23,3 +23,11 @@ path = "tests/e2e/test_trimodal_pipeline_e2e.rs"
 [[test]]
 name = "mutation_adversarial"
 path = "tests/mutation/test_adversarial_mutations.rs"
+
+[[test]]
+name = "presentation_observers"
+path = "tests/presentation/observers.rs"
+
+[[test]]
+name = "presentation_completions"
+path = "tests/presentation/completions.rs"
