@@ -75,7 +75,7 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
 
         self.assertEqual(len(perfected), 394)
         self.assertEqual(len(cond_perfected), 6)
-        self.assertEqual(len(non_perfected), 74)
+        self.assertEqual(len(non_perfected), 79)
         self.assertEqual(perfected | cond_perfected | non_perfected, dag_ids)
         self.assertTrue(perfected.isdisjoint(cond_perfected))
         self.assertTrue(perfected.isdisjoint(non_perfected))

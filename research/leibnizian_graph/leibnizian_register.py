@@ -617,6 +617,7 @@ RULES = [
     ("scripts", r'\["python_unique_check_scripts"\], (\d+)\)', None),
     ("wdp_files", r"len\(wdp_lean_files\), (\d+)\)", None),
     ("non_perfected", r'\["non_perfected_count"\], (\d+)\)', None),
+    ("non_perfected", r"len\(non_perfected\), (\d+)\)", None),
 ]
 # The six test files with count literals. The number of matches per file is printed and the
 # diff is read; with the OWED rules a bucket-count line matches two rules.
@@ -630,6 +631,32 @@ EXPECTED_LINES = [
 ]
 # Counts of the generated audit at main b163f83; they are not derivable from the DAG.
 AUDIT_BASE = {"perfected": 393, "non_perfected": 74, "scripts": 207}
+
+
+def update_scope_owed():
+    """The OWED count in claim_hygiene_scope.supports (the register phase of the beginning
+    script did not touch it, since that slice added no OWED node)."""
+    path = ROOT / "dag/derivation_dag.json"
+    raw = path.read_bytes()
+    crlf = b"\r\n" in raw
+    data = json.loads(raw.decode("utf-8"))
+    b, a = before_counts(data), dag_counts(data)
+    scope = data["claim_hygiene_scope"]
+    new_phrase = f"{a['owed']} explicit admissions and open bridge obligations"
+    if new_phrase in scope["supports"] and f"the {a['open']} open proof" in scope["does_not_support"]:
+        print("scope: OWED count already current")
+        return
+    scope["supports"] = replace_once(
+        scope["supports"], f"{b['owed']} explicit admissions and open bridge obligations",
+        new_phrase, "scope.supports owed")
+    scope["does_not_support"] = replace_once(
+        scope["does_not_support"], f"the {b['open']} open proof obligations",
+        f"the {a['open']} open proof obligations", "scope.does_not_support open")
+    out = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+    if crlf:
+        out = out.replace("\n", "\r\n")
+    path.write_bytes(out.encode("utf-8"))
+    print("scope: OWED count", b["owed"], "->", a["owed"])
 
 
 def update_literals():
@@ -731,6 +758,7 @@ if __name__ == "__main__":
         if before is not None:
             register_readme(before, after)
     elif PHASE == "literals":
+        update_scope_owed()
         update_literals()
     else:
         raise SystemExit("phase must be register or literals")
