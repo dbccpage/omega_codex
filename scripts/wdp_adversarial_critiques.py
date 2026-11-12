@@ -11905,6 +11905,89 @@ _LEIBNIZIAN_GRAPH_ADV2 = {
 ADV1_WDP_CRITIQUES.update(_LEIBNIZIAN_GRAPH_ADV1)
 ADV2_WDP_NODES.update(_LEIBNIZIAN_GRAPH_ADV2)
 
+# Fourth slice of the three-action-principles study (2026-11-12): finite Fisher form of arXiv:1506.02938 eq. (31).
+_DISCRETE_FISHER_ADV1 = {
+    "DER-336": {
+        "soundness": "Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
+        "prose_vs_code": "Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed in the finite check; Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-116).",
+        "missing_unit": "Unit: (1) The step identity for a closed ring of a fixed small size as a core Lean statement; (2) a cross-multiplied Lean form of the first-order change per unit of rho.",
+        "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice; (2) a seam to DER-195 on whether the remainders factor through the relative holonomy.",
+        "missing_e2e": "End-to-End: (1) Cross-check of one ring count of the Python check against a Lean statement.",
+        "missing_mutation": "Mutation: (1) Mutants of bump and of rho_step; (2) enumeration mutants of scripts/check_discrete_fisher.py.",
+    },
+}
+
+_DISCRETE_FISHER_ADV2 = {
+    "DER-336": {
+        "id": "DER-336",
+        "code": "TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
+        "current_coverage": {
+            "lean_theorems_count": 26,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_discrete_fisher.py",
+                "tests/test_check_discrete_fisher.py",
+                "tests/test_discrete_fisher_mutations.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "The step identity on a closed ring of a fixed small size as a core Lean statement.",
+            "A cross-multiplied Lean form of the first-order change per unit of rho.",
+        ],
+        "missing_integration_tests": [
+            "Comparison with the statement of the related claim in theory_of_finite_quantum_mechanics.",
+            "Seam to DER-195 on the remainders of the forward and mean forms.",
+        ],
+        "missing_end_to_end_tests": [
+            "Cross-check of one ring count of the Python check against a Lean statement.",
+        ],
+        "missing_mutation_tests": [
+            "Mutants of bump and of rho_step.",
+            "Enumeration mutation tests of scripts/check_discrete_fisher.py.",
+        ],
+    },
+}
+_DISCRETE_FISHER_ADV1["OWE-116"] = {
+    "soundness": "Open obligation, no Lean statement. It lists six items DER-336 does not establish: the source equations word for word, the step identity on a closed ring in Lean, the quotient by the square root as a Lean statement, the particle form of the variety and its error term, the choice among the three ways of writing a term, and every limit.",
+    "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.",
+    "boundaries_assumptions": "Admission: discrete_fisher_form_open_items, defined here. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge it.",
+    "missing_unit": "Unit: (1) The ring step as a core Lean statement for one fixed ring size.",
+    "missing_integration": "Integration: (1) The particle form of the source's variety on a finite set of positions, with its relation to the finite form of DER-336 stated or refused.",
+    "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each reading in docs/wdp_discrete_fisher.md.",
+    "missing_mutation": "Mutation: (1) A price for the forward and mean remainders that a changed remainder formula would fail.",
+}
+_DISCRETE_FISHER_ADV2["OWE-116"] = {
+    "id": "OWE-116",
+    "code": "TAW-DISCRETE-FISHER-OPEN-ITEMS",
+    "layer": "6_OWED_BRIDGES",
+    "bucket": "OWED",
+    "status_detail": "OPEN_PROOF_OBLIGATION",
+    "title": "Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form of the variety, the choice among the three ways of writing a term, and every limit",
+    "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": False,
+        "meta_validation_only": False,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0,
+    },
+    "missing_unit_tests": ["The ring step as a core Lean statement for one fixed ring size."],
+    "missing_integration_tests": ["The particle form of the source's variety on a finite set of positions."],
+    "missing_end_to_end_tests": ["Exact source quotations beside each reading of DER-336."],
+    "missing_mutation_tests": ["A price for the forward and mean remainders."],
+}
+ADV1_WDP_CRITIQUES.update(_DISCRETE_FISHER_ADV1)
+ADV2_WDP_NODES.update(_DISCRETE_FISHER_ADV2)
+
 
 # 19L57G1 S9.2 morphism classes (2026-11-11): one node, reconstruction.
 _MORPHISM_CLASSES_ADV1 = {

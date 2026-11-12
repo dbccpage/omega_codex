@@ -1,0 +1,111 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DiscreteFisher.lean",
+  "source_sha256": "4d95a4c374cf61ade34773dccaf277a58f780d78c9a4bf72461a828a3094780a",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 26,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "two_mul_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_mul_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_mul_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_two_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_three_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_four_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_nonneg": [
+      "propext"
+    ],
+    "sq_pos": [
+      "propext"
+    ],
+    "amp_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_order_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "amp_step_min": [
+      "propext",
+      "Quot.sound"
+    ],
+    "amp_step_min_strict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "amp_step_not_flat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rho_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bump_at": [
+      "propext"
+    ],
+    "bump_off": [
+      "propext"
+    ],
+    "energy_bump_before": [
+      "propext",
+      "Quot.sound"
+    ],
+    "energy_bump_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "energy_bump_after": [
+      "propext",
+      "Quot.sound"
+    ],
+    "energy_bump": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mid_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forward_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forward_defect_positive": [],
+    "forward_defect_negative": [],
+    "mean_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mean_le": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 410 derived results (checked by 8779 constructive Lean 4.33.0 theorems across 297 modules with 100% theorem coverage and Python 3 standard-library check scripts), 68 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 63 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 488-node derivation DAG is explicitly typed as DERIVED (410), OWED (68), or IMAGINED (10), all 8779 theorems across 297 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 411 derived results (checked by 8805 constructive Lean 4.33.0 theorems across 298 modules with 100% theorem coverage and Python 3 standard-library check scripts), 69 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 64 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 490-node derivation DAG is explicitly typed as DERIVED (411), OWED (69), or IMAGINED (10), all 8805 theorems across 298 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 410,
+      "count": 411,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 68,
+      "count": 69,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -3025,6 +3025,16 @@
       "source": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
       "receipt": "docs/wdp_shadow_phase_blind_descent_verification.json",
       "theorems_checked": 120,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DiscreteFisher",
+      "source": "lean4/WitnessedDifference/DiscreteFisher.lean",
+      "receipt": "docs/wdp_discrete_fisher_verification.json",
+      "theorems_checked": 26,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -34615,6 +34625,95 @@
           "docs/research_map.md"
         ]
       }
+    },
+    {
+      "id": "DER-336",
+      "code": "TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
+      "statement": "In lean4/WitnessedDifference/DiscreteFisher.lean (new statements for the fourth slice of the study 'Three action principles, one witness?' of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: L. Smolin, arXiv:1506.02938 v1, eq. (31) and eq. (52), Supplied as read from a text extraction and recorded in docs/wdp_discrete_fisher.md; the statements are formal identities on finite integer tables; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a derivative, a limit or an equation of motion). Declared presentation: a table a of integers stands for the square roots of a positive table rho, rho_k = a_k * a_k; pair x y is the square of y - x; energy a n is the sum of pair (a k) (a (k+1)) for k < n; bump a j e moves entry j by e. Four times energy is one finite form of the integrand of the source's eq. (31). Moving the middle of three entries p, c, q by e changes the two terms that contain it by exactly e * (2 * (2c - p - q)) + 2 * e^2 (amp_step), and on a chain the whole sum changes by the same amount when an interior entry is moved (energy_bump, from energy_bump_before, energy_bump_at, energy_bump_after, bump_at, bump_off); the coefficient of e is minus twice the second difference and nothing remains beyond 2 * e^2. That coefficient is zero exactly when p + q = 2c (first_order_zero_iff); then no move lowers the two terms (amp_step_min) and every nonzero move raises them (amp_step_min_strict, using sq_nonneg and sq_pos); when p + q is not 2c the moves by +1 and by -1 give different values (amp_step_not_flat). Task, comparison class and cost measure of this one minimum: task: choose the middle entry given its two neighbours; comparison class: all integer moves of that entry; cost measure: the sum of the two squared differences that contain it. Moving a square root c by e moves its square by e * (2c) + e^2 (rho_step). Three ways to write one term of the sum from the squares alone, compared with 4 * pair a b: (b^2 - a^2)^2 = pair a b * (a + b)^2, so dividing by the square of the mean of the two square roots gives 4 * pair a b with no remainder (mid_exact); (b^2 - a^2)^2 = 4 * pair a b * a^2 + (b - a)^3 * (b + 3a), so dividing by the left square leaves a remainder of third order in the difference (forward_split), positive on the table 1, 2 and negative on the table 2, 1 (forward_defect_positive, forward_defect_negative); 2 * (b^2 - a^2)^2 = 4 * pair a b * (a^2 + b^2) - 2 * (pair a b)^2, so dividing by the mean of the two squares leaves a remainder of fourth order (mean_split) that is never positive (mean_le). Six supporting lemmas write 2x, 3x, 4x as sums for the term-by-term comparison used in the proofs. Not established: the sum around a closed ring in Lean, any statement with the division carried out, the quotient -4 * (second difference) / a_j as a Lean statement, the particle form of the source's variety (its eqs. 6 to 9), its error term, which way of writing the term the source intends, any limit, and any equation of motion (OWE-116). Finite computation with exact fractions in scripts/check_discrete_fisher.py over the 1080 rings of 3 to 6 points with entries 1, 2, 3: the ring form of the step holds in 29970 of 29970 cases; the mid form equals four times the sum on every ring; the forward remainder is positive on 925 rings, negative on 143 and zero on the 12 constant rings; the mean remainder is positive on none; the rings with zero second difference at every site are the 12 constant rings; the exact first-order change per unit of rho_j equals -4 * (second difference) / a_j at 5994 of 5994 sites for the mid form and at 666 of 5994 sites for each of the other two; on the three rings (M, M+1, M, M-1) with M = 10, 100, 1000 the relative difference for the forward form is 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000. Mutations in tests/test_discrete_fisher_mutations.py: 9 mutants fail to compile, 8 of them refuted in the mutant file by concrete integers.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DiscreteFisher.lean",
+        "lean_module": "WitnessedDifference.DiscreteFisher",
+        "receipt_json": "docs/wdp_discrete_fisher_verification.json",
+        "lean_theorems": [
+          "two_mul_sum",
+          "three_mul_sum",
+          "four_mul_sum",
+          "mul_two_sum",
+          "mul_three_sum",
+          "mul_four_sum",
+          "sq_nonneg",
+          "sq_pos",
+          "amp_step",
+          "first_order_zero_iff",
+          "amp_step_min",
+          "amp_step_min_strict",
+          "amp_step_not_flat",
+          "rho_step",
+          "bump_at",
+          "bump_off",
+          "energy_bump_before",
+          "energy_bump_at",
+          "energy_bump_after",
+          "energy_bump",
+          "mid_exact",
+          "forward_split",
+          "forward_defect_positive",
+          "forward_defect_negative",
+          "mean_split",
+          "mean_le"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_discrete_fisher.py",
+          "tests/test_check_discrete_fisher.py",
+          "tests/test_discrete_fisher_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_discrete_fisher.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-116",
+      "code": "TAW-DISCRETE-FISHER-OPEN-ITEMS",
+      "title": "Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form of the variety, the choice among the three ways of writing a term, and every limit",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "statement": "OWED: DER-336 states, for integer tables, the exact change of the sum of squared differences of neighbouring entries when one interior entry of a chain is moved, and three identities comparing ways to write one term from the squares of the entries. Not established: (1) eqs. (31) and (52) of arXiv:1506.02938 v1 against the published text word for word; they were read from a text extraction; discharge: the exact quotations recorded in docs/wdp_discrete_fisher.md; (2) the step identity for a closed ring as a core Lean statement; the finite check finds no failure on 1080 rings of 3 to 6 points, but no Lean statement exists; (3) a core Lean statement of the first-order change per unit of rho_j as -4 times the second difference of a over a_j, which needs rational numbers or a cross-multiplied form with a declared positivity hypothesis; (4) the particle form of the source's variety (its eqs. 6 to 9) and its relation to the integrand of eq. (31), including the term of order N^(-2/d); (5) which of the three ways of writing a term, if any, the source intends, and a price for the remainders of the forward and mean forms beyond the finite counts; (6) any statement about a limit of many points, a continuum density, an equation of motion, or whether the remainders factor through the relative holonomy of DER-195. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge this node.",
+      "unpriced_inputs_or_admissions": [
+        "discrete_fisher_form_open_items"
+      ],
+      "defines_admissions": [
+        "discrete_fisher_form_open_items"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "docs/wdp_discrete_fisher.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -43821,6 +43920,18 @@
       "to": "IMG-04",
       "kind": "extends_to",
       "note": "Finite core-only models supporting downstream stage IMG-04; the admission itself stays with IMG-04."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-336",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-336",
+      "to": "OWE-116",
+      "kind": "motivates_bridge",
+      "note": "the step is stated for a chain of integers and the three forms term by term; the source text, the closed ring, the quotient, the particle form, the choice of form and every limit stay open."
     }
   ],
   "admissions_catalog": {
@@ -43907,6 +44018,7 @@
     "marked_neighbourhood_graph_not_connected": "OWE-113",
     "marked_neighbourhood_graph_behavioural_quotient": "OWE-114",
     "marked_neighbourhood_graph_large_n_variety": "OWE-115",
-    "marked_neighbourhood_graph_open_items": "OWE-111"
+    "marked_neighbourhood_graph_open_items": "OWE-111",
+    "discrete_fisher_form_open_items": "OWE-116"
   }
 }

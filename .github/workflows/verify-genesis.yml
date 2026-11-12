@@ -112,7 +112,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 298, f"Expected 298 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 299, f"Expected 299 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -374,6 +374,13 @@ jobs:
           python3 -m unittest discover -s tests -p test_leibnizian_graph_mutations.py -v
           python3 scripts/check_leibnizian_graph.py
           python3 -m unittest discover -s tests -p test_check_leibnizian_graph.py -v
+      - name: Discrete Fisher statement mutations fail to compile; finite check
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_discrete_fisher_mutations.py -v
+          python3 scripts/check_discrete_fisher.py
+          python3 -m unittest discover -s tests -p test_check_discrete_fisher.py -v
       - name: Morphism classes statement mutations fail to compile; finite check
         env:
           OMEGA_TEST_LEAN_MUTATIONS: "1"
