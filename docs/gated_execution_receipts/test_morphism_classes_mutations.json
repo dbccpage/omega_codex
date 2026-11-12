@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "b163f83c09b2760b44a287b568de118ed219130f",
-  "worktree_clean_for_bound_files": false,
+  "commit": "8adcdf73b7f08634e22af5e509b93c6f0f86cc60",
+  "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:31:23+00:00",
+  "recorded_at": "2026-11-12T06:36:40+00:00",
   "exit_code": 0,
   "tests_run": 5,
   "failures": 0,
@@ -27,9 +27,10 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_morphism_classes_verification.json": "66a42794b8fd71425a87cb79820b3cae7d69f55d9980a77286e4b66a28dea1a2",
-    "lean4/WitnessedDifference/MorphismClasses.lean": "9994742aae6a82ecdeb62b6c7f313818a6bd0aedcbc0edc100299f6cf6950de5",
-    "tests/test_morphism_classes_mutations.py": "c160eb9246cc935cc433e217214c62893c86c43243b649540a8b60ba7c3bdeac"
+    "docs/wdp_morphism_classes_verification.json": "669d74f581ad7d0364956348d9fdb32f4b09d54e22bdb02a795b6eecc987880f",
+    "lean4/WitnessedDifference/MorphismClasses.lean": "5d3f6b92065efb8885b492b1577dced8fb21f9b1a31201e39877510fba4e41fa",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "tests/test_morphism_classes_mutations.py": "42f425ee71b9ce18a52c8a0498f8a6ab85037b2b143866d9fa7052bed7952f13"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }
