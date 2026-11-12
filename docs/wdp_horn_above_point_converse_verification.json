@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+  "source_sha256": "d00042bdb982f89ce76a894aecce027b638b397dbd4a4828cde24404260f0e45",
+  "direct_imports": {
+    "lean4/HornSoundnessTransfer.lean": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5"
+  },
+  "import_closure": {
+    "lean4/HornSoundnessTransfer.lean": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 14,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "bool_pair_search": [],
+    "clause_search": [],
+    "set_search": [
+      "propext"
+    ],
+    "exists_violation": [
+      "propext"
+    ],
+    "atom_transfer": [],
+    "upd_keeps": [],
+    "falseCount_upd_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "below_upd": [],
+    "one_round": [
+      "propext",
+      "Quot.sound"
+    ],
+    "search_ends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seed_below": [],
+    "transfers_above_point_imp_entails_forces_singleton": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transfers_above_point_iff_entails_forces_singleton": [
+      "propext",
+      "Quot.sound"
+    ],
+    "predicate_carrier_instance": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

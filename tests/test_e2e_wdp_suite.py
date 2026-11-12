@@ -905,27 +905,27 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
     # Feature 10: DAG Structural Mutation Audits
     def test_tier1_f10_canonical_dag_structural_integrity(self):
         order = check_dag_cycles(self.dag["nodes"], self.dag["edges"])
-        self.assertEqual(len(order), 490)
+        self.assertEqual(len(order), 497)
 
     def test_tier1_f10_kahn_topological_sort_verification(self):
         order = check_dag_cycles(self.dag["nodes"], self.dag["edges"])
         seen = set()
         for nid in order:
             seen.add(nid)
-        self.assertEqual(len(seen), 490)
+        self.assertEqual(len(seen), 497)
 
     def test_tier1_f10_bucket_counts_exact_partition(self):
         counts = {"DERIVED": 0, "OWED": 0, "IMAGINED": 0}
         for n in self.dag["nodes"]:
             counts[n["bucket"]] += 1
-        self.assertEqual(counts, {"DERIVED": 411, "OWED": 69, "IMAGINED": 10})
+        self.assertEqual(counts, {"DERIVED": 415, "OWED": 72, "IMAGINED": 10})
 
     def test_tier1_f10_admission_edges_exact_count_184(self):
         adm_edges = [e for e in self.dag["edges"] if e["kind"] == "requires_admission"]
-        self.assertEqual(len(adm_edges), 604)
+        self.assertEqual(len(adm_edges), 612)
 
     def test_tier1_f10_total_edges_exact_count_428(self):
-        self.assertEqual(len(self.dag["edges"]), 1536)
+        self.assertEqual(len(self.dag["edges"]), 1565)
 
     # Feature 11: Lean Source & Dependency Mutation Audits
     def test_tier1_f11_source_to_receipt_sha256_binding(self):
@@ -956,7 +956,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
 
     def test_tier1_f11_theorem_census_exact_enumeration(self):
         total_thms = sum(entry["theorems_checked"] for entry in self.dag["lean_inventory"])
-        self.assertEqual(total_thms, 8805)
+        self.assertEqual(total_thms, 8904)
 
     def test_tier1_f11_zero_unverified_receipts_enforcement(self):
         for entry in self.dag["lean_inventory"]:
@@ -969,7 +969,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         dag_ids = {n["id"] for n in self.dag["nodes"]}
         audit_ids = {n["id"] for n in self.audit["nodes"]}
         self.assertEqual(dag_ids, audit_ids)
-        self.assertEqual(len(dag_ids), 490)
+        self.assertEqual(len(dag_ids), 497)
 
     def test_tier1_f12_perfected_nodes_exact_count_71(self):
         self.assertEqual(self.audit["summary"]["perfected_count"], 404)
@@ -978,7 +978,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         self.assertEqual(set(self.audit["conditionally_perfected_nodes"]), {"DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191"})
 
     def test_tier1_f12_non_perfected_nodes_exact_count_23(self):
-        self.assertEqual(self.audit["summary"]["non_perfected_count"], 80)
+        self.assertEqual(self.audit["summary"]["non_perfected_count"], 83)
 
     def test_tier1_f12_twelve_bridge_obligations_tracking(self):
         owed_ids = {n["id"] for n in self.dag["nodes"] if n["bucket"] == "OWED"}
@@ -1000,10 +1000,10 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
 
     # Feature 13: Full Lean Receipt & Axiom Dependency Audit
     def test_tier1_f13_fifty_four_modules_receipt_census(self):
-        self.assertEqual(len(self.dag["lean_inventory"]), 298)
+        self.assertEqual(len(self.dag["lean_inventory"]), 302)
 
     def test_tier1_f13_twelve_hundred_forty_theorems_total(self):
-        self.assertEqual(self.audit["summary"]["lean_formalized_total_theorems"], 8805)
+        self.assertEqual(self.audit["summary"]["lean_formalized_total_theorems"], 8904)
 
     def test_tier1_f13_zero_sorry_axioms_enforced(self):
         for entry in self.dag["lean_inventory"]:
@@ -1321,7 +1321,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
 
     def test_tier2_f10_mutation_bucket_tampering_fails_closed(self):
         bad_buckets = {"DERIVED": 409, "OWED": 68, "IMAGINED": 10}
-        self.assertNotEqual(bad_buckets["DERIVED"], 411)
+        self.assertNotEqual(bad_buckets["DERIVED"], 415)
 
     def test_tier2_f10_mutation_self_loop_introduction_fails(self):
         loop_edge = {"from": "DER-01", "to": "DER-01", "kind": "derives"}
@@ -1383,7 +1383,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
 
     def test_tier2_f12_boundary_markdown_json_drift_fails(self):
         summary = self.audit["summary"]
-        self.assertEqual(summary["total_nodes"], 490)
+        self.assertEqual(summary["total_nodes"], 497)
 
     # Feature 13 Boundary Cases
     def test_tier2_f13_boundary_corrupted_json_receipt_fails(self):
@@ -1396,8 +1396,8 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
 
     def test_tier2_f13_boundary_extra_unregistered_theorem_fails(self):
         total = sum(e["theorems_checked"] for e in self.dag["lean_inventory"])
-        self.assertEqual(total, 8805)
-        self.assertNotEqual(total + 1, 8805)
+        self.assertEqual(total, 8904)
+        self.assertNotEqual(total + 1, 8904)
 
     def test_tier2_f13_boundary_empty_dependencies_dictionary_fails(self):
         for e in self.dag["lean_inventory"]:
@@ -1536,22 +1536,22 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
         """Scenario 1: End-to-end validation of entire derivation DAG and tripartite audit ledgers."""
         # Step 1: Structural acyclicity and topological sort
         order = check_dag_cycles(self.dag["nodes"], self.dag["edges"])
-        self.assertEqual(len(order), 490)
+        self.assertEqual(len(order), 497)
 
         # Step 2: Bucket partition and admission edges count
         counts = {"DERIVED": 0, "OWED": 0, "IMAGINED": 0}
         for n in self.dag["nodes"]:
             counts[n["bucket"]] += 1
-        self.assertEqual(counts, {"DERIVED": 411, "OWED": 69, "IMAGINED": 10})
+        self.assertEqual(counts, {"DERIVED": 415, "OWED": 72, "IMAGINED": 10})
 
         adm_edges = [e for e in self.dag["edges"] if e["kind"] == "requires_admission"]
-        self.assertEqual(len(adm_edges), 604)
-        self.assertEqual(len(self.dag["edges"]), 1536)
+        self.assertEqual(len(adm_edges), 612)
+        self.assertEqual(len(self.dag["edges"]), 1565)
 
         # Step 3: Tripartite correspondence sync
         self.assertEqual(self.audit["summary"]["perfected_count"], 404)
         self.assertEqual(self.audit["summary"]["conditionally_perfected_count"], 6)
-        self.assertEqual(self.audit["summary"]["non_perfected_count"], 80)
+        self.assertEqual(self.audit["summary"]["non_perfected_count"], 83)
 
     def test_tier4_scenario02_end_to_end_budget_compensated_admission_replay(self):
         """Scenario 2: Complete multi-round budget compensation simulation with positive costs."""
@@ -1627,8 +1627,8 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
             for thm_name, axioms in rec["dependencies"].items():
                 self.assertNotIn("sorryAx", axioms)
                 self.assertNotIn("Classical.choice", axioms)
-        self.assertEqual(len(self.dag["lean_inventory"]), 298)
-        self.assertEqual(total_thms, 8805)
+        self.assertEqual(len(self.dag["lean_inventory"]), 302)
+        self.assertEqual(total_thms, 8904)
 
         # 3. Open bridge obligations remain conditional
         open_obligations = {

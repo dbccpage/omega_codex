@@ -1485,6 +1485,27 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("WitnessedDifference.PointingFloor",),
     },
+    # Rungs 1 and 2 of the Codex spine (OWE-44, two-ness, pointing as data, OWE-45).
+    "WitnessedDifference.LocatedCellPrices": {
+        "namespace": "WitnessedDifference.LocatedCellPrices.",
+        "allowed_axioms": {"propext"},
+        "imports": ("WitnessedDifference.PointingFloor",),
+    },
+    "WitnessedDifference.TwonessSupply": {
+        "namespace": "WitnessedDifference.TwonessSupply.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.LocatedCellPrices",),
+    },
+    "WitnessedDifference.PointingExtraction": {
+        "namespace": "WitnessedDifference.PointingExtraction.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.LocatedCellPrices",),
+    },
+    "WitnessedDifference.HornAbovePointConverse": {
+        "namespace": "WitnessedDifference.HornAbovePointConverse.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("HornSoundnessTransfer",),
+    },
     "WitnessedDifference.TsirelsonOperatorSOS": {
         "namespace": "WitnessedDifference.TsirelsonOperatorSOS.",
         "allowed_axioms": {"propext", "Quot.sound"},
@@ -1820,6 +1841,10 @@ RECEIPTS = {
     "WitnessedDifference.PointingFloor": "docs/wdp_pointing_floor_verification.json",
     "WitnessedDifference.MorphismClasses": "docs/wdp_morphism_classes_verification.json",
     "WitnessedDifference.Beginning": "docs/wdp_beginning_verification.json",
+    "WitnessedDifference.LocatedCellPrices": "docs/wdp_located_cell_prices_verification.json",
+    "WitnessedDifference.TwonessSupply": "docs/wdp_twoness_supply_verification.json",
+    "WitnessedDifference.PointingExtraction": "docs/wdp_pointing_extraction_verification.json",
+    "WitnessedDifference.HornAbovePointConverse": "docs/wdp_horn_above_point_converse_verification.json",
     "WitnessedDifference.TsirelsonOperatorSOS": "docs/wdp_tsirelson_operator_sos_verification.json",
     "WitnessedDifference.NoCloningStorage": "docs/wdp_no_cloning_storage_verification.json",
     "WitnessedDifference.LocalTomographyTensor": "docs/wdp_local_tomography_tensor_verification.json",

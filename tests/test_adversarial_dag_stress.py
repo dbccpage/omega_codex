@@ -51,10 +51,10 @@ class AdversarialDagStressBase(unittest.TestCase):
         revert_fn(self.data)
         recovered = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(recovered["valid"])
-        self.assertEqual(recovered["total_nodes"], 490)
-        self.assertEqual(recovered["total_edges"], 1536)
-        self.assertEqual(recovered["requires_admission_edges"], 604)
-        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 411, "OWED": 69, "IMAGINED": 10})
+        self.assertEqual(recovered["total_nodes"], 497)
+        self.assertEqual(recovered["total_edges"], 1565)
+        self.assertEqual(recovered["requires_admission_edges"], 612)
+        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 415, "OWED": 72, "IMAGINED": 10})
         # Exact deep equality audit: data must be identical to canonical
         self.assertEqual(self.data, self.canonical_data)
 
@@ -345,7 +345,7 @@ class AdversarialCensusAndStatusTests(AdversarialDagStressBase):
         self.assert_adversarial_break_and_recover(
             mut,
             rev,
-            r"Bucket count mismatch for OWED: declared=11, actual=69",
+            r"Bucket count mismatch for OWED: declared=11, actual=72",
         )
 
     def test_imagined_bucket_count_tampering_fails(self) -> None:

@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 490 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 404 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 80 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 497 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 404 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 87 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 404 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 64 open bridge obligations (OWE-05 through OWE-17)."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 67 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,34 +21,34 @@
     ]
   },
   "summary": {
-    "total_nodes": 490,
+    "total_nodes": 497,
     "perfected_count": 404,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 80,
+    "non_perfected_count": 87,
     "bucket_counts": {
-      "DERIVED": 411,
-      "OWED": 69,
+      "DERIVED": 415,
+      "OWED": 72,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 410,
+      "lean_verified": 414,
       "lean_partial": 3,
-      "lean_missing": 77,
-      "python_verified": 425,
-      "python_missing": 65,
-      "gated_nodes": 145,
+      "lean_missing": 80,
+      "python_verified": 429,
+      "python_missing": 68,
+      "gated_nodes": 149,
       "gated_execution_verified": 145,
       "rust_mechanized": 42,
-      "prose_documented": 490,
-      "prose_missing": 0,
-      "nodes_with_ungated_checks": 425
+      "prose_documented": 494,
+      "prose_missing": 3,
+      "nodes_with_ungated_checks": 429
     },
-    "lean_formalized_total_theorems": 8805,
-    "lean_formalized_total_modules": 298,
-    "python_unique_check_scripts": 239,
-    "python_mechanized_nodes_count": 425,
+    "lean_formalized_total_theorems": 8904,
+    "lean_formalized_total_modules": 302,
+    "python_unique_check_scripts": 243,
+    "python_mechanized_nodes_count": 429,
     "rust_verified": true,
-    "rust_files_present": 5,
+    "rust_files_present": 12,
     "rust_mechanized_nodes_count": 42
   },
   "perfected_nodes": [
@@ -545,7 +545,14 @@
     "OWE-113",
     "OWE-114",
     "OWE-115",
-    "OWE-116"
+    "OWE-116",
+    "DER-400",
+    "DER-401",
+    "DER-402",
+    "DER-403",
+    "OWE-200",
+    "OWE-201",
+    "OWE-202"
   ],
   "nodes": [
     {
@@ -49864,6 +49871,625 @@
         "defines_admissions": [
           "discrete_fisher_form_open_items"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-400",
+      "code": "LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: tests/test_located_cell_prices_mutations.py (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LocatedCellPrices",
+          "source_file": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+          "receipt_file": "docs/wdp_located_cell_prices_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 37,
+          "theorems": [
+            "boolComp_em",
+            "boolComp_uniqueChoice",
+            "boolComp_of_em_uniqueChoice",
+            "boolComp_iff",
+            "boolComp_of_decision",
+            "uniqueChoiceBool_iff_decided_readout",
+            "located_of_boolComp",
+            "lvlR_edge",
+            "lvlR_irrefl",
+            "lvlR_read",
+            "lvlS_read",
+            "lvlR_cotrans",
+            "encO_a",
+            "encO_f",
+            "encS_bs",
+            "twoR_irrefl",
+            "encTwo_bc",
+            "cell_bc_bl_em",
+            "char_of_located_lvlR",
+            "char_of_located_lvlS",
+            "cell_a_bl_iff",
+            "cell_bs_bl_iff",
+            "cell_bc_bl_iff",
+            "cell_f_bl_iff",
+            "open_cells_priced",
+            "open_cells_give_em",
+            "bl_iff_located_of_a",
+            "edge_located_iff",
+            "edge_located_schema_em",
+            "sumView_apart",
+            "located_schema_iff_negBoolComp",
+            "negBoolComp_wlem",
+            "negBoolComp_uniqueChoice",
+            "negBoolComp_of_wlem_uniqueChoice",
+            "negBoolComp_iff",
+            "located_schema_iff",
+            "negBoolComp_of_boolComp"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_located_cell_prices_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_located_cell_prices_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "status": "GATED_NO_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/06_wdp/der_400_located_cell_prices_boolean_comprehension.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-401",
+      "code": "TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: tests/test_twoness_supply_mutations.py (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TwonessSupply",
+          "source_file": "lean4/WitnessedDifference/TwonessSupply.lean",
+          "receipt_file": "docs/wdp_twoness_supply_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 34,
+          "theorems": [
+            "not_two_of_atMostOne",
+            "ne_iff_pred_separates",
+            "ne_iff_irrefl_related",
+            "ne_iff_readout",
+            "ne_iff_bool_embeds",
+            "floor_supply_iff_bool_embeds",
+            "two_iff_bool_embeds",
+            "ne_reflected",
+            "atMostOne_image",
+            "atMostOne_of_onto",
+            "two_of_onto",
+            "no_irrefl_related_of_atMostOne",
+            "loop_terminal",
+            "one_point_quotient",
+            "two_reflected_by_hom",
+            "forward_property_holds_of_loop",
+            "two_not_from_forward_property",
+            "interp_atMostOne",
+            "no_floor_on_code",
+            "atMostOne_subtype",
+            "atMostOne_quot",
+            "atMostOne_sigma",
+            "atMostOne_pi",
+            "sum_two",
+            "option_two",
+            "bool_two",
+            "prop_two",
+            "unit_ne_empty",
+            "propSetting_a",
+            "label_ends_irrefl_iff",
+            "label_ends_need_two",
+            "boolSeparation_wlem",
+            "boolSeparation_of_boolComp",
+            "bool_separates_of_decidableEq"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_twoness_supply_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_twoness_supply_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "status": "GATED_NO_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S1_off_diagonal_pair_witness"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-402",
+      "code": "POINTING-EXTRACTION-UNIQUE-CHOICE",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: tests/test_pointing_extraction_mutations.py (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PointingExtraction",
+          "source_file": "lean4/WitnessedDifference/PointingExtraction.lean",
+          "receipt_file": "docs/wdp_pointing_extraction_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "singleEdge_irrefl",
+            "singleEdge_pair_unique",
+            "singleEdge_edge",
+            "pointingExtraction_of_uniqueChoice",
+            "optR_singleEdge",
+            "getSome_spec",
+            "uniqueChoice_of_pointingExtraction",
+            "pointingExtraction_iff_uniqueChoice",
+            "uniqueChoice_bool",
+            "one_occurrence_pointing",
+            "one_occurrence_singleEdge_iff",
+            "mem_pairs",
+            "firstEdge_finds",
+            "firstEdge_is_pointing"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_pointing_extraction_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_pointing_extraction_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "status": "GATED_NO_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/06_wdp/der_402_pointing_extraction_unique_choice.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-403",
+      "code": "HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: tests/test_horn_above_point_converse_mutations.py (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.HornAbovePointConverse",
+          "source_file": "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+          "receipt_file": "docs/wdp_horn_above_point_converse_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "bool_pair_search",
+            "clause_search",
+            "set_search",
+            "exists_violation",
+            "atom_transfer",
+            "upd_keeps",
+            "falseCount_upd_lt",
+            "below_upd",
+            "one_round",
+            "search_ends",
+            "seed_below",
+            "transfers_above_point_imp_entails_forces_singleton",
+            "transfers_above_point_iff_entails_forces_singleton",
+            "predicate_carrier_instance"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_horn_above_point_converse_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_horn_above_point_converse_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "status": "GATED_NO_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/06_wdp/der_403_horn_above_point_converse_every_carrier.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-200",
+      "code": "SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-200). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "MISSING",
+          "doc_files_count": 0,
+          "doc_files": [],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": false
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-201",
+      "code": "SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-201). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "MISSING",
+          "doc_files_count": 0,
+          "doc_files": [],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": false
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-202",
+      "code": "SPINE-R1-UNORDERED-POINTING-EXTRACTION",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-202). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "MISSING",
+          "doc_files_count": 0,
+          "doc_files": [],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": false
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     }

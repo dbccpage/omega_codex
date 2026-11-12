@@ -1,31 +1,31 @@
-# Two-Person Adversarial Test Gap Catalog across 490 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 497 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 490 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 497 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 490 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 497 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 490 | 100.0% |
-| Unconditionally Perfected Nodes | 404 | 82.4% |
+| Total Derivation DAG Nodes Audited | 497 | 100.0% |
+| Unconditionally Perfected Nodes | 404 | 81.3% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 80 | 16.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 87 | 17.5% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2238 | N/A |
-| Total Missing Integration Test Prescriptions | 1758 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1591 | N/A |
-| Total Missing Mutation Test Prescriptions | 1847 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7434** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2260 | N/A |
+| Total Missing Integration Test Prescriptions | 1780 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1606 | N/A |
+| Total Missing Mutation Test Prescriptions | 1868 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7514** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 145 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 26 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 30 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
@@ -2879,7 +2879,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (14 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (18 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -3544,6 +3544,194 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `tests/test_beginning_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-400` — LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION: Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 37 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_located_cell_prices_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.LocatedCellPrices (27 with no axiom, 10 with propext; no Classical.choice). Each of the four cells into ...
+- Prose vs code gap: Node statement follows the module docstring. Section A of research/involution_primitive/WirPrimitiveChecks.lean is taken over with its proofs; the joint stateme...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 37 Lean theorems in WitnessedDifference.LocatedCellPrices (27 with no axiom, 10 with propext; no Classical.choice). Each of the four cells into Bl, quantified over every Setting, is stated as equivalent to BoolComp, and BoolComp as EM together with UniqueChoiceBool. These are prices. No cell is derived free, none is refuted, and priced is not independent: no statement that the principles lack a derivation in the host is carried (OWE-200).
+- *Prose vs Code*: Node statement follows the module docstring. Section A of research/involution_primitive/WirPrimitiveChecks.lean is taken over with its proofs; the joint statement, the decided-proposition readout and the block on the schema of DER-90 are added. The phrase 'closed as priced' in prose means reduced to a named principle and nothing more.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host with Bool. EM, BoolComp, UniqueChoiceBool and NegBoolComp are definitions that occur as one side of an equivalence, as a conclusion, or as a named hypothesis. Not carried: the host status of any of them (OWE-200); a price for one fixed non-decidable setting beyond bl_iff_located_of_a.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 4.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A Lean statement separating EM from UniqueChoiceBool or relating them
+- [Adversary 1 - Formal Soundness] the converse of boolComp_of_decision in a stated form.
+- [Adversary 2 - Mechanization] A Lean statement separating or relating EM and UniqueChoiceBool.
+- [Adversary 2 - Mechanization] The converse of boolComp_of_decision in a stated form.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The Rust mirror (spine::supply::der_400) runs on carriers of at most 4 points, where every relation is decidable and the four cells hold by computation; it tests the encodings and the read-back and says nothing about the equivalence with BoolComp.
+- [Adversary 1 - Formal Soundness] No update of the DER-103 status table kind, which still lists the four cells as OPEN.
+- [Adversary 2 - Mechanization] A check of the equivalence with BoolComp beyond decidable carriers; the Rust mirror cannot give one.
+- [Adversary 2 - Mechanization] Update of the DER-103 status table for the four cells.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) No Python finite check and no docs/wdp page for this module; the receipt and the derivation paper are the only records.
+- [Adversary 2 - Mechanization] A Python finite check and a docs/wdp page for the module.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) The 7 statement mutants change statements and definitions; none removes a hypothesis from the encoding lemmas (lvlR_cotrans without EM), and none mutates the Setting fields of encO, encS, encTwo.
+- [Adversary 2 - Mechanization] Hypothesis-removal mutants of the encoding lemmas.
+- [Adversary 2 - Mechanization] Mutants of the Setting fields of encO, encS, encTwo.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_located_cell_prices_mutations.py`: `GATED_NO_RECEIPT` (insufficient)
+
+---
+
+#### `DER-401` — TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES: Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 34 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_twoness_supply_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 34 Lean theorems in WitnessedDifference.TwonessSupply (29 with no axiom, 1 with propext, 4 with Quot.sound through funext; no Classical.choice)....
+- Prose vs code gap: Node statement follows the module docstring. 'No-go' in prose is the conjunction of the three class statements; it is not a statement about every construction o...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 34 Lean theorems in WitnessedDifference.TwonessSupply (29 with no axiom, 1 with propext, 4 with Quot.sound through funext; no Classical.choice). The statements that two distinct points are not obtained are each relative to one of three stated comparison classes: maps, properties kept forward along the morphisms of DER-102, and the formers Unit, Empty, product, function space, subtype, quotient, dependent pair and dependent function. Two-ness is not derived from less.
+- *Prose vs Code*: Node statement follows the module docstring. 'No-go' in prose is the conjunction of the three class statements; it is not a statement about every construction of the host (OWE-201). propSetting_a is a swap of supply (False and True in Prop for false and true in Bool), not a derivation.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host, S1_off_diagonal_pair_witness. The comparison classes are chosen. The host facts sum_two, prop_two, bool_two, option_two are where two distinct points enter. Not carried: the converse of boolSeparation_wlem; properties reflected along morphisms; any syntactic universe of all host formers.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 9, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A Code with a dependent former and its interpretation lemma, in place of the four separate closure lemmas
+- [Adversary 1 - Formal Soundness] the converse of boolSeparation_wlem or a stated price for it.
+- [Adversary 2 - Mechanization] A Code with a dependent former and its interpretation lemma.
+- [Adversary 2 - Mechanization] The converse of boolSeparation_wlem or a stated price for it.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The Rust mirror (spine::supply::der_401) checks the five forms on carriers of at most 3 points and the closure by cardinality to code depth 2; class 2 as a statement over all properties has no finite mirror.
+- [Adversary 1 - Formal Soundness] No comparison with WitnessedDifference.TwoNessFloor, whose name is close and whose subject (event counts of replay histories) is different.
+- [Adversary 2 - Mechanization] A finite mirror of class 2 over a stated finite family of properties.
+- [Adversary 2 - Mechanization] Comparison note with WitnessedDifference.TwoNessFloor.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] No Python finite check and no docs/wdp page
+- [Adversary 1 - Formal Soundness] the spine entry of rung 1 is the only place the result is used.
+- [Adversary 2 - Mechanization] A Python finite check and a docs/wdp page for the module.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] The 7 statement mutants do not include one that adds a sum constructor to Code, the change the closure is stated to exclude
+- [Adversary 1 - Formal Soundness] no mutant of collapse or of the hypothesis of forward_property_holds_of_loop.
+- [Adversary 2 - Mechanization] A mutant adding a sum constructor to Code.
+- [Adversary 2 - Mechanization] Mutants of collapse and of the hypothesis of forward_property_holds_of_loop.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_twoness_supply_mutations.py`: `GATED_NO_RECEIPT` (insufficient)
+
+---
+
+#### `DER-402` — POINTING-EXTRACTION-UNIQUE-CHOICE: Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_pointing_extraction_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 14 Lean theorems in WitnessedDifference.PointingExtraction (11 with no axiom, 3 with propext and Quot.sound from core list lemmas; no Classical....
+- Prose vs code gap: Node statement follows the module docstring. 'Costs nothing' refers to two cases where the data are supplied: the end maps of a one-occurrence quiver, or a Bool...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 14 Lean theorems in WitnessedDifference.PointingExtraction (11 with no axiom, 3 with propext and Quot.sound from core list lemmas; no Classical.choice). Extraction of the pointing of a single-edge relation as a function, over every carrier, is stated as equivalent to UniqueChoice. This is a price and priced is not independent: nothing says UniqueChoice lacks a derivation in the host (OWE-200).
+- *Prose vs Code*: Node statement follows the module docstring. 'Costs nothing' refers to two cases where the data are supplied: the end maps of a one-occurrence quiver, or a Boolean table with an enumeration of the carrier. The equivalence is for the schema over every carrier; no price is stated for one fixed carrier.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. UniqueChoice and PointingExtraction are definitions. SingleEdge requires distinct points. Not carried: the unordered case (OWE-202); extraction for a located relation on a carrier with no enumeration.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A statement of the price on one fixed carrier such as Bool
+- [Adversary 1 - Formal Soundness] extraction for a located relation with a supplied enumeration stated through Located of DER-90.
+- [Adversary 2 - Mechanization] The price on one fixed carrier.
+- [Adversary 2 - Mechanization] Extraction for a located relation with a supplied enumeration, stated through Located of DER-90.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The Rust mirror (spine::supply::der_402) runs the search on relations of at most 3 points and the optR construction on rows of at most 4 values; there both sides of the equivalence hold by search, so the equivalence itself is not tested.
+- [Adversary 1 - Formal Soundness] No seam to direction_not_recovered of DER-331.
+- [Adversary 2 - Mechanization] A check of the equivalence with UniqueChoice beyond finite tables; the Rust mirror cannot give one.
+- [Adversary 2 - Mechanization] Seam to direction_not_recovered of DER-331.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) No Python finite check and no docs/wdp page for this module.
+- [Adversary 2 - Mechanization] A Python finite check and a docs/wdp page for the module.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] The 6 statement mutants do not mutate getSome or pairs
+- [Adversary 1 - Formal Soundness] no mutant drops the totality or the single-valuedness hypothesis of UniqueChoice.
+- [Adversary 2 - Mechanization] Mutants of getSome and pairs.
+- [Adversary 2 - Mechanization] Mutants dropping totality or single-valuedness from UniqueChoice.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_pointing_extraction_mutations.py`: `GATED_NO_RECEIPT` (insufficient)
+
+---
+
+#### `DER-403` — HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER: Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_horn_above_point_converse_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 14 Lean theorems in WitnessedDifference.HornAbovePointConverse (6 with no axiom, 2 with propext, 6 with propext and Quot.sound through simp; no ...
+- Prose vs code gap: Node statement follows the module docstring. The case split on x = y is replaced by a search over Boolean tables on Bool; the bound of four entries is a feature...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 14 Lean theorems in WitnessedDifference.HornAbovePointConverse (6 with no axiom, 2 with propext, 6 with propext and Quot.sound through simp; no Classical.choice). The converse of the above-point identification is stated for every carrier in Type with no DecidableEq argument. The result is about the two-variable Horn grammar of DER-112 and nothing wider.
+- *Prose vs Code*: Node statement follows the module docstring. The case split on x = y is replaced by a search over Boolean tables on Bool; the bound of four entries is a feature of that two-point test carrier and is not stated as a minimum.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host; the grammar of DER-112 (two variables, five atoms, falsum, bodies as lists, carriers in Type). Not carried: grammars with more variables or other atoms; carriers in other universes.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A Lean fixture with a clause set that needs all three added entries
+- [Adversary 1 - Formal Soundness] the statement for carriers in Sort or in a higher universe.
+- [Adversary 2 - Mechanization] A Lean fixture with a clause set that needs all three added entries.
+- [Adversary 2 - Mechanization] The statement for carriers in another universe.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The Rust mirror (spine::supply::der_403) enumerates single clauses and unordered pairs of the 192-clause grammar with bodies as sets (18,528 sets) on carriers of at most 3 points; sets of three or more clauses and bodies with repeated atoms are not enumerated.
+- [Adversary 1 - Formal Soundness] The docstring of HornSoundnessTransfer still says the converse without the instance is not carried.
+- [Adversary 2 - Mechanization] Rust enumeration of clause sets with three or more clauses and of list bodies with repeats.
+- [Adversary 2 - Mechanization] Update of the HornSoundnessTransfer docstring, which still records the converse as not carried.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) No Python finite check and no docs/wdp page for this module.
+- [Adversary 2 - Mechanization] A Python finite check and a docs/wdp page for the module.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] The 7 statement mutants do not mutate the decidability instances atomDec and headDec
+- [Adversary 1 - Formal Soundness] no mutant weakens TransfersAbovePoint in the hypothesis.
+- [Adversary 2 - Mechanization] Mutants of the decidability instances atomDec and headDec.
+- [Adversary 2 - Mechanization] A mutant weakening TransfersAbovePoint in the hypothesis.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_horn_above_point_converse_mutations.py`: `GATED_NO_RECEIPT` (insufficient)
 
 ---
 
@@ -5792,7 +5980,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (64 Nodes)
+### Layer: 6_OWED_BRIDGES (67 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -8801,6 +8989,123 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) A price for the forward and mean remainders that a changed remainder formula would fail.
 - [Adversary 2 - Mechanization] A price for the forward and mean remainders.
+
+---
+
+#### `OWE-200` — SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS: Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement. DER-400 and DER-402 reduce their cells and the extraction to EM, WLEM, BoolComp, UniqueChoice and UniqueChoiceBool. Whether ...
+- Prose vs code gap: Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. Until it is met, 'priced' must not be read as 'independen...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement. DER-400 and DER-402 reduce their cells and the extraction to EM, WLEM, BoolComp, UniqueChoice and UniqueChoiceBool. Whether any of these is derivable, refutable or independent in Lean core without choice is a statement about the host and is not carried.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. Until it is met, 'priced' must not be read as 'independent' or as 'not derivable'.
+- *Boundaries & Assumptions*: Admission: none beyond S0_lean_core_host. A citation of a metatheorem about a different system does not discharge it unless the system is shown to be the host used here.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A stated model or interpretation, with its source, in which one of the principles fails for the host's rules.
+- [Adversary 2 - Mechanization] A stated model or interpretation, with its source, in which one of the principles fails for the host's rules.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A record of which principles follow from Classical.choice in the host, kept apart from the modules that avoid it.
+- [Adversary 2 - Mechanization] A record of which principles follow from Classical.choice in the host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A status line per principle in docs/codex_spine.md once a source is recorded.
+- [Adversary 2 - Mechanization] A status line per principle in docs/codex_spine.md.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) None applies before a statement exists.
+- [Adversary 2 - Mechanization] None applies before a statement exists.
+
+---
+
+#### `OWE-201` — SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES: Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement. DER-401 covers three comparison classes. A statement covering every construction of the host from a supply with at most one ...
+- Prose vs code gap: Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. DER-401 lists sum, Prop and two-constructor inductives as...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement. DER-401 covers three comparison classes. A statement covering every construction of the host from a supply with at most one point is not carried, so two distinct points stay borrowed from the host on rung 1.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. DER-401 lists sum, Prop and two-constructor inductives as places where two points enter and does not say there are no others.
+- *Boundaries & Assumptions*: Admission: none beyond S0_lean_core_host and S1_off_diagonal_pair_witness. Adding formers to the closure list one by one does not discharge it; a stated universe of formers with an interpretation lemma, or a recorded obstruction, does.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A coded universe with dependent formers and an interpretation lemma for at-most-one-point supplies.
+- [Adversary 2 - Mechanization] A coded universe with dependent formers and an interpretation lemma.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A list of every host former not covered by DER-401 with, for each, whether it yields two points from a one-point supply.
+- [Adversary 2 - Mechanization] A list of every host former not covered by DER-401 with its outcome on a one-point supply.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) The rung 1 entry of docs/codex_spine.md naming this node as what keeps the status at borrowed.
+- [Adversary 2 - Mechanization] The rung 1 entry of docs/codex_spine.md naming this node.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) None applies before a statement exists.
+- [Adversary 2 - Mechanization] None applies before a statement exists.
+
+---
+
+#### `OWE-202` — SPINE-R1-UNORDERED-POINTING-EXTRACTION: Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement. DER-402 prices the ordered case only. For a relation holding exactly at (a, b) and (b, a) the pair is fixed up to exchange, ...
+- Prose vs code gap: Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. direction_not_recovered of DER-331 bears on it and does n...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement. DER-402 prices the ordered case only. For a relation holding exactly at (a, b) and (b, a) the pair is fixed up to exchange, and producing an ordered pair is a selection and not a unique choice.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. direction_not_recovered of DER-331 bears on it and does not price it.
+- *Boundaries & Assumptions*: Admission: none beyond S0_lean_core_host. Supplying an order on the carrier, or a chosen end, as an input does not discharge it.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A definition of the unordered single-pair relation and of extraction into the two-element quotient.
+- [Adversary 2 - Mechanization] A definition of the unordered single-pair relation and of extraction into the two-element quotient.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) The relation of the unordered price to UniqueChoice of DER-402 and to the exchange of DER-330.
+- [Adversary 2 - Mechanization] The relation of the unordered price to UniqueChoice of DER-402 and to the exchange of DER-330.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A finite mirror on carriers of at most 3 points once a statement exists.
+- [Adversary 2 - Mechanization] A finite mirror on carriers of at most 3 points once a statement exists.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) None applies before a statement exists.
+- [Adversary 2 - Mechanization] None applies before a statement exists.
 
 ---
 
@@ -23336,6 +23641,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
 | `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 4 | 4 | 2 | 4 | **14** |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-400` | `LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 37 | NO | 4 | 4 | 2 | 3 | **13** |
+| `DER-401` | `TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 34 | NO | 4 | 4 | 3 | 4 | **15** |
+| `DER-402` | `POINTING-EXTRACTION-UNIQUE-CHOICE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 14 | NO | 4 | 4 | 2 | 4 | **14** |
+| `DER-403` | `HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 14 | NO | 4 | 4 | 2 | 4 | **14** |
+| `OWE-200` | `SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-201` | `SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-202` | `SPINE-R1-UNORDERED-POINTING-EXTRACTION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

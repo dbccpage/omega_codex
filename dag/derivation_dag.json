@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 411 derived results (checked by 8805 constructive Lean 4.33.0 theorems across 298 modules with 100% theorem coverage and Python 3 standard-library check scripts), 69 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 64 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 490-node derivation DAG is explicitly typed as DERIVED (411), OWED (69), or IMAGINED (10), all 8805 theorems across 298 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 415 derived results (checked by 8904 constructive Lean 4.33.0 theorems across 302 modules with 100% theorem coverage and Python 3 standard-library check scripts), 72 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 67 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 497-node derivation DAG is explicitly typed as DERIVED (415), OWED (72), or IMAGINED (10), all 8904 theorems across 302 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 411,
+      "count": 415,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 69,
+      "count": 72,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -3039,6 +3039,45 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.LocatedCellPrices",
+      "source": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+      "receipt": "docs/wdp_located_cell_prices_verification.json",
+      "theorems_checked": 37,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TwonessSupply",
+      "source": "lean4/WitnessedDifference/TwonessSupply.lean",
+      "receipt": "docs/wdp_twoness_supply_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PointingExtraction",
+      "source": "lean4/WitnessedDifference/PointingExtraction.lean",
+      "receipt": "docs/wdp_pointing_extraction_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.HornAbovePointConverse",
+      "source": "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+      "receipt": "docs/wdp_horn_above_point_converse_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -3630,7 +3669,10 @@
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md"
         ],
-        "lean_module": "TorsorAndOperations"
+        "lean_module": "TorsorAndOperations",
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -3677,7 +3719,10 @@
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md"
         ],
-        "lean_module": "TorsorAndOperations"
+        "lean_module": "TorsorAndOperations",
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -3733,7 +3778,10 @@
           "audit/2026-11-05_minimal_chain/4_priced_containers.md",
           "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md"
         ],
-        "lean_module": "MirrorNonIdentification"
+        "lean_module": "MirrorNonIdentification",
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -3834,7 +3882,10 @@
           "audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md",
           "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md"
         ],
-        "lean_module": "ZeroEquivalence"
+        "lean_module": "ZeroEquivalence",
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -4555,6 +4606,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_21_slice_ix_profile_preorder_equivalence_bridge.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       },
       "defines_admissions": []
@@ -5831,6 +5885,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       },
       "defines_admissions": []
@@ -5879,6 +5936,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_46_wdp_primitive_context_floor_separation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       },
       "defines_admissions": []
@@ -8534,6 +8594,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -8587,6 +8650,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -10477,6 +10543,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -13053,6 +13122,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0452_identity_is_index_not_profile.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -13118,6 +13190,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0453_minimal_or_initial_refused.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -16438,6 +16513,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0627_wdp_gb02_foundational_bridges_inscription_apartness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -16633,6 +16711,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -16700,6 +16781,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0631_wdp_gb06_primitive_context_floor_mask_plugging.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -21314,6 +21398,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0691_executable_reasoning_boolean_horn_derivations_and_soundness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -21968,6 +22055,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0700_tolerance_adapter_pseudometric_laws_and_non_transitivity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -22100,6 +22190,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0702_witnessed_reasoning_horn_closure_completeness_and_soundness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -22194,6 +22287,9 @@
           "docs/occurrence_ladder.md",
           "docs/research_map.md",
           "dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -22238,6 +22334,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -22458,6 +22557,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -23393,6 +23495,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -23570,6 +23675,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -23620,6 +23728,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -24211,6 +24322,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -24920,6 +25034,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -25888,6 +26005,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -25995,6 +26115,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -27723,6 +27846,9 @@
         ],
         "doc_refs": [
           "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -28748,7 +28874,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The four implications into the located reading Bl of the nine readings, in core logic",
-      "statement": "OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -> Bl S, Bs S -> Bl S, Bc S -> Bl S and F S -> Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; research/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell.",
+      "statement": "OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -> Bl S, Bs S -> Bl S, Bc S -> Bl S and F S -> Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; research/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell. Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.",
       "research_map_refs": [
         "N03",
         "N04"
@@ -28777,7 +28903,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Converse of the above-point identification for Horn clause sets without decidable equality",
-      "statement": "OWED: For every ClauseSet phi of HornSoundnessTransfer with TransfersAbovePoint phi, every carrier alpha : Type (no DecidableEq argument), and every relation r on alpha with Holds r phi, show ClauseHolds r forcesSingleton (the clause r x x -> x = y). Carried today in HornSoundnessTransfer (DER-112): transfers_above_point_of_entails_forces_singleton (the forward direction, on every type), transfers_above_point_iff, forcesSingleton_holds_iff_of_decidableEq and transfers_above_point_imp_entails_forces_singleton (the converse, with an explicit DecidableEq alpha), and the Bool instance bool_converse_fixture. Without the instance the module states the converse is neither carried nor refuted. Source: 19L57G1@217130a research/s9_obligations/lean/S9Obligations/AxiomLattice.lean (the converse with DecidableEq; carriers without decidable identity are named there as an unclosed residual); the HornSoundnessTransfer docstring. Admission: decidable equality on the carrier (a case split on x = y without a classical principle), as an explicit instance argument. Discharge: a core-only Lean theorem of the stated shape with no instance, or a carried reduction of the statement to a named principle about equality (for example stability of equality, not not (x = y) implies x = y, on every type) with that principle's status carried.",
+      "statement": "OWED: For every ClauseSet phi of HornSoundnessTransfer with TransfersAbovePoint phi, every carrier alpha : Type (no DecidableEq argument), and every relation r on alpha with Holds r phi, show ClauseHolds r forcesSingleton (the clause r x x -> x = y). Carried today in HornSoundnessTransfer (DER-112): transfers_above_point_of_entails_forces_singleton (the forward direction, on every type), transfers_above_point_iff, forcesSingleton_holds_iff_of_decidableEq and transfers_above_point_imp_entails_forces_singleton (the converse, with an explicit DecidableEq alpha), and the Bool instance bool_converse_fixture. Without the instance the module states the converse is neither carried nor refuted. Source: 19L57G1@217130a research/s9_obligations/lean/S9Obligations/AxiomLattice.lean (the converse with DecidableEq; carriers without decidable identity are named there as an unclosed residual); the HornSoundnessTransfer docstring. Admission: decidable equality on the carrier (a case split on x = y without a classical principle), as an explicit instance argument. Discharge: a core-only Lean theorem of the stated shape with no instance, or a carried reduction of the statement to a named principle about equality (for example stability of equality, not not (x = y) implies x = y, on every type) with that principle's status carried. Discharge recorded 2026-11-12 (DER-403, WitnessedDifference.HornAbovePointConverse): transfers_above_point_imp_entails_forces_singleton holds for every carrier alpha : Type with no DecidableEq argument, with axioms propext and Quot.sound. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a discharged obligation.",
       "research_map_refs": [
         "N03"
       ],
@@ -29414,6 +29540,9 @@
         "doc_refs": [
           "dag/derivations/07_computation/der_183_boole_from_difference.md",
           "research/integration/computation_2026-11-11/REPORT.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -30981,6 +31110,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_exchange_sign_character.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -33528,6 +33660,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_pointing_floor.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -33810,6 +33945,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_morphism_classes.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -33880,6 +34018,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_beginning.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -34714,6 +34855,300 @@
           "docs/wdp_discrete_fisher.md"
         ]
       }
+    },
+    {
+      "id": "DER-400",
+      "code": "LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool",
+      "statement": "In lean4/WitnessedDifference/LocatedCellPrices.lean (formal distinction only): with EM (excluded middle over Prop), BoolComp (every predicate on every type has a Boolean characteristic function) and UniqueChoiceBool (a total single-valued relation into Bool is the graph of a function) as definitions, BoolComp is EM together with UniqueChoiceBool (boolComp_iff); each of the four implications into reading Bl that DER-103 leaves OPEN, quantified over every Setting, is equivalent to BoolComp (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, jointly open_cells_priced); UniqueChoiceBool is a Boolean readout of the decided propositions (uniqueChoiceBool_iff_decided_readout); the least relation on a pair is located exactly when identity with each endpoint has a Boolean characteristic function (edge_located_iff) and that, asked of every carrier with two distinct points, gives EM (edge_located_schema_em); locatedness of every observer apartness of DER-90 is equivalent to the weak law together with UniqueChoiceBool (located_schema_iff). PRICED, not derived free, not refuted; no statement that the principles lack a derivation in the host.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+        "lean_module": "WitnessedDifference.LocatedCellPrices",
+        "receipt_json": "docs/wdp_located_cell_prices_verification.json",
+        "lean_theorems": [
+          "boolComp_em",
+          "boolComp_uniqueChoice",
+          "boolComp_of_em_uniqueChoice",
+          "boolComp_iff",
+          "boolComp_of_decision",
+          "uniqueChoiceBool_iff_decided_readout",
+          "located_of_boolComp",
+          "lvlR_edge",
+          "lvlR_irrefl",
+          "lvlR_read",
+          "lvlS_read",
+          "lvlR_cotrans",
+          "encO_a",
+          "encO_f",
+          "encS_bs",
+          "twoR_irrefl",
+          "encTwo_bc",
+          "cell_bc_bl_em",
+          "char_of_located_lvlR",
+          "char_of_located_lvlS",
+          "cell_a_bl_iff",
+          "cell_bs_bl_iff",
+          "cell_bc_bl_iff",
+          "cell_f_bl_iff",
+          "open_cells_priced",
+          "open_cells_give_em",
+          "bl_iff_located_of_a",
+          "edge_located_iff",
+          "edge_located_schema_em",
+          "sumView_apart",
+          "located_schema_iff_negBoolComp",
+          "negBoolComp_wlem",
+          "negBoolComp_uniqueChoice",
+          "negBoolComp_of_wlem_uniqueChoice",
+          "negBoolComp_iff",
+          "located_schema_iff",
+          "negBoolComp_of_boolComp"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_located_cell_prices_mutations.py"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/supply.rs"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/06_wdp/der_400_located_cell_prices_boolean_comprehension.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-401",
+      "code": "TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers",
+      "statement": "In lean4/WitnessedDifference/TwonessSupply.lean (formal distinction only; every statement that something is not obtained is relative to a stated comparison class): for a pair a, b of one carrier, a != b is one proposition with: a predicate holds of a and not of b; an irreflexive relation relates a to b; a map into some type separates them; an injective map from Bool sends false to a and true to b (ne_iff_pred_separates, ne_iff_irrefl_related, ne_iff_readout, ne_iff_bool_embeds); a carrier has an irreflexive relation with a related pair exactly when Bool embeds in it (floor_supply_iff_bool_embeds). Class 1, maps: inequality is reflected by every map and a carrier with at most one point maps onto carriers with at most one point only (ne_reflected, atMostOne_image, atMostOne_of_onto, two_of_onto). Class 2, properties kept along the morphisms of DER-102: every pointed witnessed relation has exactly one morphism to the one-point reflexive object, onto (loop_terminal, one_point_quotient), so no such property holding of some object implies that the designated points differ (two_not_from_forward_property). Class 3, type formers: over a sort with at most one point, carriers coded by Unit, Empty, product and function space have at most one point (interp_atMostOne, no_floor_on_code), likewise subtypes, quotients, dependent pairs and dependent functions; the closure stops at sum, Prop and two-constructor inductives (sum_two, prop_two, bool_two, option_two). Reading A holds on Prop pointed at False, True with no inductive two-point type (propSetting_a): a supply swap. Unshared ends over a label sort are irreflexive exactly when the labels differ (label_ends_irrefl_iff). A Boolean map separating every distinct pair of every carrier gives WLEM and follows from BoolComp (boolSeparation_wlem, boolSeparation_of_boolComp). NO-GO in the three classes; two-ness is not derived from less; no statement about constructions outside the classes.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S1_off_diagonal_pair_witness"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TwonessSupply.lean",
+        "lean_module": "WitnessedDifference.TwonessSupply",
+        "receipt_json": "docs/wdp_twoness_supply_verification.json",
+        "lean_theorems": [
+          "not_two_of_atMostOne",
+          "ne_iff_pred_separates",
+          "ne_iff_irrefl_related",
+          "ne_iff_readout",
+          "ne_iff_bool_embeds",
+          "floor_supply_iff_bool_embeds",
+          "two_iff_bool_embeds",
+          "ne_reflected",
+          "atMostOne_image",
+          "atMostOne_of_onto",
+          "two_of_onto",
+          "no_irrefl_related_of_atMostOne",
+          "loop_terminal",
+          "one_point_quotient",
+          "two_reflected_by_hom",
+          "forward_property_holds_of_loop",
+          "two_not_from_forward_property",
+          "interp_atMostOne",
+          "no_floor_on_code",
+          "atMostOne_subtype",
+          "atMostOne_quot",
+          "atMostOne_sigma",
+          "atMostOne_pi",
+          "sum_two",
+          "option_two",
+          "bool_two",
+          "prop_two",
+          "unit_ne_empty",
+          "propSetting_a",
+          "label_ends_irrefl_iff",
+          "label_ends_need_two",
+          "boolSeparation_wlem",
+          "boolSeparation_of_boolComp",
+          "bool_separates_of_decidableEq"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_twoness_supply_mutations.py"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/supply.rs"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-402",
+      "code": "POINTING-EXTRACTION-UNIQUE-CHOICE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table",
+      "statement": "In lean4/WitnessedDifference/PointingExtraction.lean (formal distinction only): a relation is single-edge when it relates exactly one ordered pair of distinct points (SingleEdge, a proposition); such a relation is irreflexive and its pair is unique (singleEdge_irrefl, singleEdge_pair_unique). PointingExtraction (on every carrier, a function from single-edge relations to a related ordered pair) is equivalent to UniqueChoice (a total single-valued relation between two types is the graph of a function) (pointingExtraction_iff_uniqueChoice), and UniqueChoice gives UniqueChoiceBool (uniqueChoice_bool). Nothing is paid when the relation comes from a quiver with one occurrence, whose relation relates exactly the pair of its two end values (one_occurrence_pointing, one_occurrence_singleEdge_iff), or from a Boolean table on a carrier with a supplied enumeration, where a search returns the pair (firstEdge_finds, firstEdge_is_pointing). PRICED; the pointing is not produced as data from a proposition-valued single-edge relation; no statement that unique choice lacks a derivation in the host.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PointingExtraction.lean",
+        "lean_module": "WitnessedDifference.PointingExtraction",
+        "receipt_json": "docs/wdp_pointing_extraction_verification.json",
+        "lean_theorems": [
+          "singleEdge_irrefl",
+          "singleEdge_pair_unique",
+          "singleEdge_edge",
+          "pointingExtraction_of_uniqueChoice",
+          "optR_singleEdge",
+          "getSome_spec",
+          "uniqueChoice_of_pointingExtraction",
+          "pointingExtraction_iff_uniqueChoice",
+          "uniqueChoice_bool",
+          "one_occurrence_pointing",
+          "one_occurrence_singleEdge_iff",
+          "mem_pairs",
+          "firstEdge_finds",
+          "firstEdge_is_pointing"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_pointing_extraction_mutations.py"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/supply.rs"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/06_wdp/der_402_pointing_extraction_unique_choice.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-403",
+      "code": "HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality",
+      "statement": "In lean4/WitnessedDifference/HornAbovePointConverse.lean (formal distinction only, about the two-variable Horn grammar of DER-112): for every clause set phi with TransfersAbovePoint phi, every carrier alpha : Type with no DecidableEq argument, and every relation r on alpha with Holds r phi, the clause r x x -> x = y holds on r (transfers_above_point_imp_entails_forces_singleton); hence TransfersAbovePoint phi is equivalent to: on every type every model satisfies that clause (transfers_above_point_iff_entails_forces_singleton). The case split on x = y is replaced by a decidable search in the grammar: a Boolean table on Bool kept below the pullback of r along false to x, true to y is not a model, so some clause is violated at some pair (exists_violation); the head is falsum (absurd), the identity atom off the diagonal (x = y), or a relation atom that adds one entry (one_round); four entries bound the search (falseCount_upd_lt, search_ends). DERIVED; nothing about grammars with more variables, other atoms or carriers in other universes.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+        "lean_module": "WitnessedDifference.HornAbovePointConverse",
+        "receipt_json": "docs/wdp_horn_above_point_converse_verification.json",
+        "lean_theorems": [
+          "bool_pair_search",
+          "clause_search",
+          "set_search",
+          "exists_violation",
+          "atom_transfer",
+          "upd_keeps",
+          "falseCount_upd_lt",
+          "below_upd",
+          "one_round",
+          "search_ends",
+          "seed_below",
+          "transfers_above_point_imp_entails_forces_singleton",
+          "transfers_above_point_iff_entails_forces_singleton",
+          "predicate_carrier_instance"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_horn_above_point_converse_mutations.py"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/supply.rs"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/06_wdp/der_403_horn_above_point_converse_every_carrier.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-200",
+      "code": "SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS",
+      "title": "Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "statement": "OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {}
+    },
+    {
+      "id": "OWE-201",
+      "code": "SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES",
+      "title": "Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "statement": "OWED: DER-401 shows, in Lean core, that two-ness (a pair a != b, equivalently an embedded Bool) is not created by maps, by any property kept along the morphisms of DER-102 that holds of some object, or by the formers Unit, Empty, product, function space, subtype, quotient, dependent pair and dependent function over a sort with at most one point; and that it enters at sum, Prop and two-constructor inductives. Not carried: a statement covering every host construction, for example a syntactic universe closed under all formers of the host with an interpretation lemma, or a parametricity argument. Two-ness therefore stays borrowed from the host (OWE-01, OWE-02) on rung 1 of the spine, and DER-401 records where it can and cannot enter within the three stated classes.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {}
+    },
+    {
+      "id": "OWE-202",
+      "code": "SPINE-R1-UNORDERED-POINTING-EXTRACTION",
+      "title": "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "statement": "OWED: DER-402 prices the ordered case: producing the pointing (a, b) of a Prop-valued relation that holds exactly at (a, b) with a != b is equivalent to UniqueChoice, and costs nothing from a one-occurrence quiver or a Boolean table on an enumerated carrier. Not carried: the unordered case, where the relation holds exactly at (a, b) and (b, a); there the pair is determined only up to the exchange, and producing an ordered pair is a selection, not a unique choice. Discharge: a Lean statement of the price of the unordered extraction (for example as unique choice into the two-element quotient together with a selection principle), or a recorded obstruction.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {}
     }
   ],
   "edges": [
@@ -43932,6 +44367,180 @@
       "to": "OWE-116",
       "kind": "motivates_bridge",
       "note": "the step is stated for a chain of integers and the three forms term by term; the source text, the closed ring, the quotient, the particle form, the choice of form and every limit stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-400",
+      "kind": "requires_admission",
+      "note": "DER-400 uses OWE-01; see der_400_located_cell_prices_boolean_comprehension.md section 1.3."
+    },
+    {
+      "from": "DER-103",
+      "to": "DER-400",
+      "kind": "derives",
+      "note": "DER-400 uses DER-103; see der_400_located_cell_prices_boolean_comprehension.md section 1.3."
+    },
+    {
+      "from": "DER-90",
+      "to": "DER-400",
+      "kind": "derives",
+      "note": "DER-400 uses DER-90; see der_400_located_cell_prices_boolean_comprehension.md section 1.3."
+    },
+    {
+      "from": "DER-331",
+      "to": "DER-400",
+      "kind": "derives",
+      "note": "DER-400 uses DER-331; see der_400_located_cell_prices_boolean_comprehension.md section 1.3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-401",
+      "kind": "requires_admission",
+      "note": "DER-401 uses OWE-01; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "OWE-02",
+      "to": "DER-401",
+      "kind": "requires_admission",
+      "note": "DER-401 uses OWE-02; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-102",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-102; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-103",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-103; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-331",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-331; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-333",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-333; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-45",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-45; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-90",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-90; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-400",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-400; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-402",
+      "kind": "requires_admission",
+      "note": "DER-402 uses OWE-01; see der_402_pointing_extraction_unique_choice.md section 1.3."
+    },
+    {
+      "from": "DER-331",
+      "to": "DER-402",
+      "kind": "derives",
+      "note": "DER-402 uses DER-331; see der_402_pointing_extraction_unique_choice.md section 1.3."
+    },
+    {
+      "from": "DER-103",
+      "to": "DER-402",
+      "kind": "derives",
+      "note": "DER-402 uses DER-103; see der_402_pointing_extraction_unique_choice.md section 1.3."
+    },
+    {
+      "from": "DER-400",
+      "to": "DER-402",
+      "kind": "derives",
+      "note": "DER-402 uses DER-400; see der_402_pointing_extraction_unique_choice.md section 1.3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-403",
+      "kind": "requires_admission",
+      "note": "DER-403 uses OWE-01; see der_403_horn_above_point_converse_every_carrier.md section 1.3."
+    },
+    {
+      "from": "DER-112",
+      "to": "DER-403",
+      "kind": "derives",
+      "note": "DER-403 uses DER-112; see der_403_horn_above_point_converse_every_carrier.md section 1.3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-200",
+      "kind": "requires_admission",
+      "note": "stated in Lean 4.33 core (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-400",
+      "to": "OWE-200",
+      "kind": "motivates_bridge",
+      "note": "DER-400 leaves this open; see the statement of OWE-200."
+    },
+    {
+      "from": "DER-402",
+      "to": "OWE-200",
+      "kind": "motivates_bridge",
+      "note": "DER-402 leaves this open; see the statement of OWE-200."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-201",
+      "kind": "requires_admission",
+      "note": "stated in Lean 4.33 core (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-401",
+      "to": "OWE-201",
+      "kind": "motivates_bridge",
+      "note": "DER-401 leaves this open; see the statement of OWE-201."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-202",
+      "kind": "requires_admission",
+      "note": "stated in Lean 4.33 core (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-402",
+      "to": "OWE-202",
+      "kind": "motivates_bridge",
+      "note": "DER-402 leaves this open; see the statement of OWE-202."
+    },
+    {
+      "from": "DER-331",
+      "to": "OWE-202",
+      "kind": "motivates_bridge",
+      "note": "DER-331 leaves this open; see the statement of OWE-202."
+    },
+    {
+      "from": "DER-400",
+      "to": "OWE-44",
+      "kind": "motivates_bridge",
+      "note": "Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation."
+    },
+    {
+      "from": "DER-403",
+      "to": "OWE-45",
+      "kind": "motivates_bridge",
+      "note": "Discharge recorded 2026-11-12 (DER-403, WitnessedDifference.HornAbovePointConverse): transfers_above_point_imp_entails_forces_singleton holds for every carrier alpha : Type with no DecidableEq argument, with axioms propext and Quot.sound. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a discharged obligation."
     }
   ],
   "admissions_catalog": {

@@ -52,13 +52,13 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
     def test_schema_and_summary_totals(self) -> None:
         self.assertEqual(self.audit["schema_version"], "1.0.0")
         summary = self.audit["summary"]
-        self.assertEqual(summary["total_nodes"], 490)
+        self.assertEqual(summary["total_nodes"], 497)
         self.assertEqual(summary["perfected_count"], 404)
         self.assertEqual(summary["conditionally_perfected_count"], 6)
-        self.assertEqual(summary["non_perfected_count"], 80)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 411, "OWED": 69, "IMAGINED": 10})
-        self.assertEqual(summary["lean_formalized_total_theorems"], 8805)
-        self.assertEqual(summary["lean_formalized_total_modules"], 298)
+        self.assertEqual(summary["non_perfected_count"], 83)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 415, "OWED": 72, "IMAGINED": 10})
+        self.assertEqual(summary["lean_formalized_total_theorems"], 8904)
+        self.assertEqual(summary["lean_formalized_total_modules"], 302)
         self.assertEqual(summary["python_unique_check_scripts"], 239)
         self.assertTrue(summary["rust_verified"])
         self.assertEqual(summary["rust_files_present"], 5)
@@ -75,7 +75,7 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
 
         self.assertEqual(len(perfected), 404)
         self.assertEqual(len(cond_perfected), 6)
-        self.assertEqual(len(non_perfected), 80)
+        self.assertEqual(len(non_perfected), 83)
         self.assertEqual(perfected | cond_perfected | non_perfected, dag_ids)
         self.assertTrue(perfected.isdisjoint(cond_perfected))
         self.assertTrue(perfected.isdisjoint(non_perfected))

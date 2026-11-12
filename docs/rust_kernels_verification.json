@@ -5,8 +5,8 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "8a6b78918120bd3e22fee240a354beef1260650755007171eb4967b088557986",
-    "code/rust/src/lib.rs": "f53d3c80dc1b74dc4ab051e41f21c7600bbe2a8998b17be648b14baa187cde8f",
+    "code/rust/Cargo.toml": "e779e0f4f42cbc84d9c6b783e49290a7aa07405a3888a45d31fba71a9dd3c298",
+    "code/rust/src/lib.rs": "589055f7eb8dbeb2aeeac71beec31577906501aa05e25bd9ba81172f2ae07d46",
     "code/rust/tests/unit/test_kernels_unit.rs": "4dbfc6490f632ee847b456f139616931adacc9696c2f9f2547db9b45b67f3d2b",
     "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
     "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e",

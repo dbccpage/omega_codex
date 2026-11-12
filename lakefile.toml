@@ -345,7 +345,12 @@ roots = [
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
   # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
-  "WitnessedDifference.PointingFloor"
+  "WitnessedDifference.PointingFloor",
+  # Rungs 1 and 2 of the Codex spine (OWE-44, two-ness, pointing as data, OWE-45); core only.
+  "WitnessedDifference.LocatedCellPrices",
+  "WitnessedDifference.TwonessSupply",
+  "WitnessedDifference.PointingExtraction",
+  "WitnessedDifference.HornAbovePointConverse"
 ]
 
 [[lean_lib]]

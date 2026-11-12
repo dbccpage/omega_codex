@@ -12411,3 +12411,198 @@ _TFQM_PFPRUST_T2A_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_TFQM_PFPRUST_T2A_ADV1)
 ADV2_WDP_NODES.update(_TFQM_PFPRUST_T2A_ADV2)
+
+
+# Rungs 1 and 2 of the Codex spine (2026-11-12): located cells priced, two-ness supply, pointing extraction, Horn above-point converse.
+_SPINE_R12_ADV1 = {
+    "DER-400": {
+        "soundness": "Verified across 37 Lean theorems in WitnessedDifference.LocatedCellPrices (27 with no axiom, 10 with propext; no Classical.choice). Each of the four cells into Bl, quantified over every Setting, is stated as equivalent to BoolComp, and BoolComp as EM together with UniqueChoiceBool. These are prices. No cell is derived free, none is refuted, and priced is not independent: no statement that the principles lack a derivation in the host is carried (OWE-200).",
+        "prose_vs_code": "Node statement follows the module docstring. Section A of research/involution_primitive/WirPrimitiveChecks.lean is taken over with its proofs; the joint statement, the decided-proposition readout and the block on the schema of DER-90 are added. The phrase 'closed as priced' in prose means reduced to a named principle and nothing more.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host with Bool. EM, BoolComp, UniqueChoiceBool and NegBoolComp are definitions that occur as one side of an equivalence, as a conclusion, or as a named hypothesis. Not carried: the host status of any of them (OWE-200); a price for one fixed non-decidable setting beyond bl_iff_located_of_a.",
+        "missing_unit": "Unit: (1) A Lean statement separating EM from UniqueChoiceBool or relating them; (2) the converse of boolComp_of_decision in a stated form.",
+        "missing_integration": "Integration: (1) The Rust mirror (spine::supply::der_400) runs on carriers of at most 4 points, where every relation is decidable and the four cells hold by computation; it tests the encodings and the read-back and says nothing about the equivalence with BoolComp. (2) No update of the DER-103 status table kind, which still lists the four cells as OPEN.",
+        "missing_e2e": "End-to-End: (1) No Python finite check and no docs/wdp page for this module; the receipt and the derivation paper are the only records.",
+        "missing_mutation": "Mutation: (1) The 7 statement mutants change statements and definitions; none removes a hypothesis from the encoding lemmas (lvlR_cotrans without EM), and none mutates the Setting fields of encO, encS, encTwo.",
+    },
+    "DER-401": {
+        "soundness": "Verified across 34 Lean theorems in WitnessedDifference.TwonessSupply (29 with no axiom, 1 with propext, 4 with Quot.sound through funext; no Classical.choice). The statements that two distinct points are not obtained are each relative to one of three stated comparison classes: maps, properties kept forward along the morphisms of DER-102, and the formers Unit, Empty, product, function space, subtype, quotient, dependent pair and dependent function. Two-ness is not derived from less.",
+        "prose_vs_code": "Node statement follows the module docstring. 'No-go' in prose is the conjunction of the three class statements; it is not a statement about every construction of the host (OWE-201). propSetting_a is a swap of supply (False and True in Prop for false and true in Bool), not a derivation.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host, S1_off_diagonal_pair_witness. The comparison classes are chosen. The host facts sum_two, prop_two, bool_two, option_two are where two distinct points enter. Not carried: the converse of boolSeparation_wlem; properties reflected along morphisms; any syntactic universe of all host formers.",
+        "missing_unit": "Unit: (1) A Code with a dependent former and its interpretation lemma, in place of the four separate closure lemmas; (2) the converse of boolSeparation_wlem or a stated price for it.",
+        "missing_integration": "Integration: (1) The Rust mirror (spine::supply::der_401) checks the five forms on carriers of at most 3 points and the closure by cardinality to code depth 2; class 2 as a statement over all properties has no finite mirror. (2) No comparison with WitnessedDifference.TwoNessFloor, whose name is close and whose subject (event counts of replay histories) is different.",
+        "missing_e2e": "End-to-End: (1) No Python finite check and no docs/wdp page; (2) the spine entry of rung 1 is the only place the result is used.",
+        "missing_mutation": "Mutation: (1) The 7 statement mutants do not include one that adds a sum constructor to Code, the change the closure is stated to exclude; (2) no mutant of collapse or of the hypothesis of forward_property_holds_of_loop.",
+    },
+    "DER-402": {
+        "soundness": "Verified across 14 Lean theorems in WitnessedDifference.PointingExtraction (11 with no axiom, 3 with propext and Quot.sound from core list lemmas; no Classical.choice). Extraction of the pointing of a single-edge relation as a function, over every carrier, is stated as equivalent to UniqueChoice. This is a price and priced is not independent: nothing says UniqueChoice lacks a derivation in the host (OWE-200).",
+        "prose_vs_code": "Node statement follows the module docstring. 'Costs nothing' refers to two cases where the data are supplied: the end maps of a one-occurrence quiver, or a Boolean table with an enumeration of the carrier. The equivalence is for the schema over every carrier; no price is stated for one fixed carrier.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. UniqueChoice and PointingExtraction are definitions. SingleEdge requires distinct points. Not carried: the unordered case (OWE-202); extraction for a located relation on a carrier with no enumeration.",
+        "missing_unit": "Unit: (1) A statement of the price on one fixed carrier such as Bool; (2) extraction for a located relation with a supplied enumeration stated through Located of DER-90.",
+        "missing_integration": "Integration: (1) The Rust mirror (spine::supply::der_402) runs the search on relations of at most 3 points and the optR construction on rows of at most 4 values; there both sides of the equivalence hold by search, so the equivalence itself is not tested. (2) No seam to direction_not_recovered of DER-331.",
+        "missing_e2e": "End-to-End: (1) No Python finite check and no docs/wdp page for this module.",
+        "missing_mutation": "Mutation: (1) The 6 statement mutants do not mutate getSome or pairs; (2) no mutant drops the totality or the single-valuedness hypothesis of UniqueChoice.",
+    },
+    "DER-403": {
+        "soundness": "Verified across 14 Lean theorems in WitnessedDifference.HornAbovePointConverse (6 with no axiom, 2 with propext, 6 with propext and Quot.sound through simp; no Classical.choice). The converse of the above-point identification is stated for every carrier in Type with no DecidableEq argument. The result is about the two-variable Horn grammar of DER-112 and nothing wider.",
+        "prose_vs_code": "Node statement follows the module docstring. The case split on x = y is replaced by a search over Boolean tables on Bool; the bound of four entries is a feature of that two-point test carrier and is not stated as a minimum.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host; the grammar of DER-112 (two variables, five atoms, falsum, bodies as lists, carriers in Type). Not carried: grammars with more variables or other atoms; carriers in other universes.",
+        "missing_unit": "Unit: (1) A Lean fixture with a clause set that needs all three added entries; (2) the statement for carriers in Sort or in a higher universe.",
+        "missing_integration": "Integration: (1) The Rust mirror (spine::supply::der_403) enumerates single clauses and unordered pairs of the 192-clause grammar with bodies as sets (18,528 sets) on carriers of at most 3 points; sets of three or more clauses and bodies with repeated atoms are not enumerated. (2) The docstring of HornSoundnessTransfer still says the converse without the instance is not carried.",
+        "missing_e2e": "End-to-End: (1) No Python finite check and no docs/wdp page for this module.",
+        "missing_mutation": "Mutation: (1) The 7 statement mutants do not mutate the decidability instances atomDec and headDec; (2) no mutant weakens TransfersAbovePoint in the hypothesis.",
+    },
+    "OWE-200": {
+        "soundness": "Open obligation, no Lean statement. DER-400 and DER-402 reduce their cells and the extraction to EM, WLEM, BoolComp, UniqueChoice and UniqueChoiceBool. Whether any of these is derivable, refutable or independent in Lean core without choice is a statement about the host and is not carried.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. Until it is met, 'priced' must not be read as 'independent' or as 'not derivable'.",
+        "boundaries_assumptions": "Admission: none beyond S0_lean_core_host. A citation of a metatheorem about a different system does not discharge it unless the system is shown to be the host used here.",
+        "missing_unit": "Unit: (1) A stated model or interpretation, with its source, in which one of the principles fails for the host's rules.",
+        "missing_integration": "Integration: (1) A record of which principles follow from Classical.choice in the host, kept apart from the modules that avoid it.",
+        "missing_e2e": "End-to-End: (1) A status line per principle in docs/codex_spine.md once a source is recorded.",
+        "missing_mutation": "Mutation: (1) None applies before a statement exists.",
+    },
+    "OWE-201": {
+        "soundness": "Open obligation, no Lean statement. DER-401 covers three comparison classes. A statement covering every construction of the host from a supply with at most one point is not carried, so two distinct points stay borrowed from the host on rung 1.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. DER-401 lists sum, Prop and two-constructor inductives as places where two points enter and does not say there are no others.",
+        "boundaries_assumptions": "Admission: none beyond S0_lean_core_host and S1_off_diagonal_pair_witness. Adding formers to the closure list one by one does not discharge it; a stated universe of formers with an interpretation lemma, or a recorded obstruction, does.",
+        "missing_unit": "Unit: (1) A coded universe with dependent formers and an interpretation lemma for at-most-one-point supplies.",
+        "missing_integration": "Integration: (1) A list of every host former not covered by DER-401 with, for each, whether it yields two points from a one-point supply.",
+        "missing_e2e": "End-to-End: (1) The rung 1 entry of docs/codex_spine.md naming this node as what keeps the status at borrowed.",
+        "missing_mutation": "Mutation: (1) None applies before a statement exists.",
+    },
+    "OWE-202": {
+        "soundness": "Open obligation, no Lean statement. DER-402 prices the ordered case only. For a relation holding exactly at (a, b) and (b, a) the pair is fixed up to exchange, and producing an ordered pair is a selection and not a unique choice.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. direction_not_recovered of DER-331 bears on it and does not price it.",
+        "boundaries_assumptions": "Admission: none beyond S0_lean_core_host. Supplying an order on the carrier, or a chosen end, as an input does not discharge it.",
+        "missing_unit": "Unit: (1) A definition of the unordered single-pair relation and of extraction into the two-element quotient.",
+        "missing_integration": "Integration: (1) The relation of the unordered price to UniqueChoice of DER-402 and to the exchange of DER-330.",
+        "missing_e2e": "End-to-End: (1) A finite mirror on carriers of at most 3 points once a statement exists.",
+        "missing_mutation": "Mutation: (1) None applies before a statement exists.",
+    },
+}
+
+
+def _spine_r12_der(node_id, code, title, count, mutation_test, incoming, outgoing, unit, integration, e2e, mutation):
+    return {
+        "id": node_id,
+        "code": code,
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": title,
+        "current_coverage": {
+            "lean_theorems_count": count,
+            "python_checks": ["scripts/check_primitive_difference.py", mutation_test],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": incoming,
+            "outgoing_edge_count": outgoing,
+        },
+        "missing_unit_tests": unit,
+        "missing_integration_tests": integration,
+        "missing_end_to_end_tests": e2e,
+        "missing_mutation_tests": mutation,
+    }
+
+
+def _spine_r12_owe(node_id, code, title, incoming, unit, integration, e2e, mutation):
+    return {
+        "id": node_id,
+        "code": code,
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": title,
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": incoming,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": unit,
+        "missing_integration_tests": integration,
+        "missing_end_to_end_tests": e2e,
+        "missing_mutation_tests": mutation,
+    }
+
+
+_SPINE_R12_ADV2 = {
+    "DER-400": _spine_r12_der(
+        "DER-400", "LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION",
+        "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool",
+        37, "tests/test_located_cell_prices_mutations.py", 4, 4,
+        ["A Lean statement separating or relating EM and UniqueChoiceBool.",
+         "The converse of boolComp_of_decision in a stated form."],
+        ["A check of the equivalence with BoolComp beyond decidable carriers; the Rust mirror cannot give one.",
+         "Update of the DER-103 status table for the four cells."],
+        ["A Python finite check and a docs/wdp page for the module."],
+        ["Hypothesis-removal mutants of the encoding lemmas.",
+         "Mutants of the Setting fields of encO, encS, encTwo."],
+    ),
+    "DER-401": _spine_r12_der(
+        "DER-401", "TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES",
+        "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers",
+        34, "tests/test_twoness_supply_mutations.py", 9, 1,
+        ["A Code with a dependent former and its interpretation lemma.",
+         "The converse of boolSeparation_wlem or a stated price for it."],
+        ["A finite mirror of class 2 over a stated finite family of properties.",
+         "Comparison note with WitnessedDifference.TwoNessFloor."],
+        ["A Python finite check and a docs/wdp page for the module."],
+        ["A mutant adding a sum constructor to Code.",
+         "Mutants of collapse and of the hypothesis of forward_property_holds_of_loop."],
+    ),
+    "DER-402": _spine_r12_der(
+        "DER-402", "POINTING-EXTRACTION-UNIQUE-CHOICE",
+        "Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table",
+        14, "tests/test_pointing_extraction_mutations.py", 4, 2,
+        ["The price on one fixed carrier.",
+         "Extraction for a located relation with a supplied enumeration, stated through Located of DER-90."],
+        ["A check of the equivalence with UniqueChoice beyond finite tables; the Rust mirror cannot give one.",
+         "Seam to direction_not_recovered of DER-331."],
+        ["A Python finite check and a docs/wdp page for the module."],
+        ["Mutants of getSome and pairs.",
+         "Mutants dropping totality or single-valuedness from UniqueChoice."],
+    ),
+    "DER-403": _spine_r12_der(
+        "DER-403", "HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER",
+        "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality",
+        14, "tests/test_horn_above_point_converse_mutations.py", 2, 1,
+        ["A Lean fixture with a clause set that needs all three added entries.",
+         "The statement for carriers in another universe."],
+        ["Rust enumeration of clause sets with three or more clauses and of list bodies with repeats.",
+         "Update of the HornSoundnessTransfer docstring, which still records the converse as not carried."],
+        ["A Python finite check and a docs/wdp page for the module."],
+        ["Mutants of the decidability instances atomDec and headDec.",
+         "A mutant weakening TransfersAbovePoint in the hypothesis."],
+    ),
+    "OWE-200": _spine_r12_owe(
+        "OWE-200", "SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS",
+        "Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice",
+        3,
+        ["A stated model or interpretation, with its source, in which one of the principles fails for the host's rules."],
+        ["A record of which principles follow from Classical.choice in the host."],
+        ["A status line per principle in docs/codex_spine.md."],
+        ["None applies before a statement exists."],
+    ),
+    "OWE-201": _spine_r12_owe(
+        "OWE-201", "SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES",
+        "Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points",
+        2,
+        ["A coded universe with dependent formers and an interpretation lemma."],
+        ["A list of every host former not covered by DER-401 with its outcome on a one-point supply."],
+        ["The rung 1 entry of docs/codex_spine.md naming this node."],
+        ["None applies before a statement exists."],
+    ),
+    "OWE-202": _spine_r12_owe(
+        "OWE-202", "SPINE-R1-UNORDERED-POINTING-EXTRACTION",
+        "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
+        3,
+        ["A definition of the unordered single-pair relation and of extraction into the two-element quotient."],
+        ["The relation of the unordered price to UniqueChoice of DER-402 and to the exchange of DER-330."],
+        ["A finite mirror on carriers of at most 3 points once a statement exists."],
+        ["None applies before a statement exists."],
+    ),
+}
+ADV1_WDP_CRITIQUES.update(_SPINE_R12_ADV1)
+ADV2_WDP_NODES.update(_SPINE_R12_ADV2)

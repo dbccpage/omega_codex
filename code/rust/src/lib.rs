@@ -493,3 +493,6 @@ pub fn replay_admission_ledger(events: &[LedgerEvent], budget: u64) -> Result<Re
         total_cost,
     })
 }
+
+/// Codex spine kernels, rung by rung (docs/codex_spine.md).
+pub mod spine;
