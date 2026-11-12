@@ -29,9 +29,10 @@ param(
   [string[]]$Waive = @(),
   [string[]]$AllowSkip = @(),
   [int]$TimeoutSeconds = 3600,
-  # Resource caps per container, so a run cannot take the laptop down. Docker's VM has 8 CPUs
+  # Resource caps per container, so a run cannot take the laptop down. --cpuset-cpus (not --cpus)
+  # so that lake and lean see only these cores and start that many jobs. Docker's VM has 8 CPUs
   # and about 4 GB; the defaults leave half the CPUs and about 1 GB of the VM for everything else.
-  [double]$Cpus = 4,
+  [int]$Cpus = 4,
   [string]$Memory = "3g",
   # Refuse to start if C: has less free space than this; Docker's disk file grows and does not
   # shrink on its own.
@@ -82,7 +83,7 @@ function Ensure-Image([string]$target) {
 
 function Invoke-Ci([string]$image, [string[]]$ciArgs) {
   # The runner scripts come from this checkout (read-only), so editing them never needs an image rebuild.
-  docker run --rm --cpus $Cpus --memory $Memory --memory-swap $Memory --pids-limit 4096 `
+  docker run --rm --cpuset-cpus "0-$($Cpus - 1)" --memory $Memory --memory-swap $Memory --pids-limit 4096 `
     --mount "type=bind,src=$gitCommon,dst=/src,readonly" `
     --mount "type=bind,src=$ctx,dst=/opt/omega-ci,readonly" `
     --mount "type=volume,src=omega-ci-work,dst=/work" `

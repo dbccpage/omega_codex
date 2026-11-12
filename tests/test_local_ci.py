@@ -222,5 +222,27 @@ class Pins(unittest.TestCase):
             self.assertRegex(p, r"^[A-Za-z0-9_.-]+==[0-9][\w.]*$")
 
 
+class ToolchainClassification(unittest.TestCase):
+    def test_marker_inside_a_string_is_not_lean_usage(self):
+        source = "SRC = \"os.environ.get('OMEGA_TEST_LEAN_MUTATIONS') and ['lake']\"\n"
+        keys, calls = sel.lean_usage(source)
+        self.assertEqual((keys & {"OMEGA_TEST_LEAN_MUTATIONS"}, calls), (set(), False))
+
+    def test_real_env_read_and_lake_call_are_lean_usage(self):
+        source = ("import os, subprocess\n"
+                  "os.environ.get(\"OMEGA_TEST_LEAN_MUTATIONS\")\n"
+                  "subprocess.run([\"lake\", \"build\"])\n")
+        keys, calls = sel.lean_usage(source)
+        self.assertIn("OMEGA_TEST_LEAN_MUTATIONS", keys)
+        self.assertTrue(calls)
+
+    def test_this_suite_does_not_need_lean(self):
+        with mock.patch.object(sel, "ROOT", ROOT):
+            self.assertFalse(sel.discover_checks()["tests/test_local_ci.py"]["needs_lean"])
+
+    def test_run_ps1_pins_container_to_a_cpu_set(self):
+        self.assertIn("--cpuset-cpus", (CI_DIR / "run.ps1").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()

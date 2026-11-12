@@ -245,6 +245,33 @@ def watch_set(rel: str, lean_imports: dict[str, set[str]], declared: dict[str, l
     return w
 
 
+def lean_usage(text: str) -> tuple[set[str], bool]:
+    """(environment keys the code reads, whether it launches lake/lean), from code, not strings.
+
+    A marker that only appears inside a string literal (for example fixture source written by a
+    test) does not count; a real `os.environ.get("KEY")`, `environ["KEY"]` or `["lake", ...]` does.
+    """
+    try:
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            tree = ast.parse(text)
+    except SyntaxError:
+        return {m for m in LEAN_ENV_MARKERS if m in text}, bool(LEAN_CALL_RE.search(text))
+    keys: set[str] = set()
+    calls = False
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Call) and getattr(node.func, "attr", "") in ("get", "getenv", "setdefault", "pop"):
+            if node.args and isinstance(node.args[0], ast.Constant) and isinstance(node.args[0].value, str):
+                keys.add(node.args[0].value)
+        elif isinstance(node, ast.Subscript) and isinstance(node.slice, ast.Constant) and isinstance(node.slice.value, str):
+            keys.add(node.slice.value)
+        elif isinstance(node, (ast.List, ast.Tuple)) and node.elts:
+            first = node.elts[0]
+            if isinstance(first, ast.Constant) and first.value in ("lake", "lean"):
+                calls = True
+    return keys, calls
+
+
 # ---------------------------------------------------------------- checks
 def discover_checks() -> dict[str, dict]:
     checks: dict[str, dict] = {}
@@ -270,9 +297,9 @@ def discover_checks() -> dict[str, dict]:
     for rel, info in checks.items():
         if info["kind"] == "cargo":
             continue
-        text = read(rel)
-        info["needs_lean"] = any(m in text for m in LEAN_ENV_MARKERS) or bool(LEAN_CALL_RE.search(text))
-        if "OMEGA_TEST_LEAN_MUTATIONS" in text:
+        env_keys, calls_lean = lean_usage(read(rel))
+        info["needs_lean"] = bool(env_keys & set(LEAN_ENV_MARKERS)) or calls_lean
+        if "OMEGA_TEST_LEAN_MUTATIONS" in env_keys:
             info["env"]["OMEGA_TEST_LEAN_MUTATIONS"] = "1"
     return checks
 
