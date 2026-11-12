@@ -33432,7 +33432,7 @@
       }
     },
     {
-      "id": "DER-334",
+      "id": "DER-332",
       "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
@@ -33502,7 +33502,7 @@
     {
       "id": "OWE-111",
       "code": "TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT",
-      "title": "Marked-neighbourhood graph model: the definitions of DER-334 against the text of arXiv:hep-th/9203041 v1",
+      "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
@@ -33510,12 +33510,13 @@
         "N30",
         "N31"
       ],
-      "statement": "OWED: the definitions of DER-334 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
+      "statement": "OWED: the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
       "unpriced_inputs_or_admissions": [
         "marked_neighbourhood_graph_source_text"
       ],
       "defines_admissions": [
-        "marked_neighbourhood_graph_source_text"
+        "marked_neighbourhood_graph_source_text",
+        "marked_neighbourhood_graph_open_items"
       ],
       "artifacts": {
         "lean_file": null,
@@ -33539,7 +33540,7 @@
         "N30",
         "N31"
       ],
-      "statement": "OWED: DER-334 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
+      "statement": "OWED: DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
       "unpriced_inputs_or_admissions": [
         "marked_neighbourhood_graph_step_bound"
       ],
@@ -33568,7 +33569,7 @@
         "N30",
         "N31"
       ],
-      "statement": "OWED: DER-334 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
+      "statement": "OWED: DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
       "unpriced_inputs_or_admissions": [
         "marked_neighbourhood_graph_not_connected"
       ],
@@ -33626,7 +33627,7 @@
         "N30",
         "N31"
       ],
-      "statement": "OWED: DER-334 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
+      "statement": "OWED: DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
       "unpriced_inputs_or_admissions": [
         "marked_neighbourhood_graph_large_n_variety"
       ],
@@ -42510,36 +42511,36 @@
     },
     {
       "from": "OWE-01",
-      "to": "DER-334",
+      "to": "DER-332",
       "kind": "requires_admission",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
     },
     {
-      "from": "DER-334",
+      "from": "DER-332",
       "to": "OWE-111",
       "kind": "motivates_bridge",
       "note": "the definitions are Supplied from a paraphrase of the source."
     },
     {
-      "from": "DER-334",
+      "from": "DER-332",
       "to": "OWE-112",
       "kind": "motivates_bridge",
       "note": "K_ij exists by a search of all maps; its bound n - 1 and a faster procedure are open."
     },
     {
-      "from": "DER-334",
+      "from": "DER-332",
       "to": "OWE-113",
       "kind": "motivates_bridge",
       "note": "the converse is stated for connected graphs only; the component-extension argument is written, not checked."
     },
     {
-      "from": "DER-334",
+      "from": "DER-332",
       "to": "OWE-114",
       "kind": "motivates_bridge",
       "note": "the behavioural-quotient reading is computed for two readings and not stated in Lean."
     },
     {
-      "from": "DER-334",
+      "from": "DER-332",
       "to": "OWE-115",
       "kind": "motivates_bridge",
       "note": "only V' <= n is stated; large-n statements and the other variety are open."
@@ -42628,6 +42629,7 @@
     "marked_neighbourhood_graph_step_bound": "OWE-112",
     "marked_neighbourhood_graph_not_connected": "OWE-113",
     "marked_neighbourhood_graph_behavioural_quotient": "OWE-114",
-    "marked_neighbourhood_graph_large_n_variety": "OWE-115"
+    "marked_neighbourhood_graph_large_n_variety": "OWE-115",
+    "marked_neighbourhood_graph_open_items": "OWE-111"
   }
 }

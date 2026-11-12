@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Append-only registration of the node for lean4/WitnessedDifference/LeibnizianGraph.lean.
 
-Record of what was run for DER-334 (2026-11-12), not a template. This replaces the
+Historical record of the preregistration for DER-334 (2026-11-12), not a template.
+PR #67 ultimately extended the existing DER-332 entry on main. This replaces the
 registration of PR #61, which used the id DER-331 on a branch made before PR #60 took that
 id. It follows research/cosmos_beginning/slice/beginning_register.py (PR #64): each step
 checks first and is skipped when its change is already present, and count literals are

@@ -8476,19 +8476,19 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `OWE-111` — TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT: Marked-neighbourhood graph model: the definitions of DER-334 against the text of arXiv:hep-th/9203041 v1
+#### `OWE-111` — TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT: Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open obligation, no Lean statement. the definitions of DER-334 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fra...
+- Formal limitation: Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fra...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
 - Mechanization vulnerability: Missing dedicated executable Python property tests.
 - Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_source_text'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open obligation, no Lean statement. the definitions of DER-334 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.
+- *Soundness*: Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.
 - *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_source_text, defined here.
 
@@ -8506,8 +8506,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] (1) The exact quotations of the source placed beside each definition of DER-334.
-- [Adversary 2 - Mechanization] The exact quotations of the source placed beside each definition of DER-334.
+- [Adversary 1 - Formal Soundness] (1) The exact quotations of the source placed beside each definition of DER-332.
+- [Adversary 2 - Mechanization] The exact quotations of the source placed beside each definition of DER-332.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) A definition mutant per alternative reading of the text, run in the finite check.
@@ -8521,13 +8521,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open obligation, no Lean statement. DER-334 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not est...
+- Formal limitation: Open obligation, no Lean statement. DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not est...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
 - Mechanization vulnerability: Missing dedicated executable Python property tests.
 - Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_step_bound'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open obligation, no Lean statement. DER-334 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.
+- *Soundness*: Open obligation, no Lean statement. DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.
 - *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_step_bound, defined here.
 
@@ -8560,13 +8560,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open obligation, no Lean statement. DER-334 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established:...
+- Formal limitation: Open obligation, no Lean statement. DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established:...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
 - Mechanization vulnerability: Missing dedicated executable Python property tests.
 - Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_not_connected'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open obligation, no Lean statement. DER-334 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.
+- *Soundness*: Open obligation, no Lean statement. DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.
 - *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_not_connected, defined here.
 
@@ -8638,13 +8638,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open obligation, no Lean statement. DER-334 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement a...
+- Formal limitation: Open obligation, no Lean statement. DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement a...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
 - Mechanization vulnerability: Missing dedicated executable Python property tests.
 - Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_large_n_variety'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open obligation, no Lean statement. DER-334 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.
+- *Soundness*: Open obligation, no Lean statement. DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.
 - *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_large_n_variety, defined here.
 
@@ -21375,19 +21375,19 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-334` — TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY: Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n
+#### `DER-332` — TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY: Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 34 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_leibnizian_graph.py', 'tests/test_check_leibnizian_graph.py', 'tests/test_leibnizian_graph_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 34 Lean theorems in WitnessedDifference.LeibnizianGraph (22 with no axiom, 5 with propext only, 7 with propext and Quot.sound; no Classical.choi...
-- Prose vs code gap: Node statement follows the module docstring. Against PR #61: the id is DER-334 (DER-331 was taken by PR #60); IsR has the totality clause; mem_funs, the decisio...
+- Prose vs code gap: Node statement follows the module docstring. Against PR #61: the id is DER-332 (DER-331 was taken by PR #60); IsR has the totality clause; mem_funs, the decisio...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Verified across 34 Lean theorems in WitnessedDifference.LeibnizianGraph (22 with no axiom, 5 with propext only, 7 with propext and Quot.sound; no Classical.choice). The equivalence quantifies over every n, every connected adjacency table on Fin n and every pair of maps; the existence of K and R is stated for every graph with every pair told apart, through a search of the listed maps. The definitions are Supplied from a paraphrase of the source and were not checked against its text (OWE-111). 5 of 12 statement mutants are refuted inside the mutant against the mutated theorem itself; the others rest on a failed compile. The first version of IsR admitted an absolute indifference for an end of the path 0 - 1 - 2; this was found by an external review on 2026-11-12 and is now a regression theorem and a mutant.
-- *Prose vs Code*: Node statement follows the module docstring. Against PR #61: the id is DER-334 (DER-331 was taken by PR #60); IsR has the totality clause; mem_funs, the decision instances, least_failure, isK_exists, isR_exists, leibnizian_isR, fin_choice, leibnizian_variety_le and the path theorems are added; OWE-111 is split into OWE-111 to OWE-115.
+- *Prose vs Code*: Node statement follows the module docstring. Against PR #61: the id is DER-332 (DER-331 was taken by PR #60); IsR has the totality clause; mem_funs, the decision instances, least_failure, isK_exists, isR_exists, leibnizian_isR, fin_choice, leibnizian_variety_le and the path theorems are added; OWE-111 is split into OWE-111 to OWE-115.
 - *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host; the induced-table reading of a marked neighbourhood; connectedness in asymmetric_leibnizian; at least two vertices for the existence of R. Not carried: the source text (OWE-111), the bound n - 1 and a fast decision procedure (OWE-112), graphs that are not connected (OWE-113), the behavioural-quotient reading (OWE-114), any large-n statement (OWE-115).
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -22827,7 +22827,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 41 | NO | 4 | 4 | 2 | 3 | **13** |
-| `DER-334` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 34 | NO | 4 | 2 | 2 | 4 | **12** |
+| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 34 | NO | 4 | 2 | 2 | 4 | **12** |
 | `OWE-111` | `TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-112` | `TAW-LEIBNIZIAN-GRAPH-STEP-BOUND` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-113` | `TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |

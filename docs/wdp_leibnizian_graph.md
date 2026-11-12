@@ -1,6 +1,6 @@
 # Telling vertices apart by marked neighbourhoods (third slice of the three-principles study)
 
-Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-334.
+Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-332.
 Receipt: `docs/wdp_leibnizian_graph_verification.json` (34 theorems; 22 use no axiom, 5 use
 `propext` only, 7 use `propext` and `Quot.sound`; none uses `Classical.choice`).
 Finite check: `scripts/check_leibnizian_graph.py`, label FINITE_COMPUTATION.
@@ -84,8 +84,7 @@ Supporting: `within_zero`, `within_succ`, `within_add`, `IsAut.inv`, `IsAut.with
 
 An external review of PR #61 found:
 
-1. The id DER-331 was taken by PR #60 (pointing floor) on main. This node is DER-334, on
-   current main.
+1. The id DER-331 was taken by PR #60 (pointing floor) on main. PR #61 registered the graph as DER-332 on main. This extension keeps that ID.
 2. The first `IsR` took the largest of the relative indifferences that exist, without
    asking every other vertex to have one. On the path 0 − 1 − 2, K_01 = K_10 = K_12 =
    K_21 = 1 and K_02, K_20 do not exist, but that definition gave R_0 = R_1 = R_2 = 1, so
@@ -95,7 +94,7 @@ An external review of PR #61 found:
    both readings on the path. The existence of R asked for by the review is
    `leibnizian_isR`.
 3. OWE-111 combined five obligations with different discharge criteria. They are now
-   OWE-111 to OWE-115, each with its own admission and edge from DER-334.
+   OWE-111 to OWE-115, each with its own admission and edge from DER-332.
 4. The full unittest run reported 1 failure and 2 errors: those are
    `test_verify_genesis_record`, which needs git history and fails in a shallow clone.
    On a full clone they pass (see the PR text).

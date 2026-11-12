@@ -445,7 +445,7 @@
     "DER-255",
     "DER-256",
     "DER-331",
-    "DER-334"
+    "DER-332"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -47802,7 +47802,7 @@
       }
     },
     {
-      "id": "DER-334",
+      "id": "DER-332",
       "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
       "bucket": "DERIVED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
@@ -47932,7 +47932,7 @@
       "code": "TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Marked-neighbourhood graph model: the definitions of DER-334 against the text of arXiv:hep-th/9203041 v1",
+      "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -47990,7 +47990,8 @@
           "marked_neighbourhood_graph_source_text"
         ],
         "defines_admissions": [
-          "marked_neighbourhood_graph_source_text"
+          "marked_neighbourhood_graph_source_text",
+          "marked_neighbourhood_graph_open_items"
         ],
         "open_bridge_dependencies": []
       }

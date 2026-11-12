@@ -11662,11 +11662,11 @@ ADV2_WDP_NODES.update(_POINTING_FLOOR_ADV2)
 
 
 # Marked-neighbourhood graph (third slice of the three-action-principles study,
-# revised 2026-11-12): DER-334 and its five open obligations OWE-111..115.
+# revised 2026-11-12): DER-332 and its five open obligations OWE-111..115.
 _LEIBNIZIAN_GRAPH_ADV1 = {
-    "DER-334": {
+    "DER-332": {
         "soundness": "Verified across 34 Lean theorems in WitnessedDifference.LeibnizianGraph (22 with no axiom, 5 with propext only, 7 with propext and Quot.sound; no Classical.choice). The equivalence quantifies over every n, every connected adjacency table on Fin n and every pair of maps; the existence of K and R is stated for every graph with every pair told apart, through a search of the listed maps. The definitions are Supplied from a paraphrase of the source and were not checked against its text (OWE-111). 5 of 12 statement mutants are refuted inside the mutant against the mutated theorem itself; the others rest on a failed compile. The first version of IsR admitted an absolute indifference for an end of the path 0 - 1 - 2; this was found by an external review on 2026-11-12 and is now a regression theorem and a mutant.",
-        "prose_vs_code": "Node statement follows the module docstring. Against PR #61: the id is DER-334 (DER-331 was taken by PR #60); IsR has the totality clause; mem_funs, the decision instances, least_failure, isK_exists, isR_exists, leibnizian_isR, fin_choice, leibnizian_variety_le and the path theorems are added; OWE-111 is split into OWE-111 to OWE-115.",
+        "prose_vs_code": "Node statement follows the module docstring. Against PR #61: the id is DER-332 (DER-331 was taken by PR #60); IsR has the totality clause; mem_funs, the decision instances, least_failure, isK_exists, isR_exists, leibnizian_isR, fin_choice, leibnizian_variety_le and the path theorems are added; OWE-111 is split into OWE-111 to OWE-115.",
         "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the induced-table reading of a marked neighbourhood; connectedness in asymmetric_leibnizian; at least two vertices for the existence of R. Not carried: the source text (OWE-111), the bound n - 1 and a fast decision procedure (OWE-112), graphs that are not connected (OWE-113), the behavioural-quotient reading (OWE-114), any large-n statement (OWE-115).",
         "missing_unit": "Unit: (1) A concrete graph on 6 vertices with a core Lean statement that every pair is told apart; (2) the second reading of a neighbourhood in the finite check.",
         "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the same claim in theory_of_finite_quantum_mechanics, made after this slice.",
@@ -11674,16 +11674,16 @@ _LEIBNIZIAN_GRAPH_ADV1 = {
         "missing_mutation": "Mutation: (1) Mutants of IsAut and of IsNbhdIso.adj; (2) enumeration mutants of scripts/check_leibnizian_graph.py.",
     },
     "OWE-111": {
-        "soundness": "Open obligation, no Lean statement. the definitions of DER-334 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
+        "soundness": "Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
         "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
         "boundaries_assumptions": "Admission: marked_neighbourhood_graph_source_text, defined here.",
         "missing_unit": "Unit: (1) The second reading of a neighbourhood (lines on short paths only) in the finite check.",
         "missing_integration": "Integration: (1) Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
-        "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each definition of DER-334.",
+        "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each definition of DER-332.",
         "missing_mutation": "Mutation: (1) A definition mutant per alternative reading of the text, run in the finite check.",
     },
     "OWE-112": {
-        "soundness": "Open obligation, no Lean statement. DER-334 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
+        "soundness": "Open obligation, no Lean statement. DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
         "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
         "boundaries_assumptions": "Admission: marked_neighbourhood_graph_step_bound, defined here.",
         "missing_unit": "Unit: (1) A core Lean statement of K_ij <= n - 1 on a concrete connected graph.",
@@ -11692,7 +11692,7 @@ _LEIBNIZIAN_GRAPH_ADV1 = {
         "missing_mutation": "Mutation: (1) The bound replaced by n - 2 must be refuted by a named graph.",
     },
     "OWE-113": {
-        "soundness": "Open obligation, no Lean statement. DER-334 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
+        "soundness": "Open obligation, no Lean statement. DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
         "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
         "boundaries_assumptions": "Admission: marked_neighbourhood_graph_not_connected, defined here.",
         "missing_unit": "Unit: (1) Two disjoint copies of a graph with no symmetry, with the swap stated as a symmetry.",
@@ -11710,7 +11710,7 @@ _LEIBNIZIAN_GRAPH_ADV1 = {
         "missing_mutation": "Mutation: (1) The converse implication must be refuted by the 12-vertex graph.",
     },
     "OWE-115": {
-        "soundness": "Open obligation, no Lean statement. DER-334 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
+        "soundness": "Open obligation, no Lean statement. DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
         "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
         "boundaries_assumptions": "Admission: marked_neighbourhood_graph_large_n_variety, defined here.",
         "missing_unit": "Unit: (1) The largest V' at n = 7, computed.",
@@ -11721,8 +11721,8 @@ _LEIBNIZIAN_GRAPH_ADV1 = {
 }
 
 _LEIBNIZIAN_GRAPH_ADV2 = {
-    "DER-334": {
-        "id": "DER-334",
+    "DER-332": {
+        "id": "DER-332",
         "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
         "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
         "bucket": "DERIVED",
@@ -11762,7 +11762,7 @@ _LEIBNIZIAN_GRAPH_ADV2 = {
         "layer": "6_OWED_BRIDGES",
         "bucket": "OWED",
         "status_detail": "OPEN_PROOF_OBLIGATION",
-        "title": "Marked-neighbourhood graph model: the definitions of DER-334 against the text of arXiv:hep-th/9203041 v1",
+        "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
         "current_coverage": {
             "lean_theorems_count": 0,
             "python_checks": [
@@ -11779,7 +11779,7 @@ _LEIBNIZIAN_GRAPH_ADV2 = {
             "Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
         ],
         "missing_end_to_end_tests": [
-            "The exact quotations of the source placed beside each definition of DER-334.",
+            "The exact quotations of the source placed beside each definition of DER-332.",
         ],
         "missing_mutation_tests": [
             "A definition mutant per alternative reading of the text, run in the finite check.",

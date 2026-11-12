@@ -2,7 +2,7 @@
   "schema": "omega_codex.gated_execution_receipt/1",
   "check": "tests/test_leibnizian_graph_mutations.py",
   "nodes": [
-    "DER-334"
+    "DER-332"
   ],
   "command": [
     "python3",
