@@ -1,0 +1,39 @@
+{
+  "slice": "T15",
+  "verdict": "VERIFIED",
+  "round": 2,
+  "findings": [
+    {
+      "severity": "minor",
+      "where": "scripts/check_po000_replays.py _audit_premises / verify_family",
+      "claim": "verify_family still trusts the types of a certificate's conclusion fields and of member g.",
+      "evidence": "/home/claude/t3/review/T15/forge_family2.py (same result under python3 -O). Accepted: float window, poly and floors (1/64, 3/128 and 3/256 are exact binary floats, so they compare equal to the Fractions); member g = -5; member g = 1.5 (float). Crashes instead of refusing: member g = 'x' gives TypeError; a member that is not a dict gives AttributeError. None of these changes a reported value: a float equal to the exact value is the same number, and a negative g only lowers the bound being checked.",
+      "fix": "Require type(v) is Fraction for window, poly, edge_floor, site_floor, half_slope and member_bounds entries. Require member g to be an exact rational >= 0. Catch malformed members and raise Refusal."
+    },
+    {
+      "severity": "minor",
+      "where": "hunk notes ('Python method differs from the source ...')",
+      "claim": "One note still says 'the block structure, omega^2 and the Schmidt formula are checked exactly'. The critique field has been narrowed; this note has not.",
+      "evidence": "In the hunk JSON: '... the block structure, omega^2 and the Schmidt formula are checked exactly and every enclosure is re-checked by an independent verifier'.",
+      "fix": "Change it to say that the Schmidt formula is derived and spot-checked on four sample states."
+    }
+  ],
+  "resolved_from_round_1": [
+    "verify_defect_certificate: now requires t > 0, J > 0, 0 <= wlo <= whi, 0 < slo <= shi, 0 <= qlo <= qhi <= 1/2, 0 <= rlo <= rhi, 0 <= dlo <= dhi. forge.py F1 (negative rhi), F2 (negative whi), F3 (negative t) and the forged xx_pair violation are all refused. I found no new hole: with ordered ends, true sin on [wlo t, whi t] lies inside the verifier's Lagrange enclosure, which lies inside the certificate's interval, and the q, sqrt(pq) and D steps are monotone under qhi <= 1/2.",
+    "research_map_refs is now [N28, N29]; both are nodes of docs/research_map.md (lines 169-170).",
+    "Mutants M21-M39 added: all 36 key theorems now have a mutant (39 in total, 28 refute). Spot-checked refutations M21, M22, M24, M26-M29, M31-M36: each refutes the mutated statement as written, with the same binders. The mutation test passes (4 tests, 42 s).",
+    "Entrywise-max text is now attributed to the slice specification (Lean docstring line 109).",
+    "Sharpness bound is now 'at most 1.986401', rounded up. The check is worst < 198641/100000, against an exact worst of 1.98640028.",
+    "Probe instances are now named correctly: five source instances, three not replayed.",
+    "Window wording: 1/32 is called the root at twice the window; the edge and site floors carry content up to the root; the half-slope floor needs 1/64. The receipt fixtures are said to be numerals, not instantiations.",
+    "verify_family: forged refusal, excess active edges and empty rates are now refused (forge_family.py).",
+    "The TFQ-0609 note text is in the hunk notes for registration to place."
+  ],
+  "checks_run": [
+    "lake env lean on the module: clean. #print axioms on all 59 theorems: within {propext, Quot.sound}. No sorry, admit or native_decide",
+    "OMEGA_TEST_LEAN_MUTATIONS=1 mutation test: OK. Coverage script: no key theorem without a mutant",
+    "python3 -B scripts/check_po000_replays.py: 39/39 PASS (14 valid, 25 refusal). Unit test: OK",
+    "forge.py re-run: every defect forgery refused. forge_family.py: all refused. forge_family2.py: new probes, see findings",
+    "Round-1 checks still stand: 633/5928 grid recount, closed form and enclosure rigor, legacy comparisons, pins"
+  ]
+}

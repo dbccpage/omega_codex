@@ -1,0 +1,594 @@
+{
+ "slice": "T09",
+ "title": "Rational Gleason countermodels",
+ "module": "WitnessedDifference.RationalGleasonCountermodels",
+ "file": "lean4/WitnessedDifference/RationalGleasonCountermodels.lean",
+ "lakefile_roots_entry": {
+  "lean_lib": "WitnessedDifference",
+  "root": "WitnessedDifference.RationalGleasonCountermodels"
+ },
+ "modules_entry": {
+  "WitnessedDifference.RationalGleasonCountermodels": {
+   "namespace": "WitnessedDifference.RationalGleasonCountermodels.",
+   "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "imports": [
+    "WitnessedDifference.CabelloParity",
+    "WitnessedDifference.FiniteHermitianization"
+   ]
+  }
+ },
+ "receipt_path": "docs/wdp_rational_gleason_countermodels_verification.json",
+ "files_written": [
+  "lean4/WitnessedDifference/RationalGleasonCountermodels.lean",
+  "tests/test_rational_gleason_countermodels_mutations.py",
+  "scripts/check_rational_gleason.py",
+  "tests/test_check_rational_gleason.py"
+ ],
+ "dag_node": {
+  "code": "WDP-RATIONAL-GLEASON-COUNTERMODELS",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "title": "Rational Gleason Countermodels: Frame-Additive, Non-Quadratic Functions on Rational Rays (Binary and Axis Functions in Dimension Two, Sphere Parity, the 2-adic Exotic Function on Q^3, the 3-adic Residual s3 on Z^3), One-Sided Residual Rigidity without Continuity, and the rho2 Positivity Gap on the Cabello and Peres Rays",
+  "statement": "In lean4/WitnessedDifference/RationalGleasonCountermodels.lean (core-only reconstruction from the statements of TFQM@127b1519ded2786543d727ecb666dcdf079c1795: lean4/BornRationalSphereObstruction.lean, lean4/BornRationalRayObstruction.lean, code/python/src/qm/born_effect_valuation.py, code/python/src/qm/frame_function.py, code/python/tests/test_fq_gleason_qi3_frame_functions.py sections 4 to 9A, dag/derivations/independent/fq-gap-born-uniqueness-gleason-rays.md, dag/derivations/independent/fq-gleason-qi3-frame-functions.md, dag/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md; layer structural obstruction, no physical reading): frame functions on rational rays that are additive on every orthogonal frame and are matched by no rational quadratic form, so frame additivity alone does not force the Born form over Q. Integer vectors (Vec3) represent rational rays and every rational statement clears denominators. Identities: Lagrange N(u)N(v) = (u.v)^2 + N(u x v), the double cross product, and on a pairwise orthogonal triple N(u)N(v)N(w) = det(u,v,w)^2 (frame_norm_product); for u.v = 0, N(u)N(v) = (u x v)_1^2 + v_1^2 N(u) + u_1^2 N(v) (orth_pair_identity). Dimension two: on Q^2 the binary function (1 on y = 0 and on xy > 0, else 0) sums to 1 on every nonzero orthogonal pair, is scale invariant and matches no form a x^2 + 2bxy + c y^2 = n binary(v) N(v) with n != 0 (binary_frame, binary_smul, binary_not_quadratic); on Q(i)^2 the axis function (2, 0, 1 for y = 0, x = 0, otherwise; factor 2 cleared) sums to 2 on every nonzero Hermitian-orthogonal pair and is not quadratic (axis2_frame, axis2_not_quadratic). Rational sphere: a vector with not all coordinates even and square norm has exactly one odd coordinate, by squares modulo 4 (sphere_ray_one_odd); orthogonal ones have odd coordinates in different positions; parity of the third coordinate sums to 1 on every orthogonal frame of sphere rays (parity_frame), is invariant under odd scaling, and the six rays e1, e2, e3, (3,4,0), (0,3,4), (0,4,3) rule out every form (parity_not_quadratic), while the first five admit one (parity_five_ray_form). All rational rays of Q^3: the 2-adic sign sgn (pairSign of the two odd coordinates of a weight-two parity pattern, -1 when they agree modulo 4, else 1; 0 for weight one or three) sums to 0 on every orthogonal frame of vectors with an odd coordinate (sgn_frame_sum, via the F2 pattern classification pattern_triples and the modulo-4 congruence pairSign_cancel) and is invariant under odd scaling; so exotic3 = 1 + sgn (that is 0, 1/3, 2/3 with the factor 3 cleared) is a nonnegative frame function of weight 3 (exotic_frame). Every symmetric form satisfies the seven-ray kernel relation Q(1,1,1) + Q(e1) + Q(e2) + Q(e3) = Q(e1+e2) + Q(e1+e3) + Q(e2+e3) (kernel_relation); exotic3 has defect 6 on it (exotic_kernel_defect), so no form matches it (exotic_not_quadratic). Six real rays determine a symmetric form (sym_tomography_unique); the nine Gaussian rays e_j, e_j + e_k, e_j + i e_k reconstruct and determine a Hermitian form (herm_tomography_reconstruct, herm_tomography_unique). 3-adic residual on Z^3: s3(v) = 0 when v_3(N(v)) is even, else +1 or -1 as the unit part of N(v) is 1 or 2 modulo 3 (val3 by fuelled division, decomposition unique, decomp3_unique); no square has odd 3-adic valuation (no_odd_square_pow); two orthogonal 3-primitive vectors with odd norm valuations have unit parts in different classes (s3_pair_units); s3 sums to 0 on every integer frame (s3_frame) and is invariant under every nonzero scaling (s3_smul), so 1 + s3 is a nonnegative frame function of weight 3 (exotic3adic_frame); neither s3 nor 1 + s3 is quadratic (s3_not_quadratic, exotic3adic_not_quadratic); s3(9m+1,1,1) = 1, s3(9m+7,1,1) = -1 for every m, while s3(e1) = 0 (s3_oscillates_near_e1: no continuity at e1). One-sided residuals: every nonzero vector lies in an integer frame (frame_completion); a zero-weight frame function into Q that is nonnegative on nonzero vectors vanishes (zero_weight_nonneg_vanishes), so two frame functions of equal weight with q <= f agree (one_sided_residual), with no continuity; the sign condition cannot be dropped, as s3 read in Q is a zero-weight frame function that is not identically zero (zero_weight_sign_needed). Positivity gap: the form 4 rho2 (trace 4) is nonnegative on the 18 Cabello rays of CabelloParity, read through recoord, and on the H020 table, its norm-weighted sum is 16 on all nine contexts, and it is -2 at (2,1,0,0) (cabello_positivity_gap, h020_gap_nonneg); on the 24 Peres rays with the 24 Peres bases the same holds (peres_positivity_gap). Python (scripts/check_rational_gleason.py, FINITE_COMPUTATION): real s3 equals the TFQM lead-coordinate s3 on the box [-4,4]^3; on 4104 real frames s3, sgn and exotic3 additivity, det^2 and the pair identity; on 1032 Gaussian frames of the box {-1,0,1}^6 the TFQM s3 on Q(i)^3 sums to 0 and exotic_qi3 to 1 (bounded, not a Lean statement); nine-ray tomography; the six-ray parity rank test; the oscillation for m < 60; the Cabello and Peres gaps with the count of 24 bases among C(24,4); the Python Cabello table compared with the Lean CabelloParity contexts and H020 rays; negative controls (unsigned s3, a 5-adic residual for the split prime 5 that sums to 1 on the frame (2+i)e1, e2, e3, pairSign modulo 2 on the IsRay frame (1,1,0), (1,-1,0), (0,0,1), parity off the sphere). Restated: squares modulo 4 suffice (no modulo 8); frame laws are Int sums with the factor 3 cleared; s3 is carried on Z^3 only, the Q(i)^3 version stays Python; the nine-ray step is reconstruction and uniqueness, not a determinant. Admissions: Lean core host; integer representatives with cleared denominators; the Cabello table of CabelloParity and the Peres table as literals. No minimum or bound is claimed. OPEN/OWED: s3 on Q(i)^3 in Lean; the s7 and s11 residuals; the non-extension certificate; any real or complex Gleason statement.",
+  "research_map_refs": [
+   "N14",
+   "N23",
+   "N29"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/WitnessedDifference/RationalGleasonCountermodels.lean",
+   "lean_module": "WitnessedDifference.RationalGleasonCountermodels",
+   "receipt_json": "docs/wdp_rational_gleason_countermodels_verification.json",
+   "lean_theorems": [
+    "lagrange",
+    "cross_cross",
+    "cross_tail",
+    "normSq_nonneg",
+    "normSq_pos",
+    "gapForm_trace",
+    "cabello_norms_divide",
+    "cabello_positivity_gap",
+    "h020_gap_nonneg",
+    "peres_positivity_gap",
+    "binary_values",
+    "binary_frame",
+    "binary_smul",
+    "binary_not_quadratic",
+    "axis2_frame",
+    "axis2_not_quadratic",
+    "emod_two_cases",
+    "mul_emod_two",
+    "sq_emod_four",
+    "sphere_ray_one_odd",
+    "sphere_odd_positions_differ",
+    "parity_frame",
+    "parity_values",
+    "parity_odd_smul",
+    "sphere_frame_fixture",
+    "parity_not_quadratic",
+    "parity_five_ray_form",
+    "pattern_triples",
+    "pattern_nonzero",
+    "pattern_orth",
+    "sgn_of_not_weightTwo",
+    "pairSign_cancel",
+    "sgn_pair_cancel",
+    "pairSign_values",
+    "sgn_values",
+    "sgn_frame_sum",
+    "exotic_frame",
+    "exotic_values",
+    "pairSign_odd_smul",
+    "sgn_odd_smul",
+    "kernel_relation",
+    "exotic_kernel_defect",
+    "exotic_not_quadratic",
+    "exotic_frame_fixture",
+    "val3Aux_spec",
+    "val3_spec",
+    "pow3_pos",
+    "decomp3_unique",
+    "s3_of_decomp",
+    "s3_values",
+    "sq_emod_three",
+    "mul_emod_three_ne",
+    "no_odd_square",
+    "no_odd_square_pow",
+    "prim3_units",
+    "pow3_mod",
+    "orth_pair_identity",
+    "s3_pair_units",
+    "frame_norm_product",
+    "prim3_ne_zero",
+    "normSq_ne_zero_of_prim3",
+    "s3_frame_prim",
+    "dot_smul",
+    "normSq_smul",
+    "exists_prim3",
+    "s3_smul",
+    "s3_frame",
+    "s3_fixtures",
+    "exotic3adic_frame",
+    "s3_not_quadratic",
+    "exotic3adic_not_quadratic",
+    "s3_oscillates_near_e1",
+    "dot_cross_left",
+    "dot_cross_right",
+    "frame_completion",
+    "q_eq_zero_of_nonneg_add",
+    "zero_weight_nonneg_vanishes",
+    "q_sub3",
+    "one_sided_residual",
+    "ofInt_add3",
+    "zero_weight_sign_needed",
+    "sym_tomography_unique",
+    "herm_tomography_reconstruct",
+    "herm_tomography_unique"
+   ],
+   "python_checks": [
+    "scripts/check_primitive_difference.py",
+    "tests/test_rational_gleason_countermodels_mutations.py",
+    "scripts/check_rational_gleason.py",
+    "tests/test_check_rational_gleason.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md"
+   ]
+  }
+ },
+ "dag_edges": [
+  {
+   "from": "OWE-01",
+   "to": "NEW",
+   "kind": "requires_admission",
+   "note": "Lean 4.33 core is the host logic."
+  },
+  {
+   "from": "TFQ-0617",
+   "to": "NEW",
+   "kind": "derives",
+   "note": "imports FiniteHermitianization and uses the int_ring macro, int_sq_nonneg, int_sq_pos, int_mul_eq_zero, and the constructive rationals Q (add_nonneg, add_assoc, mk_eq_zero_iff, le_iff_sub_nonneg, eq_of_sub_eq_zero, sub_self, raw_law) in the one-sided residual section."
+  },
+  {
+   "from": "DER-94",
+   "to": "NEW",
+   "kind": "derives",
+   "note": "imports CabelloParity and reads its 18 rays, nine contexts, recoord and h020Ray in cabello_positivity_gap and h020_gap_nonneg; the parity obstruction there is two-valued, here the frame function is nonnegative and quadratic but not positive semidefinite."
+  },
+  {
+   "from": "TFQ-0695",
+   "to": "NEW",
+   "kind": "extends_to",
+   "note": "import4_unforced (quarticVal, no normalized frame-additive valuation constructed) gets frame-additive, non-quadratic valuations on all rational rays of Q^3 (exotic_frame, s3_frame), so its remark that Gleason needs continuity becomes theorems over Q (s3_oscillates_near_e1, one_sided_residual); cited, not imported."
+  },
+  {
+   "from": "NEW",
+   "to": "IMG-04",
+   "kind": "extends_to",
+   "note": "finite and rational countermodels to the finite Gleason frame of the imagined Born/Gleason/CPTP stage: frame additivity on rational rays does not force the Born form, a one-sided residual does, and positivity on a finite KS ray set does not give a state; none derives the Born rule."
+  }
+ ],
+ "critique": {
+  "soundness": "84 public and 5 private Lean theorems in RationalGleasonCountermodels.lean; every one depends on at most propext and Quot.sound (no Classical.choice: every omega call runs on disjunctive or atomic hypotheses, never on an implication, iff or negated conjunction). Vulnerability: every statement is about integer representatives of rational rays; nothing is said about real or complex rays, and the Q(i)^3 residual is a bounded Python check only.",
+  "prose_vs_code": "The legacy prose says the sphere lemma needs squares modulo 8; modulo 4 suffices and is what the Lean uses. It describes exotic functions with values 0, 1/3, 2/3; the Lean states the frame law with the factor 3 cleared (sums 3 of values 0, 1, 2). The nine-ray step is described as an integer determinant; the Lean carries explicit reconstruction formulas and uniqueness instead. The TFQM s3 is a lead-coordinate function on Q(i)^3; the Lean s3 is its restriction to Z^3, where the leading-coordinate factor is a square and drops out (equality checked in Python on [-4,4]^3).",
+  "boundaries_assumptions": "Boundary conditions: zero vectors are excluded from frames (IsFrame) and s3 0 = 0 is harmless (s3_smul holds at v = 0); n = 0 in every cleared non-quadraticity statement is excluded by hypothesis; IsRay and IsSphereRay ask for an odd coordinate (any representative with one, not primitivity), and sgn is invariant under odd scaling only. Unstated assumptions made explicit: the Cabello table enters through recoord; the Peres table is a literal list whose completeness (exactly 24 bases among C(24,4)) is checked in Python only; the Python Cabello table is compared with the Lean CabelloParity contexts (after recoord) and H020 rays, read from the Lean source.",
+  "missing_unit": "Unit: (1) s3 on Z[i]^3 with the lead-coordinate rule, at least its frame law on Gaussian frames; (2) a Lean count of the Peres bases among all four-subsets.",
+  "missing_integration": "Integration: seam with QuantumImports (TFQ-0695): state import4_unforced's missing normalized frame-additive valuation as exotic3 read in Q on all rational rays, and link one_sided_residual to the Born valuation of FiniteHermitianization so that a one-sided Born residual is a theorem about that pairing.",
+  "missing_e2e": "End-to-End: a replay that reads the Lean fixtures (s3_fixtures, exotic_frame_fixture, sphere_frame_fixture, the Cabello and Peres tables) from the module text and checks them against scripts/check_rational_gleason.py on the same rays.",
+  "missing_mutation": "Mutation: a definition mutant of s3 (unit class read as 1 for both residues) with a compiled refutation on the frame (1,1,1), (1,-1,0), (1,1,-2), which sums to 2 under it."
+ },
+ "counts": {
+  "theorems": 84,
+  "private_helper_theorems": 5,
+  "other_declarations": 42,
+  "macros": 0,
+  "mutations": 27,
+  "refute_mutations": 22,
+  "python_cases_valid": 10,
+  "python_cases_negative": 4,
+  "python_cases_refusal": 14
+ },
+ "key_theorems": [
+  "binary_frame",
+  "binary_not_quadratic",
+  "axis2_frame",
+  "axis2_not_quadratic",
+  "sphere_ray_one_odd",
+  "parity_frame",
+  "parity_not_quadratic",
+  "parity_five_ray_form",
+  "sgn_frame_sum",
+  "exotic_frame",
+  "sgn_odd_smul",
+  "kernel_relation",
+  "exotic_not_quadratic",
+  "exotic_kernel_defect",
+  "sym_tomography_unique",
+  "herm_tomography_reconstruct",
+  "herm_tomography_unique",
+  "frame_norm_product",
+  "orth_pair_identity",
+  "s3_pair_units",
+  "s3_frame",
+  "s3_smul",
+  "exotic3adic_frame",
+  "s3_not_quadratic",
+  "exotic3adic_not_quadratic",
+  "s3_oscillates_near_e1",
+  "zero_weight_nonneg_vanishes",
+  "one_sided_residual",
+  "zero_weight_sign_needed",
+  "cabello_positivity_gap",
+  "h020_gap_nonneg",
+  "peres_positivity_gap"
+ ],
+ "print_axioms": {
+  "lagrange": [
+   "propext",
+   "Quot.sound"
+  ],
+  "cross_cross": [
+   "propext",
+   "Quot.sound"
+  ],
+  "cross_tail": [
+   "propext",
+   "Quot.sound"
+  ],
+  "normSq_nonneg": [
+   "propext",
+   "Quot.sound"
+  ],
+  "normSq_pos": [
+   "propext",
+   "Quot.sound"
+  ],
+  "gapForm_trace": [],
+  "cabello_norms_divide": [],
+  "cabello_positivity_gap": [
+   "propext"
+  ],
+  "h020_gap_nonneg": [],
+  "peres_positivity_gap": [],
+  "binary_values": [
+   "propext"
+  ],
+  "binary_frame": [
+   "propext",
+   "Quot.sound"
+  ],
+  "binary_smul": [
+   "propext",
+   "Quot.sound"
+  ],
+  "binary_not_quadratic": [
+   "propext",
+   "Quot.sound"
+  ],
+  "axis2_frame": [
+   "propext",
+   "Quot.sound"
+  ],
+  "axis2_not_quadratic": [
+   "propext",
+   "Quot.sound"
+  ],
+  "emod_two_cases": [
+   "propext",
+   "Quot.sound"
+  ],
+  "mul_emod_two": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sq_emod_four": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sphere_ray_one_odd": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sphere_odd_positions_differ": [
+   "propext",
+   "Quot.sound"
+  ],
+  "parity_frame": [
+   "propext",
+   "Quot.sound"
+  ],
+  "parity_values": [
+   "propext"
+  ],
+  "parity_odd_smul": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sphere_frame_fixture": [],
+  "parity_not_quadratic": [
+   "propext",
+   "Quot.sound"
+  ],
+  "parity_five_ray_form": [],
+  "pattern_triples": [
+   "propext"
+  ],
+  "pattern_nonzero": [
+   "propext"
+  ],
+  "pattern_orth": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sgn_of_not_weightTwo": [
+   "propext",
+   "Quot.sound"
+  ],
+  "pairSign_cancel": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sgn_pair_cancel": [
+   "propext",
+   "Quot.sound"
+  ],
+  "pairSign_values": [
+   "propext"
+  ],
+  "sgn_values": [
+   "propext"
+  ],
+  "sgn_frame_sum": [
+   "propext",
+   "Quot.sound"
+  ],
+  "exotic_frame": [
+   "propext",
+   "Quot.sound"
+  ],
+  "exotic_values": [
+   "propext"
+  ],
+  "pairSign_odd_smul": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sgn_odd_smul": [
+   "propext",
+   "Quot.sound"
+  ],
+  "kernel_relation": [
+   "propext",
+   "Quot.sound"
+  ],
+  "exotic_kernel_defect": [],
+  "exotic_not_quadratic": [
+   "propext",
+   "Quot.sound"
+  ],
+  "exotic_frame_fixture": [],
+  "val3Aux_spec": [
+   "propext",
+   "Quot.sound"
+  ],
+  "val3_spec": [
+   "propext",
+   "Quot.sound"
+  ],
+  "pow3_pos": [
+   "propext",
+   "Quot.sound"
+  ],
+  "decomp3_unique": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_of_decomp": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_values": [
+   "propext"
+  ],
+  "sq_emod_three": [
+   "propext",
+   "Quot.sound"
+  ],
+  "mul_emod_three_ne": [
+   "propext",
+   "Quot.sound"
+  ],
+  "no_odd_square": [
+   "propext",
+   "Quot.sound"
+  ],
+  "no_odd_square_pow": [
+   "propext",
+   "Quot.sound"
+  ],
+  "prim3_units": [
+   "propext",
+   "Quot.sound"
+  ],
+  "pow3_mod": [
+   "propext",
+   "Quot.sound"
+  ],
+  "orth_pair_identity": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_pair_units": [
+   "propext",
+   "Quot.sound"
+  ],
+  "frame_norm_product": [
+   "propext",
+   "Quot.sound"
+  ],
+  "prim3_ne_zero": [],
+  "normSq_ne_zero_of_prim3": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_frame_prim": [
+   "propext",
+   "Quot.sound"
+  ],
+  "dot_smul": [
+   "propext"
+  ],
+  "normSq_smul": [
+   "propext"
+  ],
+  "exists_prim3": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_smul": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_frame": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_fixtures": [],
+  "exotic3adic_frame": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_not_quadratic": [
+   "propext",
+   "Quot.sound"
+  ],
+  "exotic3adic_not_quadratic": [
+   "propext",
+   "Quot.sound"
+  ],
+  "s3_oscillates_near_e1": [
+   "propext",
+   "Quot.sound"
+  ],
+  "dot_cross_left": [
+   "propext",
+   "Quot.sound"
+  ],
+  "dot_cross_right": [
+   "propext",
+   "Quot.sound"
+  ],
+  "frame_completion": [
+   "propext",
+   "Quot.sound"
+  ],
+  "q_eq_zero_of_nonneg_add": [
+   "propext",
+   "Quot.sound"
+  ],
+  "zero_weight_nonneg_vanishes": [
+   "propext",
+   "Quot.sound"
+  ],
+  "q_sub3": [
+   "propext",
+   "Quot.sound"
+  ],
+  "one_sided_residual": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ofInt_add3": [
+   "propext",
+   "Quot.sound"
+  ],
+  "zero_weight_sign_needed": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sym_tomography_unique": [
+   "propext",
+   "Quot.sound"
+  ],
+  "herm_tomography_reconstruct": [
+   "propext",
+   "Quot.sound"
+  ],
+  "herm_tomography_unique": [
+   "propext",
+   "Quot.sound"
+  ]
+ },
+ "mutation_labels": [
+  "M1_binary_frame_drops_nonzero",
+  "M2_parity_frame_sum_two",
+  "M3_parity_sixth_ray_consistent",
+  "M4_sgn_frame_drops_orthogonality",
+  "M5_exotic_frame_total_four",
+  "M6_kernel_defect_five",
+  "M7_s3_frame_total_one",
+  "M8_s3_unit_class_flipped",
+  "M9_oscillation_wrong_residue",
+  "M10_one_sided_drops_sign",
+  "M11_cabello_witness_nonneg",
+  "M12_peres_basis_sum",
+  "M13_exotic_not_quadratic_drops_nonzero_scale",
+  "M14_sgn_frame_drops_ray_hypothesis",
+  "M15_sphere_lemma_drops_odd_clause",
+  "M16_s3_smul_drops_nonzero_scale",
+  "M17_herm_tomography_eight_rays",
+  "M18_sym_tomography_drops_sixth_ray",
+  "M19_axis2_frame_drops_nonzero",
+  "M20_axis2_not_quadratic_drops_nonzero_scale",
+  "M21_binary_not_quadratic_drops_nonzero_scale",
+  "M22_kernel_relation_drops_e3",
+  "M23_vanishing_drops_sign",
+  "M24_frame_norm_product_drops_orthogonality",
+  "M25_pair_identity_drops_orthogonality",
+  "M26_pair_sign_modulo_two",
+  "M27_one_sided_drops_frame_law_of_f"
+ ],
+ "commands": [
+  "lake env lean lean4/WitnessedDifference/RationalGleasonCountermodels.lean",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 python3 -B -m unittest tests/test_rational_gleason_countermodels_mutations.py",
+  "python3 -B scripts/check_rational_gleason.py",
+  "python3 -B -m unittest tests/test_check_rational_gleason.py"
+ ],
+ "notes": {
+  "restatements": [
+   "qm_python-0/parity-frame-function-rational-s2, qm_rust_dag-0/parity-frame-function-rational-s2: the spec says the one-odd-coordinate lemma needs squares modulo 8; modulo 4 suffices (two odd coordinates give 2, three give 3 modulo 4, neither a square residue) and is what sphere_ray_one_odd uses. 'Primitive' is weakened to 'not all coordinates even', which covers every representative the frame law is applied to. The six-ray linear inconsistency is parity_not_quadratic over Q (cleared factor n != 0); the five-ray subsystem is consistent (parity_five_ray_form), so the sixth ray is needed.",
+   "tfqm_other-0/exotic-frame-function-q3 and twins: the frame law is stated as the Int identity sgn u + sgn v + sgn w = 0 (sgn_frame_sum) and exotic3 u + exotic3 v + exotic3 w = 3 (exotic_frame), i.e. values 0, 1/3, 2/3 with the factor 3 cleared. Non-quadraticity is the seven-ray kernel relation (kernel_relation, defect 6 in exotic_kernel_defect) with cleared n != 0 (exotic_not_quadratic).",
+   "qm_rust_dag-0/d2-non-quadratic-frame-functions and twin: carried over Q^2 (binary) and Q(i)^2 (axis2, factor 2 cleared); non-quadraticity is a four-ray system with n != 0.",
+   "tfqm_other-0/qi3-padic-residual-s3, qm_rust_dag-1/born-nine-ray-tomography: s3 is carried on Z^3 only, where the TFQM lead-coordinate factor is the square of a real coordinate and drops out (s3_real = s3_lead checked on [-4,4]^3 in Python). The frame law uses N(u)N(v)N(w) = det^2 and the pair identity instead of the Gaussian cross-product route. The nine-ray step is reconstruction and uniqueness (herm_tomography_reconstruct, herm_tomography_unique), not an integer determinant.",
+   "qm_python-1/qi3-padic-frame-function-tests (sections 4 to 9A), qm_rust_dag-1/gleason-qi3-3adic-exotic: P mode, scripts/check_rational_gleason.py on 1032 Gaussian frames of {-1,0,1}^6 (s3 sums 0, exotic_qi3 sums 1, |det|^2 = N N N), the tomography of s3 and exotic_qi3, the kernel values, the archimedean sequences and the negative controls (unsigned s3, split prime 5).",
+   "qm_rust_dag-0/one-sided-residual-vanishing: carried on the Z^3 carrier with values in the constructive rationals Q of FiniteHermitianization (zero_weight_nonneg_vanishes, one_sided_residual); every nonzero integer vector completes to an integer frame (frame_completion), so no continuity is used; zero_weight_sign_needed shows the sign condition is needed.",
+   "qm_rust_dag-0/finite-ray-positivity-gap-rho2, qm_python-0/cabello-positivity-gap-witness: scaled by 4 (gapForm, trace 4); the context law is stated as norm-weighted sums 16 = 4 tr; the Cabello rays are read from CabelloParity through recoord (and directly on the H020 table); the Peres rays and bases are literals; the witness (2,1,0,0) gives 4 <v, rho2 v> = -2, that is <v, rho2 v> = -1/2."
+  ],
+  "legacy_claims_found_wrong_or_weak": [
+   "The spec claims squares modulo 8 are needed for the sphere lemma; modulo 4 suffices.",
+   "The spec describes the nine-ray reconstruction as an integer determinant by decide; uniqueness and explicit reconstruction carry more and need no determinant.",
+   "TFQM code/rust/src/qm/campaigns/gleason.rs verify_pseudo_state_diagonal_witness: the diagonal pseudo-state diag(1/2, 1/2, 1/2, -1/2) has trace 1 and context sums 1 but is negative on a Cabello ray (v17 gives -1/2), so it is a weaker witness than rho2 (no positivity on rays); not carried.",
+   "TFQM s3 test kernel values use normalised rays with weights 1/3 and 2/3; on unnormalised vectors the kernel defect is 3 for s3 and 1 for exotic_qi3 (and 6 for exotic3, factor 3 cleared); the statements agree after normalisation."
+  ],
+  "not_carried": [
+   "s3 (lead-coordinate rule) and exotic_qi3 on Q(i)^3 in Lean: Python only, on a bounded set.",
+   "The s7 and s11 residuals, their joint elimination, and sections 9B to 9G of the TFQM test file (Piron rotation, parallelogram, continuity bridge).",
+   "The no-exotic-extension certificate on 277 vectors and the signed-rigidity equivalence (it needs a quadratic frame identity on all frames).",
+   "The F2 nullity parts of the frame-function sources (they belong to another slice) and the diagonal pseudo-state of gleason.rs.",
+   "finite_quantum_mechanics_proofs.md 2.4 (ii), the M-family statement.",
+   "Any real or complex Gleason statement; every statement here is about rational data."
+  ],
+  "derivation_note_D": "Effect additivity excludes the exotic functions (qm_rust_dag-0/effect-additivity-excludes-exotic, D mode, prose only): exotic3 / 3 and (1 + s3) / 3 are frame functions on rational rays, additive on every orthogonal frame, but neither extends to an additive function on effects (sums of rank-one projectors with rational weights). If it did, its value on the projector of (1,1,1) would be fixed by the kernel relation, since the projector of (1,1,1) is -1/3 (P_e1 + P_e2 + P_e3) + 2/3 (P_e1+e2 + P_e1+e3 + P_e2+e3) as operators, so an effect-additive extension would satisfy kernel_relation, which exotic_kernel_defect (defect 6) and s3_not_quadratic contradict. Thus the step from frame additivity (this node) to effect additivity, together with the linear tomography of herm_tomography_reconstruct, is what forces the Born form; it is the linear step, not continuity, that this node isolates. Links: this node (T09) for the countermodels and the seven-ray relation; the T08 slice for the effect-additive Born form.",
+  "mutation_run": "27 mutations (5 decide, 22 refute). One copy of the module with all 22 refutations and the 5 decide mutants appended as examples (each the mutated declaration with its own proof) is compiled once: the only errors are exactly one decide failure inside each decide example, and no sorry. The pairSign modulo 2 definition mutant (M26) is shown false by a refutation on the IsRay frame (1,1,0), (1,-1,0), (0,0,1), not by the mutated proof stopping. Run time: 18 s wall, 27 s user CPU.",
+  "hypothesis_removal": "Each hypothesis of the main theorems was removed once and the statement checked false; the cases marked by a mutant (M1, M4, M10, M13 to M25, M27) are compiled refutations, the rest are hand checks: binary_frame (u or v zero: (1,0),(0,0) sums 2; no orthogonality: (1,0),(1,0)), parity_frame (w = (0,0,2) not a sphere ray: sum 0; no u.v = 0: (0,0,1),(0,0,1),(1,0,0) sums 2), sgn_frame_sum and exotic_frame (u = (2,-2,-4) all even with v = (1,1,0), w = (1,-1,1): sgn sum -1; no u.v = 0: (1,1,0),(1,1,0),(0,0,1) sums -2), s3_frame (u = 0 with (1,1,1),(1,-1,0): sum 1; no orthogonality: (1,1,1) three times: 3), s3_smul (m = 0: s3 0 = 0 against s3(1,1,1) = 1; the former v != 0 hypothesis was removed because the statement holds at v = 0), parity_odd_smul and sgn_odd_smul (k = 2), one_sided_residual (without hf or hq a constant shift breaks it; without hle see M10; without hv the value at 0 is free), the n != 0 hypotheses of every non-quadraticity statement (n = 0 with the zero form), sym_tomography_unique and herm_tomography_unique (dropping one ray leaves a free entry).",
+  "helper_declarations": "Private helpers: pair_product_sign, gauss_conj_mul_zero, even_of_iff, pair_lt, unit_sign_cancel. Public lemmas that are not key theorems (lagrange, cross_cross, cross_tail, val3Aux_spec, val3_spec, decomp3_unique, s3_of_decomp, no_odd_square, prim3_units, exists_prim3, frame_completion, q_eq_zero_of_nonneg_add, q_sub3, ofInt_add3 and the residue lemmas) support them."
+ }
+}

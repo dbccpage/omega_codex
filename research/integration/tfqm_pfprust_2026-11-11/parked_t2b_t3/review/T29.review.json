@@ -1,0 +1,75 @@
+{
+ "slice": "T29",
+ "verdict": "PLAUSIBLE",
+ "findings": [
+  {
+   "severity": "major",
+   "where": "hunks/T29.json dag_node.research_map_refs",
+   "claim": "research_map_refs must all exist in docs/research_map.md.",
+   "evidence": "research_map_refs = [\"N14\", \"RT-07\"]. `grep -n RT-07 docs/research_map.md` finds nothing, and no file under docs/ contains RT-07. N14 exists (line 156: 'N14 P: one object; C2 operation distinction'). Both refs were copied from TFQ-0623's node in dag/derivation_dag.json.",
+   "fix": "Drop RT-07, or point to an entry that exists in docs/research_map.md; check that N14 actually fits the rational circle."
+  },
+  {
+   "severity": "major",
+   "where": "tests/test_rational_circle_squares_mutations.py MUTATIONS",
+   "claim": "Every key theorem has a mutant in the test.",
+   "evidence": "The 16 mutants cover circle_torsion, torsion_exponent_four, cube_root_trivial, pythagorean_infinite_order, pyth_pow_mod_five, pyth_not_five_multiple, sum_two_squares_of_prime_dvd, prime_three_mod_four_dvd_sum_sq, sum_sq_valuation_even, two_squares_necessity, odd_valuation_not_two_rational_squares, seven_not_three_squares, four_square_table_ok and mod7_generator_order. Seventeen of the 30 key_theorems have no mutant: circle_torsion_iff, two_squares_mul, four_squares_mul, znorm_mul, sum_two_sq_mod_four, prime_pow_dvd_sum_sq, sum_sq_even_prime_valuation, gaussian_norm_iff_prime_parity_of_sufficiency, three_not_two_rational_squares, one_third_not_two_rational_squares, three_mod_four_needed, primality_needed, norm_parity_zero_false, three_not_norm_parity, four_squares_below_150, mod7_circle_powers and mod7_circle_count. The critique's own missing_mutation names two of them (bound 150 raised; t dropped).",
+   "fix": "Add one refute or decide mutant per missing key theorem. Examples: bound 150 -> 151 in four_squares_below_150; k+1 -> k in prime_pow_dvd_sum_sq; drop h0 in sum_sq_even_prime_valuation; Fin 8 -> Fin 7 in mod7_circle_powers; 8 -> 4 in mod7_circle_count; a sign flip in four_squares_mul."
+  },
+  {
+   "severity": "major",
+   "where": "hunks/T29.json notes[6] ('Hypothesis removal (beyond the mutation test, checked by separate refutations)')",
+   "claim": "Hypothesis deletions must be carried in the mutation test, not checked separately.",
+   "evidence": "Several deletions are stated only in the notes, with no refutation in the repo test: torsion_exponent_four without 0 < n; sum_sq_even_prime_valuation without h0 and without primality; odd_valuation_not_two_rational_squares without ht, without hs and without primality; prime_dvd_mul without primality; int_divisors_of_isPrime without 0 < d; exists_pow_mul_not_dvd without 0 < n; sum_two_squares_of_prime_dvd without primality (p = 6, 'recorded, not stated in Lean'). I wrote four of these refutations and appended them to the unmutated module in /home/claude/t3/review/T29/Deletions.lean: drop ht (p = 3, i = 0, j = 1, s = 1, t = 3, x = 1/3); drop hs (s = 3, t = 1, x = 1); drop h0 (a = b = 0); drop primality from sum_two_squares_of_prime_dvd (p = 6, a = b = 3). All four compile with `lake env lean`, rc 0. So the notes' claims are true, but the test does not enforce them.",
+   "fix": "Move each of these deletions into MUTATIONS and REFUTATIONS (refute kind, same binders), including the p = 6 countermodel."
+  },
+  {
+   "severity": "minor",
+   "where": "lean4/WitnessedDifference/RationalCircleSquares.lean:475-476 (torsion_exponent_four docstring)",
+   "claim": "Docstrings claim only what is carried; the finite-subgroup form is not carried.",
+   "evidence": "Docstring: 'Every element of finite order of Q(i) satisfies z^4 = 1: a finite phase group inside Q(i) has exponent dividing 4.' The second clause is the finite-subgroup form. It needs the pigeonhole step, which the module header (lines 77-78) and the critique (missing_unit 2) say is not carried. The text was taken from the legacy docstring of torsion_exponent_divides_four.",
+   "fix": "Drop the 'finite phase group' clause, or mark it as a corollary that is not carried."
+  },
+  {
+   "severity": "minor",
+   "where": "hunks/T29.json critique.prose_vs_code; dag_node.statement 'Restated' clause",
+   "claim": "Legacy source descriptions are accurate.",
+   "evidence": "The critique says: 'The legacy Lean states the torsion theorem for finite subgroups with a norm hypothesis.' But TFQM@127b151 lean4/U1SelectorSegment.lean:199 states circle_torsion for elements (x y : ℚ) (h : x*x + y*y = 1) (n) (hn : 0 < n) (hz : cpow (x, y) n = (1, 0)). The finite-subgroup wording comes only from the plan's result text and a docstring. Separately, the DAG statement says 'the legacy (3 + 4i)/5 infinite-order label came from a search up to 12 and is a theorem here'. Legacy Lean already has it as a theorem, u345_infinite_order (U1SelectorSegment.lean:224), and the module header lists that file at line 12. Only the Rust replay used a bounded search.",
+   "fix": "Say that the legacy Lean is element-wise with a norm hypothesis, and scope the bounded-search remark to pfp_u1_selector_segment.rs."
+  },
+  {
+   "severity": "minor",
+   "where": "lean4/WitnessedDifference/RationalCircleSquares.lean:493-494, 506-507 (pyth_pow_mod_five, pyth_not_five_multiple docstrings)",
+   "claim": "pyth_pow_mod_five gives 'the same fact' (infinite order) and pyth_not_five_multiple gives '((3 + 4i)/5)^k is never 1'.",
+   "evidence": "Both theorems are stated in Z[i] (GaussInt) only. No Lean theorem links them to gpow pythagoreanPhase. pythagorean_infinite_order is derived from circle_torsion, not from the congruence. The 'so ((3+4i)/5)^k is never 1' step through embed_pow is not stated.",
+   "fix": "Either add a corollary that derives pythagorean_infinite_order from pyth_not_five_multiple via embed_pow and embed_eq_gone, or reword the docstrings as Z[i] statements."
+  },
+  {
+   "severity": "minor",
+   "where": "slice row ids: qm_python-0/two-rational-squares-normaliser",
+   "claim": "Every result in ids is carried, or listed as not carried with a reason.",
+   "evidence": "The result statement includes 'unitary_normalisation turns a similarity F with F^H F = dI into a unitary F/c' (TFQM finite_wigner.py:258). Neither the script nor the hunk carries it, and neither lists it as not carried. The script contains no unitary_normalisation, similarity or F/c. Only the two-squares normaliser is carried.",
+   "fix": "Carry the similarity-to-unitary normalisation as a Python case, or list it under Not carried with a reason."
+  }
+ ],
+ "checks_run": [
+  "lake env lean lean4/WitnessedDifference/RationalCircleSquares.lean: rc 0, no warnings (6.9 s)",
+  "#print axioms on all 83 theorems (51 public, 32 private), appended in review/T29/Axioms.lean: 63 + 9 [propext, Quot.sound], 7 [propext], 4 none; no Classical.choice, no sorryAx",
+  "grep -w sorry|admit|native_decide in module: none",
+  "hygiene grep (proved/proves/universal/G-T-O-C/model names/process words): only 'Builder' as a technical term in the script, and the Lean error text '`decide` proved that the proposition' quoted in the test",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 python3 -B -m unittest tests/test_rational_circle_squares_mutations.py: 3 tests OK (51.9 s)",
+  "Read every REFUTATION against its mutated statement: binders match the mutated signature (M1-M5, M7-M14); decide kinds M6, M15, M16 fail on kernel evaluation, not on syntax",
+  "Hypothesis deletions outside the test re-derived: review/T29/Deletions.lean (drop ht, drop hs, drop h0, drop primality p = 6), rc 0",
+  "TFQ-0623 premise checked: twoSquares : ∀ r : Rat, 0 < r → ((∃ x y, x*x + y*y = r) ↔ RationalNormParity r) (RationalUnitaryReachability.lean:299-304). two_squares_necessity is exactly .mp. gaussian_norm_iff_prime_parity_of_sufficiency feeds ⟨necessity, sufficiency⟩ to the upstream theorem; the sufficiency premise is the open half, true (Fermat plus composition) and satisfiable, and not trivialising (RationalNormParity is not vacuous: three_not_norm_parity, norm_parity_zero_false)",
+  "Rat is the notation for the constructive Q (FiniteHermitianization.lean:250); pythagoreanPhase = ⟨3/5, 4/5⟩",
+  "circle_torsion: no norm hypothesis, all n > 0, all GaussianRat z; stronger than legacy U1SelectorSegment.circle_torsion (element-wise with x*x + y*y = 1)",
+  "python3 -B scripts/check_rational_circle_squares.py: 59/59 PASS; with -O: 59/59 PASS (no assert in the code)",
+  "python3 -B -m unittest tests/test_check_rational_circle_squares.py: 69 OK",
+  "Tamper with -O in process (review/T29/tamper.py): builder says pythagorean has order 12 -> 2 cases FAIL; builder says quarter turn is infinite -> 3 FAIL; 9 claimed obstructed -> 2 FAIL; 21 claimed represented (4, 2) -> FAIL; Lean table entry 5 swapped for the valid witness (1, 2, 0, 0) -> FAIL",
+  "Forged certificates: INFINITE on the order-6 companion refused (M^12 = I); FINITE orders 0, True and 24 refused; rotation(6) claimed as order 3 refused",
+  "Checker independence: verify_order, verify_two_squares, verify_four_squares and verify_rotation never call finite_order, charpoly_fl or two_rational_squares; charpoly_interp uses det_gauss; census cross-checks use exhaustive integer search",
+  "Pins: only 127b1519ded2786543d727ecb666dcdf079c1795 and 8050c66900899771766f33e8f5fdd200b7dd9120 appear (short forms 127b151 and 8050c66 in the hunk); legacy HEADs equal the pins",
+  "Legacy claims spot-checked: ORDER_BOUND = 12 (pfp_u1_selector_segment.rs:9); PFP four_squares tests n < 150 (four_squares.rs:143); verify_obstruction checks the odd valuation (gaussian_norm.rs:141-156); legacy u345_infinite_order is already a Lean theorem",
+  "research_map_refs: N14 present, RT-07 absent; doc_refs non-empty (docs/research_map.md)"
+ ]
+}

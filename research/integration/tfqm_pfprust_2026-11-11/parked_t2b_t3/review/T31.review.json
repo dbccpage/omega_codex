@@ -1,0 +1,76 @@
+{
+ "slice": "T31",
+ "verdict": "PLAUSIBLE",
+ "findings": [
+  {
+   "severity": "major",
+   "where": "tests/test_stabilizer_code_decoding_mutations.py:MUTATIONS",
+   "claim": "11 of the 26 key theorems have no mutant: firstDecoder_recovers, cochain_unique_class, meron_weight_one_recoverable, meron_unique_within_capacity, no_pair_supports_logical, cleaning_restriction_onto, choi_perfect_tensor, choi_cuts_maximal, coset_logical_weight, normalizer_census, normalizer_is_four_cosets. Obvious distance mutants are also missing: cylinder 'wtL c < 3' to '< 4', meron_closed_light_is_zero '< 3' to '< 4', bounded_decoder_recovers with 't < d'. The test's assertLess(section, len(SECTIONS)) rules out any section-7 mutant, so the census theorems cannot get a decide mutant at all.",
+   "evidence": "/home/claude/t3/review/T31/refs.lean has 21 refutations in the test's own refute pattern (example (H : <mutated statement, same binders>) : False). Appended to the unmutated module (/home/claude/t3/review/T31/Refs.lean), all compile with rc=0, no errors and no sorry, in about 20 s with section 7 included. R1: firstDecoder_recovers without h, with B = fun _ => False. R4: cochain_unique_class without hle/hle', with e = [] and e' = 10 zeros (xorL truncates to [], and [] is not InIm since syn d0 has length 10). R5: cochain_unique_class with t < d, using e = u1+u3, e' = u5. R6: the native adapter fails on bondsUpTo 2. R7: meron uniqueness at weight 2, with (1,0,0) and (0,1,1). R8: the meron closed weight bound < 4, with (1,1,1). R9: cylinder distance 4, with u1+u3+u5. R10: triples instead of pairs (no_pair_supports_logical). R11: cleaning onto words 3 3 on triples. R12: Choi bound 5, with XZZXII. R13: Choi 4|2 cuts. R14: coset weight 4. R15/R16: normalizer_is_four_cosets without lengths or without hn. R17/R18: distance-3 and erasure without length hypotheses (a length-6 string with weight 1 and a last-site X is 'logical' by truncation). R19: logical_weight_from_choi without hab. R20: bounded_decoder_recovers with t < d. R21: census count 47.",
+   "fix": "Add these refutations (or equivalents) as refute mutants. Allow refute mutants of section-7 statements by compiling REFUTATIONS against the full module (20 s), or cut after section 7 for those."
+  },
+  {
+   "severity": "major",
+   "where": "hunks/T31.json dag_node.research_map_refs",
+   "claim": "research_map_refs contains RT-07, which does not exist in docs/research_map.md.",
+   "evidence": "grep -c '\\bRT-07\\b' docs/research_map.md -> 0 (N11: 4, N14: 4, N28: 11, N29: 4).",
+   "fix": "Drop RT-07 or replace it with an existing research-map id."
+  },
+  {
+   "severity": "minor",
+   "where": "hunks/T31.json print_axioms / lean_theorems: zero_add, pair_cancel, eq_of_add_eq_zero",
+   "claim": "These three are declared inside namespace XorSpace. The receipt lists them under bare names, which do not resolve in the module namespace.",
+   "evidence": "#print axioms zero_add in the module namespace gives 'Unknown constant `zero_add`' (likewise pair_cancel, eq_of_add_eq_zero). #print axioms XorSpace.zero_add gives 'does not depend on any axioms'.",
+   "fix": "List them as XorSpace.zero_add, XorSpace.pair_cancel, XorSpace.eq_of_add_eq_zero."
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_stabilizer_codes.py:verify_class_certificate",
+   "claim": "A cycle mask with bits outside the edge range is accepted. The NotACycle test sums only over the ne channels. This does not break soundness, because the in-range part is still a disjoint cycle family, but a malformed certificate passes.",
+   "evidence": "/home/claude/t3/review/T31/forge.py: on the 3x3 torus column certificate, the last cycle OR (1<<200) is ACCEPTED and returns 3.",
+   "fix": "Refuse z >> cx.ne != 0 (and alpha >> cx.nv != 0, witness >> cx.ne != 0)."
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_stabilizer_codes.py:verify_macwilliams, verify_distance",
+   "claim": "The verifiers check consistency only within the certificate. verify_macwilliams accepts A' = 2A with rank 5 (it never checks sum A = 2^rank or A_0 = 1) and raises IndexError instead of a Coded refusal on a short B. verify_distance takes the alphabet from the certificate without validating it, so it accepts 'distance 5' for [[5,1,3]] over alphabet Z.",
+   "evidence": "forge.py: macw_scaled ACCEPTED; macw_short CRASH IndexError; five_d5_alphabet_Z ACCEPTED. The valid cases still pin the five-qubit A, B and d against constants, so no shipped result is wrong.",
+   "fix": "In verify_macwilliams require len(a) == len(b) == n+1, a[0] == 1 and sum(a) == 2^rank. In verify_distance call check_alphabet, or require alphabet 'XYZ' unless the radius case asks otherwise."
+  },
+  {
+   "severity": "minor",
+   "where": "lean4/WitnessedDifference/StabilizerCodeDecoding.lean:217-234",
+   "claim": "The TFQM form (some decoder exists iff (E+E) cap ker Q subset B) is not one theorem. It is the composition of syndrome_recovery_iff and pairs_iff_kernel. It is correct, but the DAG statement reads as if the criterion were stated in kernel form.",
+   "evidence": "syndrome_recovery_iff concludes with PairCondition. Only pairs_iff_kernel, with an extra Y and hQ, reaches the kernel form.",
+   "fix": "Optionally add syndrome_recovery_iff_kernel, combining the two under hB and hQ."
+  },
+  {
+   "severity": "minor",
+   "where": "tests/test_stabilizer_code_decoding_mutations.py:275",
+   "claim": "Text hygiene: 'proved' appears in a repo file, as the quoted Lean diagnostic '`decide` proved that the proposition'.",
+   "evidence": "grep -nw proved shows line 275. It is a string match against Lean's own message, so it is needed for the check.",
+   "fix": "Accept it as quoted tool output, or match a shorter substring such as 'proposition' plus 'is false'."
+  }
+ ],
+ "checks_run": [
+  "lake env lean StabilizerCodeDecoding.lean: rc 0, no output (no unused-variable warnings, so every hypothesis is syntactically used), 11.6 s",
+  "#print axioms on all 49 theorems (Ax.lean, Ax2.lean): each depends on at most propext and Quot.sound; the three XorSpace helpers depend on none",
+  "grep for whole words sorry/admit/native_decide in the module: none. G-T-O-C and model names: none. 'proved' only in the test string at line 275",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 mutation test: OK (2m21s wall). The 18 mutants and 10 refutations follow the refute/decide pattern with the same binders",
+  "Read every refutation: M1/M2 (B = {(1,1,1)}, E = [0]) show closure is needed for necessity; M3, M5, M6, M7, M8, M14 and M18 refute the mutated statements as written",
+  "21 extra refutations for the missing key-theorem and hypothesis mutants compiled: Refs.lean rc 0",
+  "Hypothesis necessity: hwt and hQ of unique_class_within_capacity, hle/hle' of cochain_unique_class, the length hypotheses of five_qubit_distance_three, two_qubit_erasure_detectable and normalizer_is_four_cosets, and hab of logical_weight_from_choi are all load-bearing (refuted when dropped)",
+  "Hypothesis d >= 1: capacity_radius fails at d = 0 (M4-style). In unique_class_within_capacity, d = 0 makes 2t < d unsatisfiable, so that case is vacuous and correctly excluded",
+  "The sufficiency direction is genuine: firstDecoder is a concrete function built from the list E; R1 shows the pair condition is needed",
+  "Fixture provenance: traced cylD0 and cylD1 by hand through TFQM tetron.rs build_tetron_channels and build_tetron_islands for a 2x2 cylinder (vrows 3, vcols 2); they match channel by channel. The Python test also compares them with its builder",
+  "PFP repair_limit.rs at 8050c669: find_closest_coset_leaders collects every vector of weight w in e + ker d1, and unique_closest = closest.len() == 1. This confirms the builder's correction (uniqueness counted over vectors); cylinder_class_not_vector exhibits the failure",
+  "TFQM tfq_1147: the criterion is prose only, with B = im d0 (a subspace); the Lean closure hypothesis is the explicit generalisation",
+  "Legacy pins: TFQM HEAD 127b1519..., PFP HEAD 8050c669..., matching the module, the script and the hunk",
+  "python3 -B scripts/check_stabilizer_codes.py: 45/45 (14 valid, 31 refused). tests/test_check_stabilizer_codes.py: 11 OK",
+  "Forged certificates (forge.py, under -I and -O): alphabet Q and duplicated alphabet refused; class certificate with no cycles refused; out-of-range cycle bits accepted; scaled MacWilliams accepted; short B crashes",
+  "Tampering under python3 -O (tamper.py): five d = 4 fails; Lean cylinder d1 flip fails; GHZ4 change fails. Swapping ZZZZZZ for YYYYYY in PERFECT6 still passes, which is correct because it generates the same group",
+  "Checker independence: verify_distance and verify_class_certificate call none of distance/StabilizerCode/strings_of_weight/coset_minimum (the test stubs them); rank_mod2 comes from check_dossier_homology",
+  "Spec ids: all 11 ids are carried (L or P) or listed as not carried with a reason; research_map_refs N11, N14, N28, N29 exist and RT-07 does not; doc_refs is non-empty",
+  "Receipt docs/wdp_stabilizer_code_decoding_verification.json is not present in the repo (not in files_written)"
+ ]
+}

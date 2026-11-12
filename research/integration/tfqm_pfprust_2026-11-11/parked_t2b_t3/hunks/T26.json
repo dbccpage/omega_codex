@@ -1,0 +1,292 @@
+{
+ "slice": "T26",
+ "title": "Fermion sign fixtures",
+ "module": "WitnessedDifference.FermionSignFixtures",
+ "file": "lean4/WitnessedDifference/FermionSignFixtures.lean",
+ "lakefile_roots_entry": {
+  "lean_lib": "WitnessedDifference",
+  "root": "WitnessedDifference.FermionSignFixtures"
+ },
+ "modules_entry": {
+  "WitnessedDifference.FermionSignFixtures": {
+   "namespace": "WitnessedDifference.FermionSignFixtures.",
+   "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "imports": []
+  }
+ },
+ "receipt_path": "docs/wdp_fermion_sign_fixtures_verification.json",
+ "files_written": [
+  "lean4/WitnessedDifference/FermionSignFixtures.lean",
+  "tests/test_fermion_sign_fixtures_mutations.py",
+  "scripts/check_fermion_sign_fixtures.py",
+  "tests/test_check_fermion_sign_fixtures.py"
+ ],
+ "dag_node": {
+  "code": "TFQM-PFP-FERMION-SIGN-FIXTURES",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "title": "Fermion Sign Fixtures: the Free Two-Fermion Triangle Path Census, the Meron Orbit Character Sum, Negative Hubbard-Stratonovich Weights with a Two-Route Replay, an Exact Meron Cluster Partition, and the CAR Response Inertia (4M, 1, 4M - 1) for M = 1 to 4",
+  "statement": "In lean4/WitnessedDifference/FermionSignFixtures.lean (core-only reconstruction, no import, of TFQM@127b151:dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md, tfq_1220_fsp_master_dichotomy_refuted.md, code/python/src/fsp/fermionic_hamiltonian.py, tfq_0407_fsp_meron_character_cancellation.md and sources/fermion_sign_and_majorana_proofs.md section 1.2, and of the legacy lean4/FrustratedSpectrumObstruction.lean and lean4/MeronCharacter.lean at the same pin, which are not imported): two spinless fermions on K3 (t = 1, U = 0, basis {0,1}, {0,2}, {1,2}, ordered-occupancy hop sign) have the integer Hamiltonian hMat with (H + I)(H - 2I) = 0 (h_min_poly) and an integer eigenbasis with eigenvalues -1, -1, 2 and determinant -3 (h_eigenbasis); the off-diagonal entries of -H multiply to -1 around the triangle (three_cycle_frustrated). With the Euler transfer scaled by 3, 3T = 3I - 2H (t_eq; beta = 2, three slices), the 27 closed paths have scaled weights 27 (3 paths), 12 (18) and -8 (6) (path_census, weight_values; the legacy 1, 4/9, -8/27 times 27), a path is negative exactly when it visits three distinct states (weight_neg_iff_three_cycle), the path sum 249 equals tr (3T)^3 and 2 * 5^3 + (-1)^3 (euler_trace); no positive path has the absolute weight of a negative one (triangle_disjoint_spectra); on any type disjoint spectra and one negative point rule out a map preserving absolute weight and sending that point to a positive one (disjoint_spectra_obstructs_map, the legacy disjoint_spectra_obstructs_involution without the involution law and with the hypotheses at one point only); so no map of the triangle paths, involution or not and fixed points allowed, preserves absolute weight and reverses sign at the negative paths (no_sign_reversing_weight_map; structural obstruction on this fixture). For meron flags fs : List Bool, masks n lists every length-n Bool list exactly once (masks_length, mem_masks_iff, masks_nodup), the orbit sum of the subset character equals prod (1 + eps f) (orbit_sum_eq_prod), is 0 with a meron (meron_orbit_cancels) and 2^k without (zero_meron_orbit), together the legacy compression identity (compression_preserves_partition), the character is multiplicative under symmetric difference (charProd_xor), a common weight factors out (weighted_orbit_sum), and weights 2, 1 on a one-meron orbit leave 1 (unequal_weights_do_not_cancel), so equal orbit magnitudes are needed. Python (scripts/check_fermion_sign_fixtures.py, stdlib, exact Fraction; FINITE_COMPUTATION; reuses check_exchange_sign_index.hop_amplitude and trotter_characteristic_polynomials.get_fock_car_operators): (A) the triangle H rebuilt from hop_amplitude, spectra {-1,-1,2} and {-2,1,1} of -A(K3) with matching pair sums, no plus-or-minus-one diagonal gauge for H (all 8) while -A(K3) is already nonpositive off the diagonal, the Euler census 1/4/9/-8/27 with counts 3/18/6 and tr T^3 = 249/27 = 2 (5/3)^3 + (-1/3)^3, and 3T equal to the Lean tMat; (B) Hubbard-Stratonovich determinants with the sorted palindromic kinetic product: on the 4-site ring (M = 4, r = 2, h = 8, z = 2) mask 15721 and on the triangle (z = 1) mask 1281 give d_up > 0 > d_down equal to the stated fractions, each recomputed by Leibniz expansion on the same matrices; mask 15721 at z = 1 is paired and positive; on all 256 fields of the ring (M = 2, r = 3/2, h = 2, z = 1) d_down h^(sum s) = d_up with no negative weight; the full-Fock transfer trace equals the sum over all fields of C(s) d_up d_down for the 2-site bond (repulsive and attractive, 16 fields) and for the triangle (64 fields), where dropping the Jordan-Wigner sign breaks the equality; (C) the spinless U = t meron chain (4 sites, 2 repetitions, q = 3): all 256 breakup graphs, clusters by union-find, every orientation, equal orbit weights (by construction), the character law on every orientation, signed partition 912 = meron-reduced sum = independent occupation transfer trace, absolute 1296, average sign 19/27, 192 negative configurations, staggered-square numerator 36864 = its improved form, also at (1, 3) and (2, 5/3); (D) the Appendix W CAR response on the L = 4 ring at theta = 1/10, step 1/(10M): for M = 1, 2, 3, 4 a congruence certificate (P, D) with P^T G P = diag(D) and det P != 0, re-checked by a separate verifier, gives Sylvester inertia (4M, 1, 4M - 1); the time-staggered vector is an eigenvector with the stated negative eigenvalue; partition values 17661/1100 etc.; at M = 1, 2825760 G equals CARResponseWitness.scaledMatrix. Sixteen refusal or negative cases: forged witness determinant, same-sign pair, float fugacity, field mask out of range, HS replay without the Jordan-Wigner sign, corrupted meron sign, unequal orbit weight, missing orientation, meron scope, wrong triangle spectrum, forged inertia diagonal, singular congruence basis, float certificate entry, depth M = 5, other theta, other ring size. Admissions: S0_lean_core_host; the ordered-occupancy hop sign and the chosen carriers; rational data only. TASK for the inertia rows: count positive, negative and zero directions; COMPARISON CLASS: M = 1..4 at theta = 1/10 only; COST MEASURE: none, no minimum or bound is claimed. Not carried: the exponential partition function Z = 2 e^2 + e^-4, any all-M inertia formula, the general disjoint-spectra lemma, the bipartite sublattice identity eta T eta = T^-1 for every graph, any statement that a basis change or meron reduction removes a sign problem for a model family.",
+  "research_map_refs": [
+   "N18",
+   "N23",
+   "OQ-02"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/WitnessedDifference/FermionSignFixtures.lean",
+   "lean_module": "WitnessedDifference.FermionSignFixtures",
+   "receipt_json": "docs/wdp_fermion_sign_fixtures_verification.json",
+   "lean_theorems": [
+    "t_eq",
+    "h_symm",
+    "h_min_poly",
+    "h_eigenbasis",
+    "three_cycle_frustrated",
+    "path_census",
+    "weight_values",
+    "weight_neg_iff_three_cycle",
+    "euler_trace",
+    "triangle_disjoint_spectra",
+    "disjoint_spectra_obstructs_map",
+    "no_sign_reversing_weight_map",
+    "masks_length",
+    "mem_masks_iff",
+    "nodup_map_cons",
+    "masks_nodup",
+    "sum_map_mul",
+    "orbit_sum_eq_prod",
+    "meron_orbit_cancels",
+    "zero_meron_orbit",
+    "compression_preserves_partition",
+    "eps_mul_self",
+    "charProd_xor",
+    "weighted_orbit_sum",
+    "unequal_weights_do_not_cancel"
+   ],
+   "python_checks": [
+    "scripts/check_primitive_difference.py",
+    "tests/test_fermion_sign_fixtures_mutations.py",
+    "scripts/check_fermion_sign_fixtures.py",
+    "tests/test_check_fermion_sign_fixtures.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md",
+    "audit/2026-11-05_minimal_chain/8_open.md"
+   ]
+  }
+ },
+ "dag_edges": [
+  {
+   "from": "OWE-01",
+   "to": "NEW",
+   "kind": "requires_admission",
+   "note": "Lean 4.33 core is the host logic."
+  },
+  {
+   "from": "DER-156",
+   "to": "NEW",
+   "kind": "extends_to",
+   "note": "InvolutionCancellation states that a sign-reversing weight-preserving involution cancels a signed sum and that [2, -1, -1] has no pairing; here a physical fixture (the free two-fermion triangle, 27 Euler paths) on which no weight-preserving sign-reversing map exists at all, while one-body diagonalisation solves the model; cited, not imported."
+  },
+  {
+   "from": "DER-166",
+   "to": "NEW",
+   "kind": "extends_to",
+   "note": "the Python check reuses check_exchange_sign_index.hop_amplitude to build the triangle Hamiltonian; the census there records that K3 is not rephasable; here the scaled Euler path census and its weight spectra on that obstruction."
+  },
+  {
+   "from": "TFQ-0616",
+   "to": "NEW",
+   "kind": "extends_to",
+   "note": "CARResponseWitness.actual_inertia_counts gives (4, 1, 3) at M = 1 from an integer eigenbasis; here (4M, 1, 4M - 1) at M = 1, 2, 3, 4 from re-checked congruence certificates, with the M = 1 matrix equal to its scaledMatrix entry by entry; no all-M formula."
+  },
+  {
+   "from": "DER-49",
+   "to": "NEW",
+   "kind": "extends_to",
+   "note": "the Python check reuses trotter_characteristic_polynomials.get_fock_car_operators for the L = 4 CAR observables and bond operators; the response is rebuilt with segment products and its partition and staggered eigenvalues agree with the values there."
+  },
+  {
+   "from": "DER-65",
+   "to": "NEW",
+   "kind": "extends_to",
+   "note": "MeronThermoLimitConstants holds cleared-denominator constants only; here the meron orbit character identity for every flag list in Lean and an exact finite meron cluster partition (912 = reduced sum = transfer trace) in Python; cited, not imported."
+  },
+  {
+   "from": "NEW",
+   "to": "IMG-07",
+   "kind": "extends_to",
+   "note": "finite fermion sign fixtures (occupation-basis frustration, determinant signs, meron cancellation, response inertia) are a partial step toward the fermion sectors of the imagined finite lattice gauge models; no admission of IMG-07 is read."
+  }
+ ],
+ "critique": {
+  "soundness": "25 Lean theorems in FermionSignFixtures.lean; every one depends on at most propext and Quot.sound (8 on both, 15 on propext only, 2 on none). The triangle part is decided on 3 x 3 integer tables, so it covers this one fixture; the meron identity is by induction on the flag list and covers every finite flag list. The Python part is exact Fraction arithmetic throughout; the inertia rows rest on Sylvester's law applied to a congruence certificate whose identity P^T G P = diag(D) and det P != 0 are re-checked by a verifier that does not call the builder.",
+  "prose_vs_code": "The legacy prose says the single-particle basis has no alternating signs; that holds for exp(-beta H) but the Euler transfer used for the 27-path census has eigenvalue -1/3, so its eigenbasis sum carries a negative term (-1/3)^3. The legacy HS replay reason (pins the CAR sign convention) does not hold on its own 2-site bond, where no hop passes an occupied site; the triangle replay added here does pin it. The legacy Lean for the Hubbard witnesses stores the rational pairs; here they are recomputed from T, V and the mask by two determinant routes. The legacy disjoint_spectra_obstructs_involution needs a full involution (law, weight preservation and sign reversal at every path); the form carried here needs neither the involution law nor any condition outside one negative path. The missing representation_dependent_sign_solvability is already recorded by the legacy tfq_1191 audit.",
+  "boundaries_assumptions": "Admissions by name: S0_lean_core_host; the ordered-occupancy hop sign (built in Python from hop_amplitude and compared with the Lean tMat as text); the chosen carriers (Fin 3, List (List Int), List Bool); rational data only. The witness determinants depend on the sorted bond schedule (the ring is (0,1), (0,3), (1,2), (2,3) then reversed); a unit test shows the listed order gives a different kinetic matrix. Scope of the inertia rows: L = 4, theta = 1/10, M = 1..4; every other depth, theta or ring size is refused.",
+  "missing_unit": "No Lean statement for the Hubbard determinants, the meron cluster ensemble or the M >= 2 inertia (too large for decide; Python only). The legacy attractive 64-field census on the triangle holds by construction (V_up = V_down) and is not re-run.",
+  "missing_integration": "The module is not yet in lakefile roots or MODULES; the receipt JSON is not written; check_primitive_difference.py does not yet name the new node. The equal-orbit-weight check of the meron ensemble holds by construction and only refuses data altered afterwards; the Leibniz route shares the kinetic and slice products with the Gaussian route, so the independent anchor for the witnesses is the stated legacy literal. The Python check reads CARResponseWitness.lean and FermionSignFixtures.lean as text, so a reformatting of those tables would be refused, not silently passed.",
+  "missing_e2e": "No run of the legacy SQL evaluator (databases/meron_hubbard.sql); the meron ensemble is rebuilt in Python from the stated construction and agrees with the stated values 912, 1296, 19/27, 192, 36864. The 6-site meron chain and the source's gauge_obstruction runs are not replayed.",
+  "missing_mutation": "21 Lean statement mutations (12 refute, 9 decide) over both sections, including dropping each hypothesis of no_sign_reversing_weight_map, disjoint_spectra_obstructs_map, zero_meron_orbit and charProd_xor, a doubled mask list for masks_nodup, a weakened mem_masks_iff, the trace conjunct of euler_trace and a wrong flag in compression_preserves_partition; the Python mutation side is the 16 refusal or negative controls, including a forged witness determinant, a forged inertia diagonal and a singular congruence basis."
+ },
+ "counts": {
+  "theorems": 25,
+  "other_declarations": 17,
+  "private_helper_theorems": 0,
+  "mutations": 21,
+  "refute_mutations": 12,
+  "python_cases_valid": 5,
+  "python_cases_refusal": 16,
+  "python_unit_tests": 31
+ },
+ "key_theorems": [
+  "h_min_poly",
+  "h_eigenbasis",
+  "three_cycle_frustrated",
+  "path_census",
+  "weight_neg_iff_three_cycle",
+  "euler_trace",
+  "triangle_disjoint_spectra",
+  "disjoint_spectra_obstructs_map",
+  "no_sign_reversing_weight_map",
+  "masks_nodup",
+  "orbit_sum_eq_prod",
+  "meron_orbit_cancels",
+  "zero_meron_orbit",
+  "compression_preserves_partition",
+  "charProd_xor",
+  "weighted_orbit_sum",
+  "unequal_weights_do_not_cancel"
+ ],
+ "print_axioms": {
+  "t_eq": [
+   "propext"
+  ],
+  "h_symm": [
+   "propext"
+  ],
+  "h_min_poly": [
+   "propext"
+  ],
+  "h_eigenbasis": [
+   "propext"
+  ],
+  "three_cycle_frustrated": [
+   "propext"
+  ],
+  "path_census": [
+   "propext"
+  ],
+  "weight_values": [
+   "propext"
+  ],
+  "weight_neg_iff_three_cycle": [
+   "propext"
+  ],
+  "euler_trace": [
+   "propext"
+  ],
+  "triangle_disjoint_spectra": [
+   "propext"
+  ],
+  "disjoint_spectra_obstructs_map": [],
+  "no_sign_reversing_weight_map": [
+   "propext"
+  ],
+  "masks_length": [
+   "propext"
+  ],
+  "mem_masks_iff": [
+   "propext",
+   "Quot.sound"
+  ],
+  "nodup_map_cons": [
+   "propext",
+   "Quot.sound"
+  ],
+  "masks_nodup": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sum_map_mul": [
+   "propext"
+  ],
+  "orbit_sum_eq_prod": [
+   "propext",
+   "Quot.sound"
+  ],
+  "meron_orbit_cancels": [
+   "propext",
+   "Quot.sound"
+  ],
+  "zero_meron_orbit": [
+   "propext",
+   "Quot.sound"
+  ],
+  "compression_preserves_partition": [
+   "propext",
+   "Quot.sound"
+  ],
+  "eps_mul_self": [],
+  "charProd_xor": [
+   "propext"
+  ],
+  "weighted_orbit_sum": [
+   "propext",
+   "Quot.sound"
+  ],
+  "unequal_weights_do_not_cancel": [
+   "propext"
+  ]
+ },
+ "mutation_labels": [
+  "M1_min_poly_wrong_root",
+  "M2_transfer_made_sign_free",
+  "M3_census_count_wrong",
+  "M4_negative_paths_two_moves",
+  "M5_euler_sum_wrong",
+  "M6_no_map_drops_sign_reversal",
+  "M7_no_map_drops_weight_preservation",
+  "M8_cancels_without_meron",
+  "M9_zero_meron_drops_hypothesis",
+  "M10_factor_sign_flipped",
+  "M11_unequal_weights_cancel",
+  "M12_character_law_with_union",
+  "M13_mask_count_linear",
+  "M14_eigenvalue_wrong",
+  "M15_cycle_unfrustrated",
+  "M16_character_law_drops_length",
+  "M17_masks_listed_twice",
+  "M18_masks_membership_shorter",
+  "M19_trace_conjunct_wrong",
+  "M20_compression_wrong_flag",
+  "M21_obstruction_drops_disjointness"
+ ],
+ "commands": [
+  "export PATH=/home/claude/lean/lean-4.33.0-linux/bin:$PATH",
+  "cd /home/claude/oc && lake env lean lean4/WitnessedDifference/FermionSignFixtures.lean",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 python3 -B -m unittest tests/test_fermion_sign_fixtures_mutations.py",
+  "python3 -B scripts/check_fermion_sign_fixtures.py",
+  "python3 -B -m unittest tests/test_check_fermion_sign_fixtures.py"
+ ],
+ "notes": [
+  "Restated: the triangle census is carried at weights 27, 12, -8 (the legacy 1, 4/9, -8/27 scaled by 27); Z = 2e^2 + e^-4 needs exp and stays doc text; the one-body eigenbasis is carried as an integer eigenbasis of H with determinant -3.",
+  "Legacy claim found imprecise: 'the single-particle basis has none [no alternating signs]' holds for exp(-beta H) only; the Euler transfer T = I - (2/3)H has eigenvalue -1/3 (since 1 - (2/3) 2 < 0), so its eigenbasis sum 2 (5/3)^3 + (-1/3)^3 = 249/27 has a negative term. The one-body matrix -A(K3) is nonpositive off the diagonal (no sign in that first-quantized basis), and that is checked.",
+  "Strengthened: no_sign_reversing_weight_map excludes every map, not only involutions, with weight preservation and sign reversal required only at the negative paths (fixed points and partial pairings allowed); it is derived from disjoint_spectra_obstructs_map, the legacy FrustratedSpectrumObstruction.disjoint_spectra_obstructs_involution restated for any map with its hypotheses at one negative point, and triangle_disjoint_spectra, decided.",
+  "Legacy Lean compared (lean4/FrustratedSpectrumObstruction.lean and lean4/MeronCharacter.lean at 127b151, identical code under papers/core/fsp/lean4/): carried in restated form are disjoint_spectra_obstructs_involution (as above), meron_orbit_cancels, zero_meron_orbit_positive (as zero_meron_orbit) and compression_preserves_partition (same name), with the orbit as subset masks instead of orbitSigns. Not carried: bipartite_pair_exact_cancellation and unequal_three_term_cancellation (InvolutionCancellation, DER-156, already carries the pair identity, the summed cancellation and the [2, -1, -1] no-pairing countermodel); disjoint_pair_residual_nonzero (a two-term arithmetic step, used only inside the obstruction proof); observable_doublet_counterexample (a literal identity 1 - 1 = 0, 1 + 1 = 2 with no orbit or observable carrier; the orbit-level counterpart here is unequal_weights_do_not_cancel, on weights). The missing representation_dependent_sign_solvability is recorded by the legacy tfq_1191 audit itself and is not a new finding.",
+  "Research map refs: N18 (mismatches obstruct: the triangle three-cycle sign no diagonal gauge removes), N23 (gauge), OQ-02 (audit/2026-11-05_minimal_chain/8_open.md: orientation signs are supplied admissions of the cochain window, as the hop sign is supplied here).",
+  "Legacy reason found inexact: the 2-site HS replay cannot pin the CAR sign convention, since no hop on one bond passes an occupied site; the replay is extended to the triangle (64 fields, 64-dimensional Fock), where the hop (0, 2) passes site 1 and dropping the Jordan-Wigner sign breaks the equality (negative case).",
+  "Hubbard witnesses: the four stated determinants of fsp-hubbard-protected-representations.md section 3 are reproduced exactly with the sorted bond order; mask 15721 at z = 1 has d_up = d_down h^2 (both negative), as the note states. The pairing census is all 256 fields at M = 2, not at the witness depth M = 4.",
+  "Meron: the source's SQL views were not run; the ensemble is rebuilt from the stated construction (Neel reference, horizontal breakup weight (q - 1)/2, hop parity from occupied sites strictly between) and agrees with every stated value; repetitions 1 at q = 3 gives 80/84 and repetitions 2 at q = 5/3 gives 49808/729, both equal to the transfer trace.",
+  "CAR inertia: the four rows (4M, 1, 4M - 1), the partitions and the staggered eigenvalues of the TFQM and PFP Rust tables are reproduced; the computation is per depth, no all-M formula is carried, and M = 5 is refused as in the source.",
+  "Not carried: the general disjoint-spectra lemma, the prose sublattice identity eta T eta = T^-1, the attractive triangle census (by construction), the legacy FermionSignHubbardProtected arithmetic lemmas, and any model-family sign claim.",
+  "Theorem counts: 25 theorems, 17 definitions; key theorems listed under key_theorems; all print_axioms within propext and Quot.sound."
+ ]
+}

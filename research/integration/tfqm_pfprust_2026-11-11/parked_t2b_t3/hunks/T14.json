@@ -1,0 +1,599 @@
+{
+ "slice": "T14",
+ "title": "Contextuality beyond CHSH",
+ "module": "WitnessedDifference.ContextualityBeyondChsh",
+ "file": "lean4/WitnessedDifference/ContextualityBeyondChsh.lean",
+ "lakefile_roots_entry": {
+  "lean_lib": "WitnessedDifference",
+  "root": "WitnessedDifference.ContextualityBeyondChsh"
+ },
+ "modules_entry": {
+  "WitnessedDifference.ContextualityBeyondChsh": {
+   "namespace": "WitnessedDifference.ContextualityBeyondChsh.",
+   "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "imports": [
+    "WitnessedDifference.CfNegativeMassFixtures",
+    "WitnessedDifference.ContextParityCertificates",
+    "WitnessedDifference.ObserverDescent",
+    "WitnessedDifference.SignedGraphBalance",
+    "WitnessedDifference.PauliStrings"
+   ]
+  }
+ },
+ "receipt_path": "docs/wdp_contextuality_beyond_chsh_verification.json",
+ "files_written": [
+  "lean4/WitnessedDifference/ContextualityBeyondChsh.lean",
+  "tests/test_contextuality_beyond_chsh_mutations.py",
+  "scripts/check_contextuality_beyond_chsh.py",
+  "tests/test_check_contextuality_beyond_chsh.py"
+ ],
+ "dag_node": {
+  "code": "WDP-CONTEXTUALITY-BEYOND-CHSH",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "title": "Contextuality Beyond CHSH: the Fine Converse with a Division-Free Separator Glue, NCF 1 iff a Global Section, Strong Contextuality iff NCF 0, Maximal-Cover Descent with an Arc-Cover Countermodel, Parity Holonomy, the gcd Obstruction and Mermin Operator Signs",
+  "statement": "In lean4/WitnessedDifference/ContextualityBeyondChsh.lean (core-only reconstruction from the statements of TFQM@127b151: code/rust/src/finite_probability/bell_separator_extension.rs, bell_joint_extension.rs, cech_f2.rs, cabello_obstruction.rs, code/rust/src/sheaf_theory/empirical_presheaf/model.rs and lp.rs, code/python/src/qm/bell_separator_extension.py, code/python/src/majorana/test_mermin_peres_observer.py, dag/derivations/35_foc035_observer_presheaf/tfq_2501 to tfq_2511 and tfq_2517; and of PFP@8050c66: code/rust/core_quantum_physics/src/pauli_context_table.rs, finite_bell_extension.rs, contextuality_obstruction.rs, code/rust/core_finite_probability/src/joint_table.rs; layer structural obstruction with formal distinctions, no physical reading): (1) Fine converse for 2x2 pair data over Q, cleared to Int at scale D (fine_converse): nonnegative, normalised, no-signalling pair data have a nonnegative Int joint law at a positive scale K projecting to K times the data iff all eight CHSH facets are at most 2D; the facet lemma separator_iff_facets reads the facets as the two setting intervals [Lo y, Hi y] of summed Frechet caps meeting; the extension is built division-free (sep, T, glue, Kscale, glue_extends) and violation_of_disjoint names a violated facet otherwise. (2) frechet_bounds: cells of a nonnegative table lie between max 0 (pa + pb - D) and min pa pb. (3) Over a general finite scenario (Scenario: 0/1 incidence, one cell per context per assignment, equal context mass), with the noncontextual fraction read as the packing value (task: pack global assignments under the model; class: nonnegative rational packings cleared to Int; cost: packed mass): ncf_one_iff_global_section (a full-mass packing iff a global section), support_iff_positive_packing and strong_iff_ncf_zero (no supported assignment iff every packing is zero), and bell_packing_optimum_of_certificate (an optimum certified by a dual cover through packing_weak_duality); fixtures noisyQuarter_packing_optimum (NCF 1/2 for 3/4 PR + 1/4 U), noisyHalf_packing_optimum (NCF 1 with a global section), pr_ncf_zero. (4) maximal_cover_descent and global_support_iff_glued (corollaries of ObserverDescent.glued_report_unique); arc_cover_counts with arc_model_global_section and arc_support_eq_model_support (the counted supports are the positive cells of the model): on a two-arc sub-cover 4 matching families, 2 glue and 2 do not, while the model has a global section, so sub-cover non-gluing is not contextuality. (5) joint_measure_iff_even_holonomy: a parity cycle has a positive-mass joint measure with parity-supported marginals iff its holonomy is even. (6) divisor_context_obstruction and gcd_context_obstruction: a context count not divisible by the gcd of the degrees forbids an exactly-one valuation; triangle and four-triple fixtures, an even control, and gcd_test_incomplete (one-sided). (7) Mermin square on PauliStrings: Hermitian involutions, in-context commutation, signs +I five times and -I once, and no noncontextual assignment (mermin_operator_no_assignment). (8) zero_cocycle_blind: the PR box is no-signalling yet has no supported assignment and no joint law; iso35_full_support_no_joint: the isotropic box at visibility 3/5 has full support and facet 48 > 40; uniform_nonunique_extension. Python (scripts/check_contextuality_beyond_chsh.py, FINITE_COMPUTATION): Fine construction on 512 mixtures and 3000 random no-signalling boxes, Farkas replay at visibility 3/5 (bound -2/5) and a local model at 1/2, L1-hull receipts (PR 2, noisy 1 and 0), packing receipts, Lean literal comparison, delta1 delta0 = 0 and Phi1 invariance on the Bell nerve, the 56-case parity-cycle census, the F2 decision on Mermin-Peres (ranks 5, 8, 9; coker_delta0_dim 1), Cabello and the product scenario, the K and Adm underdetermination rows, independent Mermin matrices over Z[i], gcd fixtures, the tfq_2505/tfq_2506 instance counts (PR box 0 matching families, noisy box at lambda 1/2 16 families with one gluing each, |G| = 16 at lambda 1/4 and 1/2); 17 refusals. Admissions: Lean core host, chosen carriers, rational data cleared to Int, the packing reading of the noncontextual fraction, the Pauli phase convention. OPEN/OWED: Frechet attainment, real-valued versions, Cech H^1, an LP optimiser and general Ax <= b certificate generation, the norm and Term rows of the underdetermination table.",
+  "research_map_refs": [
+   "N18",
+   "RT-06",
+   "RT-08"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/WitnessedDifference/ContextualityBeyondChsh.lean",
+   "lean_module": "WitnessedDifference.ContextualityBeyondChsh",
+   "receipt_json": "docs/wdp_contextuality_beyond_chsh_verification.json",
+   "lean_theorems": [
+    "push_id",
+    "push_comp",
+    "mass_push",
+    "weightAt_push",
+    "matching_on_overlap",
+    "zero_weight_entries",
+    "exists_pos_entry",
+    "sumL_zero",
+    "sumL_nonneg",
+    "single_le_sumL",
+    "sumL_sub",
+    "frechet_bounds",
+    "ctx_total",
+    "packing_le_mass",
+    "eq_of_le_of_sumL_eq",
+    "ncf_one_iff_global_section",
+    "exists_pos_of_sumL_pos",
+    "cnt_pos",
+    "support_iff_positive_packing",
+    "strong_iff_ncf_zero",
+    "maximal_cover_descent",
+    "global_support_iff_glued",
+    "arc_cover_counts",
+    "arc_model_global_support",
+    "joint_measure_iff_even_holonomy",
+    "no_joint_measure_of_odd_holonomy",
+    "sum_dvd_of_count_dvd",
+    "divisor_context_obstruction",
+    "degGcd_dvd",
+    "gcd_context_obstruction",
+    "triangle_gcd_obstruction",
+    "triples_gcd_obstruction",
+    "even_gcd_control",
+    "gcd_test_incomplete",
+    "mermin_hermitian_involutions",
+    "mermin_context_commute",
+    "mermin_signs",
+    "mermin_operator_no_assignment",
+    "proj_cells",
+    "bellInc_01",
+    "pd_nonneg",
+    "facetMasks_odd_parity",
+    "bell_scenario",
+    "bell_packing_optimum_of_certificate",
+    "pr_is_pair_data",
+    "pr_strongly_contextual",
+    "pr_ncf_zero",
+    "pr_acyclic_subcover_section",
+    "noisyHalf_is_pair_data",
+    "noisyQuarter_is_pair_data",
+    "noisyQuarter_packing_optimum",
+    "noisyHalf_packing_optimum",
+    "noisy_ncf_readings",
+    "arc_model_global_section",
+    "arc_support_eq_model_support",
+    "facets_of_jointExt",
+    "maxmin_le_iff",
+    "separator_iff_facets",
+    "cap_facts",
+    "sep_range",
+    "tsplit_range",
+    "T_nonneg",
+    "tsplit_one",
+    "T_marginals",
+    "T_separator_agree",
+    "glue_sum_right",
+    "glue_sum_left",
+    "qq_pos",
+    "Kscale_pos",
+    "Mrest_pos",
+    "qq_Mrest",
+    "glue_nonneg",
+    "glue_marg_b1",
+    "glue_marg_b0",
+    "glue_extends",
+    "fine_converse",
+    "violation_of_disjoint",
+    "zero_cocycle_blind",
+    "pr_variants_no_joint",
+    "iso35_full_support_no_joint",
+    "uniform_nonunique_extension"
+   ],
+   "python_checks": [
+    "scripts/check_primitive_difference.py",
+    "tests/test_contextuality_beyond_chsh_mutations.py",
+    "scripts/check_contextuality_beyond_chsh.py",
+    "tests/test_check_contextuality_beyond_chsh.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md",
+    "audit/2026-11-05_minimal_chain/13_slices_and_dag_verification.md"
+   ]
+  }
+ },
+ "dag_edges": [
+  {
+   "from": "OWE-01",
+   "to": "NEW",
+   "kind": "requires_admission",
+   "note": "Lean 4.33 core is the host logic."
+  },
+  {
+   "from": "DER-164",
+   "to": "NEW",
+   "kind": "derives",
+   "note": "imports CfNegativeMassFixtures and uses sumL, sumL_le, sumL_eq, sumL_mul, sumL_swap, fn and packing_weak_duality for the packing optimum certificates."
+  },
+  {
+   "from": "DER-116",
+   "to": "NEW",
+   "kind": "derives",
+   "note": "imports ContextParityCertificates and uses ctxSum, total, degree, sum_split, sum_flatten, count_filter_ne, count_filter_self and mermin_peres_no_assignment for the divisibility obstruction and the Mermin operator assignment."
+  },
+  {
+   "from": "DER-43",
+   "to": "NEW",
+   "kind": "derives",
+   "note": "imports ObserverDescent and uses Compatible, Restricts, UnionReport, union_restricts and glued_report_unique for maximal-cover descent."
+  },
+  {
+   "from": "DER-155",
+   "to": "NEW",
+   "kind": "derives",
+   "note": "imports SignedGraphBalance and uses xorAll and cycle_parity_iff for the parity-cycle joint measure."
+  },
+  {
+   "from": "DER-260",
+   "to": "NEW",
+   "kind": "derives",
+   "note": "imports PauliStrings and uses Pauli, ofWord, mul, herm, symp and neg for the Mermin square operators."
+  },
+  {
+   "from": "TFQ-0690",
+   "to": "NEW",
+   "kind": "extends_to",
+   "note": "marginal compatibility and the CHSH separation there; here the full converse: the eight facets at most 2D iff a joint law exists, with the constructive separator glue; cited, not imported."
+  },
+  {
+   "from": "DER-115",
+   "to": "NEW",
+   "kind": "extends_to",
+   "note": "general box-cocycle weak duality there; here packing duality certifies the noisy PR box optima at 1/2 and 1; cited, not imported."
+  },
+  {
+   "from": "TFQ-0667",
+   "to": "NEW",
+   "kind": "motivates_bridge",
+   "note": "an analogy only: an integer primal-dual certificate pattern there; the NCF packing optima here are certified by packing_weak_duality of DER-164, nothing from TFQ-0667 is used."
+  },
+  {
+   "from": "TFQ-0611",
+   "to": "NEW",
+   "kind": "motivates_bridge",
+   "note": "an analogy only: a gap between local and global readings there (graph-state visibility); here the isotropic box at visibility 3/5 has full support but violates a facet; nothing is imported or extended."
+  }
+ ],
+ "critique": {
+  "soundness": "81 Lean theorems in ContextualityBeyondChsh.lean; every one depends on at most propext and Quot.sound (13 on none). Vulnerability: all data are Int at a positive scale, so only rational boxes are covered; the Fine converse is for the 2x2 Bell scenario only; the general NCF statements read the fraction as a packing value whose maximum is certified by a dual, not computed.",
+  "prose_vs_code": "The legacy speaks of contextual fractions as real LP optima, of Cech cohomology and of a separator built with division. The Lean carries packings with Int weights at a scale, the companion check names the cokernel of delta0 as such (not H^1), and the separator glue is multiplied through by the product of the nonzero separator marginals. The legacy runtime check covers only the empty-interval direction of the Fine converse; both directions are carried here.",
+  "boundaries_assumptions": "Boundary conditions: zero separator marginals (qq replaces 0 by 1 and the glue is 0 there); a deterministic box (point intervals, so separator_iff_facets needs non-strict inequalities, mutation M11); the empty context list (ncf_one_iff_global_section needs a context, mutation M2); gcd 0 when the cover misses a variable (hcov is needed, mutation M17); a joint law at scale 0 or with signed weights (JointExt needs 0 < k and W >= 0, mutations M14 and M15). Unstated assumption made explicit: every global assignment meets exactly one cell of each context, and the contexts carry equal mass.",
+  "missing_unit": "Unit: (1) a Lean statement of Frechet attainment (each bound is attained by some table); (2) the NCF value of the isotropic box as a function of the visibility over Q.",
+  "missing_integration": "Integration: seam with LP-certificate generation: produce Farkas multipliers for every rational box outside the CHSH polytope and replay them against fine_converse.",
+  "missing_e2e": "End-to-End: a replay that reads the Lean glue weights for a box from the receipt and checks them against the Python glue_scaled output cell by cell.",
+  "missing_mutation": "Mutation: replace the product Kscale by the sum of the separator marginals in glue and confirm glue_extends fails on the uniform box."
+ },
+ "counts": {
+  "theorems": 81,
+  "other_declarations": 76,
+  "macros": 3,
+  "lines": 1482,
+  "mutations": 22,
+  "refute_mutations": 17,
+  "python_cases_valid": 16,
+  "python_cases_refusal": 17
+ },
+ "key_theorems": [
+  "push_comp",
+  "frechet_bounds",
+  "ncf_one_iff_global_section",
+  "support_iff_positive_packing",
+  "strong_iff_ncf_zero",
+  "maximal_cover_descent",
+  "global_support_iff_glued",
+  "arc_cover_counts",
+  "joint_measure_iff_even_holonomy",
+  "no_joint_measure_of_odd_holonomy",
+  "divisor_context_obstruction",
+  "gcd_context_obstruction",
+  "mermin_signs",
+  "mermin_operator_no_assignment",
+  "bell_packing_optimum_of_certificate",
+  "noisyQuarter_packing_optimum",
+  "noisyHalf_packing_optimum",
+  "separator_iff_facets",
+  "facets_of_jointExt",
+  "glue_extends",
+  "fine_converse",
+  "violation_of_disjoint",
+  "zero_cocycle_blind",
+  "iso35_full_support_no_joint",
+  "pr_variants_no_joint",
+  "uniform_nonunique_extension",
+  "arc_model_global_section",
+  "pr_strongly_contextual",
+  "arc_support_eq_model_support",
+  "facetMasks_odd_parity"
+ ],
+ "print_axioms": {
+  "push_id": [],
+  "push_comp": [],
+  "mass_push": [],
+  "weightAt_push": [
+   "propext"
+  ],
+  "matching_on_overlap": [],
+  "zero_weight_entries": [
+   "propext",
+   "Quot.sound"
+  ],
+  "exists_pos_entry": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sumL_zero": [],
+  "sumL_nonneg": [
+   "propext",
+   "Quot.sound"
+  ],
+  "single_le_sumL": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sumL_sub": [
+   "propext",
+   "Quot.sound"
+  ],
+  "frechet_bounds": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ctx_total": [
+   "propext",
+   "Quot.sound"
+  ],
+  "packing_le_mass": [
+   "propext",
+   "Quot.sound"
+  ],
+  "eq_of_le_of_sumL_eq": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ncf_one_iff_global_section": [
+   "propext",
+   "Quot.sound"
+  ],
+  "exists_pos_of_sumL_pos": [
+   "propext",
+   "Quot.sound"
+  ],
+  "cnt_pos": [
+   "propext",
+   "Quot.sound"
+  ],
+  "support_iff_positive_packing": [
+   "propext",
+   "Quot.sound"
+  ],
+  "strong_iff_ncf_zero": [
+   "propext",
+   "Quot.sound"
+  ],
+  "maximal_cover_descent": [
+   "Quot.sound"
+  ],
+  "global_support_iff_glued": [],
+  "arc_cover_counts": [],
+  "arc_model_global_support": [],
+  "joint_measure_iff_even_holonomy": [
+   "propext",
+   "Quot.sound"
+  ],
+  "no_joint_measure_of_odd_holonomy": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sum_dvd_of_count_dvd": [
+   "propext",
+   "Quot.sound"
+  ],
+  "divisor_context_obstruction": [
+   "propext",
+   "Quot.sound"
+  ],
+  "degGcd_dvd": [
+   "propext",
+   "Quot.sound"
+  ],
+  "gcd_context_obstruction": [
+   "propext",
+   "Quot.sound"
+  ],
+  "triangle_gcd_obstruction": [
+   "propext",
+   "Quot.sound"
+  ],
+  "triples_gcd_obstruction": [
+   "propext",
+   "Quot.sound"
+  ],
+  "even_gcd_control": [],
+  "gcd_test_incomplete": [
+   "propext",
+   "Quot.sound"
+  ],
+  "mermin_hermitian_involutions": [
+   "propext"
+  ],
+  "mermin_context_commute": [
+   "propext"
+  ],
+  "mermin_signs": [
+   "propext"
+  ],
+  "mermin_operator_no_assignment": [
+   "propext"
+  ],
+  "proj_cells": [
+   "propext",
+   "Quot.sound"
+  ],
+  "bellInc_01": [],
+  "pd_nonneg": [],
+  "facetMasks_odd_parity": [],
+  "bell_scenario": [
+   "propext",
+   "Quot.sound"
+  ],
+  "bell_packing_optimum_of_certificate": [
+   "propext",
+   "Quot.sound"
+  ],
+  "pr_is_pair_data": [
+   "propext"
+  ],
+  "pr_strongly_contextual": [
+   "propext"
+  ],
+  "pr_ncf_zero": [
+   "propext",
+   "Quot.sound"
+  ],
+  "pr_acyclic_subcover_section": [
+   "propext"
+  ],
+  "noisyHalf_is_pair_data": [
+   "propext"
+  ],
+  "noisyQuarter_is_pair_data": [
+   "propext"
+  ],
+  "noisyQuarter_packing_optimum": [
+   "propext",
+   "Quot.sound"
+  ],
+  "noisyHalf_packing_optimum": [
+   "propext",
+   "Quot.sound"
+  ],
+  "noisy_ncf_readings": [
+   "propext",
+   "Quot.sound"
+  ],
+  "arc_model_global_section": [
+   "propext"
+  ],
+  "arc_support_eq_model_support": [
+   "propext"
+  ],
+  "facets_of_jointExt": [
+   "propext",
+   "Quot.sound"
+  ],
+  "maxmin_le_iff": [
+   "propext",
+   "Quot.sound"
+  ],
+  "separator_iff_facets": [
+   "propext",
+   "Quot.sound"
+  ],
+  "cap_facts": [
+   "propext",
+   "Quot.sound"
+  ],
+  "sep_range": [
+   "propext",
+   "Quot.sound"
+  ],
+  "tsplit_range": [
+   "propext",
+   "Quot.sound"
+  ],
+  "T_nonneg": [
+   "propext",
+   "Quot.sound"
+  ],
+  "tsplit_one": [
+   "propext"
+  ],
+  "T_marginals": [
+   "propext",
+   "Quot.sound"
+  ],
+  "T_separator_agree": [
+   "propext",
+   "Quot.sound"
+  ],
+  "glue_sum_right": [
+   "propext",
+   "Quot.sound"
+  ],
+  "glue_sum_left": [
+   "propext",
+   "Quot.sound"
+  ],
+  "qq_pos": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Kscale_pos": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Mrest_pos": [
+   "propext",
+   "Quot.sound"
+  ],
+  "qq_Mrest": [
+   "propext"
+  ],
+  "glue_nonneg": [
+   "propext",
+   "Quot.sound"
+  ],
+  "glue_marg_b1": [
+   "propext",
+   "Quot.sound"
+  ],
+  "glue_marg_b0": [
+   "propext",
+   "Quot.sound"
+  ],
+  "glue_extends": [
+   "propext",
+   "Quot.sound"
+  ],
+  "fine_converse": [
+   "propext",
+   "Quot.sound"
+  ],
+  "violation_of_disjoint": [
+   "propext",
+   "Quot.sound"
+  ],
+  "zero_cocycle_blind": [
+   "propext",
+   "Quot.sound"
+  ],
+  "pr_variants_no_joint": [
+   "propext",
+   "Quot.sound"
+  ],
+  "iso35_full_support_no_joint": [
+   "propext",
+   "Quot.sound"
+  ],
+  "uniform_nonunique_extension": []
+ },
+ "mutation_labels": [
+  "M1_frechet_drops_nonnegativity",
+  "M2_ncf_one_drops_context",
+  "M3_support_packing_nonstrict",
+  "M4_descent_drops_local_support",
+  "M5_arc_gluing_count",
+  "M6_holonomy_odd_reading",
+  "M7_divisor_drops_count",
+  "M8_triples_gcd_wrong",
+  "M9_mermin_last_sign_flipped",
+  "M10_noisy_quarter_optimum_raised",
+  "M11_separator_strict",
+  "M12_facet_list_drops_chsh",
+  "M13_fine_converse_drops_pair_data",
+  "M14_joint_law_signed",
+  "M15_joint_law_zero_scale",
+  "M16_support_packing_drops_scenario",
+  "M17_gcd_drops_cover",
+  "M18_descent_drops_covers",
+  "M19_holonomy_drops_positive_mass",
+  "M20_frechet_drops_total",
+  "M21_upper_cap_max",
+  "M22_mermin_zz_replaced_by_xx"
+ ],
+ "commands": [
+  "lake env lean lean4/WitnessedDifference/ContextualityBeyondChsh.lean",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 python3 -B -m unittest tests/test_contextuality_beyond_chsh_mutations.py",
+  "python3 -B scripts/check_contextuality_beyond_chsh.py",
+  "python3 -B -m unittest tests/test_check_contextuality_beyond_chsh.py"
+ ],
+ "notes": {
+  "restatements": [
+   "contextuality-0/fine-converse-2x2 (twins qm_python-0/fine-converse-chsh-construction, qm_python-1/bell-joint-law-certificate, pfp_quantum-1/finite-bell-extension-farkas): carried as fine_converse over Int pair data at scale D with a joint law at scale K; the conditional glue T0 T1 / q is replaced by T0 T1 times the product of the other nonzero separator marginals (Kscale), so no division and no Q carrier are used. Both directions are theorems; the legacy runtime check covers only the empty-interval direction. The v = 3/5 Farkas multipliers are a Python replay case (bound -2/5), built from facet 8.",
+   "contextuality-0/frechet-bounds: both cell bounds are carried (frechet_bounds); attainment is not.",
+   "contextuality-0/global-section-iff-ncf-one, strong-iff-ncf-zero: carried over a general finite Scenario with the NCF read as a packing value at a positive Int scale. Strong contextuality iff NCF 0 needs no minimum over supports: a supported assignment gives a positive packing by scaling its indicator by its count in gs. ncf_one_iff_global_section carries a nonempty-context hypothesis (C0 in ctxs); without it the scenario with no contexts and mass -1 is a counterexample.",
+   "contextuality-0/noisy-pr-ncf: the two PackingOptimum fixtures are noisyQuarter_packing_optimum (value 8 at scale 16, NCF 1/2) and noisyHalf_packing_optimum (value 16 at scale 16, NCF 1, with a global section of weight 2 oneViolation); noisy_ncf_readings separates them.",
+   "contextuality-0/maximal-cover-descent: a corollary of ObserverDescent.glued_report_unique with a LocalSupport hypothesis (support depends only on the context's points).",
+   "contextuality-0/arc-cover-countermodel, nge-not-contextuality-reading: arc_cover_counts (4 families, 2 glue, 2 do not; two supported global assignments) with arc_model_global_section on the Bell carrier.",
+   "contextuality-0/pushforward-functor: reconstructed for list measures with Nat weights (push_id, push_comp, mass_push, weightAt_push), not ported.",
+   "linalg_homology-1/tfq2502-no-joint-measure: strengthened to an iff (joint_measure_iff_even_holonomy) via SignedGraphBalance.cycle_parity_iff.",
+   "contextuality-0/gcd-context-obstruction: carried for exactly-one valuations; the divisor form needs only d dividing every degree; gcd_test_incomplete shows gcd 1 does not give a valuation.",
+   "pfp_quantum-0/mermin-operator-signs (twin fermion_lie-0/mermin-peres-pauli-realization): carried on the PauliStrings carrier with Hermiticity, in-context commutation and the sign list; the companion check recomputes the 4x4 matrices over Z[i] independently.",
+   "P rows (l1-hull-dual-receipt, ncf-packing-receipt, cech-coboundary, parity-cycle-ncf, cech-f2-parity-decision, bell-extension-farkas): exact Python replays of supplied receipts in scripts/check_contextuality_beyond_chsh.py; the F2 dimension is reported as coker_delta0_dim, not H^1; Phi1 reuses phi1 and verify_dual of scripts/check_cycle_balance_phi1.py.",
+   "D rows: zero_cocycle_blind is a Lean theorem (PR box no-signalling, G(e) empty, no joint law) plus a Python case; underdetermination-a2 is carried for the K row (Bell cover defect 2 against sub-cover defect 0) and the Adm row (NC polytope 2 against NS polytope 0) only.",
+   "qm_python-1/cech-f2-mermin-square and pfp_quantum-0/cech-contextuality-and-fraction (Cabello obstruction class, product scenario section (1,1,0,0)) are covered by the Python case cech_f2_decision; the class is reported as the pairing and coker_delta0_dim, not as H^1.",
+   "tfq_2505/tfq_2506 instances: PR box 0 matching families, noisy box at lambda = 1/2 16 families each with exactly one gluing, |G| = 16 at lambda = 1/4 and 1/2, NCF = 2 lambda at both points: Python case maximal_cover_families with the packing receipts; in Lean the NCF values are noisyQuarter_packing_optimum and noisyHalf_packing_optimum, the family counts are not Lean theorems.",
+   "linalg_homology-1/tfq2502-no-joint-measure: the source requires a cycle of length n > 0; the Lean iff also covers the empty list, where the holonomy is even and a joint measure exists."
+  ],
+  "legacy_claims_found_wrong_or_weak": [
+   "The Cech F2 decision reports a dimension that is the cokernel of delta0 on the overlap space of a degree-two cover, not a cohomology group H^1; it is named coker_delta0_dim here.",
+   "The gcd test of cabello_obstruction.rs is one-sided: gcd 1 does not imply a valuation exists (gcd_test_incomplete).",
+   "The legacy Fine-converse code checks only that disjoint separator intervals come with a violated facet; the extension direction is a run-time construction, not a stated theorem."
+  ],
+  "not_carried": [
+   "Frechet attainment.",
+   "Real-valued versions of any statement (all data are rational, cleared to Int).",
+   "Cech H^1 and a general cochain complex in Lean; delta1 delta0 = 0 and Phi1 invariance are Python checks only.",
+   "An LP optimiser and general Ax <= b certificate generation (only supplied certificates are replayed).",
+   "The norm and Term rows of the underdetermination table.",
+   "The Fine converse beyond the 2x2 Bell scenario.",
+   "The tfq_2506 matching-family counts as Lean theorems (Python only)."
+  ],
+  "hypothesis_removal": "Hypothesis removals guarded as mutants with compiled refutations: fine_converse h (M13), the W >= 0 and 0 < k conjuncts of JointExt (M14, M15, landing in facets_of_jointExt), frechet_bounds hw and hD (M1, M20), ncf_one_iff_global_section hC0 (M2), support_iff_positive_packing S (M16), maximal_cover_descent hsupp and covers (M4, M18), joint_measure_iff_even_holonomy positive mass (M19), divisor_context_obstruction hN (M7), gcd_context_obstruction hcov (M17). The upper cap with max for min (M21) is refuted on the PR variant for facet 8; the Mermin table with XX for ZZ (M22) fails mermin_context_commute by decide.",
+  "receipt": "docs/wdp_contextuality_beyond_chsh_verification.json is proposed, not written: the receipt is generated by scripts/check_primitive_difference.py once the MODULES and RECEIPTS entries are merged, as for the other modules.",
+  "performance": "glue_extends and facets_of_jointExt were restructured (per-cell facts instead of one large omega context; facets rewritten into the joint weights before omega): the module compiles in about 17 s CPU, and the mutation test (22 mutants on copies cut after the landing declaration, plus the full module with refutations) runs in about 90 s CPU."
+ }
+}

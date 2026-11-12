@@ -1,0 +1,452 @@
+{
+  "slice": "T15",
+  "title": "PO-000 24 g^2 replays and projection countermodels",
+  "module": "WitnessedDifference.Po000ProjectionCountermodels",
+  "file": "lean4/WitnessedDifference/Po000ProjectionCountermodels.lean",
+  "lakefile_roots_entry": {
+    "lean_lib": "WitnessedDifference",
+    "root": "WitnessedDifference.Po000ProjectionCountermodels"
+  },
+  "modules_entry": {
+    "WitnessedDifference.Po000ProjectionCountermodels": {
+      "namespace": "WitnessedDifference.Po000ProjectionCountermodels.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ObserverVisibility"
+      ]
+    }
+  },
+  "receipt_path": "docs/wdp_po000_projection_countermodels_verification.json",
+  "files_written": [
+    "lean4/WitnessedDifference/Po000ProjectionCountermodels.lean",
+    "tests/test_po000_projection_countermodels_mutations.py",
+    "scripts/check_po000_replays.py",
+    "tests/test_check_po000_replays.py"
+  ],
+  "dag_node": {
+    "code": "WDP-PO000-PROJECTION-COUNTERMODELS",
+    "bucket": "DERIVED",
+    "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+    "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+    "title": "PO-000 Short-Time Window and Projection Countermodels: the 24 g^2 Family Floors on the N4/N6 Receipt, Counting Constants 24 and 6, the Lipschitz Transfer, the Proposition 3.B Semigroup and Normal Leak, Retraction Defect -x - x^4 on M, Observer Soundness iff the Image Meets the Joint Kernels Trivially, the Path-Separation Floor, and Certified Missing-Field and Raw-Rate Counterexamples",
+    "statement": "In lean4/WitnessedDifference/Po000ProjectionCountermodels.lean (core-only reconstruction from the statements of TFQM@127b151: code/rust/src/wdp/po000_24g2.rs and po000_24g2.md, code/rust/src/functional/finite_family_bound.rs, code/rust/src/functional/projection_transfer.rs, code/rust/src/local_green_global_red_lggr/lggr_v.rs; and of PFP@8050c66: code/rust/core_ooutwire_primitives/src/alpha_projection_obstruction/ family_bound.rs, projection_factor.rs, retraction_geometry.rs, observer_carriers.rs with their pinned_primitives twins including transfer.rs, and code/rust/core_functional/src/loss_curvature.rs; layer structural obstruction with formal distinction on decided fixtures, integer data with cleared denominators, no physical reading). Family window of PO-000 Corollary 5.1.A over a common denominator: the polynomial nu t - 24 g^2 t^2 only decreases as g grows or nu shrinks at t >= 0 (polyC_mono); for 48 g^2 t <= nu it is at least nu t / 2 (half_slope); a supplied active-edge list whose defects meet the per-edge bound (hypothesis, the cited Theorem 5.1) has total defect at least |active| (nu* t - 24 g*^2 t^2) (member_floor), and the density premises give the edge and site floors (family_edge_floor, family_site_floor); on the receipt family N4, N6 with (g*, eta*, nu*, a*) = (2, 1/2, 3, 1) the window is 1/64, the polynomial 3/128 and the edge, site and half-slope floors 3/256 (receipt_premises, receipt_window, receipt_floors), and t = 1/32, twice the window, is the root of the polynomial, which is negative at 1/16, so the edge and site floors carry content up to the root while the half-slope floor needs the window (receipt_window_edge_zero); the receipt theorems are numeral evaluations, and member_floor and the family floors are not instantiated on the receipt members. Counting constants: unit 2 gives 2, 8, 24, 48 and coefficient 24, unit 1 gives 1, 2, 6, 12 and 6, and 6 (2g)^2 = 24 g^2 (counting_hamiltonian, counting_lindblad, lindblad_recovers_hamiltonian). Transfer of section 5.6: under the pairwise premise Lden ||P rho - P sigma||_1 <= Lnum ||rho - sigma||_1, C_P(rho) >= C_P(sigma) - (1 + L) ||rho - sigma||_1 in cleared form (transfer_lower_bound), with the receipt E8 value -3 and a failed-premise fixture whose conclusion fails (transfer_needs_premise). Proposition 3.B on integer data: T(q) = I + (1 - q) A with A^2 = -A and T(q1) T(q2) = T(q1 q2) (tMat_eq_one_add, gen_sq, t_semigroup); the orbit of (x, 0) leaves the slice when a, x != 0 and q != 1 (orbit_leaves_slice), the projected family is the identity with computed semigroup defect zero (projected_identity, projected_semigroup_defect_zero), and the normal leak is (0, a x) (normal_leak). Graph retraction (x, y, z) -> (x, y, x^2) on Int^3: idempotent with fixed set M (retract_fixed_iff, retract_idem), DPi idempotent (tangent_proj_idem), A skew with A^3 = -A and the quarter-turn Rodrigues matrices R1 = I + A + A^2, R2 = I + 2 A^2 (gen_skew, rodrigues_quarter_turns), the projected generator and the chart field B(x, y) = (x^2, 0) with exact first and second differences h (2x + h) and 2 h^2, not affine (projected_generator, chart_first_difference, chart_second_difference, chart_not_affine), midpoint defect -1/4 cleared (midpoint_defect), and on every point of M the first coordinate of S_pi(p) - S_{pi/2} S_{pi/2}(p) is -x - x^4, with the instance (1,0,1) giving (-2,0,0) (quarter_turn_defect_formula, semigroup_defect_instance). Observer soundness over edge lists with ObserverVisibility's Gauge and LinCon watchers: All-Green forces mass 0 iff the image of D meets the product of the joint kernels only in 0 (sound_iff_meet_trivial), trivial joint kernels suffice (sound_of_trivial_kernels), a witness refutes soundness (unsound_of_witness), and with additive D and watchers soundness is separation (sound_iff_separating); the coupled carrier of 7.4.7-B is sound with nontrivial joint kernels and a red instance (coupled_full_coverage, coupled_kernels_nontrivial, coupled_sound, coupled_red_instance), the three-patch section is unsound (three_patch_unsound), and the quotient witness omega = (1, -1) is not exact with repair mass at least 2 for every integer alpha, attained at 0 (quotient_not_exact, quotient_mass_ge_two, quotient_mass_attained). Path separation with matrices as integer column lists: if l^T R d = 0 and eta <= |l^T B d| then eta <= ||l||_inf ||d||_1 max_j ||K_j||_1 and eta <= ||l||_inf ||d||_inf sum_j ||K_j||_1 for K = B - R (path_separation_floor), attained on a scalar path (separation_sharp), while the entrywise maximum does not carry the floor (entry_max_floor_fails), and a zero-curvature projection pair loses the question e1 (zero_curvature_question_loss). The exact Python check scripts/check_po000_replays.py (FINITE_COMPUTATION, Fractions and Gaussian rationals, sqrt from DER-179's ftc_rational_intervals) replays the family certificate with an independent verifier, the counting constants and the Lemma 5.4 route R_J = 2^(J+2) (J+2), the missing-field counterexample on strong_field_pair (J = 1/40, h = 1, t = 4/5: D in [0.025297, 0.025298] (lower end rounded down, upper end rounded up) below nu t - 24 g_bond^2 t^2 = 19/625 with g_bond = 1/40, while g = 41/40 holds lower and two-sided), the raw-rate counterexample on zz_product_pair (||L_e||_1 = 2, nu_e = 0, D = 0, 2t - 24t^2 = 19/625 > 0 at t = 1/50), the sharpness probe (certified needed constant at most 1.986401, upper end rounded up, on xx_pair and strong_field_pair at t in {1/100, 1/10}; the source probe covers five instances and tfim_chain4, mixed_chain3, tangent_pair are not replayed), damped_pair Lambda* = 3/2, and the observer rank criterion on all 729 x 9 matrices D in {-1,0,1}^(2x3), Q in {-1,0,1}^(1x2) with re-checked witnesses. Not carried: the real-valued bound D_e(t) >= nu_e t - 24 g^2 t^2 itself, values of sin, exp or trace norms in Lean, the Lindblad operator bound, the derivative as a derivative, and sharpness of 24: 24 is sufficient on these instances and is not shown sharp.",
+    "research_map_refs": [
+      "N28",
+      "N29"
+    ],
+    "unpriced_inputs_or_admissions": [
+      "S0_lean_core_host"
+    ],
+    "defines_admissions": [],
+    "artifacts": {
+      "lean_file": "lean4/WitnessedDifference/Po000ProjectionCountermodels.lean",
+      "lean_module": "WitnessedDifference.Po000ProjectionCountermodels",
+      "receipt_json": "docs/wdp_po000_projection_countermodels_verification.json",
+      "lean_theorems": [
+        "polyC_mono",
+        "half_slope",
+        "member_floor",
+        "family_edge_floor",
+        "family_site_floor",
+        "receipt_premises",
+        "receipt_window",
+        "receipt_floors",
+        "receipt_window_edge_zero",
+        "counting_hamiltonian",
+        "counting_lindblad",
+        "lindblad_recovers_hamiltonian",
+        "reverse_triangle_quad",
+        "transfer_lower_bound",
+        "transfer_receipt_e8",
+        "transfer_refused_premise_true_conclusion",
+        "transfer_needs_premise",
+        "tMat_eq_one_add",
+        "gen_sq",
+        "t_semigroup",
+        "orbit_leaves_slice",
+        "projected_identity",
+        "projected_semigroup_defect_zero",
+        "normal_leak",
+        "retract_fixed_iff",
+        "retract_idem",
+        "tangent_proj_idem",
+        "gen_skew",
+        "rodrigues_quarter_turns",
+        "projected_generator",
+        "chart_first_difference",
+        "chart_second_difference",
+        "chart_not_affine",
+        "midpoint_defect",
+        "quarter_turn_defect_formula",
+        "semigroup_defect_instance",
+        "sound_iff_meet_trivial",
+        "sound_of_trivial_kernels",
+        "unsound_of_witness",
+        "sound_iff_separating",
+        "coupled_full_coverage",
+        "coupled_kernels_nontrivial",
+        "coupled_sound",
+        "coupled_red_instance",
+        "three_patch_unsound",
+        "quotient_not_exact",
+        "quotient_mass_ge_two",
+        "quotient_mass_attained",
+        "le_maxAbs_of_mem",
+        "dot_bound",
+        "pair_induced_bound",
+        "pair_entry_bound",
+        "dot_sub",
+        "pair_colSub",
+        "path_separation_floor",
+        "separation_2x3",
+        "separation_sharp",
+        "entry_max_floor_fails",
+        "zero_curvature_question_loss"
+      ],
+      "python_checks": [
+        "scripts/check_primitive_difference.py",
+        "tests/test_po000_projection_countermodels_mutations.py",
+        "scripts/check_po000_replays.py",
+        "tests/test_check_po000_replays.py"
+      ],
+      "doc_refs": [
+        "docs/research_map.md"
+      ]
+    }
+  },
+  "dag_edges": [
+    {
+      "from": "OWE-01",
+      "to": "NEW",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-110",
+      "to": "NEW",
+      "kind": "derives",
+      "note": "imports ObserverVisibility and uses its Gauge, LinCon, sumNu and the three-patch section; carries the soundness iff over edge lists that DER-110 lists as OPEN (sound_iff_meet_trivial), with the coupled carrier showing that trivial joint kernels are sufficient and not necessary."
+    },
+    {
+      "from": "TFQ-0609",
+      "to": "NEW",
+      "kind": "extends_to",
+      "note": "the short-time bound D_e(t) >= nu_e t - 24 g^2 t^2 is cited, not imported: the family floors take the per-edge bound as a hypothesis; the Python check certifies the missing-field and raw-rate wrong variants as violated. 24 is sufficient on these instances and not shown sharp: the sharpness probe needs at most 1.986401 (certified upper end, rounded up) (xx_pair, t = 1/100), consistent with the source's printed bound 1987/1000."
+    },
+    {
+      "from": "TFQ-0600",
+      "to": "NEW",
+      "kind": "extends_to",
+      "note": "Proposition 3.B projection factor, the graph retraction and the transfer step on integer data; the projected semigroup defect is computed instead of set to zero."
+    },
+    {
+      "from": "DER-179",
+      "to": "NEW",
+      "kind": "extends_to",
+      "note": "the Python check reuses scripts/ftc_rational_intervals.py (sqrt_point, round_out, pi_interval) for its rational sqrt enclosures; sin enclosures are added locally, and an independent verifier re-checks them."
+    }
+  ],
+  "critique": {
+    "soundness": "59 Lean theorems in Po000ProjectionCountermodels.lean; every one depends on at most propext and Quot.sound, and 14 depend on no axiom. Vulnerability: all data is integral with cleared denominators, so only rational data is covered; the per-edge bound of Theorem 5.1 enters member_floor as a hypothesis, and the rotations enter only at the quarter turns as integer matrices. The defect-certificate verifier refuses wrong-sign and out-of-order interval ends (negative t, whi or rhi, D = (0, 0)), and the family verifier re-audits refusals against the premises.",
+    "prose_vs_code": "The slice specification states an entrywise-maximum path-separation floor; that is false (entry_max_floor_fails), and the legacy source (PFP loss_curvature.rs) states and computes the entrywise l1 floor, which is carried. The legacy prose states the real-valued bound D_e(t) >= nu_e t - 24 g^2 t^2 for every graph and time and a projected semigroup defect of zero: the Lean carries cleared integer forms with the per-edge bound supplied and computes the projected defect. The receipt theorems are numeral evaluations; member_floor and the family floors are not instantiated on the receipt members. The transcendental replays are Python certificates at named instances and times, not theorems.",
+    "boundaries_assumptions": "Admissions by name: S0_lean_core_host, cleared_denominators, per_edge_bound_supplied, chosen_carriers, quarter_turn_rotations, formal_parameter_q. The Python closed form for |00> under J XX + h (ZI + IZ) cites exp of a 2 x 2 block with square omega^2 I; the block and its square are checked exactly, and the Schmidt trace-norm formula 2 sqrt(pq) + 2pq is derived from the Schmidt form and checked exactly on 4 Gaussian-rational sample states only; sin enclosures require |x| <= 4 and sqrt enclosures come from DER-179.",
+    "missing_unit": "No unit test calls Lean from Python beyond the mutation test; the Python unittest covers the family floors, the counting constants, the certified violation, the square-projector certificate and the DER-179 pi enclosure directly.",
+    "missing_integration": "The module is not yet in lakefile roots or MODULES; the receipt JSON is not written; check_primitive_difference.py does not yet name the new node; the TFQ-0609 derivation note (dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md) does not yet carry the sharpness disclaimer, whose text is in notes for registration to place.",
+    "missing_e2e": "No end-to-end run of the source's Taylor-series trace-norm enclosure: the Python check uses a closed form for the two-qubit instances and does not replay tfim_chain4, mixed_chain3, tangent_pair, or the damped_pair lower bound at four times (it needs the Lindblad evolution).",
+    "missing_mutation": "39 statement mutations, one or more for every key theorem (28 refute with a compiled refutation, 11 decide compiled as one batch); the Python side has 25 refusal controls, including forged floors, a forged refusal of a valid family, a member with more active edges than edges, empty rates, forged defect, sin, sqrt and omega^2 enclosures, wrong-sign interval ends, a forged square-projector certificate and forged witnesses."
+  },
+  "counts": {
+    "theorems": 59,
+    "other_declarations": 46,
+    "private_helper_theorems": 0,
+    "mutations": 39,
+    "refute_mutations": 28,
+    "python_cases_valid": 14,
+    "python_cases_refusal": 25,
+    "python_unit_tests": 13
+  },
+  "key_theorems": [
+    "polyC_mono",
+    "half_slope",
+    "member_floor",
+    "family_edge_floor",
+    "family_site_floor",
+    "receipt_floors",
+    "receipt_window_edge_zero",
+    "counting_hamiltonian",
+    "counting_lindblad",
+    "lindblad_recovers_hamiltonian",
+    "transfer_lower_bound",
+    "transfer_needs_premise",
+    "t_semigroup",
+    "orbit_leaves_slice",
+    "projected_semigroup_defect_zero",
+    "normal_leak",
+    "retract_idem",
+    "tangent_proj_idem",
+    "rodrigues_quarter_turns",
+    "chart_second_difference",
+    "chart_not_affine",
+    "quarter_turn_defect_formula",
+    "semigroup_defect_instance",
+    "sound_iff_meet_trivial",
+    "sound_of_trivial_kernels",
+    "unsound_of_witness",
+    "sound_iff_separating",
+    "coupled_sound",
+    "coupled_kernels_nontrivial",
+    "three_patch_unsound",
+    "quotient_mass_ge_two",
+    "quotient_mass_attained",
+    "path_separation_floor",
+    "separation_sharp",
+    "entry_max_floor_fails",
+    "zero_curvature_question_loss"
+  ],
+  "print_axioms": {
+    "polyC_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "half_slope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "member_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family_edge_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family_site_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "receipt_premises": [],
+    "receipt_window": [],
+    "receipt_floors": [],
+    "receipt_window_edge_zero": [],
+    "counting_hamiltonian": [],
+    "counting_lindblad": [],
+    "lindblad_recovers_hamiltonian": [
+      "propext"
+    ],
+    "reverse_triangle_quad": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transfer_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transfer_receipt_e8": [],
+    "transfer_refused_premise_true_conclusion": [],
+    "transfer_needs_premise": [],
+    "tMat_eq_one_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gen_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "t_semigroup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orbit_leaves_slice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "projected_identity": [
+      "propext"
+    ],
+    "projected_semigroup_defect_zero": [
+      "propext"
+    ],
+    "normal_leak": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retract_fixed_iff": [
+      "propext"
+    ],
+    "retract_idem": [
+      "propext"
+    ],
+    "tangent_proj_idem": [
+      "propext"
+    ],
+    "gen_skew": [],
+    "rodrigues_quarter_turns": [],
+    "projected_generator": [
+      "propext"
+    ],
+    "chart_first_difference": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chart_second_difference": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chart_not_affine": [
+      "propext",
+      "Quot.sound"
+    ],
+    "midpoint_defect": [],
+    "quarter_turn_defect_formula": [
+      "propext"
+    ],
+    "semigroup_defect_instance": [],
+    "sound_iff_meet_trivial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sound_of_trivial_kernels": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unsound_of_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sound_iff_separating": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_full_coverage": [
+      "propext"
+    ],
+    "coupled_kernels_nontrivial": [
+      "propext"
+    ],
+    "coupled_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_red_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_patch_unsound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_mass_ge_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_mass_attained": [],
+    "le_maxAbs_of_mem": [
+      "propext"
+    ],
+    "dot_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_induced_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_entry_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_colSub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "path_separation_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separation_2x3": [
+      "propext"
+    ],
+    "separation_sharp": [
+      "propext"
+    ],
+    "entry_max_floor_fails": [
+      "propext"
+    ],
+    "zero_curvature_question_loss": [
+      "propext"
+    ]
+  },
+  "mutation_labels": [
+    "M1_mono_drops_nonnegative_time",
+    "M2_half_slope_window_doubled",
+    "M3_edge_floor_drops_nonnegative_polynomial",
+    "M4_receipt_polynomial_wrong",
+    "M5_window_edge_positive",
+    "M6_hamiltonian_coefficient_23",
+    "M7_transfer_drops_premise",
+    "M8_transfer_drops_one_in_budget",
+    "M9_semigroup_additive_in_q",
+    "M10_orbit_drops_q_ne_one",
+    "M11_second_difference_halved",
+    "M12_defect_formula_cubic",
+    "M13_quarter_turns_compose",
+    "M14_sound_iff_zero_defect",
+    "M15_coupled_unsound",
+    "M16_quotient_mass_three",
+    "M17_separation_drops_shape",
+    "M18_separation_drops_direct_collapse",
+    "M19_separation_entrywise_max",
+    "M20_projection_not_idempotent",
+    "M21_member_floor_drops_rate_premise",
+    "M22_site_floor_drops_site_density",
+    "M23_lindblad_coefficient_5",
+    "M24_lindblad_recovers_twelve",
+    "M25_transfer_budget_five_hides_failure",
+    "M26_projected_defect_shifted",
+    "M27_normal_leak_drops_coupling",
+    "M28_retraction_is_identity",
+    "M29_tangent_projection_doubled",
+    "M30_half_turn_single_square",
+    "M31_chart_not_quadratic",
+    "M32_sound_without_trivial_kernels",
+    "M33_unsound_without_green",
+    "M34_separating_drops_additive_defect",
+    "M35_coupled_kernels_trivial",
+    "M36_three_patch_sound",
+    "M37_quotient_attained_one",
+    "M38_separation_sharp_41",
+    "M39_entry_max_floor_two"
+  ],
+  "commands": [
+    "export PATH=/home/claude/lean/lean-4.33.0-linux/bin:$PATH",
+    "cd /home/claude/oc && lake env lean lean4/WitnessedDifference/Po000ProjectionCountermodels.lean",
+    "OMEGA_TEST_LEAN_MUTATIONS=1 python3 -B -m unittest tests/test_po000_projection_countermodels_mutations.py",
+    "python3 -B scripts/check_po000_replays.py",
+    "python3 -B -m unittest tests/test_check_po000_replays.py"
+  ],
+  "notes": [
+    "False in the slice specification: the path-separation floor 'entrywise max >= eta/(||l||_inf ||d||_inf)'. entry_max_floor_fails gives a counterexample. The legacy source (PFP loss_curvature.rs) states and computes the entrywise l1 floor, which path_separation_floor carries; the error is the specification's, not the source's.",
+    "TFQ-0609 derivation note text (for registration to place): \"The constant 24 in D_e(t) >= nu_e t - 24 g^2 t^2 is sufficient and is not shown sharp. An exact replay (scripts/check_po000_replays.py) of the source's sharpness probe on xx_pair and strong_field_pair at t in {1/100, 1/10} needs a constant of at most 1.986401 (certified upper end, rounded up; worst case xx_pair at t = 1/100), consistent with the source's printed bound 1987/1000, so the constants 23 and 2 also pass these instances. The source probe covers five Hamiltonian instances (xx_pair, tfim_chain4, mixed_chain3, tangent_pair, strong_field_pair); tfim_chain4, mixed_chain3 and tangent_pair are not replayed.\"",
+    "Restated: the premise R d = 0 is weakened to l^T R d = 0, which R d = 0 implies.",
+    "Restated: the legacy projection-factor semigroup_defect is hard-coded to zero; here the ambient law T(q1) T(q2) = T(q1 q2) is carried and the projected defect is computed to be zero.",
+    "Restated: the retraction semigroup defect is carried for every point of M as -x - x^4 in the first coordinate, not only at (1, 0, 1).",
+    "Restated: Corollary 5.1.A is carried with the per-edge Theorem 5.1 bound as a hypothesis (member_floor); the theorem itself is TFQ-0609 and is cited, not imported.",
+    "Restated: quotient_mass_ge_two holds for every integer alpha with no positivity hypothesis; the spec's q > 0 is not needed.",
+    "Python method differs from the source: D_e(t) on the two-qubit instances is enclosed through the closed form 2 sqrt(pq) + 2pq with q = J^2 sin^2(omega t)/omega^2, not by a Taylor series of the state with Sturm-certified trace norms; the block structure, omega^2 and the Schmidt formula are checked exactly and every enclosure is re-checked by an independent verifier.",
+    "Not carried: the real-valued short-time bound, any value of sin, exp or a trace norm in Lean, the Lindblad operator bound ||L^dag A_S|| <= |S| Lambda*, the derivative of the chart field as a derivative, the damped_pair lower bound at four times, and the probe instances tfim_chain4, mixed_chain3, tangent_pair.",
+    "Wrong in the specification: the sharpness probe is said to run on seven declared instances; the source's hamiltonian_instances lists five (xx_pair, tfim_chain4, mixed_chain3, tangent_pair, strong_field_pair), and zz_product_pair and damped_pair are not probe instances.",
+    "Restated: t = 1/32 on the receipt is the root of the polynomial at twice the window 1/64; the edge and site floors need only the polynomial to be nonnegative (t <= 1/32), the half-slope floor needs t <= 1/64.",
+    "Not instantiated: member_floor and the family floors are not applied to the receipt members in Lean; receipt_floors evaluates the floor values as numerals, and the Python check recomputes them."
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "slice": "T31",
+  "title": "Stabilizer codes and decoding",
+  "module": "WitnessedDifference.StabilizerCodeDecoding",
+  "file": "lean4/WitnessedDifference/StabilizerCodeDecoding.lean",
+  "lakefile_roots_entry": {
+    "lean_lib": "WitnessedDifference",
+    "root": "WitnessedDifference.StabilizerCodeDecoding"
+  },
+  "modules_entry": {
+    "WitnessedDifference.StabilizerCodeDecoding": {
+      "namespace": "WitnessedDifference.StabilizerCodeDecoding.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.PauliStrings",
+        "WitnessedDifference.WdpBatch6",
+        "WitnessedDifference.ToricSyndromeCorrespondence"
+      ]
+    }
+  },
+  "receipt_path": "docs/wdp_stabilizer_code_decoding_verification.json",
+  "files_written": [
+    "lean4/WitnessedDifference/StabilizerCodeDecoding.lean",
+    "tests/test_stabilizer_code_decoding_mutations.py",
+    "scripts/check_stabilizer_codes.py",
+    "tests/test_check_stabilizer_codes.py"
+  ],
+  "dag_node": {
+    "code": "PFP-TFQM-STABILIZER-CODES-AND-SYNDROME-DECODING",
+    "bucket": "DERIVED",
+    "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+    "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+    "title": "Stabilizer Codes and Syndrome Decoding: the Syndrome Recovery Criterion with a Choice-Free Decoder, Unique Decoding within Capacity for Classes (not Vectors), the Meron and 2 x 2 Cylinder Instances, the [[5,1,3]] Code with Distance 3, Two-Qubit Erasure, Cleaning and Triple Reconstruction, the Six-Leg Choi Group and its Cuts, the 1024-String Normalizer Census; Shor, Steane, MacWilliams, Entropy Vectors and Tetron Distances by Python Check",
+    "statement": "In lean4/WitnessedDifference/StabilizerCodeDecoding.lean (core-only reconstruction from the statements of TFQM@127b1519ded2786543d727ecb666dcdf079c1795: lean4/FrontierFiveQubitPerfectTensor.lean, lean4/FrontierLogicalReconstruction.lean, dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md section 3, dag/derivations/32_ads_cft/tfq_2208 and tfq_2210, dag/derivations/28_majorana/tfq_1147_maj_syndrome_recovery_criterion.md, code/rust/src/majorana/tetron.rs; and of PFP@8050c66900899771766f33e8f5fdd200b7dd9120: code/rust/core_majorana/src/repair_limit.rs, code/rust/core_quantum_physics/src/stabilizer_code_distance.rs; layer formal distinction for the general statements and structural obstruction for the finite carriers; no noise model, no threshold, no AdS/CFT reading). Lean, on an F2 space given by its addition (XorSpace): a syndrome-only decoder D recovers e when e + D(Q e) lies in B (Recovers); for a finite admitted list E and B closed under addition, some decoder recovers every admitted error iff admitted errors with equal syndrome differ by elements of B (syndrome_recovery_iff; necessity decoder_forces_pairs, sufficiency firstDecoder_recovers with the first-entry decoder as data, no choice); for additive Q the pair condition is (E + E) cap ker Q subset B (pairs_iff_kernel); unique decoding within capacity for classes: if every closed vector of weight below d lies in B and 2t < d, two errors of weight at most t with one syndrome differ by an element of B (unique_class_within_capacity, capacity_radius for t = floor((d-1)/2), bounded_decoder_recovers for any decoder whose corrections have the right syndrome and weight at most t), on cochain complexes over bit lists through listSpace and syn_xorL (cochain_unique_class). TASK: return admitted errors to B from the syndrome alone; COMPARISON CLASS: deterministic syndrome-only decoders; COST MEASURE: Hamming weight. Instances: the WdpBatch6 three-bond meron carrier (weight-one faults recoverable and the native adapter recovers them, no decoder recovers all weight-two faults, all eight recoverable modulo the gauge (1,1,1), vector uniqueness at d = 3, t = 1); the 2 x 2 tetron cylinder (d1 d0 = 0, every closed 1-cochain of weight below 3 a coboundary, a closed weight-3 non-coboundary, so d = 3, and two distinct weight-1 errors with one syndrome differing by a coboundary: uniqueness within capacity holds for classes, not vectors). On Pauli strings modulo phase (PauliStrings carrier): the [[5,1,3]] stabilizer of XZZXI and its shifts has 16 elements, the identity and 15 of weight 4; no string of weight at most 2 on 5 sites is a nontrivial logical and IZZIY is one of weight 3 (distance 3; TASK a nontrivial logical, COMPARISON CLASS strings on 5 sites, COST non-identity sites); all 105 non-identity strings of weight at most 2 anticommute with a generator; no pair supports a logical representative, every triple supports one of each class, the stabilizer restricted to any pair is onto its 16 strings (cleaning); the six-leg Choi group has 64 distinct commuting elements with weights 1, 45, 18 in weights 0, 4, 6, trivial supported subgroup and restricted rank 6 on all 20 cuts 3|3 (entropy 3 kept as integers), and the bound wt L >= 3 for the 48 class elements follows from the Choi bound (logical_weight_from_choi); over all 1024 strings: 64 commute, 48 are nontrivial logicals, enumerators A = (1,0,0,0,15,0), B = (1,0,0,30,15,18), every commuting string in S cup XS cup ZS cup YS. Python (scripts/check_stabilizer_codes.py, FINITE_COMPUTATION, reusing check_f2_degree_tower's F2 span helpers and check_dossier_homology's rank_mod2): distances with witnesses re-checked independently for Shor [[9,1,3]], [[4,2,2]], Steane [[7,1,3]], [[5,1,3]], the bit-flip code (d = 1) and dependent generators (k from the rank); the correction radius refused over {X, Y} (XII, YII share a syndrome, product ZII logical); the uncorrectable pair from a witness; weight enumerators with the MacWilliams recurrence re-checked by the closed Krawtchouk sum, the Hamming and Singleton bounds, n = 64 full Pauli counts C(64,w) 3^w; entropy vectors S(A) = rank(G|A) - |A| re-checked by |A| - log2|G_A| (GHZ4 satisfies the quantum inequalities and violates only monogamy, with I3 = +1 and value -1; the six-qubit perfect tensor min(|A|, 6-|A|), I3 = 0; Bell (0,1,1,0)); tetron disk, cylinder, torus complexes (d1 d0 = 0, dim H^1 = 0, 1, 2 = (2 or 1) - chi, cells 2x3 (12,17,6), (9,15,6), (6,12,6), 8x8 torus (64,128,64) with ranks 63, 63), distances certified by a representative and a packing of edge-disjoint cycles with odd pairing (torus min(r,c) for 2x3, 3x3, 3x4, 4x3, 4x4; cylinder rows+1 for 2x3, 3x3, 2x4, 3x4; 3x4 torus classes column 3, row 4, both 7), the coset search cross-checked by enumeration and a capped search reported as an upper bound only; the retracted tetron carrier T = 1..4 with 6T - 2 channels, cycle rank T - 1 and dim H^1 = 0 computed. Admissions: Lean core host; the PauliStrings, WdpBatch6 and ToricSyndromeCorrespondence carriers; Pauli operators modulo phase; fixture tables as declared data; the distance hypothesis stated as every closed vector of weight below d lies in B. OPEN/OWED: the stabilizer entropy dictionary on density matrices; dim N(S)/S = 2k for every code in Lean; Shor, Steane, MacWilliams, entropy vectors and tetron distance families in Lean; any physical reading.",
+    "research_map_refs": [
+      "N11",
+      "N14",
+      "N28",
+      "N29",
+      "RT-07"
+    ],
+    "unpriced_inputs_or_admissions": [
+      "S0_lean_core_host"
+    ],
+    "defines_admissions": [],
+    "artifacts": {
+      "lean_file": "lean4/WitnessedDifference/StabilizerCodeDecoding.lean",
+      "lean_module": "WitnessedDifference.StabilizerCodeDecoding",
+      "receipt_json": "docs/wdp_stabilizer_code_decoding_verification.json",
+      "lean_theorems": [
+        "zero_add",
+        "pair_cancel",
+        "eq_of_add_eq_zero",
+        "firstWith_spec",
+        "firstWith_some",
+        "decoder_forces_pairs",
+        "firstDecoder_recovers",
+        "syndrome_recovery_iff",
+        "pairs_iff_kernel",
+        "unique_class_within_capacity",
+        "capacity_radius",
+        "bounded_decoder_recovers",
+        "wtL_xorL_le",
+        "length_syn",
+        "syn_xorL",
+        "inIm_add",
+        "mem_vecs",
+        "mem_lowVecs",
+        "length_of_mem_vecs",
+        "inImB_iff",
+        "cochain_unique_class",
+        "meron_syndrome_additive",
+        "bondWeight_add_le",
+        "bondZero_add",
+        "meron_weight_one_recoverable",
+        "meron_weight_two_unrecoverable",
+        "meron_gauge_all_recoverable",
+        "meron_closed_light_is_zero",
+        "meron_unique_within_capacity",
+        "cylinder_distance_three",
+        "cylinder_class_not_vector",
+        "words_letter",
+        "words_cover",
+        "logicalXZ_word",
+        "symp_congr",
+        "pwt_congr",
+        "five_qubit_stabilizer",
+        "five_qubit_distance_three",
+        "two_qubit_erasure_detectable",
+        "no_pair_supports_logical",
+        "every_triple_reconstructs",
+        "cleaning_restriction_onto",
+        "choi_perfect_tensor",
+        "choi_cuts_maximal",
+        "wtXZ_append",
+        "logical_weight_from_choi",
+        "coset_logical_weight",
+        "normalizer_census",
+        "normalizer_is_four_cosets"
+      ],
+      "python_checks": [
+        "scripts/check_primitive_difference.py",
+        "tests/test_stabilizer_code_decoding_mutations.py",
+        "scripts/check_stabilizer_codes.py",
+        "tests/test_check_stabilizer_codes.py"
+      ],
+      "doc_refs": [
+        "docs/research_map.md"
+      ]
+    }
+  },
+  "dag_edges": [
+    {
+      "from": "OWE-01",
+      "to": "NEW",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-260",
+      "to": "NEW",
+      "kind": "derives",
+      "note": "imports PauliStrings: Pauli, ofWord, ident, symp, dot, xorL with xorL_assoc, xorL_comm, xorL_self, xorL_zero_right, length_xorL_eq and dot_xorL_right (listSpace, syn_xorL, the [[5,1,3]] and Choi strings modulo phase)."
+    },
+    {
+      "from": "TFQ-0585",
+      "to": "NEW",
+      "kind": "derives",
+      "note": "imports WdpBatch6: BondConfig3, bondXor, bondWeight, meronPlaquetteSyndrome and meronNativeRepairAdapter as the meron instance of the syndrome recovery criterion and of unique decoding within capacity; the single-bond recovery of meron_single_bond_exact_recovery becomes an instance of the general criterion, and its weight-two failure holds for every syndrome-only decoder."
+    },
+    {
+      "from": "TFQ-0622",
+      "to": "NEW",
+      "kind": "derives",
+      "note": "imports ToricSyndromeCorrespondence.matrixRank for the rank 6 of the Choi generators restricted to each 3|3 cut."
+    },
+    {
+      "from": "DER-254",
+      "to": "NEW",
+      "kind": "derives",
+      "note": "the Python check reuses scripts/check_f2_degree_tower.py (span_basis, reduce, rank, weight, Coded) by import; the T04 distance phi = least weight over r + im d0 becomes, through unique_class_within_capacity, a repair guarantee for errors of weight at most floor((d-1)/2)."
+    },
+    {
+      "from": "TFQ-0549",
+      "to": "NEW",
+      "kind": "derives",
+      "note": "the certificate verifiers reuse rank_mod2 of scripts/check_dossier_homology.py by import, independent of the builders' span helpers."
+    },
+    {
+      "from": "TFQ-0586",
+      "to": "NEW",
+      "kind": "extends_to",
+      "note": "toric_completion_criterion_iff (pair condition iff no failure pair) gets the decoder side: a syndrome-only decoder exists iff the pair condition holds; cited, not imported."
+    }
+  ],
+  "critique": {
+    "soundness": "49 Lean theorems in StabilizerCodeDecoding.lean, each depending on at most propext and Quot.sound. Vulnerability: the [[5,1,3]], Choi, meron and cylinder statements are finite instances decided by evaluation; the general part (criterion, capacity) is abstract but its distance hypothesis is supplied, not computed, and the Shor, Steane, MacWilliams, entropy and tetron families are Python FINITE_COMPUTATION.",
+    "prose_vs_code": "The PFP capacity code counts uniqueness over vectors in e + ker d1, while the correct statement is uniqueness of the class modulo im d0; the cylinder fixture exhibits two distinct weight-1 errors within capacity in one class. TFQM tetron.py writes min(rows, cols) as the torus distance above 16 channels and audit_legacy_carrier writes dim H^1 = 0 as a literal; both are computed here. The source's per-class labels h1:01, h1:10 depend on its kernel-basis order.",
+    "boundaries_assumptions": "Boundary conditions: a syndrome no admitted error has gets the zero correction; d = 0 makes 2t < d false, so the capacity statement needs d >= 1; bit lists of unequal length are excluded by explicit length hypotheses (xorL truncates); Pauli phases are dropped throughout. Unstated assumption made explicit: B must be closed under addition for necessity, and the correction radius needs a product-closed alphabet.",
+    "missing_unit": "Unit: (1) a Lean statement that N(S)/S has dimension 2k for every stabilizer code, so the four-coset structure of the [[5,1,3]] normalizer follows without the 1024-string enumeration; (2) a Lean replay of one cycle-packing lower-bound certificate of the tetron torus.",
+    "missing_integration": "Integration: seam with F2WitnessTrichotomy (DER-254): feed its torus board through cochain_unique_class with the distance computed by its phi, and compare the classes it reports with the column and row classes here.",
+    "missing_e2e": "End-to-End: export the Python cycle-packing certificates of the 3 x 4 torus as bit-list tables and check them in Lean with syn and InIm, so the distance 3 and the class weights 3, 4, 7 are replayed by the kernel.",
+    "missing_mutation": "Mutation: a Python-side mutation pass that flips one entry of the tetron d1 builder and confirms Complex refuses it with CochainIdentityViolation, and one that drops a cycle from a packing and confirms BoundsDoNotMeet."
+  },
+  "counts": {
+    "theorems": 49,
+    "other_declarations": 46,
+    "private_helper_theorems": 0,
+    "mutations": 18,
+    "refute_mutations": 10,
+    "python_cases_valid": 14,
+    "python_cases_refusal": 31,
+    "python_unit_tests": 11
+  },
+  "key_theorems": [
+    "decoder_forces_pairs",
+    "firstDecoder_recovers",
+    "syndrome_recovery_iff",
+    "pairs_iff_kernel",
+    "unique_class_within_capacity",
+    "capacity_radius",
+    "bounded_decoder_recovers",
+    "cochain_unique_class",
+    "meron_weight_one_recoverable",
+    "meron_weight_two_unrecoverable",
+    "meron_gauge_all_recoverable",
+    "meron_unique_within_capacity",
+    "cylinder_distance_three",
+    "cylinder_class_not_vector",
+    "five_qubit_stabilizer",
+    "five_qubit_distance_three",
+    "two_qubit_erasure_detectable",
+    "no_pair_supports_logical",
+    "every_triple_reconstructs",
+    "cleaning_restriction_onto",
+    "choi_perfect_tensor",
+    "choi_cuts_maximal",
+    "logical_weight_from_choi",
+    "coset_logical_weight",
+    "normalizer_census",
+    "normalizer_is_four_cosets"
+  ],
+  "print_axioms": {
+    "zero_add": [],
+    "pair_cancel": [],
+    "eq_of_add_eq_zero": [],
+    "firstWith_spec": [
+      "propext"
+    ],
+    "firstWith_some": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decoder_forces_pairs": [],
+    "firstDecoder_recovers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "syndrome_recovery_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairs_iff_kernel": [],
+    "unique_class_within_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "capacity_radius": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_decoder_recovers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wtL_xorL_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_syn": [
+      "propext"
+    ],
+    "syn_xorL": [
+      "propext"
+    ],
+    "inIm_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_vecs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_lowVecs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_of_mem_vecs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inImB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cochain_unique_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meron_syndrome_additive": [
+      "propext"
+    ],
+    "bondWeight_add_le": [
+      "propext"
+    ],
+    "bondZero_add": [
+      "propext"
+    ],
+    "meron_weight_one_recoverable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meron_weight_two_unrecoverable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meron_gauge_all_recoverable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meron_closed_light_is_zero": [
+      "propext"
+    ],
+    "meron_unique_within_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cylinder_distance_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cylinder_class_not_vector": [
+      "propext",
+      "Quot.sound"
+    ],
+    "words_letter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "words_cover": [
+      "propext",
+      "Quot.sound"
+    ],
+    "logicalXZ_word": [
+      "propext"
+    ],
+    "symp_congr": [
+      "propext"
+    ],
+    "pwt_congr": [
+      "propext"
+    ],
+    "five_qubit_stabilizer": [
+      "propext"
+    ],
+    "five_qubit_distance_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_qubit_erasure_detectable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_pair_supports_logical": [
+      "propext"
+    ],
+    "every_triple_reconstructs": [
+      "propext"
+    ],
+    "cleaning_restriction_onto": [
+      "propext"
+    ],
+    "choi_perfect_tensor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "choi_cuts_maximal": [
+      "propext"
+    ],
+    "wtXZ_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "logical_weight_from_choi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coset_logical_weight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalizer_census": [
+      "propext"
+    ],
+    "normalizer_is_four_cosets": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "mutation_labels": [
+    "M1_necessity_drops_closure",
+    "M2_criterion_drops_closure",
+    "M3_capacity_drops_factor_two",
+    "M4_radius_off_by_one",
+    "M5_decoder_drops_syndrome_match",
+    "M6_kernel_form_drops_additivity",
+    "M7_syndrome_additivity_drops_length",
+    "M8_weight_strict_triangle",
+    "M9_meron_weight_one_unrecoverable",
+    "M10_meron_wrong_gauge",
+    "M11_cylinder_logical_weight_two",
+    "M12_cylinder_vectors_equal",
+    "M13_cylinder_face_table_entry",
+    "M14_five_qubit_distance_four",
+    "M15_erasure_count",
+    "M16_pairs_reconstruct",
+    "M17_stabilizer_weight_count",
+    "M18_choi_bound_drops_lengths"
+  ],
+  "commands": [
+    "cd /home/claude/oc && lake env lean lean4/WitnessedDifference/StabilizerCodeDecoding.lean",
+    "OMEGA_TEST_LEAN_MUTATIONS=1 python3 -B -m unittest tests/test_stabilizer_code_decoding_mutations.py",
+    "python3 -B scripts/check_stabilizer_codes.py",
+    "python3 -B -m unittest tests/test_check_stabilizer_codes.py"
+  ],
+  "notes": [
+    "Restated: the PFP unique-decoding statement (repair_limit.rs) is carried for classes modulo B, not for vectors; cylinder_class_not_vector gives two distinct weight-1 errors within capacity (d = 3, t = 1) with one syndrome, differing by a coboundary.",
+    "Restated: the syndrome recovery criterion (TFQM tfq_1147, prose only there) needs B closed under addition for necessity, and is stated for a finite admitted list so that sufficiency uses the first-entry decoder, with no choice.",
+    "Restated: the distance hypothesis of the capacity statements is 'every closed vector of weight below d lies in B' (no decidability of B needed); t = floor((d-1)/2) requires d >= 1 (capacity_radius).",
+    "Restated: the source's Nat-bitmask enumerations are re-expressed on the PauliStrings carrier modulo phase; the low-weight statements (distance 3, erasure) are stated for every string of length 5 through words_cover, the 1024-string census is a separate section.",
+    "Restated: the Choi-group argument for wt L >= 3 is carried as a general lemma (logical_weight_from_choi) applied to the 48 class elements; that these are all nontrivial logicals is the 1024-string census (normalizer_is_four_cosets).",
+    "Restated: entropies are kept as integers: on every 3|3 cut |G_A| = 1 and rank 6 of the restricted generators, so |A| - log2|G_A| = 3 = rank - |A|; the dictionary to density matrices is not formalised.",
+    "Restated: the 3 x 4 torus per-class weights are named by the column and row generators (3, 4, 7); the source labels h1:10 = 3 and h1:01 = 4 depend on its kernel-basis order.",
+    "Spec attachment corrected: the meron recovery theorems live in TFQ-0585 (PGW-WDP-MERON-M4-NATIVE-ADAPTERS), not TFQ-0566..0570 (bridge nodes of the same module); the edge goes from TFQ-0585.",
+    "Legacy claims found wrong or hard-coded: TFQM tetron.py returns min(rows, cols) as the torus distance without computing it above 16 channels (and None for larger cylinders); TFQM audit_legacy_carrier writes legacy_h1 = {T: 0} as a literal. Both are computed by the Python check.",
+    "Python: distances carry certificates (stabilizer: witness and lighter-candidate count; cochain: representative r + d0 a and a packing of edge-disjoint cycles with odd pairing), re-verified by functions that do not call the builders (tested by stubbing the builders); forged distance, witness, count, class witness, overlapping cycles, a non-cycle, a short packing, a forged entropy vector and a forged MacWilliams vector are refused.",
+    "Not carried in Lean: Shor, Steane and [[4,2,2]] distances, MacWilliams, the Hamming and Singleton bounds, entropy vectors, the tetron distance families and Betti numbers, the legacy carrier (Python only); the general dim N(S)/S = 2k; the AdS/CFT readings of the five-qubit statements (dropped).",
+    "Mutation test: 18 mutations (8 decide, 10 refute); each mutant is compiled on the module cut after its own section, so the 1024-string census (section 7) is never in a mutant and the Choi section only in one; about 76 s CPU (58 s wall with four parallel compiles)."
+  ]
+}

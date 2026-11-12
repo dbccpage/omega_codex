@@ -1,0 +1,24 @@
+{
+ "slice": "T17",
+ "verdict": "VERIFIED",
+ "round": 2,
+ "findings": [],
+ "resolved_from_round_1": [
+  {"was": "major: DAG text said each Ising mutant breaks only the named law", "now": "The statement says each mutant fails first at the named law, the earlier laws hold, and later ones may fail. This matches the Lean theorems and the compiled facts (¬Comm for the unit mutant, ¬Assoc for the comm mutant, ¬Recip for the assoc mutant). 'outcome 1' is now 'outcome the unit, label 0'."},
+  {"was": "minor: RT-07 not a research_map node", "now": "research_map_refs is [N14, N23]; both are nodes of docs/research_map.md."},
+  {"was": "minor: census not fully literal", "now": "FIB_F01 pins all 7 tuples (equal to my independent recomputation). Fibonacci R_1 mirror is checked against FIB_HEX, and three-fermion against TORIC_DIRECT and TORIC_MIRROR. Tamper: removing one FIB_F01 literal makes census FAIL."},
+  {"was": "minor: TV catalog side hand-copied", "now": "tv_catalog_differences and nu_cat now read ising_model() through s2_embed into Q(zeta_16). Tamper: swapping the sign pattern of the catalog F^{sss}_s makes model:ising, census and tv_level2 (sigma invariant) all FAIL."},
+  {"was": "minor: independent hexagon only for rank <= 4", "now": "check_model and _hex_both run hexagon_defects_independent unconditionally (double_z3 at rank 9 and z5 included). The new refusal:mirror_form_tamper refuses a mirror list computed with swapped R (claimed 0, recomputed 6). The earlier _r_form tamper is still caught by census."},
+  {"was": "minor: missing mutants", "now": "M21-M28 cover z2_pentagon_iff_q, z2_defect_iff_int, gauge_pentL, gauge_pentR, ising_comm_mutant and the drops of h7, h8 and h9. Each refutation has the same binders as its mutated statement, with explicit counterexamples (zero leg, gauge u101 = 2, omega = -1 or 2)."},
+  {"was": "minor: wording of legacy hypotheses", "now": "Moved to restatements and the Lean header as 'correct but weaker'."}
+ ],
+ "checks_run": [
+  "lake env lean lean4/WitnessedDifference/FusionPentagon.lean: exit 0; no whole-word sorry, admit or native_decide",
+  "#print axioms on all 48 theorems (scratch AxFull2.lean): every one [propext] or [propext, Quot.sound]",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 python3 -B -m unittest tests/test_fusion_pentagon_mutations.py: 5 tests OK, 178 s wall (28 mutants, 21 refutations compile)",
+  "python3 -B scripts/check_fusion_pentagon.py: ALL OK (19 valid, 15 refusals incl. mirror_form_tamper); python3 -B -m unittest tests/test_check_fusion_pentagon.py: OK",
+  "python3 -O tampers on a scratch copy: mirror _r_form swap, catalog Ising sign, FIB_F01 truncation; each gives FAILURES",
+  "hunk text: mutant wording, outcome label, refs [N14, N23], counts (28 mutations, 21 refute, 19 and 15 Python cases), 'correct but weaker' wording all confirmed",
+  "round-1 checks carried over: Z2 iff decided over all 2^9 tuples; gauge results; legacy pins; FP certificates; independent census and q-Racah recomputations"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "slice": "T26",
+ "verdict": "VERIFIED",
+ "findings": [
+  {
+   "severity": "major",
+   "where": "lean4/WitnessedDifference/FermionSignFixtures.lean:11-13; hunk dag_node.statement ('the cited legacy Lean files FrustratedSpectrumObstruction.lean and MeronCharacter.lean are not in the pinned checkout and are not used')",
+   "claim": "The cited legacy Lean files are absent from the pinned TFQM checkout.",
+   "evidence": "TFQM HEAD = 127b1519ded2786543d727ecb666dcdf079c1795; `git ls-files` lists lean4/FrustratedSpectrumObstruction.lean, lean4/MeronCharacter.lean, papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean, papers/core/fsp/lean4/MeronCharacter.lean (tracked, clean tree). They hold disjoint_spectra_obstructs_involution, bipartite_pair_exact_cancellation, disjoint_pair_residual_nonzero, meron_orbit_cancels, zero_meron_orbit_positive, compression_preserves_partition, unequal_three_term_cancellation, observable_doublet_counterexample. tfq_1191 section 3 cites papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution directly. The 'cited function does not exist' correction for representation_dependent_sign_solvability is already stated by the legacy itself (tfq_1191 line 20, Witness Audit), so it is not a new correction.",
+   "fix": "Drop the 'not in the pinned checkout' sentence; cite the two files at the pin, compare against them (the T26 meron theorems match MeronCharacter's; the triangle theorem is an instance of disjoint_spectra_obstructs_involution, whose BipartiteInvolution also needs sign reversal at every p), credit the legacy audit for the missing-name correction, and list compression_preserves_partition, observable_doublet_counterexample, unequal_three_term_cancellation and bipartite_pair_exact_cancellation as carried or not carried, with a reason.",
+   "status": "fixed (rechecked)"
+  },
+  {
+   "severity": "major",
+   "where": "hunks/T26.json dag_node.research_map_refs = [N27, N28, N29, OQ-02, RT-07]; doc_refs = [docs/research_map.md]",
+   "claim": "The research map refs fit the slice.",
+   "evidence": "docs/research_map.md:168-170: N27 'C2 torsor and unique displacement bridge', N28 'zero-equivalence kernel and quotient', N29 'largest identification preserving zero-status'; none involves fermion signs, path weights, determinants or inertia. RT-07 and OQ-02 do not appear in docs/research_map.md (grep: only OQ-05 occurs; docs/one_way_of_seeing/01_audit.md:251 says OQ/RT are defined in audit/2026-11-05_minimal_chain/*). RT-07 (12_post_seal_adversary_and_roadmap.md:202) is the PresentationNaturality/NaturalSections import dependency, which does not fit. OQ-02 (8_open.md:23) is the discrete cut to cochain window with the triangle vortex not in im d0; that loosely fits three_cycle_frustrated (a cycle sign no diagonal gauge removes). The hunk gives no reason for any ref.",
+   "fix": "Replace N27/N28/N29/RT-07 with nodes that fit, for example N18 (mismatches obstruct gluing: the triangle frustration), N20 (trivial versus nontrivial lift), N23 (gauge); keep OQ-02 with a one-line reason; add audit/2026-11-05_minimal_chain/8_open.md to doc_refs because the OQ id is defined there.",
+   "status": "fixed (rechecked)"
+  },
+  {
+   "severity": "minor",
+   "where": "FermionSignFixtures.lean:171-183 no_sign_reversing_weight_map",
+   "claim": "It rules out weight-preserving sign-reversing pairings of the paths.",
+   "evidence": "Not vacuous on its own terms: dropping either hypothesis makes it false (M6/M7 refutations compile, and my deletion mutants fail). But hw and hs are required at all 27 paths, so it rules out only maps with no fixed points; a Garsia-Milne style partial involution (fixed points allowed on the positive paths) is not covered by the statement, although the proof uses only p = (0,1,2). In scratch ax.lean both `stronger` (forall negative p and positive q, |w p| != |w q|, by decide) and `stronger2` (hw, hs required only at negative p) compile. Same scope as legacy BipartiteInvolution, so no overclaim against the source.",
+   "fix": "Optionally state the pointwise form (every negative path has no positive partner of equal absolute weight) or weaken hw and hs to negative p.",
+   "status": "fixed (rechecked)"
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_fermion_sign_fixtures.py:51-56 docstring ('a second route that shares no code with the Gaussian one'); verify_witness",
+   "claim": "The Leibniz route is independent of the Gaussian route.",
+   "evidence": "Both routes share kinetic() and spin_products(); only the determinant step differs. The values are still right: my own Bareiss and Fraction code (review/T26/indep.py) reproduces d_up and d_down for ring mask 15721 (z = 2) and triangle mask 1281 (z = 1), and the legacy W products in fsp-hubbard-protected-representations.md lines 86 and 96.",
+   "fix": "Say 'a second determinant algorithm on the same matrices'; the independent anchor is the legacy literal.",
+   "status": "fixed (rechecked)"
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_fermion_sign_fixtures.py verify_meron ('every orientation weight equals its graph weight')",
+   "claim": "Equal orbit magnitudes are checked.",
+   "evidence": "meron_ensemble writes the graph weight into every row (rows.append((mask, sign, weight, obs))), so the check holds by construction; the refusal case catches only tampering with the data structure afterwards. The character law and 912 = reduced sum = transfer trace are real checks.",
+   "fix": "Label the equal-weight check as holding by construction, or derive each orientation's weight from its own plaquette states.",
+   "status": "fixed (rechecked)"
+  },
+  {
+   "severity": "minor",
+   "where": "tests/test_fermion_sign_fixtures_mutations.py",
+   "claim": "The mutation set covers the key theorems.",
+   "evidence": "All 16 mutants fail where they should, and the 8 refutations compile with the same binders. But masks_nodup and mem_masks_iff have no mutant (for example masks n+1 = map (false::) ++ map (false::)); path_census's -8 count of 6 and euler_trace's trace conjunct are not mutated.",
+   "fix": "Add a duplicating-masks mutant and a trace-value mutant.",
+   "status": "fixed (rechecked)"
+  },
+  {
+   "severity": "minor",
+   "where": "FermionSignFixtures.lean:24-26 (not-carried list, bipartite_pair_exact_cancellation)",
+   "claim": "Omega carries the pair identity and the summed form in InvolutionCancellation (DER-156).",
+   "evidence": "InvolutionCancellation.lean has signed_sum_zero (the summed form) and sgn_not, but the pair identity is only a local `have hneg` inside signed_sum_zero (line ~219), not a standalone theorem. The [2, -1, -1] claim is true: two_minus_one_minus_one_sum and two_minus_one_minus_one_no_pairing (lines 441, 447).",
+   "fix": "Say the pair identity is the internal step of signed_sum_zero.",
+   "status": "open"
+  },
+  {
+   "severity": "minor",
+   "where": "FermionSignFixtures.lean disjoint_spectra_obstructs_map",
+   "claim": "A general disjoint-spectra obstruction.",
+   "evidence": "Not vacuous: deleting hp, hw or hs, or hdisj (M21), each gives a false statement, and the M21 refutation compiles. But the proof term is `hdisj p (f p) hp hs hw`, so the lemma just instantiates its own hypothesis (like the legacy one); the content is in triangle_disjoint_spectra (decide over 729 pairs). It uses no axioms.",
+   "fix": "None needed; optionally say in the doc that the lemma is an instantiation of disjointness.",
+   "status": "open"
+  }
+ ],
+ "checks_run": [
+  "lake env lean FermionSignFixtures.lean: compiles clean (0.7 s)",
+  "#print axioms on 16 key decls: only propext and Quot.sound (matches hunk print_axioms)",
+  "hypothesis deletion (7 mutants: hw, hs, meron h, zero-meron h, charProd_xor h and h', nodup_map_cons h): each fails to compile",
+  "stronger forms of no_sign_reversing_weight_map compile (review/T26/ax.lean)",
+  "grep sorry/admit/native_decide: none in the module (only the word 'sorry' in the test harness)",
+  "text hygiene grep: no proved/proves, universal, model names, G-T-O-C or process words",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 mutation test: 4 tests OK; reviewed the refute/decide binders by hand",
+  "unit tests: 31 OK; the checker gives 21/21 in 1.5 s",
+  "legacy TFQM fermionic_hamiltonian run on the triangle: H = [[0,-1,1],[-1,0,-1],[1,-1,0]], census {1:3, 4/9:18, -8/27:6}; matches hMat and path_census",
+  "hand check: 3T eigenvalues 5,5,-1, so the Euler T has eigenvalue -1/3; the builder's correction holds",
+  "independent Bareiss recomputation of both HS witnesses and their W products against the legacy note: equal",
+  "JW probe: bond2 replay holds with and without the JW sign (repulsive and attractive), so it does not pin the sign; the triangle replay holds with JW and fails without it (both signs of U); builder's correction verified",
+  "listed versus sorted bond order gives a different ring kinetic matrix: confirmed",
+  "independent exact inertia via Faddeev-LeVerrier characteristic polynomial plus Descartes' rule: (4,1,3), (8,1,7), (12,1,11), (16,1,15)",
+  "CAR partition and staggered values and meron 912/1296/19/27/192/36864 match the legacy Rust and Python test tables",
+  "python3 -O with tampered LEGACY meron value, tampered CAR eigenvalue and tampered Lean tMat (in a scratch copy): each FAILs; no bare asserts",
+  "forged certificates (bool D, altered G, wrong-length D) refused; verify_inertia does not call congruence",
+  "pins: TFQM and PFP HEADs equal the pins; the hex in the module and script equals the pins",
+  "research_map refs checked against docs/research_map.md and audit/2026-11-05_minimal_chain",
+  "ids coverage: all 8 spec ids carried (Lean or Python)"
+ ],
+ "recheck": [
+  "the new module compiles; no sorry, admit or native_decide; no banned words",
+  "axioms: disjoint_spectra_obstructs_map none; triangle_disjoint_spectra and no_sign_reversing_weight_map propext; compression_preserves_partition propext and Quot.sound",
+  "deletion of hp, hw, hs (general lemma) and of hw, hs (triangle theorem) each fails to compile; I checked each deleted form is false",
+  "the stronger no_sign_reversing_weight_map needs hw and hs only at negative paths and is derived from the general lemma plus triangle_disjoint_spectra",
+  "non-vacuity witness: without disjointness, Bool with w = (-1, 1) and f = not meets hp, hw and hs (compiled)",
+  "the provenance sentence is gone; the legacy files are cited at their pinned paths; the tfq_1191 audit is credited; no 'checkout' string in the hunk",
+  "compression_preserves_partition matches legacy compressedSum; M20 refutes the swapped flag",
+  "mutation test passes with 21 mutants (M17-M21 reviewed: same binders, true refutations); unit tests 31 OK; checker 21/21",
+  "refs are now N18, N23, OQ-02, each with a reason; 8_open.md is added to doc_refs; these fit",
+  "wording fixes present: the Leibniz route is now 'a second determinant algorithm on the same matrices', and the meron equal weight is labelled 'by construction'",
+  "counts: 25 theorems; print_axioms in the hunk match"
+ ]
+}

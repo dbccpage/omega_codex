@@ -1,0 +1,108 @@
+{
+ "slice": "T18",
+ "verdict": "PLAUSIBLE",
+ "findings": [
+  {
+   "severity": "major",
+   "where": "scripts/check_log_form_enclosures.py:577 verify_isolation and :675 verify_spectral_entropy",
+   "claim": "The critique says the Python side refuses forged certificates, including 'a wrong multiplicity', and the DAG statement says the 4x4 spectral entropy is 're-verified'. verify_isolation checks multiplicity only for exact roots. For an interval root it only checks that m is an int >= 1, so a forged multiplicity is accepted and changes the certified entropy.",
+   "evidence": "review/T18/adv.py: blk = rho/2 (+) rho/2, charpoly (x^2 - x/2 + 7/144)^2, honest roots [('interval',2),('interval',2)], S in [1.27065, 1.27065]. A certificate with multiplicities (3,1) (sum still 4 = dim) and entropy (1.17022, 1.17022), recomputed with the forged m, is ACCEPTED by verify_spectral_entropy. verify_isolation([-1,-1,1], intervals with m = 7) returns True. The 'refusal:wrong_multiplicity' control only exercises the exact root 1/2.",
+   "fix": "In verify_isolation, check each interval's multiplicity m: gcd(p, p^(m-1)) must change sign (or have a root) in (lo, hi) and gcd(p, p^(m)) must have none; or check every Yun factor. Require the sum of multiplicities to equal deg p when the polynomial is real-rooted. Add an interval-multiplicity forgery control."
+  },
+  {
+   "severity": "major",
+   "where": "tests/test_log_form_enclosures_mutations.py MUTATIONS",
+   "claim": "The brief requires a mutant for each key theorem. harm_sumMap, harm_linDist, harm_diff_nonneg and coordinate_sum_harm are in key_theorems but have no mutation. The critique's 'and the bridge' covers only harm_sqDist (M10).",
+   "evidence": "The mutation targets are sq_step (M1), sq_tail_le (M2), l2_cauchy_modulus (M3), l2_norm_le_two (M4), l1_gap (M5, M6, M11), coordinate_sum_unbounded (M7), no_finite_support_limit (M8, M9, M12) and harm_sqDist (M10). None names harm_sumMap, harm_linDist, harm_diff_nonneg or coordinate_sum_harm.",
+   "fix": "Add refute mutants: harm_linDist with tailSum recip n (j+1), harm_diff_nonneg with the sides of the subtraction swapped, coordinate_sum_harm with tailSum recip 0 (N+1), and harm_sumMap without hφ. A refutation that compiles is in review/T18/Refs.lean (phi = fun _ _ => 1, n = 1, j = 0)."
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_log_form_enclosures.py:651 spectral_entropy / :675 verify_spectral_entropy",
+   "claim": "The docstring says the input is 'a symmetric rational density'. Neither the builder nor the verifier checks symmetry or trace 1, so non-densities get a certified 'entropy'.",
+   "evidence": "review/T18/adv.py: diag(1/2,1/3) (trace 5/6) is accepted with S = 0.71278; the non-symmetric [[1/2,1],[0,1/2]] with 0.69315; diag(1/10,1/10) with 0.46052; and the zero 2x2 matrix with (0, 0).",
+   "fix": "In verify_spectral_entropy, require the matrix to be square and symmetric with trace 1. Together with real roots in [0,1] summing to dim, this makes it a density."
+  },
+  {
+   "severity": "minor",
+   "where": "lean4/WitnessedDifference/LogFormEnclosures.lean:255 l2_cauchy_modulus",
+   "claim": "The legacy HasModulusL2 (TFQM lean4/HilbertLiftRationalUniformity.lean:103, Rust modulus_holds:296) uses the strict sqdist < 1/(k+1). The slice carries <= and does not say that it is weaker than the legacy statement. The legacy control 'the modulus k -> k fails at k = 0' (hilbert_lift_completion.rs:407, sqdist(h1,h0) = 1 not < 1) becomes true under <=.",
+   "evidence": "review/T18/Refs.lean compiles `example : sqDist (harm (0 + 1)) (harm 0) (0 + 1) ≤ recip (0 + 1) := by decide`. The strict version is also true, since tail <= 1/n - 1/(n+j) < 1/n for j >= 1.",
+   "fix": "State and prove the strict bound (sq_tail_le gives 1/n - 1/(n+j), and recip_pos makes it strict), or record in the notes and the docstring that <= is weaker than the legacy strict modulus."
+  },
+  {
+   "severity": "minor",
+   "where": "lean4/WitnessedDifference/LogFormEnclosures.lean:285 tail_ge_count",
+   "claim": "The hypothesis hn : 1 ≤ n is unused.",
+   "evidence": "review/T18/Del_tail_ge_count.lean deletes hn and its recursive uses, and it compiles with rc=0. For n = 0, k ≤ 0 forces k = 0 and both sides are 0. Deleting the hypotheses of the key theorems (hi, hn, hφ, hf, hN, hB) fails as it should, and each deleted statement is refuted (M1, M6, M9, M12 and review/T18/Refs.lean).",
+   "fix": "Drop hn from tail_ge_count, or say why it is kept."
+  },
+  {
+   "severity": "minor",
+   "where": "tests/test_log_form_enclosures_mutations.py:72 M11_natQ_two_wrong",
+   "claim": "The critique counts '12 statement mutations'. M11 changes a local `have n2 : natQ 2 = 2` inside the proof of l1_gap, not a statement, so its failure says nothing about the l1_gap statement.",
+   "evidence": "old string 'have n2 : natQ 2 = 2 := by decide' (proof line 304).",
+   "fix": "Say that there are 11 statement mutations plus 1 proof-internal decide control, or replace M11 with a statement mutation."
+  },
+  {
+   "severity": "minor",
+   "where": "hunk notes / scripts/check_log_form_enclosures.py census",
+   "claim": "The id contextuality-0/entropy-laws-census includes 'H(B|A) = 0 iff B is a function of A' and 'D and I do not increase under stochastic maps'. The first is neither carried nor listed as not carried. The note 'mutual information under local maps beyond the two maps' implies that I is checked under two maps, but only D is (pinsker_and_processing). The Renyi chain stops at H_3, not H_4, and this is not said.",
+   "evidence": "grep -niE 'function of|mutual' scripts/check_log_form_enclosures.py finds nothing. renyi_order uses alpha in (0, 1, 2, 3).",
+   "fix": "List 'H(B|A)=0 iff functional', 'I under local maps' and 'H_4' as not carried, or add these cases."
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_log_form_enclosures.py:690 verify_spectral_entropy",
+   "claim": "A forged certificate can make the verifier raise an untyped ValueError instead of a Refusal.",
+   "evidence": "review/T18/adv2.py: roots [(interval,(0,1/2),1),(interval,(51/100,1),1)] pass the sign-change, disjointness and count checks, then ri.ln_interval raises 'ValueError logarithm needs a positive lower bound'. run_cases would report this as 'crashed instead of refusing'.",
+   "fix": "Require 0 < lo for interval roots (an eigenvalue 0 must be given as an exact root), or catch the error and re-raise it as a Refusal."
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_log_form_enclosures.py:675, :577",
+   "claim": "The re-checkers do not call the builders isolate or spectral_entropy, but they share the builder's helpers: verify_spectral_entropy recomputes the characteristic polynomial with the same Faddeev-LeVerrier charpoly, and verify_isolation uses the same sturm_chain, squarefree_part and cauchy_bound. A fault in a shared helper would pass both.",
+   "evidence": "verify_spectral_entropy line 'cp = charpoly(c[\"matrix\"])'. For the 4x4 block, the charpoly is not cross-checked by hand or by another route.",
+   "fix": "Cross-check charpoly in the verifier by another route (for example det(xI - A) at deg+1 rational points by Gaussian elimination, then interpolation), or record the shared helpers as trusted."
+  },
+  {
+   "severity": "minor",
+   "where": "hunk dag_node.research_map_refs",
+   "claim": "N24 (docs/research_map.md:143,246: '25-answer experiment and audit') has nothing to do with log forms, Sturm isolation or the harmonic witness.",
+   "evidence": "research_map.md row N24: 'Frozen experiment, exact responses, finite checks, and scoped audit.'",
+   "fix": "Drop N24 or justify it. N23 (its row warns not to read L1 as an l1 norm) and N09 are plausible."
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_log_form_enclosures.py:72, :76, :735",
+   "claim": "A process label appears in a repo file: 'the T15 alternating bracket' and 'the T15 Lagrange-remainder sin bound'.",
+   "evidence": "grep -n T15 scripts/check_log_form_enclosures.py",
+   "fix": "Name it by script (scripts/check_po000_replays.py sin_point) or by its DAG id once assigned."
+  },
+  {
+   "severity": "minor",
+   "where": "hunk critique.boundaries_assumptions vs dag_node.unpriced_inputs_or_admissions",
+   "claim": "The critique names the admissions S0_lean_core_host, chosen_carrier_Q and supplied_coordinate_window, but unpriced_inputs_or_admissions lists only S0_lean_core_host.",
+   "evidence": "hunk JSON fields.",
+   "fix": "Make the two lists agree, or call the latter two conventions rather than admissions."
+  }
+ ],
+ "checks_run": [
+  "Read REVIEW_BRIEF, the waveT3.json T18 spec, the hunk, and all 4 built files in full",
+  "lake env lean LogFormEnclosures.lean: rc 0, about 1.7 s",
+  "#print axioms on all 30 theorems: every one [propext, Quot.sound] (review/T18/Ax.lean)",
+  "whole-word sorry/admit/native_decide: none in the module (test file mentions sorry only in an assertion and docstring)",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 mutation test: 4 tests OK (38 s); refutations use the same binders as the mutated statements; each refutes with a concrete counterexample (M2 at n=1,k=1: 1/4 <= 1/6 false)",
+  "Hypothesis deletion on key theorems (8 mutants, review/T18/Del_*.lean): all fail; deleted statements refuted by M1/M6/M9/M12 or review/T18/Refs.lean (sq_tail_le hn at n=0,k=1; harm_sumMap hφ; no_finite_support_limit hB at B=0; l2_cauchy_modulus hn at k=1,n=0,j=1); tail_ge_count hn unused",
+  "Legacy comparison: TFQM hilbert_lift_completion.rs and HilbertLiftRationalUniformity.lean (strict modulus; packaged IsCauchyL2, not IsCauchyL1, not TendsTo); the slice carries the ingredient inequalities, as the critique says",
+  "Spec value: PFP wdp_joint_continuum.rs:13 comment says 99562368/35; line 240 asserts neville_z0 == 20241820/7; (4/15)912 - (81/35)33012 + (64/21)973824 = 20241820/7 computed; the builder is correct",
+  "Lean scope: the DAG statement and the critique give the Lean part as the harmonic witness only, and the log-form, Sturm, enclosure and Neville items as Python instance certificates; no overclaim found",
+  "python3 -B scripts/check_log_form_enclosures.py: 37/37 (15 valid, 22 refusals) PASS; unittest: 8 tests OK",
+  "No bare assert in the script; python3 -O with 5 tampered values in a scratch copy (Neville apex, recursive box, H(0), plastic root count, a disabled enclosure-containment check): each gives FAIL with rc 1",
+  "Forged certificates (review/T18/adv.py, adv2.py): forged interval multiplicities ACCEPTED; non-densities ACCEPTED; forged exact multiplicity, dropped root, overlap, float/bool inputs, non-prime form keys, a shrunk enclosure and a reversed interval refused; a lo=0 interval crashes with ValueError",
+  "Re-checkers: verify_isolation and verify_spectral_entropy do not call isolate or spectral_entropy, but they share the helpers charpoly, sturm_chain and squarefree_part",
+  "research_map_refs N23, N24, N09 exist in docs/research_map.md (N24 off-topic); no RT-07 anywhere; doc_refs non-empty and both files exist",
+  "Legacy pins: TFQM 127b1519ded2786543d727ecb666dcdf079c1795 and PFP 8050c66900899771766f33e8f5fdd200b7dd9120 match in the files and as the repo HEADs; the hunk's short hashes are prefixes",
+  "Text hygiene grep: 'T15' process label in the script; 'proved' only as the Lean decide error literal; no model names or G-T-O-C"
+ ]
+}

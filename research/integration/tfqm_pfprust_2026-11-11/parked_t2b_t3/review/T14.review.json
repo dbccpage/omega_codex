@@ -1,0 +1,97 @@
+{
+ "slice": "T14",
+ "verdict": "VERIFIED",
+ "findings": [
+  {
+   "severity": "major",
+   "where": "scripts/check_contextuality_beyond_chsh.py:_valid_cases (all 15 valid cases)",
+   "claim": "Every expected value in the valid controls is checked with a bare assert. Under python3 -O, a tampered value or a broken fixture still reports PASS.",
+   "evidence": "Scratch copy under review/T14/root. (1) Lean literal noisyQuarter changed to [9, 1, ...]: plain run gives 31/32 FAIL; python3 -O gives 'ok valid:lean_fixture_literals' and 32/32 PASS. (2) MERMIN ZZ -> XX (a non-commuting context with wrong signs) and the expected L1 defects changed to (3, 1, 0): plain run shows FAIL for mermin_matrices and l1_hull_receipts; under -O both report ok. Forged certificates sent through verify_farkas, verify_l1_receipt and verify_ncf_receipt (off[1] zeroed) are still refused under -O, because those raise Refusal explicitly.",
+   "fix": "Replace the asserts in _valid_cases with an explicit check that raises (for example a check(cond, msg) helper that raises a non-assert error), or refuse to run when sys.flags.optimize is set; add a test that runs the script with -O on a tampered copy.",
+   "status": "FIXED: _valid_cases use need()/CheckFailed; no ast.Assert in the script; the three -O tamper tests pass. My own -O runs (iso35 literal, F2 rank expectation, non-Hermitian Y, forged NCF dual, forged Farkas multiplier) all FAIL as they should."
+  },
+  {
+   "severity": "major",
+   "where": "tests/test_contextuality_beyond_chsh_mutations.py:MUTATIONS",
+   "claim": "The 12 mutants miss the obvious mutants of the headline theorem. No mutant touches fine_converse, JointExt, glue_extends, Kscale/qq, mermin_context_commute, mermin_hermitian_involutions, strong_iff_ncf_zero, bell_packing_optimum_of_certificate, gcd_context_obstruction or push_comp. The hypothesis deletions the builder says were checked outside the test (fine_converse h, support_iff_positive_packing S, gcd hcov) are not in the repo.",
+   "evidence": "In review/T14/lean/ProbeFull.lean (the module plus refutations, compiled with lake env lean, rc 0), each of these compiles as a refutation of the mutated statement: (A) fine_converse with h deleted (data -1, D = 0); (B) JointExt with the 0 <= W conjunct dropped, where the PR box has the signed law fn [1,-1,0,0,-1,1,1,0,0,1,0,0,0,0,0,0] and facet 8 = 8 > 4; (C) JointExt with 0 <= k (k = 0, W = 0); (D) support_iff_positive_packing with no Scenario (inc = -1); (E) gcd_context_obstruction with hcov deleted (R = []); (F) maximal_cover_descent with covers deleted; (G) joint_measure_iff_even_holonomy with 0 < mass q dropped (l = [true], q = []); (I) frechet_bounds with hD deleted; (J) Hi with min replaced by max, the critique's own missing mutant, refuted on prVariant 8. The builder's three deletion claims hold (A, D, E). So the theorems are not weak, but the test does not guard them.",
+   "fix": "Add at least B, C (fine_converse / JointExt), A, D, E, G, J, plus a mermin_context_commute mutant (replace ZZ by XX in mermin; decide fails, since symp (mm 2) (mm 3) = true holds) to MUTATIONS/REFUTATIONS.",
+   "status": "FIXED: M13-M22 added (17 refute, 5 decide); the mutation test passes (5 tests, 56 s). Cutting after the target declaration cannot hide anything: the test still requires a nonzero exit with the first error inside the target, so a mutant that broke only a later declaration would now fail the test (the cut only makes it stricter); the refutations compile against the full unmutated module."
+  },
+  {
+   "severity": "minor",
+   "where": "hunks/T14.json dag_edges TFQ-0611, TFQ-0667",
+   "claim": "Both extends_to edges are analogies, not extensions.",
+   "evidence": "TFQ-0611 is 'Po000 Graph State Minimax Visibility Gap' (2-site reduced graph states unentangled while the global obstruction distance r_2 > 0). Its 'visibility' is not the isotropic-box visibility of iso35. TFQ-0667 is 'Empirical Repair Integer Primal Dual Duality' over sum_add and sum_mul; nothing from it is used. The DAG already has a motivates_bridge kind (109 edges).",
+   "fix": "Make both motivates_bridge, or drop them; keep TFQ-0690 and DER-115 as extends_to.",
+   "status": "FIXED: TFQ-0611 and TFQ-0667 are now motivates_bridge."
+  },
+  {
+   "severity": "minor",
+   "where": "hunks/T14.json dag_node.research_map_refs",
+   "claim": "RT-07 is not a node of docs/research_map.md, the only doc_ref; N14 does not match the content.",
+   "evidence": "grep finds no RT-07 in docs/research_map.md. RT-07 is defined in audit/2026-11-05_minimal_chain/13_slices_and_dag_verification.md:32 as the off-diagonal fixed-pair natural-section criterion (LocalGlobalObstruction). Precedent: DER-116 and DER-164 also cite RT-07. N14 is 'one object; C2 operation distinction', which has nothing to do with contextuality. RT-06 (network loop holonomy obstruction) and RT-08 (twisted C2 triangle gluing) fit joint_measure_iff_even_holonomy better.",
+   "fix": "Use N18 plus RT-06/RT-08 (or keep RT-07 only with the audit doc in doc_refs); drop N14 unless a reason is given.",
+   "status": "FIXED: refs are N18, RT-06, RT-08; the audit doc 13_slices_and_dag_verification.md is added to doc_refs."
+  },
+  {
+   "severity": "minor",
+   "where": "ContextualityBeyondChsh.lean:arcSupp / arcModel",
+   "claim": "The arc-cover counts use arcSupp, which is built from arcG1 and arcG2. No theorem ties arcSupp to the support of arcModel, the Bell table that arc_model_global_section shows has a global section. So the 'this model' link between arc_cover_counts and arc_model_global_section is in prose only.",
+   "evidence": "In ProbeFull.lean, (K) 'arcSupp x y (a,b) = true <-> 0 < arcModel (cell)' holds by decide, so the data agree, but the module does not state it. The Python arc_cover_counts derives the support from project(arcWeight), so the Python side is tied.",
+   "fix": "Add the (K) statement as a theorem (arc_support_eq_model_support).",
+   "status": "FIXED: arc_support_eq_model_support (decide)."
+  },
+  {
+   "severity": "minor",
+   "where": "hunks/T14.json notes (restatements / not_carried)",
+   "claim": "Some legacy content is neither carried nor listed as not carried.",
+   "evidence": "tfq_2506 states the instances 'PR box has 0 matching families; noisy PR box at lam = 1/2 has 16, each with exactly one gluing'. tfq_2505 states '|G| = 16 at both points' and 'NCF = 2 lam at both points'. Only the support count is in Python. The slice ids qm_python-1/cech-f2-mermin-square and pfp_quantum-0/cech-contextuality-and-fraction (Cabello H^1 class, product section (1,1,0,0)) are never named in the hunk, though cech_f2_decision covers them. tfq_2502 requires n > 0; the Lean iff also covers l = [], which is consistent but not noted.",
+   "fix": "Name the two twins in the restatements, and list the tfq_2506 family counts as not carried (or add them to the Python check).",
+   "status": "FIXED: twins named in restatements; the maximal_cover_families Python case computes the tfq_2506/2505 counts by enumeration; Lean non-carriage is listed."
+  },
+  {
+   "severity": "minor",
+   "where": "scripts/check_contextuality_beyond_chsh.py:26; hunk receipt_path",
+   "claim": "Text hygiene and missing receipt.",
+   "evidence": "Docstring line 26: 'that belongs to a separate LP-certificate slice' (a process word in a repo file). docs/wdp_contextuality_beyond_chsh_verification.json is named as receipt_path but does not exist and is not in files_written. The only 'proved' hit is Lean's own error text matched in the mutation test, which is fine.",
+   "fix": "Reword to 'a separate LP-certificate module'; write the receipt or note who writes it.",
+   "status": "PARTLY FIXED: 'slice' removed. docs/wdp_contextuality_beyond_chsh_verification.json still does not exist (not in files_written); left as an integration item."
+  }
+ ],
+ "checks_run": [
+  "lake env lean lean4/WitnessedDifference/ContextualityBeyondChsh.lean: clean, no warnings, 25 s",
+  "theorem count 80, equal to lean_theorems and print_axioms keys; #print axioms on all 80 recomputed: identical to the hunk table, only propext and Quot.sound (12 on none)",
+  "no whole-word sorry/admit/native_decide; TFQM and PFP hex pins equal the brief's pins (Lean header and script docstring); TFQM checkout HEAD = 127b151",
+  "OMEGA_TEST_LEAN_MUTATIONS=1 python3 -B -m unittest tests/test_contextuality_beyond_chsh_mutations.py: 5 tests OK (55 s); refute/decide pattern checked by reading: same binders, decide mutants match the kernel message",
+  "python3 -B -m unittest tests/test_check_contextuality_beyond_chsh.py: 41 tests OK; script 32/32 PASS",
+  "python3 -O tamper runs on a scratch copy (Lean literal, Mermin operator, L1 expectations): PASS under -O, FAIL without -O",
+  "forged certificates (Farkas, L1, NCF dual) under -O: still refused",
+  "probe refutations A-J and the consistency statement K compiled against the module (review/T14/lean/ProbeFull.lean, rc 0)",
+  "fine_converse read: JointExt ties W to the data (proj W i = k * p i, W >= 0, k > 0); IsPairData has all 4 normalisations and 4 no-signalling equations; 8 facet masks = odd-popcount masks; 2x2 scope stated in the docstring and not_carried",
+  "division-free glue read: qq = 1 on zero separator mass, glue_sum_right handles q = 0 by nonnegativity; Kscale > 0 under facets",
+  "ncf_one_iff_global_section / strong_iff_ncf_zero: Scenario satisfiable (bell_scenario used for PR, noisy boxes); the hC0 need is shown by M2; NCF as the packing LP max 1.b subject to Mb <= e matches tfq_2503",
+  "packing optimum: oneViolation primal and offSupport/firstContext duals decide; NCF 1/2 at 3/4 PR + 1/4 U agrees with (CHSH - 2)/2 = 1/2 contextual fraction",
+  "Mermin: table and signs checked by hand (XX.YY.ZZ = -I); symp is 'anticommute' (PauliStrings:201); non-vacuity of commute/herm shown by probe H",
+  "gcd: one-sided via gcd_test_incomplete; gcd 0 case covered by hcov (probe E)",
+  "legacy tfq_2501-2507 statements read and compared",
+  "research_map.md grep for N14/N18/RT-07; DAG edge kinds counted; TFQ-0611 and TFQ-0667 node statements read",
+  "hygiene grep for proved/proves/universal/G-T-O-C/model names/process words",
+  "round 2: lake env lean on the module: clean, 19 s wall / 16 s CPU; no sorry/admit/native_decide",
+  "round 2: #print axioms on all 81 equals the hunk table; only propext and Quot.sound",
+  "round 2: probes A-K recompiled against the new module (rc 0)",
+  "round 2: mutation test OMEGA_TEST_LEAN_MUTATIONS=1: OK, 22 mutants",
+  "round 2: tests/test_check_contextuality_beyond_chsh.py: 47 OK; script 33/33 PASS",
+  "round 2: own python3 -O tamper/forge runs on a scratch copy (review/T14/root2): all 5 detected",
+  "round 2: hygiene grep clean (only Lean's own 'decide proved' message string in the mutation test)"
+ ],
+ "recheck": {
+  "round": 2,
+  "statement_diff": "Every theorem statement and every definition of the first version is unchanged, compared by regex extraction against the saved pre-fix copy. The rewritten glue_extends, facets_of_jointExt and fine_converse state the same theorems. Only the helper kmul_add was removed; facetMasks_odd_parity and arc_support_eq_model_support were added (81 theorems).",
+  "facetMasks_odd_parity": "facetMasks = the masks in range 16 with odd bit-sum (decide); M12 is now a decide mutant on it.",
+  "residual": [
+   "Receipt JSON at receipt_path not present.",
+   "scripts/check_cycle_balance_phi1.py (another slice, imported) keeps an assert in det_exact; not in this slice's files."
+  ]
+ }
+}
