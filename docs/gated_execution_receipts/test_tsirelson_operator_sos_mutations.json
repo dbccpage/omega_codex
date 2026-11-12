@@ -1,0 +1,42 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_tsirelson_operator_sos_mutations.py",
+  "nodes": [
+    "DER-257"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_tsirelson_operator_sos_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-12T06:33:46+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_tsirelson_operator_sos_verification.json": "13a0e91546169187dee369fa6a86d38f48328ba6ae1d560ed9d903ab782ea1c8",
+    "lean4/OmegaCodex/Bridge.lean": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f",
+    "lean4/OmegaCodex/Core.lean": "cd502784359310a36602bf30de4063f223703ed93b23e6d303e917fa94fb7182",
+    "lean4/OmegaCodex/Recovery.lean": "b8a5d83d66b31b76c718564b572f16885d066bd9ccae2c78d82f1a2f6de615af",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
+    "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean": "ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8",
+    "tests/test_tsirelson_operator_sos_mutations.py": "911420d7d43dee7b3042861990e717bd687a25f5b5b221929e259c6d23efd23e"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

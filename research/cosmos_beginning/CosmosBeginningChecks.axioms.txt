@@ -1,0 +1,30 @@
+'CosmosBeginning.related_are_ends' does not depend on any axioms
+'CosmosBeginning.unoccupied_unrelated' does not depend on any axioms
+'CosmosBeginning.isEnd_iff_glue' does not depend on any axioms
+'CosmosBeginning.supported_iff_glue_onto' does not depend on any axioms
+'CosmosBeginning.ofEnds_injective' depends on axioms: [Quot.sound]
+'CosmosBeginning.ofEnds_onto_iff_supported' does not depend on any axioms
+'CosmosBeginning.rehouse_rel' does not depend on any axioms
+'CosmosBeginning.rehouse_outside' does not depend on any axioms
+'CosmosBeginning.rehouse_irrefl' does not depend on any axioms
+'CosmosBeginning.merge_makes_loop' does not depend on any axioms
+'CosmosBeginning.rehouse_supported_iff' does not depend on any axioms
+'CosmosBeginning.ownEnds_glue_id' does not depend on any axioms
+'CosmosBeginning.ownEnds_supported' does not depend on any axioms
+'CosmosBeginning.ownEnds_irrefl' does not depend on any axioms
+'CosmosBeginning.ownEnds_oneway' does not depend on any axioms
+'CosmosBeginning.oneOcc_initial' depends on axioms: [Quot.sound]
+'CosmosBeginning.oneOcc_ne' depends on axioms: [Quot.sound]
+'CosmosBeginning.oneOcc_edge_iff' depends on axioms: [Quot.sound]
+'CosmosBeginning.twoOccA_ne_twoOccB' does not depend on any axioms
+'CosmosBeginning.twoOcc_not_initial' does not depend on any axioms
+'CosmosBeginning.not_forced_of_model' does not depend on any axioms
+'CosmosBeginning.oneOcc_bill' does not depend on any axioms
+'CosmosBeginning.oneOcc_no_third' does not depend on any axioms
+'CosmosBeginning.oneOcc_no_second_edge' depends on axioms: [Quot.sound]
+'CosmosBeginning.third_not_forced' does not depend on any axioms
+'CosmosBeginning.second_edge_not_forced' depends on axioms: [Quot.sound]
+'CosmosBeginning.ne_forced' does not depend on any axioms
+'CosmosBeginning.beginning_embeds' does not depend on any axioms
+'CosmosBeginning.step_oneway' does not depend on any axioms
+'CosmosBeginning.step_carries_beginning' does not depend on any axioms

@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_pauli_strings_mutations.py",
+  "nodes": [
+    "DER-260"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_pauli_strings_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "00c4181e17cb196052da93fb4dbf027c15b62112",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-12T00:57:18+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_pauli_strings_verification.json": "599cbf9114c75c6b08287983bace4689feca15a3c32f3d47ab6e4fe745ed4a84",
+    "lean4/WitnessedDifference/PauliStrings.lean": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c",
+    "tests/test_pauli_strings_mutations.py": "14e6a96dbf8661bcef60d405dbe495132b55adce36fae87c93e80ba9e9726581"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -10178,171 +10178,6 @@ _EXCHANGE_SIGN_CHARACTER_ADV2["OWE-110"] = {
 ADV1_WDP_CRITIQUES.update(_EXCHANGE_SIGN_CHARACTER_ADV1)
 ADV2_WDP_NODES.update(_EXCHANGE_SIGN_CHARACTER_ADV2)
 
-# Third slice of the three-action-principles study (2026-11-11): graph model of hep-th/9203041.
-_LEIBNIZIAN_GRAPH_ADV1 = {
-    "DER-332": {
-        "soundness": "Verified across 18 Lean theorems in WitnessedDifference.LeibnizianGraph (16 with no axiom, 2 with propext; no Quot.sound, no Classical.choice). The equivalence quantifies over every n, every connected adjacency table on Fin n and every pair of maps; the bound on the sum of 1/R_i quantifies over every assignment of absolute indifferences. The definitions are Supplied from a paraphrase of the source and were not checked against its text. Three statement mutants are refuted inside the mutant against the mutated theorem itself; six rest on a failed compile. Written and checked in one session by one author; no independent review of these statements has been run.",
-        "prose_vs_code": "Node statement follows the module docstring. Against the proposal: the step bound n - 1 is replaced by any covering number of steps and connected_covers; the proposal's sentence that the equivalence fails without connectedness was wrong and is withdrawn in docs/wdp_leibnizian_graph.md; the implication from a discrete behavioural quotient is not stated in Lean; isK_unique was added.",
-        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the induced-table reading of a marked neighbourhood; connectedness in asymmetric_leibnizian; K_ij and R_i as relations, with no decision procedure. Not carried: existence of K_ij, the bound n - 1, graphs that are not connected, the behavioural-quotient reading, the other variety of the source (its eqs. 1 to 4), any large-n statement (OWE-111).",
-        "missing_unit": "Unit: (1) A concrete graph on 6 vertices with a core Lean statement that every pair is told apart; (2) the second reading of a neighbourhood (lines on short paths only) in the finite check.",
-        "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the same claim in theory_of_finite_quantum_mechanics, made after this slice.",
-        "missing_e2e": "End-to-End: (1) Cross-check of the Python counts for n <= 6 against a Lean statement for one n.",
-        "missing_mutation": "Mutation: (1) Mutants of IsAut and of IsNbhdIso.adj; (2) enumeration mutants of scripts/check_leibnizian_graph.py.",
-    },
-}
-
-_LEIBNIZIAN_GRAPH_ADV2 = {
-    "DER-332": {
-        "id": "DER-332",
-        "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
-        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
-        "bucket": "DERIVED",
-        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-        "title": "Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; the Sum of 1/R_i Is at Most n",
-        "current_coverage": {
-            "lean_theorems_count": 18,
-            "python_checks": [
-                "scripts/check_primitive_difference.py",
-                "scripts/check_leibnizian_graph.py",
-                "tests/test_check_leibnizian_graph.py",
-                "tests/test_leibnizian_graph_mutations.py",
-            ],
-            "standalone_python_mechanization": True,
-            "meta_validation_only": False,
-            "incoming_edge_count": 1,
-            "outgoing_edge_count": 1,
-        },
-        "missing_unit_tests": [
-            "A concrete 6-vertex graph with a core Lean statement that every pair is told apart.",
-            "The second reading of a marked neighbourhood in the finite check.",
-        ],
-        "missing_integration_tests": [
-            "Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
-        ],
-        "missing_end_to_end_tests": [
-            "Cross-check of the Python counts for n <= 6 against a Lean statement for one n.",
-        ],
-        "missing_mutation_tests": [
-            "Mutants of IsAut and of IsNbhdIso.adj.",
-            "Enumeration mutation tests of scripts/check_leibnizian_graph.py.",
-        ],
-    },
-}
-_LEIBNIZIAN_GRAPH_ADV1["OWE-111"] = {
-    "soundness": "Open obligation, no Lean statement. It lists five items DER-332 does not establish: the source text word for word, existence of K_ij and the bound n - 1, the equivalence for graphs that are not connected, a Lean relation to the behavioural quotient of DER-39, and every large-n statement about the variety.",
-    "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it. The finite check scripts/check_leibnizian_graph.py reports counts bearing on items 3 and 4 for n <= 6 and one 12-vertex graph; those counts do not discharge the items.",
-    "boundaries_assumptions": "Admission: marked_neighbourhood_graph_open_items, defined here. Supplying the equivalence for graphs that are not connected, a value of K_ij, or a limit as an input does not discharge it.",
-    "missing_unit": "Unit: (1) A decision procedure for NbhdIso on Fin n in core Lean.",
-    "missing_integration": "Integration: (1) A declared reading of a graph as a DER-39 action and readout, with the implication to Leibnizian.",
-    "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each definition of DER-332.",
-    "missing_mutation": "Mutation: (1) The equivalence with Connected dropped must be either stated and checked or refuted by a named graph.",
-}
-_LEIBNIZIAN_GRAPH_ADV2["OWE-111"] = {
-    "id": "OWE-111",
-    "code": "TAW-LEIBNIZIAN-GRAPH-OPEN-ITEMS",
-    "layer": "6_OWED_BRIDGES",
-    "bucket": "OWED",
-    "status_detail": "OPEN_PROOF_OBLIGATION",
-    "title": "Marked-neighbourhood graph model: source text, existence of the first telling-apart step, graphs that are not connected, the behavioural-quotient reading, and the large-n statement of the variety",
-    "current_coverage": {
-        "lean_theorems_count": 0,
-        "python_checks": [],
-        "standalone_python_mechanization": False,
-        "meta_validation_only": False,
-        "incoming_edge_count": 1,
-        "outgoing_edge_count": 0,
-    },
-    "missing_unit_tests": ["Decision procedure for NbhdIso on Fin n."],
-    "missing_integration_tests": ["Declared DER-39 reading of a graph with the implication to Leibnizian."],
-    "missing_end_to_end_tests": ["Exact source quotations beside each definition of DER-332."],
-    "missing_mutation_tests": ["The equivalence without Connected, stated or refuted."],
-}
-ADV1_WDP_CRITIQUES.update(_LEIBNIZIAN_GRAPH_ADV1)
-ADV2_WDP_NODES.update(_LEIBNIZIAN_GRAPH_ADV2)
-
-# Fourth slice of the three-action-principles study (2026-11-12): finite Fisher form of arXiv:1506.02938 eq. (31).
-_DISCRETE_FISHER_ADV1 = {
-    "DER-333": {
-        "soundness": "Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
-        "prose_vs_code": "Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed in the finite check; Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
-        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-112).",
-        "missing_unit": "Unit: (1) The step identity for a closed ring of a fixed small size as a core Lean statement; (2) a cross-multiplied Lean form of the first-order change per unit of rho.",
-        "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice; (2) a seam to DER-195 on whether the remainders factor through the relative holonomy.",
-        "missing_e2e": "End-to-End: (1) Cross-check of one ring count of the Python check against a Lean statement.",
-        "missing_mutation": "Mutation: (1) Mutants of bump and of rho_step; (2) enumeration mutants of scripts/check_discrete_fisher.py.",
-    },
-}
-
-_DISCRETE_FISHER_ADV2 = {
-    "DER-333": {
-        "id": "DER-333",
-        "code": "TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS",
-        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
-        "bucket": "DERIVED",
-        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-        "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
-        "current_coverage": {
-            "lean_theorems_count": 26,
-            "python_checks": [
-                "scripts/check_primitive_difference.py",
-                "scripts/check_discrete_fisher.py",
-                "tests/test_check_discrete_fisher.py",
-                "tests/test_discrete_fisher_mutations.py",
-            ],
-            "standalone_python_mechanization": True,
-            "meta_validation_only": False,
-            "incoming_edge_count": 1,
-            "outgoing_edge_count": 1,
-        },
-        "missing_unit_tests": [
-            "The step identity on a closed ring of a fixed small size as a core Lean statement.",
-            "A cross-multiplied Lean form of the first-order change per unit of rho.",
-        ],
-        "missing_integration_tests": [
-            "Comparison with the statement of the related claim in theory_of_finite_quantum_mechanics.",
-            "Seam to DER-195 on the remainders of the forward and mean forms.",
-        ],
-        "missing_end_to_end_tests": [
-            "Cross-check of one ring count of the Python check against a Lean statement.",
-        ],
-        "missing_mutation_tests": [
-            "Mutants of bump and of rho_step.",
-            "Enumeration mutation tests of scripts/check_discrete_fisher.py.",
-        ],
-    },
-}
-_DISCRETE_FISHER_ADV1["OWE-112"] = {
-    "soundness": "Open obligation, no Lean statement. It lists six items DER-333 does not establish: the source equations word for word, the step identity on a closed ring in Lean, the quotient by the square root as a Lean statement, the particle form of the variety and its error term, the choice among the three ways of writing a term, and every limit.",
-    "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.",
-    "boundaries_assumptions": "Admission: discrete_fisher_form_open_items, defined here. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge it.",
-    "missing_unit": "Unit: (1) The ring step as a core Lean statement for one fixed ring size.",
-    "missing_integration": "Integration: (1) The particle form of the source's variety on a finite set of positions, with its relation to the finite form of DER-333 stated or refused.",
-    "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each reading in docs/wdp_discrete_fisher.md.",
-    "missing_mutation": "Mutation: (1) A price for the forward and mean remainders that a changed remainder formula would fail.",
-}
-_DISCRETE_FISHER_ADV2["OWE-112"] = {
-    "id": "OWE-112",
-    "code": "TAW-DISCRETE-FISHER-OPEN-ITEMS",
-    "layer": "6_OWED_BRIDGES",
-    "bucket": "OWED",
-    "status_detail": "OPEN_PROOF_OBLIGATION",
-    "title": "Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form of the variety, the choice among the three ways of writing a term, and every limit",
-    "current_coverage": {
-        "lean_theorems_count": 0,
-        "python_checks": [],
-        "standalone_python_mechanization": False,
-        "meta_validation_only": False,
-        "incoming_edge_count": 1,
-        "outgoing_edge_count": 0,
-    },
-    "missing_unit_tests": ["The ring step as a core Lean statement for one fixed ring size."],
-    "missing_integration_tests": ["The particle form of the source's variety on a finite set of positions."],
-    "missing_end_to_end_tests": ["Exact source quotations beside each reading of DER-333."],
-    "missing_mutation_tests": ["A price for the forward and mean remainders."],
-}
-ADV1_WDP_CRITIQUES.update(_DISCRETE_FISHER_ADV1)
-ADV2_WDP_NODES.update(_DISCRETE_FISHER_ADV2)
-
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f), appended by research/integration/legacy_2026-11-10/register_waveC.py.
 _LGGR_PFP_CW_WAVE_C_ADV1 = {
     "DER-197": {
@@ -11824,3 +11659,755 @@ _POINTING_FLOOR_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_POINTING_FLOOR_ADV1)
 ADV2_WDP_NODES.update(_POINTING_FLOOR_ADV2)
+
+
+# Marked-neighbourhood graph (third slice of the three-action-principles study,
+# revised 2026-11-12): DER-332 and its five open obligations OWE-111..115.
+_LEIBNIZIAN_GRAPH_ADV1 = {
+    "DER-332": {
+        "soundness": "Verified across 34 Lean theorems in WitnessedDifference.LeibnizianGraph (22 with no axiom, 5 with propext only, 7 with propext and Quot.sound; no Classical.choice). The equivalence quantifies over every n, every connected adjacency table on Fin n and every pair of maps; the existence of K and R is stated for every graph with every pair told apart, through a search of the listed maps. The definitions are Supplied from a paraphrase of the source and were not checked against its text (OWE-111). 5 of 12 statement mutants are refuted inside the mutant against the mutated theorem itself; the others rest on a failed compile. The first version of IsR admitted an absolute indifference for an end of the path 0 - 1 - 2; this was found by an external review on 2026-11-12 and is now a regression theorem and a mutant.",
+        "prose_vs_code": "Node statement follows the module docstring. Against PR #61: the id is DER-332 (DER-331 was taken by PR #60); IsR has the totality clause; mem_funs, the decision instances, least_failure, isK_exists, isR_exists, leibnizian_isR, fin_choice, leibnizian_variety_le and the path theorems are added; OWE-111 is split into OWE-111 to OWE-115.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the induced-table reading of a marked neighbourhood; connectedness in asymmetric_leibnizian; at least two vertices for the existence of R. Not carried: the source text (OWE-111), the bound n - 1 and a fast decision procedure (OWE-112), graphs that are not connected (OWE-113), the behavioural-quotient reading (OWE-114), any large-n statement (OWE-115).",
+        "missing_unit": "Unit: (1) A concrete graph on 6 vertices with a core Lean statement that every pair is told apart; (2) the second reading of a neighbourhood in the finite check.",
+        "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the same claim in theory_of_finite_quantum_mechanics, made after this slice.",
+        "missing_e2e": "End-to-End: (1) Cross-check of the Python counts for n <= 6 against a Lean statement for one n.",
+        "missing_mutation": "Mutation: (1) Mutants of IsAut and of IsNbhdIso.adj; (2) enumeration mutants of scripts/check_leibnizian_graph.py.",
+    },
+    "OWE-111": {
+        "soundness": "Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_source_text, defined here.",
+        "missing_unit": "Unit: (1) The second reading of a neighbourhood (lines on short paths only) in the finite check.",
+        "missing_integration": "Integration: (1) Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
+        "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each definition of DER-332.",
+        "missing_mutation": "Mutation: (1) A definition mutant per alternative reading of the text, run in the finite check.",
+    },
+    "OWE-112": {
+        "soundness": "Open obligation, no Lean statement. DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_step_bound, defined here.",
+        "missing_unit": "Unit: (1) A core Lean statement of K_ij <= n - 1 on a concrete connected graph.",
+        "missing_integration": "Integration: (1) A procedure for NbhdIso with a core Lean statement that it agrees with the listed search.",
+        "missing_e2e": "End-to-End: (1) The finite check's largest K_ij per n compared with n - 1.",
+        "missing_mutation": "Mutation: (1) The bound replaced by n - 2 must be refuted by a named graph.",
+    },
+    "OWE-113": {
+        "soundness": "Open obligation, no Lean statement. DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_not_connected, defined here.",
+        "missing_unit": "Unit: (1) Two disjoint copies of a graph with no symmetry, with the swap stated as a symmetry.",
+        "missing_integration": "Integration: (1) The component of a vertex as the covered set of a neighbourhood, stated.",
+        "missing_e2e": "End-to-End: (1) The finite check's disagreement count for all graphs, cited beside the Lean statement.",
+        "missing_mutation": "Mutation: (1) The equivalence with Connected dropped, stated and checked.",
+    },
+    "OWE-114": {
+        "soundness": "Open obligation, no Lean statement. no core Lean statement relates 'told apart by marked neighbourhoods' to a discrete behavioural quotient (DER-39). DER-39 needs one next state per context and a vertex has several neighbours, so a reading must be declared first. The finite check shows for two readings (neighbour counts, reach sizes) that a separate record for every vertex implies 'told apart' on every graph with up to 6 vertices and that the converse fails on one 12-vertex graph. Discharge: a declared reading of a graph as a DER-39 action and readout, with the implication in core Lean.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_behavioural_quotient, defined here.",
+        "missing_unit": "Unit: (1) The 12-vertex graph of the finite check in core Lean.",
+        "missing_integration": "Integration: (1) A declared reading of a graph as a DER-39 action and readout.",
+        "missing_e2e": "End-to-End: (1) The two readings of the finite check beside the Lean implication.",
+        "missing_mutation": "Mutation: (1) The converse implication must be refuted by the 12-vertex graph.",
+    },
+    "OWE-115": {
+        "soundness": "Open obligation, no Lean statement. DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_large_n_variety, defined here.",
+        "missing_unit": "Unit: (1) The largest V' at n = 7, computed.",
+        "missing_integration": "Integration: (1) The variety of eqs. 1 to 4 of the source on the graphs of the finite check.",
+        "missing_e2e": "End-to-End: (1) A declared finite replacement for a large-n statement of the source.",
+        "missing_mutation": "Mutation: (1) V' <= n - 1 must be refuted by a named graph.",
+    },
+}
+
+_LEIBNIZIAN_GRAPH_ADV2 = {
+    "DER-332": {
+        "id": "DER-332",
+        "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n",
+        "current_coverage": {
+            "lean_theorems_count": 34,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_leibnizian_graph.py",
+                "tests/test_check_leibnizian_graph.py",
+                "tests/test_leibnizian_graph_mutations.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 5,
+        },
+        "missing_unit_tests": [
+            "A concrete 6-vertex graph with a core Lean statement that every pair is told apart.",
+            "The second reading of a marked neighbourhood in the finite check.",
+        ],
+        "missing_integration_tests": [
+            "Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
+        ],
+        "missing_end_to_end_tests": [
+            "Cross-check of the Python counts for n <= 6 against a Lean statement for one n.",
+        ],
+        "missing_mutation_tests": [
+            "Mutants of IsAut and of IsNbhdIso.adj.",
+            "Enumeration mutation tests of scripts/check_leibnizian_graph.py.",
+        ],
+    },
+    "OWE-111": {
+        "id": "OWE-111",
+        "code": "TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "The second reading of a neighbourhood (lines on short paths only) in the finite check.",
+        ],
+        "missing_integration_tests": [
+            "Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
+        ],
+        "missing_end_to_end_tests": [
+            "The exact quotations of the source placed beside each definition of DER-332.",
+        ],
+        "missing_mutation_tests": [
+            "A definition mutant per alternative reading of the text, run in the finite check.",
+        ],
+    },
+    "OWE-112": {
+        "id": "OWE-112",
+        "code": "TAW-LEIBNIZIAN-GRAPH-STEP-BOUND",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure better than a search of all maps",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "A core Lean statement of K_ij <= n - 1 on a concrete connected graph.",
+        ],
+        "missing_integration_tests": [
+            "A procedure for NbhdIso with a core Lean statement that it agrees with the listed search.",
+        ],
+        "missing_end_to_end_tests": [
+            "The finite check's largest K_ij per n compared with n - 1.",
+        ],
+        "missing_mutation_tests": [
+            "The bound replaced by n - 2 must be refuted by a named graph.",
+        ],
+    },
+    "OWE-113": {
+        "id": "OWE-113",
+        "code": "TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Two disjoint copies of a graph with no symmetry, with the swap stated as a symmetry.",
+        ],
+        "missing_integration_tests": [
+            "The component of a vertex as the covered set of a neighbourhood, stated.",
+        ],
+        "missing_end_to_end_tests": [
+            "The finite check's disagreement count for all graphs, cited beside the Lean statement.",
+        ],
+        "missing_mutation_tests": [
+            "The equivalence with Connected dropped, stated and checked.",
+        ],
+    },
+    "OWE-114": {
+        "id": "OWE-114",
+        "code": "TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "The 12-vertex graph of the finite check in core Lean.",
+        ],
+        "missing_integration_tests": [
+            "A declared reading of a graph as a DER-39 action and readout.",
+        ],
+        "missing_end_to_end_tests": [
+            "The two readings of the finite check beside the Lean implication.",
+        ],
+        "missing_mutation_tests": [
+            "The converse implication must be refuted by the 12-vertex graph.",
+        ],
+    },
+    "OWE-115": {
+        "id": "OWE-115",
+        "code": "TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "The largest V' at n = 7, computed.",
+        ],
+        "missing_integration_tests": [
+            "The variety of eqs. 1 to 4 of the source on the graphs of the finite check.",
+        ],
+        "missing_end_to_end_tests": [
+            "A declared finite replacement for a large-n statement of the source.",
+        ],
+        "missing_mutation_tests": [
+            "V' <= n - 1 must be refuted by a named graph.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_LEIBNIZIAN_GRAPH_ADV1)
+ADV2_WDP_NODES.update(_LEIBNIZIAN_GRAPH_ADV2)
+
+# Fourth slice of the three-action-principles study (2026-11-12): finite Fisher form of arXiv:1506.02938 eq. (31).
+_DISCRETE_FISHER_ADV1 = {
+    "DER-336": {
+        "soundness": "Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
+        "prose_vs_code": "Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed in the finite check; Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-116).",
+        "missing_unit": "Unit: (1) The step identity for a closed ring of a fixed small size as a core Lean statement; (2) a cross-multiplied Lean form of the first-order change per unit of rho.",
+        "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice; (2) a seam to DER-195 on whether the remainders factor through the relative holonomy.",
+        "missing_e2e": "End-to-End: (1) Cross-check of one ring count of the Python check against a Lean statement.",
+        "missing_mutation": "Mutation: (1) Mutants of bump and of rho_step; (2) enumeration mutants of scripts/check_discrete_fisher.py.",
+    },
+}
+
+_DISCRETE_FISHER_ADV2 = {
+    "DER-336": {
+        "id": "DER-336",
+        "code": "TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
+        "current_coverage": {
+            "lean_theorems_count": 26,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_discrete_fisher.py",
+                "tests/test_check_discrete_fisher.py",
+                "tests/test_discrete_fisher_mutations.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "The step identity on a closed ring of a fixed small size as a core Lean statement.",
+            "A cross-multiplied Lean form of the first-order change per unit of rho.",
+        ],
+        "missing_integration_tests": [
+            "Comparison with the statement of the related claim in theory_of_finite_quantum_mechanics.",
+            "Seam to DER-195 on the remainders of the forward and mean forms.",
+        ],
+        "missing_end_to_end_tests": [
+            "Cross-check of one ring count of the Python check against a Lean statement.",
+        ],
+        "missing_mutation_tests": [
+            "Mutants of bump and of rho_step.",
+            "Enumeration mutation tests of scripts/check_discrete_fisher.py.",
+        ],
+    },
+}
+_DISCRETE_FISHER_ADV1["OWE-116"] = {
+    "soundness": "Open obligation, no Lean statement. It lists six items DER-336 does not establish: the source equations word for word, the step identity on a closed ring in Lean, the quotient by the square root as a Lean statement, the particle form of the variety and its error term, the choice among the three ways of writing a term, and every limit.",
+    "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.",
+    "boundaries_assumptions": "Admission: discrete_fisher_form_open_items, defined here. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge it.",
+    "missing_unit": "Unit: (1) The ring step as a core Lean statement for one fixed ring size.",
+    "missing_integration": "Integration: (1) The particle form of the source's variety on a finite set of positions, with its relation to the finite form of DER-336 stated or refused.",
+    "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each reading in docs/wdp_discrete_fisher.md.",
+    "missing_mutation": "Mutation: (1) A price for the forward and mean remainders that a changed remainder formula would fail.",
+}
+_DISCRETE_FISHER_ADV2["OWE-116"] = {
+    "id": "OWE-116",
+    "code": "TAW-DISCRETE-FISHER-OPEN-ITEMS",
+    "layer": "6_OWED_BRIDGES",
+    "bucket": "OWED",
+    "status_detail": "OPEN_PROOF_OBLIGATION",
+    "title": "Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form of the variety, the choice among the three ways of writing a term, and every limit",
+    "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": False,
+        "meta_validation_only": False,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0,
+    },
+    "missing_unit_tests": ["The ring step as a core Lean statement for one fixed ring size."],
+    "missing_integration_tests": ["The particle form of the source's variety on a finite set of positions."],
+    "missing_end_to_end_tests": ["Exact source quotations beside each reading of DER-336."],
+    "missing_mutation_tests": ["A price for the forward and mean remainders."],
+}
+ADV1_WDP_CRITIQUES.update(_DISCRETE_FISHER_ADV1)
+ADV2_WDP_NODES.update(_DISCRETE_FISHER_ADV2)
+
+
+# 19L57G1 S9.2 morphism classes (2026-11-11): one node, reconstruction.
+_MORPHISM_CLASSES_ADV1 = {
+    "DER-335": {
+        "soundness": "Verified across 34 Lean theorems in WitnessedDifference.MorphismClasses; 25 report no axioms, 8 report propext and Quot.sound, and 1 reports Quot.sound alone. The classification statements quantify over every class, every candidate relation on Bool and every object on every carrier. Checked before registration: 30 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the legacy library import is replaced by PointedInitiality, two cited cells are established directly, three statements lose a hypothesis the direct proof does not use, and the docstrings no longer refer to the bounded table; docs/wdp_morphism_classes.md lists the differences and the axioms the receipt reports.",
+        "boundaries_assumptions": "Admissions and declared parameters: S0_lean_core_host; candidates on Bool with an asserted pair; the menu of five conditions; the two object classes; decidability of the candidate in one direction of one statement. Not carried or left open: other conditions on maps, other object classes, candidates on other carriers, the bounded table of the source.",
+        "missing_unit": "Unit: (1) The per-class characterisations over the secondary object class as equivalences, which the source states only as positive cells; (2) the same classification for candidates on a three-point carrier.",
+        "missing_integration": "Integration: Seam test connecting DER-102 to DER-335 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_morphism_classes_verification.json.",
+        "missing_mutation": "Mutation: Extend the 30 statement mutants in tests/test_morphism_classes_mutations.py with mutants of MClass.Cond and of InitialSecondary, which need hand-built initiality proofs as witnesses.",
+    },
+}
+
+_MORPHISM_CLASSES_ADV2 = {
+    "DER-335": {
+        "id": "DER-335",
+        "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object",
+        "current_coverage": {
+            "lean_theorems_count": 34,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_morphism_classes.py",
+                "tests/test_check_morphism_classes.py",
+                "tests/test_morphism_classes_mutations.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of the five conditions on single maps at carrier size four.",
+            "Boundary unit tests of the candidates pointed twice at one point.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-102.",
+            "Receipt integration tests on docs/wdp_morphism_classes_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_morphism_classes_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Definition mutants of the class conditions with hand-built witnesses.",
+            "Lean theorem removal tests on WitnessedDifference.MorphismClasses.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_MORPHISM_CLASSES_ADV1)
+ADV2_WDP_NODES.update(_MORPHISM_CLASSES_ADV2)
+
+
+# The beginning (2026-11-11): one node, from the check file of the 50-step note.
+_BEGINNING_ADV1 = {
+    "DER-333": {
+        "soundness": "Verified across 35 Lean theorems in WitnessedDifference.Beginning; 27 report no axioms, 7 report Quot.sound only and 1 reports propext and Quot.sound; the allowed set of the module is propext and Quot.sound. The support, re-housing and step statements quantify over every quiver, every injective map and every step relation with a strictly raised count; the object and bill statements are about the fixed objects oneOcc, twoOcc, d2, s2 and one three-point object. Checked before registration: 45 statement mutants fail to compile, every statement has at least one, and each mutated statement is refuted inside the mutant by a named counterexample. No independent review of this module has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as a restatement of DER-331, one is carried for every occurrence sort under another name, and six controls are added; docs/wdp_beginning.md lists every statement with the axioms the receipt reports. The reading order of the 50 steps in research/cosmos_beginning/FIRST_50_STEPS.md is a note and is not a statement of this node.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool, Unit, Prod, Option, Quot, Nat and Fin; an occurrence sort with one term; the unglued-ends representation of DER-331; injectivity of a re-housing map, a step relation and a strictly raised count as hypotheses. Not carried or left open: any minimum; two-ness as derived; an occurrence from inside; that a step exists; initiality under a class of maps other than that of DER-102; the bill statements over quivers.",
+        "missing_unit": "Unit: (1) The statements of item 4 over quivers with the unglued-ends condition where the node states them over pointed relations; (2) support and re-housing for a quiver with no occurrence, where every place is unoccupied.",
+        "missing_integration": "Integration: Seam test connecting DER-102 and DER-331 to DER-333 on the isomorphism of oneOcc with d2, and to DER-18 on the no-return law, which step_oneway restates for a bare count without importing it.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_beginning_verification.json.",
+        "missing_mutation": "Mutation: Extend the 45 statement mutants in tests/test_beginning_mutations.py with mutants of the definitions IsEnd, Supported, beginningBill, HasThird and HasSecondEdge.",
+    },
+}
+
+_BEGINNING_ADV2 = {
+    "DER-333": {
+        "id": "DER-333",
+        "code": "WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open",
+        "current_coverage": {
+            "lean_theorems_count": 35,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_beginning.py",
+                "tests/test_check_beginning.py",
+                "tests/test_beginning_mutations.py",
+                "tests/test_first_50_steps_note.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of support and re-housing on quivers with four places.",
+            "Boundary unit tests of the support statements on the quiver with no occurrence.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-102 and DER-331.",
+            "Receipt integration tests on docs/wdp_beginning_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_beginning_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Definition mutants of IsEnd, Supported, beginningBill, HasThird and HasSecondEdge.",
+            "Lean theorem removal tests on WitnessedDifference.Beginning.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_BEGINNING_ADV1)
+ADV2_WDP_NODES.update(_BEGINNING_ADV2)
+
+
+# Wave T2a of the TFQM and PFP Rust integration (2026-11-11): seven nodes.
+_TFQM_PFPRUST_T2A_ADV1 = {
+    "DER-257": {
+        "soundness": "Carried across 102 Lean theorems in TsirelsonOperatorSOS.lean with at most propext and Quot.sound (no Classical.choice). The operator identities are hand-written rewrite chains from the ring laws with ac_rfl for additive rearrangement; the model laws of Mat2 and Rt2 are entrywise ring identities; the Z[zeta_8], Pauli and rational fixtures are decided by decide. Vulnerability: the state theorems are stated for integer-valued functionals, and a Q-algebra has no nonzero such functional, so on rational or complex matrix rings they say nothing; the operator certificate itself holds in every ring with a star map. The Z[zeta_8] part is decided entry by entry and is not an instance of the abstract theorems.",
+        "prose_vs_code": "The sources state 8I - S^2 PSD and (Tr rho S)^2 <= Tr(rho S^2) <= 8 over C in every finite dimension and check the identity on exact instances. The Lean code carries the identity as an exact sum of hermitian squares in any ring with a star map (with a certificate that needs neither i nor 1/2), and the state bound only for integer-valued positive functionals; it builds no positivity order and no complex numbers. The Z[zeta_8] SOS is decided after scaling by 2 or 4.",
+        "boundaries_assumptions": "Boundary conditions: commutative model Int (S = +-2, commutators zero); noncommutative model M2(M2(Z)) with nonzero commutators where v^T S^2 v = 8 v^T v (the square bound is attained); phi(1) = 0 (the zero functional, handled inside cauchy_schwarz without a positivity hypothesis on phi(1)); a non-involution (a0 = 2) and non-commuting legs (a0 = Z, b0 = X) where Landau fails; a non-hermitian involution where the sum of squares and the state value bound fail (hermiticity_needed); Alice settings that neither commute nor anticommute, where p' != p (perm_words_differ). Unstated assumption made explicit: the legs commute as a hypothesis; no tensor product is constructed in the abstract part.",
+        "missing_unit": "Unit: (1) Lean statement that phi(S)^2 < 8 phi(1)^2 strictly for integer-valued phi with phi(1) != 0 (8 d^2 is not a square), which needs the irrationality of sqrt 2; (2) a Q-valued positive functional on a Q-algebra with the same bound.",
+        "missing_integration": "Integration: (1) seam between zeta8_bridge and ComponentQuantum.sos_identity as a derived theorem (sos_identity times 2 equals zeta8_sos_integral after the embedding), rather than two decided identities; (2) a StarRingLaws instance on Z8 and Mat2 (Mat2 Z8), so that zeta8_landau follows from landau_identity; (3) a scaled form of tsirelson_state_value (b_j^2 = k^2) that applies to the rational instance.",
+        "missing_e2e": "End-to-End: replay that reads a declared tensor model (density matrix and four local observables over Q(i)), runs certify_operator_model in scripts/check_tsirelson_sos.py and checks the slack values against tsirelson_state_square on the same integer-scaled data.",
+        "missing_mutation": "Mutation: 27 statement mutations fail to compile (tests/test_tsirelson_operator_sos_mutations.py), each with the declaration where the first error must land; each mutant is compiled on the module cut at the next section header. 9 are decide mutants (classical value 0, Pauli square bound not tight, Z[zeta_8] Landau constant, Z[zeta_8] SOS constant, Bell eigenvalue, rational CHSH value, Z[zeta_8] setting square, Z[zeta_8] integral SOS constant, Z[zeta_8] bridge factor): the first error is a decide failure. 18 are refute mutants (Landau value 3, Landau commutator sign, Landau without a0^2 = 1, Landau without a0 b0 = b0 a0, certificate sign flipped, sqrt 2 identity with one s S term, Cauchy-Schwarz without phi(1), state square bound 7, state value bound with phi(1) unsquared, PR refusal concluding phi(1) = 1, parallelogram coefficient, quadratic step without the parallelogram relation, vector bound halved, tsirelson_sos with constant 7, tsirelson_sos without star a0 = a0, star_sos_words with star(1 + p) = 1 + p, star_chsh without a0 b0 = b0 a0, tsirelson_state_value without star a0 = a0), each with an example (H : mutated statement) : False on Int, M2(Z), M2(M2(Z)), the permutation model or Z[sqrt 2]. Not yet covered by a countermodel: the 8 -> 7 constant of tsirelson_state_value (an integer vector state with ratio above 7 exists but its positivity proof is not built), and hermiticity in tsirelson_state_square.",
+    },
+    "DER-258": {
+        "soundness": "52 Lean theorems in NoCloningStorage.lean; every one depends on at most propext and Quot.sound. Vulnerability: the cloning theorems assume Gram preservation and exact cloning of two given inputs; they do not model approximate cloning, ancillas beyond the blank, or channels on density matrices. The storage bound is over Int with cleared denominators, so it covers rational data only.",
+        "prose_vs_code": "The legacy prose says non-orthogonal pairs cannot be cloned by any linear unitary and that the optimal qubit cloning fidelity is 5/6. The Lean carries the Gram obstruction for any map preserving the two-input Gram matrix and an exact storage bound; the 5/6 value is a cited formula evaluated in Python, and broadcasting is cited.",
+        "boundaries_assumptions": "Boundary conditions: zero vectors (handled, overlap 0), unequal lengths (refuted by mutation M10), zero blank (refuted by M27), zero-probability letters (refined_storage_attains), zero effect trace (refuted by M18). Unstated assumption made explicit: 2 x 2 positivity is read as nonnegative diagonal and determinant; the measure-and-prepare form of storage is taken from the source; the six-state no-cloner quantifies over Int-valued Psi = 2 Phi on integer real matrices only.",
+        "missing_unit": "Unit: (1) Lean theorem that every orthogonal family is clonable by some Gram-preserving map (the converse of no_cloning_pair); (2) a Lean statement of the storage bound over the constructive Q of FiniteHermitianization instead of cleared Int data.",
+        "missing_integration": "Integration: seam test between this node and TFQ-0651 (CertifiedPreservers.transition) stating t(1 - t) = 0 for normalised rays over GaussianRat.",
+        "missing_e2e": "End-to-End: replay of the PFP classical_storage.rs certificates (survival, gap, slacks) from the Lean fixtures by a single exporter, instead of two independent recomputations.",
+        "missing_mutation": "Mutation: weaken PrepPSD in slack_nonneg to its diagonal part only (the effect determinant is covered by M26, each positivity half of storage_bound by M8 and M23).",
+    },
+    "DER-259": {
+        "soundness": "80 Lean theorems in LocalTomographyTensor.lean; every one depends on at most propext and Quot.sound (2 on none). Vulnerability: all matrix data are integer or Gaussian-integer numerators of rational data; positivity is given by explicit Gram or Lagrange identities, never by eigenvalues; the separability statement covers finite nonnegative integer mixtures of unnormalised product projectors, which is the cleared form of rational mixtures, not the closed real cone.",
+        "prose_vs_code": "The legacy prose states the selection d = 0 or d = 2 (unrestricted) and d = 2 for d > 0; the source states the selection for multiplicativity over all n, m >= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity (dimension_identity). For d in {1, 2} the count equality is equivalent to the products filling the composite (cited, not stated). The source's displayed computation of the witness on the dephased Bell mixture gives 1/4, an arithmetic slip that its own note corrects; the Lean carries 0 (bell_mixture_collision). The legacy Pauli Y statement is carried for every integer R with R^2 = k^2 I, k != 0, with no symmetry assumed (no_real_pauli_y). The legacy bilinear interface requires two symmetric factors and homogeneity; the Lean carries one symmetric factor (real_product_orthogonality) and derives homogeneity from additivity over Int (additive_int_linear).",
+        "boundaries_assumptions": "Boundary conditions: n = 1 or m = 1 (K_trivial_factor; mutation M3 refutes dropping n >= 2), d = 0 (mutation M7), c = 0 in bell_not_separable (M18), k = 0 in uniform_table_entangled (M20), q = 0 in psiU_product_iff and phase_gate_entangles (M25, M32), non-unitary V in no_signalling (M24), k^2 I square condition in no_real_pauli_y (M33), Kraus sum in no_signalling_channel (M37), d = 0 in der72_case (M40), u = 1 in phase_gate_entangles (M44). Unstated assumption made explicit: the composite pairing tr(rho (A (x) B)) is declared as composite_tensor_pairing_admission and is not derived.",
+        "missing_unit": "Unit: (1) a Lean statement of the quaternion span ranks (6, 28, 31, 28, 6), now only in scripts/check_local_tomography.py; (2) the doubled hidden-coordinate countermodel to L in Lean (Python only); (3) Lean statements for the product fiducial frames, the two-qubit tomographic basis determinant and the Tiles certificate; (4) the range-criterion lemma for Tiles; (5) the equivalence of the count equality with product spanning for d in {1, 2}.",
+        "missing_integration": "Integration: seam test between this node and DER-62 (GaussianIntQuantumReadout) so that GI here and GaussianInt there are shown isomorphic; seam with TFQ-0695 import5 showing the sum-type split there is the rival excluded by the delta law here.",
+        "missing_e2e": "End to end: no test replays the full chain from the count table through the real witness to the complex fix (sigma_y) with one receipt; the receipt docs/wdp_local_tomography_tensor_verification.json is proposed, not generated.",
+        "missing_mutation": "Mutation: 44 statement mutations (34 refuted by explicit counterexamples, 10 by decide) all fail to compile; not yet mutated: the Gram identity rho_gram, the linearity lemmas gtr4_add and ptraceB_add, and det2_mul.",
+    },
+    "DER-260": {
+        "soundness": "38 Lean theorems in PauliStrings.lean (axiom tally {\"{propext}\": 35, \"{Quot.sound, propext}\": 3}); every one depends on at most propext and Quot.sound, no Classical.choice. Main statements: act_mul, act_faithful, act_neg, mul_swap, mul_assoc, mul_ident_left, mul_ident_right, mul_self, adj_eq_self_iff, symp_mul_right, symp_mul_left. Vulnerability: a string is symbolic data read through act; the dense matrix is recovered only per basis state, and there are no linear combinations of strings, so sums of operators are not expressible here.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatement against the legacy sources: the legacy builds dense GaussianRat matrices by Kronecker products and compares them numerically for small n; here a string stays symbolic, the product is tied to the matrix product by act_mul and act_faithful for every length, and the sign rule is the symplectic form.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the carrier (Fin 4, List Bool, List Bool) read as i^p X^x Z^z with Y = i X Z, Z = diag(1,-1) and basis bit true as the second basis vector; DecidableEq. Boundary cases: length 0 (ident 0 is the scalar 1); lists of unequal length are allowed by the definitions (the operations truncate to the shorter list), and every law that needs equal lengths takes Sized hypotheses, each shown necessary by a mutation refutation (mul_assoc without each one, mul_ident_left/right, act_faithful without either, act_mul without the state length).",
+        "missing_unit": "Unit: (1) linear combinations of strings as a carrier, with the trace form; (2) the Clifford group action on strings by conjugation; (3) a dense-matrix reading lemma for every n (act gives it per basis state).",
+        "missing_integration": "Integration: seam tests replaying GaussianIntQuantumReadout.xz_anticommutation and ComponentQuantum.pauli_relations through ofWord and act.",
+        "missing_e2e": "End-to-End: receipt regeneration for docs/wdp_pauli_strings_verification.json after PauliStrings becomes a lakefile root, then DAG validation; PauliStrings must be registered before CarJordanWigner.",
+        "missing_mutation": "Mutation: the 22 statement mutants each name their failing declaration and carry a decide failure or a compiled refutation; the definitions mul, act, adj, herm and symp are pinned by carrier_fixtures, so a definition change breaks it. Open: a definition-mutation run that edits mul and act and confirms the fixtures fail.",
+    },
+    "DER-261": {
+        "soundness": "66 Lean theorems in CarJordanWigner.lean (axiom tally {\"{propext}\": 25, \"{Quot.sound, propext}\": 29, \"none\": 12}); every one depends on at most propext and Quot.sound, no Classical.choice. Main statements: jw_symp, jw_clifford, parityProd_eq, parity_act, parity_anticomm, parity_comm_bilinear, even_sector_card, odd_sector_card, car_anticommute_ne, car_square_zero, car_mixed_eq, car_matrix, car_matrix_same, number_op, low_cre_transpose, two_lowering, two_raising, lowering_gauss, raising_gauss, matOf_comp_two, matOf_comp_three, stringless_first_failure, superselection_countermodel, star_exchange, y_junction_exchange, path_no_exchange. Vulnerability: the operators are finite data read through act (Pauli strings, from PauliStrings) and the sign rule op (occupation lists); the dense-matrix reading is per basis state, with composition as matrix product decided only for two and three modes (matOf_comp_two, matOf_comp_three), and linear combinations of strings are not a carrier, so {gamma_a, gamma_b} = 2 delta I is stated as square = I plus anticommutation, and CAR per basis state.",
+        "prose_vs_code": "Node statement follows the module docstrings. Restatements against the legacy sources: the legacy checks n <= 3 or n <= 4 numerically with dense GaussianRat matrices, here the Clifford, parity and CAR relations hold for every n; c_j has integer entries, so CAR needs no 1/2 and only the Majorana link is scaled (2 c_j); the first-failure index (0,2) is 0-based; the parity product is ordered by mode; the superselection countermodel uses J = 2 rho; the Y-junction exchange sign, set by fiat in the legacy, is the computed CAR product; the 64-gauge loop is a telescoping fact. Volume square, chirality, span and minimal central projections are Python checks over Q(i).",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the Pauli-string carrier of PauliStrings; occupation lists with true = occupied, site 0 = mode 0 = most significant matrix index; the Jordan-Wigner ordering; length hypotheses where lists could differ in length; GaussInt as Int x Int; DecidableEq. Boundary cases: n = 0 (jw 0 = identity on no sites), modes outside the list (op returns none), lists of unequal length (act_faithful and lowering_gauss need the length hypotheses, shown by the mutation refutations). Not carried: an abstract Clifford-algebra identification, the exterior-algebra Fock construction, spin-statistics, a physical superselection postulate, Majorana braids and the Kitaev chain.",
+        "missing_unit": "Unit: (1) a Lean volume-element sign (-1)^(n(n-1)/2) on Pauli strings (Python only); (2) a Lean statement of the full span of the Clifford monomials; (3) a lemma matOf (comp f g) = matMul (matOf f) (matOf g) for every n (decided here for n = 2 and n = 3, all pairs).",
+        "missing_integration": "Integration: seam tests replaying the Python Clifford families against jw on Pauli strings through act, connecting TFQ-0616's 8x8 matrix to the three-mode sign-rule matrices, and a Lean lemma matOf (comp f g) = matMul (matOf f) (matOf g) for every n (decided here for n = 2 and n = 3, all pairs).",
+        "missing_e2e": "End-to-End: receipt regeneration for docs/wdp_car_jordan_wigner_verification.json after PauliStrings and CarJordanWigner are lakefile roots (PauliStrings first), then DAG validation.",
+        "missing_mutation": "Mutation: the 41 statement mutants each name their failing declaration and carry a decide failure or a compiled refutation; the sign rule op is pinned by op_fixtures and mask_rule_matches, so a definition change breaks them. Open: a definition-mutation run that edits op and comp and confirms the fixtures fail.",
+    },
+    "DER-262": {
+        "soundness": "52 Lean theorems in DropOneImports.lean; every one depends on at most propext and Quot.sound. Vulnerability: every carrier is finite or integral with cleared denominators, so only rational and Gaussian-rational data are covered; the countermodels are in dimension two (and four for the realification blocks) and say nothing about other dimensions.",
+        "prose_vs_code": "The legacy prose speaks of real square roots, unitary or antiunitary inducers, a U(1) selector that forces C, and derivations of M_n. The Lean carries rational (not real) non-existence, all Gaussian-rational square roots, a unitary obstruction through 3 = 3 (a^2 + b^2) descent and an arithmetic-free antilinear obstruction, finite facts on three 2-dimensional integer algebras, and derivations at d = 2 only. The derivation and realification sections are supporting positive facts at d = 2, not drop-one witnesses; gaussian_ring_endo is narrower than the source, where continuity forces conjugation.",
+        "boundaries_assumptions": "Boundary conditions: zero vectors in the ray countermodel (handled: T 0 = 0 and the orthogonality equivalence holds with zero inputs); the zero scalar in condConj_ray (the image is zero); n = 0 in every cleared statement (excluded by hypothesis, and the mutation test shows the hypothesis is needed). Unstated assumption made explicit: the Hermitian form is conjugate-linear in the first argument; the dilation ancilla is prepared at false.",
+        "missing_unit": "Unit: (1) a Lean statement that no Gaussian-rational quarter step of the swap exists (the Z[zeta_8] existence is carried, the exclusion is not); (2) derivations of M_3 on nine matrix units.",
+        "missing_integration": "Integration: seam with RationalUnitaryReachability (DER for TFQ-0623): normalise a general transition-preserving similarity F^H F = d I to a unitary exactly when d is a sum of two rational squares, and apply it to F3 and to the Hadamard (d = 2).",
+        "missing_e2e": "End-to-End: a replay that takes the QM-207..211 proxy models of scripts/check_drop_one_imports.py and the Lean witnesses together, checking that each Lean countermodel is the matrix the Python proxy uses.",
+        "missing_mutation": "Mutation: replace the cleared factor 2 in hamiltonian_generator by 1 and confirm the statement fails on the commutator derivation of F3.",
+    },
+    "DER-263": {
+        "soundness": "120 Lean theorems in ShadowPhaseBlindDescent.lean; every one depends on at most propext and Quot.sound (90 on both, 19 on propext only, 3 on Quot.sound only, 8 on none). Vulnerability: every carrier is Int or Z[i] with cleared denominators, so the statements cover rational and Gaussian-rational data only; the phase average is a finite list sum, not a Haar integral; channel statements (Kraus, Choi, CPTP) are exact Python checks, not Lean.",
+        "prose_vs_code": "The sources state descent for complex linear maps, a phase average that dephases exactly when the group separates coordinates, Hilbert-space fibres equal to phase classes, the forget law as U(K)U(L), a non-product adaptive fixture and amplitude damping with gamma = 9/25. The Lean carries descent over Int and Z[i], dephasing as a sufficient condition for any zero-sum unit list, fibres as rays (phase classes only at equal totals), the law U(L o K) = U(L) U(K), the source adaptive fixture as differing from each continuation plus a separate reset countermodel for non-product form; Python carries decay probability 16/25.",
+        "boundaries_assumptions": "Boundary conditions: zero vectors (kept as their own point in RayEq; M10 and M11 drop the nonzero totals), empty sums (n = 0 in fsum and fnSum), unhit report blocks (descends_iff_lumpable needs no representative), the trivial phase list (does not dephase), signed and leaky kernels (refused in Python). Unstated assumption made explicit: the descent tests quantify over all inputs with equal squares, including the i twist over Z[i]; the decoherence residual needs Hermitian D (M17) and the additivity needs only Re D_jk = 0 (no Hermitian premise).",
+        "missing_unit": "Unit: (1) Lean statement of the converse of phase_average_dephases (dephasing forces a separating list); (2) a Lean statement of the measure-and-prepare lift and the Choi diagonal over Gaussian rationals; (3) a general-n statement that a stochastic matrix with stochastic left inverse is a permutation.",
+        "missing_integration": "Integration: seam between descends_iff_lumpable and ClassicalPackage lumpability fixtures (TFQ-0687) by instantiating the general statement on those tables; seam between population_action and the PFP population_shadow.rs fixtures replayed from Lean values.",
+        "missing_e2e": "End-to-End: receipt regeneration for docs/wdp_shadow_phase_blind_descent_verification.json and a single exporter that feeds the Lean fixture values (337/288, 196, D = [[2,1],[1,3]]) to the Python check instead of two independent recomputations.",
+        "missing_mutation": "Mutation: 42 statement mutations fail to compile (tests/test_shadow_phase_blind_descent_mutations.py), each with the declaration where the first error must land: 11 decide mutants on finite fixtures and 31 refute mutants, each refute mutant with an example (H : mutated statement) : False compiled against the unmutated module. Every key theorem has at least one mutant (38 of 38 key theorems named as the first-error declaration). Covered forms: 'always descends' for the Int, Z[i] and lumpability criteria; dropped hypotheses of every main theorem with hypotheses (contraction, rays, equal totals, sparsity, weak decoherence, Hermitian residual, mixtures, weight totals, local instruments, signed bound, Markov descent and forgetting); wrong factors (Rademacher, phase readout, inner product, forget law, signed bound N for 2N); off-diagonals kept in dephasing; the zero clause dropped in the unit-factor statement; flipped fixtures. Not yet covered: mutations of the infrastructure lemmas (fsum, fprod, fnSum algebra) and of the bookkeeping lemmas report_state_iff, blockRow_row_mass and lumpT_descends except through the theorems that use them; the mutation of the sum convention inside forget_law (the order swap is ill-typed at unequal sizes).",
+    },
+}
+
+_TFQM_PFPRUST_T2A_ADV2 = {
+    "DER-257": {
+        "id": "DER-257",
+        "code": "WDP-TSIRELSON-OPERATOR-SOS",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Tsirelson by an Operator Sum of Hermitian Squares: Landau Identity and 8 - S^2 as Squares in Any Ring with a Star Map, the State Bound for Integer Positive Functionals, the Z[zeta_8] Certificate and the Parallelogram Form",
+        "current_coverage": {
+            "lean_theorems_count": 102,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_tsirelson_operator_sos_mutations.py",
+                "scripts/check_tsirelson_sos.py",
+                "tests/test_tsirelson_sos.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.TsirelsonOperatorSOS allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-84, DER-85, OWE-01, TFQ-0595, TFQ-0661.",
+            "Receipt integration tests on docs/wdp_tsirelson_operator_sos_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.TsirelsonOperatorSOS.",
+        ],
+    },
+    "DER-258": {
+        "id": "DER-258",
+        "code": "WDP-NO-CLONING-CLASSICAL-STORAGE",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "No-Cloning Gram Obstruction over Z[i], Additive and Six-State No-Cloning, and the Sharp 3/4 Bound for Classical Storage of a Qubit",
+        "current_coverage": {
+            "lean_theorems_count": 52,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_no_cloning_storage_mutations.py",
+                "scripts/check_no_cloning_storage.py",
+                "tests/test_no_cloning_storage.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 2,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.NoCloningStorage allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-62, OWE-01, TFQ-0651, TFQ-0694, TFQ-0695.",
+            "Receipt integration tests on docs/wdp_no_cloning_storage_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.NoCloningStorage.",
+        ],
+    },
+    "DER-259": {
+        "id": "DER-259",
+        "code": "WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Local-Tomography Dimension Identity for All n, m, the Real Y (x) Y Witness, Pauli Y Needs i, Bell Witness and Entangling Phase over Z[i], No Signalling, Tensor-Premise Countermodels, and the Kronecker Interface on Bool x Bool",
+        "current_coverage": {
+            "lean_theorems_count": 80,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_local_tomography_tensor_mutations.py",
+                "scripts/check_local_tomography.py",
+                "tests/test_local_tomography.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.LocalTomographyTensor allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-62, DER-72, OWE-01, TFQ-0695.",
+            "Receipt integration tests on docs/wdp_local_tomography_tensor_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.LocalTomographyTensor.",
+        ],
+    },
+    "DER-260": {
+        "id": "DER-260",
+        "code": "PFP-TFQM-PAULI-STRING-CARRIER",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Pauli Strings over Bool with Phases in Fin 4: Faithful Signed-Monomial Action, Symplectic Commutation Sign and Group Laws for Every Length",
+        "current_coverage": {
+            "lean_theorems_count": 38,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_pauli_strings_mutations.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.PauliStrings allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-62, OWE-01, TFQ-0661.",
+            "Receipt integration tests on docs/wdp_pauli_strings_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.PauliStrings.",
+        ],
+    },
+    "DER-261": {
+        "id": "DER-261",
+        "code": "PFP-TFQM-CAR-JORDAN-WIGNER-PARITY",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "CAR and Jordan-Wigner Parity for Every Number of Modes on Pauli Strings, with Stringless and Superselection Countermodels and the Star-Graph Exchange Sign",
+        "current_coverage": {
+            "lean_theorems_count": 66,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_car_jordan_wigner_mutations.py",
+                "scripts/check_car_jordan_wigner.py",
+                "tests/test_car_jordan_wigner.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.CarJordanWigner allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-260, DER-330, DER-75, OWE-01, TFQ-0616, TFQ-0686.",
+            "Receipt integration tests on docs/wdp_car_jordan_wigner_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.CarJordanWigner.",
+        ],
+    },
+    "DER-262": {
+        "id": "DER-262",
+        "code": "WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Drop-One Witnesses for the Dynamics and Field Imports: Four Gaussian Half Steps of the Toggle and None over Q, a Transition-Preserving F3 Induced by No Unitary, a Conditional-Conjugation Ray Countermodel, Four Collapse Dilations, Inner Derivations at d = 2, the Complex Carrier and Realification",
+        "current_coverage": {
+            "lean_theorems_count": 52,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_drop_one_imports_mutations.py",
+                "scripts/check_drop_one_imports.py",
+                "tests/test_drop_one_imports.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 10,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.DropOneImports allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-61, OWE-01, TFQ-0615, TFQ-0618, TFQ-0623, TFQ-0651, TFQ-0661, TFQ-0686, TFQ-0695, TFQ-1027.",
+            "Receipt integration tests on docs/wdp_drop_one_imports_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.DropOneImports.",
+        ],
+    },
+    "DER-263": {
+        "code": "WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Classical Shadow and Phase-Blind Descent: Row-Sparse Descent over Int and Z[i], Population-Kernel Composition Defect, Phase Averages as Dephasing, l1 Contraction, Decoherence Residual, Instrument Forgetting and Lumpability",
+        "current_coverage": {
+            "lean_theorems_count": 120,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_shadow_phase_blind_descent_mutations.py",
+                "scripts/check_shadow_descent.py",
+                "tests/test_shadow_descent.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 7,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.ShadowPhaseBlindDescent allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01, TFQ-0686, TFQ-0687.",
+            "Receipt integration tests on docs/wdp_shadow_phase_blind_descent_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.ShadowPhaseBlindDescent.",
+        ],
+        "id": "DER-263",
+    },
+}
+ADV1_WDP_CRITIQUES.update(_TFQM_PFPRUST_T2A_ADV1)
+ADV2_WDP_NODES.update(_TFQM_PFPRUST_T2A_ADV2)

@@ -72,16 +72,31 @@ MUTATIONS = {
         "theorem isK_pos {G : Graph n} {i j : Fin n} {k : Nat} (h : IsK G i j k) : 1 ≤ k := by\n",
         "theorem isK_pos {G : Graph n} {i j : Fin n} {k : Nat} (h : IsK G i j k) : 2 ≤ k := by\n"
     ],
+    # Review of 2026-11-12: the absolute indifference without the clause that every other
+    # vertex has a relative indifference. The path 0 - 1 - 2 then gives the end 0 the value 1.
+    "M10_absolute_indifference_without_totality": [
+        "  (∀ j, j ≠ i → ∃ k, IsK G i j k) ∧ (∃ j, j ≠ i ∧ IsK G i j r) ∧\n",
+        "  (∃ j, j ≠ i ∧ IsK G i j r) ∧\n"
+    ],
+    "M11_absolute_indifference_on_one_vertex": [
+        "theorem leibnizian_isR {G : Graph n} (hL : Leibnizian G) (hn : 2 ≤ n) (i : Fin n) :\n",
+        "theorem leibnizian_isR {G : Graph n} (hL : Leibnizian G) (i : Fin n) :\n"
+    ],
+    "M12_no_map_from_the_empty_set": [
+        "  | 0 => [fun a => absurd a.isLt (Nat.not_lt_zero _)]\n",
+        "  | 0 => []\n"
+    ],
 }
 
-# The path 0 - 1 - 2 and the graph with no vertices, used by the counterexamples.
+# The graphs with no vertices and with one vertex, used by the counterexamples. The path
+# 0 - 1 - 2 (path3) is defined in the module itself.
 WITNESS_HEADER = """
 -- witness block
 namespace WitnessedDifference.LeibnizianGraph
-def path3 : Graph 3 where
-  adj a b := a.val + 1 == b.val || b.val + 1 == a.val
-  symm := by decide
-  irrefl := by decide
+def single1 : Graph 1 where
+  adj _ _ := false
+  symm _ _ := rfl
+  irrefl _ := rfl
 def empty0 : Graph 0 where
   adj a _ := a.elim0
   symm a := a.elim0
@@ -105,6 +120,18 @@ WITNESSES = {
         "absurd (variety_le (G := empty0) (fun i => i.elim0) (fun i => i.elim0)).1 (by decide)",
     "M4_sum_of_reciprocals_keeps_denominator_one":
         "absurd (harm_le [2, 2] (by decide)).1 (by decide)",
+    # Without totality the end 0 of the path would have absolute indifference 1: the only
+    # relative indifference it has is K_01 = 1, since 0 and 2 are never told apart.
+    "M10_absolute_indifference_without_totality":
+        "(path3_end_no_R 1).1 ⟨⟨1, by decide, path3_K01⟩, fun j k hj hk => by\n"
+        "    have cases2 : ∀ j : Fin 3, j ≠ 0 → j = 1 ∨ j = 2 := by decide\n"
+        "    cases cases2 j hj with\n"
+        "    | inl e => rw [e] at hk; exact Nat.le_of_eq (isK_unique hk path3_K01)\n"
+        "    | inr e => rw [e] at hk; exact absurd (path3_ends_iso k).1 hk.1⟩",
+    # One vertex: every pair is told apart, vacuously, but there is no other vertex.
+    "M11_absolute_indifference_on_one_vertex":
+        "(leibnizian_isR (G := single1) (fun i j h => absurd (Fin.ext (by omega)) h) 0).elim\n"
+        "    fun _ h => h.2.1.elim fun j hj => hj.1 (Fin.ext (by omega))",
 }
 
 ERROR_LINE = re.compile(r"LeibnizianGraphMutant\.lean:(\d+):\d+: error")

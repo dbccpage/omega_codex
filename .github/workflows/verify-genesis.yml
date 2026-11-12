@@ -112,7 +112,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 289, f"Expected 289 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 299, f"Expected 299 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -270,20 +270,6 @@ jobs:
           python3 -m unittest discover -s tests -p test_relative_holonomy_bridge_mutations.py -v
           python3 scripts/check_relative_holonomy_bridge.py
           python3 -m unittest discover -s tests -p test_check_relative_holonomy_bridge.py -v
-      - name: Leibnizian graph statement mutations fail to compile; finite check
-        env:
-          OMEGA_TEST_LEAN_MUTATIONS: "1"
-        run: |
-          python3 -m unittest discover -s tests -p test_leibnizian_graph_mutations.py -v
-          python3 scripts/check_leibnizian_graph.py
-          python3 -m unittest discover -s tests -p test_check_leibnizian_graph.py -v
-      - name: Discrete Fisher statement mutations fail to compile; finite check
-        env:
-          OMEGA_TEST_LEAN_MUTATIONS: "1"
-        run: |
-          python3 -m unittest discover -s tests -p test_discrete_fisher_mutations.py -v
-          python3 scripts/check_discrete_fisher.py
-          python3 -m unittest discover -s tests -p test_check_discrete_fisher.py -v
       - name: Exchange sign character statement mutations fail to compile; finite check
         env:
           OMEGA_TEST_LEAN_MUTATIONS: "1"
@@ -381,6 +367,82 @@ jobs:
           python3 -m unittest discover -s tests -p test_pointing_floor_mutations.py -v
           python3 scripts/check_pointing_floor.py
           python3 -m unittest discover -s tests -p test_check_pointing_floor.py -v
+      - name: Leibnizian graph statement mutations fail to compile; finite check
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_leibnizian_graph_mutations.py -v
+          python3 scripts/check_leibnizian_graph.py
+          python3 -m unittest discover -s tests -p test_check_leibnizian_graph.py -v
+      - name: Discrete Fisher statement mutations fail to compile; finite check
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_discrete_fisher_mutations.py -v
+          python3 scripts/check_discrete_fisher.py
+          python3 -m unittest discover -s tests -p test_check_discrete_fisher.py -v
+      - name: Morphism classes statement mutations fail to compile; finite check
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_morphism_classes_mutations.py -v
+          python3 scripts/check_morphism_classes.py
+          python3 -m unittest discover -s tests -p test_check_morphism_classes.py -v
+      - name: Beginning statement mutations fail to compile; finite check; note
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_beginning_mutations.py -v
+          python3 scripts/check_beginning.py
+          python3 -m unittest discover -s tests -p test_check_beginning.py -v
+          python3 -m unittest discover -s tests -p test_first_50_steps_note.py -v
+      - name: TsirelsonOperatorSOS statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_tsirelson_sos.py
+          python3 -m unittest discover -s tests -p test_tsirelson_operator_sos_mutations.py -v
+          python3 -m unittest discover -s tests -p test_tsirelson_sos.py -v
+      - name: NoCloningStorage statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_no_cloning_storage.py
+          python3 -m unittest discover -s tests -p test_no_cloning_storage.py -v
+          python3 -m unittest discover -s tests -p test_no_cloning_storage_mutations.py -v
+      - name: LocalTomographyTensor statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_local_tomography.py
+          python3 -m unittest discover -s tests -p test_local_tomography.py -v
+          python3 -m unittest discover -s tests -p test_local_tomography_tensor_mutations.py -v
+      - name: PauliStrings statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_pauli_strings_mutations.py -v
+      - name: CarJordanWigner statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_car_jordan_wigner.py
+          python3 -m unittest discover -s tests -p test_car_jordan_wigner.py -v
+          python3 -m unittest discover -s tests -p test_car_jordan_wigner_mutations.py -v
+      - name: DropOneImports statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_drop_one_imports.py
+          python3 -m unittest discover -s tests -p test_drop_one_imports.py -v
+          python3 -m unittest discover -s tests -p test_drop_one_imports_mutations.py -v
+      - name: ShadowPhaseBlindDescent statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_shadow_descent.py
+          python3 -m unittest discover -s tests -p test_shadow_descent.py -v
+          python3 -m unittest discover -s tests -p test_shadow_phase_blind_descent_mutations.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py

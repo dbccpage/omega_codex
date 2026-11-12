@@ -1,10 +1,10 @@
 # A finite Fisher form and its exact change (fourth slice of the three-principles study)
 
-Module: `lean4/WitnessedDifference/DiscreteFisher.lean`, DAG node DER-333.
+Module: `lean4/WitnessedDifference/DiscreteFisher.lean`, DAG node DER-336.
 Receipt: `docs/wdp_discrete_fisher_verification.json` (26 theorems; 2 use no axiom, 4 use
 `propext`, 20 use `propext` and `Quot.sound`).
 Finite check: `scripts/check_discrete_fisher.py`, label FINITE_COMPUTATION.
-Owed: OWE-112.
+Owed: OWE-116.
 
 This is the fourth slice of the study "Three action principles, one witness?" (2026-11-12).
 It takes one term of one equation of Smolin's 2015 paper and asks what it says on a finite

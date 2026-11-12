@@ -1,0 +1,322 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+  "source_sha256": "92b5b8bba0f185a065f3db781f1125b7a790fd2916a9375cdbfec5fc106eaeff",
+  "direct_imports": {
+    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 80,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "two_tri_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_tri": [
+      "propext",
+      "Quot.sound"
+    ],
+    "K_eq_carrierDimK": [
+      "propext",
+      "Quot.sound"
+    ],
+    "poly_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dimension_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_d_two_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "K_mul_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "K_trivial_factor": [
+      "propext"
+    ],
+    "positive_parameter_selects_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der72_case": [
+      "propext",
+      "Quot.sound"
+    ],
+    "complex_K": [
+      "propext",
+      "Quot.sound"
+    ],
+    "complex_three_party": [
+      "propext",
+      "Quot.sound"
+    ],
+    "real_deficit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quaternion_excess": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_table": [],
+    "K_ge": [],
+    "no_real_carrier_of_dim_nine": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_quaternion_carrier_of_dim_36": [
+      "propext",
+      "Quot.sound"
+    ],
+    "real_qutrit_deficit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_kron": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_Y_symmetric": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta_symmetric_involution": [
+      "propext"
+    ],
+    "real_product_orthogonality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rho_gram": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normSqR_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rho_psd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rho_same_product_statistics": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rho_separated": [
+      "propext"
+    ],
+    "rho_eighth_pair": [
+      "propext"
+    ],
+    "hidden_direction_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "anticommute_XZ_forces_skew": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_real_pauli_y": [
+      "propext",
+      "Quot.sound"
+    ],
+    "real_solution_without_X": [
+      "propext"
+    ],
+    "gi_ext": [
+      "propext"
+    ],
+    "sigmaY_complex_witness": [
+      "propext"
+    ],
+    "witness_on_product": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gtr4_outer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gtr4_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gtr4_nsmul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witness_nonneg_on_mixtures": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bell_not_separable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bell_mixture_collision": [
+      "propext"
+    ],
+    "product_coeffDet_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_table_entangled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "catalogue_exclusion_not_entanglement": [
+      "propext"
+    ],
+    "table_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cone_countermodels": [
+      "propext"
+    ],
+    "swap_block_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "calibration_countermodels": [
+      "propext"
+    ],
+    "ptrace_localB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ptraceW_scalar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_signalling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ptraceB_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ptraceW_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ptraceB_kraus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_signalling_channel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det_coeffU": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_det_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det_gsmul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "psiU_product_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "concurrence_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pythagorean_phase": [
+      "propext"
+    ],
+    "det2_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det2_transpose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det_local_action": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_ops_keep_product_det": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase_gate_entangles": [
+      "propext",
+      "Quot.sound"
+    ],
+    "additive_int_linear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "smul_left_of_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "smul_right_of_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bool_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "additive_kronecker_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "embed_eq_tensor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dumpRight_rival": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gateLeft_rival": [
+      "propext"
+    ],
+    "sumRival_not_covariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tensor_covariant": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

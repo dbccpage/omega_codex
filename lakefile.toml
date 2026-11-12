@@ -305,6 +305,17 @@ roots = [
   "WitnessedDifference.LeibnizianGraph",
   # Fourth slice of the three-action-principles study (finite Fisher form of arXiv:1506.02938 eq. 31); new statements, core only, no Mathlib.
   "WitnessedDifference.DiscreteFisher",
+  # Morphism classes (DER-335) and the beginning (DER-333); core only.
+  "WitnessedDifference.MorphismClasses",
+  "WitnessedDifference.Beginning",
+  # TFQM and PFP Rust integration wave T2a (DER-257–263); core only.
+  "WitnessedDifference.TsirelsonOperatorSOS",
+  "WitnessedDifference.NoCloningStorage",
+  "WitnessedDifference.LocalTomographyTensor",
+  "WitnessedDifference.PauliStrings",
+  "WitnessedDifference.CarJordanWigner",
+  "WitnessedDifference.DropOneImports",
+  "WitnessedDifference.ShadowPhaseBlindDescent",
   # 19L57G1 admission_sign_shadow ASS-01..03 on the DER-02 torsor; core only.
   "WitnessedDifference.ExchangeSignCharacter",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.

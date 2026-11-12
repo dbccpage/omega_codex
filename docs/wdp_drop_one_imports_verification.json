@@ -1,0 +1,177 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DropOneImports.lean",
+  "source_sha256": "fdfde8948855484b8229376f98bca704d95f4428fa20f0b831bdb9b85a3e0476",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+    "lean4/WitnessedDifference/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "lean4/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+    "lean4/WitnessedDifference/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 52,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "gnorm_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gi_mul_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gi_sq_eq_int_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gi_sq_eq_neg_int_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bool_swap_no_square_root": [],
+    "bool_identity_square_roots": [],
+    "rational_swap_no_square_root": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussian_half_steps": [],
+    "gaussian_swap_square_roots": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interpolants_square_to_scaled_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interpolants_differ": [],
+    "zeta8_quarter_step": [],
+    "f3_gram": [],
+    "f3_inner": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f3_preserves_transition_probability": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f3_ray_inducer_is_multiple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scaled_f3_not_unitary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f3_not_induced_by_unitary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f3_not_induced_by_antilinear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orthogonal_calibration": [
+      "propext",
+      "Quot.sound"
+    ],
+    "condConj_involutive": [
+      "propext"
+    ],
+    "condConj_coordinate_norms": [
+      "propext"
+    ],
+    "condConj_swap": [],
+    "condConj_real_probe": [
+      "propext"
+    ],
+    "orthogonal_norm_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "condConj_orthogonality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "condConj_ray": [
+      "propext",
+      "Quot.sound"
+    ],
+    "condConj_countermodel_values": [],
+    "condConj_calibrated_not_linear": [],
+    "stretch_changes_transition_probability": [],
+    "collapse_not_invertible": [],
+    "collapse_mass_shadow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_dilations": [],
+    "dilation_census": [
+      "propext"
+    ],
+    "inner_derivation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "commutator_is_derivation": [],
+    "hamiltonian_generator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hamiltonian_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_and_dual_zero_divisors": [],
+    "split_dual_no_root_of_minus_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "complex_structure_vs_sign": [],
+    "cx_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cx_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cx_embedding": [
+      "propext"
+    ],
+    "gaussian_ring_endo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conj_ring_endo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realification_centralizer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "noncommuting_root_of_minus_one": [],
+    "commutes_J_iff_cx": [
+      "propext"
+    ],
+    "realify_laws": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realify_image": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

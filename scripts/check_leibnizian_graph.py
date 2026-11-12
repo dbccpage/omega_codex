@@ -19,7 +19,14 @@ What is computed (exact integers and fractions throughout, no floating point).
     k = 0..2n, from the vertex.
     For n <= 6 connected graphs: how often each reading separates all vertices, and
     whether "separates all" ever holds for a graph with a symmetry (it must not).
- 4. A 12-vertex graph with 3 neighbours at every vertex, given by its edge list below.
+ 4. Regression (review of 2026-11-12), the path 0 - 1 - 2: the relative indifferences, and
+    the absolute indifference read two ways. Reading "total" (IsR of the Lean module): every
+    other vertex has a relative indifference, and R_i is the largest. Reading "partial" (the
+    definition before the review): R_i is the largest of the relative indifferences that
+    exist. Checked: K_01 = K_10 = K_12 = K_21 = 1, K_02 and K_20 do not exist, the total
+    reading refuses an absolute indifference to both ends, and the partial reading gives
+    each end the value 1.
+ 5. A 12-vertex graph with 3 neighbours at every vertex, given by its edge list below.
     Checked by search: 18 edges, 3 neighbours each, connected, identity the only symmetry,
     every pair told apart. Reported: the number of parts under readings A and B.
 
@@ -29,7 +36,7 @@ i to j, are one-to-one and onto, and keep adjacency. Cost measure: the least m a
 such map exists.
 
 Negative cases, each must be refused: "every connected graph on 6 vertices has every pair
-told apart"; "some connected graph on 2..5 vertices has every pair told apart" is
+told apart"; "an end of the path 0 - 1 - 2 has an absolute indifference"; "some connected graph on 2..5 vertices has every pair told apart" is
 reported as found or not found, not assumed; "reading A separates the vertices of the
 12-vertex graph"; "V' exceeds n for some graph".
 
@@ -155,6 +162,30 @@ TWELVE = [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9)
           (10, 11), (11, 0), (0, 7), (1, 11), (2, 10), (3, 5), (4, 9), (6, 8)]
 
 
+def absolute_indifference(k, n, i, total=True):
+    """R_i from the table of relative indifferences k, or None. With total=True every other
+    vertex must have a relative indifference with i; with total=False the largest of those
+    that exist is taken."""
+    values = [k[(i, j)] for j in range(n) if j != i]
+    if total and any(v is None for v in values):
+        return None
+    present = [v for v in values if v is not None]
+    return max(present) if present else None
+
+
+def path3_regression():
+    n, adj = 3, adjacency(3, [(0, 1), (1, 2)])
+    k = {(i, j): relative_indifference(adj, i, j) for i in range(n) for j in range(n) if i != j}
+    row = {"relative_indifferences": {f"{i}{j}": v for (i, j), v in sorted(k.items())},
+           "total_reading": [absolute_indifference(k, n, i) for i in range(n)],
+           "partial_reading": [absolute_indifference(k, n, i, total=False) for i in range(n)]}
+    row["ok"] = (row["relative_indifferences"] == {"01": 1, "02": None, "10": 1, "12": 1,
+                                                    "20": None, "21": 1}
+                 and row["total_reading"][0] is None and row["total_reading"][2] is None
+                 and row["partial_reading"] == [1, 1, 1])
+    return row
+
+
 def run():
     report = {"per_n": {}, "work_units": 0}
     ok = True
@@ -191,7 +222,7 @@ def run():
             row["told_apart_but_reading_a_does_not_separate"] += told and not sep_a
             row["told_apart_but_reading_b_does_not_separate"] += told and not sep_b
             if told and n >= 2:
-                r = [max(k[(i, j)] for j in range(n) if j != i) for i in range(n)]
+                r = [absolute_indifference(k, n, i) for i in range(n)]
                 variety = sum(Fraction(1, x) for x in r)
                 if variety > n:
                     ok = False
@@ -219,6 +250,10 @@ def run():
             and twelve["asymmetric"] and twelve["told_apart"]):
         ok = False
 
+    report["path3_regression"] = path3 = path3_regression()
+    if not path3["ok"]:
+        ok = False
+
     six = report["per_n"]["6"]
     report["negative_cases"] = {
         "every_connected_graph_on_6_told_apart":
@@ -226,6 +261,9 @@ def run():
         "reading_a_separates_the_12_vertex_graph":
             "REFUSED" if twelve["parts_reading_a"] < 12 else "NOT REFUSED",
         "variety_exceeds_n": "REFUSED" if ok else "NOT REFUSED",
+        "absolute_indifference_for_an_end_of_the_path_0_1_2":
+            "REFUSED" if path3["total_reading"][0] is None and path3["total_reading"][2] is None
+            else "NOT REFUSED",
     }
     if "NOT REFUSED" in report["negative_cases"].values():
         ok = False
