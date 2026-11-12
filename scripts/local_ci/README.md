@@ -68,11 +68,11 @@ nothing more. An unselected check has not been run.
 
 ## Images and disk
 
-| Target | Contents | Approx. size over `python:3.12-slim` |
+| Target | Contents | Measured size |
 |---|---|---|
-| `omega-ci:py` | git, pytest, numpy, the selector | ~60 MB |
-| `omega-ci:lean` | `py` + the Lean 4.33.0 release tarball (no elan, no Mathlib) | ~1.2 GB |
-| `omega-ci:rust` | `py` + Rust 1.99.0 minimal profile | ~0.6 GB |
+| `omega-ci:py` | `python:3.12-slim` (pinned by digest) plus git, the pinned pytest and numpy, and the selector | 448 MB |
+| `omega-ci:lean` | `py` plus the pinned Lean 4.33.0 tarball, without `Lean`/`Std` libraries, static libs and `.ilean` files (this repo imports only `Init`) | not yet built; the untrimmed release gave 4.3 GB |
+| `omega-ci:rust` | `py` plus Rust 1.99.0, minimal profile | not yet built |
 
 Each image is built the first time a change needs it.
 
