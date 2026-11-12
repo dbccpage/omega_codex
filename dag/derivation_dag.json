@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 401 derived results (checked by 8200 constructive Lean 4.33.0 theorems across 288 modules with 100% theorem coverage and Python 3 standard-library check scripts), 68 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 402 derived results (checked by 8234 constructive Lean 4.33.0 theorems across 289 modules with 100% theorem coverage and Python 3 standard-library check scripts), 68 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 63 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 479-node derivation DAG is explicitly typed as DERIVED (401), OWED (68), or IMAGINED (10), all 8200 theorems across 288 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 480-node derivation DAG is explicitly typed as DERIVED (402), OWED (68), or IMAGINED (10), all 8234 theorems across 289 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 401,
+      "count": 402,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -2934,6 +2934,16 @@
       "module": "WitnessedDifference.LeibnizianGraph",
       "source": "lean4/WitnessedDifference/LeibnizianGraph.lean",
       "receipt": "docs/wdp_leibnizian_graph_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.MorphismClasses",
+      "source": "lean4/WitnessedDifference/MorphismClasses.lean",
+      "receipt": "docs/wdp_morphism_classes_verification.json",
       "theorems_checked": 34,
       "allowed_axioms": [
         "Quot.sound",
@@ -33644,6 +33654,74 @@
           "docs/wdp_leibnizian_graph.md"
         ]
       }
+    },
+    {
+      "id": "DER-335",
+      "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object",
+      "statement": "In lean4/WitnessedDifference/MorphismClasses.lean (a core-only reconstruction of 19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b, file research/s9_obligations/lean/S9Obligations/MorphismClasses.lean, claim registry unit L57-research-18; formal distinctions only, none an operational specification or a performed witnessing). Declared setting, supplied and not derived: candidates are pointed relations on Bool with an asserted pair; objects of the primary class are carriers with a relation, two points and the pair asserted, with no irreflexivity and equal points allowed, and objects of the secondary class are those with an irreflexive relation; a class of maps is a subset of the menu P (points preserved), E (edges preserved), NE (non-edges preserved, in the not-to-not form), I (injective), S (surjective); a candidate is initial for a class when every object, on every carrier, has exactly one map of the class from it. Result over the 32 classes: over the primary object class a class leaves some candidate initial exactly when it contains P, contains neither I nor S, and does not contain both E and NE, that is, exactly for {P}, {P,E} and {P,NE} (admits_primary_iff, admits_primary_exactly); over the secondary object class exactly when it contains P, does not contain S and does not contain both E and NE, that is, for those three and the same with I added (admits_secondary_iff, admits_secondary_exactly). Per class over the primary object class: for {P} a candidate is initial exactly when its two points differ (initial_P_iff); for {P,E} exactly when they differ and it asserts only its designated pair (initial_P_E_iff); for {P,NE} with a decidable candidate exactly when they differ and it asserts every pair (initial_P_NE_iff); for {P,E,NE} never (not_initial_P_E_NE). Countermodel objects: the one-point object with a loop against I and against NE with a non-edge (no_injection_into_point, non_edge_not_into_point), three points against S (no_surjection_onto_three, no_surjection_onto_three_irrefl), two disjoint copies of the candidate against classes without P (two_copies_not_unique, two_irrefl_copies_not_unique), and D2 and S2 against each other (S2_not_P_E_into_D2, D2_not_P_NE_into_S2, extra_edge_not_into_D2). Over irreflexive objects a point-preserving map out of a candidate pointed at two distinct points is injective (pointed_map_injective_of_irrefl). Overlap with DER-102, stated: D2_initial_P_E is d2_initial and S2_not_P_E_into_D2 is s2_no_hom_to_d2 of PointedInitiality, restated in the unbundled form the classification needs. Bridge to DER-102, as equivalences of statements: Initial d2 of PointedInitiality holds exactly when the unbundled {P,E} cell of D2 holds (d2_initial_iff_P_E_cell), and its s2_no_hom_to_d2 holds exactly when the unbundled negative cell of S2 against D2 holds (s2_no_hom_iff_P_E_cell); the cells keep their own proofs. Scope: the declared menu, the two declared object classes and candidates on Bool; nothing is said about other conditions, other object classes or other candidate carriers; for {P} the initial candidate is not unique; no cost measure occurs. Admissions: S0_lean_core_host; the candidates, the menu and the object classes are declared parameters of the statements. Not carried: the bounded table of the source over objects of carrier at most 4; a derivation of the pointing, of the pair or of the two-element carrier.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/MorphismClasses.lean",
+        "lean_module": "WitnessedDifference.MorphismClasses",
+        "receipt_json": "docs/wdp_morphism_classes_verification.json",
+        "lean_theorems": [
+          "not_both",
+          "injective_of_ne",
+          "D2_witness",
+          "D2_irrefl",
+          "S2_irrefl",
+          "irrefl_witness_ne",
+          "two_element_pointed_map_unique",
+          "D2_initial_P_E",
+          "FULL2_initial_P_NE",
+          "no_injection_into_point",
+          "no_surjection_onto_three",
+          "two_copies_not_unique",
+          "diagonal_candidate_not_pointed_into_D2",
+          "extra_edge_not_into_D2",
+          "non_edge_not_into_point",
+          "pointed_map_injective_of_irrefl",
+          "two_element_initial_P_I_irrefl",
+          "D2_initial_P_E_I_irrefl",
+          "S2_initial_P_NE_irrefl",
+          "S2_initial_P_NE_I_irrefl",
+          "S2_not_P_E_into_D2",
+          "D2_not_P_NE_into_S2",
+          "no_surjection_onto_three_irrefl",
+          "two_irrefl_copies_not_unique",
+          "initial_P_iff",
+          "initial_P_E_iff",
+          "initial_P_NE_iff",
+          "not_initial_P_E_NE",
+          "admits_primary_iff",
+          "admits_primary_exactly",
+          "admits_secondary_iff",
+          "admits_secondary_exactly",
+          "d2_initial_iff_P_E_cell",
+          "s2_no_hom_iff_P_E_cell"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_morphism_classes.py",
+          "tests/test_check_morphism_classes.py",
+          "tests/test_morphism_classes_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_morphism_classes.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -42544,6 +42622,18 @@
       "to": "OWE-115",
       "kind": "motivates_bridge",
       "note": "only V' <= n is stated; large-n statements and the other variety are open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-335",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-102",
+      "to": "DER-335",
+      "kind": "derives",
+      "note": "imports PointedInitiality and uses its candidates D2 and S2 and its predicate Irrefl; two cells restate d2_initial and s2_no_hom_to_d2 in the unbundled form of the menu, and the conditions NE, I, S, the irreflexive object class and the classification over 32 classes are added; two equivalences tie those cells to the bundled statements of PointedInitiality"
     }
   ],
   "admissions_catalog": {

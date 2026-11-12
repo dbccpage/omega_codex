@@ -11904,3 +11904,60 @@ _LEIBNIZIAN_GRAPH_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_LEIBNIZIAN_GRAPH_ADV1)
 ADV2_WDP_NODES.update(_LEIBNIZIAN_GRAPH_ADV2)
+
+
+# 19L57G1 S9.2 morphism classes (2026-11-11): one node, reconstruction.
+_MORPHISM_CLASSES_ADV1 = {
+    "DER-335": {
+        "soundness": "Verified across 34 Lean theorems in WitnessedDifference.MorphismClasses; 25 report no axioms, 8 report propext and Quot.sound, and 1 reports Quot.sound alone. The classification statements quantify over every class, every candidate relation on Bool and every object on every carrier. Checked before registration: 30 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the legacy library import is replaced by PointedInitiality, two cited cells are established directly, three statements lose a hypothesis the direct proof does not use, and the docstrings no longer refer to the bounded table; docs/wdp_morphism_classes.md lists the differences and the axioms the receipt reports.",
+        "boundaries_assumptions": "Admissions and declared parameters: S0_lean_core_host; candidates on Bool with an asserted pair; the menu of five conditions; the two object classes; decidability of the candidate in one direction of one statement. Not carried or left open: other conditions on maps, other object classes, candidates on other carriers, the bounded table of the source.",
+        "missing_unit": "Unit: (1) The per-class characterisations over the secondary object class as equivalences, which the source states only as positive cells; (2) the same classification for candidates on a three-point carrier.",
+        "missing_integration": "Integration: Seam test connecting DER-102 to DER-335 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_morphism_classes_verification.json.",
+        "missing_mutation": "Mutation: Extend the 30 statement mutants in tests/test_morphism_classes_mutations.py with mutants of MClass.Cond and of InitialSecondary, which need hand-built initiality proofs as witnesses.",
+    },
+}
+
+_MORPHISM_CLASSES_ADV2 = {
+    "DER-335": {
+        "id": "DER-335",
+        "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object",
+        "current_coverage": {
+            "lean_theorems_count": 34,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_morphism_classes.py",
+                "tests/test_check_morphism_classes.py",
+                "tests/test_morphism_classes_mutations.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of the five conditions on single maps at carrier size four.",
+            "Boundary unit tests of the candidates pointed twice at one point.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-102.",
+            "Receipt integration tests on docs/wdp_morphism_classes_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_morphism_classes_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Definition mutants of the class conditions with hand-built witnesses.",
+            "Lean theorem removal tests on WitnessedDifference.MorphismClasses.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_MORPHISM_CLASSES_ADV1)
+ADV2_WDP_NODES.update(_MORPHISM_CLASSES_ADV2)

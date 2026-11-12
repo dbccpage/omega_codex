@@ -21,12 +21,12 @@ class DerivationDagTests(unittest.TestCase):
     def test_canonical_dag_validates(self) -> None:
         summary = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(summary["valid"])
-        self.assertEqual(summary["total_nodes"], 479)
-        self.assertEqual(summary["total_edges"], 1483)
-        self.assertEqual(summary["requires_admission_edges"], 594)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 401, "OWED": 68, "IMAGINED": 10})
-        self.assertEqual(summary["lean_modules_verified"], 288)
-        self.assertEqual(summary["total_lean_theorems"], 8200)
+        self.assertEqual(summary["total_nodes"], 480)
+        self.assertEqual(summary["total_edges"], 1485)
+        self.assertEqual(summary["requires_admission_edges"], 595)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 402, "OWED": 68, "IMAGINED": 10})
+        self.assertEqual(summary["lean_modules_verified"], 289)
+        self.assertEqual(summary["total_lean_theorems"], 8234)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (
