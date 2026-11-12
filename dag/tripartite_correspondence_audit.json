@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 473 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 393 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 74 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 480 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 400 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 74 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 393 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 400 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 58 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
@@ -21,32 +21,32 @@
     ]
   },
   "summary": {
-    "total_nodes": 473,
-    "perfected_count": 393,
+    "total_nodes": 480,
+    "perfected_count": 400,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 74,
     "bucket_counts": {
-      "DERIVED": 400,
+      "DERIVED": 407,
       "OWED": 63,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 399,
+      "lean_verified": 406,
       "lean_partial": 3,
       "lean_missing": 71,
-      "python_verified": 414,
+      "python_verified": 421,
       "python_missing": 59,
-      "gated_nodes": 134,
-      "gated_execution_verified": 134,
+      "gated_nodes": 141,
+      "gated_execution_verified": 141,
       "rust_mechanized": 42,
-      "prose_documented": 473,
+      "prose_documented": 480,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 414
+      "nodes_with_ungated_checks": 421
     },
-    "lean_formalized_total_theorems": 8166,
-    "lean_formalized_total_modules": 287,
-    "python_unique_check_scripts": 207,
-    "python_mechanized_nodes_count": 414,
+    "lean_formalized_total_theorems": 8676,
+    "lean_formalized_total_modules": 294,
+    "python_unique_check_scripts": 226,
+    "python_mechanized_nodes_count": 421,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -444,7 +444,14 @@
     "DER-254",
     "DER-255",
     "DER-256",
-    "DER-331"
+    "DER-331",
+    "DER-257",
+    "DER-258",
+    "DER-259",
+    "DER-260",
+    "DER-261",
+    "DER-262",
+    "DER-263"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -47783,6 +47790,1153 @@
           "research_map_refs": [
             "N03",
             "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-257",
+      "code": "WDP-TSIRELSON-OPERATOR-SOS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Tsirelson by an Operator Sum of Hermitian Squares: Landau Identity and 8 - S^2 as Squares in Any Ring with a Star Map, the State Bound for Integer Positive Functionals, the Z[zeta_8] Certificate and the Parallelogram Form",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TsirelsonOperatorSOS",
+          "source_file": "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean",
+          "receipt_file": "docs/wdp_tsirelson_operator_sos_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 102,
+          "theorems": [
+            "add_zero",
+            "add_neg_cancel",
+            "neg_add_cancel_left",
+            "add_neg_cancel_left",
+            "add_left_comm",
+            "neg_eq_of_add_eq_zero",
+            "neg_neg",
+            "neg_add",
+            "add_right_cancel",
+            "mul_zero",
+            "zero_mul",
+            "neg_mul",
+            "mul_neg",
+            "star_zero",
+            "star_neg",
+            "par_atoms",
+            "cancel_pair",
+            "mid_swap",
+            "par_involutions",
+            "sum_diff",
+            "diff_sum",
+            "landau_identity",
+            "pair_comm",
+            "chsh_sos_eight",
+            "star_chsh",
+            "star_sos_words",
+            "tsirelson_sos",
+            "sqrt2_square",
+            "chsh_sqrt2_sos",
+            "nsmul_mul",
+            "mul_nsmul",
+            "star_nsmul",
+            "map_zero",
+            "map_neg",
+            "map_nsmul",
+            "one_nonneg",
+            "nsmul_sq",
+            "nsmul_cross",
+            "quad_minus",
+            "quad_plus",
+            "quad_int",
+            "cauchy_schwarz",
+            "map_eight",
+            "tsirelson_state_square",
+            "tsirelson_state_value",
+            "pr_value_refused",
+            "add_a",
+            "add_b",
+            "add_c",
+            "add_d",
+            "mul_a",
+            "mul_b",
+            "mul_c",
+            "mul_d",
+            "mat2_ext",
+            "star_a",
+            "star_b",
+            "star_c",
+            "star_d",
+            "classical_values",
+            "pauli_settings",
+            "pauli_commutators_nonzero",
+            "bell\u03c6_pos",
+            "pauli_square_tight",
+            "pauli_sos",
+            "perm_settings",
+            "perm_words_differ",
+            "perm_sos",
+            "hermiticity_needed",
+            "rational_instance",
+            "non_involution_breaks_landau",
+            "noncommuting_legs_break_landau",
+            "pr_box_exceeds",
+            "add_assoc",
+            "add_comm",
+            "zero_add",
+            "neg_add_cancel",
+            "mul_assoc",
+            "one_mul",
+            "mul_one",
+            "mul_add",
+            "add_mul",
+            "mul_comm",
+            "sqrt2_pauli_sos",
+            "s2_facts",
+            "zeta8_settings",
+            "zeta8_landau",
+            "zeta8_sos",
+            "zeta8_sos_integral",
+            "zeta8_bell",
+            "zeta8_bridge",
+            "dot_add",
+            "dot_sub",
+            "parallelogram",
+            "quad_tsirelson",
+            "vector_tsirelson",
+            "vector_chsh_correlators",
+            "plane_cauchy_schwarz",
+            "l1_pr_control",
+            "linf_pr_control",
+            "l2_witness_tight",
+            "parallelogram_needed"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_tsirelson_operator_sos_mutations.py",
+            "scripts/check_tsirelson_sos.py",
+            "tests/test_tsirelson_sos.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_tsirelson_operator_sos_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_tsirelson_operator_sos_mutations.json",
+              "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+              "tests_run": 4,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_tsirelson_sos.py",
+            "tests/test_tsirelson_sos.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-258",
+      "code": "WDP-NO-CLONING-CLASSICAL-STORAGE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "No-Cloning Gram Obstruction over Z[i], Additive and Six-State No-Cloning, and the Sharp 3/4 Bound for Classical Storage of a Qubit",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.NoCloningStorage",
+          "source_file": "lean4/WitnessedDifference/NoCloningStorage.lean",
+          "receipt_file": "docs/wdp_no_cloning_storage_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 52,
+          "theorems": [
+            "gnorm_gmul",
+            "gnorm_eq_zero",
+            "gmul_eq_zero",
+            "gram_cases",
+            "idempotent_cases",
+            "gzero_gadd",
+            "gadd_assoc",
+            "ip_append",
+            "ip_smul",
+            "length_smul",
+            "ip_tensor",
+            "ip_self_parts",
+            "ip_self_eq_zero",
+            "ip_zero_left",
+            "ip_conj",
+            "ip_vsub",
+            "vsub_zero_eq",
+            "no_cloning_gram",
+            "no_cloning_pair",
+            "conj_mul_self",
+            "gmul_real",
+            "gnorm_gconj",
+            "scalar_clone_gram",
+            "no_cloning_up_to_scalar",
+            "pair_50_34_values",
+            "pair_50_34_not_clonable",
+            "pair_50_34_not_clonable_up_to_scalar",
+            "cnot_clones_basis",
+            "additive_copy_forced",
+            "cnot_instance",
+            "basisCloner_not_injective",
+            "copy_broadcasts_not_clones",
+            "xz_completeness_and_clone_defect",
+            "no_additive_xz_cloner",
+            "three_states_clonable",
+            "cloneZ_facts",
+            "six_state_overlaps",
+            "six_state_census",
+            "le_square_endpoint",
+            "total_cons",
+            "total_aux",
+            "storage_gap_identity",
+            "slack_nonneg",
+            "slackSum_nonneg",
+            "storage_bound",
+            "identity_storage_not_classical",
+            "z_storage_attains",
+            "rotated_storage_attains",
+            "refined_storage_attains",
+            "y_storage_margin",
+            "storage_refusals",
+            "mixedTrace_no_common_E"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_no_cloning_storage_mutations.py",
+            "scripts/check_no_cloning_storage.py",
+            "tests/test_no_cloning_storage.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_no_cloning_storage_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_no_cloning_storage_mutations.json",
+              "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+              "tests_run": 4,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_no_cloning_storage.py",
+            "tests/test_no_cloning_storage.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-259",
+      "code": "WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Local-Tomography Dimension Identity for All n, m, the Real Y (x) Y Witness, Pauli Y Needs i, Bell Witness and Entangling Phase over Z[i], No Signalling, Tensor-Premise Countermodels, and the Kronecker Interface on Bool x Bool",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LocalTomographyTensor",
+          "source_file": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "receipt_file": "docs/wdp_local_tomography_tensor_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 80,
+          "theorems": [
+            "two_tri_int",
+            "two_tri",
+            "K_eq_carrierDimK",
+            "poly_identity",
+            "dimension_identity",
+            "int_d_two_sub",
+            "K_mul_iff",
+            "K_trivial_factor",
+            "positive_parameter_selects_two",
+            "der72_case",
+            "complex_K",
+            "complex_three_party",
+            "real_deficit",
+            "quaternion_excess",
+            "count_table",
+            "K_ge",
+            "no_real_carrier_of_dim_nine",
+            "no_quaternion_carrier_of_dim_36",
+            "real_qutrit_deficit",
+            "trace_kron",
+            "trace_Y_symmetric",
+            "delta_symmetric_involution",
+            "real_product_orthogonality",
+            "rho_gram",
+            "int_sq_nonneg",
+            "normSqR_nonneg",
+            "rho_psd",
+            "rho_same_product_statistics",
+            "rho_separated",
+            "rho_eighth_pair",
+            "hidden_direction_unique",
+            "anticommute_XZ_forces_skew",
+            "no_real_pauli_y",
+            "real_solution_without_X",
+            "gi_ext",
+            "sigmaY_complex_witness",
+            "witness_on_product",
+            "gtr4_outer",
+            "gtr4_add",
+            "gtr4_nsmul",
+            "witness_nonneg_on_mixtures",
+            "bell_not_separable",
+            "bell_mixture_collision",
+            "product_coeffDet_zero",
+            "uniform_table_entangled",
+            "catalogue_exclusion_not_entanglement",
+            "table_defect",
+            "cone_countermodels",
+            "swap_block_positive",
+            "calibration_countermodels",
+            "ptrace_localB",
+            "ptraceW_scalar",
+            "no_signalling",
+            "ptraceB_add",
+            "ptraceW_add",
+            "ptraceB_kraus",
+            "no_signalling_channel",
+            "det_coeffU",
+            "product_det_zero",
+            "det_gsmul",
+            "psiU_product_iff",
+            "concurrence_formula",
+            "pythagorean_phase",
+            "det2_mul",
+            "det2_transpose",
+            "gmul_comm",
+            "gmul_assoc",
+            "det_local_action",
+            "local_ops_keep_product_det",
+            "phase_gate_entangles",
+            "additive_int_linear",
+            "smul_left_of_add",
+            "smul_right_of_add",
+            "bool_expand",
+            "additive_kronecker_unique",
+            "embed_eq_tensor",
+            "dumpRight_rival",
+            "gateLeft_rival",
+            "sumRival_not_covariant",
+            "tensor_covariant"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_local_tomography_tensor_mutations.py",
+            "scripts/check_local_tomography.py",
+            "tests/test_local_tomography.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_local_tomography_tensor_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_local_tomography_tensor_mutations.json",
+              "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+              "tests_run": 5,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_local_tomography.py",
+            "tests/test_local_tomography.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-260",
+      "code": "PFP-TFQM-PAULI-STRING-CARRIER",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Pauli Strings over Bool with Phases in Fin 4: Faithful Signed-Monomial Action, Symplectic Commutation Sign and Group Laws for Every Length",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PauliStrings",
+          "source_file": "lean4/WitnessedDifference/PauliStrings.lean",
+          "receipt_file": "docs/wdp_pauli_strings_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 38,
+          "theorems": [
+            "xorL_comm",
+            "xorL_assoc",
+            "length_xorL",
+            "length_xorL_eq",
+            "xorL_self",
+            "xorL_zero_left",
+            "xorL_zero_right",
+            "dot_comm",
+            "dot_zero_left",
+            "dot_zero_right",
+            "dot_xorL_right",
+            "dot_xorL_left",
+            "dot_ones",
+            "dot_ext",
+            "act_smul",
+            "act_neg",
+            "pauli_ext",
+            "mul_swap",
+            "commute_of_symp_false",
+            "anticommute_of_symp_true",
+            "anticommute_ne",
+            "symp_comm",
+            "act_mul",
+            "act_faithful",
+            "sized_mul",
+            "sized_ident",
+            "mul_assoc",
+            "mul_ident_left",
+            "mul_ident_right",
+            "mul_self",
+            "adj_eq_self_iff",
+            "symp_mul_right",
+            "symp_mul_left",
+            "y_eq_i_x_z",
+            "single_qubit_table",
+            "single_qubit_hermitian",
+            "y_matrix",
+            "carrier_fixtures"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_pauli_strings_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_pauli_strings_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_pauli_strings_mutations.json",
+              "commit": "00c4181e17cb196052da93fb4dbf027c15b62112",
+              "tests_run": 4,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-261",
+      "code": "PFP-TFQM-CAR-JORDAN-WIGNER-PARITY",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "CAR and Jordan-Wigner Parity for Every Number of Modes on Pauli Strings, with Stringless and Superselection Countermodels and the Star-Graph Exchange Sign",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.CarJordanWigner",
+          "source_file": "lean4/WitnessedDifference/CarJordanWigner.lean",
+          "receipt_file": "docs/wdp_car_jordan_wigner_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 66,
+          "theorems": [
+            "jw_sized",
+            "parityString_sized",
+            "jw_top",
+            "symp_consZ",
+            "jw_symp",
+            "herm_consZ",
+            "jw_herm",
+            "jw_hermitian",
+            "jw_mul_self",
+            "jw_anticomm",
+            "jw_clifford",
+            "mul_consZ",
+            "smul_consI",
+            "localParity_eq",
+            "mul_consI",
+            "foldr_consI",
+            "foldr_congr_mem",
+            "parityProd_eq",
+            "parity_act",
+            "parity_hermitian",
+            "parity_sq",
+            "parity_anticomm",
+            "parity_comm_bilinear",
+            "allBits_length",
+            "mem_allBits",
+            "sector_counts",
+            "even_sector_card",
+            "odd_sector_card",
+            "op_nil",
+            "comp_succ",
+            "antiCancel_pre",
+            "antiCancel_symm",
+            "car_zero_succ",
+            "car_anticommute_ne",
+            "car_square_zero",
+            "car_mixed_eq",
+            "val_antiCancel",
+            "car_matrix",
+            "car_matrix_same",
+            "number_op",
+            "low_cre_transpose",
+            "act_consZ",
+            "two_lowering",
+            "two_raising",
+            "lowering_gauss",
+            "raising_gauss",
+            "jw_words",
+            "one_mode_fixture",
+            "clifford_failure_none",
+            "stringless_first_failure",
+            "single_mode_car",
+            "superselection_countermodel",
+            "rho_psd",
+            "one_mode_matrix",
+            "op_fixtures",
+            "matOf_comp_two",
+            "matOf_comp_three",
+            "two_mode_car",
+            "mask_rule_matches",
+            "fock_sign_fixtures",
+            "star_exchange",
+            "star_is_tree",
+            "star_gauge_invariant",
+            "y_junction_exchange",
+            "path_order_preserved",
+            "path_no_exchange"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_car_jordan_wigner_mutations.py",
+            "scripts/check_car_jordan_wigner.py",
+            "tests/test_car_jordan_wigner.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_car_jordan_wigner_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_car_jordan_wigner_mutations.json",
+              "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+              "tests_run": 4,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_car_jordan_wigner.py",
+            "tests/test_car_jordan_wigner.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N20",
+            "N23",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-262",
+      "code": "WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Drop-One Witnesses for the Dynamics and Field Imports: Four Gaussian Half Steps of the Toggle and None over Q, a Transition-Preserving F3 Induced by No Unitary, a Conditional-Conjugation Ray Countermodel, Four Collapse Dilations, Inner Derivations at d = 2, the Complex Carrier and Realification",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.DropOneImports",
+          "source_file": "lean4/WitnessedDifference/DropOneImports.lean",
+          "receipt_file": "docs/wdp_drop_one_imports_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 52,
+          "theorems": [
+            "gnorm_mul",
+            "gnorm_eq_zero",
+            "gi_mul_eq_zero",
+            "gi_sq_eq_int_sq",
+            "gi_sq_eq_neg_int_sq",
+            "bool_swap_no_square_root",
+            "bool_identity_square_roots",
+            "rational_swap_no_square_root",
+            "gaussian_half_steps",
+            "gaussian_swap_square_roots",
+            "interpolants_square_to_scaled_swap",
+            "interpolants_differ",
+            "zeta8_quarter_step",
+            "f3_gram",
+            "f3_inner",
+            "f3_preserves_transition_probability",
+            "f3_ray_inducer_is_multiple",
+            "scaled_f3_not_unitary",
+            "f3_not_induced_by_unitary",
+            "f3_not_induced_by_antilinear",
+            "orthogonal_calibration",
+            "condConj_involutive",
+            "condConj_coordinate_norms",
+            "condConj_swap",
+            "condConj_real_probe",
+            "orthogonal_norm_balance",
+            "condConj_orthogonality",
+            "condConj_ray",
+            "condConj_countermodel_values",
+            "condConj_calibrated_not_linear",
+            "stretch_changes_transition_probability",
+            "collapse_not_invertible",
+            "collapse_mass_shadow",
+            "four_dilations",
+            "dilation_census",
+            "inner_derivation",
+            "commutator_is_derivation",
+            "hamiltonian_generator",
+            "hamiltonian_unique",
+            "split_and_dual_zero_divisors",
+            "split_dual_no_root_of_minus_one",
+            "complex_structure_vs_sign",
+            "cx_mul",
+            "cx_add",
+            "cx_embedding",
+            "gaussian_ring_endo",
+            "conj_ring_endo",
+            "realification_centralizer",
+            "noncommuting_root_of_minus_one",
+            "commutes_J_iff_cx",
+            "realify_laws",
+            "realify_image"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_drop_one_imports_mutations.py",
+            "scripts/check_drop_one_imports.py",
+            "tests/test_drop_one_imports.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_drop_one_imports_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_drop_one_imports_mutations.json",
+              "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+              "tests_run": 4,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_drop_one_imports.py",
+            "tests/test_drop_one_imports.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N23",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-263",
+      "code": "WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Classical Shadow and Phase-Blind Descent: Row-Sparse Descent over Int and Z[i], Population-Kernel Composition Defect, Phase Averages as Dephasing, l1 Contraction, Decoherence Residual, Instrument Forgetting and Lumpability",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ShadowPhaseBlindDescent",
+          "source_file": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "receipt_file": "docs/wdp_shadow_phase_blind_descent_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 120,
+          "theorems": [
+            "fsum_congr",
+            "fprod_congr",
+            "fsum_add",
+            "fsum_neg",
+            "fsum_sub",
+            "fsum_mul_left",
+            "fsum_mul_right",
+            "fsum_zero",
+            "fsum_nonneg",
+            "fsum_le",
+            "fsum_eq_zero_iff",
+            "single_le_fsum",
+            "fsum_ite_val",
+            "fsum_single",
+            "fsum_pick",
+            "fsum_comm",
+            "fprod_nonneg",
+            "fprod_mul",
+            "fprod_const",
+            "fprod_mark",
+            "fprod_eq_zero",
+            "lsum_add",
+            "lsum_mul_left",
+            "lsum_mul_right",
+            "lsum_const",
+            "lsum_congr",
+            "ext_castSucc",
+            "ext_last",
+            "fnSum_congr",
+            "fnSum_add",
+            "fnSum_mul_left",
+            "fnSum_const",
+            "fnSum_prod",
+            "fsum_mul_basis",
+            "mv_pairVec",
+            "sq_sum_of_sparse",
+            "descendsSq_of_rowSparse",
+            "pairVec_sameSquares",
+            "rowSparse_of_descendsSq",
+            "descendsSq_iff_rowSparse",
+            "hadamard_not_descends",
+            "gauss_norm_eq_zero",
+            "gauss_norm_mul",
+            "norm_sum_of_sparse",
+            "descendsG_of_rowSparseG",
+            "mvG_pairVecG",
+            "pairVecG_sameNorms",
+            "rowSparseG_of_descendsG",
+            "descendsG_iff_rowSparseG",
+            "i_twist_needed",
+            "pop_nonneg",
+            "rayEq_mv",
+            "pop_mv_of_rowSparse",
+            "descendsRay_of_rowSparse",
+            "rowSparse_of_descendsRay",
+            "descendsRay_iff_rowSparse",
+            "onesMat_descendsCross_not_rowSparse",
+            "population_action",
+            "popK_mul_of_colSparse",
+            "hadamard_population_composition_fails",
+            "rotation_population_composition_fails",
+            "two_mul_helper",
+            "int_one_pow",
+            "rademacher_sign_average",
+            "phase_average_readout",
+            "phase_average_inner_product",
+            "correlated_phase_keeps_cross_terms",
+            "fprod_mark_scale",
+            "fprod_pick",
+            "fprod_pick2",
+            "phase_coefficient",
+            "phase_average_dephases",
+            "iabs_nonneg",
+            "iabs_add_le",
+            "iabs_add_eq_iff",
+            "iabs_fsum_le",
+            "l1_additive_iff",
+            "iabs_mul_nonneg",
+            "stochastic_l1_contraction",
+            "averaging_kernel_strict",
+            "symmetric_double_sum",
+            "antisymmetric_double_sum",
+            "coarse_grain_residual",
+            "weak_decoherence_additive",
+            "weak_decoherence_not_tensor_stable",
+            "forget_law",
+            "colsum_mmul",
+            "local_instrument_keeps_marginal",
+            "adaptive_differs_from_each_continuation",
+            "adaptive_not_of_product_form",
+            "postselection_changes_marginal",
+            "lsum_append",
+            "lsum_map",
+            "lsum_finList",
+            "funWeight_nonneg",
+            "funWeight_total",
+            "mixture_of_functions_general",
+            "fsum_regroup",
+            "blockMass_total",
+            "report_state_iff",
+            "blockMass_push",
+            "findFin_spec",
+            "findFin_isSome",
+            "firstOf_hit",
+            "lumpT_of_first",
+            "lumpT_nonneg",
+            "blockRow_of_descends",
+            "lumpT_descends",
+            "descends_iff_lumpable",
+            "descends_markov_iff",
+            "blockRow_row_mass",
+            "quotient_forgetting_markov",
+            "signed_expectation_bound",
+            "shear_report_fixtures",
+            "column_shear_mass_not_stochastic",
+            "badLump_not_lumpable",
+            "signed_hidden_fair_report",
+            "normalisation_fibres_are_rays",
+            "same_normalisation_same_total",
+            "same_norm_iff_unit_factor"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_shadow_phase_blind_descent_mutations.py",
+            "scripts/check_shadow_descent.py",
+            "tests/test_shadow_descent.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_shadow_phase_blind_descent_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_shadow_phase_blind_descent_mutations.json",
+              "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+              "tests_run": 4,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_shadow_descent.py",
+            "tests/test_shadow_descent.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31",
+            "N33"
           ],
           "all_docs_exist": true
         }
