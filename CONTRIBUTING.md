@@ -27,6 +27,9 @@ The source-bound receipt in `docs/primitive_difference_verification.json` record
 
 ## Local commands
 
+Per-PR gate: run `local-gate run` (see `scripts/local_ci/README.md`). The only REQUIRED gates
+are `cargo build` for `code/rust` and `lake build`. Deeper checks are opt-in.
+
 From the repository root, with Lean/Elan available:
 
 ```text

@@ -42,7 +42,7 @@ from pathlib import Path
 ROOT = Path(os.environ.get("OMEGA_ROOT") or Path(__file__).resolve().parents[2])
 
 REPO_DIRS = ("lean4", "scripts", "docs", "dag", "code", "tests", "evidence", "audit", "atlas",
-             "research", "education")
+             "research", "education", "ci")
 PROSE_SUFFIXES = (".md", ".txt", ".pdf", ".tex", ".bib", ".png", ".jpg", ".svg", ".html")
 PY_ROOTS = ("scripts", "code/python/src", "code/python", "tests")
 BASE_DIRS = {*REPO_DIRS, *PY_ROOTS, "code/python/tests", "code/rust"}
