@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 497 Derivation DAG Nodes",
-  "generated_at": "2026-11-12T23:30:09.716206+00:00",
+  "generated_at": "2026-11-12T23:37:33.864614+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 497,
-    "perfected_nodes": 404,
+    "perfected_nodes": 408,
     "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 87,
+    "non_perfected_nodes": 83,
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2260,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1606,
     "total_missing_mutation_tests": 1868,
     "total_missing_test_items": 7514,
-    "existing_tests_with_sufficient_execution_evidence": 145,
-    "existing_tests_with_insufficient_execution_evidence": 30
+    "existing_tests_with_sufficient_execution_evidence": 149,
+    "existing_tests_with_insufficient_execution_evidence": 26
   },
   "nodes": {
     "DER-52": {
@@ -31323,7 +31323,7 @@
       "code": "LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool",
       "current_coverage": {
@@ -31379,8 +31379,8 @@
         {
           "check": "tests/test_located_cell_prices_mutations.py",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -31389,7 +31389,7 @@
       "code": "TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers",
       "current_coverage": {
@@ -31447,8 +31447,8 @@
         {
           "check": "tests/test_twoness_supply_mutations.py",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -31457,7 +31457,7 @@
       "code": "POINTING-EXTRACTION-UNIQUE-CHOICE",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table",
       "current_coverage": {
@@ -31514,8 +31514,8 @@
         {
           "check": "tests/test_pointing_extraction_mutations.py",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -31524,7 +31524,7 @@
       "code": "HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality",
       "current_coverage": {
@@ -31581,8 +31581,8 @@
         {
           "check": "tests/test_horn_above_point_converse_mutations.py",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },

@@ -972,7 +972,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         self.assertEqual(len(dag_ids), 497)
 
     def test_tier1_f12_perfected_nodes_exact_count_71(self):
-        self.assertEqual(self.audit["summary"]["perfected_count"], 404)
+        self.assertEqual(self.audit["summary"]["perfected_count"], 408)
 
     def test_tier1_f12_conditional_nodes_exact_enumeration_3(self):
         self.assertEqual(set(self.audit["conditionally_perfected_nodes"]), {"DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191"})
@@ -994,7 +994,8 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
             "OWE-48", "OWE-49", "OWE-50", "OWE-51", "OWE-52", "OWE-53",
             "OWE-54", "OWE-55", "OWE-56", "OWE-57", "OWE-58", "OWE-59",
             "OWE-60", "OWE-61", "OWE-62", "OWE-63", "OWE-110",
-            "OWE-111", "OWE-112", "OWE-113", "OWE-114", "OWE-115", "OWE-116"
+            "OWE-111", "OWE-112", "OWE-113", "OWE-114", "OWE-115", "OWE-116",
+            "OWE-200", "OWE-201", "OWE-202"
         }
         self.assertEqual(owed_ids, expected)
 
@@ -1317,7 +1318,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f10_mutation_dropping_single_admission_edge_fails(self):
         adm_edges = [e for e in self.dag["edges"] if e["kind"] == "requires_admission"]
         dropped = adm_edges[:-1]
-        self.assertEqual(len(dropped), 603)
+        self.assertEqual(len(dropped), 611)
 
     def test_tier2_f10_mutation_bucket_tampering_fails_closed(self):
         bad_buckets = {"DERIVED": 409, "OWED": 68, "IMAGINED": 10}
@@ -1332,7 +1333,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f10_mutation_duplicate_edge_introduction_fails(self):
         first = self.dag["edges"][0]
         dups = self.dag["edges"] + [first]
-        self.assertEqual(len(dups), 1537)
+        self.assertEqual(len(dups), 1566)
 
     # Feature 11 Mutation Cases
     def test_tier2_f11_mutation_source_sha256_tampering_fails(self):
@@ -1365,7 +1366,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f12_boundary_missing_bridge_obligation_fails(self):
         owed = {n["id"] for n in self.dag["nodes"] if n["bucket"] == "OWED"}
         dropped = owed - {"OWE-12"}
-        self.assertEqual(len(dropped), 68)
+        self.assertEqual(len(dropped), 71)
 
     def test_tier2_f12_boundary_inconsistent_perfected_status_fails(self):
         perf = set(self.audit["perfected_nodes"])
@@ -1549,7 +1550,7 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
         self.assertEqual(len(self.dag["edges"]), 1565)
 
         # Step 3: Tripartite correspondence sync
-        self.assertEqual(self.audit["summary"]["perfected_count"], 404)
+        self.assertEqual(self.audit["summary"]["perfected_count"], 408)
         self.assertEqual(self.audit["summary"]["conditionally_perfected_count"], 6)
         self.assertEqual(self.audit["summary"]["non_perfected_count"], 83)
 
@@ -1646,7 +1647,7 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
         wdp_lean_files = {
             f for f in dag_inventory_files if f.startswith("lean4/WitnessedDifference/")
         }
-        self.assertEqual(len(wdp_lean_files), 226)
+        self.assertEqual(len(wdp_lean_files), 230)
         for rel_path in wdp_lean_files:
             self.assertTrue((ROOT / rel_path).is_file(), f"Missing WDP Lean file on disk: {rel_path}")
 

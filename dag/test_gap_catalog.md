@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 497 | 100.0% |
-| Unconditionally Perfected Nodes | 404 | 81.3% |
+| Unconditionally Perfected Nodes | 408 | 82.1% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 87 | 17.5% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 83 | 16.7% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2260 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1606 | N/A |
 | Total Missing Mutation Test Prescriptions | 1868 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **7514** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 145 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 30 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 149 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 26 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
@@ -3549,7 +3549,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-400` — LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION: Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 37 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_located_cell_prices_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3589,13 +3589,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Mutants of the Setting fields of encO, encS, encTwo.
 
 **Existing Tests: Execution Evidence**:
-- `tests/test_located_cell_prices_mutations.py`: `GATED_NO_RECEIPT` (insufficient)
+- `tests/test_located_cell_prices_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
 #### `DER-401` — TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES: Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 34 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_twoness_supply_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3637,13 +3637,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Mutants of collapse and of the hypothesis of forward_property_holds_of_loop.
 
 **Existing Tests: Execution Evidence**:
-- `tests/test_twoness_supply_mutations.py`: `GATED_NO_RECEIPT` (insufficient)
+- `tests/test_twoness_supply_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
 #### `DER-402` — POINTING-EXTRACTION-UNIQUE-CHOICE: Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 14 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_pointing_extraction_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3684,13 +3684,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Mutants dropping totality or single-valuedness from UniqueChoice.
 
 **Existing Tests: Execution Evidence**:
-- `tests/test_pointing_extraction_mutations.py`: `GATED_NO_RECEIPT` (insufficient)
+- `tests/test_pointing_extraction_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
 #### `DER-403` — HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER: Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 14 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_horn_above_point_converse_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3731,7 +3731,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] A mutant weakening TransfersAbovePoint in the hypothesis.
 
 **Existing Tests: Execution Evidence**:
-- `tests/test_horn_above_point_converse_mutations.py`: `GATED_NO_RECEIPT` (insufficient)
+- `tests/test_horn_above_point_converse_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -23641,10 +23641,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
 | `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 4 | 4 | 2 | 4 | **14** |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-400` | `LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 37 | NO | 4 | 4 | 2 | 3 | **13** |
-| `DER-401` | `TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 34 | NO | 4 | 4 | 3 | 4 | **15** |
-| `DER-402` | `POINTING-EXTRACTION-UNIQUE-CHOICE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 14 | NO | 4 | 4 | 2 | 4 | **14** |
-| `DER-403` | `HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 14 | NO | 4 | 4 | 2 | 4 | **14** |
+| `DER-400` | `LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 37 | NO | 4 | 4 | 2 | 3 | **13** |
+| `DER-401` | `TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 34 | NO | 4 | 4 | 3 | 4 | **15** |
+| `DER-402` | `POINTING-EXTRACTION-UNIQUE-CHOICE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 14 | NO | 4 | 4 | 2 | 4 | **14** |
+| `DER-403` | `HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 14 | NO | 4 | 4 | 2 | 4 | **14** |
 | `OWE-200` | `SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-201` | `SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-202` | `SPINE-R1-UNORDERED-POINTING-EXTRACTION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |

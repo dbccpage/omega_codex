@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 497 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 404 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 87 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 497 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 408 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 83 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 404 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 408 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 67 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
@@ -22,9 +22,9 @@
   },
   "summary": {
     "total_nodes": 497,
-    "perfected_count": 404,
+    "perfected_count": 408,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 87,
+    "non_perfected_count": 83,
     "bucket_counts": {
       "DERIVED": 415,
       "OWED": 72,
@@ -37,7 +37,7 @@
       "python_verified": 429,
       "python_missing": 68,
       "gated_nodes": 149,
-      "gated_execution_verified": 145,
+      "gated_execution_verified": 149,
       "rust_mechanized": 42,
       "prose_documented": 494,
       "prose_missing": 3,
@@ -455,7 +455,11 @@
     "DER-261",
     "DER-262",
     "DER-263",
-    "DER-336"
+    "DER-336",
+    "DER-400",
+    "DER-401",
+    "DER-402",
+    "DER-403"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -546,10 +550,6 @@
     "OWE-114",
     "OWE-115",
     "OWE-116",
-    "DER-400",
-    "DER-401",
-    "DER-402",
-    "DER-403",
     "OWE-200",
     "OWE-201",
     "OWE-202"
@@ -49881,12 +49881,10 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: tests/test_located_cell_prices_mutations.py (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -49953,15 +49951,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "check": "tests/test_located_cell_prices_mutations.py",
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "docs/gated_execution_receipts/test_located_cell_prices_mutations.json",
+              "commit": "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+              "tests_run": 2,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
             }
           ],
           "ungated_checks": [
@@ -49999,12 +50005,10 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: tests/test_twoness_supply_mutations.py (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -50069,15 +50073,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "check": "tests/test_twoness_supply_mutations.py",
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "docs/gated_execution_receipts/test_twoness_supply_mutations.json",
+              "commit": "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+              "tests_run": 2,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
             }
           ],
           "ungated_checks": [
@@ -50116,12 +50128,10 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: tests/test_pointing_extraction_mutations.py (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -50166,15 +50176,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "check": "tests/test_pointing_extraction_mutations.py",
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "docs/gated_execution_receipts/test_pointing_extraction_mutations.json",
+              "commit": "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+              "tests_run": 2,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
             }
           ],
           "ungated_checks": [
@@ -50212,12 +50230,10 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: tests/test_horn_above_point_converse_mutations.py (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -50262,15 +50278,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "check": "tests/test_horn_above_point_converse_mutations.py",
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "docs/gated_execution_receipts/test_horn_above_point_converse_mutations.json",
+              "commit": "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+              "tests_run": 2,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
             }
           ],
           "ungated_checks": [

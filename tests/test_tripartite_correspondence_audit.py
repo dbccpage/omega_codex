@@ -53,15 +53,15 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
         self.assertEqual(self.audit["schema_version"], "1.0.0")
         summary = self.audit["summary"]
         self.assertEqual(summary["total_nodes"], 497)
-        self.assertEqual(summary["perfected_count"], 404)
+        self.assertEqual(summary["perfected_count"], 408)
         self.assertEqual(summary["conditionally_perfected_count"], 6)
         self.assertEqual(summary["non_perfected_count"], 83)
         self.assertEqual(summary["bucket_counts"], {"DERIVED": 415, "OWED": 72, "IMAGINED": 10})
         self.assertEqual(summary["lean_formalized_total_theorems"], 8904)
         self.assertEqual(summary["lean_formalized_total_modules"], 302)
-        self.assertEqual(summary["python_unique_check_scripts"], 239)
+        self.assertEqual(summary["python_unique_check_scripts"], 243)
         self.assertTrue(summary["rust_verified"])
-        self.assertEqual(summary["rust_files_present"], 5)
+        self.assertEqual(summary["rust_files_present"], 12)
         self.assertEqual(summary["rust_mechanized_nodes_count"], 42)
 
     def test_node_set_parity_with_dag(self) -> None:
@@ -73,7 +73,7 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
         cond_perfected = set(self.audit["conditionally_perfected_nodes"])
         non_perfected = set(self.audit["non_perfected_nodes"])
 
-        self.assertEqual(len(perfected), 404)
+        self.assertEqual(len(perfected), 408)
         self.assertEqual(len(cond_perfected), 6)
         self.assertEqual(len(non_perfected), 83)
         self.assertEqual(perfected | cond_perfected | non_perfected, dag_ids)
