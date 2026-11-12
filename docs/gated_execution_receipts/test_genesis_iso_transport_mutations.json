@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:53:20+00:00",
+  "recorded_at": "2026-11-11T23:49:07+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,10 @@
   "bound_sha256": {
     "docs/wdp_genesis_iso_transport_verification.json": "ebf3998139fb5bb1b02599c4a0c6d7e6cfa7ade902a1620c7145f7d03a361be0",
     "lean4/WitnessedDifference/GenesisIsoTransport.lean": "10c11d548c4fc2e38974ab45d509bb670caa092ceadf504d91ab05783a96ee99",
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
+    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+    "lean4/WitnessedDifference/WdpBatch11.lean": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
     "tests/test_genesis_iso_transport_mutations.py": "92397b0b47e8fcc90aafd7a6235c559da3ff805bd2fcb134e6d01fdf370bb336"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

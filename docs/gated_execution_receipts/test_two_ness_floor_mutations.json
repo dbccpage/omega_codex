@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:04:17+00:00",
+  "recorded_at": "2026-11-12T00:07:18+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,7 +28,11 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_two_ness_floor_verification.json": "9d466fb5885f5c5cc8b8a8be42b43ce37f77d6a48d453053a4f9648014f70863",
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
     "lean4/WitnessedDifference/TwoNessFloor.lean": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe",
+    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+    "lean4/WitnessedDifference/WdpBatch11.lean": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
     "tests/test_two_ness_floor_mutations.py": "1d692f0d2e009298c46d85f8a8f760d08d39997378884ceb7a6162b9f2ba6ee1"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

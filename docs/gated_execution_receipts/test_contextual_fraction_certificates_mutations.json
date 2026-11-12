@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:50:58+00:00",
+  "recorded_at": "2026-11-12T00:02:09+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,7 +28,9 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_contextual_fraction_certificates_verification.json": "689b93c36ecac16a263575f84344b5622ded085961f038bd5f7ec1faaa431b0c",
+    "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "8726926702cf17aa00835ea9f8a7de24316e9005f1547b3866a1b7f61ed182af",
     "lean4/WitnessedDifference/ContextualFractionCertificates.lean": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b",
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a",
     "tests/test_contextual_fraction_certificates_mutations.py": "b1a173ac6eea011d6046a04a698d04fcc499d4e98ffd6dcbc97550a4e8210cc9"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

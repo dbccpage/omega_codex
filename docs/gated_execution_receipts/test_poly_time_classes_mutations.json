@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:00:17+00:00",
+  "recorded_at": "2026-11-11T23:59:11+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,7 @@
   "bound_sha256": {
     "docs/computation_poly_time_classes_verification.json": "750483e4f95684e25891865dacd066c3df7c5e47db2c699e18b91bd2e98becaf",
     "lean4/Computation/PolyTimeClasses.lean": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
     "tests/test_poly_time_classes_mutations.py": "7d3c35f7077bec969686cfcf9f87c93611614360060e0ea734ffe1db05a5cbac"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
