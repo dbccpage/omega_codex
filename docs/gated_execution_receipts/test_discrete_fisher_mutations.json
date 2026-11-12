@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "01024e5c2f7c52564564b28a05ff0f4b1982fb7d",
+  "commit": "fb0c432da831320a6c386d06e57b680f43d18feb",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-12T08:09:09+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.14.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "recorded_at": "2026-11-12T23:29:35+00:00",
   "exit_code": 0,
   "tests_run": 5,
   "failures": 0,
@@ -27,8 +27,8 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_discrete_fisher_verification.json": "73b0bad72b52631b8bd4fdcbf698fa0e15971a4649910d0fff57e2532763c393",
-    "lean4/WitnessedDifference/DiscreteFisher.lean": "4d95a4c374cf61ade34773dccaf277a58f780d78c9a4bf72461a828a3094780a",
+    "docs/wdp_discrete_fisher_verification.json": "d9b561d3d927f4e9cfb46c15fcc16ca0f8dabe0488e5c75797a7f0d66787cbac",
+    "lean4/WitnessedDifference/DiscreteFisher.lean": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8",
     "tests/test_discrete_fisher_mutations.py": "b116a91d394ef46a4cf881224fde880f6f5f72dc6a09922ed13e70e4324fa8df"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
