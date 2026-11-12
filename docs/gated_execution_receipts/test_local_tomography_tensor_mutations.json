@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_local_tomography_tensor_mutations.py",
+  "nodes": [
+    "DER-259"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_local_tomography_tensor_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "00c4181e17cb196052da93fb4dbf027c15b62112",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-12T00:57:05+00:00",
+  "exit_code": 0,
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_local_tomography_tensor_verification.json": "e4f959a0db92f5f39609d8fee513658979391e89b977659fbbca3ab81e8a5b38",
+    "lean4/WitnessedDifference/LocalTomographyTensor.lean": "92b5b8bba0f185a065f3db781f1125b7a790fd2916a9375cdbfec5fc106eaeff",
+    "tests/test_local_tomography_tensor_mutations.py": "8c6cda41729273001e62f2f9ae00f13e7816fd319365ccd071996bdd69ddc5c6"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

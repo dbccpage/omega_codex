@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_shadow_phase_blind_descent_mutations.py",
+  "nodes": [
+    "DER-263"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_shadow_phase_blind_descent_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "00c4181e17cb196052da93fb4dbf027c15b62112",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-12T01:02:40+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_shadow_phase_blind_descent_verification.json": "b020a5dc6440e0fc7b6f07753d4fd35fa3bac29f576468dca524fcf5ed1aa93b",
+    "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
+    "tests/test_shadow_phase_blind_descent_mutations.py": "9a6c4901f5ed8c028d83cc171590d8579bc7b63f4ae150b17236d0a204d0713c"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
