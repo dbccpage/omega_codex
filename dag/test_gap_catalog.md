@@ -1,30 +1,30 @@
-# Two-Person Adversarial Test Gap Catalog across 473 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 474 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 473 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 474 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 473 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 474 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 473 | 100.0% |
-| Unconditionally Perfected Nodes | 393 | 83.1% |
+| Total Derivation DAG Nodes Audited | 474 | 100.0% |
+| Unconditionally Perfected Nodes | 394 | 83.1% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.3% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 74 | 15.6% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2181 | N/A |
-| Total Missing Integration Test Prescriptions | 1708 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1555 | N/A |
-| Total Missing Mutation Test Prescriptions | 1807 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7251** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 134 | not missing |
+| Total Missing Unit Test Prescriptions | 2185 | N/A |
+| Total Missing Integration Test Prescriptions | 1712 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1557 | N/A |
+| Total Missing Mutation Test Prescriptions | 1810 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7264** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 135 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 29 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -2879,7 +2879,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (12 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (13 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -3450,6 +3450,53 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `tests/test_pointing_floor_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-333` — WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS: The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 35 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_beginning.py', 'tests/test_check_beginning.py', 'tests/test_beginning_mutations.py', 'tests/test_first_50_steps_note.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 35 Lean theorems in WitnessedDifference.Beginning; 27 report no axioms, 7 report Quot.sound only and 1 reports propext and Quot.sound; the allow...
+- Prose vs code gap: Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 35 Lean theorems in WitnessedDifference.Beginning; 27 report no axioms, 7 report Quot.sound only and 1 reports propext and Quot.sound; the allowed set of the module is propext and Quot.sound. The support, re-housing and step statements quantify over every quiver, every injective map and every step relation with a strictly raised count; the object and bill statements are about the fixed objects oneOcc, twoOcc, d2, s2 and one three-point object. Checked before registration: 45 statement mutants fail to compile, every statement has at least one, and each mutated statement is refuted inside the mutant by a named counterexample. No independent review of this module has been run.
+- *Prose vs Code*: Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as a restatement of DER-331, one is carried for every occurrence sort under another name, and six controls are added; docs/wdp_beginning.md lists every statement with the axioms the receipt reports. The reading order of the 50 steps in research/cosmos_beginning/FIRST_50_STEPS.md is a note and is not a statement of this node.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host with Bool, Unit, Prod, Option, Quot, Nat and Fin; an occurrence sort with one term; the unglued-ends representation of DER-331; injectivity of a re-housing map, a step relation and a strictly raised count as hypotheses. Not carried or left open: any minimum; two-ness as derived; an occurrence from inside; that a step exists; initiality under a class of maps other than that of DER-102; the bill statements over quivers.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] The statements of item 4 over quivers with the unglued-ends condition where the node states them over pointed relations
+- [Adversary 1 - Formal Soundness] support and re-housing for a quiver with no occurrence, where every place is unoccupied.
+- [Adversary 2 - Mechanization] Unit tests of support and re-housing on quivers with four places.
+- [Adversary 2 - Mechanization] Boundary unit tests of the support statements on the quiver with no occurrence.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-102 and DER-331 to DER-333 on the isomorphism of oneOcc with d2, and to DER-18 on the no-return law, which step_oneway restates for a bare count without importing it.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-102 and DER-331.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_beginning_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_beginning_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the 45 statement mutants in tests/test_beginning_mutations.py with mutants of the definitions IsEnd, Supported, beginningBill, HasThird and HasSecondEdge.
+- [Adversary 2 - Mechanization] Definition mutants of IsEnd, Supported, beginningBill, HasThird and HasSecondEdge.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.Beginning.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_beginning_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -22589,6 +22636,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 41 | NO | 4 | 4 | 2 | 3 | **13** |
+| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 35 | NO | 4 | 4 | 2 | 3 | **13** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
