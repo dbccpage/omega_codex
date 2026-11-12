@@ -3453,7 +3453,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-332` — L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES: Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object
+#### `DER-333` — L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES: Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 34 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_morphism_classes.py', 'tests/test_check_morphism_classes.py', 'tests/test_morphism_classes_mutations.py']`
@@ -3481,7 +3481,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Boundary unit tests of the candidates pointed twice at one point.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test connecting DER-102 to DER-332 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-102 to DER-333 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-102.
 - [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_morphism_classes_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
@@ -22634,7 +22634,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 41 | NO | 4 | 4 | 2 | 3 | **13** |
-| `DER-332` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 34 | NO | 4 | 4 | 2 | 3 | **13** |
+| `DER-333` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 34 | NO | 4 | 4 | 2 | 3 | **13** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

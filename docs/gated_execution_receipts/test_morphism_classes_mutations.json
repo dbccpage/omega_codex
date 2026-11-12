@@ -2,7 +2,7 @@
   "schema": "omega_codex.gated_execution_receipt/1",
   "check": "tests/test_morphism_classes_mutations.py",
   "nodes": [
-    "DER-332"
+    "DER-333"
   ],
   "command": [
     "python3",

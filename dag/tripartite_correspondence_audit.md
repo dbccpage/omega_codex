@@ -470,7 +470,7 @@ The nodes:
 | `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GammaReconciliation` | 76 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.GroupoidCoordinates` | 47 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PointingFloor` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-332` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.MorphismClasses` | 34 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-333` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.MorphismClasses` | 34 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 
 ---
 
@@ -1088,7 +1088,7 @@ The 74 non-perfected nodes are categorized into four distinct groups:
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GroupoidCoordinates` | 47 | 2 scripts | `PERFECTED` |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PointingFloor` | 41 | 4 scripts | `PERFECTED` |
-| `DER-332` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MorphismClasses` | 34 | 4 scripts | `PERFECTED` |
+| `DER-333` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MorphismClasses` | 34 | 4 scripts | `PERFECTED` |
 
 ---
 

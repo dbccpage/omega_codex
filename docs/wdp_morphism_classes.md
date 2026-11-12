@@ -1,6 +1,6 @@
 # Morphism classes and initiality of two-element candidates (19L57G1 S9.2)
 
-Module: `lean4/WitnessedDifference/MorphismClasses.lean`, DAG node DER-332.
+Module: `lean4/WitnessedDifference/MorphismClasses.lean`, DAG node DER-333.
 Receipt: `docs/wdp_morphism_classes_verification.json` (34 theorems; 25 use no axiom, 8 use
 `propext` and `Quot.sound`, through `decide` on `Fin 3`, `simp_all` on `Bool` cases, and the
 statements that depend on them, and 1 uses `Quot.sound` alone, through function

@@ -33432,7 +33432,7 @@
       }
     },
     {
-      "id": "DER-332",
+      "id": "DER-333",
       "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
@@ -42365,13 +42365,13 @@
     },
     {
       "from": "OWE-01",
-      "to": "DER-332",
+      "to": "DER-333",
       "kind": "requires_admission",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
     },
     {
       "from": "DER-102",
-      "to": "DER-332",
+      "to": "DER-333",
       "kind": "derives",
       "note": "imports PointedInitiality and uses its candidates D2 and S2 and its predicate Irrefl; two cells restate d2_initial and s2_no_hom_to_d2 in the unbundled form of the menu, and the conditions NE, I, S, the irreflexive object class and the classification over 32 classes are added; two equivalences tie those cells to the bundled statements of PointedInitiality"
     }

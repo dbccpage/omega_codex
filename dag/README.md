@@ -8,7 +8,7 @@ This directory contains the machine-auditable directed acyclic graph ([`derivati
 
 ## Lean 4.33.0 Inventory Bound to the DAG
 
-Counts on this page were recomputed from `derivation_dag.json` on 2026-11-11 at main `9e98e60` with wave T1 (DER-250..256) merged, plus DER-330's third-review fixes (OWE-110, +10 theorems) DER-331 (pointing floor, 41 theorems) and DER-332 (morphism classes, 34 theorems): 474 nodes (401 `DERIVED`, 63 `OWED`, 10 `IMAGINED`), 1479 edges (594 `requires_admission`), and a `lean_inventory` of 288 modules with 8200 theorems. `tests/test_dag_scope_counts.py` now fails when these figures, or the ones in `claim_hygiene_scope`, drift from the JSON. The table below is an older partial list of 57 modules, not the first 57 of the inventory, and its per-row theorem counts were not rechecked; the `lean_inventory` block of the JSON is the full list.
+Counts on this page were recomputed from `derivation_dag.json` on 2026-11-11 at main `9e98e60` with wave T1 (DER-250..256) merged, plus DER-330's third-review fixes (OWE-110, +10 theorems) DER-331 (pointing floor, 41 theorems) and DER-333 (morphism classes, 34 theorems): 474 nodes (401 `DERIVED`, 63 `OWED`, 10 `IMAGINED`), 1479 edges (594 `requires_admission`), and a `lean_inventory` of 288 modules with 8200 theorems. `tests/test_dag_scope_counts.py` now fails when these figures, or the ones in `claim_hygiene_scope`, drift from the JSON. The table below is an older partial list of 57 modules, not the first 57 of the inventory, and its per-row theorem counts were not rechecked; the `lean_inventory` block of the JSON is the full list.
 
 | Module | Source | Verification Receipt | Theorems Checked | Allowed Axioms |
 |---|---|---|---:|---|

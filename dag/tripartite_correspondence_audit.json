@@ -445,7 +445,7 @@
     "DER-255",
     "DER-256",
     "DER-331",
-    "DER-332"
+    "DER-333"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -47797,7 +47797,7 @@
       }
     },
     {
-      "id": "DER-332",
+      "id": "DER-333",
       "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
       "bucket": "DERIVED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",

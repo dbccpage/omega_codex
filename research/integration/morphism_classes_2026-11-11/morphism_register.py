@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Append-only registration of the morphism classes node (DER-332). Re-runnable: each step
+"""Append-only registration of the morphism classes node (DER-333). Re-runnable: each step
 checks first. The lakefile root and the checker tables were added by hand before this script.
 
 Usage: python3 morphism_register.py <repo root> [node id]
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(sys.argv[1]).resolve()
-NID = sys.argv[2] if len(sys.argv) > 2 else "DER-332"
+NID = sys.argv[2] if len(sys.argv) > 2 else "DER-333"
 MODULE = "WitnessedDifference.MorphismClasses"
 LEAN = "lean4/WitnessedDifference/MorphismClasses.lean"
 RECEIPT = "docs/wdp_morphism_classes_verification.json"

@@ -30262,8 +30262,8 @@
         }
       ]
     },
-    "DER-332": {
-      "id": "DER-332",
+    "DER-333": {
+      "id": "DER-333",
       "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
@@ -30308,7 +30308,7 @@
         "[Adversary 2 - Mechanization] Boundary unit tests of the candidates pointed twice at one point."
       ],
       "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] Seam test connecting DER-102 to DER-332 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.",
+        "[Adversary 1 - Formal Soundness] Seam test connecting DER-102 to DER-333 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.",
         "[Adversary 2 - Mechanization] Upstream integration tests from DER-102.",
         "[Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_morphism_classes_verification.json.",
         "[Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host."
