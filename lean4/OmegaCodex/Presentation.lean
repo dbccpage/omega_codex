@@ -22,8 +22,8 @@ deciding it is stated."
 * For the decision procedure: finite carriers `Fin n`, `Fin m`, a finite list
   `cs` of contexts, and decidable equality of readouts.
 * `quotient_coarsest_of_section` takes a section of the compression map as
-  data. `quotient_coarsest` removes that input with `Classical.choice`; it is
-  the only declaration in this module that uses it.
+  data. Removing that input needs `Classical.choice`, which this module does
+  not use; the choice-free kernel form is `kernelComparison_unique`.
 
 ## Derived
 
@@ -33,7 +33,7 @@ Formal distinction (statements about equality of emissions; nothing is run):
   `Compression.refl`, `Compression.comp`.
 * `quotient`, `quotientMap`, `Compression.kernel_le_behavioral`,
   `Compression.factor_unique`, `quotient_coarsest_of_section`,
-  `quotient_coarsest`, `kernelComparison_unique`, `quotient_same_iff_eq`.
+  `kernelComparison_unique`, `quotient_same_iff_eq`.
 * Adapters: `same_iff_behavioralEq` (DER-39), `rewrite_same_iff_nf_eq`,
   `rewrite_same_iff_eqv`, `normalise` (DER-89).
 
@@ -298,19 +298,6 @@ theorem quotient_coarsest_of_section
         (∀ x, g'.map (f.map x) = (quotientMap P).map x) → g' = g :=
   ⟨f.factor s hs, f.factor_spec s hs, fun g' hg' =>
     Compression.ext (f.factor_unique g'.map (f.factor s hs).map hg' (f.factor_spec s hs))⟩
-
-/-- Coarsest compression: every compression of `P` factors the quotient map
-uniquely. The section is obtained from surjectivity by `Classical.choice`;
-this is the only use of choice in this module. -/
-theorem quotient_coarsest
-    {P : Presentation.{u, v, w₁} Context Readout} {Q : Presentation.{u, v, w₂} Context Readout}
-    (f : Compression P Q) :
-    ∃ g : Compression Q (quotient P),
-      (∀ x, g.map (f.map x) = (quotientMap P).map x) ∧
-      ∀ g' : Compression Q (quotient P),
-        (∀ x, g'.map (f.map x) = (quotientMap P).map x) → g' = g := by
-  obtain ⟨s, hs⟩ := Classical.axiomOfChoice f.surjective
-  exact quotient_coarsest_of_section f s hs
 
 /-- The kernel of a compression, as a setoid on the source carrier. -/
 def kernelSetoid {P : Presentation.{u, v, w₁} Context Readout}

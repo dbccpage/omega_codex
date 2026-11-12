@@ -19,6 +19,7 @@ DAG = ROOT / "dag/derivation_dag.json"
 PAGE = ROOT / "docs/codex_spine.md"
 STATUS_TEXT = {
     "MET_WITH_BORROWED_TWO": "met, with two-ness borrowed from the host",
+    "MET_FOR_FINITE": "met for finite presentations",
     "PARTLY_MET": "partly met",
     "NOT_MET": "not met",
 }

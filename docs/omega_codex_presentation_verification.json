@@ -1,0 +1,228 @@
+{
+  "verified": true,
+  "source": "lean4/OmegaCodex/Presentation.lean",
+  "source_sha256": "d80d189745c3ccf10c7ea49df8ce34f450a91db3e85597e90866590b1125f74f",
+  "direct_imports": {
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 66,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "emit_nil": [],
+    "emit_cons": [],
+    "same_iff": [
+      "Quot.sound"
+    ],
+    "Same.refl": [],
+    "Same.symm": [],
+    "Same.trans": [],
+    "same_iff_behavioralEq": [
+      "Quot.sound"
+    ],
+    "map_run": [],
+    "emit_eq": [
+      "Quot.sound"
+    ],
+    "same": [
+      "Quot.sound"
+    ],
+    "preserves_same": [
+      "Quot.sound"
+    ],
+    "ext": [],
+    "kernel_le_behavioral": [],
+    "quotient_same_iff_eq": [
+      "Quot.sound"
+    ],
+    "factor_spec": [
+      "Quot.sound"
+    ],
+    "factor_unique": [
+      "Quot.sound"
+    ],
+    "quotient_coarsest_of_section": [
+      "Quot.sound"
+    ],
+    "kernelComparison_unique": [
+      "Quot.sound"
+    ],
+    "rewrite_emit": [],
+    "rewrite_same_iff_nf_eq": [
+      "Quot.sound"
+    ],
+    "rewrite_same_iff_eqv": [
+      "Quot.sound"
+    ],
+    "sameOn_iff_same": [
+      "Quot.sound"
+    ],
+    "countTrue_le_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countTrue_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eq_of_countTrue_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_false_of_countTrue_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_flatMap_const": [
+      "propext"
+    ],
+    "mem_allPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allPairs_length": [
+      "propext"
+    ],
+    "bool_not_inj": [],
+    "rel_true_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_word_of_rel_false": [
+      "propext"
+    ],
+    "rel_succ_eq_of_stable": [
+      "Quot.sound"
+    ],
+    "stable_succ": [
+      "Quot.sound"
+    ],
+    "stable_add": [
+      "Quot.sound"
+    ],
+    "rel_add_eq_of_stable": [
+      "Quot.sound"
+    ],
+    "rel_true_iff_of_stable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "falseCount_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rel_succ_imp": [
+      "propext"
+    ],
+    "falseCount_step_imp": [
+      "propext"
+    ],
+    "falseCount_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stable_of_falseCount_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stable_zero_of_falseCount_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stable_or_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "price_rounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rounds_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strict_run_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lookup_tabulate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "entries_map_const": [
+      "propext"
+    ],
+    "entries_tabulate": [
+      "propext"
+    ],
+    "lookup_tables": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decideSame_eq_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decideSame_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decideSame_iff_same": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinguishing_word_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_sameOn_iff_short_word": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readoutComparisons_eq": [
+      "propext"
+    ],
+    "entries_tables": [
+      "propext"
+    ],
+    "price_arith": [
+      "propext",
+      "Quot.sound"
+    ],
+    "price_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unit_mem_singleton": [
+      "propext"
+    ],
+    "parity2_parity4_decided": [
+      "propext"
+    ],
+    "parity2_same_parity4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "parity2_isThree4_decided": [
+      "propext"
+    ],
+    "parity2_isThree4_word": [
+      "propext"
+    ],
+    "parity2_not_same_isThree4": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

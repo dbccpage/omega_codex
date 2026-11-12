@@ -819,6 +819,13 @@ MODULES = {
         "allowed_axioms": {"propext"},
         "imports": (),
     },
+    "OmegaCodex.Presentation": {
+        "namespace": "OmegaCodex.Presentation.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.BehavioralQuotient",
+                    "WitnessedDifference.LocalToGlobalConfluence",
+                    "WitnessedDifference.FiniteDistinction"),
+    },
     "RequirementChannel": {
         "namespace": "OmegaCodex.RequirementChannel.",
         "allowed_axioms": {"propext", "Quot.sound"},
@@ -1685,6 +1692,7 @@ RECEIPTS = {
     "WitnessedDifference.LocalToGlobalConfluence": "docs/wdp_local_to_global_confluence_verification.json",
     "WitnessedDifference.ApartnessSchemaPrices": "docs/wdp_apartness_schema_prices_verification.json",
     "WitnessedDifference.GeneralBoundaryCancellation": "docs/wdp_general_boundary_cancellation_verification.json",
+    "OmegaCodex.Presentation": "docs/omega_codex_presentation_verification.json",
     "RequirementChannel": "docs/requirement_channel_verification.json",
     "AdmissionAcyclicity": "docs/admission_acyclicity_verification.json",
     "WitnessedDifference.CabelloParity": "docs/wdp_cabello_parity_verification.json",
