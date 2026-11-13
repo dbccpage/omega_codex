@@ -622,6 +622,7 @@
     "DER-702": "R7",
     "DER-703": "R7",
     "DER-337": "B-BRANCH",
-    "OWE-117": "B-BRANCH"
+    "OWE-117": "B-BRANCH",
+    "DER-343": "R3"
   }
 }
