@@ -17,3 +17,4 @@ sources. The claim pages link back to the source material they use.
 | TFQ-0537 | [Relatedness and distinctness of a pointed pair](06_wdp/pointed_relations.md) |
 | DER-341 | [Adapter gate for the seven Rust witness tags](06_wdp/witness_role_adapter_gate.md) |
 | DER-343 | [Action on finite paths: pairing, additivity and phase](08_succession/path_action.md) |
+| DER-344 | [The path sum on finite paths and its composition law](08_succession/path_sum.md) |

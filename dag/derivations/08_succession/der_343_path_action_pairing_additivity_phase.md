@@ -1,7 +1,7 @@
 ---
 id: "DER-343"
 code: "ACT-PATH-ACTION-PAIRING-ADDITIVITY-PHASE"
-title: "Action on Finite Paths: the Pairing of a Per-Step Value with a Path Is Kept by Relabelling; Every Additive Value on Paths Is the Sum of a Per-Step Cost; the Phase of a Path Is the Unit Phase to the Power of Its Action, and over the Integers the Only Phase with a Full Turn Is the Sign"
+title: "Action on Finite Paths: Relabelling Preserves Pairing, Additive Values Sum Step Costs, and Integer Phases of Positive Period Give Constant or Parity Readouts"
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
@@ -23,7 +23,7 @@ rust_checks:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-343: Action on Finite Paths: the Pairing of a Per-Step Value with a Path Is Kept by Relabelling; Every Additive Value on Paths Is the Sum of a Per-Step Cost; the Phase of a Path Is the Unit Phase to the Power of Its Action, and over the Integers the Only Phase with a Full Turn Is the Sign
+# DER-343: Action on Finite Paths: Relabelling Preserves Pairing, Additive Values Sum Step Costs, and Integer Phases of Positive Period Give Constant or Parity Readouts
 
 ## §1. Mathematical Statement
 
@@ -114,7 +114,7 @@ Edges:
 - from `OWE-03` (requires_admission): the per-step cost and its additive target are inputs of every statement about action (S5_additive_cost_target).
 - from `TFQ-0550` (derives): `FinitePath`, `append`, `duration` and `duration_append` are imported.
 - from `TFQ-0551` (derives): `potentialWeight` and `duration_potential` are imported.
-- to `OWE-49` (motivates_bridge; OWED): over the integers the only phase with a full turn is the sign; a carrier with a primitive root for larger `n` is owed there.
+- to `OWE-49` (motivates_bridge; OWED): integer phases with a positive full turn are 1 and -1; a carrier with a primitive root for larger `n` is owed there.
 
 Compared and not imported: DER-125 (`additive_eq_edgeSum` on lists of moves), TFQ-0639 (`pairing_preserved` on integer vectors), DER-330 (the sign as the nontrivial character of the exchange), DER-176 (`pow_add` for a supplied primitive root, `no_integer_fourth_root`), TFQ-0615 (a walk amplitude from a phase with no full turn).
 

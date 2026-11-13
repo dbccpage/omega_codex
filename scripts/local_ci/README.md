@@ -7,12 +7,13 @@ reads `ci/gates.toml`. It runs natively on this machine, with no Docker, WSL or 
 
 | Gate | Disposition | Runs when | Command |
 |---|---|---|---|
-| `rust_build` | REQUIRED | `code/rust/**` changes | `cargo build --manifest-path code/rust/Cargo.toml` |
+| `rust_build` | REQUIRED | `code/rust/**` changes | `cargo build --offline --manifest-path code/rust/Cargo.toml --workspace` |
+| `rust_fisher_check_tests_build` | REQUIRED | Fisher and shared check paths declared in `ci/gates.toml` | Compile the two Fisher integration test targets offline with `--no-run` |
 | `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
 | `suggest_checks` | ADVISORY | every run | `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin select_checks --` (lists deeper checks; runs nothing) |
 
-That is the whole per-PR rule: the Rust compiles and the Lean builds. The mutation suites,
-receipt replays and the Rust check suites are opt-in until the mathematics is settled.
+The required checks are selected by the changed paths in `ci/gates.toml`.
+Execution of mutation suites, receipt replays, and Rust check suites is opt-in.
 
 ```powershell
 local-gate run        # gates this change triggers

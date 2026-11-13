@@ -368,7 +368,10 @@ roots = [
   "WitnessedDifference.ExternalWitness",
   # Where action first appears, slices 1 to 3 (DER-343): pairing, additive action and phase on the
   # finite paths of Succession; core only, imports Succession only.
-  "WitnessedDifference.PathAction"
+  "WitnessedDifference.PathAction",
+  # Where action first appears, slice 4 (DER-344): the path sum over the finite paths of
+  # Succession and its composition law; core only, imports PathAction only.
+  "WitnessedDifference.PathSum"
 ]
 
 [[lean_lib]]

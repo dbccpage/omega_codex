@@ -29,3 +29,4 @@ pub mod rung_counts;
 pub mod two_ness_floor;
 pub mod carrying_map;
 pub mod path_action;
+pub mod path_sum;

@@ -3536,6 +3536,18 @@
       "receipt": "docs/wdp_path_action_verification.json"
     },
     {
+      "module": "WitnessedDifference.PathSum",
+      "namespace": "WitnessedDifference.PathSum.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.PathAction"
+      ],
+      "receipt": "docs/wdp_path_sum_verification.json"
+    },
+    {
       "module": "WitnessedDifference.EditableChordSquare",
       "namespace": "WitnessedDifference.EditableChordSquare.",
       "allowed_axioms": [
