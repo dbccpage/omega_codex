@@ -3968,6 +3968,24 @@
       "missing_integration": "Integration: (1) A Lean comparison of the list-based sum with finite matrix multiplication over the same supplied carrier would expose where each law is used.",
       "missing_e2e": "End-to-End: (1) A worked evaluation in a noncommutative carrier would cover list enumeration and composition in the same example.",
       "missing_mutation": "Mutation: (1) To claim a minimal list of carrier laws, test necessity against a stated comparison class that drops individual laws."
+    },
+    "DER-345": {
+      "soundness": "The seven results use the amplitude carrier of DER-344. The odd-period formula extracts a phase factor but leaves the remaining quadratic sum unevaluated.",
+      "prose_vs_code": "The written statement matches the complete residue list in odd_quadratic_path_sum and the explicit Gaussian-integer kernel at period four.",
+      "boundaries_assumptions": "Gauge covariance assumes the stated left inverse at every configuration. The quadratic composition uses an odd positive period and a full turn. The fourth-period scalar obstruction concerns the stated kernel.",
+      "missing_unit": "Unit: (1) A matrix-valued gauge fixture would cover noncommuting factors.",
+      "missing_integration": "Integration: (1) A comparison with the discrete Noether variation could identify the precise modular analogue of the first-variation condition.",
+      "missing_e2e": "End-to-End: (1) An evaluation of the endpoint-free sum for a specified family of primitive phases remains open.",
+      "missing_mutation": "Mutation: (1) An assumption-removal test could omit an interior inverse or one residue and check the resulting failure."
+    },
+    "DER-346": {
+      "soundness": "Quotient factorization gives the finite budget equivalence. The two-occupant converse uses connectedness and decidable odd reachability from the supplied root.",
+      "prose_vs_code": "The filling results concern the declared incidence model and equality in Lean. They give no procedure to witness or acquire the links.",
+      "boundaries_assumptions": "The unlinked construction uses Fin n as the incidence type and two supplied poles. The root and reachability decision in the parity criterion are supplied.",
+      "missing_unit": "Unit: (1) A finite fixture with isolated incidences could check a component-wise extension.",
+      "missing_integration": "Integration: (1) A finite certified reachability algorithm could supply the parity decision used by the constructive theorem.",
+      "missing_e2e": "End-to-End: (1) A certificate linking a particular filling, its colouring, and the inferred budget could carry the result through a full example.",
+      "missing_mutation": "Mutation: (1) Dropping connectedness while retaining a single root should be checked against a disconnected graph with an odd cycle in another component."
     }
   },
   "ADV2_WDP_NODES": {
@@ -19998,6 +20016,66 @@
       ],
       "missing_mutation_tests": [
         "The edge removal regression checks the consumer's dependency. Changing the carrier parameter to a structure with only one distributive law would test the proof's use of the opposite law."
+      ]
+    },
+    "DER-345": {
+      "id": "DER-345",
+      "code": "ACT-PATH-SUM-REINDEX-QUADRATIC",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Reindexing, gauge covariance, and quadratic composition of finite path sums",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Exercise a noncommutative carrier with exact small matrices."
+      ],
+      "missing_integration_tests": [
+        "Check a declared kernel composition model with an evaluated prefactor."
+      ],
+      "missing_end_to_end_tests": [
+        "Compare evaluated sums for odd composite and prime periods in a shared exact carrier."
+      ],
+      "missing_mutation_tests": [
+        "Remove a residue or change the order of an interior gauge factor in a finite control."
+      ]
+    },
+    "DER-346": {
+      "id": "DER-346",
+      "code": "INCIDENCE-OCCUPANT-BUDGETS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Occupant budgets, quotient colouring, and parity for locally distinct incidences",
+      "current_coverage": {
+        "lean_theorems_count": 3,
+        "rust_checks": [
+          "code/rust/tests/spine/distinction.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Include a larger colouring example whose least budget exceeds two."
+      ],
+      "missing_integration_tests": [
+        "Return an odd closed walk or a filling from a single finite decision procedure."
+      ],
+      "missing_end_to_end_tests": [
+        "Check a sparse fixture with disconnected components and a parity obstruction away from the root."
+      ],
+      "missing_mutation_tests": [
+        "Corrupt a claimed closed-walk parity certificate and check rejection."
       ]
     }
   }

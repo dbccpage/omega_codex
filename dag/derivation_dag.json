@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 432 derived results (checked by 9377 constructive Lean 4.33.0 theorems across 316 modules with 100% theorem coverage and Rust check programs), 77 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 434 derived results (checked by 9387 constructive Lean 4.33.0 theorems across 318 modules with 100% theorem coverage and Rust check programs), 77 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 71 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 519-node derivation DAG is explicitly typed as DERIVED (432), OWED (77), or IMAGINED (10), all 9377 theorems across 316 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 521-node derivation DAG is explicitly typed as DERIVED (434), OWED (77), or IMAGINED (10), all 9387 theorems across 318 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 432,
+      "count": 434,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3213,6 +3213,26 @@
       "source": "lean4/WitnessedDifference/PathSum.lean",
       "receipt": "docs/wdp_path_sum_verification.json",
       "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PathSumExtensions",
+      "source": "lean4/WitnessedDifference/PathSumExtensions.lean",
+      "receipt": "docs/wdp_path_sum_extensions_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "IncidenceBudgets",
+      "source": "lean4/IncidenceBudgets.lean",
+      "receipt": "docs/incidence_budgets_verification.json",
+      "theorems_checked": 3,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -19216,7 +19236,7 @@
     {
       "id": "TFQ-0657",
       "code": "PGW-WDP-SC10-GENERATIVE-HISTORY",
-      "uuid": "4fafa60a-1c5d-5783-9709-937787751399",
+      "uuid": "4fafa60a-1c5d-5783-9709-938787751399",
       "parents": [
         "TFQ-0656"
       ],
@@ -37153,6 +37173,78 @@
           "atlas/claims/08_succession/path_sum.md"
         ]
       }
+    },
+    {
+      "id": "DER-345",
+      "code": "ACT-PATH-SUM-REINDEX-QUADRATIC",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Reindexing, gauge covariance, and quadratic composition of finite path sums",
+      "statement": "Seven Lean results for DER-344. Permutations preserve the sum with multiplicities. A mapped list with its transported kernel preserves amplitude. A gauge change with the supplied interior inverse transports the amplitude by endpoint factors in order. Middle configurations with zero incoming weights can be removed. For every odd period there is a unique stationary midpoint residue. With a full-turn phase and the full residue list, the quadratic two-step amplitude factors into the phase at that midpoint and an endpoint-independent sum. At period four over the Gaussian integers, the amplitudes at (0,0) and (0,1) are zero and 4i, and no endpoint-independent scalar times the direct kernel matches both.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "path_amplitude_carrier"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PathSumExtensions.lean",
+        "lean_module": "WitnessedDifference.PathSumExtensions",
+        "receipt_json": "docs/wdp_path_sum_extensions_verification.json",
+        "lean_theorems": [
+          "amp_perm",
+          "amp_relabel",
+          "amp_gauge_covariant",
+          "amp_prune_zero_incoming",
+          "odd_midpoint_exists_unique_mod",
+          "odd_quadratic_path_sum",
+          "fourth_period_obstruction"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "doc_refs": [
+          "docs/wdp_path_sum_extensions.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-346",
+      "code": "INCIDENCE-OCCUPANT-BUDGETS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Occupant budgets, quotient colouring, and parity for locally distinct incidences",
+      "statement": "Three Lean results extend the supplied model of two poles per incidence, a link relation and locally distinct fillings in IncidenceIdentity. A filling by at most k occupants exists exactly when the quotient incompatibility graph admits a proper k-colouring. For a rooted connected parity graph with decidable odd reachability, two occupants suffice exactly when there are no odd closed walks. With n unlinked incidences every occupant count between 2 and 2n is realized by a surjective locally distinct filling. No observation procedure is assigned to witness.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/IncidenceBudgets.lean",
+        "lean_module": "IncidenceBudgets",
+        "receipt_json": "docs/incidence_budgets_verification.json",
+        "lean_theorems": [
+          "occupant_budget_iff_coloring",
+          "two_occupants_iff_no_odd_closed_walk",
+          "unlinked_realizes_every_budget"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/distinction.rs"
+        ],
+        "doc_refs": [
+          "docs/incidence_budgets.md",
+          "docs/incidence_identity.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -46917,6 +47009,36 @@
       "to": "DER-344",
       "kind": "requires_admission",
       "note": "AmpCarrier supplies commutative addition with zero, two-sided distributivity and zero annihilation over PhaseCarrier (path_amplitude_carrier)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-345",
+      "kind": "requires_admission",
+      "note": "Lean core supplies host arithmetic, lists and equality."
+    },
+    {
+      "from": "OWE-118",
+      "to": "DER-345",
+      "kind": "requires_admission",
+      "note": "The carrier laws for amplitude addition and multiplication are supplied."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-345",
+      "kind": "derives",
+      "note": "Extends the finite list path sum and uses its list-sum laws."
+    },
+    {
+      "from": "DER-175",
+      "to": "DER-345",
+      "kind": "derives",
+      "note": "Uses the Gaussian integer product from CharacterOrthogonality for the period-four fixture."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-346",
+      "kind": "requires_admission",
+      "note": "Lean core supplies equality and quotients. The incidence model, declared links and locality constraint are inputs."
     }
   ],
   "admissions_catalog": {

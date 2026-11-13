@@ -2,6 +2,8 @@
 
 Two derivation targets checked on 2026-11-13. The reference checkout was Omega Codex at `eae4c449750e61f2a359809343740514aca5bb38`. The integrated Lean target is IncidenceIdentity. The module uses Lean core.
 
+The follow-up gives [finite occupant budgets and the parity criterion](incidence_budgets.md).
+
 ## Starting commitments
 
 The model supplies an index type I, two poles per incidence, and a filling `fill : I × Bool → A` into an occupant type. Its local requirement is `fill (i, false) ≠ fill (i, true)` for each incidence `i`. Incidence membership, the two poles, occupant equality, and local nonidentity are inputs. Recurrence means equality of occupants across different incidence indices. The model concerns the equality facts of a filling and supplies no participant observation procedure.

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 519 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T10:04:25.231924+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 521 Derivation DAG Nodes",
+  "generated_at": "2026-11-13T10:32:13.555045+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 519 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 521 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,17 +133,17 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 519,
-    "perfected_nodes": 416,
+    "total_nodes_audited": 521,
+    "perfected_nodes": 418,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 97,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2323,
-    "total_missing_integration_tests": 1844,
-    "total_missing_end_to_end_tests": 1812,
-    "total_missing_mutation_tests": 1926,
-    "total_missing_test_items": 7905,
+    "total_missing_unit_tests": 2327,
+    "total_missing_integration_tests": 1848,
+    "total_missing_end_to_end_tests": 1816,
+    "total_missing_mutation_tests": 1930,
+    "total_missing_test_items": 7921,
     "existing_tests_with_sufficient_execution_evidence": 9,
     "existing_tests_with_insufficient_execution_evidence": 147
   },
@@ -33098,6 +33098,112 @@
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] (1) To claim a minimal list of carrier laws, test necessity against a stated comparison class that drops individual laws.",
         "[Adversary 2 - Mechanization] The edge removal regression checks the consumer's dependency. Changing the carrier parameter to a structure with only one distributive law would test the proof's use of the opposite law."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-345": {
+      "id": "DER-345",
+      "code": "ACT-PATH-SUM-REINDEX-QUADRATIC",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Reindexing, gauge covariance, and quadratic composition of finite path sums",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The seven results use the amplitude carrier of DER-344. The odd-period formula extracts a phase factor but leaves the remaining quadratic sum unevaluated.",
+        "prose_vs_code": "The written statement matches the complete residue list in odd_quadratic_path_sum and the explicit Gaussian-integer kernel at period four.",
+        "boundaries_and_assumptions": "Gauge covariance assumes the stated left inverse at every configuration. The quadratic composition uses an odd positive period and a full turn. The fourth-period scalar obstruction concerns the stated kernel."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'path_amplitude_carrier']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The seven results use the amplitude carrier of DER-344. The odd-period formula extracts a phase factor but leaves the remaining quadratic sum unevaluated....",
+        "Prose vs code gap: The written statement matches the complete residue list in odd_quadratic_path_sum and the explicit Gaussian-integer kernel at period four....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'path_amplitude_carrier']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A matrix-valued gauge fixture would cover noncommuting factors.",
+        "[Adversary 2 - Mechanization] Exercise a noncommutative carrier with exact small matrices."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A comparison with the discrete Noether variation could identify the precise modular analogue of the first-variation condition.",
+        "[Adversary 2 - Mechanization] Check a declared kernel composition model with an evaluated prefactor."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) An evaluation of the endpoint-free sum for a specified family of primitive phases remains open.",
+        "[Adversary 2 - Mechanization] Compare evaluated sums for odd composite and prime periods in a shared exact carrier."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) An assumption-removal test could omit an interior inverse or one residue and check the resulting failure.",
+        "[Adversary 2 - Mechanization] Remove a residue or change the order of an interior gauge factor in a finite control."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-346": {
+      "id": "DER-346",
+      "code": "INCIDENCE-OCCUPANT-BUDGETS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Occupant budgets, quotient colouring, and parity for locally distinct incidences",
+      "current_coverage": {
+        "lean_theorems_count": 3,
+        "rust_checks": [
+          "code/rust/tests/spine/distinction.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Quotient factorization gives the finite budget equivalence. The two-occupant converse uses connectedness and decidable odd reachability from the supplied root.",
+        "prose_vs_code": "The filling results concern the declared incidence model and equality in Lean. They give no procedure to witness or acquire the links.",
+        "boundaries_and_assumptions": "The unlinked construction uses Fin n as the incidence type and two supplied poles. The root and reachability decision in the parity criterion are supplied."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Quotient factorization gives the finite budget equivalence. The two-occupant converse uses connectedness and decidable odd reachability from the supplied root....",
+        "Prose vs code gap: The filling results concern the declared incidence model and equality in Lean. They give no procedure to witness or acquire the links....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A finite fixture with isolated incidences could check a component-wise extension.",
+        "[Adversary 2 - Mechanization] Include a larger colouring example whose least budget exceeds two."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A finite certified reachability algorithm could supply the parity decision used by the constructive theorem.",
+        "[Adversary 2 - Mechanization] Return an odd closed walk or a filling from a single finite decision procedure."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A certificate linking a particular filling, its colouring, and the inferred budget could carry the result through a full example.",
+        "[Adversary 2 - Mechanization] Check a sparse fixture with disconnected components and a parity obstruction away from the root."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Dropping connectedness while retaining a single root should be checked against a disconnected graph with an odd cycle in another component.",
+        "[Adversary 2 - Mechanization] Corrupt a claimed closed-walk parity certificate and check rejection."
       ],
       "existing_tests_execution_evidence": []
     }

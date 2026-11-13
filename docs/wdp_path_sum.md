@@ -95,7 +95,7 @@ control. None removes a hypothesis by name.
 - No root of one other than `-1` is constructed. The ring for larger `n` stays owed (OWE-49).
 - The composition law for the quadratic cost at odd `n`, with the phase of the stationary
   action and a factor that does not depend on the ends, is not stated; nor is its failure
-  at `n = 4`. That is the next slice.
+  at `n = 4`. The follow-up supplies the finite results in [DER-345](wdp_path_sum_extensions.md).
 - No stationarity, no conserved count, no limit.
 - Nothing says that amplitudes should add, which carrier is right, or that any cost is a
   physical action.
