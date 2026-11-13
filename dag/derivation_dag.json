@@ -34773,7 +34773,7 @@
       "id": "DER-700",
       "code": "SPINE-R6-PRESENTATION-ISO-RECORD-LAWS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record",
       "research_map_refs": [
@@ -34821,7 +34821,7 @@
       "id": "DER-701",
       "code": "SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity",
       "research_map_refs": [
@@ -34899,7 +34899,7 @@
       "id": "DER-702",
       "code": "SPINE-R7-REACH-CERTIFICATE-CHECKER",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "A Checker of the Codex's Own for Reach: Certificates of Moves, a Boolean Checker, Sound and Complete for Word Rewriting over Admitted Marks",
       "research_map_refs": [
@@ -34945,7 +34945,7 @@
       "id": "DER-703",
       "code": "SPINE-R7-CHECKER-INPUTS-ARE-WORDS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "The Checker's Inputs Are Words over Marks: Rule Systems, Certificates and Whole Inputs Encoded with One Separator, Decoded Back, and Checked from One Word",
       "research_map_refs": [
