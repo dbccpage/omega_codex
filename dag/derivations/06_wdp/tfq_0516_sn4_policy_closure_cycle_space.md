@@ -15,12 +15,12 @@ lean_module: "WitnessedDifference.WdpBatch7"
 lean_theorems:
   - "WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history"
   - "WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity"
-python_oracle: "code/python/src/wdp/cochains.py"
+rust_oracle: "code/rust/src/wdp/cochains.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_cochains_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

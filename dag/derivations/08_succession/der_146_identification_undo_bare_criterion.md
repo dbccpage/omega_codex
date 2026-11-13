@@ -79,8 +79,13 @@ restores `G` exactly (`Step (G.identify u v) G`), a term is bare.
 
 Classification. `addition_nothing_left` (and neither other outcome holds, by size);
 `removal_clearable` (re-add the atom; uses `G.WF`); `removal_only_clearable`;
-`identify_clearable_iff`, `identify_uncleared_iff`. Exclusivity: `outcomes_exclusive_nl_cl`,
-`outcomes_exclusive_cl_un`.
+`identify_clearable_iff`, `identify_uncleared_iff`. Exclusivity: two general exclusivity pairs are
+named in Lean, nothing left against clearable (`outcomes_exclusive_nl_cl`) and clearable against
+uncleared (`outcomes_exclusive_cl_un`). The third pair, nothing left against uncleared, is covered
+only after an addition (`addition_nothing_left`) and after a removal of an asserted atom from a
+well-formed state (`removal_only_clearable`). The remaining general argument for that pair (the
+size equations `H.size = G.size + 1` and `H.size + 1 = G.size` cannot both hold) is unformalised:
+it is an argument of this paper, not a declared Lean theorem.
 
 Fixtures. `twoEmpty_identify_restored`: the empty two-term state is restored exactly by adding a
 term. `twoBetween_not_undone`: two terms with the single assertion `0 r 1` are not undone, exactly
@@ -136,7 +141,7 @@ direction goes by a count of distinct terms instead of the source's bare-count i
 
 ## §7. Discrepancies
 
-One minor mismatch between the DAG statement and the Lean source.
+One minor mismatch between the DAG statement and the Lean source; the corrected wording is used in §2.
 
 The DAG statement says "the three outcomes are pairwise exclusive (outcomes_exclusive_nl_cl,
 outcomes_exclusive_cl_un, removal_only_clearable)". The module has general exclusivity theorems
@@ -146,4 +151,4 @@ against uncleared, there is no general theorem among the 33 declarations; it is 
 the two special cases `addition_nothing_left` (after an addition) and `removal_only_clearable`
 (after a removal from a well-formed state). The general statement would follow from the
 definition of `Leftover.holds` by the same size argument (`H.size = G.size + 1` against
-`H.size + 1 = G.size`), but it is not a declared theorem. Neither the DAG nor the Lean was changed.
+`H.size + 1 = G.size`), but it is not a declared theorem; this paper labels that general argument unformalised. The Lean was not changed; the DAG wording is to be corrected to name two general exclusivity pairs and the two special cases.

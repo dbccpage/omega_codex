@@ -108,7 +108,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node and the module header: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, `research/institution_forces/lean/ResearchInstitutionForces/{Joint,Robust,Staleness}.lean`. The module is core-only with no import and defines the minimal local `SigEq` and `Knows`.
+Recorded in the node and the module header: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, `research/institution_forces/lean/ResearchInstitutionForces/{Joint,Robust,Staleness}.lean`. The module is core-only with no import and defines the minimal local `SigEq` and `Knows`. The reconstruction follows the source closely: the carried statements, their structure and their derivations are those of the source, with local definitions in place of the source imports. It is not an independent rebuild, and agreement of the Lean checks with the source is not independent evidence for the source results.
 
 The module header states that the carried declarations and their derivations follow the source ones closely (mostly the same statements and structure, with local definitions substituted for the source imports), and that "this is not an independent rebuild". New here: the local `SigEq`, `Knows`, `sigList`, `knows_iff_factors`, the fixtures `parity_replaced_breaks`, `deletion_parity_half`, `removal_count_not_necessary` in its stated-reading form, `relabel_not_decided_by_counts`, and the threshold statement.
 
@@ -126,4 +126,4 @@ Overlap: the local `SigEq` and `Knows` overlap with those of DER-101 (`Witnessed
 
 ## §7. Discrepancies between the DAG Text and the Lean
 
-One provenance wording point, not a contradiction in the mathematics. The DAG statement calls the module a "core-only reconstruction" of the three source files. The Lean module header is more specific: the carried declarations and their derivations follow the source closely and the header says the module "is not an independent rebuild". Every theorem name in the DAG statement is declared in the Lean file and the statements read for this paper agree with the DAG wording.
+One provenance wording point, not a contradiction in the mathematics. The DAG statement calls the module a "core-only reconstruction" of the three source files; read it as a reconstruction that follows the source closely (§5). The Lean module header is more specific: the carried declarations and their derivations follow the source closely and the header says the module "is not an independent rebuild". Every theorem name in the DAG statement is declared in the Lean file and the statements read for this paper agree with the DAG wording.

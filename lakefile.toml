@@ -347,7 +347,9 @@ roots = [
   # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
   "WitnessedDifference.PointingFloor",
   # Spine rung 3 exit test (DER-500 block); core only, no Mathlib.
-  "WitnessedDifference.SuccessionNaturals"
+  "WitnessedDifference.SuccessionNaturals",
+  # Review of PR #77, item 77-C: OWE-41 as worded refuted (DER-503); core only.
+  "WitnessedDifference.Owe41Counterexample"
 ]
 
 [[lean_lib]]

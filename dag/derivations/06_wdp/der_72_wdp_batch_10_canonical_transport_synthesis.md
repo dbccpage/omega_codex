@@ -37,12 +37,12 @@ lean_theorems:
   - "rung4_uniform_transport_and_nonuniform_escape"
   - "stepRung_eq_or_elems_succ"
   - "rung5_symmetry_step_law_and_both_ways_witness"
-python_oracle: "code/python/src/wdp/chapters/ch22_synthesis_calculus.py"
+rust_oracle: "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

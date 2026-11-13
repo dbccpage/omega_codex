@@ -15,12 +15,12 @@ lean_module: "WitnessedDifference.FaithfulRepresentation"
 lean_theorems:
   - "WitnessedDifference.FaithfulRepresentation.transported_sound"
   - "WitnessedDifference.FaithfulRepresentation.solution_iff_certificate"
-python_oracle: "code/python/src/wdp/chapters/ch20_relative_completeness.py"
+rust_oracle: "code/rust/src/wdp/chapters/ch20_relative_completeness.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py"
-  integration: "code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_chapter_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

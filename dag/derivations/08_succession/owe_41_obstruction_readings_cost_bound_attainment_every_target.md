@@ -65,10 +65,20 @@ property of a listing, and the state `clearedRev` it exhibits is a target of the
 The node asks for a core-only Lean theorem of the stated shape, by a direct construction of the
 sequence on `St` lists (not through a base step), or a carried counterexample target.
 
-See §8: on the list carrier the stated shape already has a counterexample target among the
-module's own fixtures. A dischargeable form needs a hypothesis on the listing of `g`, or a
-conclusion up to reordering of the listed terms. With that repair, the positive statement is
-still open.
+See §8: on the list carrier the `givenA` half of the stated shape has a counterexample target,
+and that refutation is checked in Lean (`owe41_counterexample`,
+`lean4/WitnessedDifference/Owe41Counterexample.lean`). The second discharge route the node names
+(a carried counterexample target) therefore applies to the original formulation. What remains
+open is a corrected statement. Candidate replacements, neither of which is discharged or settled
+here:
+
+- (a) a listing hypothesis: the owed conclusion for those `g` whose listing of terms is one that
+  unobstructed changes from `givenA` can produce;
+- (b) a conclusion up to permutation of listings: some `g'` whose term list is a permutation of
+  that of `g`, with the same assertions and names, has `Reach17 givenA g' n` and
+  `n + 3 = costA g`.
+
+Each candidate is OPEN, and the analogous corrected statement for `givenB` is OPEN as well.
 
 ## §5. Admission and Neighbours
 
@@ -90,32 +100,53 @@ Recorded in the node: H3V7N5QF@e38945d `lean4/Seventeenth/Embed.lean` (`fewest_c
 ## §7. What Is Not Claimed
 
 - Attainment for every target is not claimed.
-- The four stated hypotheses are not sufficient on a list carrier (§8). This paper does not
-  propose the replacement hypothesis as settled.
+- The four stated hypotheses are not sufficient on a list carrier (§8; checked in Lean by
+  `owe41_counterexample`). Neither candidate replacement of §4 is claimed or settled.
+- The Lean module refutes the `givenA` half only. Nothing is claimed, positive or negative, for
+  the `givenB` half with 4 and `costB`.
 - Nothing is claimed for sequences with obstructed changes, where the bound itself fails.
 
 ## §8. Discrepancies
 
-One substantive item. As written, the owed statement is refuted on the list carrier by theorems
-DER-95 already carries. This is a hand computation from the Lean definitions plus one carried
-theorem; it was not machine-checked here.
+One substantive item: the owed statement, as originally formulated, is refuted on the list
+carrier, and the refutation is now checked in Lean.
 
-Take `g = clearedRev = ([1, 0], [], a = 0, b = 1)`, defined in the module. It satisfies the four
-hypotheses of the owed statement: no pair is asserted, so `LoopFree`; both names are on listed
-terms and there are no assertions, so `WF`; `g.a = 0`; `g.b = 1`. Its cost is
+Original formulation, verbatim from the DAG node: "On the carrier St of
+WitnessedDifference.ObstructionReadings, for every state g with LoopFree g, WF g, g.a = 0 and
+g.b = 0 or g.b = 1, show that there is n with Reach17 givenA g n and n + 3 = costA g (and the
+same for givenB with 4 and costB)."
+
+Lean check. The module `lean4/WitnessedDifference/Owe41Counterexample.lean`
+(`WitnessedDifference.Owe41Counterexample`, importing `WitnessedDifference.ObstructionReadings`)
+states
+
+    theorem owe41_counterexample :
+        ¬ ∃ n, Reach17 givenA clearedRev n ∧ n + 3 = costA clearedRev
+
+together with `clearedRev_wf`, `clearedRev_loopFree`, `clearedRev_hyps`
+(`clearedRev.a = 0 ∧ (clearedRev.b = 0 ∨ clearedRev.b = 1)`), `clearedRev_cost`
+(`costA clearedRev = 4`) and `owe41_as_worded_false` (the `givenA` half of the original
+formulation, quantified over every `g : St`, is false). The module is being added in the same
+change as this paper; this paper's edit did not run `lake build`, and no receipt for the module
+is cited here.
+
+The argument the theorem checks. Take `g = clearedRev = ([1, 0], [], a = 0, b = 1)`, defined in
+DER-95's module. It meets the four hypotheses: no pair is asserted, so `LoopFree`; both names are
+on listed terms and there are no assertions, so `WF`; `g.a = 0`; `g.b = 1`. Its cost is
 
     costA clearedRev = size + 2 * lostA = (2 + 0) + 2 * miss clearedRev 0 1 = 2 + 2 * 1 = 4,
 
-the same value as `costA cleared = 1 + 3` in `cost_bound_attained` (the two states have the same
-number of terms and the same assertions and names). The owed statement would therefore need
-`n = 1` with `Reach17 givenA clearedRev 1`. But `fewest_depends_on_listing` states
-`not (ReachAll givenA clearedRev 1)`, and `Reach17.toReachAll` turns any `Reach17` sequence into
-a `ReachAll` sequence of the same length. So no such `n` exists.
+the same value as `costA cleared = 1 + 3` in `cost_bound_attained`. The owed conclusion would
+need `n = 1` with `Reach17 givenA clearedRev 1`. `fewest_depends_on_listing` states
+`¬ ReachAll givenA clearedRev 1`, and `Reach17.toReachAll` turns any `Reach17` sequence into a
+`ReachAll` sequence of the same length. So no such `n` exists.
 
 The cause is the carrier difference the node itself records: the legacy statement is on finite
 sets, where `cleared` and `clearedRev` are one state; Omega's states are listings. The DAG
-statement of OWE-41 does not carry a hypothesis on the listing of `g`. Neither the DAG nor the
-Lean was changed; the fix (for example "for some listing of the same terms", or a hypothesis
-that the listing of `g` is one that the changes produce) is for the lead to decide.
+statement of OWE-41 carries no hypothesis on the listing of `g`. The candidate replacements of §4
+(a listing hypothesis, or a conclusion up to permutation of listings) are OPEN; the choice
+between them is for the lead to decide, and neither is discharged. The node stays OWED.
 
-The Lean names cited in this paper were all checked against the source file.
+The Lean names cited in this paper were all checked against the source files
+`lean4/WitnessedDifference/ObstructionReadings.lean` and
+`lean4/WitnessedDifference/Owe41Counterexample.lean`.

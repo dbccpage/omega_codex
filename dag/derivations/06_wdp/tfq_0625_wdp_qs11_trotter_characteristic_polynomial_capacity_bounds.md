@@ -16,12 +16,12 @@ lean_module: "WitnessedDifference.TrotterCharPoly"
 lean_theorems:
   - "WitnessedDifference.TrotterCharPoly.m1_dim_eq_8m"
   - "WitnessedDifference.TrotterCharPoly.m1_zero_mode_law"
-python_oracle: "code/python/src/wdp/quantum_supplements/trotter_poly.py"
+rust_oracle: "code/rust/src/wdp_quantum_supplements/trotter_poly.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_quantum_supplements_unit.py"
-  integration: "code/python/tests/integration/test_m5_quantum_supplements_pipeline.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_quantum_state_discrimination.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_float_firewall_mutations.py"
+  unit: "code/rust/tests/port/quantum_supplements.rs"
+  integration: "code/rust/tests/port/quantum_supplements.rs"
+  e2e: "code/rust/tests/port/quantum_supplements.rs"
+  mutation: "code/rust/tests/port/quantum_supplements.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

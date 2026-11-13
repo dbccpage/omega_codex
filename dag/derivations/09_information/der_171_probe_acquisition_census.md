@@ -28,6 +28,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 Layer: finite computation (label `FINITE_COMPUTATION` in the script output). It is evidence at the tested sizes only. It instantiates three Lean statements of DER-122 and extends none of them.
 
+**Classification of the results.** The reported values and tables below are finite computation at `n ≤ 6` (path (ii) at `n ≤ 5`). They are not conclusions of the three shared DER-122 theorems `uncovered_pair`, `lower_bound` and `empty_transcript_fixes_nothing`, which state general facts about transcripts and do not state any table value.
+
 **What is computed.** An actor on `n` points is known only through equality probes; its capability is the partition of `{0, …, n − 1}` it induces. A strategy is adaptive. A transcript acquires the actor within a family of partitions when at most one partition of the family is consistent with the answers.
 
 **The minimum computed.** Task: determine the partition. Comparison class: all adaptive pair-equality probe strategies. Cost measure: the number of probes in the worst case over the partitions of the family (the game value). The value is computed by exhaustive minimax for `n ≤ 6`.
@@ -83,6 +85,8 @@ Edges:
 
 Recorded in the script header: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, `research/actor_institution/model.py`, `verify.py`, `CLAIMS.md`, `RECEIPT.md`, `input.json` and `tests/test_model.py`. The DAG statement for this node does not itself name the source; the integration record is `research/integration/legacy_2026-11-09/WAVE4_REPORT.md`.
 
+Historical provenance of the census script: `scripts/check_probe_acquisition_census.py`, which is no longer in the working tree (the repository is Rust and Lean only), read for this paper at omega_codex commit `c4247148381623c7006717dd558b4b81ae74f9e1` with `git show c4247148381623c7006717dd558b4b81ae74f9e1:scripts/check_probe_acquisition_census.py`. Its docstring records the source as 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, paths `research/actor_institution/{model.py,verify.py,CLAIMS.md,RECEIPT.md,input.json,tests/test_model.py}`, and states that the code is written anew from what those files compute. The run reported in §2 is of that script.
+
 The Lean module decides the exactly-`N` refutation at `n = N = 2` only (`promised_count_refuted` in DER-122). The other diagonal cells are finite observations of this script.
 
 ## §6. Limits and What Is Not Claimed
@@ -94,4 +98,4 @@ The Lean module decides the exactly-`N` refutation at `n = N = 2` only (`promise
 
 ## §7. Discrepancies between the DAG Text and the Lean
 
-One classification point. The node's `status_detail` is `LEAN4_AND_PYTHON_VERIFIED` and its `lean_theorems` list has three names, all of which are also bound to DER-122. The node's own content is a Python computation (the statement begins `FINITE_COMPUTATION`); no Lean statement carries the reported tables. The three names are declared in the Lean file with the statements quoted in §2. The DAG statement gives no source revision in its text, while the script header does. No disagreement was found between the DAG numbers and the script output of the run above.
+One classification point. The node's `status_detail` is `LEAN4_AND_PYTHON_VERIFIED` and its `lean_theorems` list has three names, all of which are also bound to DER-122. The node's own content is a Python computation (the statement begins `FINITE_COMPUTATION`); no Lean statement carries the reported tables, and the three shared DER-122 theorem links are not their source. The three names are declared in the Lean file with the statements quoted in §2. The DAG statement gives no source revision in its text, while the script header does (§5: 19L57G1 revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`). No disagreement was found between the DAG numbers and the script output of the run above.

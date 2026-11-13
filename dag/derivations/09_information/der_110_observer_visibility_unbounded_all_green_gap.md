@@ -60,7 +60,7 @@ Step 6 (negative fixtures).
 - `non_contractive_breaks_passivity`: the doubling map on `Int` has read mass 2 against mass 1. Contraction is used.
 - `unwatched_slot_strict`: `J = 3` and `I = 9` on a two-element list with one unwatched slot. `J < I` can be strict.
 - `joint_kernel_depends_on_watchers`: `(0, −1)` is in the joint kernel of `[coord]` and not of `[coord, coord2]`.
-- `trivial_kernel_needed`: the first-coordinate watcher has a nonzero kernel element, and some list on which it reads zero has nonzero mass.
+- `trivial_kernel_needed`: the first-coordinate watcher has a nonzero kernel element, and some list on which it reads zero has nonzero mass. The statement is existential; the three-patch list and its mass 6 are the content of `three_patch_all_green` and `three_patch_mass` (step 3), not of this theorem.
 - `gap_split_needs_observed_le_mass`, `gap_split_needs_max_le_observed`: each side condition of `gap_split_nat` is used.
 
 ## §3. Lean Correspondence
@@ -131,7 +131,7 @@ The edges from DER-43 and DER-51 record shared vocabulary; there is no Lean impo
 
 Two wording points in the DAG statement.
 
-1. The statement opens with "structural obstruction over a supplied abelian group with a Nat-valued gauge". In the Lean, `Gauge` is a pointed carrier with `nu`, `nu_zero` and `nu_faith`; the module header says "A gauge here is pointed (a carrier zero), not an abelian group" and lists the group laws as dropped. The same DAG statement later says "a pointed Nat gauge supplied (unused legacy group, additivity, triangle and negation laws dropped)", which agrees with the Lean. The opening phrase is the one that does not match.
-2. The statement describes `trivial_kernel_needed` as "the three-patch list is All-Green with mass 6". The Lean statement is existential: `∃ xs, (∀ x ∈ xs, coord.toFun x = 0) ∧ sumNu vGauge xs ≠ 0`. The three-patch list may be the witness used in the derivation, but the theorem statement does not name it or the value 6; those are carried by `three_patch_all_green` and `three_patch_mass`.
+1. The statement opens with "structural obstruction over a supplied abelian group with a Nat-valued gauge". In the Lean, `Gauge` is a pointed carrier with `nu`, `nu_zero` and `nu_faith`; the module header says "A gauge here is pointed (a carrier zero), not an abelian group" and lists the group laws as dropped. The same DAG statement later says "a pointed Nat gauge supplied (unused legacy group, additivity, triangle and negation laws dropped)", which agrees with the Lean. The opening phrase is the one that does not match. Correct reading, used throughout this paper: the setting is a pointed carrier with a `Nat`-valued gauge (`Gauge`: a carrier zero, `nu`, `nu_zero`, `nu_faith`), not an abelian group; "the group zero" in the same statement is read as the carrier zero. The DAG opening is to be corrected to that setting.
+2. The statement describes `trivial_kernel_needed` as "the three-patch list is All-Green with mass 6". The Lean statement is existential: `∃ xs, (∀ x ∈ xs, coord.toFun x = 0) ∧ sumNu vGauge xs ≠ 0`. The three-patch list may be the witness used in the derivation, but the theorem statement does not name it or the value 6; those are carried by `three_patch_all_green` (the three-patch list is All-Green for `[coord]`) and `three_patch_mass` (its mass is 6). This paper cites those two theorems for the three-patch and mass-6 facts, and `trivial_kernel_needed` only for the existence of a nonzero kernel element and of some zero-reading list with nonzero mass.
 
 Every theorem name in the DAG statement is declared in the Lean file.

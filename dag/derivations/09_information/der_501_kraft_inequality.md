@@ -40,6 +40,16 @@ Statements.
 3. Both directions (`kraft_iff`). For lengths at most `L`: some prefix-free code has those lengths (up to the order of the list) exactly when `kraftL L ls ≤ 2^L`.
 4. Lossless decoding (`prefix_decode_unique`). If `C` is prefix-free and does not contain the empty word, two sequences of codewords of `C` with the same concatenation are the same sequence.
 
+`PrefixFree` alone does not exclude the empty word: the singleton code `[[]]` is prefix-free (a list of one entry has no two positions to compare), and by `prefixFree_nil_mem` it is the only prefix-free code that contains `[]`. Statements 1 to 3 include it. Statement 4 carries the extra hypothesis `[] ∉ C`, and the uniqueness of the parse of an arbitrary-length stream of codewords is stated only under that hypothesis.
+
+### Boundary example
+
+- The code `C = [[]]`: one codeword, of length 0. `PrefixFree C` holds, and at level `L = 0` the Kraft sum is `2^(0 − 0) = 1 = 2^0`, so `kraft` holds with equality.
+- The hypothesis `[] ∉ C` of `prefix_decode_unique` fails. The sequences `u = [[]]` and `v = [[], []]` are both sequences of codewords of `C`, and `u.flatten = v.flatten = []`, yet `u ≠ v`. A stream over this code does not determine how many codewords it holds.
+- What remains is a single-shot reading: if the number of symbols is known to the decoder from outside the stream, the only sequence of that length over `[[]]` is the one sent. That reading is not a Lean statement in this module; it follows from `prefixFree_nil_mem` by inspection.
+
+So two readings are kept apart in this paper and in DER-502: (a) uniquely parsed streams of arbitrary length, which need nonempty codewords (`prefix_decode_unique`), and (b) a single-shot code, or a stream whose symbol count is known externally, where the singleton `[[]]` is admitted.
+
 Layer: structural obstruction (1) and operational specification (2, 4). No physical reading.
 
 ## §2. Derivation
@@ -80,7 +90,7 @@ Sorting matters for the divisibility: after a block of size `2^(L − l)` is han
 
 ### 2.3 Unique decoding
 
-`prefixFree_eq`: in a prefix-free code, a codeword that is a prefix of a codeword is that codeword. If `a ++ u' = b ++ v'` with `a`, `b` codewords, both are prefixes of the same word, so one is a prefix of the other, so `a = b`, and the tails agree. Induction on the sequence gives `prefix_decode_unique`. The empty word is excluded because `[[]]` is prefix-free and decodes nothing: any number of empty codewords concatenate to the empty word.
+`prefixFree_eq`: in a prefix-free code, a codeword that is a prefix of a codeword is that codeword. If `a ++ u' = b ++ v'` with `a`, `b` codewords, both are prefixes of the same word, so one is a prefix of the other, so `a = b`, and the tails agree. Induction on the sequence gives `prefix_decode_unique`. The empty word is excluded because `[[]]` is prefix-free and its stream carries no count: one, two or any number of empty codewords concatenate to the empty word (see the boundary example in §1).
 
 ## §3. Lean Correspondence
 
@@ -106,6 +116,8 @@ Decided fixture: `fixture_code_prefix_free` (the code `0, 10, 11` is prefix-free
 
 The Rust builder returns codewords in the input order; the Lean statement returns them in sorted order with their labels.
 
+The Rust checker `code/rust/checks/checks_g07/src/bin/check_source_coding.rs` carries the boundary example of §1 as a finite check: `[[]]` is prefix-free with Kraft sum `1 = 2^0`, and the sequences `[[]]` and `[[], []]` have the same concatenation.
+
 ## §5. Admissions, Neighbours and Labelled Claims
 
 Admissions in the DAG: `S0_lean_core_host`. Named in the Lean file and not priced: `two_separated_marks` (the code alphabet is `Bool`, as in DER-184).
@@ -129,6 +141,7 @@ What is not claimed:
 - Nothing for alphabets other than two marks.
 - No infinite code and no countable Kraft sum.
 - `kraft_iff` matches lengths up to the order of the list; it does not say which codeword goes to which letter beyond the labelled form in `kraft_converse`.
-- `prefix_decode_unique` is uniqueness of the parse. No decoder is run and no cost of decoding is stated.
+- `prefix_decode_unique` is uniqueness of the parse, for codes without the empty word. No decoder is run and no cost of decoding is stated.
+- Nothing is stated in Lean for the singleton `[[]]` beyond Kraft (equality at level 0); its single-shot reading with an externally known symbol count is by inspection (boundary example, §1).
 
 Falsification boundary: the receipt fails if a theorem is removed, renamed or gains an axiom. The fixture `fixture_kraft_needed` (bound to DER-502) records lengths `(1, 1, 2)` with Kraft sum 5 > 4 and a non-prefix-free code of those lengths.

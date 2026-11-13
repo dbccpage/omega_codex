@@ -95,7 +95,7 @@ behavioural class), `trace_enabled`, `trace_end_partial_equiv`; in exact-state m
 `diamond_context_sensitive`, `diamond_distinguished`; `ctx_exact_step` and `ctx_swap_not_reused`
 (the enabled word `[2,1,0]` is not trace-related to `[2,0,1]` in either mode).
 
-Counter. `clip_values : (exists c, min c r = k) <-> k <= r`. `short_words_legal`,
+Counter. `clip_values : (exists c, min c r = k) <-> k <= r` characterises the values by `k <= r`; that there are `r + 1` of them is the finite-cardinality inference, not a named theorem. `short_words_legal`,
 `removals_refused`, `separating_removals` (for `a < b`: `a + 1` removals are refused from `a` and
 accepted from `b`), `separator_minimal` (every word of length at most `min a b` is accepted from
 both), `isSome_of_eq_some`, `legal_classes_iff_clip`, `separator_within_depth :
@@ -149,8 +149,9 @@ every `r : Nat`; the extension lemma needs no injective map.
 - Admissions named in the node: Lean core host; chosen carriers; the declared alphabet as
   `List Nat`; `DecidableEq` on `Nat`. The node names only `S0_lean_core_host` from the catalog;
   the partial step function is supplied data of each statement.
-- `clip_values` is stated as the range characterisation `k <= r`; "exactly `r + 1` values" is the
-  reading of that statement, not a separate cardinality theorem.
+- `clip_values` characterises the values of `min c r` by `k <= r`; "exactly `r + 1` values" is the
+  finite-cardinality inference from that characterisation (the set `{0, .., r}` has `r + 1`
+  elements), not a named cardinality theorem.
 - The shortest distinguishing word is relative to a given separating word. An a priori bound on
   its length is open (node).
 - OPEN/OWED (node): a total decision procedure for the swap outcome (needs a finite-search
@@ -165,4 +166,5 @@ every `r : Nat`; the extension lemma needs no injective map.
 No disagreement in content. One wording note: the DAG statement says "min c r takes exactly r+1
 values (clip_values)". The Lean theorem is `clip_values (r k : Nat) : (exists c, min c r = k) <-> k <= r`,
 which characterises the set of values as `{0, .., r}`. That set has `r + 1` elements, but the
-module has no theorem that states the number `r + 1` as a cardinality.
+module has no theorem that states the number `r + 1` as a cardinality: the count `r + 1` is a
+finite-cardinality inference from `clip_values`, not a named theorem.

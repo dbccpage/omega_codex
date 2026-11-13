@@ -3,7 +3,7 @@
 Module: `lean4/WitnessedDifference/DiscreteFisher.lean`, DAG node DER-336.
 Receipt: `docs/wdp_discrete_fisher_verification.json` (26 theorems; 2 use no axiom, 4 use
 `propext`, 20 use `propext` and `Quot.sound`).
-Finite check: `scripts/check_discrete_fisher.py`, label FINITE_COMPUTATION.
+Finite check: `code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs`, label FINITE_COMPUTATION.
 Owed: OWE-116.
 
 This is the fourth slice of the study "Three action principles, one witness?" (2026-11-12).
@@ -85,7 +85,7 @@ states no limit in which the remainders vanish.
 
 ## Finite check
 
-`python3 scripts/check_discrete_fisher.py`, exact fractions. Rings of N = 3, 4, 5, 6 points
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin check_discrete_fisher --`, exact fractions. Rings of N = 3, 4, 5, 6 points
 with entries 1, 2, 3: 1080 rings.
 
 - Ring step: 29970 cases (ring, site, move), 0 failures of
@@ -100,6 +100,6 @@ with entries 1, 2, 3: 1080 rings.
 
 ## Mutations
 
-`tests/test_discrete_fisher_mutations.py`, 9 mutants, each fails to compile; 8 of them are
+`code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs`, 9 mutants, each fails to compile; 8 of them are
 also refuted in the mutant file by concrete integers. The docstring of the test lists the
 variants left out because the changed statement is still true.

@@ -66,7 +66,7 @@ This separates three things we can now discuss precisely: a supported relation, 
 The toolchain is pinned in [lean-toolchain](../lean-toolchain). Run:
 
 ```text
-python scripts/check_primitive_difference.py
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference --
 ```
 
 The checker compiles the complete module and obtains an axiom report for every theorem. It rejects proof placeholders, native decision shortcuts, and dependencies outside the declared allowlist. The generic soundness and central symmetry/counterpart results need no axioms; some simplifier proofs use Lean's standard propositional extensionality axiom `propext`. No custom axioms are introduced.

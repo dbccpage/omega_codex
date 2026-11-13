@@ -15,12 +15,12 @@ lean_module: "ProjectionObstruction.GaugeRigidity.CycleQuotient"
 lean_theorems:
   - "ProjectionObstruction.GaugeRigidity.closed_cycle_coboundary_zero"
   - "ProjectionObstruction.GaugeRigidity.cycle_circulation_gauge_invariance"
-python_oracle: "code/python/src/gauge_selection/gs002_so_k.py"
+rust_oracle: "code/rust/src/gauge_selection/gs002_so_k.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_gauge_selection_unit.py"
-  integration: "code/python/tests/integration/test_gauge_selection_pipeline.py"
-  e2e: "code/python/tests/e2e/test_tier1_feature_coverage.py"
-  mutation: "code/python/tests/mutation/test_adversarial_float_firewall_mutations.py"
+  unit: "code/rust/tests/port/po/unit.rs"
+  integration: "code/rust/tests/port/po/integration.rs"
+  e2e: "code/rust/tests/port/po/e2e.rs"
+  mutation: "code/rust/tests/port/po/mutation.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

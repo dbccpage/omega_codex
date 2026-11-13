@@ -50,7 +50,7 @@ Step 3 (the bound). `multiplicity_bound`: `Invariant N r → Separates N r ps �
 
 Step 4 (the exact condition). `realizable_iff` (`0 < N`): `Realizable N k ↔ 2 * k - 2 ≤ N`. Attainment is by the representative readout (`rep_separates`).
 
-Step 5 (instances). `signs_iff`: `Realizable 2 k ↔ k ≤ 2`. `three_needs_four`: `Realizable N 3 ↔ 4 ≤ N`, with no hypothesis on `N`. `finite_order_suffices`: `∃ N, 0 < N ∧ Realizable N k` (the header names the order `2k + 1`; the statement is the existence). `order_four_boundary`: `Realizable 4 3 ∧ ¬ Realizable 4 4`.
+Step 5 (instances). `signs_iff`: `Realizable 2 k ↔ k ≤ 2`. `three_needs_four`: `Realizable N 3 ↔ 4 ≤ N`, with no hypothesis on `N`. `finite_order_suffices`: `∃ N, 0 < N ∧ Realizable N k`. The statement is the existence of an order. The explicit witness `N = 2k + 1` is supplied by the construction (the proof term `⟨2 * k + 1, _, (realizable_iff _).mpr _⟩`, which uses `realizable_iff` since `2k − 2 ≤ 2k + 1`) and is named in the module header; it is not part of the conclusion. `order_four_boundary`: `Realizable 4 3 ∧ ¬ Realizable 4 4`.
 
 Step 6 (Gaussian-integer witnesses). These use the carrier and norm of DER-62 (`GaussianIntQuantumReadout`). `sign_pair`: the pairs `(1, 1)` and `(1, −1)` have equal `weights` and `mix` values 4 and 0. `mu4_triple`: the pairs `(1, 1)`, `(1, i)`, `(1, −1)` have equal weights and `mix` values 4, 2, 0. `mu4_readout_invariant`: `Invariant 4 mu4Readout`. `mu4_readout_values`: `(List.range 3).map mu4Readout = [4, 2, 0]`. `mu4_realizes_three`: `Realizable 4 3`.
 
@@ -107,9 +107,9 @@ Named modelling inputs (not Lean axioms): the chosen carrier (indices below `N` 
 
 - The comparison class is integer readouts invariant under the one involution `j ↦ (N − j) % N`. Readouts that are not invariant are outside it (`invariance_needed`).
 - The Gaussian-integer section is one instance at order 4. OPEN, as recorded: that the real part of a primitive `N`-th root of unity is injective on orbit representatives for general `N` is not carried.
-- `finite_order_suffices` states existence of an order; the particular order `2k + 1` is in the derivation and the header, not in the statement.
+- `finite_order_suffices` states existence of an order; the particular order `2k + 1` is the witness of its construction (proof term) and is named in the header, not in the statement. That order `2k + 1` realizes `k` can be read off `realizable_iff` at `N = 2k + 1`.
 - Not claimed: any reading of the readout as a physical measurement; any statement about amplitudes, probabilities or interference; any entropy or rate statement.
 
 ## §7. Discrepancies between the DAG Text and the Lean
 
-None found: every theorem name in the DAG statement is declared in the Lean file, and the Lean statements read for this paper agree with the DAG wording.
+One attribution point, not a contradiction in the mathematics. The DAG statement says "every k is realized at order 2k+1 (finite_order_suffices)". The conclusion of `finite_order_suffices` is `∃ N, 0 < N ∧ Realizable N k`; the order `2k + 1` is the witness supplied by its construction, not part of what the theorem states. The fact at that order follows from `realizable_iff`. Otherwise every theorem name in the DAG statement is declared in the Lean file, and the Lean statements read for this paper agree with the DAG wording.

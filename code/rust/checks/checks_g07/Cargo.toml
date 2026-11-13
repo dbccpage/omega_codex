@@ -1,0 +1,234 @@
+[package]
+name = "checks_g07"
+version = "0.1.0"
+edition = "2021"
+description = "Repository checks ported from the root Python scripts (group 07): finite censuses, Lean mutation tables, the gated executor and the local check selector"
+autobins = false
+autotests = false
+
+# The grp_* features exist only so that the modules could be written and built
+# independently; the default build has all of them.
+[features]
+default = ["grp_a", "grp_b", "grp_c", "grp_d", "grp_e"]
+grp_a = []
+grp_b = []
+grp_c = []
+grp_d = []
+grp_e = []
+
+[dependencies]
+codex_check_common = { path = "../common" }
+# the admission-replay oracle and the Lean mutation harness (temporary directories, captured runs)
+checks_g09 = { path = "../checks_g09" }
+serde_json = "1"
+sha2 = "0.10"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+omega_codex_kernels = { path = "../.." }
+
+[[bin]]
+name = "check_probe_acquisition_census"
+path = "src/bin/check_probe_acquisition_census.rs"
+required-features = ["grp_a"]
+
+[[test]]
+name = "test_check_probe_acquisition_census"
+path = "tests/test_check_probe_acquisition_census.rs"
+required-features = ["grp_a"]
+
+[[bin]]
+name = "check_environment_axiom_census"
+path = "src/bin/check_environment_axiom_census.rs"
+required-features = ["grp_a"]
+
+[[test]]
+name = "test_check_environment_axiom_census"
+path = "tests/test_check_environment_axiom_census.rs"
+required-features = ["grp_a"]
+
+[[bin]]
+name = "check_identification_undo_census"
+path = "src/bin/check_identification_undo_census.rs"
+required-features = ["grp_a"]
+
+[[test]]
+name = "test_check_identification_undo_census"
+path = "tests/test_check_identification_undo_census.rs"
+required-features = ["grp_a"]
+
+[[bin]]
+name = "check_cayley_menger_volume"
+path = "src/bin/check_cayley_menger_volume.rs"
+required-features = ["grp_a"]
+
+[[test]]
+name = "test_check_cayley_menger_volume"
+path = "tests/test_check_cayley_menger_volume.rs"
+required-features = ["grp_a"]
+
+[[bin]]
+name = "check_spanning_forest_phi1"
+path = "src/bin/check_spanning_forest_phi1.rs"
+required-features = ["grp_b"]
+
+[[test]]
+name = "test_check_spanning_forest_phi1"
+path = "tests/test_check_spanning_forest_phi1.rs"
+required-features = ["grp_b"]
+
+[[bin]]
+name = "check_certificate_refusal"
+path = "src/bin/check_certificate_refusal.rs"
+required-features = ["grp_b"]
+
+[[test]]
+name = "test_check_certificate_refusal"
+path = "tests/test_check_certificate_refusal.rs"
+required-features = ["grp_b"]
+
+[[bin]]
+name = "check_record_reading_lift"
+path = "src/bin/check_record_reading_lift.rs"
+required-features = ["grp_b"]
+
+[[test]]
+name = "test_check_record_reading_lift"
+path = "tests/test_check_record_reading_lift.rs"
+required-features = ["grp_b"]
+
+[[bin]]
+name = "check_leibnizian_graph"
+path = "src/bin/check_leibnizian_graph.rs"
+required-features = ["grp_b"]
+
+[[test]]
+name = "test_check_leibnizian_graph"
+path = "tests/test_check_leibnizian_graph.rs"
+required-features = ["grp_b"]
+
+[[bin]]
+name = "check_complexity_small_instances"
+path = "src/bin/check_complexity_small_instances.rs"
+required-features = ["grp_b"]
+
+[[test]]
+name = "test_complexity_small_instances"
+path = "tests/test_complexity_small_instances.rs"
+required-features = ["grp_b"]
+
+[[bin]]
+name = "check_minimum_hitting_set_retraction"
+path = "src/bin/check_minimum_hitting_set_retraction.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_check_minimum_hitting_set_retraction"
+path = "tests/test_check_minimum_hitting_set_retraction.rs"
+required-features = ["grp_c"]
+
+[[bin]]
+name = "check_pointing_floor"
+path = "src/bin/check_pointing_floor.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_check_pointing_floor"
+path = "tests/test_check_pointing_floor.rs"
+required-features = ["grp_c"]
+
+[[bin]]
+name = "check_orbit_periodicity_census"
+path = "src/bin/check_orbit_periodicity_census.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_check_orbit_periodicity_census"
+path = "tests/test_check_orbit_periodicity_census.rs"
+required-features = ["grp_c"]
+
+[[bin]]
+name = "check_discrete_fisher"
+path = "src/bin/check_discrete_fisher.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_check_discrete_fisher"
+path = "tests/test_check_discrete_fisher.rs"
+required-features = ["grp_c"]
+
+[[bin]]
+name = "check_succession_naturals"
+path = "src/bin/check_succession_naturals.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_check_succession_naturals"
+path = "tests/test_check_succession_naturals.rs"
+required-features = ["grp_c"]
+
+[[bin]]
+name = "check_source_coding"
+path = "src/bin/check_source_coding.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_check_source_coding"
+path = "tests/test_check_source_coding.rs"
+required-features = ["grp_c"]
+
+[[bin]]
+name = "check_admission_replay"
+path = "src/bin/check_admission_replay.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_admission_replay"
+path = "tests/test_admission_replay.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_beginning_mutations"
+path = "tests/test_beginning_mutations.rs"
+required-features = ["grp_d"]
+
+[[test]]
+name = "test_car_jordan_wigner_mutations"
+path = "tests/test_car_jordan_wigner_mutations.rs"
+required-features = ["grp_d"]
+
+[[test]]
+name = "test_tsirelson_operator_sos_mutations"
+path = "tests/test_tsirelson_operator_sos_mutations.rs"
+required-features = ["grp_d"]
+
+[[test]]
+name = "test_local_tomography_tensor_mutations"
+path = "tests/test_local_tomography_tensor_mutations.rs"
+required-features = ["grp_d"]
+
+[[test]]
+name = "test_no_cloning_storage_mutations"
+path = "tests/test_no_cloning_storage_mutations.rs"
+required-features = ["grp_d"]
+
+[[bin]]
+name = "gated_execution"
+path = "src/bin/gated_execution.rs"
+required-features = ["grp_e"]
+
+[[bin]]
+name = "select_checks"
+path = "src/bin/select_checks.rs"
+required-features = ["grp_e"]
+
+[[test]]
+name = "test_test_gap_catalog"
+path = "tests/test_test_gap_catalog.rs"
+required-features = ["grp_e"]
+
+[[test]]
+name = "test_gated_receipts_v1"
+path = "tests/test_gated_receipts_v1.rs"
+required-features = ["grp_e"]

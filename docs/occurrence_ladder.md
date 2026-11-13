@@ -168,8 +168,8 @@ A later reviewer should not read this slice as a reconciliation of either source
 
 ```text
 lake build OccurrenceLadder
-python scripts/check_primitive_difference.py --module OccurrenceLadder --verify-receipt
-OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p test_occurrence_ladder_mutations.py -v
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module OccurrenceLadder --verify-receipt
+OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_occurrence_ladder_mutations
 ```
 
 The mutation test compiles 16 statement mutations. All 16 must fail. Examples: `∃ O Q` → `∀ O Q`; dropping the weak-decidability hypothesis; weak excluded middle → excluded middle; the guarded step → the unguarded step; dropping the separation antecedent in the retention iff; denying the retroactive countermodel; and claiming a later reread creates an event-time receipt.

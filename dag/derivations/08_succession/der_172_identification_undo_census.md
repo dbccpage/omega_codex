@@ -66,7 +66,7 @@ What the counts instantiate (Lean theorems of DER-146's module, general statemen
   `identify_clearable_iff`, `identify_uncleared_iff`.
 - "additions leave nothing", "removals are clearable": `addition_nothing_left`,
   `removal_clearable` (the latter for well-formed states).
-- "no instance fell in two outcomes": `outcomes_exclusive_nl_cl`, `outcomes_exclusive_cl_un`.
+- "no instance fell in two outcomes": `outcomes_exclusive_nl_cl`, `outcomes_exclusive_cl_un`, which are the two general exclusivity pairs (nothing left against clearable, clearable against uncleared). The third pair, nothing left against uncleared, is covered in Lean only by `addition_nothing_left` and `removal_only_clearable` (the latter is not bound to this node); the general argument for that pair is unformalised (DER-146 §2), and at the census bound it is a finite computation.
 - Control, the empty two-term state: `twoEmpty_identify_restored`.
 
 What the census adds that Lean does not carry. "Every instance fell in at least one outcome" is
@@ -124,7 +124,8 @@ None between the node's Lean bindings and the source: the eleven bound names exi
 Carried over from DER-146: the node cites `outcomes_exclusive_nl_cl` and `outcomes_exclusive_cl_un`
 for "exactly one outcome". Those two theorems cover two of the three pairs of outcomes; the pair
 nothing-left against uncleared has no general Lean theorem (see the DER-146 paper). At the census
-bound the "exactly one" count is Python output.
+bound the "exactly one" count is finite-computation output, and
+the remaining general argument for the third pair is unformalised.
 
 The same bookkeeping observation as for the other census nodes: bucket DERIVED, receipt shared
 with DER-146 (33 theorems, of which this node binds 11).

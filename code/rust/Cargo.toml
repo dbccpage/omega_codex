@@ -23,3 +23,47 @@ path = "tests/e2e/test_trimodal_pipeline_e2e.rs"
 [[test]]
 name = "mutation_adversarial"
 path = "tests/mutation/test_adversarial_mutations.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+
+
+[[test]]
+name = "port_wdp"
+path = "tests/port/wdp.rs"
+
+[[test]]
+name = "port_po"
+path = "tests/port/po.rs"
+
+[[test]]
+name = "port_genesis_bridges"
+path = "tests/port/genesis_bridges.rs"
+
+[[test]]
+name = "port_quantum_supplements"
+path = "tests/port/quantum_supplements.rs"
+
+[[test]]
+name = "port_standalone_calculi"
+path = "tests/port/standalone_calculi.rs"
+
+[workspace]
+members = [".", "checks/*"]
+resolver = "2"
+
+# One profile for the whole workspace (member crates cannot set their own). The exact-rational
+# checks spend their time in num-bigint, so dependencies and the DAG checks are optimised;
+# no debug info and no incremental cache keep the target directory small.
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev.package.checks_g03]
+opt-level = 2

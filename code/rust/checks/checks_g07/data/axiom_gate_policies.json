@@ -1,0 +1,1184 @@
+{
+ "allowed_axioms": {
+  "AdmissionAcyclicity": [
+   "Quot.sound",
+   "propext"
+  ],
+  "AdmissionReplay": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.AuthorizationBoundary": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.AuthorizationMachines": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.BinaryCoding": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.BooleFromDifference": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.CircuitCounting": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.DiagonalHalting": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.FaultToleranceRecurrences": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.PolyTimeClasses": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.Rewriting": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.SeparatedWordsStateBound": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.SignedSumCount": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.SortingNetworkObstructions": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.TagColouring": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.TuringRewriting": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Computation.WordRewriting": [
+   "Quot.sound",
+   "propext"
+  ],
+  "FiniteToContinuum.CharacterOrthogonality": [
+   "Quot.sound",
+   "propext"
+  ],
+  "FiniteToContinuum.CochainSymmetry": [
+   "Quot.sound",
+   "propext"
+  ],
+  "FiniteToContinuum.DyadicCharacterStabilization": [
+   "Quot.sound",
+   "propext"
+  ],
+  "FiniteToContinuum.DyadicDualThreads": [
+   "Quot.sound",
+   "propext"
+  ],
+  "FiniteToContinuum.EnclosureAlgebra": [
+   "Quot.sound",
+   "propext"
+  ],
+  "FiniteToContinuum.FiniteCyclicDuality": [
+   "Quot.sound",
+   "propext"
+  ],
+  "HornSoundnessTransfer": [
+   "propext"
+  ],
+  "InternalMetatheory": [
+   "Quot.sound",
+   "propext"
+  ],
+  "InterpreterVerdict": [
+   "Quot.sound",
+   "propext"
+  ],
+  "LocalGlobalObstruction": [
+   "Quot.sound",
+   "propext"
+  ],
+  "LocalStrategyCapacity": [
+   "Quot.sound",
+   "propext"
+  ],
+  "MinimalSeparation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "MirrorNonIdentification": [
+   "propext"
+  ],
+  "OccurrenceLadder": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OmegaCodex.Bridge": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OmegaCodex.Core": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OmegaCodex.Recovery": [
+   "Quot.sound",
+   "propext"
+  ],
+  "PricedObservation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "PrimitiveDifference": [
+   "propext"
+  ],
+  "ProfilePreorderAndGenerator": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.CAQD.Core": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.CAQD.Duhamel": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.CAQD.ErrorBound": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.CAQD.LocalDecomposition": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.CAQD.ShortTimeRate": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Curvature.CurvatureCochain": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Curvature.CurvedDerivation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Curvature.ReggeBianchi": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Curvature.SU2Curvature": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.DualWitness.CertificateCountermodels": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.DualWitness.CombinatorialCertificates": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.DualWitness.GeneralCertificate": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.DualWitness.LinearCertificates": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.DualWitness.WeakDuality": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.DualWitness.ZeroGap": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Factorization.AuthorizationBoundary": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Factorization.EvalAuthFactor": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Factorization.ProjectionFactor": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Factorization.ShortTimeJets": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.GaugeRigidity.CycleQuotient": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.HigherCell.Theorem41_Idempotence": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.HigherCell.Theorem42_Isolation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.OperatorNorm.SchattenOrthogonal": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Presheaf.PrimeTriadRouter": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Presheaf.SheafContextuality": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ProjectionObstruction.Presheaf.StrictCompletion": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Regime4Renaming": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ReportGroundedImprovement": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RequirementChannel": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RetentionAndRefusal": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RuleCoverageBlindness": [
+   "Quot.sound",
+   "propext"
+  ],
+  "SideRecordMinimum": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TorsorAndOperations": [
+   "propext"
+  ],
+  "WitnessedDifference.ActionSufficiency": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.AdaptiveQueryBudget": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.AdditiveReachContainment": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.AdditiveTensorCompletion": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.AdjointProbing": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.AdmissionCount": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.AmplitudeBridge": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.AnnulusRepairMinimum": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ApartnessSchemaPrices": [
+   "propext"
+  ],
+  "WitnessedDifference.BalancePreservingEdits": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Beginning": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.BehavioralQuotient": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.BeliefGameQuotient": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.BinaryVisibility": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.BookkeepingObstruction": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.BridgeObligationReductions": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CARResponseWitness": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CabelloParity": [
+   "propext"
+  ],
+  "WitnessedDifference.CancellationCertificate": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CarJordanWigner": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CarryingMapObstruction": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CertifiedPreservers": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CertifiedProgress": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CfNegativeMassFixtures": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ChordSquareRepairPrice": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ChshRepairFloor": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ClassicalCorner": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ClassicalPackage": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CochainTransport": [
+   "propext"
+  ],
+  "WitnessedDifference.CompletionRelativeObstruction": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ComplexGrowth": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ComplexTensorBalancing": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ComponentCompletion": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ComponentQuantum": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ComponentRepair": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ComponentReports": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Composition": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ContextParityCertificates": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ContextReflection": [
+   "propext"
+  ],
+  "WitnessedDifference.ContextualFractionCertificates": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Core": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CountingCost": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CountingFailure": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.CycleL1Minimum": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DaggerObserverPairing": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DecoderMinimax": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Descent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DetectorAdmissionLemmas": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DetectorCarrierCollapse": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DiagonalFlip": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Difference": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DiscreteFisher": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DiscreteGaussBonnet": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DiscreteHodgeSplit": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DiscreteNoetherLadder": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DistinctImageCompletion": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DropOneImports": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DyadicCompactOpen": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.DyadicPresentation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.EmpiricalModel": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.EmpiricalRepair": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.EvaluatorGluingDefect": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ExactProgressQuotient": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ExchangeSignCharacter": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ExecutableReasoning": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.F2WitnessTrichotomy": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FaithfulRepresentation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FamilyClosureNaturality": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FamilyEmbedding": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FamilyKnowledge": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FeedbackRecordCost": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FeedbackRecordReach": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiberMinimaxAcceptor": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FilledMarkCost": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiniteCommutatorTrace": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiniteConstraintRepresentation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiniteDistinction": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiniteHermitianization": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiniteProcessComposition": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiniteRouting": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiniteStateEffectReadout": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FiniteWindowObstruction": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FootprintCommutation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ForcedSignSlackness": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ForwardDifferenceCertificates": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FoundationalBridges": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.FunctionalClassification": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GammaReconciliation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GaugeCostDistance": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GaussianIntQuantumReadout": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GeneralBoundaryCancellation": [
+   "propext"
+  ],
+  "WitnessedDifference.GenerativeHistoryCompression": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GenesisConstruction": [
+   "propext"
+  ],
+  "WitnessedDifference.GenesisIncidence": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GenesisIsoTransport": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GroupoidCoordinates": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GuardedChainTransport": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GuardedHistoryCoherence": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.GuardedScheduleTopology": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.HigherSimplicialCohomology": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.History": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.HollowSphereDualities": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.IdentificationObstruction": [
+   "propext"
+  ],
+  "WitnessedDifference.IdentificationUndo": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.InstrumentAdapter": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.InstrumentRepeatability": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Interference": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.InvolutionCancellation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.KernelJoin": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.LawfulDiagonal": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.LegacyObserverAdapters": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.LeibnizianGraph": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.LocalCompatibility": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.LocalObservationCompletion": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.LocalToGlobalConfluence": [
+   "propext"
+  ],
+  "WitnessedDifference.LocalTomographyTensor": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.MarkedGaugeTransport": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Measurement": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.MeronThermoLimitConstants": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.MinkowskiRepair": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.MorphismClasses": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.NativeFutureCompression": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.NaturalSectionHolonomy": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.NineReadings": [
+   "propext"
+  ],
+  "WitnessedDifference.NoCloningStorage": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Observer": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ObserverAdapterCompleteness": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ObserverCoverage": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ObserverDescent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ObserverRedundancy": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ObserverResolution": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ObserverVisibility": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Obstruction": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ObstructionProtocolWitnesses": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ObstructionReadings": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.OriginalGenesisObserver": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PacketAdapter": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PairExcessCost": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PathDependentCost": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PauliStrings": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PhaseMultiplicity": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PointedInitiality": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PointedRelation": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PointingFloor": [
+   "propext"
+  ],
+  "WitnessedDifference.PolicyObserverAdapter": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PrefixEndpointAdmissibility": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PrefixThreads": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PresentationCompletion": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PresentationDuality": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PrimitiveAdmissionFloor": [
+   "propext"
+  ],
+  "WitnessedDifference.PrimitiveContextFloor": [
+   "propext"
+  ],
+  "WitnessedDifference.PrimitivePassage": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Probability": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ProbeAcquisition": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ProjectiveFrameRigidity": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ProposalAdmissionBridge": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ProtectedCharacterQuotient": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.QuantumImports": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RationalPhaseBoundary": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RationalRepairMinima": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RationalUnitaryReachability": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ReadoutPlurality": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ReconstructionClassification": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RecordDetermination": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RefinementFactorization": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Regime4Uncollapse": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RejectionReuse": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RelationLaws": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RelationalRetention": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RelativeHolonomyBridge": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RelativePhaseWitness": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RepresentativeCalibration": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RetentionChoices": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RootGaugeNormalization": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Routing": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RungAutomorphismMeet": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RungIso": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RungRoundCounts": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.RungSuccessionCount": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ScopedAuthorization": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SelfReferenceBridges": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SemiringCoarseGraining": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SemiringTransport": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SeparationNeedsMention": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ShadowPhaseBlindDescent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SignatureCensus": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SignedGraphBalance": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SimulationCycleCollapse": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SinkTotalisedDynamics": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SmithCertificate": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Source25PairTransport": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.SparseChainTransportBounds": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.StakeDemandInertia": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Succession": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Symmetry": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ToleranceAdapter": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ToleranceHolonomyBound": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ToricCodeSmallSurfaces": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ToricSyndromeCorrespondence": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TorsionPairingCertificate": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TransferLaws": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TriangleBlindness": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TrotterCharPoly": [
+   "propext"
+  ],
+  "WitnessedDifference.TrotterObservableFiltering": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TseitinParity": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TsirelsonOperatorSOS": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TwoMoves": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TwoNessFloor": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.TwoRelationChangeCost": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.UniversalImageDescent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WalkTransportCovariance": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch10": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch11": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch12": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch13": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch2": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch3": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch4": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch5": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch6": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch7": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch8": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WdpBatch9": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WitnessedReasoning": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.Z2Associator": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.ZeroObstructionWithoutFidelity": [
+   "Quot.sound",
+   "propext"
+  ],
+  "ZeroEquivalence": [
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "comment": "Per-module allowed axiom sets of the axiom gate: MODULES[module]['allowed_axioms'] of the former scripts/check_primitive_difference.py, extracted 2026-11-12. Read by the environment axiom census (checks_g07)."
+}

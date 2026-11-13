@@ -68,8 +68,11 @@ Core-only Lean theorems of the stated shapes on a carrier combining the two-rela
 `TwoRelationChangeCost` with the named terms of `ObstructionReadings`.
 
 Item 1 depends on what "the cost of the `r`-part" means with names given. If it is the exact
-minimum, it leans on OWE-41 (attainment for every target), which is open; a discharge should say
-which reading it uses.
+minimum, it leans on OWE-41 (attainment for every target). OWE-41 as originally worded is refuted
+on listings, checked in Lean by `owe41_counterexample`
+(`lean4/WitnessedDifference/Owe41Counterexample.lean`), and its corrected form is open; a
+discharge of item 1 should say which reading it uses, and under the exact-minimum reading it
+needs a corrected OWE-41 first.
 
 ## §5. Admission and Neighbours
 
@@ -80,6 +83,8 @@ Admission defined by this node: `eighth_seed_named_forms_admission`.
 Edges:
 
 - from `DER-99` (motivates_bridge): TwoRelationChangeCost carries additivity only with nothing given and leaves the forms with two given names open.
+
+Contextual relationship with DER-95, exposed here and not recorded as an edge. The node's statement cites DER-95 alongside DER-99: DER-99 carries the half with a second relation and nothing given (`cost_adds_up`), and DER-95 (`WitnessedDifference.ObstructionReadings`) carries the half with two names on one relation: the cost definitions `costA`, `costB` and the lower bounds `cost_lower_bound_A`, `cost_lower_bound_B` on `Reach17`. The two halves are on different carriers, and no theorem joins them; that join is exactly what this node owes. DER-95 is therefore the source of the named-cost definitions the owed item 1 reads, and its attainment question is OWE-41. It is not a completed bridge: no statement of this node follows from DER-95 today, and nothing is imported from it into a combined carrier, because no combined carrier exists. DER-99 is the one recorded parent (`motivates_bridge`). No DAG edge from DER-95 is added or proposed here.
 
 No Lean file, module or receipt is attached to this node. Node doc reference: `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
@@ -99,4 +104,5 @@ Recorded in the node: H3V7N5QF@e38945d `lean4/Eighth/Cost.lean` (`costA8_eq`) an
 None in the Lean names: `cost_adds_up`, `costA` and `costB` exist as cited.
 
 One structural note on the DAG, not a contradiction. The node's statement cites DER-99 and DER-95
-as carrying the two halves; its only incoming edge is from DER-99.
+as carrying the two halves; its only incoming edge is from DER-99. The DER-95 relationship is
+exposed in §5 as context; the bridge between the two halves stays owed.

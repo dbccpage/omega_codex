@@ -1,17 +1,17 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 495 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 490 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (300 modules, 8946 theorems).
-2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{unit,integration,e2e,mutation}/*.py`, `tests/test_*.py`; 428 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 60 Rust source files covering 42 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 145 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (145 nodes with every gated check verified).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (298 modules, 8805 theorems).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 411 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 550 Rust source files covering 42 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 145 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (0 nodes with every gated check verified by a receipt of its own run; 145 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 495 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 407 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 82 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 490 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 395 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 89 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
-- **Narrowest defensible claim**: All 407 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
-- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 66 open bridge obligations (OWE-05 through OWE-17).
+- **Narrowest defensible claim**: All 395 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
+- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 64 open bridge obligations (OWE-05 through OWE-17).
 
 ---
 
@@ -19,22 +19,22 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **495** | 100.0% | Complete node population in `derivation_dag.json` |
-| **Perfected Nodes** | **407** | 82.2% | All three facets verified, unconditionally derived, zero open bridge dependencies |
+| **Total DAG Nodes** | **490** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Perfected Nodes** | **395** | 80.6% | All three facets verified, unconditionally derived, zero open bridge dependencies |
 | **Conditionally Perfected** | **6** | 1.2% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **82** | 16.6% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
-| — *DERIVED (Non-Perfected)* | 1 | 0.2% | `DER-20` (empirical genesis record baseline, Python stdlib check only) |
+| **Non-Perfected Nodes** | **89** | 18.2% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
+| — *DERIVED (Non-Perfected)* | 1 | 0.2% | `DER-20` (empirical genesis record baseline, Rust check only) |
 | — *OWED (Substrate Admissions)* | 4 | 0.8% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |
-| — *OWED (Open Bridge Obligations)* | 66 | 13.3% | `OWE-05`–`OWE-10`, `OWE-12`–`OWE-17` |
+| — *OWED (Open Bridge Obligations)* | 64 | 13.1% | `OWE-05`–`OWE-10`, `OWE-12`–`OWE-17` |
 | — *IMAGINED (Planned Stages)* | 10 | 2.0% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 413 derived + 3 partial | 79 missing | 8946 theorems across 300 modules |
-| **Facet 2: Python/Rust Mechanization** | 414 derived + 14 owed (42 Rust-mechanized) | 67 missing | 243 Python check scripts + 60 Rust files (presence; 145/145 gated nodes with verified execution receipts) |
-| **Facet 3: Mathematical Prose** | 495 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 410 derived + 3 partial | 77 missing | 8805 theorems across 298 modules |
+| **Facet 2: Rust Mechanization** | 411 derived + 9 owed (42 Rust-mechanized) | 79 missing | 232 Rust checks + 550 Rust kernel files (presence; 0/145 gated nodes with verified Rust execution receipts, 145 recorded under Python) |
+| **Facet 3: Mathematical Prose** | 490 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -42,524 +42,521 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 Each node in the derivation DAG is evaluated under three criteria:
 
-1. **Tri-Partite Completeness**: Does the node have an associated constructive Lean 4 formalization, an executable Python/Rust mechanization, and dedicated mathematical prose documentation?
-2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Are the Python check scripts present, and does every environment-gated check (which an ungated run skips with exit code 0) have a current execution receipt with zero skipped, failed or errored tests?
+1. **Tri-Partite Completeness**: Does the node have an associated constructive Lean 4 formalization, an executable Rust mechanization, and dedicated mathematical prose documentation?
+2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Are the Rust checks present, and does every environment-gated check (which an ungated run skips with exit code 0) have a current execution receipt with zero skipped, failed or errored tests?
 3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`requires_admission` edge from an `OWED` bridge node)?
 
-- **`PERFECTED` (407 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python/Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
+- **`PERFECTED` (395 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (6 nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
-- **`NON_PERFECTED` (82 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
+- **`NON_PERFECTED` (89 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
-A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Python check relies on; the Python implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
+A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Rust check relies on; the Rust implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
 
-For these nodes the generator executed every computational check on its current bytes and records, under `computational_execution` in the JSON, `COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND` with the SHA-256 of the check and of the local modules it imports; a failing check refuses the audit, and a check changed afterwards no longer matches its recorded hash. Every other `python_checks` entry is `COMPUTATIONAL_CHECK_REGISTERED`: listed, not executed by this generator.
+For these nodes the generator executed every computational check on its current bytes and records, under `computational_execution` in the JSON, `COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND` with the SHA-256 of the check and of the local modules it imports; a failing check refuses the audit, and a check changed afterwards no longer matches its recorded hash. Every other `rust_checks` entry is `COMPUTATIONAL_CHECK_REGISTERED`: listed, not executed by this generator.
 
 ---
 
-## Section 1: Perfected Nodes (407 Nodes)
+## Section 1: Perfected Nodes (395 Nodes)
 
-The following 407 nodes have a verified Lean 4 receipt, registered Python/Rust checks present on disk, a validated receipt for every environment-gated check, and dedicated mathematical prose documentation, with zero open bridge dependencies.
+The following 395 nodes have a verified Lean 4 receipt, registered Rust checks present on disk, a validated receipt for every environment-gated check, and dedicated mathematical prose documentation, with zero open bridge dependencies.
 
 PERFECTED certifies:
 
 - a Lean receipt for the node's module that matches the current source, its direct imports and its transitive import closure, with zero sorry and no Classical.choice.
-- every registered Python check of the node is present on disk.
-- every environment-gated check of the node (real-Lean mutation suite) has a receipt that passes strict validation and is bound to the current bytes of the suite, the node's Lean source and receipt, and the module's import closure.
+- every registered Rust check of the node is present on disk.
+- every environment-gated check of the node (real-Lean mutation suite) has a receipt that passes strict validation and is bound to the current bytes of the suite, the node's Lean source and receipt, and the module's import closure; a receipt of schema /1 records a run of the Python suite the Rust check replaced, is bound to the current Lean bytes and to the Python suite's bytes at its recorded commit, and is reported as RECORDED_UNDER_PYTHON (not yet re-recorded in Rust).
 - the node's prose documents are present.
 - PERFECTED only: no open bridge obligation upstream.
 
 PERFECTED does not certify:
 
-- that ungated Python checks were executed: the audit does not run them; CI and scripts/validate_derivation_dag.py --run-checks do, and leave no receipt (ungated_execution_evidence: NONE_RECORDED).
-- an independent replay of a gated suite: a receipt is self-reported (attestation SELF_REPORTED_RECEIPT); scripts/gated_execution.py replay re-runs one.
+- that ungated Rust checks were executed: the audit does not run them; CI and validate_derivation_dag --run-checks (crate checks_g03) do, and leave no receipt (ungated_execution_evidence: NONE_RECORDED).
+- an independent replay of a gated suite: a receipt is self-reported (attestation SELF_REPORTED_RECEIPT); gated_execution replay (crate checks_g07) re-runs one.
 
 The nodes:
 
-| Node ID | Code | Layer | Lean 4 Module | Theorems | Python Check Script | Primary Prose Reference |
+| Node ID | Code | Layer | Lean 4 Module | Theorems | Rust Checks | Primary Prose Reference |
 |---|---|---|---|---:|---|---|
-| `DER-52` | `WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LocalCompatibility` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-53` | `WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.DiscreteGaussBonnet` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-54` | `WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FiniteWindowObstruction` | 24 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-55` | `WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.HigherSimplicialCohomology` | 21 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-56` | `WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.BridgeObligationReductions` | 38 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-01` | `N03-N09-PRIMITIVE-DIFFERENCE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PrimitiveDifference` | 26 | `scripts/check_primitive_difference.py` | `docs/symmetric_primitive_difference.md` |
-| `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `TorsorAndOperations` | 27 | `scripts/check_primitive_difference.py` | `audit/2026-11-05_minimal_chain/2_mark_alone.md` |
-| `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `1_PRE_SEAL_MARK_AND_TORSOR` | `TorsorAndOperations` | 9 | `audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `MirrorNonIdentification` | 19 | `scripts/check_primitive_difference.py` | `docs/mirror_non_identification.md` |
-| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `ZeroEquivalence` | 62 | `scripts/check_primitive_difference.py` | `docs/zero_equivalence.md` |
-| `DER-06` | `WDP-CH01-MINIMAL-SEPARATION-REGIME4` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `MinimalSeparation` | 12 | `scripts/check_primitive_difference.py` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
-| `DER-07` | `OQ-04-RT-01-ARITY-COST-UNIQUENESS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `MinimalSeparation` | 10 | `audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `MinimalSeparation` | 7 | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-09` | `WDP-CH02-FIVE-MODE-REFUSAL-HIERARCHY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `RetentionAndRefusal` | 5 | `scripts/check_primitive_difference.py` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
-| `DER-10` | `OQ-03-RT-02-MEMORY-PACKET-16-OF-1024` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `RetentionAndRefusal` | 9 | `audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-11` | `OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `RetentionAndRefusal` | 7 | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-13` | `OQ-02-RT-04-SIMPLICIAL-COBOUNDARY-AND-VORTEX` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `LocalGlobalObstruction` | 9 | `audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-14` | `OQ-07-RT-11-L1-WEIGHT-SYMMETRY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `LocalGlobalObstruction` | 4 | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-15` | `RT-07-RT-08-NATURAL-SECTION-AND-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `LocalGlobalObstruction` | 7 | `scripts/check_primitive_difference.py` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
-| `DER-16` | `WDP-CH03-CONSTITUTIONAL-INITIALITY-AND-RETRACT` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 8 | `scripts/check_primitive_difference.py` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
-| `DER-17` | `WDP-CH04-NO-OUTSIDE-AND-DIAGONAL-TOWER` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 10 | `scripts/check_primitive_difference.py` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
-| `DER-18` | `WDP-CH06-MONOTONIC-NO-RETURN` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 6 | `scripts/check_primitive_difference.py` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
-| `DER-19` | `AUDIT-MINIMAL-CHAIN-CAMPAIGNS-1-TO-3` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 5 | `audit/2026-11-05_minimal_chain/2_mark_checks.py` | `audit/2026-11-05_minimal_chain/0_README.md` |
-| `DER-21` | `SLICE-IX-PROFILE-PREORDER-EQUIVALENCE-BRIDGE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `ProfilePreorderAndGenerator` | 20 | `scripts/profile_preorder_and_generator_models.py` | `docs/research_map.md` |
-| `DER-24` | `OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `MinimalSeparation` | 36 | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-25` | `SLICE-X-HOLONOMY-PERIOD-FOUR-AND-STICK-THRESHOLD-CHARACTERIZATION` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `ProfilePreorderAndGenerator` | 12 | `scripts/profile_preorder_and_generator_models.py` | `docs/research_map.md` |
-| `DER-26` | `SLICE-XI-MULTI-ROUND-CAPACITY-SCALING-AND-ADAPTIVE-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `ProfilePreorderAndGenerator` | 8 | `scripts/profile_preorder_and_generator_models.py` | `docs/research_map.md` |
-| `DER-27` | `SLICE-XII-ORBIT-DECOMPOSED-COCHAIN-WEIGHTS-GENERAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `LocalGlobalObstruction` | 10 | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-28` | `SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 6 | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-29` | `SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `TorsorAndOperations` | 6 | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | `docs/research_map.md` |
-| `DER-30` | `SLICE-XV-SIMPLICIAL-COCHAIN-EXACTNESS-AND-PRIMAL-DUAL-L1-MIN` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `LocalGlobalObstruction` | 6 | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | `audit/2026-11-05_minimal_chain/8_open.md` |
-| `DER-31` | `WDP-GENERATIVE-HISTORY-COMPRESSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.GenerativeHistoryCompression` | 21 | `scripts/check_primitive_difference.py` | `research/route/2026-11-06-admission-replay-report.md` |
-| `DER-32` | `WDP-GENESIS-CONSTRUCTION-LITERAL-ROOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.GenesisConstruction` | 7 | `scripts/check_primitive_difference.py` | `research/route/2026-11-06-admission-replay-report.md` |
-| `DER-33` | `OMEGA-ADMISSION-REPLAY-WDP-BRIDGE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `AdmissionReplay` | 41 | `scripts/check_primitive_difference.py` | `research/route/2026-11-06-admission-replay-report.md` |
-| `DER-34` | `WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.FiniteDistinction` | 34 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-35` | `WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.RelationalRetention` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-36` | `WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.RetentionChoices` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-37` | `WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.Source25PairTransport` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-38` | `WDP-COCHAIN-TRANSPORT-NATURALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.CochainTransport` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-39` | `WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.BehavioralQuotient` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-40` | `WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ContextReflection` | 14 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-41` | `WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.FaithfulRepresentation` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObserverDescent` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.OriginalGenesisObserver` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.PrimitiveContextFloor` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.RootGaugeNormalization` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.SparseChainTransportBounds` | 45 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.TrotterCharPoly` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-50` | `WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.WdpBatch9` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.Obstruction` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-57` | `WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GuardedScheduleTopology` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-58` | `WDP-FOUNDATIONAL-BRIDGES-AND-SUBSTRATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FoundationalBridges` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-59` | `WDP-OBSERVER-ADAPTER-COMPLETENESS-AND-READOUT-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ObserverAdapterCompleteness` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-60` | `WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-61` | `WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DaggerObserverPairing` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-62` | `WDP-GAUSSIAN-INT-QUANTUM-READOUT-AND-FINITE-MODEL-DISCHARGES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GaussianIntQuantumReadout` | 24 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-63` | `WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ComplexTensorBalancing` | 14 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-64` | `WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.MarkedGaugeTransport` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-65` | `WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-66` | `WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-67` | `WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DyadicPresentation` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-68` | `WDP-SELF-REFERENCE-BRIDGES-AND-LINKED-REPORT-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SelfReferenceBridges` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-69` | `WDP-FUNCTIONAL-CLASSIFICATION-AND-BLIND-SPOT-LINKAGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FunctionalClassification` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-70` | `WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.AdmissionCount` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-71` | `WDP-BALANCE-PRESERVING-EDITS-AND-CYCLE-SPACE-INVARIANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.BalancePreservingEdits` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-72` | `WDP-BATCH-10-CANONICAL-TRANSPORT-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch10` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch11` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch12` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch13` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Core` | 71 | `scripts/check_omega_codex_seam.py` | `docs/one_way_of_seeing/02_glossary.md` |
-| `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Recovery` | 34 | `scripts/check_omega_codex_seam.py` | `docs/one_way_of_seeing/02_glossary.md` |
-| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Bridge` | 40 | `scripts/check_omega_codex_seam.py` | `docs/one_way_of_seeing/02_glossary.md` |
-| `DER-76` | `WDP-COUNTING-COST-FORCED-DECLARED-WINDOW` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CountingCost` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-77` | `WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CountingFailure` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-78` | `WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CountingFailure` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-79` | `WDP-WITNESS-CAPACITY-VIOLATION-AND-BOUND` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CountingFailure` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-80` | `WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ReadoutPlurality` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-81` | `WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.BookkeepingObstruction` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0537` | `PGW-WDP-POINTED-APARTNESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PointedRelation` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0538` | `PGW-WDP-QUOTIENT-DEFECT-ROOT-P` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Difference` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0539` | `PGW-WDP-SEVEN-WITNESS-ROLES` | `6_WDP_CANONICAL_CHAPTER` | `RetentionAndRefusal` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0540` | `PGW-WDP-ASYMMETRY-INJECTION-LEDGER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Symmetry` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0541` | `PGW-WDP-RETENTION-PACKET` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.BehavioralQuotient` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0542` | `PGW-WDP-GRAPH-COCHAIN-HOST` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Obstruction` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0545` | `PGW-WDP-CLOSURE-NEEDS-DEGREE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Obstruction` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0546` | `PGW-WDP-EXACT-SEQUENCE-H1-Q1` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Obstruction` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0548` | `PGW-WDP-FILLED-TRIANGLE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Obstruction` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0550` | `PGW-WDP-SUCCESSION-STRICT-ORDER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Succession` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0551` | `PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Succession` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0552` | `PGW-WDP-FINITE-VALUATIONS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Probability` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0553` | `PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ObserverResolution` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0588` | `PGW-WDP-INTERSUBJECTIVE-DESCENT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.LocalCompatibility` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0589` | `PGW-WDP-OBSERVATION-LADDER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Observer` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0590` | `PGW-WDP-MEASUREMENT-CALIBRATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Measurement` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0591` | `PGW-WDP-SELF-REFERENCE-AWARENESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Observer` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0592` | `PGW-WDP-AUTHORITY-SEPARATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0593` | `PGW-WDP-SPATIAL-CURVED-COMPLEX` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Descent` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0594` | `PGW-WDP-FINITE-WEIGHTED-HISTORIES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SemiringCoarseGraining` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0595` | `PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ReconstructionClassification` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0596` | `PGW-WDP-UNPAID-QUANTUM-INTERFACES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PacketAdapter` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0597` | `PGW-WDP-RELATIVE-COMPLETENESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FaithfulRepresentation` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0554` | `PGW-WDP-GENESIS-BRIDGES-LEDGER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FoundationalBridges` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `6_WDP_CANONICAL_CHAPTER` | `AdmissionReplay` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0536` | `PGW-WDP-FAILED-SAMENESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch2` | 26 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0547` | `PGW-WDP-TRICHOTOMY-BOUNDS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch2` | 26 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0549` | `PGW-WDP-DEGREE-K-TORSION-BALANCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch2` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0571` | `PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch2` | 26 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0572` | `PGW-WDP-OUT-2-GUARDED-SWAP-COHERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0573` | `PGW-WDP-OUT-3-REALIZABLE-FUTURE-OBSERVATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0574` | `PGW-WDP-OUT-4-REJECTION-RULE-REUSE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0575` | `PGW-WDP-OUT-5-FUTURE-FAITHFUL-COMPRESSION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0579` | `PGW-WDP-BORN-RULE-NONSELECTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0580` | `PGW-WDP-EXACT-SCALAR-HADAMARD-OBSTRUCTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-1026` | `FQ-IMPL-WDP-AMPLITUDE-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0391` | `PG-GEN-SAMENESS-REFINEMENTS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0544` | `PGW-WDP-PHI-WELL-DEFINED-L1-DUALITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0556` | `PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0293` | `L1-IMP-COMPLEX-FIELD` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0543` | `PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0555` | `PGW-WDP-BRIDGE-ONGOING-TO-WINDOW` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0558` | `PGW-WDP-HANDOFF-TO-L1` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0357` | `L1-WDP-CH08-C01-REPLICA-L1` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0581` | `PGW-WDP-AFFINE-THICKENING-CONJECTURE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0585` | `PGW-WDP-MERON-M4-NATIVE-ADAPTERS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0586` | `PGW-WDP-MERON-M5-TORIC-NOISE-REPAIR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0566` | `PGW-WDP-BRIDGE-O01-CARRIER-CUT-GENESIS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0568` | `PGW-WDP-BRIDGE-O03-GUARDED-HISTORY-COHERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0567` | `PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0570` | `PGW-WDP-BRIDGE-O05-AUTHORIZATION-FIREWALL` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0451` | `PGW-NO-ENDOGENOUS-DEMAND-GENERATOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0452` | `PGW-IDENTITY-IS-INDEX-NOT-PROFILE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0453` | `PGW-MINIMAL-OR-INITIAL-REFUSED` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0454` | `PGW-SEALED-TERMINAL-STATEMENT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0516` | `PGW-SN4-POLICY-CLOSURE-CYCLE-SPACE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0520` | `PGW-SN-POSTNIKOV-REFUSAL` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0381` | `PG-GEN-COLLAPSE-AND-FIRST-SEPARATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0353` | `L1-GS000-EDGEWISE-L1` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-1027` | `FQ-IMPL-REALIFICATION-ADAPTER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0449` | `PGW-CLOSED-BASELINE-TERMINATES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0319` | `PGW-FO-SEALED-TERM-MAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0322` | `PGW-FO-EXTRA-DATA-OBSERVER-GAUGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0323` | `PGW-FO-REPORT-FIBERS-SECTIONS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0324` | `PGW-FO-FIBER-PRESERVING-MAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0325` | `PGW-FO-PD-DISTINCT-FROM-P0` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0326` | `PGW-FO-HOST-COCHAIN-QUOTIENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.WeakDuality` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0600` | `PGW-PO-000-MASTER-ANCHOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.StrictCompletion` | 9 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0602` | `PGW-GS-000-COORD-ADDITIVITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0603` | `PGW-GS-001-M-COMPATIBLE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0604` | `PGW-GS-002-SO-K-RIGIDITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.CycleQuotient` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0605` | `PGW-GS-003-OBSERVER-GEOMETRIES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.OperatorNorm.SchattenOrthogonal` | 14 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0606` | `PGW-PO-033-CAQD-DYNAMICS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.Core` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0607` | `PGW-PO-034-HIGHER-CELL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.HigherCell.Theorem41_Idempotence` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0608` | `PGW-PO-035-RELATIONAL-SPACETIME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.CurvedDerivation` | 1 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 81 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0610` | `PGW-PO-000-TDVP-DUHAMEL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.Duhamel` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0611` | `PGW-PO-000-GRAPH-STATE-MINIMAX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.SheafContextuality` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.PrimeTriadRouter` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0615` | `PGW-WDP-QS01-AMP-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AmplitudeBridge` | 48 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0616` | `PGW-WDP-QS02-CAR-RESPONSE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CARResponseWitness` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0617` | `PGW-WDP-QS03-HERMITIANIZATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteHermitianization` | 131 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0618` | `PGW-WDP-QS04-FRAME-RIGIDITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProjectiveFrameRigidity` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0619` | `PGW-WDP-QS05-EFFECT-READOUT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteStateEffectReadout` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0620` | `PGW-WDP-QS06-INTERFERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Interference` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0621` | `PGW-WDP-QS07-PHASE-BOUNDARY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RationalPhaseBoundary` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0622` | `PGW-WDP-QS08-TORIC-SYNDROME` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ToricSyndromeCorrespondence` | 9 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0623` | `PGW-WDP-QS09-UNITARY-REACH` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RationalUnitaryReachability` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0624` | `PGW-WDP-QS10-TROTTER-FILTER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.TrotterObservableFiltering` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0625` | `PGW-WDP-QS11-TROTTER-POLY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.TrotterCharPoly` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0626` | `PGW-WDP-GB01-PROPOSAL-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProposalAdmissionBridge` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0627` | `PGW-WDP-GB02-FOUNDATIONAL-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FoundationalBridges` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0628` | `PGW-WDP-GB03-SOURCE25-TRANSPORT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Source25PairTransport` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0629` | `PGW-WDP-GB04-ADMISSION-COUNT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AdmissionCount` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0630` | `PGW-WDP-GB05-PRIMITIVE-FLOOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0631` | `PGW-WDP-GB06-CONTEXT-FLOOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PrimitiveContextFloor` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0632` | `PGW-WDP-GB07-ROOT-GAUGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RootGaugeNormalization` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0633` | `PGW-WDP-GB08-MARKED-GAUGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.MarkedGaugeTransport` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0634` | `PGW-WDP-GB09-GENESIS-CONSTRUCTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GenesisConstruction` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0635` | `PGW-WDP-GB10-ORIGINAL-OBSERVER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.OriginalGenesisObserver` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0636` | `PGW-WDP-GB11-LEGACY-ADAPTERS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.LegacyObserverAdapters` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0637` | `PGW-WDP-GB12-POLICY-ADAPTER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PolicyObserverAdapter` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0638` | `PGW-WDP-GB13-ADAPTER-COMPLETE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ObserverAdapterCompleteness` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0639` | `PGW-WDP-GB14-GUARDED-CHAIN` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GuardedChainTransport` | 40 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0640` | `PGW-WDP-GB15-HISTORY-COHERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0641` | `PGW-WDP-GB16-SCHEDULE-TOPOLOGY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GuardedScheduleTopology` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0642` | `PGW-WDP-GB17-PRESENTATION-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PresentationCompletion` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0643` | `PGW-WDP-GB18-PRESENTATION-DUALITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PresentationDuality` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0644` | `PGW-WDP-GB19-CHARACTER-QUOTIENT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProtectedCharacterQuotient` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0645` | `PGW-WDP-GB20-REFINEMENT-FACTOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RefinementFactorization` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0646` | `PGW-WDP-GB21-LOCAL-OBSERVATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.LocalObservationCompletion` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0647` | `PGW-WDP-GB22-SELF-REFERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SelfReferenceBridges` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0648` | `PGW-WDP-SC01-ADDITIVE-TENSOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0649` | `PGW-WDP-SC02-DAGGER-PAIRING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DaggerObserverPairing` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0650` | `PGW-WDP-SC03-PROCESS-COMP` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteProcessComposition` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0651` | `PGW-WDP-SC04-CERTIFIED-PRESERVERS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CertifiedPreservers` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0652` | `PGW-WDP-SC05-CERTIFIED-PROGRESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CertifiedProgress` | 23 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0653` | `PGW-WDP-SC06-BELIEF-GAME` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.BeliefGameQuotient` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0654` | `PGW-WDP-SC07-EXACT-PROGRESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ExactProgressQuotient` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0655` | `PGW-WDP-SC08-FAITHFUL-REP` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FaithfulRepresentation` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0656` | `PGW-WDP-SC09-FINITE-CONSTRAINT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0657` | `PGW-WDP-SC10-GENERATIVE-HISTORY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GenerativeHistoryCompression` | 21 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0658` | `PGW-WDP-SC11-COMP-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComponentCompletion` | 23 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0659` | `PGW-WDP-SC12-COMP-REPAIR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComponentRepair` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0660` | `PGW-WDP-SC13-COMP-REPORTS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComponentReports` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0661` | `PGW-WDP-SC14-COMP-QUANTUM` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComponentQuantum` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0662` | `PGW-WDP-SC15-DYADIC-PRESENTATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DyadicPresentation` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0663` | `PGW-WDP-SC16-DYADIC-COMPACT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DyadicCompactOpen` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0664` | `PGW-WDP-SC17-FUTURE-COMPRESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.NativeFutureCompression` | 36 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0665` | `PGW-WDP-SC18-SPARSE-CHAIN` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SparseChainTransportBounds` | 45 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0666` | `PGW-WDP-SC19-DISTINCT-IMAGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DistinctImageCompletion` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0667` | `PGW-WDP-SC20-EMPIRICAL-REPAIR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.EmpiricalRepair` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0668` | `PGW-WDP-SC21-RELATIONAL-RETENTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RelationalRetention` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0669` | `PGW-WDP-SC22-RETENTION-CHOICES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RetentionChoices` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0670` | `PGW-WDP-SC23-COMPLEX-BALANCING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComplexTensorBalancing` | 14 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0671` | `PGW-WDP-SC24-COMPLEX-GROWTH` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComplexGrowth` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0672` | `PGW-WDP-SC25-BALANCE-EDITS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.BalancePreservingEdits` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0673` | `PGW-WDP-SC26-COCHAIN-TRANSPORT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CochainTransport` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0674` | `PGW-WDP-SC27-FINITE-ROUTING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteRouting` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0675` | `PGW-WDP-SC28-INSTRUMENT-REPEAT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.InstrumentRepeatability` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0676` | `PGW-WDP-SC29-MERON-LIMIT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0677` | `PGW-WDP-SC30-CONTEXT-REFLECTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ContextReflection` | 14 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0678` | `PGW-WDP-SC31-OBSERVER-DESCENT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ObserverDescent` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0679` | `PO-CAQD-ERROR-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.ErrorBound` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0680` | `PO-CAQD-LOCAL-DECOMPOSITION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.LocalDecomposition` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0681` | `PO-CAQD-SHORT-TIME-RATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.ShortTimeRate` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0682` | `PO-CURVATURE-REGGE-BIANCHI` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.ReggeBianchi` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0683` | `PO-CURVATURE-SU2-CURVATURE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.SU2Curvature` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0684` | `PO-FACTORIZATION-EVAL-AUTH-FACTOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.EvalAuthFactor` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0685` | `PO-HIGHER-CELL-THEOREM42-ISOLATION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.HigherCell.Theorem42_Isolation` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0686` | `WDP-CH18-CLASSICAL-CORNER-KERNELS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ClassicalCorner` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0687` | `WDP-CH18-CLASSICAL-PACKAGE-CLOSURE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ClassicalPackage` | 21 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0688` | `WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Composition` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0689` | `WDP-CORE-FINITE-CARRIER-PRIMITIVES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Core` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0690` | `WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.EmpiricalModel` | 23 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0691` | `WDP-STANDALONE-EXECUTABLE-REASONING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ExecutableReasoning` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0692` | `WDP-STANDALONE-GENESIS-INCIDENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GenesisIncidence` | 24 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0693` | `WDP-CORE-HISTORY-DECOMPOSITION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.History` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0694` | `WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.InstrumentAdapter` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0695` | `WDP-CORE-QUANTUM-IMPORTS-AUDIT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.QuantumImports` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0696` | `WDP-STANDALONE-REJECTION-REUSE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RejectionReuse` | 30 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0697` | `WDP-STANDALONE-RELATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RelationLaws` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0698` | `WDP-CORE-ROUTING-PROFILE-REFUSAL` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Routing` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0699` | `WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SemiringTransport` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ToleranceAdapter` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.TransferLaws` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WitnessedReasoning` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `1_MINIMAL_CHAIN_CORE` | `OccurrenceLadder` | 54 | `scripts/check_primitive_difference.py` | `docs/occurrence_ladder.md` |
-| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `1_MINIMAL_CHAIN_CORE` | `WitnessedDifference.IdentificationObstruction` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PairExcessCost` | 94 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.LocalToGlobalConfluence` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `WitnessedDifference.ApartnessSchemaPrices` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GeneralBoundaryCancellation` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `5_INTERNAL_METATHEORY` | `RequirementChannel` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `5_INTERNAL_METATHEORY` | `AdmissionAcyclicity` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-94` | `L57-CABELLO-18-RAY-PARITY-OBSTRUCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.CabelloParity` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-95` | `H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObstructionReadings` | 83 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-96` | `H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObstructionProtocolWitnesses` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-97` | `H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GaugeCostDistance` | 181 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-98` | `H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TriangleBlindness` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.TwoRelationChangeCost` | 39 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `LocalStrategyCapacity` | 45 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.FamilyKnowledge` | 60 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PointedInitiality` | 24 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-103` | `L57-NINE-READINGS-MATRIX` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.NineReadings` | 146 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `RuleCoverageBlindness` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `Regime4Renaming` | 63 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungIso` | 112 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DiscreteNoetherLadder` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.DiagonalFlip` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObserverRedundancy` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ObserverVisibility` | 26 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.PhaseMultiplicity` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `HornSoundnessTransfer` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.FiniteCommutatorTrace` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.CycleL1Minimum` | 43 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.GeneralCertificate` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ContextParityCertificates` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ActionSufficiency` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.UniversalImageDescent` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RepresentativeCalibration` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.CurvatureCochain` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ToleranceHolonomyBound` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ProbeAcquisition` | 32 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ScopedAuthorization` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.Regime4Uncollapse` | 49 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PathDependentCost` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PrefixThreads` | 43 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SimulationCycleCollapse` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FootprintCommutation` | 52 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CancellationCertificate` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FamilyClosureNaturality` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FamilyEmbedding` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.NaturalSectionHolonomy` | 49 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ChordSquareRepairPrice` | 53 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungRoundCounts` | 51 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GenesisIsoTransport` | 34 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.StakeDemandInertia` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.TwoNessFloor` | 36 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SeparationNeedsMention` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungSuccessionCount` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.BinaryVisibility` | 24 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungAutomorphismMeet` | 67 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.LawfulDiagonal` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `5_INTERNAL_METATHEORY` | `InterpreterVerdict` | 46 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FeedbackRecordCost` | 56 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FeedbackRecordReach` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.IdentificationUndo` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `1_MINIMAL_CHAIN_CORE` | `WitnessedDifference.CarryingMapObstruction` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-148` | `H3V-FILLED-MARK-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FilledMarkCost` | 103 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.AdditiveReachContainment` | 84 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.CertificateCountermodels` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ObserverCoverage` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.AdaptiveQueryBudget` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.FiberMinimaxAcceptor` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `ReportGroundedImprovement` | 14 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.SignedGraphBalance` | 43 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.InvolutionCancellation` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DetectorAdmissionLemmas` | 42 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.KernelJoin` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.AnnulusRepairMinimum` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RecordDetermination` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TseitinParity` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.EvaluatorGluingDefect` | 56 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObstructionReadings` | 9 | `scripts/check_obstruction_readings_census.py` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
-| `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.SignedGraphBalance` | 2 | `scripts/check_exchange_sign_index.py` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
-| `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.FamilyKnowledge` | 10 | `scripts/check_sharp_observer_census.py` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
-| `DER-168` | `FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PrefixThreads` | 4 | `scripts/check_orbit_periodicity_census.py` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
-| `DER-169` | `FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.NaturalSectionHolonomy` | 8 | `scripts/check_natural_section_holonomy_census.py` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
-| `DER-170` | `FINITE-COMPUTATION-CHORD-SQUARE-REPAIR-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ChordSquareRepairPrice` | 11 | `scripts/check_chord_square_repair_census.py` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
-| `DER-171` | `FINITE-COMPUTATION-PROBE-ACQUISITION-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ProbeAcquisition` | 3 | `scripts/check_probe_acquisition_census.py` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
-| `DER-172` | `FINITE-COMPUTATION-IDENTIFICATION-UNDO-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.IdentificationUndo` | 11 | `scripts/check_identification_undo_census.py` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
-| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `FiniteToContinuum.FiniteCyclicDuality` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `FiniteToContinuum.CharacterOrthogonality` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.DyadicCharacterStabilization` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.DyadicDualThreads` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `FiniteToContinuum.CochainSymmetry` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.EnclosureAlgebra` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.EnclosureAlgebra` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.EnclosureAlgebra` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-182` | `COMP-WORD-REWRITING-BASE` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.Rewriting` | 5 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_182_rewriting.md` |
-| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.BooleFromDifference` | 24 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_183_boole_from_difference.md` |
-| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.BinaryCoding` | 19 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_184_binary_coding.md` |
-| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.CircuitCounting` | 44 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_185_circuit_counting.md` |
-| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.WordRewriting` | 91 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_186_word_rewriting.md` |
-| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.TuringRewriting` | 62 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_187_turing_rewriting.md` |
-| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.AuthorizationBoundary` | 52 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_189_authorization_boundary.md` |
-| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.AuthorizationMachines` | 51 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_190_authorization_machines.md` |
-| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.TagColouring` | 78 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_192_tag_colouring.md` |
-| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.SignedSumCount` | 60 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_193_signed_sum_count.md` |
-| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.FaultToleranceRecurrences` | 68 | `scripts/check_primitive_difference.py` | `dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md` |
-| `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.RelativePhaseWitness` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.RelativeHolonomyBridge` | 43 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.ExchangeSignCharacter` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.GroupPlaquetteHolonomy` | 75 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.WalkTransportCovariance` | 21 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.DiscreteHodgeSplit` | 70 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ChshRepairFloor` | 70 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ContextualFractionCertificates` | 85 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.LinearCertificates` | 61 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.CombinatorialCertificates` | 50 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TorsionPairingCertificate` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ToricCodeSmallSurfaces` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.Z2Associator` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ForwardDifferenceCertificates` | 53 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.PrefixEndpointAdmissibility` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `SideRecordMinimum` | 38 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.SeparatedWordsStateBound` | 38 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.SortingNetworkObstructions` | 48 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.MinkowskiRepair` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.AdjointProbing` | 50 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DetectorCarrierCollapse` | 55 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ZeroObstructionWithoutFidelity` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ForcedSignSlackness` | 45 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.HollowSphereDualities` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.RationalRepairMinima` | 43 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DecoderMinimax` | 37 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `1_MINIMAL_CHAIN_CORE` | `WitnessedDifference.PrimitivePassage` | 64 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.SinkTotalisedDynamics` | 71 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SignatureCensus` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-253` | `WDP-SMITH-CERTIFICATE-TORSION-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.SmithCertificate` | 50 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.F2WitnessTrichotomy` | 64 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GammaReconciliation` | 76 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.GroupoidCoordinates` | 47 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PointingFloor` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.LeibnizianGraph` | 34 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-335` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.MorphismClasses` | 34 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.Beginning` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-257` | `WDP-TSIRELSON-OPERATOR-SOS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.TsirelsonOperatorSOS` | 102 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-258` | `WDP-NO-CLONING-CLASSICAL-STORAGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.NoCloningStorage` | 52 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-259` | `WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.LocalTomographyTensor` | 80 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-260` | `PFP-TFQM-PAULI-STRING-CARRIER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PauliStrings` | 38 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CarJordanWigner` | 66 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DropOneImports` | 52 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ShadowPhaseBlindDescent` | 120 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DiscreteFisher` | 26 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-500` | `SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SuccessionNaturals` | 79 | `scripts/check_primitive_difference.py` | `docs/codex_spine.md` |
-| `DER-501` | `INFO-KRAFT-PREFIX-CODES` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.SourceCoding` | 24 | `scripts/check_primitive_difference.py` | `docs/codex_spine.md` |
-| `DER-502` | `INFO-INTEGER-SOURCE-CODING-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.SourceCoding` | 38 | `scripts/check_primitive_difference.py` | `docs/codex_spine.md` |
+| `DER-52` | `WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LocalCompatibility` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-53` | `WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.DiscreteGaussBonnet` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-54` | `WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FiniteWindowObstruction` | 24 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-55` | `WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.HigherSimplicialCohomology` | 21 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-56` | `WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.BridgeObligationReductions` | 38 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-01` | `N03-N09-PRIMITIVE-DIFFERENCE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PrimitiveDifference` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/symmetric_primitive_difference.md` |
+| `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `TorsorAndOperations` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/2_mark_alone.md` |
+| `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `MirrorNonIdentification` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/mirror_non_identification.md` |
+| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `ZeroEquivalence` | 62 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/zero_equivalence.md` |
+| `DER-06` | `WDP-CH01-MINIMAL-SEPARATION-REGIME4` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `MinimalSeparation` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
+| `DER-09` | `WDP-CH02-FIVE-MODE-REFUSAL-HIERARCHY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `RetentionAndRefusal` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
+| `DER-15` | `RT-07-RT-08-NATURAL-SECTION-AND-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `LocalGlobalObstruction` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
+| `DER-16` | `WDP-CH03-CONSTITUTIONAL-INITIALITY-AND-RETRACT` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 8 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
+| `DER-17` | `WDP-CH04-NO-OUTSIDE-AND-DIAGONAL-TOWER` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
+| `DER-18` | `WDP-CH06-MONOTONIC-NO-RETURN` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
+| `DER-21` | `SLICE-IX-PROFILE-PREORDER-EQUIVALENCE-BRIDGE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `ProfilePreorderAndGenerator` | 20 | `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs` | `docs/research_map.md` |
+| `DER-25` | `SLICE-X-HOLONOMY-PERIOD-FOUR-AND-STICK-THRESHOLD-CHARACTERIZATION` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `ProfilePreorderAndGenerator` | 12 | `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs` | `docs/research_map.md` |
+| `DER-26` | `SLICE-XI-MULTI-ROUND-CAPACITY-SCALING-AND-ADAPTIVE-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `ProfilePreorderAndGenerator` | 8 | `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs` | `docs/research_map.md` |
+| `DER-27` | `SLICE-XII-ORBIT-DECOMPOSED-COCHAIN-WEIGHTS-GENERAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `LocalGlobalObstruction` | 10 | `code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs` | `audit/2026-11-05_minimal_chain/8_open.md` |
+| `DER-28` | `SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE` | `5_INTERNAL_METATHEORY` | `InternalMetatheory` | 6 | `code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs` | `audit/2026-11-05_minimal_chain/8_open.md` |
+| `DER-29` | `SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `TorsorAndOperations` | 6 | `code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs` | `docs/research_map.md` |
+| `DER-30` | `SLICE-XV-SIMPLICIAL-COCHAIN-EXACTNESS-AND-PRIMAL-DUAL-L1-MIN` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `LocalGlobalObstruction` | 6 | `code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs` | `audit/2026-11-05_minimal_chain/8_open.md` |
+| `DER-31` | `WDP-GENERATIVE-HISTORY-COMPRESSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.GenerativeHistoryCompression` | 21 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `research/route/2026-11-06-admission-replay-report.md` |
+| `DER-32` | `WDP-GENESIS-CONSTRUCTION-LITERAL-ROOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.GenesisConstruction` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `research/route/2026-11-06-admission-replay-report.md` |
+| `DER-33` | `OMEGA-ADMISSION-REPLAY-WDP-BRIDGE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `AdmissionReplay` | 41 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `research/route/2026-11-06-admission-replay-report.md` |
+| `DER-34` | `WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.FiniteDistinction` | 34 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-35` | `WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.RelationalRetention` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-36` | `WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.RetentionChoices` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-37` | `WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.Source25PairTransport` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-38` | `WDP-COCHAIN-TRANSPORT-NATURALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.CochainTransport` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-39` | `WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.BehavioralQuotient` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-40` | `WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ContextReflection` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-41` | `WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.FaithfulRepresentation` | 20 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObserverDescent` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.OriginalGenesisObserver` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.PrimitiveContextFloor` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.RootGaugeNormalization` | 16 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.SparseChainTransportBounds` | 45 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.TrotterCharPoly` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-50` | `WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.WdpBatch9` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.Obstruction` | 31 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-57` | `WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GuardedScheduleTopology` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-58` | `WDP-FOUNDATIONAL-BRIDGES-AND-SUBSTRATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FoundationalBridges` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-59` | `WDP-OBSERVER-ADAPTER-COMPLETENESS-AND-READOUT-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ObserverAdapterCompleteness` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-60` | `WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-61` | `WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DaggerObserverPairing` | 16 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-62` | `WDP-GAUSSIAN-INT-QUANTUM-READOUT-AND-FINITE-MODEL-DISCHARGES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GaussianIntQuantumReadout` | 24 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-63` | `WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ComplexTensorBalancing` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-64` | `WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.MarkedGaugeTransport` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-65` | `WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-66` | `WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-67` | `WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DyadicPresentation` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-68` | `WDP-SELF-REFERENCE-BRIDGES-AND-LINKED-REPORT-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SelfReferenceBridges` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-69` | `WDP-FUNCTIONAL-CLASSIFICATION-AND-BLIND-SPOT-LINKAGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FunctionalClassification` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-70` | `WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.AdmissionCount` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-71` | `WDP-BALANCE-PRESERVING-EDITS-AND-CYCLE-SPACE-INVARIANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.BalancePreservingEdits` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-72` | `WDP-BATCH-10-CANONICAL-TRANSPORT-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch10` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch11` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch12` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch13` | 13 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Core` | 71 | `code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs` | `docs/one_way_of_seeing/02_glossary.md` |
+| `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Recovery` | 34 | `code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs` | `docs/one_way_of_seeing/02_glossary.md` |
+| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Bridge` | 40 | `code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs` | `docs/one_way_of_seeing/02_glossary.md` |
+| `DER-76` | `WDP-COUNTING-COST-FORCED-DECLARED-WINDOW` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CountingCost` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-77` | `WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CountingFailure` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-78` | `WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CountingFailure` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-79` | `WDP-WITNESS-CAPACITY-VIOLATION-AND-BOUND` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CountingFailure` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-80` | `WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ReadoutPlurality` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-81` | `WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.BookkeepingObstruction` | 3 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0537` | `PGW-WDP-POINTED-APARTNESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PointedRelation` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0538` | `PGW-WDP-QUOTIENT-DEFECT-ROOT-P` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Difference` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0539` | `PGW-WDP-SEVEN-WITNESS-ROLES` | `6_WDP_CANONICAL_CHAPTER` | `RetentionAndRefusal` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0540` | `PGW-WDP-ASYMMETRY-INJECTION-LEDGER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Symmetry` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0541` | `PGW-WDP-RETENTION-PACKET` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.BehavioralQuotient` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0542` | `PGW-WDP-GRAPH-COCHAIN-HOST` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Obstruction` | 31 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0545` | `PGW-WDP-CLOSURE-NEEDS-DEGREE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Obstruction` | 31 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0546` | `PGW-WDP-EXACT-SEQUENCE-H1-Q1` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Obstruction` | 31 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0548` | `PGW-WDP-FILLED-TRIANGLE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Obstruction` | 31 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0550` | `PGW-WDP-SUCCESSION-STRICT-ORDER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Succession` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0551` | `PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Succession` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0552` | `PGW-WDP-FINITE-VALUATIONS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Probability` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0553` | `PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ObserverResolution` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0588` | `PGW-WDP-INTERSUBJECTIVE-DESCENT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.LocalCompatibility` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0589` | `PGW-WDP-OBSERVATION-LADDER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Observer` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0590` | `PGW-WDP-MEASUREMENT-CALIBRATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Measurement` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0591` | `PGW-WDP-SELF-REFERENCE-AWARENESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Observer` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0592` | `PGW-WDP-AUTHORITY-SEPARATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0593` | `PGW-WDP-SPATIAL-CURVED-COMPLEX` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Descent` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0594` | `PGW-WDP-FINITE-WEIGHTED-HISTORIES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SemiringCoarseGraining` | 3 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0595` | `PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ReconstructionClassification` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0596` | `PGW-WDP-UNPAID-QUANTUM-INTERFACES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PacketAdapter` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0597` | `PGW-WDP-RELATIVE-COMPLETENESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FaithfulRepresentation` | 20 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0554` | `PGW-WDP-GENESIS-BRIDGES-LEDGER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FoundationalBridges` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `6_WDP_CANONICAL_CHAPTER` | `AdmissionReplay` | 41 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0536` | `PGW-WDP-FAILED-SAMENESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch2` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0547` | `PGW-WDP-TRICHOTOMY-BOUNDS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch2` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0549` | `PGW-WDP-DEGREE-K-TORSION-BALANCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch2` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0571` | `PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch2` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0572` | `PGW-WDP-OUT-2-GUARDED-SWAP-COHERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0573` | `PGW-WDP-OUT-3-REALIZABLE-FUTURE-OBSERVATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0574` | `PGW-WDP-OUT-4-REJECTION-RULE-REUSE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0575` | `PGW-WDP-OUT-5-FUTURE-FAITHFUL-COMPRESSION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0579` | `PGW-WDP-BORN-RULE-NONSELECTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch3` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0580` | `PGW-WDP-EXACT-SCALAR-HADAMARD-OBSTRUCTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-1026` | `FQ-IMPL-WDP-AMPLITUDE-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0391` | `PG-GEN-SAMENESS-REFINEMENTS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0544` | `PGW-WDP-PHI-WELL-DEFINED-L1-DUALITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0556` | `PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch4` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0293` | `L1-IMP-COMPLEX-FIELD` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0543` | `PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0555` | `PGW-WDP-BRIDGE-ONGOING-TO-WINDOW` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0558` | `PGW-WDP-HANDOFF-TO-L1` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0357` | `L1-WDP-CH08-C01-REPLICA-L1` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch5` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0581` | `PGW-WDP-AFFINE-THICKENING-CONJECTURE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0585` | `PGW-WDP-MERON-M4-NATIVE-ADAPTERS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0586` | `PGW-WDP-MERON-M5-TORIC-NOISE-REPAIR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0566` | `PGW-WDP-BRIDGE-O01-CARRIER-CUT-GENESIS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0568` | `PGW-WDP-BRIDGE-O03-GUARDED-HISTORY-COHERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0567` | `PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0570` | `PGW-WDP-BRIDGE-O05-AUTHORIZATION-FIREWALL` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch6` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0451` | `PGW-NO-ENDOGENOUS-DEMAND-GENERATOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0452` | `PGW-IDENTITY-IS-INDEX-NOT-PROFILE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0453` | `PGW-MINIMAL-OR-INITIAL-REFUSED` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0454` | `PGW-SEALED-TERMINAL-STATEMENT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0516` | `PGW-SN4-POLICY-CLOSURE-CYCLE-SPACE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch7` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0520` | `PGW-SN-POSTNIKOV-REFUSAL` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0381` | `PG-GEN-COLLAPSE-AND-FIRST-SEPARATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0353` | `L1-GS000-EDGEWISE-L1` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-1027` | `FQ-IMPL-REALIFICATION-ADAPTER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0449` | `PGW-CLOSED-BASELINE-TERMINATES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WdpBatch8` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0319` | `PGW-FO-SEALED-TERM-MAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0322` | `PGW-FO-EXTRA-DATA-OBSERVER-GAUGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0323` | `PGW-FO-REPORT-FIBERS-SECTIONS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0324` | `PGW-FO-FIBER-PRESERVING-MAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0325` | `PGW-FO-PD-DISTINCT-FROM-P0` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0326` | `PGW-FO-HOST-COCHAIN-QUOTIENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.WeakDuality` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0600` | `PGW-PO-000-MASTER-ANCHOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.StrictCompletion` | 9 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0602` | `PGW-GS-000-COORD-ADDITIVITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0603` | `PGW-GS-001-M-COMPATIBLE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0604` | `PGW-GS-002-SO-K-RIGIDITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.CycleQuotient` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0605` | `PGW-GS-003-OBSERVER-GEOMETRIES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.OperatorNorm.SchattenOrthogonal` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0606` | `PGW-PO-033-CAQD-DYNAMICS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.Core` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0607` | `PGW-PO-034-HIGHER-CELL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.HigherCell.Theorem41_Idempotence` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0608` | `PGW-PO-035-RELATIONAL-SPACETIME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.CurvedDerivation` | 1 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 81 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0610` | `PGW-PO-000-TDVP-DUHAMEL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.Duhamel` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0611` | `PGW-PO-000-GRAPH-STATE-MINIMAX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.SheafContextuality` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.PrimeTriadRouter` | 3 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0615` | `PGW-WDP-QS01-AMP-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AmplitudeBridge` | 48 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0616` | `PGW-WDP-QS02-CAR-RESPONSE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CARResponseWitness` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0617` | `PGW-WDP-QS03-HERMITIANIZATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteHermitianization` | 131 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0618` | `PGW-WDP-QS04-FRAME-RIGIDITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProjectiveFrameRigidity` | 8 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0619` | `PGW-WDP-QS05-EFFECT-READOUT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteStateEffectReadout` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0620` | `PGW-WDP-QS06-INTERFERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Interference` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0621` | `PGW-WDP-QS07-PHASE-BOUNDARY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RationalPhaseBoundary` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0622` | `PGW-WDP-QS08-TORIC-SYNDROME` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ToricSyndromeCorrespondence` | 9 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0623` | `PGW-WDP-QS09-UNITARY-REACH` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RationalUnitaryReachability` | 25 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0624` | `PGW-WDP-QS10-TROTTER-FILTER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.TrotterObservableFiltering` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0625` | `PGW-WDP-QS11-TROTTER-POLY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.TrotterCharPoly` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0626` | `PGW-WDP-GB01-PROPOSAL-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProposalAdmissionBridge` | 16 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0627` | `PGW-WDP-GB02-FOUNDATIONAL-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FoundationalBridges` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0628` | `PGW-WDP-GB03-SOURCE25-TRANSPORT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Source25PairTransport` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0629` | `PGW-WDP-GB04-ADMISSION-COUNT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AdmissionCount` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0630` | `PGW-WDP-GB05-PRIMITIVE-FLOOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0631` | `PGW-WDP-GB06-CONTEXT-FLOOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PrimitiveContextFloor` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0632` | `PGW-WDP-GB07-ROOT-GAUGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RootGaugeNormalization` | 16 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0633` | `PGW-WDP-GB08-MARKED-GAUGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.MarkedGaugeTransport` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0634` | `PGW-WDP-GB09-GENESIS-CONSTRUCTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GenesisConstruction` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0635` | `PGW-WDP-GB10-ORIGINAL-OBSERVER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.OriginalGenesisObserver` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0636` | `PGW-WDP-GB11-LEGACY-ADAPTERS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.LegacyObserverAdapters` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0637` | `PGW-WDP-GB12-POLICY-ADAPTER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PolicyObserverAdapter` | 8 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0638` | `PGW-WDP-GB13-ADAPTER-COMPLETE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ObserverAdapterCompleteness` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0639` | `PGW-WDP-GB14-GUARDED-CHAIN` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GuardedChainTransport` | 40 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0640` | `PGW-WDP-GB15-HISTORY-COHERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0641` | `PGW-WDP-GB16-SCHEDULE-TOPOLOGY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GuardedScheduleTopology` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0642` | `PGW-WDP-GB17-PRESENTATION-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PresentationCompletion` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0643` | `PGW-WDP-GB18-PRESENTATION-DUALITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PresentationDuality` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0644` | `PGW-WDP-GB19-CHARACTER-QUOTIENT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProtectedCharacterQuotient` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0645` | `PGW-WDP-GB20-REFINEMENT-FACTOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RefinementFactorization` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0646` | `PGW-WDP-GB21-LOCAL-OBSERVATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.LocalObservationCompletion` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0647` | `PGW-WDP-GB22-SELF-REFERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SelfReferenceBridges` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0648` | `PGW-WDP-SC01-ADDITIVE-TENSOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0649` | `PGW-WDP-SC02-DAGGER-PAIRING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DaggerObserverPairing` | 16 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0650` | `PGW-WDP-SC03-PROCESS-COMP` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteProcessComposition` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0651` | `PGW-WDP-SC04-CERTIFIED-PRESERVERS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CertifiedPreservers` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0652` | `PGW-WDP-SC05-CERTIFIED-PROGRESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CertifiedProgress` | 23 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0653` | `PGW-WDP-SC06-BELIEF-GAME` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.BeliefGameQuotient` | 16 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0654` | `PGW-WDP-SC07-EXACT-PROGRESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ExactProgressQuotient` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0655` | `PGW-WDP-SC08-FAITHFUL-REP` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FaithfulRepresentation` | 20 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0656` | `PGW-WDP-SC09-FINITE-CONSTRAINT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0657` | `PGW-WDP-SC10-GENERATIVE-HISTORY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GenerativeHistoryCompression` | 21 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0658` | `PGW-WDP-SC11-COMP-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComponentCompletion` | 23 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0659` | `PGW-WDP-SC12-COMP-REPAIR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComponentRepair` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0660` | `PGW-WDP-SC13-COMP-REPORTS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComponentReports` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0661` | `PGW-WDP-SC14-COMP-QUANTUM` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComponentQuantum` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0662` | `PGW-WDP-SC15-DYADIC-PRESENTATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DyadicPresentation` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0663` | `PGW-WDP-SC16-DYADIC-COMPACT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DyadicCompactOpen` | 3 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0664` | `PGW-WDP-SC17-FUTURE-COMPRESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.NativeFutureCompression` | 36 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0665` | `PGW-WDP-SC18-SPARSE-CHAIN` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SparseChainTransportBounds` | 45 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0666` | `PGW-WDP-SC19-DISTINCT-IMAGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DistinctImageCompletion` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0667` | `PGW-WDP-SC20-EMPIRICAL-REPAIR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.EmpiricalRepair` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0668` | `PGW-WDP-SC21-RELATIONAL-RETENTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RelationalRetention` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0669` | `PGW-WDP-SC22-RETENTION-CHOICES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RetentionChoices` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0670` | `PGW-WDP-SC23-COMPLEX-BALANCING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComplexTensorBalancing` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0671` | `PGW-WDP-SC24-COMPLEX-GROWTH` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ComplexGrowth` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0672` | `PGW-WDP-SC25-BALANCE-EDITS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.BalancePreservingEdits` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0673` | `PGW-WDP-SC26-COCHAIN-TRANSPORT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CochainTransport` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0674` | `PGW-WDP-SC27-FINITE-ROUTING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteRouting` | 3 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0675` | `PGW-WDP-SC28-INSTRUMENT-REPEAT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.InstrumentRepeatability` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0676` | `PGW-WDP-SC29-MERON-LIMIT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0677` | `PGW-WDP-SC30-CONTEXT-REFLECTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ContextReflection` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0678` | `PGW-WDP-SC31-OBSERVER-DESCENT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ObserverDescent` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0679` | `PO-CAQD-ERROR-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.ErrorBound` | 3 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0680` | `PO-CAQD-LOCAL-DECOMPOSITION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.LocalDecomposition` | 3 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0681` | `PO-CAQD-SHORT-TIME-RATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.ShortTimeRate` | 3 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0682` | `PO-CURVATURE-REGGE-BIANCHI` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.ReggeBianchi` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0683` | `PO-CURVATURE-SU2-CURVATURE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.SU2Curvature` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0684` | `PO-FACTORIZATION-EVAL-AUTH-FACTOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.EvalAuthFactor` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0685` | `PO-HIGHER-CELL-THEOREM42-ISOLATION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.HigherCell.Theorem42_Isolation` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0686` | `WDP-CH18-CLASSICAL-CORNER-KERNELS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ClassicalCorner` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0687` | `WDP-CH18-CLASSICAL-PACKAGE-CLOSURE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ClassicalPackage` | 21 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0688` | `WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Composition` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0689` | `WDP-CORE-FINITE-CARRIER-PRIMITIVES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Core` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0690` | `WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.EmpiricalModel` | 23 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0691` | `WDP-STANDALONE-EXECUTABLE-REASONING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ExecutableReasoning` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0692` | `WDP-STANDALONE-GENESIS-INCIDENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.GenesisIncidence` | 24 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0693` | `WDP-CORE-HISTORY-DECOMPOSITION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.History` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0694` | `WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.InstrumentAdapter` | 16 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0695` | `WDP-CORE-QUANTUM-IMPORTS-AUDIT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.QuantumImports` | 13 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0696` | `WDP-STANDALONE-REJECTION-REUSE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RejectionReuse` | 30 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0697` | `WDP-STANDALONE-RELATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RelationLaws` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0698` | `WDP-CORE-ROUTING-PROFILE-REFUSAL` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Routing` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0699` | `WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SemiringTransport` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ToleranceAdapter` | 25 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.TransferLaws` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.WitnessedReasoning` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `1_MINIMAL_CHAIN_CORE` | `OccurrenceLadder` | 54 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/occurrence_ladder.md` |
+| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `1_MINIMAL_CHAIN_CORE` | `WitnessedDifference.IdentificationObstruction` | 13 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PairExcessCost` | 94 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.LocalToGlobalConfluence` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `WitnessedDifference.ApartnessSchemaPrices` | 8 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GeneralBoundaryCancellation` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `5_INTERNAL_METATHEORY` | `RequirementChannel` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `5_INTERNAL_METATHEORY` | `AdmissionAcyclicity` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-94` | `L57-CABELLO-18-RAY-PARITY-OBSTRUCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.CabelloParity` | 16 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-95` | `H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObstructionReadings` | 83 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-96` | `H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObstructionProtocolWitnesses` | 28 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-97` | `H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GaugeCostDistance` | 181 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-98` | `H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TriangleBlindness` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.TwoRelationChangeCost` | 39 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `LocalStrategyCapacity` | 45 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.FamilyKnowledge` | 60 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PointedInitiality` | 24 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-103` | `L57-NINE-READINGS-MATRIX` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.NineReadings` | 146 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `RuleCoverageBlindness` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `Regime4Renaming` | 63 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungIso` | 112 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DiscreteNoetherLadder` | 41 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.DiagonalFlip` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObserverRedundancy` | 35 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ObserverVisibility` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.PhaseMultiplicity` | 28 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `HornSoundnessTransfer` | 25 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.FiniteCommutatorTrace` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.CycleL1Minimum` | 43 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.GeneralCertificate` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ContextParityCertificates` | 25 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ActionSufficiency` | 25 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.UniversalImageDescent` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RepresentativeCalibration` | 28 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.CurvatureCochain` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ToleranceHolonomyBound` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ProbeAcquisition` | 32 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ScopedAuthorization` | 35 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.Regime4Uncollapse` | 49 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PathDependentCost` | 35 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PrefixThreads` | 43 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SimulationCycleCollapse` | 41 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FootprintCommutation` | 52 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CancellationCertificate` | 28 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FamilyClosureNaturality` | 28 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FamilyEmbedding` | 13 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.NaturalSectionHolonomy` | 49 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ChordSquareRepairPrice` | 53 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungRoundCounts` | 51 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GenesisIsoTransport` | 34 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.StakeDemandInertia` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.TwoNessFloor` | 36 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SeparationNeedsMention` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungSuccessionCount` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.BinaryVisibility` | 24 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungAutomorphismMeet` | 67 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.LawfulDiagonal` | 13 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `5_INTERNAL_METATHEORY` | `InterpreterVerdict` | 46 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FeedbackRecordCost` | 56 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FeedbackRecordReach` | 31 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.IdentificationUndo` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `1_MINIMAL_CHAIN_CORE` | `WitnessedDifference.CarryingMapObstruction` | 25 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-148` | `H3V-FILLED-MARK-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FilledMarkCost` | 103 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.AdditiveReachContainment` | 84 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.CertificateCountermodels` | 28 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ObserverCoverage` | 20 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.AdaptiveQueryBudget` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.FiberMinimaxAcceptor` | 35 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `ReportGroundedImprovement` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.SignedGraphBalance` | 43 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.InvolutionCancellation` | 25 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DetectorAdmissionLemmas` | 42 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.KernelJoin` | 20 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.AnnulusRepairMinimum` | 20 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RecordDetermination` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TseitinParity` | 25 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.EvaluatorGluingDefect` | 56 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ObstructionReadings` | 9 | `code/rust/checks/checks_g04/src/bin/check_obstruction_readings_census.rs` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
+| `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.SignedGraphBalance` | 2 | `code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
+| `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.FamilyKnowledge` | 10 | `code/rust/checks/checks_g05/src/bin/check_sharp_observer_census.rs` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
+| `DER-168` | `FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PrefixThreads` | 4 | `code/rust/checks/checks_g07/src/bin/check_orbit_periodicity_census.rs` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
+| `DER-169` | `FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.NaturalSectionHolonomy` | 8 | `code/rust/checks/checks_g04/src/bin/check_natural_section_holonomy_census.rs` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
+| `DER-170` | `FINITE-COMPUTATION-CHORD-SQUARE-REPAIR-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ChordSquareRepairPrice` | 11 | `code/rust/checks/checks_g08/src/bin/check_chord_square_repair_census.rs` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
+| `DER-171` | `FINITE-COMPUTATION-PROBE-ACQUISITION-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ProbeAcquisition` | 3 | `code/rust/checks/checks_g07/src/bin/check_probe_acquisition_census.rs` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
+| `DER-172` | `FINITE-COMPUTATION-IDENTIFICATION-UNDO-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.IdentificationUndo` | 11 | `code/rust/checks/checks_g07/src/bin/check_identification_undo_census.rs` | `research/integration/legacy_2026-11-09/WAVE4_REPORT.md` |
+| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `FiniteToContinuum.FiniteCyclicDuality` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `FiniteToContinuum.CharacterOrthogonality` | 17 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.DyadicCharacterStabilization` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.DyadicDualThreads` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `FiniteToContinuum.CochainSymmetry` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.EnclosureAlgebra` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.EnclosureAlgebra` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `FiniteToContinuum.EnclosureAlgebra` | 2 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-182` | `COMP-WORD-REWRITING-BASE` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.Rewriting` | 5 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_182_rewriting.md` |
+| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.BooleFromDifference` | 24 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_183_boole_from_difference.md` |
+| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.BinaryCoding` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_184_binary_coding.md` |
+| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.CircuitCounting` | 44 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_185_circuit_counting.md` |
+| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.WordRewriting` | 91 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_186_word_rewriting.md` |
+| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.TuringRewriting` | 62 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_187_turing_rewriting.md` |
+| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.AuthorizationBoundary` | 52 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_189_authorization_boundary.md` |
+| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.AuthorizationMachines` | 51 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_190_authorization_machines.md` |
+| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.TagColouring` | 78 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_192_tag_colouring.md` |
+| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.SignedSumCount` | 60 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_193_signed_sum_count.md` |
+| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.FaultToleranceRecurrences` | 68 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md` |
+| `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.RelativePhaseWitness` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.RelativeHolonomyBridge` | 43 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.ExchangeSignCharacter` | 31 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.GroupPlaquetteHolonomy` | 75 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.WalkTransportCovariance` | 21 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.DiscreteHodgeSplit` | 70 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ChshRepairFloor` | 70 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ContextualFractionCertificates` | 85 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.LinearCertificates` | 61 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.CombinatorialCertificates` | 50 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TorsionPairingCertificate` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ToricCodeSmallSurfaces` | 35 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.Z2Associator` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ForwardDifferenceCertificates` | 53 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.PrefixEndpointAdmissibility` | 31 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `SideRecordMinimum` | 38 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.SeparatedWordsStateBound` | 38 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.SortingNetworkObstructions` | 48 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.MinkowskiRepair` | 41 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.AdjointProbing` | 50 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DetectorCarrierCollapse` | 55 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ZeroObstructionWithoutFidelity` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ForcedSignSlackness` | 45 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.HollowSphereDualities` | 41 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.RationalRepairMinima` | 43 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DecoderMinimax` | 37 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `1_MINIMAL_CHAIN_CORE` | `WitnessedDifference.PrimitivePassage` | 64 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.SinkTotalisedDynamics` | 71 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SignatureCensus` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-253` | `WDP-SMITH-CERTIFICATE-TORSION-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.SmithCertificate` | 50 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.F2WitnessTrichotomy` | 64 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GammaReconciliation` | 76 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.GroupoidCoordinates` | 47 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PointingFloor` | 41 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.LeibnizianGraph` | 34 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-335` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.MorphismClasses` | 34 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.Beginning` | 35 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-257` | `WDP-TSIRELSON-OPERATOR-SOS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.TsirelsonOperatorSOS` | 102 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-258` | `WDP-NO-CLONING-CLASSICAL-STORAGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.NoCloningStorage` | 52 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-259` | `WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.LocalTomographyTensor` | 80 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-260` | `PFP-TFQM-PAULI-STRING-CARRIER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PauliStrings` | 38 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CarJordanWigner` | 66 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DropOneImports` | 52 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ShadowPhaseBlindDescent` | 120 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DiscreteFisher` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 
 ---
 
 ## Section 2: Conditionally Perfected Nodes (6 Nodes)
 
-These 6 nodes have complete Lean 4 formalizations, executable Python/Rust checks, and mathematical prose, but their formal derivations establish properties for simplified, stepped, or bounded models and remain conditional on upstream open bridge obligations:
+These 6 nodes have complete Lean 4 formalizations, executable Rust checks, and mathematical prose, but their formal derivations establish properties for simplified, stepped, or bounded models and remain conditional on upstream open bridge obligations:
 
-| Node ID | Code | Lean Module / Theorems | Python Checks | Open Bridge Dependency | Exact Mathematical Condition |
+| Node ID | Code | Lean Module / Theorems | Rust Checks | Open Bridge Dependency | Exact Mathematical Condition |
 |---|---|---|---|---|---|
-| `DER-12` | `RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM` | `RetentionAndRefusal` (8 thms) | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`, `tests/test_owe12_cost_replay.py` | `OWE-12` | Conditional on open bridge obligation(s): OWE-12. Formalization covers simplified or stepped models rather than unconditional source discharge. |
-| `DER-22` | `SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS` | `ProfilePreorderAndGenerator` (9 thms) | `scripts/profile_preorder_and_generator_models.py`, `tests/test_profile_preorder_and_generator.py` | `OWE-08` | Conditional on open bridge obligation(s): OWE-08. Formalization covers simplified or stepped models rather than unconditional source discharge. |
-| `DER-23` | `SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION` | `ProfilePreorderAndGenerator` (35 thms) | `scripts/profile_preorder_and_generator_models.py`, `tests/test_profile_preorder_and_generator.py` | `OWE-07`, `OWE-13` | Conditional on open bridge obligation(s): OWE-07, OWE-13. Formalization covers simplified or stepped models rather than unconditional source discharge. |
-| `DER-82` | `WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS` | `WitnessedDifference.TwoMoves` (9 thms) | `scripts/check_primitive_difference.py`, `scripts/check_one_way_of_seeing.py` | `OWE-14`, `OWE-15`, `OWE-16` | Conditional on open bridge obligation(s): OWE-14, OWE-15, OWE-16. Formalization covers simplified or stepped models rather than unconditional source discharge. |
-| `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `Computation.DiagonalHalting` (35 thms) | `scripts/check_primitive_difference.py`, `tests/test_diagonal_halting_mutations.py` | `OWE-55` | Conditional on open bridge obligation(s): OWE-55. Formalization covers simplified or stepped models rather than unconditional source discharge. |
-| `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `Computation.PolyTimeClasses` (81 thms) | `scripts/check_primitive_difference.py`, `tests/test_poly_time_classes_mutations.py` | `OWE-54` | Conditional on open bridge obligation(s): OWE-54. Formalization covers simplified or stepped models rather than unconditional source discharge. |
+| `DER-12` | `RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM` | `RetentionAndRefusal` (8 thms) | `code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs` | `OWE-12` | Conditional on open bridge obligation(s): OWE-12. Formalization covers simplified or stepped models rather than unconditional source discharge. |
+| `DER-22` | `SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS` | `ProfilePreorderAndGenerator` (9 thms) | `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs` | `OWE-08` | Conditional on open bridge obligation(s): OWE-08. Formalization covers simplified or stepped models rather than unconditional source discharge. |
+| `DER-23` | `SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION` | `ProfilePreorderAndGenerator` (35 thms) | `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs` | `OWE-07`, `OWE-13` | Conditional on open bridge obligation(s): OWE-07, OWE-13. Formalization covers simplified or stepped models rather than unconditional source discharge. |
+| `DER-82` | `WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS` | `WitnessedDifference.TwoMoves` (9 thms) | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs` | `OWE-14`, `OWE-15`, `OWE-16` | Conditional on open bridge obligation(s): OWE-14, OWE-15, OWE-16. Formalization covers simplified or stepped models rather than unconditional source discharge. |
+| `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `Computation.DiagonalHalting` (35 thms) | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs` | `OWE-55` | Conditional on open bridge obligation(s): OWE-55. Formalization covers simplified or stepped models rather than unconditional source discharge. |
+| `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `Computation.PolyTimeClasses` (81 thms) | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs` | `OWE-54` | Conditional on open bridge obligation(s): OWE-54. Formalization covers simplified or stepped models rather than unconditional source discharge. |
 
 ### Detailed Analysis of Conditional Nodes
 
 1. **`DER-12` (`RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM`)**:
    - *Checked in Lean*: `lean4/RetentionAndRefusal.lean` (`oq08_refinement_commutes_at_zero_adm_ret_cost`, `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost`, 8 theorems total).
-   - *Checked in Python*: `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`.
+   - *Checked in Rust*: `code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs`. The historical Python script `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` is kept as a record under `legacy_audit_scripts` and is not run.
    - *Why Conditional*: Replay commutation is verified for zero admission/retention cost (`cAdm = 0, cRet = 0`) and singleton views. Unconditional discharge requires bridge `OWE-12` (non-singleton multi-locus view translation and positive admission/retention cost-accounting reconciliation).
 
 2. **`DER-22` (`SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS`)**:
    - *Checked in Lean*: `lean4/ProfilePreorderAndGenerator.lean` (9 theorems covering `reflectIndex10_involutive`, `stickLeft_reflect_eq_stickRight`, `proj2_intertwines_counterpart`, `step4_period_four`).
-   - *Checked in Python*: `scripts/profile_preorder_and_generator_models.py`, `tests/test_profile_preorder_and_generator.py`.
+   - *Checked in Rust*: `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs`.
    - *Why Conditional*: The 10-stick carrier and 4-state cycle are supplied structures. Unconditional discharge requires bridge `OWE-08` (endogenous forcing of non-trivial 2-step sheet-flip holonomy over trivial lift, and endogenous carrier selection of $n = 10$ over the minimal $n = 3$ reflection residuality threshold).
 
 3. **`DER-23` (`SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION`)**:
    - *Checked in Lean*: `lean4/ProfilePreorderAndGenerator.lean` (35 theorems covering `stepM_lower_bound_two_steps`, `reflective_chain_growth`, `depth_d_obstruction`, `finite_marks_outrun`).
-   - *Checked in Python*: `scripts/profile_preorder_and_generator_models.py`, `tests/test_profile_preorder_and_generator.py`.
+   - *Checked in Rust*: `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs`.
    - *Why Conditional*: Formalization assumes the two-constructor `MItem` split (`tok` vs. `receipt`) and external step scheduling. Unconditional discharge requires bridges `OWE-07` (endogenous witnessing rule acquisition without constructor splitting) and `OWE-13` (endogenous state-mutation repair under fixed-radius observation or bounded memory).
 
 4. **`DER-82` (`WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS`)**:
    - *Checked in Lean*: `lean4/WitnessedDifference/TwoMoves.lean` (9 theorems covering `upper_implies_law`, `polar_additive`, `polar_int_homogeneous`, `law_implies_capacity_bound`, `law_implies_reciprocity`, `polar_is_the_readout`).
-   - *Checked in Python*: `scripts/check_primitive_difference.py`, `scripts/check_one_way_of_seeing.py`.
+   - *Checked in Rust*: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs`.
    - *Why Conditional*: Polar bi-additivity, integer homogeneity, discrete Cauchy-Schwarz, and readout uniqueness over `Int` are conditional on admitting presentation-observation reciprocity (`OWE-14`), witness capacity conservation (`OWE-15`), and a fixed real-embedded `sqrt(2)` scalar action (`OWE-16`).
 
 ---
 
-## Section 3: Non-Perfected Nodes (82 Nodes)
+## Section 3: Non-Perfected Nodes (89 Nodes)
 
-The 82 non-perfected nodes are categorized into four distinct groups:
+The 89 non-perfected nodes are categorized into four distinct groups:
 
 ### Group 3.1: DERIVED Node Lacking Lean 4 Formalization (1 Node)
 
 | Node ID | Code | Mechanization | Prose Ref | Non-Perfection Rationale |
 |---|---|---|---|---|
-| `DER-20` | `EVIDENCE-SEED-AUDIT-BASELINE` | `scripts/verify_genesis_record.py` | `docs/genesis_discussion.md`, `docs/research_map.md`, `dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md` | Lacks Lean 4 formalization. Serves as empirical seed-record audit baseline checked solely by Python script scripts/verify_genesis_record.py. |
+| `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
+| `DER-07` | `OQ-04-RT-01-ARITY-COST-UNIQUENESS` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
+| `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
+| `DER-10` | `OQ-03-RT-02-MEMORY-PACKET-16-OF-1024` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_10_oq_03_rt_02_memory_packet_16_of_1024.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
+| `DER-11` | `OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
+| `DER-13` | `OQ-02-RT-04-SIMPLICIAL-COBOUNDARY-AND-VORTEX` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_13_oq_02_rt_04_simplicial_coboundary_and_vortex.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
+| `DER-14` | `OQ-07-RT-11-L1-WEIGHT-SYMMETRY` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
+| `DER-19` | `AUDIT-MINIMAL-CHAIN-CAMPAIGNS-1-TO-3` |  | `audit/2026-11-05_minimal_chain/0_README.md`, `audit/2026-11-05_minimal_chain/3_regime_fields.md`, `audit/2026-11-05_minimal_chain/6_minimal_chain.md`, `audit/2026-11-05_minimal_chain/7_adversary.md`, `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_19_audit_minimal_chain_campaigns_1_to_3.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/2_mark_checks.py`, `audit/2026-11-05_minimal_chain/3_regime_deletions.py`, `audit/2026-11-05_minimal_chain/4_frozen_checks.py`, `audit/2026-11-05_minimal_chain/5_forcing_checks.py`, `audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`, `audit/2026-11-05_minimal_chain/10_post_seal_checks.py`, `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
+| `DER-20` | `EVIDENCE-SEED-AUDIT-BASELINE` | `code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs` | `docs/genesis_discussion.md`, `docs/research_map.md`, `dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md` | Lacks Lean 4 formalization. Serves as empirical seed-record audit baseline checked solely by the Rust check code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs. |
+| `DER-24` | `OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `docs/research_map.md`, `dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
 
 ### Group 3.2: OWED Host Substrate Admissions & Unfreezing Choices (4 Nodes)
 
-| Node ID | Code | Substrate Role | Lean Status | Python Checks | Non-Perfection Rationale |
+| Node ID | Code | Substrate Role | Lean Status | Rust Checks | Non-Perfection Rationale |
 |---|---|---|---|---|---|
-| `OWE-01` | `S0-HOST-SUBSTRATE` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | `scripts/check_primitive_difference.py`, `tests/test_wdp_earlier_layers_suites.py` | Supplied host substrate admission (OWE-01). Functions as an admitted foundation rather than a derived theorem. |
-| `OWE-02` | `S1-INHABITED-OFFDIAGONAL-PAIR` | `SUPPLIED_HOST_ADMISSION` | `TorsorAndOperations` (1 thms) | `audit/2026-11-05_minimal_chain/2_mark_checks.py` | Supplied host substrate admission (OWE-02). Functions as an admitted foundation rather than a derived theorem. |
-| `OWE-03` | `S2-S5-SYMMETRY-COMPOSITION-RETENTION-COST` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | `audit/2026-11-05_minimal_chain/10_post_seal_checks.py` | Supplied host substrate admission (OWE-03). Functions as an admitted foundation rather than a derived theorem. |
-| `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `UNFREEZING_CHOICE` | None (0 thms) | `audit/2026-11-05_minimal_chain/4_frozen_checks.py`, `audit/2026-11-05_minimal_chain/10_post_seal_checks.py`, `scripts/check_record_reading_lift.py` | Post-seal unfreezing mechanism choice (OWE-04). Represents an extrinsic operational selection rather than a derived theorem. |
+| `OWE-01` | `S0-HOST-SUBSTRATE` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs` | Supplied host substrate admission (OWE-01). Functions as an admitted foundation rather than a derived theorem. |
+| `OWE-02` | `S1-INHABITED-OFFDIAGONAL-PAIR` | `SUPPLIED_HOST_ADMISSION` | `TorsorAndOperations` (1 thms) | None | Supplied host substrate admission (OWE-02). Functions as an admitted foundation rather than a derived theorem. |
+| `OWE-03` | `S2-S5-SYMMETRY-COMPOSITION-RETENTION-COST` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | None | Supplied host substrate admission (OWE-03). Functions as an admitted foundation rather than a derived theorem. |
+| `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `UNFREEZING_CHOICE` | None (0 thms) | `code/rust/checks/checks_g07/src/bin/check_record_reading_lift.rs` | Post-seal unfreezing mechanism choice (OWE-04). Represents an extrinsic operational selection rather than a derived theorem. |
 | `OWE-56` | `COMP-C4-UNBOUNDED-SUPPLY-IMPORT` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | None | Supplied host substrate admission (OWE-56). Functions as an admitted foundation rather than a derived theorem. |
 
-### Group 3.3: OWED Open Bridge Obligations (66 Nodes)
+### Group 3.3: OWED Open Bridge Obligations (64 Nodes)
 
-| Node ID | Code | Layer | Lean Status | Python Checks | Primary Open Bridge Problem |
+| Node ID | Code | Layer | Lean Status | Rust Checks | Primary Open Bridge Problem |
 |---|---|---|---|---|---|
 | `OWE-05` | `PG-R-GAP-DIAMOND-TO-ROOT` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-05). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-06` | `PG-R-GAP-GENESIS-TO-WINDOW` | `6_OWED_BRIDGES` | None | `audit/2026-11-05_minimal_chain/4_frozen_checks.py` | Open bridge proof obligation (OWE-06). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-06` | `PG-R-GAP-GENESIS-TO-WINDOW` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-06). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-07` | `N21-N22-INTERNAL-WITNESSING-AND-PERSISTENCE` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-07). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-08` | `N19-N20-TEN-STICK-REFLECTION-AND-FOUR-STEP-LIFT` | `6_OWED_BRIDGES` | None | `audit/2026-11-05_minimal_chain/3_regime_deletions.py`, `scripts/profile_preorder_and_generator_models.py` | Open bridge proof obligation (OWE-08). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-09` | `L1-R-RESIDUAL-TO-WEIGHTS` | `6_OWED_BRIDGES` | `LocalGlobalObstruction` (4 thms) | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` | Open bridge proof obligation (OWE-09). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-10` | `N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION` | `6_OWED_BRIDGES` | None | `audit/2026-11-05_minimal_chain/5_forcing_checks.py` | Open bridge proof obligation (OWE-10). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-12` | `OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE` | `6_OWED_BRIDGES` | None | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`, `tests/test_owe12_cost_replay.py` | Open bridge proof obligation (OWE-12). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-13` | `N22-MULTI-ROUND-LAW-AND-REPAIR-PERSISTENCE-BRIDGE` | `6_OWED_BRIDGES` | None | `scripts/profile_preorder_and_generator_models.py` | Open bridge proof obligation (OWE-13). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-17` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Bridge` (3 thms) | `scripts/check_omega_codex_seam.py` | Open bridge proof obligation (OWE-17). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-14` | `WDP-RECIPROCITY-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | None | `scripts/check_one_way_of_seeing.py` | Open bridge proof obligation (OWE-14). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-15` | `WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | None | `scripts/check_one_way_of_seeing.py` | Open bridge proof obligation (OWE-15). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-16` | `WDP-SQRT2-SCALAR-ACTION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | None | `scripts/check_one_way_of_seeing.py` | Open bridge proof obligation (OWE-16). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-08` | `N19-N20-TEN-STICK-REFLECTION-AND-FOUR-STEP-LIFT` | `6_OWED_BRIDGES` | None | `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs` | Open bridge proof obligation (OWE-08). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-09` | `L1-R-RESIDUAL-TO-WEIGHTS` | `6_OWED_BRIDGES` | `LocalGlobalObstruction` (4 thms) | None | Open bridge proof obligation (OWE-09). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-10` | `N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-10). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-12` | `OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE` | `6_OWED_BRIDGES` | None | `code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs` | Open bridge proof obligation (OWE-12). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-13` | `N22-MULTI-ROUND-LAW-AND-REPAIR-PERSISTENCE-BRIDGE` | `6_OWED_BRIDGES` | None | `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs` | Open bridge proof obligation (OWE-13). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-17` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Bridge` (3 thms) | `code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs` | Open bridge proof obligation (OWE-17). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-14` | `WDP-RECIPROCITY-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | None | `code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs` | Open bridge proof obligation (OWE-14). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-15` | `WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | None | `code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs` | Open bridge proof obligation (OWE-15). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-16` | `WDP-SQRT2-SCALAR-ACTION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | None | `code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs` | Open bridge proof obligation (OWE-16). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-18` | `PROBE-ACQUISITION-TRANSCRIPT-EVALUATOR-CONVERSE` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-18). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-19` | `PROBE-ACQUISITION-AT-MOST-N-CLASSES-COUNT` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-19). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-20` | `EXCHANGE-MATRIX-LINEAR-FOREST-REPHASING-CRITERION` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-20). Awaiting constructive discharge or minimal-premise reduction. |
@@ -612,8 +609,6 @@ The 82 non-perfected nodes are categorized into four distinct groups:
 | `OWE-114` | `TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-114). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-115` | `TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-115). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-116). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-250` | `SPINE-R3-HOST-FREE-NATURALS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-250). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-251` | `SPINE-R3-RECURSION-AND-SUM-AS-FUNCTIONS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-251). Awaiting constructive discharge or minimal-premise reduction. |
 
 ### Group 3.4: IMAGINED Planned Downstream Cosmos Extensions (10 Nodes)
 
@@ -632,77 +627,77 @@ The 82 non-perfected nodes are categorized into four distinct groups:
 
 ---
 
-## Section 4: Comprehensive Master Table of All 495 DAG Nodes
+## Section 4: Comprehensive Master Table of All 490 DAG Nodes
 
-| ID | Code | Bucket | Status Detail | Lean Module | Thms | Python Checks | Classification |
+| ID | Code | Bucket | Status Detail | Lean Module | Thms | Rust Checks | Classification |
 |---|---|---|---|---|---:|---|---|
-| `DER-52` | `WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LocalCompatibility` | 15 | 3 scripts | `PERFECTED` |
-| `DER-53` | `WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DiscreteGaussBonnet` | 15 | 5 scripts | `PERFECTED` |
-| `DER-54` | `WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteWindowObstruction` | 24 | 3 scripts | `PERFECTED` |
-| `DER-55` | `WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.HigherSimplicialCohomology` | 21 | 3 scripts | `PERFECTED` |
-| `DER-56` | `WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BridgeObligationReductions` | 38 | 4 scripts | `PERFECTED` |
+| `DER-52` | `WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocalCompatibility` | 15 | 3 scripts | `PERFECTED` |
+| `DER-53` | `WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteGaussBonnet` | 15 | 5 scripts | `PERFECTED` |
+| `DER-54` | `WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteWindowObstruction` | 24 | 3 scripts | `PERFECTED` |
+| `DER-55` | `WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.HigherSimplicialCohomology` | 21 | 3 scripts | `PERFECTED` |
+| `DER-56` | `WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BridgeObligationReductions` | 38 | 4 scripts | `PERFECTED` |
 | `OWE-01` | `S0-HOST-SUBSTRATE` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `-` | 0 | 2 scripts | `NON_PERFECTED` |
-| `OWE-02` | `S1-INHABITED-OFFDIAGONAL-PAIR` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `TorsorAndOperations` | 1 | 1 scripts | `NON_PERFECTED` |
-| `OWE-03` | `S2-S5-SYMMETRY-COMPOSITION-RETENTION-COST` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `OWED` | `UNFREEZING_CHOICE` | `-` | 0 | 3 scripts | `NON_PERFECTED` |
-| `DER-01` | `N03-N09-PRIMITIVE-DIFFERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `PrimitiveDifference` | 26 | 2 scripts | `PERFECTED` |
-| `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `TorsorAndOperations` | 27 | 2 scripts | `PERFECTED` |
-| `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `TorsorAndOperations` | 9 | 1 scripts | `PERFECTED` |
-| `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `MirrorNonIdentification` | 19 | 2 scripts | `PERFECTED` |
-| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ZeroEquivalence` | 62 | 2 scripts | `PERFECTED` |
-| `DER-06` | `WDP-CH01-MINIMAL-SEPARATION-REGIME4` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `MinimalSeparation` | 12 | 2 scripts | `PERFECTED` |
-| `DER-07` | `OQ-04-RT-01-ARITY-COST-UNIQUENESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `MinimalSeparation` | 10 | 1 scripts | `PERFECTED` |
-| `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `MinimalSeparation` | 7 | 1 scripts | `PERFECTED` |
-| `DER-09` | `WDP-CH02-FIVE-MODE-REFUSAL-HIERARCHY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `RetentionAndRefusal` | 5 | 2 scripts | `PERFECTED` |
-| `DER-10` | `OQ-03-RT-02-MEMORY-PACKET-16-OF-1024` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `RetentionAndRefusal` | 9 | 1 scripts | `PERFECTED` |
-| `DER-11` | `OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `RetentionAndRefusal` | 7 | 1 scripts | `PERFECTED` |
-| `DER-12` | `RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM` | `DERIVED` | `DERIVED_CONDITIONALLY` | `RetentionAndRefusal` | 8 | 2 scripts | `CONDITIONALLY_PERFECTED` |
-| `DER-13` | `OQ-02-RT-04-SIMPLICIAL-COBOUNDARY-AND-VORTEX` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `LocalGlobalObstruction` | 9 | 1 scripts | `PERFECTED` |
-| `DER-14` | `OQ-07-RT-11-L1-WEIGHT-SYMMETRY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `LocalGlobalObstruction` | 4 | 1 scripts | `PERFECTED` |
-| `DER-15` | `RT-07-RT-08-NATURAL-SECTION-AND-HOLONOMY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `LocalGlobalObstruction` | 7 | 2 scripts | `PERFECTED` |
-| `DER-16` | `WDP-CH03-CONSTITUTIONAL-INITIALITY-AND-RETRACT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `InternalMetatheory` | 8 | 2 scripts | `PERFECTED` |
-| `DER-17` | `WDP-CH04-NO-OUTSIDE-AND-DIAGONAL-TOWER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `InternalMetatheory` | 10 | 2 scripts | `PERFECTED` |
-| `DER-18` | `WDP-CH06-MONOTONIC-NO-RETURN` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `InternalMetatheory` | 6 | 2 scripts | `PERFECTED` |
-| `DER-19` | `AUDIT-MINIMAL-CHAIN-CAMPAIGNS-1-TO-3` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `InternalMetatheory` | 5 | 7 scripts | `PERFECTED` |
-| `DER-20` | `EVIDENCE-SEED-AUDIT-BASELINE` | `DERIVED` | `PYTHON_STDLIB_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `DER-21` | `SLICE-IX-PROFILE-PREORDER-EQUIVALENCE-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProfilePreorderAndGenerator` | 20 | 2 scripts | `PERFECTED` |
+| `OWE-02` | `S1-INHABITED-OFFDIAGONAL-PAIR` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `TorsorAndOperations` | 1 | 0 scripts | `NON_PERFECTED` |
+| `OWE-03` | `S2-S5-SYMMETRY-COMPOSITION-RETENTION-COST` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `OWED` | `UNFREEZING_CHOICE` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-01` | `N03-N09-PRIMITIVE-DIFFERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `PrimitiveDifference` | 26 | 1 scripts | `PERFECTED` |
+| `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `TorsorAndOperations` | 27 | 1 scripts | `PERFECTED` |
+| `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `TorsorAndOperations` | 9 | 0 scripts | `NON_PERFECTED` |
+| `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MirrorNonIdentification` | 19 | 1 scripts | `PERFECTED` |
+| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ZeroEquivalence` | 62 | 1 scripts | `PERFECTED` |
+| `DER-06` | `WDP-CH01-MINIMAL-SEPARATION-REGIME4` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MinimalSeparation` | 12 | 1 scripts | `PERFECTED` |
+| `DER-07` | `OQ-04-RT-01-ARITY-COST-UNIQUENESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MinimalSeparation` | 10 | 0 scripts | `NON_PERFECTED` |
+| `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MinimalSeparation` | 7 | 0 scripts | `NON_PERFECTED` |
+| `DER-09` | `WDP-CH02-FIVE-MODE-REFUSAL-HIERARCHY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RetentionAndRefusal` | 5 | 1 scripts | `PERFECTED` |
+| `DER-10` | `OQ-03-RT-02-MEMORY-PACKET-16-OF-1024` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RetentionAndRefusal` | 9 | 0 scripts | `NON_PERFECTED` |
+| `DER-11` | `OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RetentionAndRefusal` | 7 | 0 scripts | `NON_PERFECTED` |
+| `DER-12` | `RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM` | `DERIVED` | `DERIVED_CONDITIONALLY` | `RetentionAndRefusal` | 8 | 1 scripts | `CONDITIONALLY_PERFECTED` |
+| `DER-13` | `OQ-02-RT-04-SIMPLICIAL-COBOUNDARY-AND-VORTEX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `LocalGlobalObstruction` | 9 | 0 scripts | `NON_PERFECTED` |
+| `DER-14` | `OQ-07-RT-11-L1-WEIGHT-SYMMETRY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `LocalGlobalObstruction` | 4 | 0 scripts | `NON_PERFECTED` |
+| `DER-15` | `RT-07-RT-08-NATURAL-SECTION-AND-HOLONOMY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `LocalGlobalObstruction` | 7 | 1 scripts | `PERFECTED` |
+| `DER-16` | `WDP-CH03-CONSTITUTIONAL-INITIALITY-AND-RETRACT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InternalMetatheory` | 8 | 1 scripts | `PERFECTED` |
+| `DER-17` | `WDP-CH04-NO-OUTSIDE-AND-DIAGONAL-TOWER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InternalMetatheory` | 10 | 1 scripts | `PERFECTED` |
+| `DER-18` | `WDP-CH06-MONOTONIC-NO-RETURN` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InternalMetatheory` | 6 | 1 scripts | `PERFECTED` |
+| `DER-19` | `AUDIT-MINIMAL-CHAIN-CAMPAIGNS-1-TO-3` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InternalMetatheory` | 5 | 0 scripts | `NON_PERFECTED` |
+| `DER-20` | `EVIDENCE-SEED-AUDIT-BASELINE` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-21` | `SLICE-IX-PROFILE-PREORDER-EQUIVALENCE-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProfilePreorderAndGenerator` | 20 | 2 scripts | `PERFECTED` |
 | `DER-22` | `SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS` | `DERIVED` | `DERIVED_CONDITIONALLY` | `ProfilePreorderAndGenerator` | 9 | 2 scripts | `CONDITIONALLY_PERFECTED` |
 | `DER-23` | `SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION` | `DERIVED` | `DERIVED_CONDITIONALLY` | `ProfilePreorderAndGenerator` | 35 | 2 scripts | `CONDITIONALLY_PERFECTED` |
-| `DER-24` | `OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `MinimalSeparation` | 36 | 1 scripts | `PERFECTED` |
-| `DER-25` | `SLICE-X-HOLONOMY-PERIOD-FOUR-AND-STICK-THRESHOLD-CHARACTERIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProfilePreorderAndGenerator` | 12 | 2 scripts | `PERFECTED` |
-| `DER-26` | `SLICE-XI-MULTI-ROUND-CAPACITY-SCALING-AND-ADAPTIVE-HORIZON` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProfilePreorderAndGenerator` | 8 | 2 scripts | `PERFECTED` |
-| `DER-27` | `SLICE-XII-ORBIT-DECOMPOSED-COCHAIN-WEIGHTS-GENERAL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `LocalGlobalObstruction` | 10 | 2 scripts | `PERFECTED` |
-| `DER-28` | `SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `InternalMetatheory` | 6 | 3 scripts | `PERFECTED` |
-| `DER-29` | `SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `TorsorAndOperations` | 6 | 2 scripts | `PERFECTED` |
-| `DER-30` | `SLICE-XV-SIMPLICIAL-COCHAIN-EXACTNESS-AND-PRIMAL-DUAL-L1-MIN` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `LocalGlobalObstruction` | 6 | 2 scripts | `PERFECTED` |
-| `DER-31` | `WDP-GENERATIVE-HISTORY-COMPRESSION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenerativeHistoryCompression` | 21 | 3 scripts | `PERFECTED` |
-| `DER-32` | `WDP-GENESIS-CONSTRUCTION-LITERAL-ROOT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenesisConstruction` | 7 | 3 scripts | `PERFECTED` |
-| `DER-33` | `OMEGA-ADMISSION-REPLAY-WDP-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `AdmissionReplay` | 41 | 4 scripts | `PERFECTED` |
-| `DER-34` | `WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteDistinction` | 34 | 3 scripts | `PERFECTED` |
-| `DER-35` | `WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelationalRetention` | 19 | 3 scripts | `PERFECTED` |
-| `DER-36` | `WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RetentionChoices` | 17 | 3 scripts | `PERFECTED` |
-| `DER-37` | `WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Source25PairTransport` | 10 | 3 scripts | `PERFECTED` |
-| `DER-38` | `WDP-COCHAIN-TRANSPORT-NATURALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CochainTransport` | 4 | 3 scripts | `PERFECTED` |
-| `DER-39` | `WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BehavioralQuotient` | 17 | 3 scripts | `PERFECTED` |
-| `DER-40` | `WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ContextReflection` | 14 | 3 scripts | `PERFECTED` |
-| `DER-41` | `WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FaithfulRepresentation` | 20 | 3 scripts | `PERFECTED` |
-| `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | 3 scripts | `PERFECTED` |
-| `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverDescent` | 6 | 3 scripts | `PERFECTED` |
-| `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.OriginalGenesisObserver` | 18 | 3 scripts | `PERFECTED` |
-| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | 3 scripts | `PERFECTED` |
-| `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrimitiveContextFloor` | 11 | 3 scripts | `PERFECTED` |
-| `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RootGaugeNormalization` | 16 | 3 scripts | `PERFECTED` |
-| `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SparseChainTransportBounds` | 45 | 3 scripts | `PERFECTED` |
-| `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TrotterCharPoly` | 33 | 4 scripts | `PERFECTED` |
-| `DER-50` | `WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch9` | 19 | 3 scripts | `PERFECTED` |
-| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 4 scripts | `PERFECTED` |
+| `DER-24` | `OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MinimalSeparation` | 36 | 0 scripts | `NON_PERFECTED` |
+| `DER-25` | `SLICE-X-HOLONOMY-PERIOD-FOUR-AND-STICK-THRESHOLD-CHARACTERIZATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProfilePreorderAndGenerator` | 12 | 2 scripts | `PERFECTED` |
+| `DER-26` | `SLICE-XI-MULTI-ROUND-CAPACITY-SCALING-AND-ADAPTIVE-HORIZON` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProfilePreorderAndGenerator` | 8 | 2 scripts | `PERFECTED` |
+| `DER-27` | `SLICE-XII-ORBIT-DECOMPOSED-COCHAIN-WEIGHTS-GENERAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `LocalGlobalObstruction` | 10 | 1 scripts | `PERFECTED` |
+| `DER-28` | `SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InternalMetatheory` | 6 | 2 scripts | `PERFECTED` |
+| `DER-29` | `SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `TorsorAndOperations` | 6 | 1 scripts | `PERFECTED` |
+| `DER-30` | `SLICE-XV-SIMPLICIAL-COCHAIN-EXACTNESS-AND-PRIMAL-DUAL-L1-MIN` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `LocalGlobalObstruction` | 6 | 1 scripts | `PERFECTED` |
+| `DER-31` | `WDP-GENERATIVE-HISTORY-COMPRESSION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenerativeHistoryCompression` | 21 | 3 scripts | `PERFECTED` |
+| `DER-32` | `WDP-GENESIS-CONSTRUCTION-LITERAL-ROOT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenesisConstruction` | 7 | 3 scripts | `PERFECTED` |
+| `DER-33` | `OMEGA-ADMISSION-REPLAY-WDP-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `AdmissionReplay` | 41 | 4 scripts | `PERFECTED` |
+| `DER-34` | `WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteDistinction` | 34 | 3 scripts | `PERFECTED` |
+| `DER-35` | `WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelationalRetention` | 19 | 3 scripts | `PERFECTED` |
+| `DER-36` | `WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RetentionChoices` | 17 | 3 scripts | `PERFECTED` |
+| `DER-37` | `WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Source25PairTransport` | 10 | 3 scripts | `PERFECTED` |
+| `DER-38` | `WDP-COCHAIN-TRANSPORT-NATURALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CochainTransport` | 4 | 3 scripts | `PERFECTED` |
+| `DER-39` | `WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BehavioralQuotient` | 17 | 3 scripts | `PERFECTED` |
+| `DER-40` | `WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ContextReflection` | 14 | 3 scripts | `PERFECTED` |
+| `DER-41` | `WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FaithfulRepresentation` | 20 | 3 scripts | `PERFECTED` |
+| `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | 3 scripts | `PERFECTED` |
+| `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverDescent` | 6 | 3 scripts | `PERFECTED` |
+| `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.OriginalGenesisObserver` | 18 | 3 scripts | `PERFECTED` |
+| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | 3 scripts | `PERFECTED` |
+| `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveContextFloor` | 11 | 3 scripts | `PERFECTED` |
+| `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RootGaugeNormalization` | 16 | 3 scripts | `PERFECTED` |
+| `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SparseChainTransportBounds` | 45 | 3 scripts | `PERFECTED` |
+| `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TrotterCharPoly` | 33 | 4 scripts | `PERFECTED` |
+| `DER-50` | `WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch9` | 19 | 3 scripts | `PERFECTED` |
+| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 4 scripts | `PERFECTED` |
 | `OWE-05` | `PG-R-GAP-DIAMOND-TO-ROOT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-06` | `PG-R-GAP-GENESIS-TO-WINDOW` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `OWE-06` | `PG-R-GAP-GENESIS-TO-WINDOW` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-07` | `N21-N22-INTERNAL-WITNESSING-AND-PERSISTENCE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-08` | `N19-N20-TEN-STICK-REFLECTION-AND-FOUR-STEP-LIFT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 2 scripts | `NON_PERFECTED` |
-| `OWE-09` | `L1-R-RESIDUAL-TO-WEIGHTS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `LocalGlobalObstruction` | 4 | 1 scripts | `NON_PERFECTED` |
-| `OWE-10` | `N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `OWE-12` | `OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 2 scripts | `NON_PERFECTED` |
+| `OWE-08` | `N19-N20-TEN-STICK-REFLECTION-AND-FOUR-STEP-LIFT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `OWE-09` | `L1-R-RESIDUAL-TO-WEIGHTS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `LocalGlobalObstruction` | 4 | 0 scripts | `NON_PERFECTED` |
+| `OWE-10` | `N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-12` | `OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-13` | `N22-MULTI-ROUND-LAW-AND-REPAIR-PERSISTENCE-BRIDGE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `IMG-01` | `WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY` | `IMAGINED` | `PLANNED_STAGE` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `IMG-02` | `STAGE-05-OBSERVER-FUNCTOR-CAUSAL-DIAMONDS` | `IMAGINED` | `PLANNED_STAGE` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -714,299 +709,299 @@ The 82 non-perfected nodes are categorized into four distinct groups:
 | `IMG-08` | `STAGE-11-SIMPLICIAL-REGGE-GRAVITY` | `IMAGINED` | `PLANNED_STAGE` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `IMG-09` | `STAGE-12-CONSTRUCTOR-THEORY-AND-THERMODYNAMICS` | `IMAGINED` | `PLANNED_STAGE` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `IMG-10` | `STAGE-13-COSMOS-SELF-HOSTING-METATHEORY` | `IMAGINED` | `PLANNED_STAGE` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-57` | `WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GuardedScheduleTopology` | 29 | 3 scripts | `PERFECTED` |
-| `DER-58` | `WDP-FOUNDATIONAL-BRIDGES-AND-SUBSTRATE-CERTIFICATES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 3 scripts | `PERFECTED` |
-| `DER-59` | `WDP-OBSERVER-ADAPTER-COMPLETENESS-AND-READOUT-FACTORIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverAdapterCompleteness` | 27 | 3 scripts | `PERFECTED` |
-| `DER-60` | `WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | 3 scripts | `PERFECTED` |
-| `DER-61` | `WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DaggerObserverPairing` | 16 | 3 scripts | `PERFECTED` |
-| `DER-62` | `WDP-GAUSSIAN-INT-QUANTUM-READOUT-AND-FINITE-MODEL-DISCHARGES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GaussianIntQuantumReadout` | 24 | 3 scripts | `PERFECTED` |
-| `DER-63` | `WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ComplexTensorBalancing` | 14 | 3 scripts | `PERFECTED` |
-| `DER-64` | `WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MarkedGaugeTransport` | 19 | 4 scripts | `PERFECTED` |
-| `DER-65` | `WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | 3 scripts | `PERFECTED` |
-| `DER-66` | `WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | 3 scripts | `PERFECTED` |
-| `DER-67` | `WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DyadicPresentation` | 15 | 3 scripts | `PERFECTED` |
-| `DER-68` | `WDP-SELF-REFERENCE-BRIDGES-AND-LINKED-REPORT-FACTORIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SelfReferenceBridges` | 10 | 3 scripts | `PERFECTED` |
-| `DER-69` | `WDP-FUNCTIONAL-CLASSIFICATION-AND-BLIND-SPOT-LINKAGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FunctionalClassification` | 11 | 3 scripts | `PERFECTED` |
-| `DER-70` | `WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdmissionCount` | 12 | 3 scripts | `PERFECTED` |
-| `DER-71` | `WDP-BALANCE-PRESERVING-EDITS-AND-CYCLE-SPACE-INVARIANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BalancePreservingEdits` | 10 | 5 scripts | `PERFECTED` |
-| `DER-72` | `WDP-BATCH-10-CANONICAL-TRANSPORT-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch10` | 18 | 3 scripts | `PERFECTED` |
-| `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch11` | 12 | 3 scripts | `PERFECTED` |
-| `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch12` | 19 | 3 scripts | `PERFECTED` |
-| `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch13` | 13 | 3 scripts | `PERFECTED` |
-| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OmegaCodex.Core` | 71 | 3 scripts | `PERFECTED` |
-| `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OmegaCodex.Recovery` | 34 | 3 scripts | `PERFECTED` |
-| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OmegaCodex.Bridge` | 40 | 3 scripts | `PERFECTED` |
+| `DER-57` | `WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GuardedScheduleTopology` | 29 | 3 scripts | `PERFECTED` |
+| `DER-58` | `WDP-FOUNDATIONAL-BRIDGES-AND-SUBSTRATE-CERTIFICATES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 3 scripts | `PERFECTED` |
+| `DER-59` | `WDP-OBSERVER-ADAPTER-COMPLETENESS-AND-READOUT-FACTORIZATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverAdapterCompleteness` | 27 | 3 scripts | `PERFECTED` |
+| `DER-60` | `WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | 3 scripts | `PERFECTED` |
+| `DER-61` | `WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DaggerObserverPairing` | 16 | 3 scripts | `PERFECTED` |
+| `DER-62` | `WDP-GAUSSIAN-INT-QUANTUM-READOUT-AND-FINITE-MODEL-DISCHARGES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GaussianIntQuantumReadout` | 24 | 3 scripts | `PERFECTED` |
+| `DER-63` | `WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComplexTensorBalancing` | 14 | 3 scripts | `PERFECTED` |
+| `DER-64` | `WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MarkedGaugeTransport` | 19 | 4 scripts | `PERFECTED` |
+| `DER-65` | `WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | 3 scripts | `PERFECTED` |
+| `DER-66` | `WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | 3 scripts | `PERFECTED` |
+| `DER-67` | `WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DyadicPresentation` | 15 | 3 scripts | `PERFECTED` |
+| `DER-68` | `WDP-SELF-REFERENCE-BRIDGES-AND-LINKED-REPORT-FACTORIZATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SelfReferenceBridges` | 10 | 3 scripts | `PERFECTED` |
+| `DER-69` | `WDP-FUNCTIONAL-CLASSIFICATION-AND-BLIND-SPOT-LINKAGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FunctionalClassification` | 11 | 3 scripts | `PERFECTED` |
+| `DER-70` | `WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AdmissionCount` | 12 | 3 scripts | `PERFECTED` |
+| `DER-71` | `WDP-BALANCE-PRESERVING-EDITS-AND-CYCLE-SPACE-INVARIANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BalancePreservingEdits` | 10 | 5 scripts | `PERFECTED` |
+| `DER-72` | `WDP-BATCH-10-CANONICAL-TRANSPORT-SYNTHESIS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch10` | 18 | 3 scripts | `PERFECTED` |
+| `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch11` | 12 | 3 scripts | `PERFECTED` |
+| `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch12` | 19 | 3 scripts | `PERFECTED` |
+| `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch13` | 13 | 3 scripts | `PERFECTED` |
+| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `OmegaCodex.Core` | 71 | 3 scripts | `PERFECTED` |
+| `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `OmegaCodex.Recovery` | 34 | 3 scripts | `PERFECTED` |
+| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `OmegaCodex.Bridge` | 40 | 3 scripts | `PERFECTED` |
 | `OWE-17` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `OmegaCodex.Bridge` | 3 | 1 scripts | `NON_PERFECTED` |
 | `OWE-14` | `WDP-RECIPROCITY-ADMISSION-BRIDGE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-15` | `WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-16` | `WDP-SQRT2-SCALAR-ACTION-ADMISSION-BRIDGE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `DER-76` | `WDP-COUNTING-COST-FORCED-DECLARED-WINDOW` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CountingCost` | 6 | 2 scripts | `PERFECTED` |
-| `DER-77` | `WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CountingFailure` | 6 | 2 scripts | `PERFECTED` |
-| `DER-78` | `WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CountingFailure` | 2 | 2 scripts | `PERFECTED` |
-| `DER-79` | `WDP-WITNESS-CAPACITY-VIOLATION-AND-BOUND` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CountingFailure` | 6 | 2 scripts | `PERFECTED` |
-| `DER-80` | `WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ReadoutPlurality` | 10 | 2 scripts | `PERFECTED` |
-| `DER-81` | `WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BookkeepingObstruction` | 3 | 2 scripts | `PERFECTED` |
+| `DER-76` | `WDP-COUNTING-COST-FORCED-DECLARED-WINDOW` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CountingCost` | 6 | 2 scripts | `PERFECTED` |
+| `DER-77` | `WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CountingFailure` | 6 | 2 scripts | `PERFECTED` |
+| `DER-78` | `WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CountingFailure` | 2 | 2 scripts | `PERFECTED` |
+| `DER-79` | `WDP-WITNESS-CAPACITY-VIOLATION-AND-BOUND` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CountingFailure` | 6 | 2 scripts | `PERFECTED` |
+| `DER-80` | `WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ReadoutPlurality` | 10 | 2 scripts | `PERFECTED` |
+| `DER-81` | `WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BookkeepingObstruction` | 3 | 2 scripts | `PERFECTED` |
 | `DER-82` | `WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS` | `DERIVED` | `DERIVED_CONDITIONALLY` | `WitnessedDifference.TwoMoves` | 9 | 2 scripts | `CONDITIONALLY_PERFECTED` |
-| `TFQ-0537` | `PGW-WDP-POINTED-APARTNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PointedRelation` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0538` | `PGW-WDP-QUOTIENT-DEFECT-ROOT-P` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Difference` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0539` | `PGW-WDP-SEVEN-WITNESS-ROLES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `RetentionAndRefusal` | 29 | 2 scripts | `PERFECTED` |
-| `TFQ-0540` | `PGW-WDP-ASYMMETRY-INJECTION-LEDGER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Symmetry` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0541` | `PGW-WDP-RETENTION-PACKET` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BehavioralQuotient` | 17 | 2 scripts | `PERFECTED` |
-| `TFQ-0542` | `PGW-WDP-GRAPH-COCHAIN-HOST` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 2 scripts | `PERFECTED` |
-| `TFQ-0545` | `PGW-WDP-CLOSURE-NEEDS-DEGREE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 2 scripts | `PERFECTED` |
-| `TFQ-0546` | `PGW-WDP-EXACT-SEQUENCE-H1-Q1` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 2 scripts | `PERFECTED` |
-| `TFQ-0548` | `PGW-WDP-FILLED-TRIANGLE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 2 scripts | `PERFECTED` |
-| `TFQ-0550` | `PGW-WDP-SUCCESSION-STRICT-ORDER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Succession` | 17 | 2 scripts | `PERFECTED` |
-| `TFQ-0551` | `PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Succession` | 17 | 2 scripts | `PERFECTED` |
-| `TFQ-0552` | `PGW-WDP-FINITE-VALUATIONS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Probability` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0553` | `PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverResolution` | 17 | 2 scripts | `PERFECTED` |
-| `TFQ-0588` | `PGW-WDP-INTERSUBJECTIVE-DESCENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LocalCompatibility` | 15 | 2 scripts | `PERFECTED` |
-| `TFQ-0589` | `PGW-WDP-OBSERVATION-LADDER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Observer` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0590` | `PGW-WDP-MEASUREMENT-CALIBRATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Measurement` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0591` | `PGW-WDP-SELF-REFERENCE-AWARENESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Observer` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0592` | `PGW-WDP-AUTHORITY-SEPARATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0593` | `PGW-WDP-SPATIAL-CURVED-COMPLEX` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Descent` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0594` | `PGW-WDP-FINITE-WEIGHTED-HISTORIES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SemiringCoarseGraining` | 3 | 2 scripts | `PERFECTED` |
-| `TFQ-0595` | `PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ReconstructionClassification` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0596` | `PGW-WDP-UNPAID-QUANTUM-INTERFACES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PacketAdapter` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0597` | `PGW-WDP-RELATIVE-COMPLETENESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FaithfulRepresentation` | 20 | 2 scripts | `PERFECTED` |
-| `TFQ-0554` | `PGW-WDP-GENESIS-BRIDGES-LEDGER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 2 scripts | `PERFECTED` |
-| `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `AdmissionReplay` | 41 | 2 scripts | `PERFECTED` |
-| `TFQ-0536` | `PGW-WDP-FAILED-SAMENESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
-| `TFQ-0547` | `PGW-WDP-TRICHOTOMY-BOUNDS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
-| `TFQ-0549` | `PGW-WDP-DEGREE-K-TORSION-BALANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 27 | 5 scripts | `PERFECTED` |
-| `TFQ-0571` | `PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
-| `TFQ-0572` | `PGW-WDP-OUT-2-GUARDED-SWAP-COHERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0573` | `PGW-WDP-OUT-3-REALIZABLE-FUTURE-OBSERVATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0574` | `PGW-WDP-OUT-4-REJECTION-RULE-REUSE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0575` | `PGW-WDP-OUT-5-FUTURE-FAITHFUL-COMPRESSION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0579` | `PGW-WDP-BORN-RULE-NONSELECTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0580` | `PGW-WDP-EXACT-SCALAR-HADAMARD-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-1026` | `FQ-IMPL-WDP-AMPLITUDE-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0391` | `PG-GEN-SAMENESS-REFINEMENTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0544` | `PGW-WDP-PHI-WELL-DEFINED-L1-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 4 scripts | `PERFECTED` |
-| `TFQ-0556` | `PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0293` | `L1-IMP-COMPLEX-FIELD` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
-| `TFQ-0543` | `PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
-| `TFQ-0555` | `PGW-WDP-BRIDGE-ONGOING-TO-WINDOW` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
-| `TFQ-0558` | `PGW-WDP-HANDOFF-TO-L1` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
-| `TFQ-0357` | `L1-WDP-CH08-C01-REPLICA-L1` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
-| `TFQ-0581` | `PGW-WDP-AFFINE-THICKENING-CONJECTURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0585` | `PGW-WDP-MERON-M4-NATIVE-ADAPTERS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0586` | `PGW-WDP-MERON-M5-TORIC-NOISE-REPAIR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0566` | `PGW-WDP-BRIDGE-O01-CARRIER-CUT-GENESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0568` | `PGW-WDP-BRIDGE-O03-GUARDED-HISTORY-COHERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0567` | `PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0570` | `PGW-WDP-BRIDGE-O05-AUTHORIZATION-FIREWALL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0451` | `PGW-NO-ENDOGENOUS-DEMAND-GENERATOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0452` | `PGW-IDENTITY-IS-INDEX-NOT-PROFILE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0453` | `PGW-MINIMAL-OR-INITIAL-REFUSED` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0454` | `PGW-SEALED-TERMINAL-STATEMENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0516` | `PGW-SN4-POLICY-CLOSURE-CYCLE-SPACE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0520` | `PGW-SN-POSTNIKOV-REFUSAL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
-| `TFQ-0381` | `PG-GEN-COLLAPSE-AND-FIRST-SEPARATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
-| `TFQ-0353` | `L1-GS000-EDGEWISE-L1` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
-| `TFQ-1027` | `FQ-IMPL-REALIFICATION-ADAPTER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
-| `TFQ-0449` | `PGW-CLOSED-BASELINE-TERMINATES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
-| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0319` | `PGW-FO-SEALED-TERM-MAP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0322` | `PGW-FO-EXTRA-DATA-OBSERVER-GAUGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0323` | `PGW-FO-REPORT-FIBERS-SECTIONS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0324` | `PGW-FO-FIBER-PRESERVING-MAP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0325` | `PGW-FO-PD-DISTINCT-FROM-P0` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0326` | `PGW-FO-HOST-COCHAIN-QUOTIENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.WeakDuality` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0600` | `PGW-PO-000-MASTER-ANCHOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | 2 scripts | `PERFECTED` |
-| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Presheaf.StrictCompletion` | 9 | 2 scripts | `PERFECTED` |
-| `TFQ-0602` | `PGW-GS-000-COORD-ADDITIVITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0603` | `PGW-GS-001-M-COMPATIBLE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0604` | `PGW-GS-002-SO-K-RIGIDITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.GaugeRigidity.CycleQuotient` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0605` | `PGW-GS-003-OBSERVER-GEOMETRIES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.OperatorNorm.SchattenOrthogonal` | 14 | 2 scripts | `PERFECTED` |
-| `TFQ-0606` | `PGW-PO-033-CAQD-DYNAMICS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.CAQD.Core` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0607` | `PGW-PO-034-HIGHER-CELL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.HigherCell.Theorem41_Idempotence` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0608` | `PGW-PO-035-RELATIONAL-SPACETIME` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Curvature.CurvedDerivation` | 1 | 2 scripts | `PERFECTED` |
-| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 81 | 2 scripts | `PERFECTED` |
-| `TFQ-0610` | `PGW-PO-000-TDVP-DUHAMEL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.CAQD.Duhamel` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0611` | `PGW-PO-000-GRAPH-STATE-MINIMAX` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Presheaf.SheafContextuality` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | 2 scripts | `PERFECTED` |
-| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | 2 scripts | `PERFECTED` |
-| `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Presheaf.PrimeTriadRouter` | 3 | 2 scripts | `PERFECTED` |
-| `TFQ-0615` | `PGW-WDP-QS01-AMP-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AmplitudeBridge` | 48 | 2 scripts | `PERFECTED` |
-| `TFQ-0616` | `PGW-WDP-QS02-CAR-RESPONSE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CARResponseWitness` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0617` | `PGW-WDP-QS03-HERMITIANIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteHermitianization` | 131 | 2 scripts | `PERFECTED` |
-| `TFQ-0618` | `PGW-WDP-QS04-FRAME-RIGIDITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProjectiveFrameRigidity` | 8 | 2 scripts | `PERFECTED` |
-| `TFQ-0619` | `PGW-WDP-QS05-EFFECT-READOUT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteStateEffectReadout` | 29 | 2 scripts | `PERFECTED` |
-| `TFQ-0620` | `PGW-WDP-QS06-INTERFERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Interference` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0621` | `PGW-WDP-QS07-PHASE-BOUNDARY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RationalPhaseBoundary` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0622` | `PGW-WDP-QS08-TORIC-SYNDROME` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ToricSyndromeCorrespondence` | 9 | 2 scripts | `PERFECTED` |
-| `TFQ-0623` | `PGW-WDP-QS09-UNITARY-REACH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RationalUnitaryReachability` | 25 | 2 scripts | `PERFECTED` |
-| `TFQ-0624` | `PGW-WDP-QS10-TROTTER-FILTER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TrotterObservableFiltering` | 15 | 2 scripts | `PERFECTED` |
-| `TFQ-0625` | `PGW-WDP-QS11-TROTTER-POLY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TrotterCharPoly` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0626` | `PGW-WDP-GB01-PROPOSAL-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProposalAdmissionBridge` | 16 | 2 scripts | `PERFECTED` |
-| `TFQ-0627` | `PGW-WDP-GB02-FOUNDATIONAL-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 2 scripts | `PERFECTED` |
-| `TFQ-0628` | `PGW-WDP-GB03-SOURCE25-TRANSPORT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Source25PairTransport` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0629` | `PGW-WDP-GB04-ADMISSION-COUNT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdmissionCount` | 12 | 2 scripts | `PERFECTED` |
-| `TFQ-0630` | `PGW-WDP-GB05-PRIMITIVE-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | 2 scripts | `PERFECTED` |
-| `TFQ-0631` | `PGW-WDP-GB06-CONTEXT-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrimitiveContextFloor` | 11 | 2 scripts | `PERFECTED` |
-| `TFQ-0632` | `PGW-WDP-GB07-ROOT-GAUGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RootGaugeNormalization` | 16 | 2 scripts | `PERFECTED` |
-| `TFQ-0633` | `PGW-WDP-GB08-MARKED-GAUGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MarkedGaugeTransport` | 19 | 2 scripts | `PERFECTED` |
-| `TFQ-0634` | `PGW-WDP-GB09-GENESIS-CONSTRUCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenesisConstruction` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0635` | `PGW-WDP-GB10-ORIGINAL-OBSERVER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.OriginalGenesisObserver` | 18 | 2 scripts | `PERFECTED` |
-| `TFQ-0636` | `PGW-WDP-GB11-LEGACY-ADAPTERS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LegacyObserverAdapters` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0637` | `PGW-WDP-GB12-POLICY-ADAPTER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PolicyObserverAdapter` | 8 | 2 scripts | `PERFECTED` |
-| `TFQ-0638` | `PGW-WDP-GB13-ADAPTER-COMPLETE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverAdapterCompleteness` | 27 | 2 scripts | `PERFECTED` |
-| `TFQ-0639` | `PGW-WDP-GB14-GUARDED-CHAIN` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GuardedChainTransport` | 40 | 2 scripts | `PERFECTED` |
-| `TFQ-0640` | `PGW-WDP-GB15-HISTORY-COHERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | 2 scripts | `PERFECTED` |
-| `TFQ-0641` | `PGW-WDP-GB16-SCHEDULE-TOPOLOGY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GuardedScheduleTopology` | 29 | 2 scripts | `PERFECTED` |
-| `TFQ-0642` | `PGW-WDP-GB17-PRESENTATION-COMPLETION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PresentationCompletion` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0643` | `PGW-WDP-GB18-PRESENTATION-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PresentationDuality` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0644` | `PGW-WDP-GB19-CHARACTER-QUOTIENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProtectedCharacterQuotient` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0645` | `PGW-WDP-GB20-REFINEMENT-FACTOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RefinementFactorization` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0646` | `PGW-WDP-GB21-LOCAL-OBSERVATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LocalObservationCompletion` | 12 | 2 scripts | `PERFECTED` |
-| `TFQ-0647` | `PGW-WDP-GB22-SELF-REFERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SelfReferenceBridges` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0648` | `PGW-WDP-SC01-ADDITIVE-TENSOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | 2 scripts | `PERFECTED` |
-| `TFQ-0649` | `PGW-WDP-SC02-DAGGER-PAIRING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DaggerObserverPairing` | 16 | 2 scripts | `PERFECTED` |
-| `TFQ-0650` | `PGW-WDP-SC03-PROCESS-COMP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteProcessComposition` | 22 | 2 scripts | `PERFECTED` |
-| `TFQ-0651` | `PGW-WDP-SC04-CERTIFIED-PRESERVERS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CertifiedPreservers` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0652` | `PGW-WDP-SC05-CERTIFIED-PROGRESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CertifiedProgress` | 23 | 2 scripts | `PERFECTED` |
-| `TFQ-0653` | `PGW-WDP-SC06-BELIEF-GAME` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BeliefGameQuotient` | 16 | 2 scripts | `PERFECTED` |
-| `TFQ-0654` | `PGW-WDP-SC07-EXACT-PROGRESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ExactProgressQuotient` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0655` | `PGW-WDP-SC08-FAITHFUL-REP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FaithfulRepresentation` | 20 | 2 scripts | `PERFECTED` |
-| `TFQ-0656` | `PGW-WDP-SC09-FINITE-CONSTRAINT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | 2 scripts | `PERFECTED` |
-| `TFQ-0657` | `PGW-WDP-SC10-GENERATIVE-HISTORY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenerativeHistoryCompression` | 21 | 2 scripts | `PERFECTED` |
-| `TFQ-0658` | `PGW-WDP-SC11-COMP-COMPLETION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ComponentCompletion` | 23 | 2 scripts | `PERFECTED` |
-| `TFQ-0659` | `PGW-WDP-SC12-COMP-REPAIR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ComponentRepair` | 18 | 2 scripts | `PERFECTED` |
-| `TFQ-0660` | `PGW-WDP-SC13-COMP-REPORTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ComponentReports` | 29 | 2 scripts | `PERFECTED` |
-| `TFQ-0661` | `PGW-WDP-SC14-COMP-QUANTUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ComponentQuantum` | 33 | 2 scripts | `PERFECTED` |
-| `TFQ-0662` | `PGW-WDP-SC15-DYADIC-PRESENTATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DyadicPresentation` | 15 | 2 scripts | `PERFECTED` |
-| `TFQ-0663` | `PGW-WDP-SC16-DYADIC-COMPACT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DyadicCompactOpen` | 3 | 2 scripts | `PERFECTED` |
-| `TFQ-0664` | `PGW-WDP-SC17-FUTURE-COMPRESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.NativeFutureCompression` | 36 | 2 scripts | `PERFECTED` |
-| `TFQ-0665` | `PGW-WDP-SC18-SPARSE-CHAIN` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SparseChainTransportBounds` | 45 | 2 scripts | `PERFECTED` |
-| `TFQ-0666` | `PGW-WDP-SC19-DISTINCT-IMAGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DistinctImageCompletion` | 12 | 2 scripts | `PERFECTED` |
-| `TFQ-0667` | `PGW-WDP-SC20-EMPIRICAL-REPAIR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.EmpiricalRepair` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0668` | `PGW-WDP-SC21-RELATIONAL-RETENTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelationalRetention` | 19 | 2 scripts | `PERFECTED` |
-| `TFQ-0669` | `PGW-WDP-SC22-RETENTION-CHOICES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RetentionChoices` | 17 | 2 scripts | `PERFECTED` |
-| `TFQ-0670` | `PGW-WDP-SC23-COMPLEX-BALANCING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ComplexTensorBalancing` | 14 | 2 scripts | `PERFECTED` |
-| `TFQ-0671` | `PGW-WDP-SC24-COMPLEX-GROWTH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ComplexGrowth` | 12 | 2 scripts | `PERFECTED` |
-| `TFQ-0672` | `PGW-WDP-SC25-BALANCE-EDITS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BalancePreservingEdits` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0673` | `PGW-WDP-SC26-COCHAIN-TRANSPORT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CochainTransport` | 4 | 2 scripts | `PERFECTED` |
-| `TFQ-0674` | `PGW-WDP-SC27-FINITE-ROUTING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteRouting` | 3 | 2 scripts | `PERFECTED` |
-| `TFQ-0675` | `PGW-WDP-SC28-INSTRUMENT-REPEAT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.InstrumentRepeatability` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0676` | `PGW-WDP-SC29-MERON-LIMIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | 2 scripts | `PERFECTED` |
-| `TFQ-0677` | `PGW-WDP-SC30-CONTEXT-REFLECTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ContextReflection` | 14 | 2 scripts | `PERFECTED` |
-| `TFQ-0678` | `PGW-WDP-SC31-OBSERVER-DESCENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverDescent` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0679` | `PO-CAQD-ERROR-BOUND` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.CAQD.ErrorBound` | 3 | 2 scripts | `PERFECTED` |
-| `TFQ-0680` | `PO-CAQD-LOCAL-DECOMPOSITION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.CAQD.LocalDecomposition` | 3 | 2 scripts | `PERFECTED` |
-| `TFQ-0681` | `PO-CAQD-SHORT-TIME-RATE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.CAQD.ShortTimeRate` | 3 | 2 scripts | `PERFECTED` |
-| `TFQ-0682` | `PO-CURVATURE-REGGE-BIANCHI` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Curvature.ReggeBianchi` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0683` | `PO-CURVATURE-SU2-CURVATURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Curvature.SU2Curvature` | 19 | 2 scripts | `PERFECTED` |
-| `TFQ-0684` | `PO-FACTORIZATION-EVAL-AUTH-FACTOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.EvalAuthFactor` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0685` | `PO-HIGHER-CELL-THEOREM42-ISOLATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.HigherCell.Theorem42_Isolation` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0686` | `WDP-CH18-CLASSICAL-CORNER-KERNELS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ClassicalCorner` | 29 | 2 scripts | `PERFECTED` |
-| `TFQ-0687` | `WDP-CH18-CLASSICAL-PACKAGE-CLOSURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ClassicalPackage` | 21 | 2 scripts | `PERFECTED` |
-| `TFQ-0688` | `WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Composition` | 15 | 3 scripts | `PERFECTED` |
-| `TFQ-0689` | `WDP-CORE-FINITE-CARRIER-PRIMITIVES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Core` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0690` | `WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.EmpiricalModel` | 23 | 2 scripts | `PERFECTED` |
-| `TFQ-0691` | `WDP-STANDALONE-EXECUTABLE-REASONING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ExecutableReasoning` | 17 | 3 scripts | `PERFECTED` |
-| `TFQ-0692` | `WDP-STANDALONE-GENESIS-INCIDENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenesisIncidence` | 24 | 3 scripts | `PERFECTED` |
-| `TFQ-0693` | `WDP-CORE-HISTORY-DECOMPOSITION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.History` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0694` | `WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.InstrumentAdapter` | 16 | 3 scripts | `PERFECTED` |
-| `TFQ-0695` | `WDP-CORE-QUANTUM-IMPORTS-AUDIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.QuantumImports` | 13 | 2 scripts | `PERFECTED` |
-| `TFQ-0696` | `WDP-STANDALONE-REJECTION-REUSE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RejectionReuse` | 30 | 3 scripts | `PERFECTED` |
-| `TFQ-0697` | `WDP-STANDALONE-RELATION-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelationLaws` | 5 | 3 scripts | `PERFECTED` |
-| `TFQ-0698` | `WDP-CORE-ROUTING-PROFILE-REFUSAL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Routing` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0699` | `WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SemiringTransport` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ToleranceAdapter` | 25 | 3 scripts | `PERFECTED` |
-| `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TransferLaws` | 6 | 3 scripts | `PERFECTED` |
-| `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WitnessedReasoning` | 15 | 3 scripts | `PERFECTED` |
-| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OccurrenceLadder` | 54 | 2 scripts | `PERFECTED` |
-| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.IdentificationObstruction` | 13 | 2 scripts | `PERFECTED` |
-| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PairExcessCost` | 94 | 4 scripts | `PERFECTED` |
-| `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LocalToGlobalConfluence` | 17 | 2 scripts | `PERFECTED` |
-| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ApartnessSchemaPrices` | 8 | 2 scripts | `PERFECTED` |
-| `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GeneralBoundaryCancellation` | 27 | 2 scripts | `PERFECTED` |
-| `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `RequirementChannel` | 10 | 2 scripts | `PERFECTED` |
-| `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `AdmissionAcyclicity` | 12 | 2 scripts | `PERFECTED` |
-| `DER-94` | `L57-CABELLO-18-RAY-PARITY-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CabelloParity` | 16 | 4 scripts | `PERFECTED` |
-| `DER-95` | `H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObstructionReadings` | 83 | 2 scripts | `PERFECTED` |
-| `DER-96` | `H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObstructionProtocolWitnesses` | 28 | 2 scripts | `PERFECTED` |
-| `DER-97` | `H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GaugeCostDistance` | 181 | 2 scripts | `PERFECTED` |
-| `DER-98` | `H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TriangleBlindness` | 19 | 2 scripts | `PERFECTED` |
-| `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TwoRelationChangeCost` | 39 | 2 scripts | `PERFECTED` |
-| `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `LocalStrategyCapacity` | 45 | 2 scripts | `PERFECTED` |
-| `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FamilyKnowledge` | 60 | 2 scripts | `PERFECTED` |
-| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PointedInitiality` | 24 | 2 scripts | `PERFECTED` |
-| `DER-103` | `L57-NINE-READINGS-MATRIX` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.NineReadings` | 146 | 2 scripts | `PERFECTED` |
-| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `RuleCoverageBlindness` | 19 | 2 scripts | `PERFECTED` |
-| `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Regime4Renaming` | 63 | 2 scripts | `PERFECTED` |
-| `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RungIso` | 112 | 2 scripts | `PERFECTED` |
-| `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DiscreteNoetherLadder` | 41 | 2 scripts | `PERFECTED` |
-| `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DiagonalFlip` | 12 | 2 scripts | `PERFECTED` |
-| `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverRedundancy` | 35 | 2 scripts | `PERFECTED` |
-| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverVisibility` | 26 | 2 scripts | `PERFECTED` |
-| `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PhaseMultiplicity` | 28 | 2 scripts | `PERFECTED` |
-| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `HornSoundnessTransfer` | 25 | 2 scripts | `PERFECTED` |
-| `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteCommutatorTrace` | 17 | 2 scripts | `PERFECTED` |
-| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CycleL1Minimum` | 43 | 2 scripts | `PERFECTED` |
-| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.GeneralCertificate` | 18 | 2 scripts | `PERFECTED` |
-| `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ContextParityCertificates` | 25 | 2 scripts | `PERFECTED` |
-| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ActionSufficiency` | 25 | 3 scripts | `PERFECTED` |
-| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.UniversalImageDescent` | 12 | 2 scripts | `PERFECTED` |
-| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RepresentativeCalibration` | 28 | 2 scripts | `PERFECTED` |
-| `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Curvature.CurvatureCochain` | 18 | 2 scripts | `PERFECTED` |
-| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ToleranceHolonomyBound` | 18 | 2 scripts | `PERFECTED` |
-| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProbeAcquisition` | 32 | 2 scripts | `PERFECTED` |
-| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ScopedAuthorization` | 35 | 2 scripts | `PERFECTED` |
-| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Regime4Uncollapse` | 49 | 2 scripts | `PERFECTED` |
-| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PathDependentCost` | 35 | 2 scripts | `PERFECTED` |
-| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrefixThreads` | 43 | 2 scripts | `PERFECTED` |
-| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SimulationCycleCollapse` | 41 | 2 scripts | `PERFECTED` |
-| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FootprintCommutation` | 52 | 2 scripts | `PERFECTED` |
-| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CancellationCertificate` | 28 | 4 scripts | `PERFECTED` |
-| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FamilyClosureNaturality` | 28 | 2 scripts | `PERFECTED` |
-| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FamilyEmbedding` | 13 | 2 scripts | `PERFECTED` |
-| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.NaturalSectionHolonomy` | 49 | 2 scripts | `PERFECTED` |
-| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ChordSquareRepairPrice` | 53 | 2 scripts | `PERFECTED` |
-| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RungRoundCounts` | 51 | 2 scripts | `PERFECTED` |
-| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenesisIsoTransport` | 34 | 2 scripts | `PERFECTED` |
-| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.StakeDemandInertia` | 27 | 2 scripts | `PERFECTED` |
-| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TwoNessFloor` | 36 | 2 scripts | `PERFECTED` |
-| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SeparationNeedsMention` | 17 | 2 scripts | `PERFECTED` |
-| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RungSuccessionCount` | 17 | 2 scripts | `PERFECTED` |
-| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BinaryVisibility` | 24 | 2 scripts | `PERFECTED` |
-| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RungAutomorphismMeet` | 67 | 2 scripts | `PERFECTED` |
-| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LawfulDiagonal` | 13 | 2 scripts | `PERFECTED` |
-| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `InterpreterVerdict` | 46 | 2 scripts | `PERFECTED` |
-| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FeedbackRecordCost` | 56 | 2 scripts | `PERFECTED` |
-| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FeedbackRecordReach` | 31 | 2 scripts | `PERFECTED` |
-| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.IdentificationUndo` | 33 | 2 scripts | `PERFECTED` |
-| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CarryingMapObstruction` | 25 | 2 scripts | `PERFECTED` |
-| `DER-148` | `H3V-FILLED-MARK-COST` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FilledMarkCost` | 103 | 2 scripts | `PERFECTED` |
-| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdditiveReachContainment` | 84 | 2 scripts | `PERFECTED` |
-| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.CertificateCountermodels` | 28 | 2 scripts | `PERFECTED` |
-| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverCoverage` | 20 | 2 scripts | `PERFECTED` |
-| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdaptiveQueryBudget` | 17 | 2 scripts | `PERFECTED` |
-| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiberMinimaxAcceptor` | 35 | 2 scripts | `PERFECTED` |
-| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ReportGroundedImprovement` | 14 | 2 scripts | `PERFECTED` |
-| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SignedGraphBalance` | 43 | 2 scripts | `PERFECTED` |
-| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.InvolutionCancellation` | 25 | 2 scripts | `PERFECTED` |
-| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DetectorAdmissionLemmas` | 42 | 2 scripts | `PERFECTED` |
-| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.KernelJoin` | 20 | 2 scripts | `PERFECTED` |
-| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AnnulusRepairMinimum` | 20 | 2 scripts | `PERFECTED` |
-| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RecordDetermination` | 15 | 2 scripts | `PERFECTED` |
-| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TseitinParity` | 25 | 2 scripts | `PERFECTED` |
-| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.EvaluatorGluingDefect` | 56 | 2 scripts | `PERFECTED` |
-| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | 2 scripts | `PERFECTED` |
-| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | 2 scripts | `PERFECTED` |
-| `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObstructionReadings` | 9 | 2 scripts | `PERFECTED` |
-| `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SignedGraphBalance` | 2 | 2 scripts | `PERFECTED` |
-| `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FamilyKnowledge` | 10 | 2 scripts | `PERFECTED` |
-| `DER-168` | `FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrefixThreads` | 4 | 2 scripts | `PERFECTED` |
-| `DER-169` | `FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.NaturalSectionHolonomy` | 8 | 2 scripts | `PERFECTED` |
-| `DER-170` | `FINITE-COMPUTATION-CHORD-SQUARE-REPAIR-CENSUS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ChordSquareRepairPrice` | 11 | 2 scripts | `PERFECTED` |
-| `DER-171` | `FINITE-COMPUTATION-PROBE-ACQUISITION-CENSUS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProbeAcquisition` | 3 | 2 scripts | `PERFECTED` |
-| `DER-172` | `FINITE-COMPUTATION-IDENTIFICATION-UNDO-CENSUS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.IdentificationUndo` | 11 | 2 scripts | `PERFECTED` |
+| `TFQ-0537` | `PGW-WDP-POINTED-APARTNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointedRelation` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0538` | `PGW-WDP-QUOTIENT-DEFECT-ROOT-P` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Difference` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0539` | `PGW-WDP-SEVEN-WITNESS-ROLES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RetentionAndRefusal` | 29 | 2 scripts | `PERFECTED` |
+| `TFQ-0540` | `PGW-WDP-ASYMMETRY-INJECTION-LEDGER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Symmetry` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0541` | `PGW-WDP-RETENTION-PACKET` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BehavioralQuotient` | 17 | 2 scripts | `PERFECTED` |
+| `TFQ-0542` | `PGW-WDP-GRAPH-COCHAIN-HOST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 2 scripts | `PERFECTED` |
+| `TFQ-0545` | `PGW-WDP-CLOSURE-NEEDS-DEGREE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 2 scripts | `PERFECTED` |
+| `TFQ-0546` | `PGW-WDP-EXACT-SEQUENCE-H1-Q1` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 2 scripts | `PERFECTED` |
+| `TFQ-0548` | `PGW-WDP-FILLED-TRIANGLE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 2 scripts | `PERFECTED` |
+| `TFQ-0550` | `PGW-WDP-SUCCESSION-STRICT-ORDER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Succession` | 17 | 2 scripts | `PERFECTED` |
+| `TFQ-0551` | `PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Succession` | 17 | 2 scripts | `PERFECTED` |
+| `TFQ-0552` | `PGW-WDP-FINITE-VALUATIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Probability` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0553` | `PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverResolution` | 17 | 2 scripts | `PERFECTED` |
+| `TFQ-0588` | `PGW-WDP-INTERSUBJECTIVE-DESCENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocalCompatibility` | 15 | 2 scripts | `PERFECTED` |
+| `TFQ-0589` | `PGW-WDP-OBSERVATION-LADDER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Observer` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0590` | `PGW-WDP-MEASUREMENT-CALIBRATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Measurement` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0591` | `PGW-WDP-SELF-REFERENCE-AWARENESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Observer` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0592` | `PGW-WDP-AUTHORITY-SEPARATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0593` | `PGW-WDP-SPATIAL-CURVED-COMPLEX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Descent` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0594` | `PGW-WDP-FINITE-WEIGHTED-HISTORIES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SemiringCoarseGraining` | 3 | 2 scripts | `PERFECTED` |
+| `TFQ-0595` | `PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ReconstructionClassification` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0596` | `PGW-WDP-UNPAID-QUANTUM-INTERFACES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PacketAdapter` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0597` | `PGW-WDP-RELATIVE-COMPLETENESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FaithfulRepresentation` | 20 | 2 scripts | `PERFECTED` |
+| `TFQ-0554` | `PGW-WDP-GENESIS-BRIDGES-LEDGER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 2 scripts | `PERFECTED` |
+| `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `AdmissionReplay` | 41 | 2 scripts | `PERFECTED` |
+| `TFQ-0536` | `PGW-WDP-FAILED-SAMENESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
+| `TFQ-0547` | `PGW-WDP-TRICHOTOMY-BOUNDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
+| `TFQ-0549` | `PGW-WDP-DEGREE-K-TORSION-BALANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 27 | 5 scripts | `PERFECTED` |
+| `TFQ-0571` | `PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
+| `TFQ-0572` | `PGW-WDP-OUT-2-GUARDED-SWAP-COHERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0573` | `PGW-WDP-OUT-3-REALIZABLE-FUTURE-OBSERVATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0574` | `PGW-WDP-OUT-4-REJECTION-RULE-REUSE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0575` | `PGW-WDP-OUT-5-FUTURE-FAITHFUL-COMPRESSION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0579` | `PGW-WDP-BORN-RULE-NONSELECTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0580` | `PGW-WDP-EXACT-SCALAR-HADAMARD-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-1026` | `FQ-IMPL-WDP-AMPLITUDE-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0391` | `PG-GEN-SAMENESS-REFINEMENTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0544` | `PGW-WDP-PHI-WELL-DEFINED-L1-DUALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 4 scripts | `PERFECTED` |
+| `TFQ-0556` | `PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch4` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0293` | `L1-IMP-COMPLEX-FIELD` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0543` | `PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0555` | `PGW-WDP-BRIDGE-ONGOING-TO-WINDOW` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0558` | `PGW-WDP-HANDOFF-TO-L1` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0357` | `L1-WDP-CH08-C01-REPLICA-L1` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch5` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0581` | `PGW-WDP-AFFINE-THICKENING-CONJECTURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0585` | `PGW-WDP-MERON-M4-NATIVE-ADAPTERS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0586` | `PGW-WDP-MERON-M5-TORIC-NOISE-REPAIR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0566` | `PGW-WDP-BRIDGE-O01-CARRIER-CUT-GENESIS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0568` | `PGW-WDP-BRIDGE-O03-GUARDED-HISTORY-COHERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0567` | `PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0570` | `PGW-WDP-BRIDGE-O05-AUTHORIZATION-FIREWALL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0451` | `PGW-NO-ENDOGENOUS-DEMAND-GENERATOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0452` | `PGW-IDENTITY-IS-INDEX-NOT-PROFILE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0453` | `PGW-MINIMAL-OR-INITIAL-REFUSED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0454` | `PGW-SEALED-TERMINAL-STATEMENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0516` | `PGW-SN4-POLICY-CLOSURE-CYCLE-SPACE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0520` | `PGW-SN-POSTNIKOV-REFUSAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
+| `TFQ-0381` | `PG-GEN-COLLAPSE-AND-FIRST-SEPARATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
+| `TFQ-0353` | `L1-GS000-EDGEWISE-L1` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
+| `TFQ-1027` | `FQ-IMPL-REALIFICATION-ADAPTER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
+| `TFQ-0449` | `PGW-CLOSED-BASELINE-TERMINATES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
+| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0319` | `PGW-FO-SEALED-TERM-MAP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0322` | `PGW-FO-EXTRA-DATA-OBSERVER-GAUGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
+| `TFQ-0323` | `PGW-FO-REPORT-FIBERS-SECTIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0324` | `PGW-FO-FIBER-PRESERVING-MAP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0325` | `PGW-FO-PD-DISTINCT-FROM-P0` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0326` | `PGW-FO-HOST-COCHAIN-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.WeakDuality` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0600` | `PGW-PO-000-MASTER-ANCHOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | 2 scripts | `PERFECTED` |
+| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Presheaf.StrictCompletion` | 9 | 2 scripts | `PERFECTED` |
+| `TFQ-0602` | `PGW-GS-000-COORD-ADDITIVITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
+| `TFQ-0603` | `PGW-GS-001-M-COMPATIBLE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
+| `TFQ-0604` | `PGW-GS-002-SO-K-RIGIDITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.GaugeRigidity.CycleQuotient` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0605` | `PGW-GS-003-OBSERVER-GEOMETRIES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.OperatorNorm.SchattenOrthogonal` | 14 | 2 scripts | `PERFECTED` |
+| `TFQ-0606` | `PGW-PO-033-CAQD-DYNAMICS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.CAQD.Core` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0607` | `PGW-PO-034-HIGHER-CELL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.HigherCell.Theorem41_Idempotence` | 6 | 2 scripts | `PERFECTED` |
+| `TFQ-0608` | `PGW-PO-035-RELATIONAL-SPACETIME` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Curvature.CurvedDerivation` | 1 | 2 scripts | `PERFECTED` |
+| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 81 | 2 scripts | `PERFECTED` |
+| `TFQ-0610` | `PGW-PO-000-TDVP-DUHAMEL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.CAQD.Duhamel` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0611` | `PGW-PO-000-GRAPH-STATE-MINIMAX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Presheaf.SheafContextuality` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | 2 scripts | `PERFECTED` |
+| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | 2 scripts | `PERFECTED` |
+| `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Presheaf.PrimeTriadRouter` | 3 | 2 scripts | `PERFECTED` |
+| `TFQ-0615` | `PGW-WDP-QS01-AMP-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AmplitudeBridge` | 48 | 2 scripts | `PERFECTED` |
+| `TFQ-0616` | `PGW-WDP-QS02-CAR-RESPONSE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CARResponseWitness` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0617` | `PGW-WDP-QS03-HERMITIANIZATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteHermitianization` | 131 | 2 scripts | `PERFECTED` |
+| `TFQ-0618` | `PGW-WDP-QS04-FRAME-RIGIDITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ProjectiveFrameRigidity` | 8 | 2 scripts | `PERFECTED` |
+| `TFQ-0619` | `PGW-WDP-QS05-EFFECT-READOUT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteStateEffectReadout` | 29 | 2 scripts | `PERFECTED` |
+| `TFQ-0620` | `PGW-WDP-QS06-INTERFERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Interference` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0621` | `PGW-WDP-QS07-PHASE-BOUNDARY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RationalPhaseBoundary` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0622` | `PGW-WDP-QS08-TORIC-SYNDROME` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ToricSyndromeCorrespondence` | 9 | 2 scripts | `PERFECTED` |
+| `TFQ-0623` | `PGW-WDP-QS09-UNITARY-REACH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RationalUnitaryReachability` | 25 | 2 scripts | `PERFECTED` |
+| `TFQ-0624` | `PGW-WDP-QS10-TROTTER-FILTER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TrotterObservableFiltering` | 15 | 2 scripts | `PERFECTED` |
+| `TFQ-0625` | `PGW-WDP-QS11-TROTTER-POLY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TrotterCharPoly` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0626` | `PGW-WDP-GB01-PROPOSAL-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ProposalAdmissionBridge` | 16 | 2 scripts | `PERFECTED` |
+| `TFQ-0627` | `PGW-WDP-GB02-FOUNDATIONAL-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 2 scripts | `PERFECTED` |
+| `TFQ-0628` | `PGW-WDP-GB03-SOURCE25-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Source25PairTransport` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0629` | `PGW-WDP-GB04-ADMISSION-COUNT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AdmissionCount` | 12 | 2 scripts | `PERFECTED` |
+| `TFQ-0630` | `PGW-WDP-GB05-PRIMITIVE-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | 2 scripts | `PERFECTED` |
+| `TFQ-0631` | `PGW-WDP-GB06-CONTEXT-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveContextFloor` | 11 | 2 scripts | `PERFECTED` |
+| `TFQ-0632` | `PGW-WDP-GB07-ROOT-GAUGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RootGaugeNormalization` | 16 | 2 scripts | `PERFECTED` |
+| `TFQ-0633` | `PGW-WDP-GB08-MARKED-GAUGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MarkedGaugeTransport` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0634` | `PGW-WDP-GB09-GENESIS-CONSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenesisConstruction` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0635` | `PGW-WDP-GB10-ORIGINAL-OBSERVER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.OriginalGenesisObserver` | 18 | 2 scripts | `PERFECTED` |
+| `TFQ-0636` | `PGW-WDP-GB11-LEGACY-ADAPTERS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LegacyObserverAdapters` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0637` | `PGW-WDP-GB12-POLICY-ADAPTER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PolicyObserverAdapter` | 8 | 2 scripts | `PERFECTED` |
+| `TFQ-0638` | `PGW-WDP-GB13-ADAPTER-COMPLETE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverAdapterCompleteness` | 27 | 2 scripts | `PERFECTED` |
+| `TFQ-0639` | `PGW-WDP-GB14-GUARDED-CHAIN` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GuardedChainTransport` | 40 | 2 scripts | `PERFECTED` |
+| `TFQ-0640` | `PGW-WDP-GB15-HISTORY-COHERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | 2 scripts | `PERFECTED` |
+| `TFQ-0641` | `PGW-WDP-GB16-SCHEDULE-TOPOLOGY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GuardedScheduleTopology` | 29 | 2 scripts | `PERFECTED` |
+| `TFQ-0642` | `PGW-WDP-GB17-PRESENTATION-COMPLETION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PresentationCompletion` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0643` | `PGW-WDP-GB18-PRESENTATION-DUALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PresentationDuality` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0644` | `PGW-WDP-GB19-CHARACTER-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ProtectedCharacterQuotient` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0645` | `PGW-WDP-GB20-REFINEMENT-FACTOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RefinementFactorization` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0646` | `PGW-WDP-GB21-LOCAL-OBSERVATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocalObservationCompletion` | 12 | 2 scripts | `PERFECTED` |
+| `TFQ-0647` | `PGW-WDP-GB22-SELF-REFERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SelfReferenceBridges` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0648` | `PGW-WDP-SC01-ADDITIVE-TENSOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | 2 scripts | `PERFECTED` |
+| `TFQ-0649` | `PGW-WDP-SC02-DAGGER-PAIRING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DaggerObserverPairing` | 16 | 2 scripts | `PERFECTED` |
+| `TFQ-0650` | `PGW-WDP-SC03-PROCESS-COMP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteProcessComposition` | 22 | 2 scripts | `PERFECTED` |
+| `TFQ-0651` | `PGW-WDP-SC04-CERTIFIED-PRESERVERS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CertifiedPreservers` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0652` | `PGW-WDP-SC05-CERTIFIED-PROGRESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CertifiedProgress` | 23 | 2 scripts | `PERFECTED` |
+| `TFQ-0653` | `PGW-WDP-SC06-BELIEF-GAME` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BeliefGameQuotient` | 16 | 2 scripts | `PERFECTED` |
+| `TFQ-0654` | `PGW-WDP-SC07-EXACT-PROGRESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ExactProgressQuotient` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0655` | `PGW-WDP-SC08-FAITHFUL-REP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FaithfulRepresentation` | 20 | 2 scripts | `PERFECTED` |
+| `TFQ-0656` | `PGW-WDP-SC09-FINITE-CONSTRAINT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | 2 scripts | `PERFECTED` |
+| `TFQ-0657` | `PGW-WDP-SC10-GENERATIVE-HISTORY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenerativeHistoryCompression` | 21 | 2 scripts | `PERFECTED` |
+| `TFQ-0658` | `PGW-WDP-SC11-COMP-COMPLETION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComponentCompletion` | 23 | 2 scripts | `PERFECTED` |
+| `TFQ-0659` | `PGW-WDP-SC12-COMP-REPAIR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComponentRepair` | 18 | 2 scripts | `PERFECTED` |
+| `TFQ-0660` | `PGW-WDP-SC13-COMP-REPORTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComponentReports` | 29 | 2 scripts | `PERFECTED` |
+| `TFQ-0661` | `PGW-WDP-SC14-COMP-QUANTUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComponentQuantum` | 33 | 2 scripts | `PERFECTED` |
+| `TFQ-0662` | `PGW-WDP-SC15-DYADIC-PRESENTATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DyadicPresentation` | 15 | 2 scripts | `PERFECTED` |
+| `TFQ-0663` | `PGW-WDP-SC16-DYADIC-COMPACT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DyadicCompactOpen` | 3 | 2 scripts | `PERFECTED` |
+| `TFQ-0664` | `PGW-WDP-SC17-FUTURE-COMPRESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NativeFutureCompression` | 36 | 2 scripts | `PERFECTED` |
+| `TFQ-0665` | `PGW-WDP-SC18-SPARSE-CHAIN` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SparseChainTransportBounds` | 45 | 2 scripts | `PERFECTED` |
+| `TFQ-0666` | `PGW-WDP-SC19-DISTINCT-IMAGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DistinctImageCompletion` | 12 | 2 scripts | `PERFECTED` |
+| `TFQ-0667` | `PGW-WDP-SC20-EMPIRICAL-REPAIR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.EmpiricalRepair` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0668` | `PGW-WDP-SC21-RELATIONAL-RETENTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelationalRetention` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0669` | `PGW-WDP-SC22-RETENTION-CHOICES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RetentionChoices` | 17 | 2 scripts | `PERFECTED` |
+| `TFQ-0670` | `PGW-WDP-SC23-COMPLEX-BALANCING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComplexTensorBalancing` | 14 | 2 scripts | `PERFECTED` |
+| `TFQ-0671` | `PGW-WDP-SC24-COMPLEX-GROWTH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComplexGrowth` | 12 | 2 scripts | `PERFECTED` |
+| `TFQ-0672` | `PGW-WDP-SC25-BALANCE-EDITS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BalancePreservingEdits` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0673` | `PGW-WDP-SC26-COCHAIN-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CochainTransport` | 4 | 2 scripts | `PERFECTED` |
+| `TFQ-0674` | `PGW-WDP-SC27-FINITE-ROUTING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteRouting` | 3 | 2 scripts | `PERFECTED` |
+| `TFQ-0675` | `PGW-WDP-SC28-INSTRUMENT-REPEAT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.InstrumentRepeatability` | 6 | 2 scripts | `PERFECTED` |
+| `TFQ-0676` | `PGW-WDP-SC29-MERON-LIMIT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | 2 scripts | `PERFECTED` |
+| `TFQ-0677` | `PGW-WDP-SC30-CONTEXT-REFLECTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ContextReflection` | 14 | 2 scripts | `PERFECTED` |
+| `TFQ-0678` | `PGW-WDP-SC31-OBSERVER-DESCENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverDescent` | 6 | 2 scripts | `PERFECTED` |
+| `TFQ-0679` | `PO-CAQD-ERROR-BOUND` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.CAQD.ErrorBound` | 3 | 2 scripts | `PERFECTED` |
+| `TFQ-0680` | `PO-CAQD-LOCAL-DECOMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.CAQD.LocalDecomposition` | 3 | 2 scripts | `PERFECTED` |
+| `TFQ-0681` | `PO-CAQD-SHORT-TIME-RATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.CAQD.ShortTimeRate` | 3 | 2 scripts | `PERFECTED` |
+| `TFQ-0682` | `PO-CURVATURE-REGGE-BIANCHI` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Curvature.ReggeBianchi` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0683` | `PO-CURVATURE-SU2-CURVATURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Curvature.SU2Curvature` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0684` | `PO-FACTORIZATION-EVAL-AUTH-FACTOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Factorization.EvalAuthFactor` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0685` | `PO-HIGHER-CELL-THEOREM42-ISOLATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.HigherCell.Theorem42_Isolation` | 6 | 2 scripts | `PERFECTED` |
+| `TFQ-0686` | `WDP-CH18-CLASSICAL-CORNER-KERNELS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ClassicalCorner` | 29 | 2 scripts | `PERFECTED` |
+| `TFQ-0687` | `WDP-CH18-CLASSICAL-PACKAGE-CLOSURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ClassicalPackage` | 21 | 2 scripts | `PERFECTED` |
+| `TFQ-0688` | `WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Composition` | 15 | 3 scripts | `PERFECTED` |
+| `TFQ-0689` | `WDP-CORE-FINITE-CARRIER-PRIMITIVES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Core` | 6 | 2 scripts | `PERFECTED` |
+| `TFQ-0690` | `WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.EmpiricalModel` | 23 | 2 scripts | `PERFECTED` |
+| `TFQ-0691` | `WDP-STANDALONE-EXECUTABLE-REASONING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ExecutableReasoning` | 17 | 3 scripts | `PERFECTED` |
+| `TFQ-0692` | `WDP-STANDALONE-GENESIS-INCIDENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenesisIncidence` | 24 | 3 scripts | `PERFECTED` |
+| `TFQ-0693` | `WDP-CORE-HISTORY-DECOMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.History` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0694` | `WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.InstrumentAdapter` | 16 | 3 scripts | `PERFECTED` |
+| `TFQ-0695` | `WDP-CORE-QUANTUM-IMPORTS-AUDIT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.QuantumImports` | 13 | 2 scripts | `PERFECTED` |
+| `TFQ-0696` | `WDP-STANDALONE-REJECTION-REUSE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RejectionReuse` | 30 | 3 scripts | `PERFECTED` |
+| `TFQ-0697` | `WDP-STANDALONE-RELATION-LAWS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelationLaws` | 5 | 3 scripts | `PERFECTED` |
+| `TFQ-0698` | `WDP-CORE-ROUTING-PROFILE-REFUSAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Routing` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0699` | `WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SemiringTransport` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ToleranceAdapter` | 25 | 3 scripts | `PERFECTED` |
+| `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TransferLaws` | 6 | 3 scripts | `PERFECTED` |
+| `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WitnessedReasoning` | 15 | 3 scripts | `PERFECTED` |
+| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `OccurrenceLadder` | 54 | 2 scripts | `PERFECTED` |
+| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.IdentificationObstruction` | 13 | 2 scripts | `PERFECTED` |
+| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PairExcessCost` | 94 | 4 scripts | `PERFECTED` |
+| `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocalToGlobalConfluence` | 17 | 2 scripts | `PERFECTED` |
+| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ApartnessSchemaPrices` | 8 | 2 scripts | `PERFECTED` |
+| `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GeneralBoundaryCancellation` | 27 | 2 scripts | `PERFECTED` |
+| `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RequirementChannel` | 10 | 2 scripts | `PERFECTED` |
+| `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `AdmissionAcyclicity` | 12 | 2 scripts | `PERFECTED` |
+| `DER-94` | `L57-CABELLO-18-RAY-PARITY-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CabelloParity` | 16 | 4 scripts | `PERFECTED` |
+| `DER-95` | `H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObstructionReadings` | 83 | 2 scripts | `PERFECTED` |
+| `DER-96` | `H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObstructionProtocolWitnesses` | 28 | 2 scripts | `PERFECTED` |
+| `DER-97` | `H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GaugeCostDistance` | 181 | 2 scripts | `PERFECTED` |
+| `DER-98` | `H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TriangleBlindness` | 19 | 2 scripts | `PERFECTED` |
+| `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TwoRelationChangeCost` | 39 | 2 scripts | `PERFECTED` |
+| `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `LocalStrategyCapacity` | 45 | 2 scripts | `PERFECTED` |
+| `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FamilyKnowledge` | 60 | 2 scripts | `PERFECTED` |
+| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointedInitiality` | 24 | 2 scripts | `PERFECTED` |
+| `DER-103` | `L57-NINE-READINGS-MATRIX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NineReadings` | 146 | 2 scripts | `PERFECTED` |
+| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RuleCoverageBlindness` | 19 | 2 scripts | `PERFECTED` |
+| `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Regime4Renaming` | 63 | 2 scripts | `PERFECTED` |
+| `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RungIso` | 112 | 2 scripts | `PERFECTED` |
+| `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteNoetherLadder` | 41 | 2 scripts | `PERFECTED` |
+| `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiagonalFlip` | 12 | 2 scripts | `PERFECTED` |
+| `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverRedundancy` | 35 | 2 scripts | `PERFECTED` |
+| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverVisibility` | 26 | 2 scripts | `PERFECTED` |
+| `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PhaseMultiplicity` | 28 | 2 scripts | `PERFECTED` |
+| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `HornSoundnessTransfer` | 25 | 2 scripts | `PERFECTED` |
+| `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteCommutatorTrace` | 17 | 2 scripts | `PERFECTED` |
+| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CycleL1Minimum` | 43 | 2 scripts | `PERFECTED` |
+| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.GeneralCertificate` | 18 | 2 scripts | `PERFECTED` |
+| `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ContextParityCertificates` | 25 | 2 scripts | `PERFECTED` |
+| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ActionSufficiency` | 25 | 3 scripts | `PERFECTED` |
+| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.UniversalImageDescent` | 12 | 2 scripts | `PERFECTED` |
+| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RepresentativeCalibration` | 28 | 2 scripts | `PERFECTED` |
+| `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Curvature.CurvatureCochain` | 18 | 2 scripts | `PERFECTED` |
+| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ToleranceHolonomyBound` | 18 | 2 scripts | `PERFECTED` |
+| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ProbeAcquisition` | 32 | 2 scripts | `PERFECTED` |
+| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ScopedAuthorization` | 35 | 2 scripts | `PERFECTED` |
+| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Regime4Uncollapse` | 49 | 2 scripts | `PERFECTED` |
+| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PathDependentCost` | 35 | 2 scripts | `PERFECTED` |
+| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrefixThreads` | 43 | 2 scripts | `PERFECTED` |
+| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SimulationCycleCollapse` | 41 | 2 scripts | `PERFECTED` |
+| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FootprintCommutation` | 52 | 2 scripts | `PERFECTED` |
+| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CancellationCertificate` | 28 | 4 scripts | `PERFECTED` |
+| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FamilyClosureNaturality` | 28 | 2 scripts | `PERFECTED` |
+| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FamilyEmbedding` | 13 | 2 scripts | `PERFECTED` |
+| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NaturalSectionHolonomy` | 49 | 2 scripts | `PERFECTED` |
+| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ChordSquareRepairPrice` | 53 | 2 scripts | `PERFECTED` |
+| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RungRoundCounts` | 51 | 2 scripts | `PERFECTED` |
+| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenesisIsoTransport` | 34 | 2 scripts | `PERFECTED` |
+| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.StakeDemandInertia` | 27 | 2 scripts | `PERFECTED` |
+| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TwoNessFloor` | 36 | 2 scripts | `PERFECTED` |
+| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SeparationNeedsMention` | 17 | 2 scripts | `PERFECTED` |
+| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RungSuccessionCount` | 17 | 2 scripts | `PERFECTED` |
+| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BinaryVisibility` | 24 | 2 scripts | `PERFECTED` |
+| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RungAutomorphismMeet` | 67 | 2 scripts | `PERFECTED` |
+| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LawfulDiagonal` | 13 | 2 scripts | `PERFECTED` |
+| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InterpreterVerdict` | 46 | 2 scripts | `PERFECTED` |
+| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FeedbackRecordCost` | 56 | 2 scripts | `PERFECTED` |
+| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FeedbackRecordReach` | 31 | 2 scripts | `PERFECTED` |
+| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.IdentificationUndo` | 33 | 2 scripts | `PERFECTED` |
+| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CarryingMapObstruction` | 25 | 2 scripts | `PERFECTED` |
+| `DER-148` | `H3V-FILLED-MARK-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FilledMarkCost` | 103 | 2 scripts | `PERFECTED` |
+| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AdditiveReachContainment` | 84 | 2 scripts | `PERFECTED` |
+| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.CertificateCountermodels` | 28 | 2 scripts | `PERFECTED` |
+| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverCoverage` | 20 | 2 scripts | `PERFECTED` |
+| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AdaptiveQueryBudget` | 17 | 2 scripts | `PERFECTED` |
+| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiberMinimaxAcceptor` | 35 | 2 scripts | `PERFECTED` |
+| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ReportGroundedImprovement` | 14 | 2 scripts | `PERFECTED` |
+| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SignedGraphBalance` | 43 | 2 scripts | `PERFECTED` |
+| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.InvolutionCancellation` | 25 | 2 scripts | `PERFECTED` |
+| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DetectorAdmissionLemmas` | 42 | 2 scripts | `PERFECTED` |
+| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.KernelJoin` | 20 | 2 scripts | `PERFECTED` |
+| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AnnulusRepairMinimum` | 20 | 2 scripts | `PERFECTED` |
+| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RecordDetermination` | 15 | 2 scripts | `PERFECTED` |
+| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TseitinParity` | 25 | 2 scripts | `PERFECTED` |
+| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.EvaluatorGluingDefect` | 56 | 2 scripts | `PERFECTED` |
+| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | 2 scripts | `PERFECTED` |
+| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | 2 scripts | `PERFECTED` |
+| `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObstructionReadings` | 9 | 2 scripts | `PERFECTED` |
+| `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SignedGraphBalance` | 2 | 2 scripts | `PERFECTED` |
+| `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FamilyKnowledge` | 10 | 2 scripts | `PERFECTED` |
+| `DER-168` | `FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrefixThreads` | 4 | 2 scripts | `PERFECTED` |
+| `DER-169` | `FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NaturalSectionHolonomy` | 8 | 2 scripts | `PERFECTED` |
+| `DER-170` | `FINITE-COMPUTATION-CHORD-SQUARE-REPAIR-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ChordSquareRepairPrice` | 11 | 2 scripts | `PERFECTED` |
+| `DER-171` | `FINITE-COMPUTATION-PROBE-ACQUISITION-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ProbeAcquisition` | 3 | 2 scripts | `PERFECTED` |
+| `DER-172` | `FINITE-COMPUTATION-IDENTIFICATION-UNDO-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.IdentificationUndo` | 11 | 2 scripts | `PERFECTED` |
 | `OWE-18` | `PROBE-ACQUISITION-TRANSCRIPT-EVALUATOR-CONVERSE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-19` | `PROBE-ACQUISITION-AT-MOST-N-CLASSES-COUNT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-20` | `EXCHANGE-MATRIX-LINEAR-FOREST-REPHASING-CRITERION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -1036,31 +1031,31 @@ The 82 non-perfected nodes are categorized into four distinct groups:
 | `OWE-44` | `LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-45` | `HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-46` | `SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `FiniteToContinuum.FiniteCyclicDuality` | 27 | 2 scripts | `PERFECTED` |
-| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `FiniteToContinuum.CharacterOrthogonality` | 17 | 2 scripts | `PERFECTED` |
-| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `FiniteToContinuum.DyadicCharacterStabilization` | 27 | 2 scripts | `PERFECTED` |
-| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `FiniteToContinuum.DyadicDualThreads` | 12 | 2 scripts | `PERFECTED` |
-| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `FiniteToContinuum.CochainSymmetry` | 7 | 2 scripts | `PERFECTED` |
-| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `FiniteToContinuum.EnclosureAlgebra` | 6 | 4 scripts | `PERFECTED` |
-| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `FiniteToContinuum.EnclosureAlgebra` | 5 | 4 scripts | `PERFECTED` |
-| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `FiniteToContinuum.EnclosureAlgebra` | 2 | 4 scripts | `PERFECTED` |
+| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `FiniteToContinuum.FiniteCyclicDuality` | 27 | 2 scripts | `PERFECTED` |
+| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `FiniteToContinuum.CharacterOrthogonality` | 17 | 2 scripts | `PERFECTED` |
+| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `FiniteToContinuum.DyadicCharacterStabilization` | 27 | 2 scripts | `PERFECTED` |
+| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `FiniteToContinuum.DyadicDualThreads` | 12 | 2 scripts | `PERFECTED` |
+| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `FiniteToContinuum.CochainSymmetry` | 7 | 2 scripts | `PERFECTED` |
+| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `FiniteToContinuum.EnclosureAlgebra` | 6 | 4 scripts | `PERFECTED` |
+| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `FiniteToContinuum.EnclosureAlgebra` | 5 | 4 scripts | `PERFECTED` |
+| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `FiniteToContinuum.EnclosureAlgebra` | 2 | 4 scripts | `PERFECTED` |
 | `OWE-47` | `FTC-INTEGER-SELECTION-ON-DYADIC-DUAL` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-48` | `FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-49` | `FTC-PRIMITIVE-DYADIC-ROOT-TOWER` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-50` | `FTC-DECLARED-REGULARITY-CONSTANTS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-182` | `COMP-WORD-REWRITING-BASE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.Rewriting` | 5 | 2 scripts | `PERFECTED` |
-| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.BooleFromDifference` | 24 | 2 scripts | `PERFECTED` |
-| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.BinaryCoding` | 19 | 2 scripts | `PERFECTED` |
-| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.CircuitCounting` | 44 | 2 scripts | `PERFECTED` |
-| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.WordRewriting` | 91 | 2 scripts | `PERFECTED` |
-| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.TuringRewriting` | 62 | 2 scripts | `PERFECTED` |
+| `DER-182` | `COMP-WORD-REWRITING-BASE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.Rewriting` | 5 | 2 scripts | `PERFECTED` |
+| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.BooleFromDifference` | 24 | 2 scripts | `PERFECTED` |
+| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.BinaryCoding` | 19 | 2 scripts | `PERFECTED` |
+| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.CircuitCounting` | 44 | 2 scripts | `PERFECTED` |
+| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.WordRewriting` | 91 | 2 scripts | `PERFECTED` |
+| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.TuringRewriting` | 62 | 2 scripts | `PERFECTED` |
 | `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `DERIVED` | `DERIVED_CONDITIONALLY` | `Computation.DiagonalHalting` | 35 | 2 scripts | `CONDITIONALLY_PERFECTED` |
-| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.AuthorizationBoundary` | 52 | 2 scripts | `PERFECTED` |
-| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.AuthorizationMachines` | 51 | 2 scripts | `PERFECTED` |
+| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.AuthorizationBoundary` | 52 | 2 scripts | `PERFECTED` |
+| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.AuthorizationMachines` | 51 | 2 scripts | `PERFECTED` |
 | `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `DERIVED` | `DERIVED_CONDITIONALLY` | `Computation.PolyTimeClasses` | 81 | 2 scripts | `CONDITIONALLY_PERFECTED` |
-| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.TagColouring` | 78 | 4 scripts | `PERFECTED` |
-| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.SignedSumCount` | 60 | 4 scripts | `PERFECTED` |
-| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.FaultToleranceRecurrences` | 68 | 2 scripts | `PERFECTED` |
+| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.TagColouring` | 78 | 4 scripts | `PERFECTED` |
+| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.SignedSumCount` | 60 | 4 scripts | `PERFECTED` |
+| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.FaultToleranceRecurrences` | 68 | 2 scripts | `PERFECTED` |
 | `OWE-51` | `COMP-P-VERSUS-NP-OPEN` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-52` | `COMP-COOK-LEVIN-IMPORT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-53` | `COMP-KARP-COLOURING-MAXCUT-IMPORT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -1074,83 +1069,78 @@ The 82 non-perfected nodes are categorized into four distinct groups:
 | `OWE-61` | `QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-62` | `COMP-STANDARD-P-NP-CLASS-EQUIVALENCE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-63` | `COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelativePhaseWitness` | 12 | 4 scripts | `PERFECTED` |
-| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelativeHolonomyBridge` | 43 | 4 scripts | `PERFECTED` |
-| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ExchangeSignCharacter` | 31 | 5 scripts | `PERFECTED` |
-| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Curvature.GroupPlaquetteHolonomy` | 75 | 2 scripts | `PERFECTED` |
-| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WalkTransportCovariance` | 21 | 2 scripts | `PERFECTED` |
-| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DiscreteHodgeSplit` | 70 | 2 scripts | `PERFECTED` |
-| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ChshRepairFloor` | 70 | 2 scripts | `PERFECTED` |
-| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ContextualFractionCertificates` | 85 | 2 scripts | `PERFECTED` |
-| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.LinearCertificates` | 61 | 2 scripts | `PERFECTED` |
-| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.CombinatorialCertificates` | 50 | 2 scripts | `PERFECTED` |
-| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TorsionPairingCertificate` | 29 | 3 scripts | `PERFECTED` |
-| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ToricCodeSmallSurfaces` | 35 | 2 scripts | `PERFECTED` |
-| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Z2Associator` | 27 | 2 scripts | `PERFECTED` |
-| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ForwardDifferenceCertificates` | 53 | 2 scripts | `PERFECTED` |
-| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrefixEndpointAdmissibility` | 31 | 2 scripts | `PERFECTED` |
-| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `SideRecordMinimum` | 38 | 2 scripts | `PERFECTED` |
-| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.SeparatedWordsStateBound` | 38 | 2 scripts | `PERFECTED` |
-| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.SortingNetworkObstructions` | 48 | 2 scripts | `PERFECTED` |
-| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MinkowskiRepair` | 41 | 2 scripts | `PERFECTED` |
-| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdjointProbing` | 50 | 2 scripts | `PERFECTED` |
-| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DetectorCarrierCollapse` | 55 | 2 scripts | `PERFECTED` |
-| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ZeroObstructionWithoutFidelity` | 27 | 2 scripts | `PERFECTED` |
-| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ForcedSignSlackness` | 45 | 2 scripts | `PERFECTED` |
-| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.HollowSphereDualities` | 41 | 2 scripts | `PERFECTED` |
-| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RationalRepairMinima` | 43 | 2 scripts | `PERFECTED` |
-| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DecoderMinimax` | 37 | 2 scripts | `PERFECTED` |
-| `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrimitivePassage` | 64 | 2 scripts | `PERFECTED` |
-| `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SinkTotalisedDynamics` | 71 | 2 scripts | `PERFECTED` |
-| `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SignatureCensus` | 29 | 4 scripts | `PERFECTED` |
-| `DER-253` | `WDP-SMITH-CERTIFICATE-TORSION-WITNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SmithCertificate` | 50 | 4 scripts | `PERFECTED` |
-| `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.F2WitnessTrichotomy` | 64 | 4 scripts | `PERFECTED` |
-| `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GammaReconciliation` | 76 | 4 scripts | `PERFECTED` |
-| `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GroupoidCoordinates` | 47 | 2 scripts | `PERFECTED` |
+| `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelativePhaseWitness` | 12 | 4 scripts | `PERFECTED` |
+| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelativeHolonomyBridge` | 43 | 4 scripts | `PERFECTED` |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ExchangeSignCharacter` | 31 | 5 scripts | `PERFECTED` |
+| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Curvature.GroupPlaquetteHolonomy` | 75 | 2 scripts | `PERFECTED` |
+| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WalkTransportCovariance` | 21 | 2 scripts | `PERFECTED` |
+| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteHodgeSplit` | 70 | 2 scripts | `PERFECTED` |
+| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ChshRepairFloor` | 70 | 2 scripts | `PERFECTED` |
+| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ContextualFractionCertificates` | 85 | 2 scripts | `PERFECTED` |
+| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.LinearCertificates` | 61 | 2 scripts | `PERFECTED` |
+| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.CombinatorialCertificates` | 50 | 2 scripts | `PERFECTED` |
+| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TorsionPairingCertificate` | 29 | 3 scripts | `PERFECTED` |
+| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ToricCodeSmallSurfaces` | 35 | 2 scripts | `PERFECTED` |
+| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Z2Associator` | 27 | 2 scripts | `PERFECTED` |
+| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ForwardDifferenceCertificates` | 53 | 2 scripts | `PERFECTED` |
+| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrefixEndpointAdmissibility` | 31 | 2 scripts | `PERFECTED` |
+| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `SideRecordMinimum` | 38 | 2 scripts | `PERFECTED` |
+| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.SeparatedWordsStateBound` | 38 | 2 scripts | `PERFECTED` |
+| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.SortingNetworkObstructions` | 48 | 2 scripts | `PERFECTED` |
+| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MinkowskiRepair` | 41 | 2 scripts | `PERFECTED` |
+| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AdjointProbing` | 50 | 2 scripts | `PERFECTED` |
+| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DetectorCarrierCollapse` | 55 | 2 scripts | `PERFECTED` |
+| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ZeroObstructionWithoutFidelity` | 27 | 2 scripts | `PERFECTED` |
+| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ForcedSignSlackness` | 45 | 2 scripts | `PERFECTED` |
+| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.HollowSphereDualities` | 41 | 2 scripts | `PERFECTED` |
+| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RationalRepairMinima` | 43 | 2 scripts | `PERFECTED` |
+| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DecoderMinimax` | 37 | 2 scripts | `PERFECTED` |
+| `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitivePassage` | 64 | 2 scripts | `PERFECTED` |
+| `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SinkTotalisedDynamics` | 71 | 2 scripts | `PERFECTED` |
+| `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SignatureCensus` | 29 | 4 scripts | `PERFECTED` |
+| `DER-253` | `WDP-SMITH-CERTIFICATE-TORSION-WITNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SmithCertificate` | 50 | 4 scripts | `PERFECTED` |
+| `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.F2WitnessTrichotomy` | 64 | 4 scripts | `PERFECTED` |
+| `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GammaReconciliation` | 76 | 4 scripts | `PERFECTED` |
+| `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GroupoidCoordinates` | 47 | 2 scripts | `PERFECTED` |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PointingFloor` | 41 | 4 scripts | `PERFECTED` |
-| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LeibnizianGraph` | 34 | 4 scripts | `PERFECTED` |
+| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointingFloor` | 41 | 4 scripts | `PERFECTED` |
+| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LeibnizianGraph` | 34 | 4 scripts | `PERFECTED` |
 | `OWE-111` | `TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-112` | `TAW-LEIBNIZIAN-GRAPH-STEP-BOUND` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-113` | `TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-114` | `TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-115` | `TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-335` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MorphismClasses` | 34 | 4 scripts | `PERFECTED` |
-| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Beginning` | 35 | 5 scripts | `PERFECTED` |
-| `DER-257` | `WDP-TSIRELSON-OPERATOR-SOS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TsirelsonOperatorSOS` | 102 | 4 scripts | `PERFECTED` |
-| `DER-258` | `WDP-NO-CLONING-CLASSICAL-STORAGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.NoCloningStorage` | 52 | 4 scripts | `PERFECTED` |
-| `DER-259` | `WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LocalTomographyTensor` | 80 | 4 scripts | `PERFECTED` |
-| `DER-260` | `PFP-TFQM-PAULI-STRING-CARRIER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PauliStrings` | 38 | 2 scripts | `PERFECTED` |
-| `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CarJordanWigner` | 66 | 4 scripts | `PERFECTED` |
-| `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DropOneImports` | 52 | 4 scripts | `PERFECTED` |
-| `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ShadowPhaseBlindDescent` | 120 | 4 scripts | `PERFECTED` |
-| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DiscreteFisher` | 26 | 4 scripts | `PERFECTED` |
+| `DER-335` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MorphismClasses` | 34 | 4 scripts | `PERFECTED` |
+| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Beginning` | 35 | 5 scripts | `PERFECTED` |
+| `DER-257` | `WDP-TSIRELSON-OPERATOR-SOS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TsirelsonOperatorSOS` | 102 | 4 scripts | `PERFECTED` |
+| `DER-258` | `WDP-NO-CLONING-CLASSICAL-STORAGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NoCloningStorage` | 52 | 4 scripts | `PERFECTED` |
+| `DER-259` | `WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocalTomographyTensor` | 80 | 4 scripts | `PERFECTED` |
+| `DER-260` | `PFP-TFQM-PAULI-STRING-CARRIER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PauliStrings` | 38 | 2 scripts | `PERFECTED` |
+| `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CarJordanWigner` | 66 | 4 scripts | `PERFECTED` |
+| `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DropOneImports` | 52 | 4 scripts | `PERFECTED` |
+| `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ShadowPhaseBlindDescent` | 120 | 4 scripts | `PERFECTED` |
+| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteFisher` | 26 | 4 scripts | `PERFECTED` |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-500` | `SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SuccessionNaturals` | 79 | 3 scripts | `PERFECTED` |
-| `DER-501` | `INFO-KRAFT-PREFIX-CODES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.SourceCoding` | 24 | 3 scripts | `PERFECTED` |
-| `DER-502` | `INFO-INTEGER-SOURCE-CODING-BOUND` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `Computation.SourceCoding` | 38 | 3 scripts | `PERFECTED` |
-| `OWE-250` | `SPINE-R3-HOST-FREE-NATURALS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-251` | `SPINE-R3-RECURSION-AND-SUM-AS-FUNCTIONS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 
 ---
 
 ## Section 5: Facet-by-Facet Deep Audit Findings
 
 ### 5.1 Lean 4.33.0 Formalization Facet
-- **Total Modules Bound**: 300 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 8946 theorems checked in constructive core Lean 4.33.0.
-- **Axiom Audit**: Verified `#print axioms` across all 300 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
+- **Total Modules Bound**: 298 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
+- **Total Theorems Audited**: 8805 theorems checked in constructive core Lean 4.33.0.
+- **Axiom Audit**: Verified `#print axioms` across all 298 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
-- **Coverage**: 413 of 414 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
+- **Coverage**: 410 of 411 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
 
-### 5.2 Python & Rust Mechanization Facet
-- **Python Check Scripts**: 243 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` are registered and present across 428 nodes. The audit does not execute them; 428 nodes have ungated checks with no execution evidence recorded here.
-- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (60 Rust files total, covering 42 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
-- **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks`, `pytest`, and `cargo test`.
-- **Coverage**: 414 of 414 DERIVED nodes possess executable Python check scripts (42 also mechanized in Rust). 14 of 71 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.
+### 5.2 Rust Mechanization Facet
+- **Rust Checks**: 232 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 411 nodes. The audit does not execute them; 411 nodes have ungated checks with no execution evidence recorded here.
+- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (550 Rust files total, covering 42 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
+- **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
+- **Coverage**: 402 of 411 DERIVED nodes list Rust checks (42 nodes also carry Rust kernel suites or `rust_modules`). 9 of 69 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
-- **Documentation Coverage**: 495 of 495 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.
+- **Documentation Coverage**: 490 of 490 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.
 - **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.
 
 ---
@@ -1163,9 +1153,9 @@ The 82 non-perfected nodes are categorized into four distinct groups:
    - Discharge `OWE-07` and `OWE-13` to upgrade `DER-23` to unconditional perfection.
    - Discharge `OWE-14`, `OWE-15`, and `OWE-16` to upgrade `DER-82` to unconditional perfection.
 2. **Formalization of Empirical Baseline**:
-   - Formalize the JSON schema and cryptographic hash-chain verification of `DER-20` in Lean 4 to achieve 414/414 Lean coverage on DERIVED nodes.
+   - Formalize the JSON schema and cryptographic hash-chain verification of `DER-20` in Lean 4 to achieve 411/411 Lean coverage on DERIVED nodes.
 3. **Input to Adversarial Attack (Milestone 4)**:
-   - Provide this catalog of 407 perfected, 6 conditional, and 82 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
+   - Provide this catalog of 395 perfected, 6 conditional, and 89 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
 
 ---
 

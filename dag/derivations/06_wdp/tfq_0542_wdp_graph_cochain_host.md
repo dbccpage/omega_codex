@@ -14,12 +14,12 @@ ledger_rows:
 lean_module: "WitnessedDifference.Obstruction"
 lean_theorems:
   - "WitnessedDifference.Obstruction.kappa_well_defined"
-python_oracle: "code/python/src/wdp/chapters/ch04_cochains_quotients.py"
+rust_oracle: "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_canonical_chapters_01_to_05_unit.py"
-  integration: "code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_chapter_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

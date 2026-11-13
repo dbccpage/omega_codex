@@ -64,7 +64,7 @@ Step 5 (supplied strategies).
 - `valued_classification`: `valued d` is identity-grade and clears at every radius, with no finite declaration (`point_code_local`).
 - `radiusTwo_classification`: `FiniteDeclaration 2 radiusTwoMember`, not identity-grade, `ClearsOn radiusTwoMember n ↔ n < 2 ^ (2 * 2 + 1) + 2 * 2 + 2`.
 - `radius_zero_minimum_alphabet` (`0 < k`): `(∃ S : LocalStrategy 0, FiniteDeclaration k S ∧ ClearsOn S n) ↔ n < k + 2`.
-- `class_nonvacuity`: a member exists at every radius and every `k ≥ 1`; a radius-1 member with 8 colours clears chain length 4 and a radius-2 member with 2 colours clears chain length 37, both lengths having an inherited obstruction; at every radius some strategy clears. `clearsOn_of_lt_three`: every strategy clears `n < 3`.
+- `class_nonvacuity`: a member exists at every radius and every `k ≥ 1` (the statement asserts existence; the member supplied by its proof term, whose component functions are constant, is a property of the construction, not of the statement); a radius-1 member with 8 colours clears chain length 4 and a radius-2 member with 2 colours clears chain length 37, both lengths having an inherited obstruction; at every radius some strategy clears. `clearsOn_of_lt_three`: every strategy clears `n < 3`.
 - `clears_does_not_imply_not_fires`: a clearing radius-0 strategy separates, at every `n ≥ 3`, a pair that is still an inherited obstruction.
 
 Step 6 (signatures). `bits_length`, `bits_inj`: `bits w` is an injective width-`w` code of the numbers below `2 ^ w`. `signature_capacity`: `2 ^ w < n` gives `p < q < n` with `sig p = sig q`. `signature_capacity_exact`: forced for every `sig` iff `2 ^ w < n`.
@@ -142,7 +142,7 @@ Named modelling inputs (not Lean axioms): chosen carrier `Nat` with stage carrie
 
 - The bound is for the whole class and is not the failure point of a given member: `depthTwo` stops clearing at `n = 5`, far below `8^3 + 4`.
 - Exactness of the threshold is carried at radius 0 for every `k ≥ 1`, and for `k = 2` at radii 1 (view form) and 2 (strategy form). A matching construction at other `k` and `d` is not carried and is owed (OWE-43).
-- For radius `d ≥ 3` no member with a view that is not constant is exhibited.
+- For radius `d ≥ 3` no member with a view that is not constant is exhibited. The member that the proof term of `class_nonvacuity` supplies at every radius is constant; the theorem statement records only that a member exists.
 - Strategies with a growing or unbounded alphabet (`stagewiseFreshMark`, `valued`) and views that are not window-local are outside the class and are not excluded.
 - OWE-07 and OWE-13 stay OWED. The module narrows both by excluding one declared class. No acquisition, invocation or persistence of a rule is derived.
 - The signature bound is a counting bound on abstract width-`w` signatures. It is not an entropy or rate statement; Shannon's source coding bound is not recovered in this node; entropy needs a real-number host, which is owed (OWE-59).

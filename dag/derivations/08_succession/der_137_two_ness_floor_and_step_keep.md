@@ -149,10 +149,12 @@ is the proposition `HoldsTwo` and the bound covers every accepted history.
 
 ## §7. Discrepancies
 
-No disagreement in content. One wording note: the DAG statement says an instance or a uniform
+No disagreement in content, and this node is not a DAG/Lean mismatch. The attribution note below is kept so that each fact is read off the theorem that states it: the DAG statement says an instance or a uniform
 rule can lose two-ness "on a well-formed two-datum regime" and cites `twoness_lost_by_inst`,
 `twoness_lost_by_rule` and `twoness_lost_by_rule_single_form`. Only `twoness_lost_by_inst` states
 `wf twoPoint` and `twoPoint.data = 2` in its conclusion; `twoness_lost_by_rule` is about the same
 regime `twoPoint` but does not restate those two facts, and `twoness_lost_by_rule_single_form`
 has the hypothesis `r.forms.length = 1` and no well-formedness hypothesis. The Lean statements are
-not weaker than the DAG text read together.
+not weaker than the DAG text read together: well-formedness and the two data come from
+`twoness_lost_by_inst` about the same regime, and the single-form rule result carries its own
+hypothesis `r.forms.length = 1`.

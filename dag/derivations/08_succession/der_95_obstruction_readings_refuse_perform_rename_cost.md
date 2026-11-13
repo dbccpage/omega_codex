@@ -178,7 +178,13 @@ stated as failure of a named inequality on a named class.
 - The cost statements are lower bounds on a change count plus attainment at two listed targets.
   Attainment for every loop-free well-formed target is not carried; it is OWE-41.
   The OWE-41 paper (its §8) notes that `fewest_depends_on_listing` already gives a target,
-  `clearedRev`, at which attainment as worded in OWE-41 fails on this list carrier.
+  `clearedRev`, at which attainment as worded in OWE-41 fails on this list carrier. That
+  refutation is checked in Lean by the module `lean4/WitnessedDifference/Owe41Counterexample.lean`
+  (theorem `owe41_counterexample : ¬ ∃ n, Reach17 givenA clearedRev n ∧ n + 3 = costA clearedRev`,
+  which imports this module and uses `fewest_depends_on_listing` and `Reach17.toReachAll`); it
+  is not a by-hand computation. It refutes the `givenA` half of the original OWE-41 formulation
+  only. A candidate replacement (a listing hypothesis, or a conclusion up to permutation of
+  listings) is OPEN and is not discharged; OWE-41 stays OWED.
 - Fewest-changes values are properties of listings (`fewest_depends_on_listing`), not of states
   up to reordering.
 - Not carried: the base-step embedding of the source, and the two computed checks the node names

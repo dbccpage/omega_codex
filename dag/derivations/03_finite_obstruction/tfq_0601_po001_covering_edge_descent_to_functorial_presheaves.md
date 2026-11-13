@@ -17,12 +17,12 @@ lean_module: "ProjectionObstruction.Presheaf.StrictCompletion"
 lean_theorems:
   - "ProjectionObstruction.Presheaf.strict_completion_from_covering_edges"
   - "ProjectionObstruction.Presheaf.StrictCompletion.chain_law"
-python_oracle: "code/python/src/po/covering_edge.py"
+rust_oracle: "code/rust/src/po/covering_edge.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_po_covering_edge_unit.py"
-  integration: "code/python/tests/integration/test_po_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_e2e_po001_covering_edge_workflow.py"
-  mutation: "code/python/tests/mutation/test_adversarial_float_firewall_mutations.py"
+  unit: "code/rust/tests/port/po/unit.rs"
+  integration: "code/rust/tests/port/po/integration.rs"
+  e2e: "code/rust/tests/port/po/e2e.rs"
+  mutation: "code/rust/tests/port/po/mutation.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

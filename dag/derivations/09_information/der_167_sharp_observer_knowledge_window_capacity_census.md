@@ -28,6 +28,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 Layer: finite computation (label `FINITE_COMPUTATION` in the script output). It is evidence at the tested sizes only. It instantiates ten Lean statements of DER-101 and two of DER-100, and extends none of them.
 
+**Classification of the results.** Every count, table and length reported in Parts 1 to 3 is a finite computation at the stated sizes; none is the conclusion of a Lean theorem. The ten theorem links of this node are shared with DER-101 and state general facts about `Knows` and `information`; they do not carry the census tables. Part 1 has no Lean counterpart. Part 3 uses DER-100 results (`colour_window_collision`, the fixture `radius_one_separates_below_threshold`) declared in `lean4/LocalStrategyCapacity.lean`, outside this node's listed module `lean4/WitnessedDifference/FamilyKnowledge.lean`.
+
 **Part 1, sharp observers.** Carrier: the points `0 … n − 1` with `n = 3` or `4`. An actor is a table from the carrier to `range(n)` (all 27 and 256 of them). A view is a subset of the carrier; an observer is a tuple of `m` views (`m = 1` on 3 points, `m = 2` on 3 and 4 points). The observer separates two points when some view holds exactly one of them. It is sharp for an actor when it separates exactly the pairs the actor separates; sufficient when the points it merges are merged by the actor; consistent when the points it separates are separated by the actor; absolute when it is adequate for every table.
 
 - Resolution census: an actor has a sharp `m`-view observer exactly when it has at most `2^m` fibres. 0 disagreements on 27, 256 and 256 tables; the bit observer of the fibre index is sharp in 21, 88 and 256 cases.
@@ -70,7 +72,7 @@ Script cost, as reported: 208646 observer-by-actor, family-by-question and colou
 
 Module `WitnessedDifference.FamilyKnowledge` in `lean4/WitnessedDifference/FamilyKnowledge.lean`, receipt `docs/wdp_family_knowledge_verification.json`: the receipt records 60 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 34; none: 16; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
-This node is a finite computation. It cites 10 of the 60 theorems of that receipt, which are also bound to DER-101 (the node that owns the module). The computation instantiates them at the stated bound and extends none of them.
+This node is a finite computation. It cites 10 of the 60 theorems of that receipt, which are also bound to DER-101 (the node that owns the module). The computation instantiates them at the stated bound and extends none of them. These links do not carry the census tables: the numbers of §1 are outputs of the computation, and no listed theorem states them. The Part 3 statements of DER-100 are in `lean4/LocalStrategyCapacity.lean`, not in this module, and Part 1 has no Lean counterpart.
 
 Lean statements cited (names checked against the Lean source):
 

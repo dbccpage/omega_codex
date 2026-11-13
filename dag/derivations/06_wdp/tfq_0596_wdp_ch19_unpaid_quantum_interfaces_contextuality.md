@@ -15,12 +15,12 @@ lean_module: "WitnessedDifference.PacketAdapter"
 lean_theorems:
   - "WitnessedDifference.PacketAdapter.measurement_packet_adapter"
   - "WitnessedDifference.PacketAdapter.contextuality_is_a_missing_global_table"
-python_oracle: "code/python/src/wdp/chapters/ch19_unpaid_interfaces.py"
+rust_oracle: "code/rust/src/wdp/chapters/ch19_unpaid_interfaces.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py"
-  integration: "code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_chapter_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

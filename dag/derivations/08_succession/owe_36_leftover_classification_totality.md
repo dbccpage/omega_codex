@@ -54,8 +54,11 @@ In `lean4/WitnessedDifference/IdentificationUndo.lean` (DER-146):
 
 - the three cases: `addition_nothing_left`; `removal_clearable` (asserted atom, well-formed
   state); `identify_clearable_iff` and `identify_uncleared_iff` (distinct terms in range);
-- exclusivity: `outcomes_exclusive_nl_cl`, `outcomes_exclusive_cl_un`, and
-  `removal_only_clearable`.
+- exclusivity: two general exclusivity pairs, `outcomes_exclusive_nl_cl` (nothing left against
+  clearable) and `outcomes_exclusive_cl_un` (clearable against uncleared). The third pair, nothing
+  left against uncleared, is covered only by `addition_nothing_left` (after an addition) and
+  `removal_only_clearable` (after a removal from a well-formed state); the remaining general
+  argument for that pair is unformalised (DER-146 §2).
 
 For identifications of distinct in-range terms totality would follow if `Bare G u or Bare G v`
 were decided, since the two iff statements split on it; `Bare` is a membership statement about a
@@ -101,11 +104,11 @@ section 8 (IdentificationUndo).
 ## §8. Discrepancies
 
 One item, inherited from DER-146 and relevant to this node's "already carried" list. The node
-says DER-146 carries "pairwise exclusivity (outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un)".
+says DER-146 carries "pairwise exclusivity (outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un)"; read it as exclusivity for two of the three pairs.
 Those two theorems cover two of the three pairs of outcomes. The pair nothing-left against
 uncleared has no general theorem in the module (it is immediate from the two size equations, and
 is covered for additions by `addition_nothing_left` and for well-formed removals by
 `removal_only_clearable`). A discharge of totality that wants "exactly one outcome" should state
-that third exclusion too.
+that third exclusion too; until then the general argument for it is unformalised.
 
 Otherwise every Lean name cited above was checked against the source file.

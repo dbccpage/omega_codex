@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "TFQ-0615",
+  "filename": "tfq_0615_wdp_qs01_amplitude_bridge_and_phase_holonomy.md",
+  "code": "PGW-WDP-QS01-AMP-BRIDGE",
+  "title": "wdp-qs01-amplitude-bridge-and-phase-holonomy",
+  "lean_module": "WitnessedDifference.AmplitudeBridge",
+  "lean_theorems": [
+   "WitnessedDifference.AmplitudeBridge.holonomy_gauge_invariant",
+   "WitnessedDifference.AmplitudeBridge.phaseU_no_square_root",
+   "WitnessedDifference.AmplitudeBridge.no_rational_exponentiation",
+   "WitnessedDifference.AmplitudeBridge.exponentiation_obstruction"
+  ],
+  "ledger_rows": [
+   "WDP-CH19-P11",
+   "WDP-CH19-P12"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/amplitude_bridge.py",
+  "parent": "TFQ-0590",
+  "child": "TFQ-0616"
+ },
+ {
+  "id": "TFQ-0616",
+  "filename": "tfq_0616_wdp_qs02_car_response_witness_state_discrimination.md",
+  "code": "PGW-WDP-QS02-CAR-RESPONSE",
+  "title": "wdp-qs02-car-response-witness-state-discrimination",
+  "lean_module": "WitnessedDifference.CARResponseWitness",
+  "lean_theorems": [
+   "WitnessedDifference.CARResponseWitness.eigenvector_equations",
+   "WitnessedDifference.CARResponseWitness.full_orthogonal_basis"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-30",
+   "WDP-CH19-P13"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/car_response.py",
+  "parent": "TFQ-0615",
+  "child": "TFQ-0617"
+ },
+ {
+  "id": "TFQ-0617",
+  "filename": "tfq_0617_wdp_qs03_finite_hermitianization_sesquilinear_pairing.md",
+  "code": "PGW-WDP-QS03-HERMITIANIZATION",
+  "title": "wdp-qs03-finite-hermitianization-sesquilinear-pairing",
+  "lean_module": "WitnessedDifference.FiniteHermitianization",
+  "lean_theorems": [
+   "WitnessedDifference.FiniteHermitianization.hermitian_conjugate_symmetry",
+   "WitnessedDifference.FiniteHermitianization.hermitian_radical_iff_form_radical"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-62",
+   "GEN-WDP-63"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/hermitianization.py",
+  "parent": "TFQ-0616",
+  "child": "TFQ-0618"
+ },
+ {
+  "id": "TFQ-0618",
+  "filename": "tfq_0618_wdp_qs04_projective_frame_rigidity_spectral_resolution.md",
+  "code": "PGW-WDP-QS04-FRAME-RIGIDITY",
+  "title": "wdp-qs04-projective-frame-rigidity-spectral-resolution",
+  "lean_module": "WitnessedDifference.ProjectiveFrameRigidity",
+  "lean_theorems": [
+   "WitnessedDifference.ProjectiveFrameRigidity.frame_scalars_equal",
+   "WitnessedDifference.ProjectiveFrameRigidity.mixed_ray_branch_rigidity"
+  ],
+  "ledger_rows": [
+   "WDP-R12-O01",
+   "WDP-CH18-P05"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/frame_rigidity.py",
+  "parent": "TFQ-0617",
+  "child": "TFQ-0619"
+ },
+ {
+  "id": "TFQ-0619",
+  "filename": "tfq_0619_wdp_qs05_finite_state_effect_readout_trace_bounds.md",
+  "code": "PGW-WDP-QS05-EFFECT-READOUT",
+  "title": "wdp-qs05-finite-state-effect-readout-trace-bounds",
+  "lean_module": "WitnessedDifference.FiniteStateEffectReadout",
+  "lean_theorems": [
+   "WitnessedDifference.FiniteStateEffectReadout.frobenius_nonnegative",
+   "WitnessedDifference.FiniteStateEffectReadout.probability_normalized"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-64",
+   "GEN-WDP-65"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/state_effect.py",
+  "parent": "TFQ-0618",
+  "child": "TFQ-0620"
+ },
+ {
+  "id": "TFQ-0620",
+  "filename": "tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md",
+  "code": "PGW-WDP-QS06-INTERFERENCE",
+  "title": "wdp-qs06-higher-order-interference-born-rule-difference",
+  "lean_module": "WitnessedDifference.Interference",
+  "lean_theorems": [
+   "WitnessedDifference.Interference.sorkin_I2_cross",
+   "WitnessedDifference.Interference.sorkin_I3_biadditive"
+  ],
+  "ledger_rows": [
+   "WDP-CH19-P01"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/interference.py",
+  "parent": "TFQ-0619",
+  "child": "TFQ-0621"
+ },
+ {
+  "id": "TFQ-0621",
+  "filename": "tfq_0621_wdp_qs07_rational_phase_boundary_measurement_bounds.md",
+  "code": "PGW-WDP-QS07-PHASE-BOUNDARY",
+  "title": "wdp-qs07-rational-phase-boundary-measurement-bounds",
+  "lean_module": "WitnessedDifference.RationalPhaseBoundary",
+  "lean_theorems": [
+   "WitnessedDifference.RationalPhaseBoundary.path_coboundary_telescopes",
+   "WitnessedDifference.RationalPhaseBoundary.triangular_holonomy_gauge_invariant"
+  ],
+  "ledger_rows": [
+   "WDP-CH19-O03"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/phase_boundary.py",
+  "parent": "TFQ-0620",
+  "child": "TFQ-0622"
+ },
+ {
+  "id": "TFQ-0622",
+  "filename": "tfq_0622_wdp_qs08_toric_syndrome_uncertainty_correspondence.md",
+  "code": "PGW-WDP-QS08-TORIC-SYNDROME",
+  "title": "wdp-qs08-toric-syndrome-uncertainty-correspondence",
+  "lean_module": "WitnessedDifference.ToricSyndromeCorrespondence",
+  "lean_theorems": [
+   "WitnessedDifference.ToricSyndromeCorrespondence.commutation_quotient_dimension",
+   "WitnessedDifference.ToricSyndromeCorrespondence.quotient_at_L3"
+  ],
+  "ledger_rows": [
+   "WDP-OUT-10",
+   "GEN-WDP-56"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/toric_syndrome.py",
+  "parent": "TFQ-0621",
+  "child": "TFQ-0623"
+ },
+ {
+  "id": "TFQ-0623",
+  "filename": "tfq_0623_wdp_qs09_rational_unitary_reachability_two_squares.md",
+  "code": "PGW-WDP-QS09-UNITARY-REACH",
+  "title": "wdp-qs09-rational-unitary-reachability-two-squares",
+  "lean_module": "WitnessedDifference.RationalUnitaryReachability",
+  "lean_theorems": [
+   "WitnessedDifference.RationalUnitaryReachability.equal_norm_unitary",
+   "WitnessedDifference.RationalUnitaryReachability.ray_reachable_iff_gaussian_norm",
+   "WitnessedDifference.RationalUnitaryReachability.reachability_from_two_squares",
+   "WitnessedDifference.RationalUnitaryReachability.pythagorean_rotation_maps_5_0_to_3_4"
+  ],
+  "ledger_rows": [
+   "WDP-R12-O02",
+   "WDP-R12-P03"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/unitary_reach.py",
+  "parent": "TFQ-0622",
+  "child": "TFQ-0624"
+ },
+ {
+  "id": "TFQ-0624",
+  "filename": "tfq_0624_wdp_qs10_trotter_observable_filtering_entanglement_witness.md",
+  "code": "PGW-WDP-QS10-TROTTER-FILTER",
+  "title": "wdp-qs10-trotter-observable-filtering-entanglement-witness",
+  "lean_module": "WitnessedDifference.TrotterObservableFiltering",
+  "lean_theorems": [
+   "WitnessedDifference.TrotterObservableFiltering.paired_bound",
+   "WitnessedDifference.TrotterObservableFiltering.pair_normalization"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-57"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/trotter_filter.py",
+  "parent": "TFQ-0623",
+  "child": "TFQ-0625"
+ },
+ {
+  "id": "TFQ-0625",
+  "filename": "tfq_0625_wdp_qs11_trotter_characteristic_polynomial_capacity_bounds.md",
+  "code": "PGW-WDP-QS11-TROTTER-POLY",
+  "title": "wdp-qs11-trotter-characteristic-polynomial-capacity-bounds",
+  "lean_module": "WitnessedDifference.TrotterCharPoly",
+  "lean_theorems": [
+   "WitnessedDifference.TrotterCharPoly.m1_dim_eq_8m",
+   "WitnessedDifference.TrotterCharPoly.m1_zero_mode_law"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-31",
+   "GEN-WDP-57"
+  ],
+  "oracle": "code/python/src/wdp/quantum_supplements/trotter_poly.py",
+  "parent": "TFQ-0624",
+  "child": "TFQ-0626"
+ },
+ {
+  "id": "TFQ-0626",
+  "filename": "tfq_0626_wdp_gb01_proposal_admission_fiber_constancy.md",
+  "code": "PGW-WDP-GB01-PROPOSAL-BRIDGE",
+  "title": "wdp-gb01-proposal-admission-fiber-constancy",
+  "lean_module": "WitnessedDifference.ProposalAdmissionBridge",
+  "lean_theorems": [
+   "WitnessedDifference.ProposalAdmissionBridge.factorization_iff_fiber_constancy",
+   "WitnessedDifference.ProposalAdmissionBridge.equal_report_opposite_decision_no_decoder"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-03",
+   "GEN-WDP-04"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/proposal_admission.py",
+  "parent": "TFQ-0625",
+  "child": "TFQ-0627"
+ },
+ {
+  "id": "TFQ-0627",
+  "filename": "tfq_0627_wdp_gb02_foundational_bridges_inscription_apartness.md",
+  "code": "PGW-WDP-GB02-FOUNDATIONAL-BRIDGE",
+  "title": "wdp-gb02-foundational-bridges-inscription-apartness",
+  "lean_module": "WitnessedDifference.FoundationalBridges",
+  "lean_theorems": [
+   "WitnessedDifference.FoundationalBridges.inscription_distinct_marks_apart",
+   "WitnessedDifference.FoundationalBridges.binary_triangle_coboundary_zero"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-01",
+   "GEN-WDP-02"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/foundational_bridges.py",
+  "parent": "TFQ-0626",
+  "child": "TFQ-0628"
+ },
+ {
+  "id": "TFQ-0628",
+  "filename": "tfq_0628_wdp_gb03_source25_pair_transport_and_partial_execution.md",
+  "code": "PGW-WDP-GB03-SOURCE25-TRANSPORT",
+  "title": "wdp-gb03-source25-pair-transport-and-partial-execution",
+  "lean_module": "WitnessedDifference.Source25PairTransport",
+  "lean_theorems": [
+   "WitnessedDifference.Source25PairTransport.sum_congr",
+   "WitnessedDifference.Source25PairTransport.sum_add"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-07",
+   "GEN-WDP-08"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/source25_transport.py",
+  "parent": "TFQ-0627",
+  "child": "TFQ-0629"
+ },
+ {
+  "id": "TFQ-0629",
+  "filename": "tfq_0629_wdp_gb04_admission_count_aggregate_monotonicity.md",
+  "code": "PGW-WDP-GB04-ADMISSION-COUNT",
+  "title": "wdp-gb04-admission-count-aggregate-monotonicity",
+  "lean_module": "WitnessedDifference.AdmissionCount",
+  "lean_theorems": [
+   "WitnessedDifference.AdmissionCount.every_step_potential_upper",
+   "WitnessedDifference.AdmissionCount.every_step_mass_monotone"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-01",
+   "GEN-WDP-05"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/admission_count.py",
+  "parent": "TFQ-0628",
+  "child": "TFQ-0630"
+ },
+ {
+  "id": "TFQ-0630",
+  "filename": "tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md",
+  "code": "PGW-WDP-GB05-PRIMITIVE-FLOOR",
+  "title": "wdp-gb05-primitive-admission-floor-subsingleton-refusal",
+  "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
+  "lean_theorems": [
+   "WitnessedDifference.PrimitiveAdmissionFloor.endpoints_apart",
+   "WitnessedDifference.PrimitiveAdmissionFloor.no_cut_on_subsingleton"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-01",
+   "WDP-CH01-P01"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/primitive_floor.py",
+  "parent": "TFQ-0629",
+  "child": "TFQ-0631"
+ },
+ {
+  "id": "TFQ-0631",
+  "filename": "tfq_0631_wdp_gb06_primitive_context_floor_mask_plugging.md",
+  "code": "PGW-WDP-GB06-CONTEXT-FLOOR",
+  "title": "wdp-gb06-primitive-context-floor-mask-plugging",
+  "lean_module": "WitnessedDifference.PrimitiveContextFloor",
+  "lean_theorems": [
+   "WitnessedDifference.PrimitiveContextFloor.mask_plugs_to_tuple",
+   "WitnessedDifference.PrimitiveContextFloor.mask_has_hole_of_mentioned"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-02",
+   "WDP-CH02-P01"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/context_floor.py",
+  "parent": "TFQ-0630",
+  "child": "TFQ-0632"
+ },
+ {
+  "id": "TFQ-0632",
+  "filename": "tfq_0632_wdp_gb07_root_gauge_normalization_gradient_shift.md",
+  "code": "PGW-WDP-GB07-ROOT-GAUGE",
+  "title": "wdp-gb07-root-gauge-normalization-gradient-shift",
+  "lean_module": "WitnessedDifference.RootGaugeNormalization",
+  "lean_theorems": [
+   "WitnessedDifference.RootGaugeNormalization.potential_at_root",
+   "WitnessedDifference.RootGaugeNormalization.normal_after_shift"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-11",
+   "GEN-WDP-12"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/root_gauge.py",
+  "parent": "TFQ-0631",
+  "child": "TFQ-0633"
+ },
+ {
+  "id": "TFQ-0633",
+  "filename": "tfq_0633_wdp_gb08_marked_gauge_transport_cyclic_diagnostic.md",
+  "code": "PGW-WDP-GB08-MARKED-GAUGE",
+  "title": "wdp-gb08-marked-gauge-transport-cyclic-diagnostic",
+  "lean_module": "WitnessedDifference.MarkedGaugeTransport",
+  "lean_theorems": [
+   "WitnessedDifference.MarkedGaugeTransport.cyclic_diagnostic",
+   "WitnessedDifference.MarkedGaugeTransport.diagnostic_after_normal"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-13",
+   "GEN-WDP-14"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/marked_gauge.py",
+  "parent": "TFQ-0632",
+  "child": "TFQ-0634"
+ },
+ {
+  "id": "TFQ-0634",
+  "filename": "tfq_0634_wdp_gb09_genesis_construction_history_replay.md",
+  "code": "PGW-WDP-GB09-GENESIS-CONSTRUCTION",
+  "title": "wdp-gb09-genesis-construction-history-replay",
+  "lean_module": "WitnessedDifference.GenesisConstruction",
+  "lean_theorems": [
+   "WitnessedDifference.GenesisConstruction.accepted_replay_has_typed_history",
+   "WitnessedDifference.GenesisConstruction.replay_commutes"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-05",
+   "WDP-CH01-D01"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/genesis_construction.py",
+  "parent": "TFQ-0633",
+  "child": "TFQ-0635"
+ },
+ {
+  "id": "TFQ-0635",
+  "filename": "tfq_0635_wdp_gb10_original_genesis_observer_faithful_history_update.md",
+  "code": "PGW-WDP-GB10-ORIGINAL-OBSERVER",
+  "title": "wdp-gb10-original-genesis-observer-faithful-history-update",
+  "lean_module": "WitnessedDifference.OriginalGenesisObserver",
+  "lean_theorems": [
+   "WitnessedDifference.OriginalGenesisObserver.history_update_empty",
+   "WitnessedDifference.OriginalGenesisObserver.history_update_append"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-10",
+   "WDP-CH10-O01"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/original_observer.py",
+  "parent": "TFQ-0634",
+  "child": "TFQ-0636"
+ },
+ {
+  "id": "TFQ-0636",
+  "filename": "tfq_0636_wdp_gb11_legacy_observer_adapters_repair_annihilation.md",
+  "code": "PGW-WDP-GB11-LEGACY-ADAPTERS",
+  "title": "wdp-gb11-legacy-observer-adapters-repair-annihilation",
+  "lean_module": "WitnessedDifference.LegacyObserverAdapters",
+  "lean_theorems": [
+   "WitnessedDifference.LegacyObserverAdapters.repair_invariance_iff_annihilates",
+   "WitnessedDifference.LegacyObserverAdapters.erased_packets_identical"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-10",
+   "WDP-CH10-O01"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/legacy_adapters.py",
+  "parent": "TFQ-0635",
+  "child": "TFQ-0637"
+ },
+ {
+  "id": "TFQ-0637",
+  "filename": "tfq_0637_wdp_gb12_policy_observer_adapter_infimum_reindexing.md",
+  "code": "PGW-WDP-GB12-POLICY-ADAPTER",
+  "title": "wdp-gb12-policy-observer-adapter-infimum-reindexing",
+  "lean_module": "WitnessedDifference.PolicyObserverAdapter",
+  "lean_theorems": [
+   "WitnessedDifference.PolicyObserverAdapter.lowerBound_reindex_iff",
+   "WitnessedDifference.PolicyObserverAdapter.infimum_reindex_iff"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-10",
+   "WDP-CH10-O01"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/policy_adapter.py",
+  "parent": "TFQ-0636",
+  "child": "TFQ-0638"
+ },
+ {
+  "id": "TFQ-0638",
+  "filename": "tfq_0638_wdp_gb13_observer_adapter_completeness_unique_factorization.md",
+  "code": "PGW-WDP-GB13-ADAPTER-COMPLETE",
+  "title": "wdp-gb13-observer-adapter-completeness-unique-factorization",
+  "lean_module": "WitnessedDifference.ObserverAdapterCompleteness",
+  "lean_theorems": [
+   "WitnessedDifference.ObserverAdapterCompleteness.unique_factorization_iff",
+   "WitnessedDifference.ObserverAdapterCompleteness.tuple_map_onto"
+  ],
+  "ledger_rows": [
+   "WDP-CH10-O01"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/adapter_completeness.py",
+  "parent": "TFQ-0637",
+  "child": "TFQ-0639"
+ },
+ {
+  "id": "TFQ-0639",
+  "filename": "tfq_0639_wdp_gb14_guarded_chain_transport_additive_vector_cancellation.md",
+  "code": "PGW-WDP-GB14-GUARDED-CHAIN",
+  "title": "wdp-gb14-guarded-chain-transport-additive-vector-cancellation",
+  "lean_module": "WitnessedDifference.GuardedChainTransport",
+  "lean_theorems": [
+   "WitnessedDifference.GuardedChainTransport.addVec_subVec_cancel",
+   "WitnessedDifference.GuardedChainTransport.empty_vector_eq_zero"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-35",
+   "GEN-WDP-36"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/guarded_chain.py",
+  "parent": "TFQ-0638",
+  "child": "TFQ-0640"
+ },
+ {
+  "id": "TFQ-0640",
+  "filename": "tfq_0640_wdp_gb15_guarded_history_coherence_swap_invariance.md",
+  "code": "PGW-WDP-GB15-HISTORY-COHERENCE",
+  "title": "wdp-gb15-guarded-history-coherence-swap-invariance",
+  "lean_module": "WitnessedDifference.GuardedHistoryCoherence",
+  "lean_theorems": [
+   "WitnessedDifference.GuardedHistoryCoherence.helper_swap_preserves_run",
+   "WitnessedDifference.GuardedHistoryCoherence.run_cons_some"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-43",
+   "GEN-WDP-69"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/history_coherence.py",
+  "parent": "TFQ-0639",
+  "child": "TFQ-0641"
+ },
+ {
+  "id": "TFQ-0641",
+  "filename": "tfq_0641_wdp_gb16_guarded_schedule_topology_prefix_safety.md",
+  "code": "PGW-WDP-GB16-SCHEDULE-TOPOLOGY",
+  "title": "wdp-gb16-guarded-schedule-topology-prefix-safety",
+  "lean_module": "WitnessedDifference.GuardedScheduleTopology",
+  "lean_theorems": [
+   "WitnessedDifference.GuardedScheduleTopology.prefixSafe_start",
+   "WitnessedDifference.GuardedScheduleTopology.prefixSafe_finish"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-40",
+   "GEN-WDP-41"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/schedule_topology.py",
+  "parent": "TFQ-0640",
+  "child": "TFQ-0642"
+ },
+ {
+  "id": "TFQ-0642",
+  "filename": "tfq_0642_wdp_gb17_presentation_completion_relative_control.md",
+  "code": "PGW-WDP-GB17-PRESENTATION-COMPLETION",
+  "title": "wdp-gb17-presentation-completion-relative-control",
+  "lean_module": "WitnessedDifference.PresentationCompletion",
+  "lean_theorems": [
+   "WitnessedDifference.PresentationCompletion.relative_control_fiber_constant",
+   "WitnessedDifference.PresentationCompletion.imageQuery_agrees"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-23"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/presentation_completion.py",
+  "parent": "TFQ-0641",
+  "child": "TFQ-0643"
+ },
+ {
+  "id": "TFQ-0643",
+  "filename": "tfq_0643_wdp_gb18_presentation_duality_character_lipschitz_extension.md",
+  "code": "PGW-WDP-GB18-PRESENTATION-DUALITY",
+  "title": "wdp-gb18-presentation-duality-character-lipschitz-extension",
+  "lean_module": "WitnessedDifference.PresentationDuality",
+  "lean_theorems": [
+   "WitnessedDifference.PresentationDuality.character_pc_of_lipschitz",
+   "WitnessedDifference.PresentationDuality.unique_character_extension_to_completion"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-20",
+   "GEN-WDP-21"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/presentation_duality.py",
+  "parent": "TFQ-0642",
+  "child": "TFQ-0644"
+ },
+ {
+  "id": "TFQ-0644",
+  "filename": "tfq_0644_wdp_gb19_protected_character_quotient_annihilator_closure.md",
+  "code": "PGW-WDP-GB19-CHARACTER-QUOTIENT",
+  "title": "wdp-gb19-protected-character-quotient-annihilator-closure",
+  "lean_module": "WitnessedDifference.ProtectedCharacterQuotient",
+  "lean_theorems": [
+   "WitnessedDifference.ProtectedCharacterQuotient.subgroup_le_doubleAnnihilator",
+   "WitnessedDifference.ProtectedCharacterQuotient.character_vanishes_closure_iff"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-15"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/character_quotient.py",
+  "parent": "TFQ-0643",
+  "child": "TFQ-0645"
+ },
+ {
+  "id": "TFQ-0645",
+  "filename": "tfq_0645_wdp_gb20_refinement_factorization_kernel_condition.md",
+  "code": "PGW-WDP-GB20-REFINEMENT-FACTOR",
+  "title": "wdp-gb20-refinement-factorization-kernel-condition",
+  "lean_module": "WitnessedDifference.RefinementFactorization",
+  "lean_theorems": [
+   "WitnessedDifference.RefinementFactorization.factorization_requires_kernel",
+   "WitnessedDifference.RefinementFactorization.section_factorization"
+  ],
+  "ledger_rows": [
+   "WDP-CH16-P02",
+   "WDP-CH16-P03"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/refinement_factorization.py",
+  "parent": "TFQ-0644",
+  "child": "TFQ-0646"
+ },
+ {
+  "id": "TFQ-0646",
+  "filename": "tfq_0646_wdp_gb21_local_observation_completion_blind_collision.md",
+  "code": "PGW-WDP-GB21-LOCAL-OBSERVATION",
+  "title": "wdp-gb21-local-observation-completion-blind-collision",
+  "lean_module": "WitnessedDifference.LocalObservationCompletion",
+  "lean_theorems": [
+   "WitnessedDifference.LocalObservationCompletion.decoder_iff",
+   "WitnessedDifference.LocalObservationCompletion.blind_observer_collision"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-46",
+   "GEN-WDP-56"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/local_observation.py",
+  "parent": "TFQ-0645",
+  "child": "TFQ-0647"
+ },
+ {
+  "id": "TFQ-0647",
+  "filename": "tfq_0647_wdp_gb22_self_reference_bridges_linked_report_availability.md",
+  "code": "PGW-WDP-GB22-SELF-REFERENCE",
+  "title": "wdp-gb22-self-reference-bridges-linked-report-availability",
+  "lean_module": "WitnessedDifference.SelfReferenceBridges",
+  "lean_theorems": [
+   "WitnessedDifference.SelfReferenceBridges.linked_report_available",
+   "WitnessedDifference.SelfReferenceBridges.deterministic_link_fiber_constancy"
+  ],
+  "ledger_rows": [
+   "WDP-CH14-O01",
+   "WDP-CH14-P01"
+  ],
+  "oracle": "code/python/src/wdp/genesis_bridges/self_reference.py",
+  "parent": "TFQ-0646",
+  "child": "TFQ-0648"
+ },
+ {
+  "id": "TFQ-0648",
+  "filename": "tfq_0648_wdp_sc01_additive_tensor_completion_grothendieck.md",
+  "code": "PGW-WDP-SC01-ADDITIVE-TENSOR",
+  "title": "wdp-sc01-additive-tensor-completion-grothendieck",
+  "lean_module": "WitnessedDifference.AdditiveTensorCompletion",
+  "lean_theorems": [
+   "WitnessedDifference.AdditiveTensorCompletion.interchange",
+   "WitnessedDifference.AdditiveTensorCompletion.evalList_append"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-58",
+   "GEN-WDP-59"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/additive_tensor.py",
+  "parent": "TFQ-0647",
+  "child": "TFQ-0649"
+ },
+ {
+  "id": "TFQ-0649",
+  "filename": "tfq_0649_wdp_sc02_dagger_observer_pairing_gram_radical.md",
+  "code": "PGW-WDP-SC02-DAGGER-PAIRING",
+  "title": "wdp-sc02-dagger-observer-pairing-gram-radical",
+  "lean_module": "WitnessedDifference.DaggerObserverPairing",
+  "lean_theorems": [
+   "WitnessedDifference.DaggerObserverPairing.signedDagger_unit",
+   "WitnessedDifference.DaggerObserverPairing.signedDagger_add"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-60",
+   "GEN-WDP-61"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/dagger_pairing.py",
+  "parent": "TFQ-0648",
+  "child": "TFQ-0650"
+ },
+ {
+  "id": "TFQ-0650",
+  "filename": "tfq_0650_wdp_sc03_finite_process_composition_unitary_reversal.md",
+  "code": "PGW-WDP-SC03-PROCESS-COMP",
+  "title": "wdp-sc03-finite-process-composition-unitary-reversal",
+  "lean_module": "WitnessedDifference.FiniteProcessComposition",
+  "lean_theorems": [
+   "WitnessedDifference.FiniteProcessComposition.mdagger_involutive",
+   "WitnessedDifference.FiniteProcessComposition.mmul_assoc"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-66",
+   "GEN-WDP-67"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/process_comp.py",
+  "parent": "TFQ-0649",
+  "child": "TFQ-0651"
+ },
+ {
+  "id": "TFQ-0651",
+  "filename": "tfq_0651_wdp_sc04_certified_preservers_unit_norm_phase.md",
+  "code": "PGW-WDP-SC04-CERTIFIED-PRESERVERS",
+  "title": "wdp-sc04-certified-preservers-unit-norm-phase",
+  "lean_module": "WitnessedDifference.CertifiedPreservers",
+  "lean_theorems": [
+   "WitnessedDifference.CertifiedPreservers.form_positive",
+   "WitnessedDifference.CertifiedPreservers.form_smul_self"
+  ],
+  "ledger_rows": [
+   "WDP-R12-P01",
+   "WDP-R12-P02"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/certified_preservers.py",
+  "parent": "TFQ-0650",
+  "child": "TFQ-0652"
+ },
+ {
+  "id": "TFQ-0652",
+  "filename": "tfq_0652_wdp_sc05_certified_progress_ranked_termination.md",
+  "code": "PGW-WDP-SC05-CERTIFIED-PROGRESS",
+  "title": "wdp-sc05-certified-progress-ranked-termination",
+  "lean_module": "WitnessedDifference.CertifiedProgress",
+  "lean_theorems": [
+   "WitnessedDifference.CertifiedProgress.reach_target",
+   "WitnessedDifference.CertifiedProgress.reach_mono"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-52",
+   "GEN-WDP-54"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/certified_progress.py",
+  "parent": "TFQ-0651",
+  "child": "TFQ-0653"
+ },
+ {
+  "id": "TFQ-0653",
+  "filename": "tfq_0653_wdp_sc06_belief_game_quotient_budget_transport.md",
+  "code": "PGW-WDP-SC06-BELIEF-GAME",
+  "title": "wdp-sc06-belief-game-quotient-budget-transport",
+  "lean_module": "WitnessedDifference.BeliefGameQuotient",
+  "lean_theorems": [
+   "WitnessedDifference.BeliefGameQuotient.reach_transport",
+   "WitnessedDifference.BeliefGameQuotient.budget_transport"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-53"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/belief_game.py",
+  "parent": "TFQ-0652",
+  "child": "TFQ-0654"
+ },
+ {
+  "id": "TFQ-0654",
+  "filename": "tfq_0654_wdp_sc07_exact_progress_quotient_fiber_laws.md",
+  "code": "PGW-WDP-SC07-EXACT-PROGRESS",
+  "title": "wdp-sc07-exact-progress-quotient-fiber-laws",
+  "lean_module": "WitnessedDifference.ExactProgressQuotient",
+  "lean_theorems": [
+   "WitnessedDifference.ExactProgressQuotient.fiber_laws_construct_exact",
+   "WitnessedDifference.ExactProgressQuotient.exact_quotient_exists_iff"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-55"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/exact_progress.py",
+  "parent": "TFQ-0653",
+  "child": "TFQ-0655"
+ },
+ {
+  "id": "TFQ-0655",
+  "filename": "tfq_0655_wdp_sc08_faithful_representation_sound_transport.md",
+  "code": "PGW-WDP-SC08-FAITHFUL-REP",
+  "title": "wdp-sc08-faithful-representation-sound-transport",
+  "lean_module": "WitnessedDifference.FaithfulRepresentation",
+  "lean_theorems": [
+   "WitnessedDifference.FaithfulRepresentation.transported_sound",
+   "WitnessedDifference.FaithfulRepresentation.solution_iff_certificate"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-49",
+   "GEN-WDP-51"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/faithful_rep.py",
+  "parent": "TFQ-0654",
+  "child": "TFQ-0656"
+ },
+ {
+  "id": "TFQ-0656",
+  "filename": "tfq_0656_wdp_sc09_finite_constraint_representation_gluing.md",
+  "code": "PGW-WDP-SC09-FINITE-CONSTRAINT",
+  "title": "wdp-sc09-finite-constraint-representation-gluing",
+  "lean_module": "WitnessedDifference.FiniteConstraintRepresentation",
+  "lean_theorems": [
+   "WitnessedDifference.FiniteConstraintRepresentation.restrict_compatible",
+   "WitnessedDifference.FiniteConstraintRepresentation.glue_restrict"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-50"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/finite_constraint.py",
+  "parent": "TFQ-0655",
+  "child": "TFQ-0657"
+ },
+ {
+  "id": "TFQ-0657",
+  "filename": "tfq_0657_wdp_sc10_generative_history_compression_path_composition.md",
+  "code": "PGW-WDP-SC10-GENERATIVE-HISTORY",
+  "title": "wdp-sc10-generative-history-compression-path-composition",
+  "lean_module": "WitnessedDifference.GenerativeHistoryCompression",
+  "lean_theorems": [
+   "WitnessedDifference.GenerativeHistoryCompression.Path.nil_comp",
+   "WitnessedDifference.GenerativeHistoryCompression.Path.comp_assoc"
+  ],
+  "ledger_rows": [
+   "WDP-CH07-D01",
+   "GEN-WDP-58"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/generative_history.py",
+  "parent": "TFQ-0656",
+  "child": "TFQ-0658"
+ },
+ {
+  "id": "TFQ-0658",
+  "filename": "tfq_0658_wdp_sc11_component_completion_rational_bisection.md",
+  "code": "PGW-WDP-SC11-COMP-COMPLETION",
+  "title": "wdp-sc11-component-completion-rational-bisection",
+  "lean_module": "WitnessedDifference.ComponentCompletion",
+  "lean_theorems": [
+   "WitnessedDifference.ComponentCompletion.inv_start",
+   "WitnessedDifference.ComponentCompletion.inv_step"
+  ],
+  "ledger_rows": [
+   "DP-5"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/component_completion.py",
+  "parent": "TFQ-0657",
+  "child": "TFQ-0659"
+ },
+ {
+  "id": "TFQ-0659",
+  "filename": "tfq_0659_wdp_sc12_component_repair_raw_quotient_weak_duality.md",
+  "code": "PGW-WDP-SC12-COMP-REPAIR",
+  "title": "wdp-sc12-component-repair-raw-quotient-weak-duality",
+  "lean_module": "WitnessedDifference.ComponentRepair",
+  "lean_theorems": [
+   "WitnessedDifference.ComponentRepair.qabs_nonneg",
+   "WitnessedDifference.ComponentRepair.le_qabs"
+  ],
+  "ledger_rows": [
+   "DP-3",
+   "DP-4"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/component_repair.py",
+  "parent": "TFQ-0658",
+  "child": "TFQ-0660"
+ },
+ {
+  "id": "TFQ-0660",
+  "filename": "tfq_0660_wdp_sc13_component_reports_decoder_presheaf_gluing.md",
+  "code": "PGW-WDP-SC13-COMP-REPORTS",
+  "title": "wdp-sc13-component-reports-decoder-presheaf-gluing",
+  "lean_module": "WitnessedDifference.ComponentReports",
+  "lean_theorems": [
+   "WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant",
+   "WitnessedDifference.ComponentReports.decoder_unique"
+  ],
+  "ledger_rows": [
+   "DP-1",
+   "DP-2",
+   "DP-6"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/component_reports.py",
+  "parent": "TFQ-0659",
+  "child": "TFQ-0661"
+ },
+ {
+  "id": "TFQ-0661",
+  "filename": "tfq_0661_wdp_sc14_component_quantum_pauli_sos_choi_transpose.md",
+  "code": "PGW-WDP-SC14-COMP-QUANTUM",
+  "title": "wdp-sc14-component-quantum-pauli-sos-choi-transpose",
+  "lean_module": "WitnessedDifference.ComponentQuantum",
+  "lean_theorems": [
+   "WitnessedDifference.ComponentQuantum.pauli_relations",
+   "WitnessedDifference.ComponentQuantum.single_qubit_minus_x"
+  ],
+  "ledger_rows": [
+   "DP-7",
+   "DP-8",
+   "DP-9"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/component_quantum.py",
+  "parent": "TFQ-0660",
+  "child": "TFQ-0662"
+ },
+ {
+  "id": "TFQ-0662",
+  "filename": "tfq_0662_wdp_sc15_dyadic_presentation_inclusion_injectivity.md",
+  "code": "PGW-WDP-SC15-DYADIC-PRESENTATION",
+  "title": "wdp-sc15-dyadic-presentation-inclusion-injectivity",
+  "lean_module": "WitnessedDifference.DyadicPresentation",
+  "lean_theorems": [
+   "WitnessedDifference.DyadicPresentation.order_positive",
+   "WitnessedDifference.DyadicPresentation.inclusion_injective"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-20"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/dyadic_presentation.py",
+  "parent": "TFQ-0661",
+  "child": "TFQ-0663"
+ },
+ {
+  "id": "TFQ-0663",
+  "filename": "tfq_0663_wdp_sc16_dyadic_compact_open_circle_tendsto.md",
+  "code": "PGW-WDP-SC16-DYADIC-COMPACT",
+  "title": "wdp-sc16-dyadic-compact-open-circle-tendsto",
+  "lean_module": "WitnessedDifference.DyadicCompactOpen",
+  "lean_theorems": [
+   "WitnessedDifference.DyadicCompactOpen.mem_dyadicCircle_iff",
+   "WitnessedDifference.DyadicCompactOpen.dyadicPoint_tendsto"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-16"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/dyadic_compact.py",
+  "parent": "TFQ-0662",
+  "child": "TFQ-0664"
+ },
+ {
+  "id": "TFQ-0664",
+  "filename": "tfq_0664_wdp_sc17_native_future_compression_automata_quotient.md",
+  "code": "PGW-WDP-SC17-FUTURE-COMPRESS",
+  "title": "wdp-sc17-native-future-compression-automata-quotient",
+  "lean_module": "WitnessedDifference.NativeFutureCompression",
+  "lean_theorems": [
+   "WitnessedDifference.NativeFutureCompression.sumOn_add",
+   "WitnessedDifference.NativeFutureCompression.sumOn_sub"
+  ],
+  "ledger_rows": [
+   "WDP-OUT-05",
+   "GEN-WDP-06"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/future_compression.py",
+  "parent": "TFQ-0663",
+  "child": "TFQ-0665"
+ },
+ {
+  "id": "TFQ-0665",
+  "filename": "tfq_0665_wdp_sc18_sparse_chain_transport_geometric_balance.md",
+  "code": "PGW-WDP-SC18-SPARSE-CHAIN",
+  "title": "wdp-sc18-sparse-chain-transport-geometric-balance",
+  "lean_module": "WitnessedDifference.SparseChainTransportBounds",
+  "lean_theorems": [
+   "WitnessedDifference.SparseChainTransportBounds.geometricSum_balance",
+   "WitnessedDifference.SparseChainTransportBounds.geometricSum_eq_powerSum"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-35"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/sparse_chain.py",
+  "parent": "TFQ-0664",
+  "child": "TFQ-0666"
+ },
+ {
+  "id": "TFQ-0666",
+  "filename": "tfq_0666_wdp_sc19_distinct_image_completion_kernel_defect.md",
+  "code": "PGW-WDP-SC19-DISTINCT-IMAGE",
+  "title": "wdp-sc19-distinct-image-completion-kernel-defect",
+  "lean_module": "WitnessedDifference.DistinctImageCompletion",
+  "lean_theorems": [
+   "WitnessedDifference.DistinctImageCompletion.both_rows_leave_only_zero",
+   "WitnessedDifference.DistinctImageCompletion.quotient_row_kernel_lies_in_repair"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-70"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/distinct_image.py",
+  "parent": "TFQ-0665",
+  "child": "TFQ-0667"
+ },
+ {
+  "id": "TFQ-0667",
+  "filename": "tfq_0667_wdp_sc20_empirical_repair_integer_primal_dual_duality.md",
+  "code": "PGW-WDP-SC20-EMPIRICAL-REPAIR",
+  "title": "wdp-sc20-empirical-repair-integer-primal-dual-duality",
+  "lean_module": "WitnessedDifference.EmpiricalRepair",
+  "lean_theorems": [
+   "WitnessedDifference.EmpiricalRepair.sum_add",
+   "WitnessedDifference.EmpiricalRepair.sum_mul"
+  ],
+  "ledger_rows": [
+   "WDP-CH04-P02",
+   "WDP-CH19-O01"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/empirical_repair.py",
+  "parent": "TFQ-0666",
+  "child": "TFQ-0668"
+ },
+ {
+  "id": "TFQ-0668",
+  "filename": "tfq_0668_wdp_sc21_relational_retention_strong_bisimulation.md",
+  "code": "PGW-WDP-SC21-RELATIONAL-RETENTION",
+  "title": "wdp-sc21-relational-retention-strong-bisimulation",
+  "lean_module": "WitnessedDifference.RelationalRetention",
+  "lean_theorems": [
+   "WitnessedDifference.RelationalRetention.identity_bisimulation",
+   "WitnessedDifference.RelationalRetention.composite_bisimulation"
+  ],
+  "ledger_rows": [
+   "WDP-CH06-O01"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/relational_retention.py",
+  "parent": "TFQ-0667",
+  "child": "TFQ-0669"
+ },
+ {
+  "id": "TFQ-0669",
+  "filename": "tfq_0669_wdp_sc22_retention_choices_word_forward_compatibility.md",
+  "code": "PGW-WDP-SC22-RETENTION-CHOICES",
+  "title": "wdp-sc22-retention-choices-word-forward-compatibility",
+  "lean_module": "WitnessedDifference.RetentionChoices",
+  "lean_theorems": [
+   "WitnessedDifference.RetentionChoices.every_packet_reassembles",
+   "WitnessedDifference.RetentionChoices.word_compatible_is_forward_compatible"
+  ],
+  "ledger_rows": [
+   "WDP-CH03-O02"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/retention_choices.py",
+  "parent": "TFQ-0668",
+  "child": "TFQ-0670"
+ },
+ {
+  "id": "TFQ-0670",
+  "filename": "tfq_0670_wdp_sc23_complex_tensor_balancing_integer_coefficient_laws.md",
+  "code": "PGW-WDP-SC23-COMPLEX-BALANCING",
+  "title": "wdp-sc23-complex-tensor-balancing-integer-coefficient-laws",
+  "lean_module": "WitnessedDifference.ComplexTensorBalancing",
+  "lean_theorems": [
+   "WitnessedDifference.ComplexTensorBalancing.balance_section",
+   "WitnessedDifference.ComplexTensorBalancing.twice_project_square"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-19"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/complex_balancing.py",
+  "parent": "TFQ-0669",
+  "child": "TFQ-0671"
+ },
+ {
+  "id": "TFQ-0671",
+  "filename": "tfq_0671_wdp_sc24_complex_growth_subdivision_residual_invariance.md",
+  "code": "PGW-WDP-SC24-COMPLEX-GROWTH",
+  "title": "wdp-sc24-complex-growth-subdivision-residual-invariance",
+  "lean_module": "WitnessedDifference.ComplexGrowth",
+  "lean_theorems": [
+   "WitnessedDifference.ComplexGrowth.sumOver_append",
+   "WitnessedDifference.ComplexGrowth.sumOver_nonneg"
+  ],
+  "ledger_rows": [
+   "WDP-CH04-P09"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/complex_growth.py",
+  "parent": "TFQ-0670",
+  "child": "TFQ-0672"
+ },
+ {
+  "id": "TFQ-0672",
+  "filename": "tfq_0672_wdp_sc25_balance_preserving_edits_gradient_cycle_laws.md",
+  "code": "PGW-WDP-SC25-BALANCE-EDITS",
+  "title": "wdp-sc25-balance-preserving-edits-gradient-cycle-laws",
+  "lean_module": "WitnessedDifference.BalancePreservingEdits",
+  "lean_theorems": [
+   "WitnessedDifference.BalancePreservingEdits.gradient_balanced",
+   "WitnessedDifference.BalancePreservingEdits.cycle_add"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-35"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/balance_edits.py",
+  "parent": "TFQ-0671",
+  "child": "TFQ-0673"
+ },
+ {
+  "id": "TFQ-0673",
+  "filename": "tfq_0673_wdp_sc26_cochain_transport_repair_retraction_square.md",
+  "code": "PGW-WDP-SC26-COCHAIN-TRANSPORT",
+  "title": "wdp-sc26-cochain-transport-repair-retraction-square",
+  "lean_module": "WitnessedDifference.CochainTransport",
+  "lean_theorems": [
+   "WitnessedDifference.CochainTransport.repair_transport",
+   "WitnessedDifference.CochainTransport.composed_square"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-71"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/cochain_transport.py",
+  "parent": "TFQ-0672",
+  "child": "TFQ-0674"
+ },
+ {
+  "id": "TFQ-0674",
+  "filename": "tfq_0674_wdp_sc27_finite_routing_stationary_fixed_points.md",
+  "code": "PGW-WDP-SC27-FINITE-ROUTING",
+  "title": "wdp-sc27-finite-routing-stationary-fixed-points",
+  "lean_module": "WitnessedDifference.FiniteRouting",
+  "lean_theorems": [
+   "WitnessedDifference.FiniteRouting.transports_closed",
+   "WitnessedDifference.FiniteRouting.fixed_point_stationary"
+  ],
+  "ledger_rows": [
+   "WDP-CH04-O01"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/finite_routing.py",
+  "parent": "TFQ-0673",
+  "child": "TFQ-0675"
+ },
+ {
+  "id": "TFQ-0675",
+  "filename": "tfq_0675_wdp_sc28_instrument_repeatability_matrix_numerator.md",
+  "code": "PGW-WDP-SC28-INSTRUMENT-REPEAT",
+  "title": "wdp-sc28-instrument-repeatability-matrix-numerator",
+  "lean_module": "WitnessedDifference.InstrumentRepeatability",
+  "lean_theorems": [
+   "WitnessedDifference.InstrumentRepeatability.normNumerator_eq_zero_iff",
+   "WitnessedDifference.InstrumentRepeatability.finite_nonnegative_sum_zero_iff"
+  ],
+  "ledger_rows": [
+   "WDP-CH19-O04"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/instrument_repeatability.py",
+  "parent": "TFQ-0674",
+  "child": "TFQ-0676"
+ },
+ {
+  "id": "TFQ-0676",
+  "filename": "tfq_0676_wdp_sc29_meron_thermo_limit_kotecky_preiss_convergence.md",
+  "code": "PGW-WDP-SC29-MERON-LIMIT",
+  "title": "wdp-sc29-meron-thermo-limit-kotecky-preiss-convergence",
+  "lean_module": "WitnessedDifference.MeronThermoLimitConstants",
+  "lean_theorems": [
+   "WitnessedDifference.MeronThermoLimitConstants.connected_series_converges",
+   "WitnessedDifference.MeronThermoLimitConstants.s1_denominator"
+  ],
+  "ledger_rows": [
+   "GEN-WDP-17",
+   "GEN-WDP-24"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/meron_thermo.py",
+  "parent": "TFQ-0675",
+  "child": "TFQ-0677"
+ },
+ {
+  "id": "TFQ-0677",
+  "filename": "tfq_0677_wdp_sc30_context_reflection_coarsening_completion.md",
+  "code": "PGW-WDP-SC30-CONTEXT-REFLECTION",
+  "title": "wdp-sc30-context-reflection-coarsening-completion",
+  "lean_module": "WitnessedDifference.ContextReflection",
+  "lean_theorems": [
+   "WitnessedDifference.ContextReflection.identity_left",
+   "WitnessedDifference.ContextReflection.identity_right"
+  ],
+  "ledger_rows": [
+   "WDP-CH04-O01"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/context_reflection.py",
+  "parent": "TFQ-0676",
+  "child": "TFQ-0678"
+ },
+ {
+  "id": "TFQ-0678",
+  "filename": "tfq_0678_wdp_sc31_observer_descent_sheaf_separated_gluing.md",
+  "code": "PGW-WDP-SC31-OBSERVER-DESCENT",
+  "title": "wdp-sc31-observer-descent-sheaf-separated-gluing",
+  "lean_module": "WitnessedDifference.ObserverDescent",
+  "lean_theorems": [
+   "WitnessedDifference.ObserverDescent.sheaf_iff_existence_and_separated",
+   "WitnessedDifference.ObserverDescent.glued_report_unique"
+  ],
+  "ledger_rows": [
+   "WDP-CH11-O01"
+  ],
+  "oracle": "code/python/src/wdp/standalone_calculi/observer_descent.py",
+  "parent": "TFQ-0677",
+  "child": "TFQ-0679"
+ }
+]

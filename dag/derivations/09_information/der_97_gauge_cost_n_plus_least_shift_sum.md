@@ -161,4 +161,9 @@ Named modelling inputs without a catalogue key (hypotheses or declared carriers,
 
 ## §7. Discrepancies between the DAG Text and the Lean
 
-None found: every theorem name in the DAG statement is declared in the Lean file, and the Lean statements read for this paper agree with the DAG wording.
+None found: every theorem name in the DAG statement is declared in the Lean file, and the Lean statements read for this paper agree with the DAG wording. This node is not a DAG/Lean mismatch.
+
+Two readings that agree with the DAG wording and are recorded here so they are not taken for discrepancies:
+
+- The DAG says the cost is the same "after exchanging the two relations (cost3_every_writing, cost3_swap)". `cost3_every_writing` is an iff; `cost3_swap` is stated in one direction (`Cost3 G c → Cost3 (swap G) c`). The other direction is `cost3_swap` applied to `swap G` together with `swap_swap` (`swap (swap G) = G`); no separate Lean name states the iff.
+- The limits stay as in §6: every lower bound ranges over sequences of the four declared changes of DER-88 at unit cost from the empty state, and the carrier translation to `Phi_1` of TFQ-0003 is OWED (OWE-37), not stated.

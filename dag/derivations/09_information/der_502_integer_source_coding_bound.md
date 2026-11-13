@@ -45,15 +45,20 @@ Statements.
 2. Floor for prefix codes (`source_coding_bound`). If the codewords form a prefix-free list and every `n_i > 0`, then `n^n ≤ 2^cost · Π n_i^n_i` with `l_i` the codeword lengths.
 3. Shannon lengths (`shLen`, `shLen_spec`). For `m > 0`, `shLen N m` is the least `l` with `N ≤ m · 2^l`.
 4. Shannon lengths satisfy Kraft (`shannon_lengths_kraft`) and come within one bit per symbol (`shannon_lengths_cost`): `2^cost · Π n_i^n_i < 2^n · n^n` for a non-empty source of positive counts.
-5. A code exists (`shannon_code_exists`). For a non-empty source of positive counts there is a prefix-free list of codewords, one per letter with the Shannon length of its count, with `n^n ≤ 2^cost · Π n_i^n_i < 2^n · n^n`.
+5. A code exists (`shannon_code_exists`). For a non-empty source of positive counts there is a list of (count, codeword) pairs whose counts are a permutation of the source, whose codewords form a prefix-free list, whose codeword for count `m` has length `shLen n m`, and with `n^n ≤ 2^cost · Π n_i^n_i < 2^n · n^n`. The statement does not say that the codewords are nonempty. For a one-letter source `[n]` the Shannon length is `shLen n n = 0` and the code is the singleton `[[]]` (boundary example below). For two or more letters every count is below `n`, so every Shannon length is at least 1 by the minimality clause of `shLen_spec`; that consequence is read off `shLen_spec` and is not a separate Lean statement.
 
 Minimum, stated as AGENTS.md requires.
 
-- Task: lossless coding of the letters of the declared source by a prefix-free binary code (words over such a code parse uniquely, DER-501 `prefix_decode_unique`).
-- Comparison class: every prefix-free list of `Bool` codewords (statement 2); more widely every length vector that satisfies Kraft at some level (statement 1).
+- Task: single-shot lossless coding of the letters of the declared source by a prefix-free binary code, with the symbol counts known to the decoder (they are part of the declared source and excluded from the cost below). Two readings of "lossless" are kept apart. (a) An arbitrary-length stream of codewords parses uniquely by DER-501 `prefix_decode_unique` only when no codeword is empty; this holds for the Shannon code of a source of two or more letters. (b) With the symbol count known from outside the stream, the singleton code `[[]]` of a one-letter source is also admitted; that reading is by inspection, not a Lean statement.
+- Comparison class: every prefix-free list of `Bool` codewords (statement 2), the singleton `[[]]` included; more widely every length vector that satisfies Kraft at some level (statement 1).
 - Cost measure: total length `Σ n_i l_i` in bits.
-- Excluded costs: the codebook (the table from letters to codewords), the counts themselves, and any cost of running an encoder or decoder.
+- Excluded costs: the codebook (the table from letters to codewords), the counts themselves (and with them the symbol count `n` a decoder of reading (b) uses), and any running cost of an encoder or decoder.
+- Singleton convention: a one-letter source has one symbol, Shannon length 0, codeword `[]`, Kraft sum `1 = 2^0` at level 0, cost 0, and the floor holds with equality, `n^n = 2^0 · n^n`.
 - Value: the floor is statement 1. Shannon lengths meet it within the factor `2^n`, strictly. The exact minimum of the cost over the class (Huffman's code) is not computed.
+
+### Boundary example
+
+Source `[n]` with one letter, `n > 0`. `shLen n n = 0`, since `n ≤ n · 2^0`. Any code that `shannon_code_exists` gives for this source has one pair (its counts are a permutation of `[n]`) whose codeword has length `shLen n n = 0`, so it is `[(n, [])]`: one codeword, of length 0. It is prefix-free; its Kraft sum at level 0 is 1; its cost is 0; the floor `n^n ≤ 2^0 · n^n` holds with equality and the upper side `n^n < 2^n · n^n` holds strictly. DER-501 `prefix_decode_unique` does not apply, because its hypothesis `[] ∉ C` fails: one and two occurrences of the empty codeword both concatenate to the empty string, so the stream does not carry `n`. The coded message is recovered only because the decoder is given `n` with the source, which is a cost excluded above. The Rust checker `code/rust/checks/checks_g07/src/bin/check_source_coding.rs` carries this example as a finite check.
 
 Layer: structural obstruction (1, 2) and operational specification (3, 4, 5). No physical reading.
 
@@ -166,6 +171,7 @@ What is not recovered:
 - The floor is over prefix-free codes (or Kraft length vectors), not over every uniquely decodable code.
 - "Single-shot" here means: one letter is coded at a time, and the cost is summed over the `n` occurrences the source counts. No probabilistic model of a source emitting letters is formalised; `n_i / n` is a relative frequency of a declared list of counts.
 - The codebook is not priced. A code built from the counts must be shared with the decoder, and that cost is outside the measure.
+- Stream decoding is claimed only for codes without the empty codeword (DER-501 `prefix_decode_unique`). `shannon_code_exists` does not state that its codewords are nonempty; for a one-letter source the code is `[[]]`, and only the single-shot reading with an externally known symbol count applies (boundary example, §1).
 - No channel coding, no physical or thermodynamic reading.
 
 Falsification boundary: the receipt fails if a theorem is removed, renamed or gains an axiom. `fixture_kraft_needed` and `fixture_zero_count` show that the Kraft hypothesis and the positivity of counts are used.

@@ -95,6 +95,8 @@ Edges:
 
 - from `DER-106` (motivates_bridge): RungIso carries exhaustion and its transport along an Iso but leaves out how single events change exhaustion of a form.
 
+Contextual relationship with DER-137, typed here and not recorded as an edge. DER-137 (`WitnessedDifference.TwoNessFloor`) carries `holdsTwo_step_keep`: for `stepRung r e = some r'` with `e` neither `admitInst` nor `admitRuleAll`, `HoldsTwo r -> HoldsTwo r'`. Its event hypotheses are those of owed item 2, but its object is a pair of data (`HoldsTwo`), not a form (`Distinguishes r f`). The relationship is therefore one of analogy of shape: a neighbouring step-keep statement on a different object. It is not a partial result for this node, not a proof dependency, and not a bridge that DER-137 motivates; no discharge of an owed item is obtained from it. Alongside it, DER-106 is the one recorded parent (`motivates_bridge`), because it carries the objects `Exhausted` and `Distinguishes` the owed items are about. No DAG edge from DER-137 is added or proposed; the four edge kinds of the DAG (`requires_admission`, `derives`, `motivates_bridge`, `extends_to`) would each say more than this contextual relationship.
+
 No Lean file, module or receipt is attached to this node. Node doc reference: `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
 ## §6. Source Provenance
@@ -117,4 +119,5 @@ None in the Lean names: the six RungIso theorems and `holdsTwo_step_keep` exist 
 
 One structural note on the DAG, not a contradiction. The node's statement cites both DER-106 and
 DER-137 as carrying related results, but its only incoming edge is from DER-106. This is
-consistent with the statement's own remark that DER-137's theorem is not about a form.
+consistent with the statement's own remark that DER-137's theorem is not about a form; the
+contextual relationship is typed in §5 and no proof-dependency edge is implied.

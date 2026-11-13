@@ -9,9 +9,10 @@ dimension counts `8M` and `4M - 1`, the degree tally of the recorded
 multiplicities, and two cross-multiplications of recorded absolute values.
 
 This file does not build the response matrix and does not derive a
-characteristic polynomial. The Python module
-`code/trotter_characteristic_polynomials.py` is the calculator for those
-matrices.
+characteristic polynomial. The Rust module
+`code/rust/src/wdp_quantum_supplements/trotter_poly.rs` (and the check
+`trotter_characteristic_polynomials` of crate checks_g02) is the calculator for
+those matrices.
 
 Dependencies: Lean-distribution core only.
 -/
