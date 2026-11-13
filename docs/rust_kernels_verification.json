@@ -5,8 +5,8 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "61d3e50c3f16e7359f371ecb5372c77efa078cc4d31542d7058829cd77fd6d1f",
-    "code/rust/src/lib.rs": "7708641a1a2f9f151bc73c5a69c5820d173f764de09831c6f5ddcc324ba39994",
+    "code/rust/Cargo.toml": "aeeeaba4c52b3374e680b9d9c31b6599d4ed76b32f47452e7bbea475ee56a00c",
+    "code/rust/src/lib.rs": "7c5a99e547b07720c81f92422ad9ea77dee8b48fdd79b32ac3b3997234accb2b",
     "code/rust/tests/unit/test_kernels_unit.rs": "4dbfc6490f632ee847b456f139616931adacc9696c2f9f2547db9b45b67f3d2b",
     "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
     "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e",
@@ -21,23 +21,24 @@
     "replay_admission_ledger"
   ],
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
-  "predecessor": "docs/rust_kernels_verification_history/rust_kernels_verification.at_9297a5b3.json",
-  "recorded_run": {
+  "recorded": {
+    "date": "2026-11-13",
+    "on_top_of_commit": "faaec87587a83c6eed68491058d0764e91b82f5a",
+    "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
-      "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_codex_kernels",
-      "cargo test --offline --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels"
+      "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
+      "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
     ],
-    "environment": {
-      "CARGO_INCREMENTAL": "0",
-      "CARGO_PROFILE_DEV_DEBUG": "0"
-    },
-    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "environment": "Windows; CARGO_INCREMENTAL=0; CARGO_PROFILE_DEV_DEBUG=0; CARGO_PROFILE_TEST_DEBUG=0; committed-byte checkout",
     "exit_status": {
       "debug": 0,
       "release": 0
     },
-    "recorded_at": "2026-11-13",
-    "attestation": "SELF_REPORTED: both runs passed on the working tree of the PR #75 integration candidate before commit; the commit SHA is the one that adds this file.",
-    "file_coverage_note": "file_sha256 binds only the six files listed. It does not cover code/rust/src/spine/ or code/rust/tests/spine/; those are exercised by the same cargo test runs (targets spine_floor, spine_distinction, spine_supply) but are not digest-bound here."
+    "note": "Integration review of exactly the four test targets whose files are bound here. The six hashes bind only their named files, not every Rust module or test suite. Original PR slice suites were checked separately on their reviewed heads. This source receipt is not a commit-bound gated-execution receipt."
+  },
+  "supersedes": {
+    "path": "docs/rust_kernels_verification_history/at_faaec87587a8.json",
+    "sha256": "1d9601b73a5464f37bf6edf0cb21c7d9591fd3db54e9b742463297874c5b0799",
+    "why": "Combined sibling module exports / test registration; prior receipt preserved unchanged."
   }
 }

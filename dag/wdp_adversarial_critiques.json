@@ -515,7 +515,7 @@
     },
     "TFQ-0571": {
       "soundness": "Verified across 27 Lean theorem(s) in WitnessedDifference.WdpBatch2 with zero sorry and zero Classical.choice. Formalizes Wdp Out 1 Sharp Observer Completion over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
-      "prose_vs_code": "Mathematical derivation paper for TFQ-0571 (PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION) aligns with constructive declarations in WitnessedDifference.WdpBatch2 and executable Python checks in code/python/src/wdp/observer_completion.py.",
+      "prose_vs_code": "Corrected 2026-11-13. The earlier node statement and paper gave a joint completion dimension dim(R + B_1) - dim((R cap B_1) cap ker O_0); no cited theorem has that conclusion, and it is kept as an unsupported claim in the DAG discrepancy_record and the paper's section 1.2a. The Lean results are over a supplied dimension package: sharp_joint_completion_lower_bound (dimK - dimKB + dimRKB <= m under its hypotheses) and sharp_observer_completion_formula_gen_wdp_70, which assumes attainment (hAttained) and does not establish that an optimal completion exists. The Rust in code/rust/src/presentation/observers/histories.rs mirrors those Lean statements.",
       "boundaries_assumptions": "Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.",
       "missing_unit": "Unit: (1) Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.WdpBatch2; (2) Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/observer_completion.py.",
       "missing_integration": "Integration: Seam test verifying composition between TFQ-0571 (PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION) and adjacent stage derivations.",
@@ -3707,6 +3707,15 @@
       "missing_integration": "Integration: seam between descends_iff_lumpable and ClassicalPackage lumpability fixtures (TFQ-0687) by instantiating the general statement on those tables; seam between population_action and the PFP population_shadow.rs fixtures replayed from Lean values.",
       "missing_e2e": "End-to-End: receipt regeneration for docs/wdp_shadow_phase_blind_descent_verification.json and a single exporter that feeds the Lean fixture values (337/288, 196, D = [[2,1],[1,3]]) to the Python check instead of two independent recomputations.",
       "missing_mutation": "Mutation: 42 statement mutations fail to compile (tests/test_shadow_phase_blind_descent_mutations.py), each with the declaration where the first error must land: 11 decide mutants on finite fixtures and 31 refute mutants, each refute mutant with an example (H : mutated statement) : False compiled against the unmutated module. Every key theorem has at least one mutant (38 of 38 key theorems named as the first-error declaration). Covered forms: 'always descends' for the Int, Z[i] and lumpability criteria; dropped hypotheses of every main theorem with hypotheses (contraction, rays, equal totals, sparsity, weak decoherence, Hermitian residual, mixtures, weight totals, local instruments, signed bound, Markov descent and forgetting); wrong factors (Rademacher, phase readout, inner product, forget law, signed bound N for 2N); off-diagonals kept in dephasing; the zero clause dropped in the unit-factor statement; flipped fixtures. Not yet covered: mutations of the infrastructure lemmas (fsum, fprod, fnSum algebra) and of the bookkeeping lemmas report_state_iff, blockRow_row_mass and lumpT_descends except through the theorems that use them; the mutation of the sum convention inside forget_law (the order swap is ill-typed at unequal sizes)."
+    },
+    "DER-600": {
+      "soundness": "66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt docs/omega_codex_presentation_verification.json).",
+      "prose_vs_code": "code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a declared enumeration (37380 cases); behavioral.rs and rewriting.rs are adapters for DER-39 and DER-89 only. Rust operation counts are counts of that code, not Lean theorems.",
+      "boundaries_assumptions": "Finite carriers Fin n and Fin m, a finite context list cs, decidable readout equality; Same needs cs to list every context. lookupBudget is a supplied accounting expression and price_total an inequality about it, not a measured count. The coarsest-compression theorem takes a section as data. No lower bound on the n*m price.",
+      "missing_unit": "Unit: Rust sameness tests on carriers above 3 states with 2 or more contexts.",
+      "missing_integration": "Integration: a seam test instantiating Presentation for the DER-40 and DER-41 systems.",
+      "missing_e2e": "End-to-End: a gated real-Lean mutation suite for OmegaCodex.Presentation with a schema/2 receipt.",
+      "missing_mutation": "Mutation: real-Lean statement mutants of decideSame_correct, price_rounds and distinguishing_word_lt that elaborate and are rejected."
     },
     "DER-400": {
       "soundness": "Verified across 37 Lean theorems in WitnessedDifference.LocatedCellPrices (27 with no axiom, 10 with propext; no Classical.choice). Each of the four cells into Bl, quantified over every Setting, is stated as equivalent to BoolComp, and BoolComp as EM together with UniqueChoiceBool. These are prices. No cell is derived free, none is refuted, and priced is not independent: no statement that the principles lack a derivation in the host is carried (OWE-200).",
@@ -18918,6 +18927,39 @@
         "Lean theorem removal tests on WitnessedDifference.ShadowPhaseBlindDescent."
       ],
       "id": "DER-263"
+    },
+    "DER-600": {
+      "id": "DER-600",
+      "code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
+      "current_coverage": {
+        "lean_theorems_count": 66,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/sameness.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Rust sameness tests on larger carriers with several contexts."
+      ],
+      "missing_integration_tests": [
+        "Seam tests instantiating Presentation for DER-40 and DER-41.",
+        "Receipt integration on docs/omega_codex_presentation_verification.json through the gated recorder."
+      ],
+      "missing_end_to_end_tests": [
+        "A gated real-Lean mutation suite for OmegaCodex.Presentation, recorded with schema/2 and replayed."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of decideSame_correct, price_rounds and distinguishing_word_lt."
+      ]
     },
     "DER-400": {
       "id": "DER-400",

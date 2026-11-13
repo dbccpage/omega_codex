@@ -501,5 +501,8 @@ pub mod gauge_selection;
 pub mod wdp_genesis_bridges;
 pub mod wdp_quantum_supplements;
 pub mod wdp_standalone_calculi;
-/// Codex spine kernels, rung by rung (docs/codex_spine.md).
+
+/// Rung 5 (Presentation) kernels; see docs/codex_spine.md.
+pub mod presentation;
+
 pub mod spine;

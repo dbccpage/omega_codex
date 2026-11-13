@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 502 nodes: 319 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
+The DAG has 503 nodes: 320 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ The DAG has 502 nodes: 319 on the seven rungs, 183 in bands off the ladder, 0 un
 | 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 27 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 53 | 12 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 51 | 9 |
-| 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | partly met | 43 | 4 |
+| 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 44 | 4 |
 | 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 44 | 15 |
 | 7 | Own language | The Omega engine builds from the Codex alone. | not met | 20 | 14 |
 
@@ -79,11 +79,11 @@ What it costs to tell things apart: probes, capacity, coding, readouts.
 Presentations, compressed presentations, emission, quotients and normal forms.
 
 - Exit test: For two presentations of one thing, sameness is decided or the price of deciding it is stated.
-- Status: partly met.
-- Forced, given the admissions: Coarsest behavioural quotient (DER-39), congruence completion as initial (DER-40), Newman's lemma and normal-form quotient (DER-89), faithful representation transport (DER-41).
+- Status: met for finite presentations over a finite context list with decidable readout equality.
+- Forced, given the admissions: Coarsest behavioural quotient (DER-39), congruence completion as initial (DER-40), Newman's lemma and normal-form quotient (DER-89), faithful representation transport (DER-41); for finite presentations, a finite context list and decidable readout equality, sameness decided by refinement, stable within n*m - 1 rounds with any difference on a word shorter than n*m (DER-600).
 - Admitted: The carrier of each presentation and its observer; completions and limits (OWE-10, OWE-47, OWE-48, OWE-49).
-- Missing: A single definition of presentation, compressed presentation and emission that these nodes share. Each node carries its own.
-- Derived nodes (43): DER-37, DER-39, DER-40, DER-41, DER-44, DER-59, DER-66, DER-67, TFQ-0597, TFQ-0571, TFQ-0573, TFQ-0575, TFQ-0556, TFQ-0322, TFQ-0323, TFQ-0324, TFQ-0628, TFQ-0635, TFQ-0636, TFQ-0637, TFQ-0638, TFQ-0642, TFQ-0643, TFQ-0644, TFQ-0645, TFQ-0655, TFQ-0656, TFQ-0657, TFQ-0658, TFQ-0662, TFQ-0663, TFQ-0664, TFQ-0666, TFQ-0677, TFQ-0701, DER-89, DER-118, DER-158, DER-163, DER-174, DER-175, DER-176, DER-177
+- Missing: For the exit test on finite presentations, nothing. Qualifications: the lookup figure is a supplied accounting expression (lookupBudget, price_total), not a measured count or runtime result; no lower bound on the n*m price; the coarsest-compression theorem takes a section as data. Infinite presentations are not decided. Completions and limits stay admitted (OWE-10, OWE-47, OWE-48, OWE-49).
+- Derived nodes (44): DER-37, DER-39, DER-40, DER-41, DER-44, DER-59, DER-66, DER-67, TFQ-0597, TFQ-0571, TFQ-0573, TFQ-0575, TFQ-0556, TFQ-0322, TFQ-0323, TFQ-0324, TFQ-0628, TFQ-0635, TFQ-0636, TFQ-0637, TFQ-0638, TFQ-0642, TFQ-0643, TFQ-0644, TFQ-0645, TFQ-0655, TFQ-0656, TFQ-0657, TFQ-0658, TFQ-0662, TFQ-0663, TFQ-0664, TFQ-0666, TFQ-0677, TFQ-0701, DER-89, DER-118, DER-158, DER-163, DER-174, DER-175, DER-176, DER-177, DER-600
 - Owed nodes (4): OWE-10, OWE-47, OWE-48, OWE-49
 
 ## Rung 6. Identity of presentations

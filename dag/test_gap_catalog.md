@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 502 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 503 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 502 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 503 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 502 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 503 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 502 | 100.0% |
-| Unconditionally Perfected Nodes | 404 | 80.5% |
+| Total Derivation DAG Nodes Audited | 503 | 100.0% |
+| Unconditionally Perfected Nodes | 405 | 80.5% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 92 | 18.3% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.4% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2269 | N/A |
-| Total Missing Integration Test Prescriptions | 1790 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1763 | N/A |
-| Total Missing Mutation Test Prescriptions | 1880 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7702** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2271 | N/A |
+| Total Missing Integration Test Prescriptions | 1793 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1765 | N/A |
+| Total Missing Mutation Test Prescriptions | 1882 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7711** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 5 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
@@ -4116,7 +4116,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (41 Nodes)
+### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (42 Nodes)
 
 #### `DER-06` — WDP-CH01-MINIMAL-SEPARATION-REGIME4: Pruned 4-Tuple Regime4, Mention Irrelevance, Permutation Invariance, and Kernel Bridge
 
@@ -4922,7 +4922,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in WitnessedDifference.Source25PairTransport. Formalizes pair transport along paid traces. Vulnerability: Zero dedicated Python...
 - Prose vs code gap: Prose claims rigorous pair transport along paid operational traces. Lean code checks transport invariance under pre-paid hypotheses....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4971,7 +4970,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.BehavioralQuotient. Formalizes behavioral quotients on finite words. Vulnerability: Zero dedicated Pytho...
 - Prose vs code gap: Prose describes behavioral quotients on operational languages. Lean code demonstrates Nerode-style equivalence on finite word lists....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -5020,7 +5018,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 14 Lean theorems in WitnessedDifference.ContextReflection. Formalizes kernel refinement under context reflection. Vulnerability: Zero dedicated ...
 - Prose vs code gap: Prose claims context reflection refines observer kernels. Lean theorems establish kernel inclusion relations under context mapping....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -5069,7 +5066,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 20 Lean theorems in WitnessedDifference.FaithfulRepresentation. Establishes profile injectivity for faithful representations. Vulnerability: Zer...
 - Prose vs code gap: Prose claims faithful representation profile injectivity as a general property. Lean formalization establishes injectivity conditionally on representation faith...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -5167,7 +5163,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.OriginalGenesisObserver. Formalizes the six-field observer signature. Vulnerability: Zero dedicated Pyth...
 - Prose vs code gap: Prose presents the six-field signature as the constitutional observer specification. Lean code defines the structure and demonstrates field preservation across ...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -6138,6 +6133,45 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+
+---
+
+#### `DER-600` — CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED: One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 66 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/tests/presentation/observers.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt docs/omega_codex_presentation_verifi...
+- Prose vs code gap: code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a d...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt docs/omega_codex_presentation_verification.json).
+- *Prose vs Code*: code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a declared enumeration (37380 cases); behavioral.rs and rewriting.rs are adapters for DER-39 and DER-89 only. Rust operation counts are counts of that code, not Lean theorems.
+- *Boundaries & Assumptions*: Finite carriers Fin n and Fin m, a finite context list cs, decidable readout equality; Same needs cs to list every context. lookupBudget is a supplied accounting expression and price_total an inequality about it, not a measured count. The coarsest-compression theorem takes a section as data. No lower bound on the n*m price.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M3_step_history_dynamics'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Rust sameness tests on carriers above 3 states with 2 or more contexts.
+- [Adversary 2 - Mechanization] Rust sameness tests on larger carriers with several contexts.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] a seam test instantiating Presentation for the DER-40 and DER-41 systems.
+- [Adversary 2 - Mechanization] Seam tests instantiating Presentation for DER-40 and DER-41.
+- [Adversary 2 - Mechanization] Receipt integration on docs/omega_codex_presentation_verification.json through the gated recorder.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] a gated real-Lean mutation suite for OmegaCodex.Presentation with a schema/2 receipt.
+- [Adversary 2 - Mechanization] A gated real-Lean mutation suite for OmegaCodex.Presentation, recorded with schema/2 and replayed.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] real-Lean statement mutants of decideSame_correct, price_rounds and distinguishing_word_lt that elaborate and are rejected.
+- [Adversary 2 - Mechanization] Real-Lean statement mutants of decideSame_correct, price_rounds and distinguishing_word_lt.
 
 ---
 
@@ -9913,7 +9947,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 27 Lean theorems in ObserverAdapterCompleteness.lean. Establishes that sectioned sort maps have constructive sections and that fiber-constant pr...
 - Prose vs code gap: Prose asserts observer adapter completeness across broad observation domains. Lean formalization assumes an explicit retraction map (section) is provided as a h...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -9922,7 +9955,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Identity observer; empty fibers; constant functions. Unstated assumption: target observation sorts have decidable equality.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family'].
 
@@ -10249,7 +10282,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 26 Lean theorems in FiniteConstraintRepresentation.lean. Formalizes constructive sheaf gluing for constraints over explicitly covered finite sco...
 - Prose vs code gap: Prose claims canonical evaluation embedding and comprehensive constraint representation. Lean code models finite tables with list lookups and decidable row equa...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M2_indexed_context_family'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -10258,7 +10290,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Empty cover; singleton scope; disjoint scopes. Unstated assumption: all constraint evaluations terminate in finite time.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M2_indexed_context_family'].
 
@@ -10297,7 +10329,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in DyadicPresentation.lean. Formalizes dyadic level orders (2^n), binary inclusion maps, and arithmetic residue pairing across ...
 - Prose vs code gap: Prose claims projective limits of refinement towers and compatible cochains. Lean code establishes integer inequalities and modulo arithmetic laws between level...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -10306,7 +10337,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Level 0 (single point); level 1 (binary); level n -> infinity (unformalized). Unstated assumption: refinement steps are dyadic (branching factor 2).
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -12202,7 +12233,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 27 Lean theorems in FiniteToContinuum.DyadicCharacterStabilization under propext and Quot.sound, no Classical.choice; the statement mutants in t...
 - Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -12211,7 +12241,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
@@ -12253,7 +12283,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 12 Lean theorems in FiniteToContinuum.DyadicDualThreads under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_f...
 - Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -12262,7 +12291,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
@@ -14136,12 +14165,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 27 Lean theorem(s) in WitnessedDifference.WdpBatch2 with zero sorry and zero Classical.choice. Formalizes Wdp Out 1 Sharp Observer Completion ov...
-- Prose vs code gap: Mathematical derivation paper for TFQ-0571 (PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION) aligns with constructive declarations in WitnessedDifference.WdpBatch2 and ...
+- Prose vs code gap: Corrected 2026-11-13. The earlier node statement and paper gave a joint completion dimension dim(R + B_1) - dim((R cap B_1) cap ker O_0); no cited theorem has t...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Verified across 27 Lean theorem(s) in WitnessedDifference.WdpBatch2 with zero sorry and zero Classical.choice. Formalizes Wdp Out 1 Sharp Observer Completion over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
-- *Prose vs Code*: Mathematical derivation paper for TFQ-0571 (PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION) aligns with constructive declarations in WitnessedDifference.WdpBatch2 and executable Python checks in code/python/src/wdp/observer_completion.py.
+- *Prose vs Code*: Corrected 2026-11-13. The earlier node statement and paper gave a joint completion dimension dim(R + B_1) - dim((R cap B_1) cap ker O_0); no cited theorem has that conclusion, and it is kept as an unsupported claim in the DAG discrepancy_record and the paper's section 1.2a. The Lean results are over a supplied dimension package: sharp_joint_completion_lower_bound (dimK - dimKB + dimRKB <= m under its hypotheses) and sharp_observer_completion_formula_gen_wdp_70, which assumes attainment (hAttained) and does not establish that an optimal completion exists. The Rust in code/rust/src/presentation/observers/histories.rs mirrors those Lean statements.
 - *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -21371,7 +21400,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 27 Lean theorems in FiniteToContinuum.FiniteCyclicDuality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test...
 - Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -21380,7 +21408,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
@@ -21422,7 +21450,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in FiniteToContinuum.CharacterOrthogonality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/t...
 - Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -21431,7 +21458,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
@@ -23992,6 +24019,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
 | `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 32 | NO | 3 | 4 | 2 | 4 | **13** |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-600` | `CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 66 | NO | 2 | 3 | 2 | 2 | **9** |
 | `DER-400` | `LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 37 | NO | 4 | 4 | 2 | 3 | **13** |
 | `DER-401` | `TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 34 | NO | 4 | 4 | 3 | 4 | **15** |
 | `DER-402` | `POINTING-EXTRACTION-UNIQUE-CHOICE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 14 | NO | 4 | 4 | 2 | 4 | **14** |

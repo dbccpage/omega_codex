@@ -22,6 +22,7 @@ pub fn status_text(status: &str) -> Option<&'static str> {
     match status {
         "MET_WITH_PRICED_EXCLUDED_MIDDLE" => Some("met, with the price of excluded middle stated"),
         "MET_WITH_BORROWED_TWO" => Some("met, with two-ness borrowed from the host"),
+        "MET_FOR_FINITE" => Some("met for finite presentations over a finite context list with decidable readout equality"),
         "PARTLY_MET" => Some("partly met"),
         "NOT_MET" => Some("not met"),
         _ => None,
