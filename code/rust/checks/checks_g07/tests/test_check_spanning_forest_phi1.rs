@@ -1,5 +1,5 @@
 //! Tests for the check_spanning_forest_phi1 module. FINITE_COMPUTATION, PFP@8050c66.
-//! The tests that need the reference solver are built only with the `wdp` feature.
+//! The reference solver is `omega_codex_kernels::wdp::exact_quotient_l1`.
 
 use checks_g07::check_spanning_forest_phi1 as m;
 use m::{rat, Claims};
@@ -37,7 +37,6 @@ fn oracle_refusals_without_reference() {
     assert_eq!(m::oracle(&[0, 0, 1], &e, &[1, 1, 1], &c, m::DEFAULT_BUDGET).unwrap_err().code, "R_SCHEMA");
 }
 
-#[cfg(feature = "wdp")]
 mod with_reference {
     use super::*;
     use checks_g07::pyjson::J;

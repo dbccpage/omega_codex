@@ -9,14 +9,12 @@ autotests = false
 # The grp_* features exist only so that the modules could be written and built
 # independently; the default build has all of them.
 [features]
-default = ["grp_a", "grp_b", "grp_c", "grp_d", "grp_e", "wdp"]
+default = ["grp_a", "grp_b", "grp_c", "grp_d", "grp_e"]
 grp_a = []
 grp_b = []
 grp_c = []
 grp_d = []
 grp_e = []
-# Adds the cross-check of check_spanning_forest_phi1 against the ported WDP kernel.
-wdp = ["dep:omega_codex_kernels", "omega_codex_kernels/port_wdp"]
 
 [dependencies]
 codex_check_common = { path = "../common" }
@@ -28,7 +26,7 @@ num-bigint = "0.4"
 num-rational = "0.4"
 num-traits = "0.2"
 num-integer = "0.1"
-omega_codex_kernels = { path = "../..", optional = true }
+omega_codex_kernels = { path = "../.." }
 
 [[bin]]
 name = "check_probe_acquisition_census"

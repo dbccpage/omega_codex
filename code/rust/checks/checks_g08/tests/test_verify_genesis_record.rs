@@ -146,3 +146,35 @@ fn helpers_on_fixed_text() {
     let doc = "intro\n```text\r\none\r\n```\nmid ```text\n```text\ntwo\n``` inside\nmore\n```\n";
     assert_eq!(verifier::protocol_prompts(doc), ["one\r\n", "two\n"]);
 }
+
+fn git_in(dir: &Path, args: &[&str]) {
+    let out = Command::new("git").arg("-C").arg(dir).args(args).output().unwrap();
+    assert!(out.status.success(), "git {args:?}: {}", String::from_utf8_lossy(&out.stderr));
+}
+
+/// A `.env` that git ignores is not in the repository and is not read; the same file, once
+/// git no longer ignores it, is refused. A copy that is not a git work tree is scanned whole.
+#[test]
+fn test_git_ignored_env_file_is_skipped_and_an_unignored_one_refused() {
+    let tmp = copied_record();
+    std::fs::write(tmp.path().join(".env"), b"LOCAL_SETTING=1\n").unwrap();
+    // not a git work tree: every file is scanned
+    assert!(verifier::git_ignored_paths(tmp.path()).unwrap().is_empty());
+    assert_eq!(verifier::verify(tmp.path()).unwrap_err(), "Credential file in repository");
+
+    git_in(tmp.path(), &["init", "-q"]);
+    std::fs::write(tmp.path().join(".gitignore"), b".env\n").unwrap();
+    let ignored = verifier::git_ignored_paths(tmp.path()).unwrap();
+    assert!(ignored.contains(".env"), "{ignored:?}");
+    assert_eq!(verifier::verify(tmp.path()).unwrap()["verified"], J::Bool(true));
+
+    // an ignored directory is skipped as a whole, a credential shape outside it is still found
+    std::fs::create_dir_all(tmp.path().join("local/cache")).unwrap();
+    std::fs::write(tmp.path().join("local/cache/.env"), b"X=1\n").unwrap();
+    std::fs::write(tmp.path().join(".gitignore"), b".env\nlocal/\n").unwrap();
+    assert!(verifier::git_ignored_paths(tmp.path()).unwrap().contains("local/"));
+    assert_eq!(verifier::verify(tmp.path()).unwrap()["verified"], J::Bool(true));
+
+    std::fs::write(tmp.path().join(".gitignore"), b"local/\n").unwrap();
+    assert_eq!(verifier::verify(tmp.path()).unwrap_err(), "Credential file in repository");
+}

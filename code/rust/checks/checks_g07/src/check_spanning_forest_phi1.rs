@@ -51,8 +51,7 @@
 //! anything about the idempotent projection P_S of the source (not carried). DAG node
 //! DER-51 (lean4/WitnessedDifference/Obstruction.lean).
 //!
-//! The oracle is always built; the comparison with the reference solver, and so the check
-//! itself, needs the crate feature `wdp`.
+//! The reference solver is `omega_codex_kernels::wdp::exact_quotient_l1`.
 //!
 //! AuthorityEffect: None; finite rational check.
 
@@ -280,10 +279,8 @@ pub fn compare(oracle_value: &Rat, reference_value: &Rat) -> Result<bool, Refusa
     Ok(true)
 }
 
-#[cfg(feature = "wdp")]
 pub use with_reference::*;
 
-#[cfg(feature = "wdp")]
 mod with_reference {
     use super::*;
     use crate::check_complexity_small_instances::pyrandom::{PyRandom, P_0_5, P_0_6};
@@ -535,10 +532,3 @@ mod with_reference {
     }
 }
 
-/// Without the `wdp` feature there is no reference solver to compare with: nothing is
-/// checked, and the exit code is 2.
-#[cfg(not(feature = "wdp"))]
-pub fn main() -> i32 {
-    eprintln!("check_spanning_forest_phi1: built without the `wdp` feature, so the reference solver exact_quotient_l1 is absent; nothing was checked");
-    2
-}

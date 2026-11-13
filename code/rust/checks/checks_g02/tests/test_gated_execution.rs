@@ -6,11 +6,8 @@
 //! Three groups:
 //! * `repository_audit` (always built): the committed audit, DAG and gap catalog keep
 //!   presence, gating and execution apart. Reads JSON only.
-//! * `gated_execution` and `gap_catalog_split`, behind the off-by-default feature
-//!   `gated_execution`: they call the receipt reader of crate checks_g07 and the catalog
-//!   functions of crate checks_g05. To enable, add to Cargo.toml
-//!   `checks_g05 = { path = "../checks_g05" }` and `checks_g07 = { path = "../checks_g07" }`
-//!   and build with `--features gated_execution`.
+//! * `gated_execution` and `gap_catalog_split`: they call the receipt reader of crate
+//!   checks_g07 and the catalog functions of crate checks_g05 (both dependencies of this crate).
 //!
 //! Differences from the Python test:
 //! * the fixture check is a Rust test file and the suite run is a stand-in (the `run` hook of
@@ -29,7 +26,6 @@
 use codex_check_common::{read_json, repo_path};
 use serde_json::{json, Value};
 
-#[cfg(feature = "gated_execution")]
 mod gated_execution {
     use checks_g02::tempdir::TempDir;
     use checks_g07::gated_execution as ge;
@@ -460,7 +456,6 @@ mod gated_execution {
     }
 }
 
-#[cfg(feature = "gated_execution")]
 mod gap_catalog_split {
     use checks_g05::jsonw::J;
     use checks_g05::jsonx;
@@ -553,7 +548,6 @@ fn catalog() -> Value {
     read_json("dag/test_gap_catalog.json").unwrap()
 }
 
-#[cfg_attr(not(feature = "gated_execution"), allow(dead_code))]
 fn string_list(v: &Value) -> Vec<String> {
     v.as_array().map(|a| a.iter().filter_map(Value::as_str).map(str::to_string).collect()).unwrap_or_default()
 }

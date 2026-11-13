@@ -4,6 +4,7 @@
 //! All stated results are computed over integers, bit masks or `BigRational`; the only
 //! floating point is the one-decimal percentage column of the audit's Markdown table.
 
+pub mod audit_deps;
 pub mod cli;
 pub mod exact;
 pub mod f2_degree_tower;

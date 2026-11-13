@@ -1,4 +1,3 @@
-#![cfg(feature = "x_g06")]
 //! Tests for `check_shadow_descent` (`checks_g06::shadow_descent`): population shadows of
 //! finite channels, the measure-and-prepare lift, phase averaging, the decoherence
 //! functional and Gaussian preimages of simplex points. FINITE_COMPUTATION.

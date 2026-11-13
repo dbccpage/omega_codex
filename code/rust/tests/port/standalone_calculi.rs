@@ -1,4 +1,3 @@
-#![cfg(feature = "port_sc")]
 //! Port of the Python tests for `wdp.standalone_calculi`:
 //! unit/test_standalone_calculi_unit.py, unit/test_receipt_verifier_evidence_boundary.py,
 //! integration/test_m5_standalone_calculi_pipeline.py, integration/test_m5_lean_receipt_parity.py,

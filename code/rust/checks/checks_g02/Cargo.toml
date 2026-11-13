@@ -12,11 +12,6 @@ num-bigint = "0.4"
 num-rational = "0.4"
 num-traits = "0.2"
 num-integer = "0.1"
-
-# Off by default: tests written against sibling check crates that this crate does not
-# depend on yet. Enabling one needs the matching dependency added by hand (see the
-# header of the test file that names the feature).
-[features]
-gated_execution = []
-dag_validator = []
-owe12 = []
+checks_g03 = { path = "../checks_g03" }
+checks_g05 = { path = "../checks_g05" }
+checks_g07 = { path = "../checks_g07" }

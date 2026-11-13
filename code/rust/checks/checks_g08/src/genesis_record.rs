@@ -8,8 +8,9 @@
 //! report `answers.md` against a reconstruction from the plan and the responses; the saved
 //! conversations; audit and source-chat coverage counts; the inventory and archive against
 //! the first published Git snapshot; and the absence of credential-shaped strings and
-//! `.env` files under the root. That last scan leaves out `.git` and, unlike the Python
-//! verifier this replaces, directories marked as build caches by a `CACHEDIR.TAG` file.
+//! `.env` files under the root. That last scan leaves out `.git`, directories marked as build
+//! caches by a `CACHEDIR.TAG` file, and the paths git ignores (`git ls-files --ignored`): a
+//! git-ignored file, such as a local `.env`, is not in the repository.
 //!
 //! Three small finite checks are kept with their original scope: exclusive-or commutes on
 //! the four bit pairs, each of three axioms can be deleted with the other two holding in a
@@ -176,6 +177,42 @@ fn walk_files(dir: &Path, repository_scan: bool, out: &mut Vec<PathBuf>) -> Resu
     Ok(())
 }
 
+
+/// The paths under `root` that git ignores (`.gitignore`, `.git/info/exclude`, the global
+/// excludes file), relative to `root` with `/` separators; an ignored directory is listed
+/// once, with a trailing `/`. A git-ignored file is not in the repository, so the
+/// credential scan does not read it. Empty when `root` is not the top level of a git work
+/// tree (a copied record, for instance): then every file is scanned.
+pub fn git_ignored_paths(root: &Path) -> Result<BTreeSet<String>, String> {
+    let git = |args: &[&str]| Command::new("git").arg("-C").arg(root).args(args).output();
+    let top = match git(&["rev-parse", "--show-toplevel"]) {
+        Ok(out) if out.status.success() => String::from_utf8_lossy(&out.stdout).trim().to_string(),
+        _ => return Ok(BTreeSet::new()),
+    };
+    match (std::fs::canonicalize(&top), std::fs::canonicalize(root)) {
+        (Ok(a), Ok(b)) if a == b => {}
+        _ => return Ok(BTreeSet::new()),
+    }
+    let out = git(&["ls-files", "-z", "--others", "--ignored", "--exclude-standard", "--directory"])
+        .map_err(|e| format!("git: {e}"))?;
+    if !out.status.success() {
+        return Err(format!("git ls-files: {}", String::from_utf8_lossy(&out.stderr).trim()));
+    }
+    Ok(out.stdout.split(|b| *b == 0).filter(|p| !p.is_empty()).map(|p| String::from_utf8_lossy(p).into_owned()).collect())
+}
+
+/// True when `path` (under `root`) is one of `ignored` or lies in an ignored directory.
+fn is_git_ignored(root: &Path, path: &Path, ignored: &BTreeSet<String>) -> bool {
+    if ignored.is_empty() {
+        return false;
+    }
+    let Ok(rel) = path.strip_prefix(root) else { return false };
+    let rel: Vec<String> = rel.components().map(|c| c.as_os_str().to_string_lossy().into_owned()).collect();
+    (1..=rel.len()).any(|n| {
+        let prefix = rel[..n].join("/");
+        (n == rel.len() && ignored.contains(&prefix)) || ignored.contains(&format!("{prefix}/"))
+    })
+}
 const CREDENTIAL_PREFIXES: [&[u8]; 4] = [b"sk-or-v1-", b"sk-proj-", b"ghp_", b"github_pat_"];
 
 /// True when the bytes hold one of the credential prefixes followed by at least 20
@@ -387,7 +424,8 @@ pub fn verify(root: &Path) -> Result<J, String> {
     // Reject accidental plaintext credentials without displaying candidate values.
     let mut everything = Vec::new();
     walk_files(&root, true, &mut everything)?;
-    for path in &everything {
+    let ignored = git_ignored_paths(&root)?;
+    for path in everything.iter().filter(|p| !is_git_ignored(&root, p, &ignored)) {
         let name = path.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
         check(name != ".env" && name != ".env.local", "Credential file in repository")?;
         match std::fs::read(path) {

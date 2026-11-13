@@ -494,16 +494,10 @@ pub fn replay_admission_ledger(events: &[LedgerEvent], budget: u64) -> Result<Re
     })
 }
 
-// Ported from code/python (2026-11-12). Feature gates are temporary while the port lands.
-#[cfg(feature = "port_wdp")]
+// Ported from code/python (2026-11-12).
 pub mod wdp;
-#[cfg(feature = "port_po")]
 pub mod po;
-#[cfg(feature = "port_po")]
 pub mod gauge_selection;
-#[cfg(feature = "port_gb")]
 pub mod wdp_genesis_bridges;
-#[cfg(feature = "port_qs")]
 pub mod wdp_quantum_supplements;
-#[cfg(feature = "port_sc")]
 pub mod wdp_standalone_calculi;

@@ -1,4 +1,3 @@
-#![cfg(feature = "port_gb")]
 //! Port of the genesis-bridge parts of the code/python tests:
 //! unit/test_genesis_bridges_unit.py, integration/test_m5_genesis_bridges_pipeline.py,
 //! e2e/test_e2e_m5_genesis_to_wdp_boundary.py (steps 1-4; the LP step belongs to

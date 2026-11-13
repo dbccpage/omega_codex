@@ -10,7 +10,6 @@
 //! Each module documents what it reconstructs, what it changes, and what it drops.
 //! A passing check here is a statement about the finite inputs it evaluated.
 //! AuthorityEffect: None.
-#![cfg(feature = "port_wdp")]
 
 pub mod canonical_chapters;
 pub mod chapters;

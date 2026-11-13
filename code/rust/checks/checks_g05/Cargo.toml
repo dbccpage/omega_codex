@@ -6,17 +6,12 @@ description = "Repository checks ported from the root Python scripts (group 05):
 
 # The grp_* features exist only so that the modules could be written and built
 # independently; the default build has all of them.
-# The x_* features enable tests of checks that live in sibling crates (the Python tests
-# of group 05 covered scripts of groups 03, 06 and 08); each pulls that crate in.
 [features]
-default = ["grp_a", "grp_b", "grp_c", "grp_d", "x_g03", "x_g06", "x_g08"]
+default = ["grp_a", "grp_b", "grp_c", "grp_d"]
 grp_a = []
 grp_b = []
 grp_c = []
 grp_d = []
-x_g03 = ["dep:checks_g03"]
-x_g06 = ["dep:checks_g06"]
-x_g08 = ["dep:checks_g08"]
 
 [dependencies]
 codex_check_common = { path = "../common" }
@@ -27,6 +22,6 @@ num-rational = "0.4"
 num-traits = "0.2"
 num-integer = "0.1"
 omega_codex_kernels = { path = "../.." }
-checks_g03 = { path = "../checks_g03", optional = true }
-checks_g06 = { path = "../checks_g06", optional = true, default-features = false, features = ["m_shadow_descent"] }
-checks_g08 = { path = "../checks_g08", optional = true }
+checks_g03 = { path = "../checks_g03" }
+checks_g06 = { path = "../checks_g06" }
+checks_g08 = { path = "../checks_g08" }

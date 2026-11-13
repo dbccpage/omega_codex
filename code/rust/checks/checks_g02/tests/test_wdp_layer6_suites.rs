@@ -29,13 +29,9 @@
 //!   "first" means first in post-order: in a left-nested chain `a - b + c` the innermost
 //!   left operator is reached before the outer one. Each mutant says which operator that is.
 //! - OWE-12: `tests/test_owe12_cost_replay.py` is ported in the sibling crate
-//!   `checks_g03` (module `owe12`), which this crate does not depend on. The two tests
-//!   that need it (`test_seam5_bridge_reductions_to_owe12_positive_cost_replay` and
-//!   `test_ast_mutations_owe12_positive_cost_replay_bridge_killed`) are behind
-//!   `#[cfg(feature = "owe12")]`. To enable them the lead must add
-//!   `checks_g03 = { path = "../checks_g03" }` to this crate's dependencies and build
-//!   with `--features owe12`. They were compiled and run against checks_g03 from a
-//!   scratch manifest (both pass); the default build of this crate does not build them.
+//!   `checks_g03` (module `owe12`), a dependency of this crate; the two tests that need it are
+//!   `test_seam5_bridge_reductions_to_owe12_positive_cost_replay` and
+//!   `test_ast_mutations_owe12_positive_cost_replay_bridge_killed`.
 //! - The hygiene test scans this Rust file (all of it) in place of the Python file.
 
 use checks_g02::trotter::{self, Q};
@@ -2521,7 +2517,6 @@ fn test_seam4_source25_pair_push_to_tree_gauge_and_cochain_exactness() {
 /// Seam DER-56 -> OWE-12: with costs built from the two-orbit weights of (3, 5), the
 /// compensated budget of one staged trace exceeds the nominal 3, and the full replay
 /// projects to the represented replay.
-#[cfg(feature = "owe12")]
 #[test]
 fn test_seam5_bridge_reductions_to_owe12_positive_cost_replay() {
     use checks_g03::owe12::{
@@ -2773,7 +2768,6 @@ fn test_ast_mutations_vuln03_trotter_calculator_killed() {
 /// - 5: the original add-view step is run through `replay_represented_world` on a
 ///   one-event trace; the mutant copies its result and, when the step was taken, sets
 ///   the budget to `budget + 1` in place of `budget - 1`.
-#[cfg(feature = "owe12")]
 #[test]
 fn test_ast_mutations_owe12_positive_cost_replay_bridge_killed() {
     use checks_g03::owe12::{

@@ -1,4 +1,3 @@
-#![cfg(feature = "port_po")]
 //! Port of the Python tests that exercise `po` and `gauge_selection`
 //! (code/python/tests/{unit,integration,e2e,mutation}). Float and bool
 //! injection tests have no Rust counterpart: those inputs do not type-check.

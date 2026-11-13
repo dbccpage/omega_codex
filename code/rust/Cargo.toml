@@ -30,14 +30,6 @@ num-rational = "0.4"
 num-traits = "0.2"
 num-integer = "0.1"
 
-# Temporary gates while the code/python port lands in parallel; removed before the PR.
-[features]
-default = ["port_wdp", "port_po", "port_gb", "port_qs", "port_sc"]
-port_wdp = []
-port_po = []
-port_gb = []
-port_qs = []
-port_sc = []
 
 [[test]]
 name = "port_wdp"
@@ -58,3 +50,20 @@ path = "tests/port/quantum_supplements.rs"
 [[test]]
 name = "port_standalone_calculi"
 path = "tests/port/standalone_calculi.rs"
+
+[workspace]
+members = [".", "checks/*"]
+resolver = "2"
+
+# One profile for the whole workspace (member crates cannot set their own). The exact-rational
+# checks spend their time in num-bigint, so dependencies and the DAG checks are optimised;
+# no debug info and no incremental cache keep the target directory small.
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev.package.checks_g03]
+opt-level = 2

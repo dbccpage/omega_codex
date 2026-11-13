@@ -8,9 +8,7 @@
 //! * real-Lean tests, gated by OMEGA_TEST_LEAN_MUTATIONS=1 (without it they print a SKIP
 //!   line and return): each mutated module is built and censused in a temporary workspace
 //!   under .lake/mutation-tests, never in the repository's lean4/. They run one at a time;
-//! * tests against the DAG validator of crate checks_g03, behind the off-by-default
-//!   feature `dag_validator`. To enable: add `checks_g03 = { path = "../checks_g03" }` to
-//!   Cargo.toml and build with `--features dag_validator`. The validator is given one
+//! * tests against the DAG validator of crate checks_g03 (a dependency of this crate). The validator is given one
 //!   edited file through `checks_g03::source::Source::with_override`; nothing is copied.
 //!
 //! The mutation table is tests/data/lean_receipt_mutations.json.
@@ -174,7 +172,6 @@ fn test_transitive_change_fails_receipt() {
     assert!(err.contains("import_closure"), "{err}");
 }
 
-#[cfg(feature = "dag_validator")]
 mod with_dag_validator {
     use super::*;
     use checks_g03::pyjson::J;

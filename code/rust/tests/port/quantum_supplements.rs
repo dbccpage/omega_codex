@@ -1,4 +1,3 @@
-#![cfg(feature = "port_qs")]
 //! Ports of the quantum-supplement tests in code/python/tests:
 //! unit/test_quantum_supplements_unit.py, integration/test_m5_quantum_supplements_pipeline.py,
 //! e2e/test_e2e_m5_quantum_state_discrimination.py,

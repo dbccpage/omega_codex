@@ -1,4 +1,3 @@
-#![cfg(feature = "port_wdp")]
 //! Port of the code/python tests that exercise `wdp` core modules and chapters.
 //! Python float/bool firewall tests have no runtime counterpart: the Rust API takes
 //! exact types, so those inputs do not compile.

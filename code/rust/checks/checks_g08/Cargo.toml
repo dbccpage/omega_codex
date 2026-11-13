@@ -13,8 +13,3 @@ num-rational = "0.4"
 num-traits = "0.2"
 num-integer = "0.1"
 
-# The exact-rational checks spend their time in num-bigint; build dependencies optimised.
-# (Honoured while this crate is built by its own manifest; a workspace root would have to
-# carry the same setting.)
-[profile.dev.package."*"]
-opt-level = 2

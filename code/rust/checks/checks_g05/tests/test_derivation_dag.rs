@@ -1,4 +1,3 @@
-#![cfg(feature = "x_g03")]
 //! Unit and negative-mutation tests for dag/derivation_dag.json and the DAG validator
 //! (`checks_g03::validate`, the port of scripts/validate_derivation_dag.py).
 //!

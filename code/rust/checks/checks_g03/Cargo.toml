@@ -13,14 +13,3 @@ num-traits = "0.2"
 num-integer = "0.1"
 omega_codex_kernels = { path = "../.." }
 
-# The exact-rational checks and the repeated DAG validations are slow unoptimised; no debug
-# info and no incremental cache keep the target directory small.
-[profile.dev]
-opt-level = 2
-debug = 0
-incremental = false
-
-[profile.test]
-opt-level = 2
-debug = 0
-incremental = false

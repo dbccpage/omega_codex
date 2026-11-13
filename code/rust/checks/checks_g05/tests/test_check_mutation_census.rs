@@ -1,11 +1,11 @@
-#![cfg(all(feature = "x_g08", feature = "grp_d"))]
+#![cfg(feature = "grp_d")]
 //! The mutation census (`checks_g08::mutation_census`) run on `check_claim_scope_receipts`.
 //!
 //! This is what is left to port of tests/test_check_mutation_census.py for this crate.
 //! The census of the census itself (toy targets, inexact injections, the hollow checker,
 //! the probe battery shapes, one injection per census code) is tested where the census
-//! lives, in checks_g08/tests/checks_without_python_tests.rs. That crate cannot link the
-//! checks of other crates, so the wave D target owned here, the claim-scope check, is
+//! lives, in checks_g08/tests/checks_without_python_tests.rs. checks_g05 depends on checks_g08
+//! (not the other way round), so the wave D target owned here, the claim-scope check, is
 //! censused from this side (the Python `test_wave_d_census_passes`).
 //!
 //! Dropped, Python-specific: `test_traced_call_restores_outer_profiler` (sys.setprofile)
