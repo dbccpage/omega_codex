@@ -3510,6 +3510,52 @@
         "Computation.Rewriting"
       ],
       "receipt": "docs/computation_reach_certificate_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.EditableChordSquare",
+      "namespace": "WitnessedDifference.EditableChordSquare.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ChordSquareRepairPrice"
+      ],
+      "receipt": "lean4/WitnessedDifference/EditableChordSquare.verification.json"
+    },
+    {
+      "module": "WitnessedDifference.HiddenChordSquare",
+      "namespace": "WitnessedDifference.HiddenChordSquare.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.EditableChordSquare"
+      ],
+      "receipt": "lean4/WitnessedDifference/HiddenChordSquare.verification.json"
+    },
+    {
+      "module": "WitnessedDifference.PricedHiddenChordSquare",
+      "namespace": "WitnessedDifference.PricedHiddenChordSquare.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "PricedObservation",
+        "WitnessedDifference.HiddenChordSquare"
+      ],
+      "receipt": "lean4/WitnessedDifference/PricedHiddenChordSquare.verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WitnessRoleAdapter",
+      "namespace": "WitnessedDifference.WitnessRoleAdapter.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "lean4/WitnessedDifference/WitnessRoleAdapter.verification.json"
     }
   ]
 }

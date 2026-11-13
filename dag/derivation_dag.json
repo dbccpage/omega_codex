@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 424 derived results (checked by 9174 constructive Lean 4.33.0 theorems across 308 modules with 100% theorem coverage and Rust check programs), 75 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 429 derived results (checked by 9301 constructive Lean 4.33.0 theorems across 313 modules with 100% theorem coverage and Rust check programs), 75 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 509-node derivation DAG is explicitly typed as DERIVED (424), OWED (75), or IMAGINED (10), all 9174 theorems across 308 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 514-node derivation DAG is explicitly typed as DERIVED (429), OWED (75), or IMAGINED (10), all 9301 theorems across 313 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 424,
+      "count": 429,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3138,6 +3138,55 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.EditableChordSquare",
+      "source": "lean4/WitnessedDifference/EditableChordSquare.lean",
+      "receipt": "lean4/WitnessedDifference/EditableChordSquare.verification.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.HiddenChordSquare",
+      "source": "lean4/WitnessedDifference/HiddenChordSquare.lean",
+      "receipt": "lean4/WitnessedDifference/HiddenChordSquare.verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PricedHiddenChordSquare",
+      "source": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+      "receipt": "lean4/WitnessedDifference/PricedHiddenChordSquare.verification.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PricedObservation",
+      "source": "lean4/PricedObservation.lean",
+      "receipt": "docs/priced_observation_verification.json",
+      "theorems_checked": 99,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WitnessRoleAdapter",
+      "source": "lean4/WitnessedDifference/WitnessRoleAdapter.lean",
+      "receipt": "lean4/WitnessedDifference/WitnessRoleAdapter.verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -4648,15 +4697,20 @@
         "N12",
         "N24"
       ],
-      "statement": "The historical Genesis seed audit record in evidence/seed_audit_2026-11-01/ is preserved with SHA-256 integrity checks, normalized claim-class counts, and separation between historical narrative and constructive Lean 4 verification.",
+      "statement": "The 76-file Genesis seed audit in dag/derivations/01_pregenesis/der_20_seed_audit matches the first published Omega Codex record at 1864f8671706b0aa82db2dff8feeec29d440c2fc. The Rust verifier checks the publication inventory, exact archive file set and hashes, and both archived SHA-256 manifests. It also checks 25 recorded prompt and answer associations, nine separate conversation histories, and audit and source-chat coverage. This is a historical custody claim with Rust evidence.",
       "artifacts": {
         "rust_checks": [
-          "code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs"
+          "code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs",
+          "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
         ],
         "doc_refs": [
+          "atlas/claims/01_pregenesis/genesis_seed_audit.md",
+          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
+          "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
+          "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
+          "dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md",
           "docs/genesis_discussion.md",
-          "docs/research_map.md",
-          "dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md"
+          "docs/research_map.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -8780,7 +8834,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Pointed Relation Independence and Local Apartness",
-      "statement": "On a finite carrier, pointed relational distinction is logically independent of global reflexivity and symmetry, established by countermodels on Fin(1) and Fin(2).",
+      "statement": "There exists a relation on Fin 1 with a related pair whose endpoints are equal, and there exists a relation on Fin 2 with distinct marked points that are unrelated. On any type, related endpoints of an irreflexive binary relation are distinct.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -8816,9 +8870,11 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/spine/floor.rs"
+          "code/rust/tests/spine/floor.rs",
+          "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
+          "atlas/claims/06_wdp/pointed_relations.md",
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
         ],
@@ -10720,7 +10776,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Failed Sameness",
-      "statement": "Distinguishing two presentations does not presuppose an ambient vector space or coordinate metric. Distinction originates at the level of declared comparison predicates. $\\mathrm{Same}_K(p, q) = 0$ implies $p$ and $q$ are non-interchangeable under family $K$ and $p \ne q$.",
+      "statement": "For a type P of presentations, a supplied Boolean comparison SameK on P is reflexive when SameK x x = true for every x. If SameK p q = false, then p and q are not interchangeable under SameK and p is distinct from q. Interchangeability means equality of both left and right comparison profiles against every presentation.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -10794,9 +10850,11 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/spine/distinction.rs"
+          "code/rust/tests/spine/distinction.rs",
+          "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
+          "atlas/claims/06_wdp/failed_sameness.md",
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
         ],
@@ -36523,6 +36581,305 @@
           "code/rust/src/spine/own_language.rs"
         ]
       }
+    },
+    {
+      "id": "DER-337",
+      "code": "WDP-BINARY-EDITABLE-CHORD-SQUARE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Exact Repair with Editable Edges on the Binary Chord-Square",
+      "statement": "Specializes DER-133 to binary edge labels and a supplied editable-edge mask. The task is to reach an assignment with a natural section, the comparison class is all subsets of editable edges, and cost is the number of edges flipped. Both face defects vanish exactly when a section exists. A nonzero defect costs one if its type is available, two if its type is unavailable but the other two types are available, and is infeasible otherwise. Every finite minimum is attained. Both faces admit separate repairs without a common repair exactly when only the chord is editable and the defects differ. A two-flip example requires breaking an initially flat face on the first flip. The live Lean and Rust classifiers agree with exhaustive vertex-label search and locked-edge propagation on all 1024 assignment-mask pairs. The counts are 256, 512, 120, and 136 at costs zero, one, two, and infeasible respectively. Sixteen infeasible pairs pass both separate face checks.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EditableChordSquare.lean",
+        "lean_module": "WitnessedDifference.EditableChordSquare",
+        "receipt_json": "lean4/WitnessedDifference/EditableChordSquare.verification.json",
+        "lean_theorems": [
+          "faceDefect_eq_flux",
+          "assembles_iff",
+          "assembles_iff_vertex_labels",
+          "faceDefect_applyEdit",
+          "repair_iff",
+          "minimumCost_spec",
+          "locallyRepairable_iff_separate_edits",
+          "local_false_green_iff",
+          "repair_requires_breaking_flat_face"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
+        ],
+        "doc_refs": [
+          "atlas/claims/03_finite_obstruction/editable_chord_square.md",
+          "dag/derivations/03_finite_obstruction/der_337_editable_chord_square.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-338",
+      "code": "WDP-BINARY-HIDDEN-CHORD-REPAIR-OBSERVATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Equal Repair Cost and Observation Sufficiency on the Hidden Chord-Square",
+      "statement": "Fix four visible outer labels and an editable-edge mask on the binary chord-square of DER-337. The two chord completions have the same finite minimum exactly when their visible side parities differ and each face has an editable outer edge, in which case both minima are one. Cost counts flips among subsets of the permitted edges. No fixed edit repairs both completions. If both completions are feasible, a deterministic minimum-edit policy using a supplied report with decidable equality exists exactly when the report distinguishes the completions. The chord and either full face parity each supply one sufficient bit, while the outer parity is constant across the pair. The report is supplied before the edit, with no feedback or acquisition cost specified. Direct Rust vertex-label search verifies all 512 visible-label and mask pairs and both completions of each pair. The live Lean comparison agrees on every complete minimum-edit set. Both completions are feasible on 392 pairs, exactly one on 104 and neither on 16. There are 144 equal finite minima, all of cost one.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/HiddenChordSquare.lean",
+        "lean_module": "WitnessedDifference.HiddenChordSquare",
+        "receipt_json": "lean4/WitnessedDifference/HiddenChordSquare.verification.json",
+        "lean_theorems": [
+          "completion_defect",
+          "outer_parity_same",
+          "equal_finite_cost_iff",
+          "no_common_edit",
+          "observation_resolves_iff",
+          "one_bit_observations",
+          "isMinimumEdit_spec"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
+        ],
+        "doc_refs": [
+          "atlas/claims/03_finite_obstruction/hidden_chord_square.md",
+          "dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-339",
+      "code": "WDP-BINARY-PRICED-HIDDEN-CHORD-REPAIR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Least Worst-Case Observation Cost for Hidden-Chord Repair",
+      "statement": "For a fixed visible record and mask in DER-338, assume both hidden chord completions have a finite minimum edit. A deterministic finite adaptive tree may read the chord or either full face parity at independently supplied natural-number prices. The reads leave the state fixed and leaf edits must be minimum for every completion that reaches them. The least worst-case summed read price is the minimum of the three prices, attained by one cheapest read followed by a minimum edit. Each path of any correct tree pays at least that price, including trees with repeated reads. PricedObservation.adaptiveOpt yields the same value by a correctness equivalence. If both minimum edit costs are one and a flip costs one in the read-price unit, the minimum worst-case total increases by one. Rust direct vertex-label search supplies the minimum edit sets, and independent adaptive policy search agrees with the price formula and tied cheapest first reads on 10584 cases: 392 feasible pairs times 27 positive price triples. The other 120 pairs fail the two-feasible policy boundary. A live Lean check also compares the generic optimum with Rust for 27 triples on the equal-cost fixture.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+        "lean_module": "WitnessedDifference.PricedHiddenChordSquare",
+        "receipt_json": "lean4/WitnessedDifference/PricedHiddenChordSquare.verification.json",
+        "lean_theorems": [
+          "read_separates",
+          "repairCorrect_iff_correct",
+          "readOnce_has_decoder",
+          "readOnce_correct",
+          "readOnce_cost",
+          "every_repair_policy_pays",
+          "cheapest_adaptive_policy",
+          "adaptiveOpt_eq_cheapest",
+          "equal_unit_total_optimum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
+        ],
+        "doc_refs": [
+          "atlas/claims/03_finite_obstruction/priced_hidden_chord_square.md",
+          "dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md",
+          "dag/derivations/03_finite_obstruction/der_340_priced_observation.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-340",
+      "code": "WDP-FINITE-PRICED-OBSERVATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Finite Priced Observation",
+      "statement": "For a finite state set and finite shelf of deterministic state-preserving measurements with natural-number prices, a fixed suite suffices exactly when it hits the separating set of every equal-report, different-answer pair. The minimum fixed cost is the least sum of member prices over sufficient suites. On each free-report fiber the Bellman value is the minimum worst-case summed read price over correct finite deterministic trees and is attained when finite. The report-first adaptive optimum is the maximum of the fiber optima and is at most the fixed optimum. Both optima are finite exactly when no equal-report, different-answer pair is indistinguishable by the entire shelf. Positive common price scaling preserves the rational costs and optimal choices. Lean establishes these claims. Rust checks the source receipt, statement digests and proof mutations. An independent generic Rust family comparison remains owed under OBL-04.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/PricedObservation.lean",
+        "lean_module": "PricedObservation",
+        "receipt_json": "docs/priced_observation_verification.json",
+        "lean_theorems": [
+          "fin_le_fin",
+          "le_inf",
+          "le_refl",
+          "le_trans",
+          "inf_le",
+          "natMax_le_iff",
+          "le_natMax",
+          "natMax_mem",
+          "maxList_le_iff",
+          "le_maxList",
+          "maxList_ne_inf",
+          "maxList_attained",
+          "minList_le",
+          "minList_attained",
+          "minList_eq_inf",
+          "exists_of_all_false",
+          "mem_states",
+          "mem_shelf",
+          "qconst_iff",
+          "not_qconst_ne_nil",
+          "mem_branch",
+          "splits_iff",
+          "branch_shorter",
+          "branch_eq_self",
+          "sufficient_iff_hits",
+          "sufficientB_iff",
+          "sufficient_congr",
+          "mem_members",
+          "members_members",
+          "cost_members",
+          "filter_mem_subsets",
+          "members_mem_subsets",
+          "fixed_infeasible_iff",
+          "badPair_iff_separators_nil",
+          "fixedRow_suff",
+          "fixedOpt_attained",
+          "fixedOpt_le",
+          "fixedOpt_eq_inf_iff",
+          "fixedOpt_spec",
+          "option_congr",
+          "Vf_stable",
+          "V_bellman",
+          "bellman_unique",
+          "V_of_qconst",
+          "V_of_not_qconst",
+          "natMax_map_add_ge",
+          "wc_ask",
+          "wc_branch_le",
+          "V_le_wc",
+          "correct_confuses",
+          "wc_leaf",
+          "optTree_spec",
+          "optimalTree_spec",
+          "V_eq_fin_iff",
+          "V_eq_inf_iff",
+          "mem_fiber",
+          "adaptiveOpt_empty",
+          "adaptiveOpt_le",
+          "optimalStrategy_spec",
+          "adaptiveOpt_spec",
+          "pathCost_seqTree",
+          "correct_seqTree",
+          "adaptiveOpt_le_fixedOpt",
+          "feasibility_iff",
+          "strategy_exists_iff",
+          "Cost.scale_addNat",
+          "maxList_scale",
+          "minList_scale",
+          "sumPrice_scale",
+          "cost_scale",
+          "sufficient_scale",
+          "fixedOpt_scale",
+          "maxList_map_scale",
+          "option_scale",
+          "Vf_scale",
+          "V_scale",
+          "pathCost_scale",
+          "natMax_map_mul",
+          "wc_scale",
+          "correct_scale",
+          "adaptiveOpt_scale",
+          "strategyCost_scale",
+          "Cost.scale_inj",
+          "optimalSuite_scale",
+          "cost_le_scale_iff",
+          "optimalStrategy_scale",
+          "pick_scale",
+          "optTree_scale",
+          "optimalTree_scale",
+          "same_rational_prices",
+          "fixedTable_complete",
+          "bellmanTable_complete",
+          "pick_spec",
+          "fourState_fixed",
+          "fourState_adaptive",
+          "fourState_first",
+          "fano_fixed",
+          "submitted_badPair",
+          "submitted_infeasible"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
+          "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs",
+          "code/rust/checks/checks_g09/src/priced_observation_digests.rs"
+        ],
+        "doc_refs": [
+          "atlas/claims/03_finite_obstruction/priced_observation.md",
+          "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
+          "docs/priced_observation.md",
+          "docs/priced_observation_statement_digests.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-341",
+      "code": "WDP-SEVEN-TAG-ADAPTER-GATE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Adapter Gate for the Seven Rust Witness Tags",
+      "statement": "For the seven Rust witness tags Registration, Distinction, Residual, Observation, Evaluation, Reaccess, and Receipt, a same-tag request passes the adapter gate. For distinct source and target tags the gate passes exactly when the ordered adapter is declared, and otherwise returns ScopeViolation. Lean models declarations as ordered tag pairs. Rust compares exact adapter names and checks all 49 ordered tag pairs, testing missing, reversed, and exact declarations on each of the 42 cross-tag pairs. Passing concerns declaration membership; hypothesis validity and token construction are separate.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/WitnessRoleAdapter.lean",
+        "lean_module": "WitnessedDifference.WitnessRoleAdapter",
+        "receipt_json": "lean4/WitnessedDifference/WitnessRoleAdapter.verification.json",
+        "lean_theorems": [
+          "same_role_passes_gate",
+          "cross_role_passes_gate_iff_declared",
+          "undeclared_cross_role_refuses"
+        ],
+        "rust_checks": [
+          "code/rust/tests/port/wdp.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/wdp/chapters/ch02_residuals_witness.rs"
+        ],
+        "doc_refs": [
+          "atlas/claims/06_wdp/witness_role_adapter_gate.md",
+          "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
+          "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+          "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -46125,6 +46482,84 @@
       "to": "IMG-10",
       "kind": "extends_to",
       "note": "a first syntax and checker of the Codex's own, for the reach judgement only; the self-hosting checker stays planned."
+    },
+    {
+      "from": "DER-133",
+      "to": "DER-337",
+      "kind": "derives",
+      "note": "Specialize the declared graph, face criterion and vertex-potential construction to binary labels and a supplied mask of editable edges."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-337",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core supplies the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-337",
+      "kind": "requires_admission",
+      "note": "The declared additive cost is the number of edges flipped."
+    },
+    {
+      "from": "DER-337",
+      "to": "DER-338",
+      "kind": "derives",
+      "note": "Reuse the binary face criterion, editable-edge repair semantics and attainment at the exact cost. The two completions differ only in the hidden chord label."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-338",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core supplies the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-338",
+      "kind": "requires_admission",
+      "note": "The declared additive cost counts flipped edges as in DER-337."
+    },
+    {
+      "from": "DER-338",
+      "to": "DER-339",
+      "kind": "derives",
+      "note": "Use disjoint successful edit sets, feasibility, and the sufficiency of each of the three separating observations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-339",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core supplies the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-339",
+      "kind": "requires_admission",
+      "note": "Each instrument has a supplied price, summed over reads along each execution path."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-340",
+      "kind": "requires_admission",
+      "note": "Lean core supplies the formal host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-340",
+      "kind": "requires_admission",
+      "note": "Supplied nonnegative instrument prices are added along each path."
+    },
+    {
+      "from": "DER-340",
+      "to": "DER-339",
+      "kind": "derives",
+      "note": "The generic tree, correctness, and adaptive optimum specialize via repairCorrect_iff_correct and adaptiveOpt_eq_cheapest."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-341",
+      "kind": "requires_admission",
+      "note": "Lean core supplies finite inductive tags, decidable equality and list membership."
     }
   ],
   "admissions_catalog": {

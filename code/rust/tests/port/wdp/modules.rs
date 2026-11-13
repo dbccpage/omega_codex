@@ -81,8 +81,15 @@ fn failed_sameness_not_interchangeable() {
         _ => x == y,
     };
     let p = verify_failed_sameness_properties(asym, &0, &1, &carrier).unwrap();
-    assert!(p.failed_predicate);
+    assert!(p.failed_predicate && p.not_interchangeable && p.distinct_presentations);
     assert!(!p.symmetric_no_order);
+
+    // Without reflexivity, a failed comparison can leave both profiles identical.
+    let always_false = |_: &i64, _: &i64| false;
+    let p = verify_failed_sameness_properties(always_false, &0, &1, &carrier).unwrap();
+    assert!(p.failed_predicate && p.distinct_presentations && !p.not_interchangeable);
+    let p = verify_failed_sameness_properties(always_false, &0, &0, &carrier).unwrap();
+    assert!(p.failed_predicate && !p.distinct_presentations && !p.not_interchangeable);
 }
 
 #[test]

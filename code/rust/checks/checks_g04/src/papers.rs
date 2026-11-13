@@ -288,7 +288,7 @@ struct Render<'a> {
     children: Vec<String>,
     ledger_rows: Vec<String>,
     /// `None` only for the node without a Lean module (DER-20).
-    lean: Option<(&'a str, String)>,
+    lean: (&'a str, String),
     lean_theorems: Vec<String>,
     tiers: &'a Tiers,
     statement: String,
@@ -318,62 +318,36 @@ fn render_paper(template: &str, r: &Render) -> Result<String, String> {
     v.insert("statement", r.statement.clone());
     v.insert("parents_md", if r.parents.is_empty() { "`OWE-01`".into() } else { ticked(&r.parents) });
     v.insert("children_md", if r.children.is_empty() { "Terminal / leaf verification node in stage.".into() } else { ticked(&r.children) });
-    let (oracle, unit) = (&t.oracle, &t.unit);
-    match &r.lean {
-        None => {
-            let rec_rel = "migration_inventory.json";
-            v.insert("lean_module", "NONE".into());
-            v.insert("thms_block", "lean_theorems: []".into());
-            v.insert("lean_rel", "NONE (Python-verified historical seed hash-manifest baseline)".into());
-            v.insert("rec_rel", rec_rel.into());
-            v.insert("thm_bullets", "- None (`lean_module: null` in `dag/derivation_dag.json`; classified as `NON_PERFECTED` in `dag/tripartite_correspondence_audit.json`).".into());
-            v.insert(
-                "axiom_section",
-                "Node `DER-20` is a Python-verified historical archive hash-manifest baseline without a Lean 4 formalization (`lean_module: null` in `dag/derivation_dag.json`). Integrity is checked by `scripts/verify_genesis_record.py` against `migration_inventory.json` and `SHA256SUMS`.".into(),
-            );
-            v.insert("carrier_domain", "Finite historical archive manifest entries and SHA-256 cryptographic digests in `migration_inventory.json` and `SHA256SUMS`.".into());
-            v.insert("governing_obligation", format!("Check the cryptographic hash-manifest baseline in `{oracle}` against `migration_inventory.json` and `SHA256SUMS`."));
-            v.insert("supports_claim", format!("The archive manifest integrity checks in `{oracle}` across the 25 historical seed answers and 9 conversations."));
-            v.insert(
-                "narrow_claim",
-                format!("In the Python manifest verification harness (`{oracle}`) and matching unit test suite (`{unit}`), all recorded seed archive SHA-256 digests match `migration_inventory.json`."),
-            );
-            v.insert(
-                "falsification_boundary",
-                format!("This baseline would be falsified by any SHA-256 digest mismatch or missing seed archive entry reported by `{oracle}` against `{rec_rel}`."),
-            );
-        }
-        Some((module, rec_rel)) => {
-            let lean_rel = format!("lean4/{}.lean", module.replace('.', "/"));
-            let count = r.lean_theorems.len();
-            v.insert("lean_module", module.to_string());
-            v.insert("thms_block", format!("lean_theorems:\n{}", yaml_list(&r.lean_theorems)));
-            v.insert("rec_rel", rec_rel.clone());
-            v.insert("thm_bullets", r.lean_theorems.iter().map(|x| format!("- `{x}`")).collect::<Vec<_>>().join("\n"));
-            v.insert(
-                "axiom_section",
-                format!("All declarations in `{module}` are compiled under Lean 4.33.0 core without Mathlib and audited via `#print axioms`. The allowed axiom footprint is restricted to `propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`."),
-            );
-            v.insert("carrier_domain", format!("Finite discrete types and exact integer or rational arithmetic over declared structures in `{module}`."));
-            v.insert(
-                "governing_obligation",
-                format!("Establish and check the invariant declarations in `{module}` (`{lean_rel}`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `{oracle}`."),
-            );
-            v.insert(
-                "supports_claim",
-                format!("The formal properties established by `{module}` (`{count}` checked declaration(s)) and the executable checks in `{oracle}` within the declared finite discrete model."),
-            );
-            v.insert(
-                "narrow_claim",
-                "In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.".into(),
-            );
-            v.insert(
-                "falsification_boundary",
-                format!("This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `{module}` for which the target invariant fails in `{oracle}`, or by a receipt hash mismatch in `{rec_rel}`."),
-            );
-            v.insert("lean_rel", lean_rel);
-        }
-    }
+    let oracle = &t.oracle;
+    let (module, rec_rel) = &r.lean;
+    let lean_rel = format!("lean4/{}.lean", module.replace('.', "/"));
+    let count = r.lean_theorems.len();
+    v.insert("lean_module", module.to_string());
+    v.insert("thms_block", format!("lean_theorems:\n{}", yaml_list(&r.lean_theorems)));
+    v.insert("rec_rel", rec_rel.clone());
+    v.insert("thm_bullets", r.lean_theorems.iter().map(|x| format!("- `{x}`")).collect::<Vec<_>>().join("\n"));
+    v.insert(
+        "axiom_section",
+        format!("All declarations in `{module}` are compiled under Lean 4.33.0 core without Mathlib and audited via `#print axioms`. The allowed axiom footprint is restricted to `propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`."),
+    );
+    v.insert("carrier_domain", format!("Finite discrete types and exact integer or rational arithmetic over declared structures in `{module}`."));
+    v.insert(
+        "governing_obligation",
+        format!("Establish and check the invariant declarations in `{module}` (`{lean_rel}`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `{oracle}`."),
+    );
+    v.insert(
+        "supports_claim",
+        format!("The formal properties established by `{module}` (`{count}` checked declaration(s)) and the executable checks in `{oracle}` within the declared finite discrete model."),
+    );
+    v.insert(
+        "narrow_claim",
+        "In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.".into(),
+    );
+    v.insert(
+        "falsification_boundary",
+        format!("This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `{module}` for which the target invariant fails in `{oracle}`, or by a receipt hash mismatch in `{rec_rel}`."),
+    );
+    v.insert("lean_rel", lean_rel);
     sanitize_hygiene(&fill(template, &v)?)
 }
 
@@ -419,13 +393,6 @@ pub fn all_missing(root: &Path) -> Result<Vec<Paper>, String> {
             }
         }
     }
-    let default_tiers = Tiers {
-        oracle: "scripts/verify_genesis_record.py".into(),
-        unit: "code/python/tests/unit/test_genesis_and_sn_unit.py".into(),
-        integration: "code/python/tests/integration/test_lean_receipt_replay.py".into(),
-        e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py".into(),
-        mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py".into(),
-    };
     let mut out = Vec::new();
 
     // 1. DER-01 .. DER-86
@@ -438,13 +405,17 @@ pub fn all_missing(root: &Path) -> Result<Vec<Paper>, String> {
         let title_slug = slugify(&code);
         let arts = node.at("artifacts");
         let (raw_mod, raw_thms) = (arts.at("lean_module"), arts.at("lean_theorems"));
-        let bound_tiers;
-        let (lean, lean_theorems, node_tiers) = if nid == "DER-20" {
+        if nid == "DER-20" {
             if !raw_mod.is_null() {
                 return Err(format!("Expected DER-20 lean_module to be None in DAG, got {}", pyjson::py_repr(raw_mod)));
             }
-            (None, Vec::new(), &default_tiers)
-        } else {
+            // The custody record is maintained alongside the frozen archive.
+            let rel_path = format!("dag/derivations/{stage}/der_{num:02}_{title_slug}.md");
+            let content = std::fs::read_to_string(root.join(&rel_path)).map_err(|e| format!("{rel_path}: {e}"))?;
+            out.push(Paper { rel_path, content: lf(&content) });
+            continue;
+        }
+        let (lean, lean_theorems, node_tiers) = {
             let module = raw_mod.as_str().filter(|m| !m.is_empty()).ok_or_else(|| format!("Node {nid} is missing required lean_module in dag/derivation_dag.json"))?;
             if !matches!(raw_thms, J::Arr(a) if !a.is_empty()) {
                 return Err(format!("Node {nid} is missing required lean_theorems in dag/derivation_dag.json"));
@@ -453,8 +424,7 @@ pub fn all_missing(root: &Path) -> Result<Vec<Paper>, String> {
                 .at("der_lean_module_bindings")
                 .get(module)
                 .ok_or_else(|| format!("Node {nid} lean_module {module:?} has no binding in DER_LEAN_MODULE_BINDINGS"))?;
-            bound_tiers = tiers(binding)?;
-            (Some((module, receipt_of(module)?)), raw_thms.str_list(), &bound_tiers)
+            ((module, receipt_of(module)?), raw_thms.str_list(), tiers(binding)?)
         };
         let list_or = |key: &str, default: &str| match node.get(key) {
             Some(x) => x.str_list(),
@@ -473,7 +443,7 @@ pub fn all_missing(root: &Path) -> Result<Vec<Paper>, String> {
                 ledger_rows: list_or("research_map_refs", "N00"),
                 lean,
                 lean_theorems,
-                tiers: node_tiers,
+                tiers: &node_tiers,
                 statement: sanitize_hygiene(&field(node, "statement")?)?,
                 admissions: list_or("unpriced_inputs_or_admissions", "S0_lean_core_host"),
             },
@@ -512,7 +482,7 @@ pub fn all_missing(root: &Path) -> Result<Vec<Paper>, String> {
                 parents: vec![if idx == 0 { first_parent.to_string() } else { ids[idx - 1].clone() }],
                 children: ids.get(idx + 1).cloned().into_iter().collect(),
                 ledger_rows: vec![format!("{ledger}-{:02}", idx + 1)],
-                lean: Some((&module, rec_rel)),
+                lean: (&module, rec_rel),
                 lean_theorems: thm_names,
                 tiers: &spec_tiers,
                 statement: stmt,

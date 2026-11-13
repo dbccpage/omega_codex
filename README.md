@@ -34,9 +34,11 @@ The earlier [discussion of questions and judgment](docs/genesis_discussion.md) p
 
 ## Existing evidence
 
-The [seed experiment and audit](evidence/seed_audit_2026-11-01/README.md) preserve the exact 25-prompt protocol, nine independent conversation histories, model answers, raw requests and responses, source-development transcript, and a response-by-response audit. The run used GPT-6.1 Sol through OpenRouter. Its results concern that finite run and its explicit constructions; no global minimum or physical-universe claim follows.
+[Atlas claim ledger](atlas/claims/README.md).
 
-The [migration record](docs/migration.md) describes source custody, the frozen archive, and the supported offline verification command.
+The [Atlas seed audit claim](atlas/claims/01_pregenesis/genesis_seed_audit.md) describes DER-20 and links to the exact 25-prompt protocol, nine independent conversation histories, model answers, raw requests and responses, source-development transcript, and a response-by-response audit. The run used GPT-6.1 Sol through OpenRouter. Its results concern that finite run and its explicit constructions; no global minimum or physical-universe claim follows.
+
+The [DER-20 migration record](dag/derivations/01_pregenesis/der_20_seed_audit/migration.md) describes source custody, the frozen archive, and the offline verification command.
 
 The [PR 1 review response](docs/pr1_review_response.md) records the verification repairs and the limit of the first-publication provenance anchor.
 

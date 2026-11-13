@@ -45,6 +45,20 @@ and [`omega_category_theory`](../../../../../omega_engine/crates_rs/omega_catego
 are related owners. Application integration must be checked at the actual call
 site; the existence of a crate does not establish that connection.
 
+## Omega Codex derivations
+
+[Editable edges on the binary chord-square](editable_chord_square.md) gives
+the exact finite repair cost and the case where separate face repairs conflict
+on the shared chord. Its Lean proof and Rust checks are indexed by DER-337.
+
+[A hidden chord can conceal the repair even when the cost is known](hidden_chord_square.md)
+gives the exact equal-cost criterion and the extra observation needed to choose
+a repair. Its Lean proof and Rust checks are indexed by DER-338.
+
+[The cost of observing the hidden chord](priced_hidden_chord_square.md) gives the
+least worst-case read price for a correct repair policy. Its Lean proof and Rust
+checks are indexed by DER-339.
+
 ## Focused local reproduction
 
 Use Python 3.12 with each volume's declared dependencies. Run one row at a time,

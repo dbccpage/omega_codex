@@ -73,6 +73,46 @@ fn ch02_role_isolation_and_python_digest() {
 }
 
 #[test]
+fn ch02_adapter_gate_all_ordered_pairs() {
+    let roles = [
+        (WitnessRole::Registration, "REGISTRATION"),
+        (WitnessRole::Distinction, "DISTINCTION"),
+        (WitnessRole::Residual, "RESIDUAL"),
+        (WitnessRole::Observation, "OBSERVATION"),
+        (WitnessRole::Evaluation, "EVALUATION"),
+        (WitnessRole::Reaccess, "REACCESS"),
+        (WitnessRole::Receipt, "RECEIPT"),
+    ];
+    assert_eq!(roles.map(|(role, _)| role), WitnessRole::ALL);
+    let mut same_role = 0;
+    let mut cross_role = 0;
+    for (source, source_name) in roles {
+        let token = create_typed_witness(source, "gate_fixture", BTreeMap::new()).unwrap();
+        for (target, target_name) in roles {
+            if source == target {
+                assert_eq!(adapt_witness_role(&token, target, &[]).unwrap(), token);
+                same_role += 1;
+                continue;
+            }
+
+            let reverse = format!("ADAPTER_{target_name}_TO_{source_name}");
+            for declared in [&[][..], &[reverse.as_str()][..]] {
+                let refusal = adapt_witness_role(&token, target, declared).unwrap_err();
+                assert_eq!(refusal.code, RefusalCode::ScopeViolation, "{source:?} → {target:?}");
+            }
+            let exact = format!("ADAPTER_{source_name}_TO_{target_name}");
+            let adapted = adapt_witness_role(&token, target, &[&exact]).unwrap();
+            assert_eq!(adapted.role, target);
+            assert_eq!(adapted.tag, token.tag);
+            assert_eq!(adapted.payload.get("_adapted_from"), Some(&Value::from(source.value())));
+            assert_eq!(adapted.payload.get("_adapter_hypothesis"), Some(&Value::from(exact)));
+            cross_role += 1;
+        }
+    }
+    assert_eq!((same_role, cross_role), (7, 42));
+}
+
+#[test]
 fn ch03_nonselection_and_refinement() {
     assert!(verify_no_equivariant_selection(2).unwrap());
     assert!(verify_no_equivariant_selection(3).unwrap());
