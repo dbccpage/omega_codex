@@ -1,7 +1,7 @@
 import WitnessedDifference.PathSum
 
 /-!
-The sum over one middle configuration for the quadratic cost (DER-345).
+The sum over one middle configuration for the quadratic cost (DER-347).
 
 General form: if `n` units make a turn and some integer `v` has `n` dividing
 `2 a (2 v - 1)`, the sum over the middle configuration is the phase of
@@ -298,8 +298,8 @@ theorem four_units_no_shift :
   intro ⟨v, t, e⟩
   omega
 
-/-- With four units to the turn the middle sum depends on the ends in size: it is zero
-when the ends differ by an even number and `4 i` when they differ by an odd number. -/
+/-- Period-four fixture with initial endpoint zero: the middle sum is zero for
+final endpoints 0 and 2, and `4 i` for final endpoints 1 and 3. -/
 theorem four_units_middle_sum :
     (∀ x2 ∈ [0, 2], sum gauss (List.range 4) (fun x => gauss.pow gi (sq x 0 + sq x2 x)) = (0, 0)) ∧
     (∀ x2 ∈ [1, 3], sum gauss (List.range 4) (fun x => gauss.pow gi (sq x 0 + sq x2 x)) = (0, 4)) := by

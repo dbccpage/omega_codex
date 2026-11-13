@@ -1,0 +1,92 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/QuadraticPathSum.lean",
+  "source_sha256": "9410dc33cc991c6a9e0a7a1c8b2c8c8f48e4d7d07bd4e3056681c565b4cef66f",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
+    "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
+    "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "iph_add_turns": [
+      "propext"
+    ],
+    "iph_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_congr_mem": [],
+    "sum_shift_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_shift_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quad_algebra": [
+      "propext",
+      "Quot.sound"
+    ],
+    "square_period": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadratic_middle_sum_general": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadratic_middle_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_units_middle_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gi_turn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_units_no_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_units_middle_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ew_turn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_units_factor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_units_middle_sum": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

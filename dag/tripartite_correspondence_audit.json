@@ -469,7 +469,7 @@
     "DER-342",
     "DER-343",
     "DER-344",
-    "DER-345"
+    "DER-347"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -54325,7 +54325,7 @@
       }
     },
     {
-      "id": "DER-345",
+      "id": "DER-347",
       "code": "ACT-QUADRATIC-MIDDLE-SUM",
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
@@ -54420,7 +54420,7 @@
           "doc_files": [
             "docs/research_map.md",
             "docs/wdp_quadratic_path_sum.md",
-            "dag/derivations/08_succession/der_345_quadratic_middle_sum.md",
+            "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
             "atlas/claims/08_succession/quadratic_path_sum.md"
           ],
           "research_map_refs": [

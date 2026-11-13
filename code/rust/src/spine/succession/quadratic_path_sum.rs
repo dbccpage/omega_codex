@@ -1,4 +1,4 @@
-//! DER-345. The sum over one middle configuration for the quadratic cost.
+//! DER-347. The sum over one middle configuration for the quadratic cost.
 //!
 //! Lean module mirrored on finite instances: `WitnessedDifference.QuadraticPathSum`
 //! (`lean4/WitnessedDifference/QuadraticPathSum.lean`): `iph`, `sum_shift_int`,
@@ -193,8 +193,9 @@ mod tests {
             for x0 in 0..2 {
                 for x2 in 0..2 {
                     let d = x2 - x0;
-                    let right = mul(&iph(2, a * d * d).unwrap(), &end_free_factor(2, a).unwrap());
-                    assert_eq!(middle_sum(2, a, x0, x2), right);
+                    let right = mul(&iph(2, a * d * d).unwrap(), &end_free_factor(2, a).unwrap())
+                        .expect("bounded two-unit product must evaluate");
+                    assert_eq!(middle_sum(2, a, x0, x2).expect("bounded two-unit sum must evaluate"), right);
                 }
             }
         }
@@ -202,7 +203,10 @@ mod tests {
             assert!(shift_ok(n, 1, v).unwrap());
             for x0 in 0..n as i128 {
                 for x2 in 0..n as i128 {
-                    assert_eq!(middle_sum(n, 1, x0, x2), law_right(n, 1, x0, x2, v));
+                    assert_eq!(
+                        middle_sum(n, 1, x0, x2).expect("bounded middle sum must evaluate"),
+                        law_right(n, 1, x0, x2, v).expect("bounded law right side must evaluate")
+                    );
                 }
             }
         }

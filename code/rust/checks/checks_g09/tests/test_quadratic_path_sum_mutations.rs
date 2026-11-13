@@ -1,4 +1,4 @@
-//! Statement mutations of QuadraticPathSum (DER-345) that must fail to compile.
+//! Statement mutations of QuadraticPathSum (DER-347) that must fail to compile.
 //!
 //! The 15 mutations below each make a definition or a theorem statement false: label, text
 //! to replace, replacement. A mutant that still compiles means the theorem did not carry the

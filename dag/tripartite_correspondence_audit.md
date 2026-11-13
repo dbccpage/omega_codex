@@ -493,7 +493,7 @@ The nodes:
 | `DER-342` | `WDP-BINARY-EDITABLE-CHORD-SQUARE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.EditableChordSquare` | 9 | `code/rust/checks/checks_g08/tests/test_editable_chord_square.rs` | `atlas/claims/03_finite_obstruction/editable_chord_square.md` |
 | `DER-343` | `ACT-PATH-ACTION-PAIRING-ADDITIVITY-PHASE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PathAction` | 29 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-344` | `ACT-PATH-SUM-COMPOSITION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PathSum` | 15 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
-| `DER-345` | `ACT-QUADRATIC-MIDDLE-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.QuadraticPathSum` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-347` | `ACT-QUADRATIC-MIDDLE-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.QuadraticPathSum` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 
 ---
 
@@ -1180,7 +1180,7 @@ The 97 non-perfected nodes are categorized into four distinct groups:
 | `DER-343` | `ACT-PATH-ACTION-PAIRING-ADDITIVITY-PHASE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PathAction` | 29 | 3 scripts | `PERFECTED` |
 | `DER-344` | `ACT-PATH-SUM-COMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PathSum` | 15 | 3 scripts | `PERFECTED` |
 | `OWE-118` | `ACT-PATH-AMPLITUDE-CARRIER` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-345` | `ACT-QUADRATIC-MIDDLE-SUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.QuadraticPathSum` | 18 | 3 scripts | `PERFECTED` |
+| `DER-347` | `ACT-QUADRATIC-MIDDLE-SUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.QuadraticPathSum` | 18 | 3 scripts | `PERFECTED` |
 
 ---
 

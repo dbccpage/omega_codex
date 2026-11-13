@@ -37165,7 +37165,7 @@
       }
     },
     {
-      "id": "DER-345",
+      "id": "DER-347",
       "code": "ACT-QUADRATIC-MIDDLE-SUM",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
@@ -37214,7 +37214,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_quadratic_path_sum.md",
-          "dag/derivations/08_succession/der_345_quadratic_middle_sum.md",
+          "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
           "atlas/claims/08_succession/quadratic_path_sum.md"
         ],
         "rust_modules": [
@@ -46988,30 +46988,30 @@
     },
     {
       "from": "OWE-01",
-      "to": "DER-345",
+      "to": "DER-347",
       "kind": "requires_admission",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
     },
     {
       "from": "OWE-03",
-      "to": "DER-345",
+      "to": "DER-347",
       "kind": "requires_admission",
       "note": "the quadratic per-step cost is an input (S5_additive_cost_target)."
     },
     {
       "from": "OWE-118",
-      "to": "DER-345",
+      "to": "DER-347",
       "kind": "requires_admission",
       "note": "the sums are taken in an AmpCarrier (path_amplitude_carrier)."
     },
     {
       "from": "DER-344",
-      "to": "DER-345",
+      "to": "DER-347",
       "kind": "derives",
       "note": "AmpCarrier, sum and its list laws, sq and intAmps are imported; the middle sum is the one-middle-configuration amplitude for the quadratic cost."
     },
     {
-      "from": "DER-345",
+      "from": "DER-347",
       "to": "OWE-49",
       "kind": "motivates_bridge",
       "note": "the law is stated for any element with a full turn; carriers are built only for three and four units, and a primitive root for general n is owed."

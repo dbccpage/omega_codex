@@ -1,5 +1,5 @@
 ---
-id: "DER-345"
+id: "DER-347"
 code: "ACT-QUADRATIC-MIDDLE-SUM"
 title: "The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four"
 stage: "08_succession"
@@ -23,7 +23,7 @@ rust_checks:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-345: The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four
+# DER-347: The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four
 
 ## §1. Mathematical Statement
 

@@ -33101,8 +33101,8 @@
       ],
       "existing_tests_execution_evidence": []
     },
-    "DER-345": {
-      "id": "DER-345",
+    "DER-347": {
+      "id": "DER-347",
       "code": "ACT-QUADRATIC-MIDDLE-SUM",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",

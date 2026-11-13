@@ -1,6 +1,6 @@
 # The middle sum for the quadratic cost (where action first appears, slice 5)
 
-Node DER-345. Lean module `WitnessedDifference.QuadraticPathSum`
+Node DER-347. Lean module `WitnessedDifference.QuadraticPathSum`
 (`lean4/WitnessedDifference/QuadraticPathSum.lean`, 18 theorems, receipt
 `docs/wdp_quadratic_path_sum_verification.json`). Rust mirror
 `code/rust/src/spine/succession/quadratic_path_sum.rs`. Spine rung 3 (Succession).
@@ -39,7 +39,7 @@ integers, with their carrier laws checked in Lean.
 | Odd `n = 2h + 1`: the factor in front is `iph (a (h + 1) d^2)` | `quadratic_middle_sum` | Witnessed |
 | `n = 2`: the factor in front is `iph (a d^2)` | `two_units_middle_sum` | Witnessed |
 | `n = 4`, `a = 1`: no `v`, `t` meet the hypothesis | `four_units_no_shift` | Witnessed |
-| `n = 4`, `a = 1`, Gaussian integers: the middle sum is `0` for even `d` and `4i` for odd `d` | `gi_turn`, `four_units_middle_sum` | Witnessed |
+| `n = 4`, `a = 1`, Gaussian integers: with `x0 = 0`, the middle sum is `0` for `x2` in `[0, 2]` and `4i` for `x2` in `[1, 3]` | `gi_turn`, `four_units_middle_sum` | Witnessed |
 | `n = 3`, `a = 1`, Eisenstein integers: the end-free factor is `-1 - 2w`, and the law holds with it for all ends | `ew_turn`, `three_units_factor`, `three_units_middle_sum` | Witnessed |
 
 ## The dividing line
@@ -85,6 +85,19 @@ the cyclic group of order `n`, with `z` the generator.
 | `invalid_inputs_are_refused` | zero modulus, length mismatch, overflow |
 
 A mirror on finite instances, not a proof.
+
+The period-four Lean fixture fixes the initial endpoint at zero. The Rust check
+evaluates all 16 pairs of endpoint residues in `0..4`. An all-integer-endpoint
+period-four theorem is not stated. Successful finite-law checks require evaluated
+values on both sides; two refused computations do not count as agreement.
+
+## Receipt history
+
+This node was DER-345 on the original PR branch and is DER-347 after integration
+with PR #89. The original source receipt and execution receipt bound to `7f573c16`
+are preserved under `docs/lean_receipt_history/pr88_7f573c16/` and
+`docs/gated_execution_receipts_history/pr88_7f573c16/`. The theorem statements are
+unchanged; current receipts bind the corrected identifier comments and node mapping.
 
 ## Mutations
 
