@@ -76,7 +76,9 @@ Readings chosen here, each a declared assumption:
      integer `d` has `d * 2 = 3`. The coefficient is a fraction in general; the integer
      statement is the cross-multiplied one.
    No limit and no continuum expression is stated (OWE-116), and nothing about the slopes
-   of the forward and mean forms.
+   of the forward and mean forms. Factor of four: `d` is the coefficient for the pair sum
+   G = `energy` itself; the finite check reports slopes of 4 G per unit of rho, so its slope
+   is 4 d (at the witness `0, 2, 1`: slope 6, d = 3/2).
 
 Supporting: `sq_nonneg`, `sq_pos`, `bump_at`, `bump_off`, `energy_bump_before`,
 `energy_bump_at`, `energy_bump_after`, and six lemmas that write 2x, 3x, 4x as sums.
