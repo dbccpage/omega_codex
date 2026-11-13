@@ -15,7 +15,8 @@ lean_module: "WitnessedDifference.DistinctImageCompletion"
 lean_theorems:
   - "WitnessedDifference.DistinctImageCompletion.both_rows_leave_only_zero"
   - "WitnessedDifference.DistinctImageCompletion.quotient_row_kernel_lies_in_repair"
-python_oracle: "code/python/src/wdp/standalone_calculi/distinct_image.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/distinct_image.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"
