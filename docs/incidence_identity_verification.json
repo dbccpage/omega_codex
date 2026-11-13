@@ -1,0 +1,66 @@
+{
+  "verified": true,
+  "source": "lean4/IncidenceIdentity.lean",
+  "source_sha256": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "local_identity_iff": [],
+    "filling_gives_partial_matching": [],
+    "partial_matching_iff_realizable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_local_identity_different_recurrence": [],
+    "respects_generated_identity": [],
+    "quotient_fill_eq_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_fill_respects": [
+      "Quot.sound"
+    ],
+    "quotient_fill_locally_distinct": [
+      "propext"
+    ],
+    "completion_iff_no_local_collapse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_factorization": [
+      "Quot.sound"
+    ],
+    "forced_identity_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "possible_identity_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_links_force_collapse": [
+      "propext"
+    ],
+    "three_links_have_no_completion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fill_after_omitting_locally_distinct": [
+      "propext"
+    ],
+    "fill_after_omitting_respects_kept_edges": [
+      "propext"
+    ],
+    "each_two_links_have_completion": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

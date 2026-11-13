@@ -35,6 +35,16 @@
       "receipt": "docs/mirror_non_identification_verification.json"
     },
     {
+      "module": "IncidenceIdentity",
+      "namespace": "OmegaCodex.IncidenceIdentity.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "docs/incidence_identity_verification.json"
+    },
+    {
       "module": "ZeroEquivalence",
       "namespace": "OmegaCodex.ZeroEquivalence.",
       "allowed_axioms": [
