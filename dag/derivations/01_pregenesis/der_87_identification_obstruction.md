@@ -35,15 +35,16 @@ lean_theorems:
   - "only_removal_restores_not_not"
   - "fixtureA"
   - "fixtureB"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_identification_obstruction_mutations.py"
-python_oracle: "code/python/src/wdp/genesis_and_sn.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs"
+  - "code/rust/tests/spine/floor.rs"
+rust_oracle: "code/rust/src/spine/floor.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_genesis_and_sn_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  unit: "code/rust/tests/spine/floor.rs"
+  integration: "code/rust/tests/spine/floor.rs"
+  e2e: "code/rust/tests/spine/floor.rs"
+  mutation: "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

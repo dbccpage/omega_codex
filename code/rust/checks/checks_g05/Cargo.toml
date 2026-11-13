@@ -1,0 +1,27 @@
+[package]
+name = "checks_g05"
+version = "0.1.0"
+edition = "2021"
+description = "Repository checks ported from the root Python scripts (group 05): exact certificate checks, receipt audits and their tests"
+
+# The grp_* features exist only so that the modules could be written and built
+# independently; the default build has all of them.
+[features]
+default = ["grp_a", "grp_b", "grp_c", "grp_d"]
+grp_a = []
+grp_b = []
+grp_c = []
+grp_d = []
+
+[dependencies]
+codex_check_common = { path = "../common" }
+serde_json = "1"
+sha2 = "0.10"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+omega_codex_kernels = { path = "../.." }
+checks_g03 = { path = "../checks_g03" }
+checks_g06 = { path = "../checks_g06" }
+checks_g08 = { path = "../checks_g08" }

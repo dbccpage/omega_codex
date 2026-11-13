@@ -17,7 +17,7 @@
       "name": "Distinction",
       "about": "Apartness, sameness, the both-ways pair, the bit, and the logic that follows.",
       "exit_test": "Boolean logic recovered from the difference, with the price of excluded middle stated.",
-      "status": "MET",
+      "status": "MET_WITH_PRICED_EXCLUDED_MIDDLE",
       "forced": "The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330). Each of the four cells into the located reading is Boolean comprehension, that is excluded middle plus unique choice into Bool, and the locatedness schema is the weak law plus unique choice into Bool (DER-400). The Horn above-point converse holds on every carrier without decidable equality (DER-403).",
       "admitted": "The symmetry extension S2 inside OWE-03; excluded middle with unique choice into Bool wherever a located reading is used (the price, DER-400).",
       "missing": "Whether the pricing principles are provable in the host is not carried (OWE-200). The exchange-sign items OWE-20 and OWE-110 stay open; OWE-110 needs an agreed observation type."

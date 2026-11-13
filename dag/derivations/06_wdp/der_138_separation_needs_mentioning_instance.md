@@ -39,15 +39,16 @@ lean_theorems:
   - "getD_lt"
   - "separation_needs_wf"
   - "collapse_needs_rule"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_separation_needs_mention_mutations.py"
-python_oracle: "code/python/src/wdp/chapters/ch22_synthesis_calculus.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs"
+  - "code/rust/tests/spine/distinction.rs"
+rust_oracle: "code/rust/src/spine/distinction.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/spine/distinction.rs"
+  integration: "code/rust/tests/spine/distinction.rs"
+  e2e: "code/rust/tests/spine/distinction.rs"
+  mutation: "code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

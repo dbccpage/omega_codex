@@ -6,8 +6,8 @@ Omega Codex develops one reviewed piece at a time. Existing files remain in plac
 
 The approved finite-route slice adds the explicit `AdmissionReplay` target.
 Run `lake build AdmissionReplay`, then
-`.\.venv\Scripts\python.exe scripts/check_admission_replay.py` and
-`.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_admission_replay.py -v`.
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin check_admission_replay --` and
+`cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --test test_admission_replay`.
 The checker builds only this target and its dependencies, prints every adapter
 theorem's axiom dependencies into its report, runs the actual Lean walk, and
 checks independent finite outputs and rejected mutations. Use `--report PATH`
@@ -19,9 +19,10 @@ under `.lake/` before invoking the checker. See
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
 - Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
-- Python: 3.9 or newer; verification uses the standard library only.
-- Local environment: `.venv`, ignored by Git. No project dependency on PFP's environment.
-- CI: archive verification, archive/mirror/finite-quotient/receipt regressions, the Lean build, and receipt-enforced 26-, 19-, and 62-theorem dependency censuses. The Lean job also checks actual compilable theorem mutations.
+- Languages: the repository is Rust and Lean only; it holds no Python. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/checks/` for the repository checks). The historical scripts under `audit/` are kept unchanged as records and are not run.
+- Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
+- Local environment: no project dependency on PFP's environment.
+- CI: per-PR gates run through local-gate (`ci/gates.toml`); hosted Actions are not used.
 
 The source-bound receipt in `docs/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
 
@@ -37,23 +38,27 @@ lean --version
 lake build
 ```
 
-Create a Python environment with a working Python 3.9+ interpreter if one does not already exist:
-
-```text
-python -m venv --without-pip .venv
-```
-
-On Windows, run the checks using that environment directly; activation is optional:
+The Rust checks, from the repository root (or from `code/rust` without `--manifest-path`):
 
 ```powershell
-.\.venv\Scripts\python.exe scripts\check_primitive_difference.py --verify-receipt
-.\.venv\Scripts\python.exe scripts\check_primitive_difference.py --module MirrorNonIdentification --verify-receipt
-.\.venv\Scripts\python.exe scripts\check_primitive_difference.py --module ZeroEquivalence --verify-receipt
-.\.venv\Scripts\python.exe scripts\verify_genesis_record.py
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --verify-receipt
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module MirrorNonIdentification --verify-receipt
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module ZeroEquivalence --verify-receipt
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin verify_genesis_record --
+cargo test --offline --manifest-path code/rust/Cargo.toml --workspace
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g04 --bin generate_tripartite_correspondence_audit
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g05 --bin generate_test_gap_catalog
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin gated_execution -- check
 ```
 
-On Linux or macOS, the corresponding interpreter is `.venv/bin/python`. CI uses its runner Python. Archive verification requires the first-publication commit in Git history; a shallow checkout must obtain that history first.
+The real-Lean mutation suites run only with `OMEGA_TEST_LEAN_MUTATIONS=1` (after `lake build`);
+`gated_execution record <check.rs>` writes a receipt of such a run (schema /2). The existing
+receipts are schema /1: runs of the Python suites the Rust tests replaced, reported as
+"recorded under Python, not yet re-recorded in Rust". Do not run `build_dag` bare: it is
+stale against the current DAG; use `build_dag --check`. `migrate_dag_to_rust_checks --check`
+confirms the DAG names only Rust checks. Archive verification requires the first-publication
+commit in Git history; a shallow checkout must obtain that history first.
 
 ## The discussion loop
 
@@ -94,7 +99,7 @@ Before implementation, the discussion should settle whether this is the right ne
 
 The user approved the two-model mirror proposal: identical accessible observations, an exact non-identification theorem, and an extra-observation completion criterion. See [the implementation report](docs/mirror_non_identification.md). The four-step lift and the older one-position reconstruction remain deferred. This approval covers that slice only; review its result before choosing the next one.
 
-After `lake build`, run the existing census and also `python scripts/check_primitive_difference.py --module MirrorNonIdentification`. The finite example is `python scripts/mirror_models.py`; the full test command includes its five tests alongside archive, finite-quotient and receipt regressions.
+After `lake build`, run the existing census and also `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module MirrorNonIdentification`. The finite example is `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g10 --bin mirror_models --`; the full test command includes its five tests alongside archive, finite-quotient and receipt regressions.
 
 ## Deferred torsor comparison proposal
 
@@ -117,9 +122,9 @@ reconciliation with the read-only 19L57G1 `lean4/Derivation` sources at
 `lean4/OccurrenceLadder.lean` (imports PrimitiveDifference and
 TorsorAndOperations; axioms within `propext`, `Quot.sound`), its receipt, and a
 statement-mutation test. Run `lake build OccurrenceLadder`,
-`python scripts/check_primitive_difference.py --module OccurrenceLadder --verify-receipt`
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module OccurrenceLadder --verify-receipt`
 and, with `OMEGA_TEST_LEAN_MUTATIONS=1`,
-`python -m unittest discover -s tests -p test_occurrence_ladder_mutations.py -v`.
+`cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_occurrence_ladder_mutations`.
 It does not authorize the deferred slices listed in that document.
 
 ## Reviewed receipt gate
@@ -134,10 +139,10 @@ is supported without rewriting it.
 verification. Regeneration acknowledges a source change; it does not establish
 that a changed theorem preserves its earlier mathematical strength.
 
-The independent finite checks are `python scripts/zero_equivalence_models.py`.
+The independent finite checks are `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g10 --bin zero_equivalence_models --`.
 Ordinary unit discovery includes their mutation cases. To run the real Lean
 removal/weakening regressions on Windows, set `OMEGA_TEST_LEAN_MUTATIONS=1` and run
-`python -m unittest discover -s tests -p test_lean_receipts.py -v`. CI runs those
+`cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts`. CI runs those
 mutations in the Lean job; the offline archive job does not require Lean.
 
 ## Priced observation slice (Codex slice C)
@@ -148,9 +153,9 @@ CODEX-C-SLICE): Lean for GEN-WDP-47, section 14.6 of the WDP text at `2362584`. 
 `lean4/PricedObservation.lean` (no imports; axioms within `propext`, `Quot.sound`), its
 receipt, a statement-digest table and a statement-mutation test. Run
 `lake build PricedObservation`,
-`python scripts/check_primitive_difference.py --module PricedObservation --verify-receipt`,
-`python scripts/priced_observation_digests.py --check` and, with
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module PricedObservation --verify-receipt`,
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --bin priced_observation_digests -- --check` and, with
 `OMEGA_TEST_LEAN_MUTATIONS=1`,
-`python -m unittest discover -s tests -p test_priced_observation_mutations.py -v`.
+`cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_priced_observation_mutations`.
 It does not authorize OBL-04 (the Rust comparison over the declared family) or the
 report-monotonicity, LP-bound and approximate-decoding parts it lists as not attempted.

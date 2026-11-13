@@ -1,0 +1,638 @@
+{
+ "description": "Source mutations of scoped Lean modules for tests/test_lean_receipts.rs (taken from the former tests/test_lean_receipts.py). Each variant edits a copy of the module source: replace_first swaps the first occurrence of target for replacement; truncate_at_marker keeps the text before marker and appends tail. The mutated module must build, its census must report theorems_checked (a number, or the reviewed receipt's count, or that minus one), meet the dependency expectation if any, and be refused by verify_receipt against the reviewed receipt.",
+ "cases": [
+  {
+   "test": "test_unused_theorem_removal_and_weakening_are_rejected",
+   "module": "ZeroEquivalence",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove",
+     "theorems_checked": 61,
+     "edit": "truncate_at_marker",
+     "marker": "theorem static_kernel_does_not_determine_terminal",
+     "tail": "end OmegaCodex.ZeroEquivalence\n"
+    },
+    {
+     "label": "weaken",
+     "theorems_checked": 62,
+     "edit": "truncate_at_marker",
+     "marker": "theorem static_kernel_does_not_determine_terminal",
+     "tail": "theorem static_kernel_does_not_determine_terminal (K : Kernel α β) (q : ResidualQuotient K) : True := True.intro\n\nend OmegaCodex.ZeroEquivalence\n"
+    }
+   ]
+  },
+  {
+   "test": "test_profile_preorder_der25_theorem_removal_and_weakening_are_rejected",
+   "module": "ProfilePreorderAndGenerator",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "remove_der25",
+     "theorems_checked": 83,
+     "edit": "replace_first",
+     "target": "/-- At `n = 3`, 1-stick configurations simultaneously witness mirror collapse\n    (`hamming3 stick3Left stick3Right = 2`, `reflResidual3 stick3Left stick3Right = 0`)\n    and positive non-mirror reflection residual\n    (`hamming3 stick3Left stick3Mid = 2`, `reflResidual3 stick3Left stick3Mid = 2`),\n    establishing `n = 3` as the minimal 1-stick carrier threshold (`N19`). -/\ntheorem n3_minimal_single_stick_reflection_witness :\n    hamming3 stick3Left stick3Right = 2 ∧\n    reflResidual3 stick3Left stick3Right = 0 ∧\n    hamming3 stick3Left stick3Mid = 2 ∧\n    reflResidual3 stick3Left stick3Mid = 2 := by\n  decide\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_der25_with_omega",
+     "theorems_checked": 84,
+     "edit": "replace_first",
+     "target": "/-- At `n = 3`, 1-stick configurations simultaneously witness mirror collapse\n    (`hamming3 stick3Left stick3Right = 2`, `reflResidual3 stick3Left stick3Right = 0`)\n    and positive non-mirror reflection residual\n    (`hamming3 stick3Left stick3Mid = 2`, `reflResidual3 stick3Left stick3Mid = 2`),\n    establishing `n = 3` as the minimal 1-stick carrier threshold (`N19`). -/\ntheorem n3_minimal_single_stick_reflection_witness :\n    hamming3 stick3Left stick3Right = 2 ∧\n    reflResidual3 stick3Left stick3Right = 0 ∧\n    hamming3 stick3Left stick3Mid = 2 ∧\n    reflResidual3 stick3Left stick3Mid = 2 := by\n  decide\n",
+     "replacement": "theorem n3_minimal_single_stick_reflection_witness : (0 : Nat) < 1 := by omega\n"
+    },
+    {
+     "label": "remove_der26",
+     "theorems_checked": 83,
+     "edit": "replace_first",
+     "target": "/-- Any memory carrier with `mCard < 2 ^ k` states fails to injectively separate\n    all `2 ^ k` binary histories of length `k`. -/\ntheorem multi_round_memory_collision_of_lt_pow2 (k mCard : Nat) (encode : Nat → Nat)\n    (hbound : ∀ h < 2 ^ k, encode h < mCard)\n    (hlt : mCard < 2 ^ k) :\n    ¬ (∀ h1 < 2 ^ k, ∀ h2 < 2 ^ k, encode h1 = encode h2 → h1 = h2) := by\n  intro hinj\n  have hle := multi_round_memory_capacity_lower_bound k mCard encode hbound hinj\n  omega\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_der26_to_true",
+     "theorems_checked": 84,
+     "edit": "replace_first",
+     "target": "/-- Any memory carrier with `mCard < 2 ^ k` states fails to injectively separate\n    all `2 ^ k` binary histories of length `k`. -/\ntheorem multi_round_memory_collision_of_lt_pow2 (k mCard : Nat) (encode : Nat → Nat)\n    (hbound : ∀ h < 2 ^ k, encode h < mCard)\n    (hlt : mCard < 2 ^ k) :\n    ¬ (∀ h1 < 2 ^ k, ∀ h2 < 2 ^ k, encode h1 = encode h2 → h1 = h2) := by\n  intro hinj\n  have hle := multi_round_memory_capacity_lower_bound k mCard encode hbound hinj\n  omega\n",
+     "replacement": "theorem multi_round_memory_collision_of_lt_pow2 : True := True.intro\n",
+     "dependency": {
+      "theorem": "multi_round_memory_collision_of_lt_pow2",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_local_global_der27_theorem_removal_and_weakening_are_rejected",
+   "module": "LocalGlobalObstruction",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "remove",
+     "theorems_checked": 35,
+     "edit": "replace_first",
+     "target": "/-- General transitive uniformity theorem: if `σ` acts transitively on `{0, ..., n - 1}`\n    from `0` and leaves `weightedL1Gen w` invariant on unit cochains, then all `n` edge\n    weights equal `w 0` and `weightedL1Gen w v n = w 0 * unweightedL1Gen v n` for every cochain `v`. -/\ntheorem transitive_action_forces_uniform_weights_general (w : Nat → Nat) (σ : Nat → Nat) (n : Nat)\n    (hpos : 1 ≤ n)\n    (hclosed : ∀ e < n, σ e < n)\n    (hinv : ∀ e < n, weightedL1Gen w (unitCochain (σ e)) n = weightedL1Gen w (unitCochain e) n)\n    (htrans : ∀ e < n, ∃ k : Nat, iterEdge σ k 0 = e) :\n    (∀ e < n, w e = w 0) ∧\n    (∀ v : Nat → Int, weightedL1Gen w v n = w 0 * unweightedL1Gen v n) := by\n  have horb := symmetry_forces_orbit_equal_weights_general w σ n hclosed hinv\n  have hunif : ∀ e < n, w e = w 0 := by\n    intro e he\n    rcases htrans e he with ⟨k, hk⟩\n    have hk0 := (horb k 0 hpos).2\n    rw [← hk]\n    exact hk0\n  exact ⟨hunif, fun v => uniform_weights_factor_l1_general w v n (w 0) hunif⟩\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken",
+     "theorems_checked": 36,
+     "edit": "replace_first",
+     "target": "/-- General transitive uniformity theorem: if `σ` acts transitively on `{0, ..., n - 1}`\n    from `0` and leaves `weightedL1Gen w` invariant on unit cochains, then all `n` edge\n    weights equal `w 0` and `weightedL1Gen w v n = w 0 * unweightedL1Gen v n` for every cochain `v`. -/\ntheorem transitive_action_forces_uniform_weights_general (w : Nat → Nat) (σ : Nat → Nat) (n : Nat)\n    (hpos : 1 ≤ n)\n    (hclosed : ∀ e < n, σ e < n)\n    (hinv : ∀ e < n, weightedL1Gen w (unitCochain (σ e)) n = weightedL1Gen w (unitCochain e) n)\n    (htrans : ∀ e < n, ∃ k : Nat, iterEdge σ k 0 = e) :\n    (∀ e < n, w e = w 0) ∧\n    (∀ v : Nat → Int, weightedL1Gen w v n = w 0 * unweightedL1Gen v n) := by\n  have horb := symmetry_forces_orbit_equal_weights_general w σ n hclosed hinv\n  have hunif : ∀ e < n, w e = w 0 := by\n    intro e he\n    rcases htrans e he with ⟨k, hk⟩\n    have hk0 := (horb k 0 hpos).2\n    rw [← hk]\n    exact hk0\n  exact ⟨hunif, fun v => uniform_weights_factor_l1_general w v n (w 0) hunif⟩\n",
+     "replacement": "theorem transitive_action_forces_uniform_weights_general : (0 : Nat) < 1 := by omega\n",
+     "dependency": {
+      "theorem": "transitive_action_forces_uniform_weights_general",
+      "reviewed_list": [],
+      "actual_set": [
+       "propext",
+       "Quot.sound"
+      ]
+     }
+    },
+    {
+     "label": "remove_der30",
+     "theorems_checked": 35,
+     "edit": "replace_first",
+     "target": "/-- Exactness of the unsigned `𝔽₂` triangle cochain complex (`ker d₁ = im d₀` on `Δ²`),\n    with canonical basepoint-0 primitive `primTriangleF2`. -/\ntheorem triangle_f2_exact_iff (h : Cochain1F2) :\n    (d1UnsignedF2 h = false ↔ d0UnsignedF2 (primTriangleF2 h) = h) ∧\n    (d1UnsignedF2 h = false ↔ ∃ c : Cochain0F2, d0UnsignedF2 c = h) := by\n  have h1 : d1UnsignedF2 h = false ↔ d0UnsignedF2 (primTriangleF2 h) = h := by\n    cases h with\n    | mk e01 rest =>\n      cases rest with\n      | mk e12 e02 =>\n        cases e01 <;> cases e12 <;> cases e02 <;> decide\n  refine ⟨h1, ?_⟩\n  constructor\n  · intro hd1\n    exact ⟨primTriangleF2 h, h1.mp hd1⟩\n  · rintro ⟨c, rfl⟩\n    exact oq02_unsigned_f2_complex_holds c\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_der30",
+     "theorems_checked": 36,
+     "edit": "replace_first",
+     "target": "/-- Exactness of the unsigned `𝔽₂` triangle cochain complex (`ker d₁ = im d₀` on `Δ²`),\n    with canonical basepoint-0 primitive `primTriangleF2`. -/\ntheorem triangle_f2_exact_iff (h : Cochain1F2) :\n    (d1UnsignedF2 h = false ↔ d0UnsignedF2 (primTriangleF2 h) = h) ∧\n    (d1UnsignedF2 h = false ↔ ∃ c : Cochain0F2, d0UnsignedF2 c = h) := by\n  have h1 : d1UnsignedF2 h = false ↔ d0UnsignedF2 (primTriangleF2 h) = h := by\n    cases h with\n    | mk e01 rest =>\n      cases rest with\n      | mk e12 e02 =>\n        cases e01 <;> cases e12 <;> cases e02 <;> decide\n  refine ⟨h1, ?_⟩\n  constructor\n  · intro hd1\n    exact ⟨primTriangleF2 h, h1.mp hd1⟩\n  · rintro ⟨c, rfl⟩\n    exact oq02_unsigned_f2_complex_holds c\n",
+     "replacement": "theorem triangle_f2_exact_iff : (0 : Nat) < 1 := by omega\n",
+     "dependency": {
+      "theorem": "triangle_f2_exact_iff",
+      "reviewed_list": [],
+      "actual_set": [
+       "propext",
+       "Quot.sound"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_torsor_der29_and_internal_metatheory_der28_mutations_are_rejected",
+   "module": "TorsorAndOperations",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "remove_der29",
+     "theorems_checked": 41,
+     "edit": "replace_first",
+     "target": "/-- `pairToFin3` intertwines both `diagSwap` and `transposePair` on `Bool × Bool` with\n    the canonical `Fin 3` symmetry `swap3`, and pulls back the 2-element invariant offer\n    `offer12` to the primitive difference classifier `difference p.1 p.2`. -/\ntheorem pairToFin3_intertwines_swap3_and_offer12 (p : Bool × Bool) :\n    pairToFin3 (diagSwap p) = swap3 (pairToFin3 p) ∧\n    pairToFin3 (transposePair p) = swap3 (pairToFin3 p) ∧\n    offer12 (pairToFin3 p) = difference p.1 p.2 := by\n  cases p with\n  | mk x y =>\n      cases x <;> cases y <;> exact ⟨rfl, rfl, rfl⟩\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_der29",
+     "theorems_checked": 42,
+     "edit": "replace_first",
+     "target": "/-- `pairToFin3` intertwines both `diagSwap` and `transposePair` on `Bool × Bool` with\n    the canonical `Fin 3` symmetry `swap3`, and pulls back the 2-element invariant offer\n    `offer12` to the primitive difference classifier `difference p.1 p.2`. -/\ntheorem pairToFin3_intertwines_swap3_and_offer12 (p : Bool × Bool) :\n    pairToFin3 (diagSwap p) = swap3 (pairToFin3 p) ∧\n    pairToFin3 (transposePair p) = swap3 (pairToFin3 p) ∧\n    offer12 (pairToFin3 p) = difference p.1 p.2 := by\n  cases p with\n  | mk x y =>\n      cases x <;> cases y <;> exact ⟨rfl, rfl, rfl⟩\n",
+     "replacement": "theorem pairToFin3_intertwines_swap3_and_offer12 : (false = false ↔ true = true) := by simp\n",
+     "dependency": {
+      "theorem": "pairToFin3_intertwines_swap3_and_offer12",
+      "reviewed_list": [],
+      "actual_list": [
+       "propext"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_torsor_der29_and_internal_metatheory_der28_mutations_are_rejected",
+   "module": "InternalMetatheory",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "weaken_der28",
+     "theorems_checked": 35,
+     "edit": "replace_first",
+     "target": "/-- For a singleton view `[v]`, the list-all carrier bound reduces to `decide (v < n)`. -/\ntheorem singleton_view_bounded_eq (n v : Nat) :\n    ([v] : View).all (fun p => decide (p < n)) = decide (v < n) := by\n  exact Bool.and_true (decide (v < n))\n",
+     "replacement": "theorem singleton_view_bounded_eq (n v : Nat) :\n    ([v] : View).all (fun p => decide (p < n)) = decide (v < n) := by\n  simp\n",
+     "dependency": {
+      "theorem": "singleton_view_bounded_eq",
+      "reviewed_list": [],
+      "actual_contains": "propext"
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected",
+   "module": "WitnessedDifference.FiniteDistinction",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "remove_fd",
+     "theorems_checked": 33,
+     "edit": "replace_first",
+     "target": "/-- Theorem WD2-T5 (unfactored report counterexample, §7): On `S = {0, 1}` with constant\nobservation `p = 0` and identity update `u_a(s) = s`, states `0` and `1` are related at every\nhorizon `n`, yet the unfactored report `r(s, a) = s` separates them on a one-letter word. -/\ntheorem unfactored_report_splits_r0 :\n    let observe : Nat → Nat := fun _ => 0\n    let update : Nat → Nat → Nat := fun s _ => s\n    let alphabet : List Nat := [0]\n    let unfactoredReport : Nat → Nat → Nat := fun s _ => s\n    (∀ n : Nat, related observe update alphabet n 0 1 = true) ∧\n      reportTrace update unfactoredReport 0 [0] ≠ reportTrace update unfactoredReport 1 [0] := by\n  intro observe update alphabet unfactoredReport\n  refine ⟨?_, by decide⟩\n  intro n\n  induction n with\n  | zero => rfl\n  | succ n ih =>\n      change (true && (related observe update alphabet n 0 1 && true)) = true\n      rw [Bool.true_and, Bool.and_true]\n      exact ih\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_fd",
+     "theorems_checked": 34,
+     "edit": "replace_first",
+     "target": "/-- Theorem WD2-T5 (unfactored report counterexample, §7): On `S = {0, 1}` with constant\nobservation `p = 0` and identity update `u_a(s) = s`, states `0` and `1` are related at every\nhorizon `n`, yet the unfactored report `r(s, a) = s` separates them on a one-letter word. -/\ntheorem unfactored_report_splits_r0 :\n    let observe : Nat → Nat := fun _ => 0\n    let update : Nat → Nat → Nat := fun s _ => s\n    let alphabet : List Nat := [0]\n    let unfactoredReport : Nat → Nat → Nat := fun s _ => s\n    (∀ n : Nat, related observe update alphabet n 0 1 = true) ∧\n      reportTrace update unfactoredReport 0 [0] ≠ reportTrace update unfactoredReport 1 [0] := by\n  intro observe update alphabet unfactoredReport\n  refine ⟨?_, by decide⟩\n  intro n\n  induction n with\n  | zero => rfl\n  | succ n ih =>\n      change (true && (related observe update alphabet n 0 1 && true)) = true\n      rw [Bool.true_and, Bool.and_true]\n      exact ih\n",
+     "replacement": "theorem unfactored_report_splits_r0 : (0 : Nat) < 1 := by omega\n"
+    }
+   ]
+  },
+  {
+   "test": "test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected",
+   "module": "WitnessedDifference.Source25PairTransport",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "weaken_s25_to_true",
+     "theorems_checked": 10,
+     "edit": "replace_first",
+     "target": "theorem every_partial_run_and_paid_trace_preserved (initial : State) (events : List Change) :\n    execute nativeFormulaStep initial events = execute sourceStep initial events := by\n  rw [all_declared_steps_preserved_and_reflected]\n",
+     "replacement": "theorem every_partial_run_and_paid_trace_preserved : True := True.intro\n",
+     "dependency": {
+      "theorem": "every_partial_run_and_paid_trace_preserved",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected",
+   "module": "WitnessedDifference.Obstruction",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "remove_obs",
+     "theorems_checked": 30,
+     "edit": "replace_first",
+     "target": "theorem observer_exact_class_stays_exact {Q R : Type}\n    (O : Q → R) (Φ : Q → Int) (ΦO : R → Int)\n    (lower : ∀ y r, O r = y → ΦO y ≤ Φ r)\n    (glb : ∀ y b, (∀ r, O r = y → b ≤ Φ r) → b ≤ ΦO y)\n    (Φ_nonneg : ∀ r, 0 ≤ Φ r) (q : Q) (hexact : Φ q = 0) :\n    ΦO (O q) = 0 := by\n  have hupper := lower (O q) q rfl\n  have hlower : 0 ≤ ΦO (O q) := glb (O q) 0 (fun r _ => Φ_nonneg r)\n  omega\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_obs",
+     "theorems_checked": 31,
+     "edit": "replace_first",
+     "target": "theorem observer_exact_class_stays_exact {Q R : Type}\n    (O : Q → R) (Φ : Q → Int) (ΦO : R → Int)\n    (lower : ∀ y r, O r = y → ΦO y ≤ Φ r)\n    (glb : ∀ y b, (∀ r, O r = y → b ≤ Φ r) → b ≤ ΦO y)\n    (Φ_nonneg : ∀ r, 0 ≤ Φ r) (q : Q) (hexact : Φ q = 0) :\n    ΦO (O q) = 0 := by\n  have hupper := lower (O q) q rfl\n  have hlower : 0 ≤ ΦO (O q) := glb (O q) 0 (fun r _ => Φ_nonneg r)\n  omega\n",
+     "replacement": "theorem observer_exact_class_stays_exact : True := True.intro\n"
+    }
+   ]
+  },
+  {
+   "test": "test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected",
+   "module": "WitnessedDifference.BridgeObligationReductions",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "remove_bor",
+     "theorems_checked": "reviewed_minus_1",
+     "edit": "replace_first",
+     "target": "/-- Adding a direct shortcut/witness edge between the two endpoints reduces their\ncombinatorial graph distance to `1`, which satisfies `1 ≤ 2 * d + 2` for every\nfixed radius `d ≥ 0`. -/\ntheorem shortcut_edge_repair_restores_radius_one_visibility (d : Nat) :\n    let shortcutDist := 1\n    shortcutDist ≤ 2 * d + 2 := by\n  omega\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_bor",
+     "theorems_checked": "reviewed",
+     "edit": "replace_first",
+     "target": "/-- Adding a direct shortcut/witness edge between the two endpoints reduces their\ncombinatorial graph distance to `1`, which satisfies `1 ≤ 2 * d + 2` for every\nfixed radius `d ≥ 0`. -/\ntheorem shortcut_edge_repair_restores_radius_one_visibility (d : Nat) :\n    let shortcutDist := 1\n    shortcutDist ≤ 2 * d + 2 := by\n  omega\n",
+     "replacement": "theorem shortcut_edge_repair_restores_radius_one_visibility : True := True.intro\n"
+    }
+   ]
+  },
+  {
+   "test": "test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected",
+   "module": "WitnessedDifference.GaussianIntQuantumReadout",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "remove_giq",
+     "theorems_checked": 23,
+     "edit": "replace_first",
+     "target": "/-- Discrete Noether charge conservation on a 2-vertex interval: if local continuity holds at both\nsites (`(q0' - q0) + j01 = 0` and `(q1' - q1) - j01 = 0`), then total charge `q0' + q1' = q0 + q1`. -/\ntheorem discrete_noether_charge_conserved (q0 q1 q0' q1' j01 : Int)\n    (h0 : (q0' - q0) + j01 = 0) (h1 : (q1' - q1) - j01 = 0) :\n    q0' + q1' = q0 + q1 := by\n  omega\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_giq",
+     "theorems_checked": 24,
+     "edit": "replace_first",
+     "target": "/-- Discrete Noether charge conservation on a 2-vertex interval: if local continuity holds at both\nsites (`(q0' - q0) + j01 = 0` and `(q1' - q1) - j01 = 0`), then total charge `q0' + q1' = q0 + q1`. -/\ntheorem discrete_noether_charge_conserved (q0 q1 q0' q1' j01 : Int)\n    (h0 : (q0' - q0) + j01 = 0) (h1 : (q1' - q1) - j01 = 0) :\n    q0' + q1' = q0 + q1 := by\n  omega\n",
+     "replacement": "theorem discrete_noether_charge_conserved : True := True.intro\n"
+    }
+   ]
+  },
+  {
+   "test": "test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.GuardedScheduleTopology",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_gst",
+     "theorems_checked": 28,
+     "edit": "replace_first",
+     "target": "/-- With `active` tasks already open, a block is legal in every refinement\nexactly when `active + starts ≤ capacity`. The premise prevents truncated\nsubtraction from misrepresenting an already over-capacity source. -/\ntheorem block_capacity_iff (capacity active : Nat) (block : List Bool)\n    (admitted : active ≤ capacity) :\n    (∀ order, order.Perm block →\n      ∃ result, run countStep (capacity - active) order = some result) ↔\n        active + starts block ≤ capacity := by\n  constructor\n  · intro all\n    have bound := (all_refinements_replay_iff (capacity - active) block).mp all\n    clear all\n    omega\n  · intro bound\n    apply (all_refinements_replay_iff (capacity - active) block).mpr\n    omega\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_gst_to_true",
+     "theorems_checked": 29,
+     "edit": "replace_first",
+     "target": "/-- With `active` tasks already open, a block is legal in every refinement\nexactly when `active + starts ≤ capacity`. The premise prevents truncated\nsubtraction from misrepresenting an already over-capacity source. -/\ntheorem block_capacity_iff (capacity active : Nat) (block : List Bool)\n    (admitted : active ≤ capacity) :\n    (∀ order, order.Perm block →\n      ∃ result, run countStep (capacity - active) order = some result) ↔\n        active + starts block ≤ capacity := by\n  constructor\n  · intro all\n    have bound := (all_refinements_replay_iff (capacity - active) block).mp all\n    clear all\n    omega\n  · intro bound\n    apply (all_refinements_replay_iff (capacity - active) block).mpr\n    omega\n",
+     "replacement": "theorem block_capacity_iff : True := True.intro\n",
+     "dependency": {
+      "theorem": "block_capacity_iff",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.AdditiveTensorCompletion",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_atc",
+     "theorems_checked": 53,
+     "edit": "replace_first",
+     "target": "/-- Every biadditive map factors through the tensor carrier. -/\ntheorem tensorFactor_factors {X Y : Type u} {G : AbelianGroup.{u}}\n    (B : BiadditiveMap X Y G) (a : Signed X) (b : Signed Y) :\n    (tensorFactor B).toFun (tensor a b) = B.toFun a b := by\n  let h : GroupHom (signedGroup X) G := {\n    toFun := fun a => (tensorFactor B).toFun (tensor a b)\n    map_zero := by rw [tensor_zero_left, (tensorFactor B).map_zero]\n    map_add := by\n      intro a a'\n      rw [tensor_add_left, (tensorFactor B).map_add]\n    map_neg := by\n      intro a\n      rw [tensor_neg_left, (tensorFactor B).map_neg]\n  }\n  have hh := signedHom_eq_lift G h\n  have hk := signedHom_eq_lift G (B.leftHom b)\n  have generators : ∀ x,\n      h.toFun (signedUnit x) = (B.leftHom b).toFun (signedUnit x) := by\n    intro x\n    exact tensorFactor_right_generator B x b\n  have equal : h = B.leftHom b := by\n    calc\n      h = signedLiftHom G (fun x => h.toFun (signedUnit x)) := hh\n      _ = signedLiftHom G (fun x => (B.leftHom b).toFun (signedUnit x)) := by\n        apply GroupHom.ext\n        intro s\n        apply congrArg (fun g => signedLift G g s)\n        funext x\n        exact generators x\n      _ = B.leftHom b := hk.symm\n  exact congrArg (fun k => k.toFun a) equal\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_atc_to_true",
+     "theorems_checked": 54,
+     "edit": "replace_first",
+     "target": "/-- Every biadditive map factors through the tensor carrier. -/\ntheorem tensorFactor_factors {X Y : Type u} {G : AbelianGroup.{u}}\n    (B : BiadditiveMap X Y G) (a : Signed X) (b : Signed Y) :\n    (tensorFactor B).toFun (tensor a b) = B.toFun a b := by\n  let h : GroupHom (signedGroup X) G := {\n    toFun := fun a => (tensorFactor B).toFun (tensor a b)\n    map_zero := by rw [tensor_zero_left, (tensorFactor B).map_zero]\n    map_add := by\n      intro a a'\n      rw [tensor_add_left, (tensorFactor B).map_add]\n    map_neg := by\n      intro a\n      rw [tensor_neg_left, (tensorFactor B).map_neg]\n  }\n  have hh := signedHom_eq_lift G h\n  have hk := signedHom_eq_lift G (B.leftHom b)\n  have generators : ∀ x,\n      h.toFun (signedUnit x) = (B.leftHom b).toFun (signedUnit x) := by\n    intro x\n    exact tensorFactor_right_generator B x b\n  have equal : h = B.leftHom b := by\n    calc\n      h = signedLiftHom G (fun x => h.toFun (signedUnit x)) := hh\n      _ = signedLiftHom G (fun x => (B.leftHom b).toFun (signedUnit x)) := by\n        apply GroupHom.ext\n        intro s\n        apply congrArg (fun g => signedLift G g s)\n        funext x\n        exact generators x\n      _ = B.leftHom b := hk.symm\n  exact congrArg (fun k => k.toFun a) equal\n",
+     "replacement": "theorem tensorFactor_factors : True := True.intro\n",
+     "dependency": {
+      "theorem": "tensorFactor_factors",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.DaggerObserverPairing",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_dop",
+     "theorems_checked": 15,
+     "edit": "replace_first",
+     "target": "/-- The additive extension is itself involutive. -/\ntheorem signedDagger_involutive {X : Type u} (I : GeneratorDagger X)\n    (a : Signed X) : signedDagger I (signedDagger I a) = a := by\n  let twice := composeHom (signedDaggerHom I) (signedDaggerHom I)\n  have h : twice = identityHom (signedGroup X) := by\n    apply signedHom_ext_units\n    intro x\n    change signedDagger I (signedDagger I (signedUnit x)) = signedUnit x\n    rw [signedDagger_unit, signedDagger_unit, I.involutive]\n  exact congrArg (fun k => k.toFun a) h\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_dop_to_true",
+     "theorems_checked": 16,
+     "edit": "replace_first",
+     "target": "/-- The additive extension is itself involutive. -/\ntheorem signedDagger_involutive {X : Type u} (I : GeneratorDagger X)\n    (a : Signed X) : signedDagger I (signedDagger I a) = a := by\n  let twice := composeHom (signedDaggerHom I) (signedDaggerHom I)\n  have h : twice = identityHom (signedGroup X) := by\n    apply signedHom_ext_units\n    intro x\n    change signedDagger I (signedDagger I (signedUnit x)) = signedUnit x\n    rw [signedDagger_unit, signedDagger_unit, I.involutive]\n  exact congrArg (fun k => k.toFun a) h\n",
+     "replacement": "theorem signedDagger_involutive : True := True.intro\n",
+     "dependency": {
+      "theorem": "signedDagger_involutive",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.FoundationalBridges",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_fb",
+     "theorems_checked": 17,
+     "edit": "replace_first",
+     "target": "theorem binary_triangle_coboundary_zero {V : Type} (f : V -> Bool) (a b c : V) :\n    bool_d1 (bool_d0 f) a b c = false := by\n  simp only [bool_d1, bool_d0, bool_xor]\n  cases f a <;> cases f b <;> cases f c <;> rfl\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_fb_to_true",
+     "theorems_checked": 18,
+     "edit": "replace_first",
+     "target": "theorem binary_triangle_coboundary_zero {V : Type} (f : V -> Bool) (a b c : V) :\n    bool_d1 (bool_d0 f) a b c = false := by\n  simp only [bool_d1, bool_d0, bool_xor]\n  cases f a <;> cases f b <;> cases f c <;> rfl\n",
+     "replacement": "theorem binary_triangle_coboundary_zero : True := True.intro\n",
+     "dependency": {
+      "theorem": "binary_triangle_coboundary_zero",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.RootGaugeNormalization",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_rgn",
+     "theorems_checked": 15,
+     "edit": "replace_first",
+     "target": "theorem normal_is_idempotent (root : V) (e : Table V) :\n    normal root (normal root e) = normal root e := by\n  have hp : ∀ x, potential root (normal root e) x = 0 := by\n    intro x\n    by_cases h : x=root\n    · subst x; exact potential_at_root root _\n    · simp only [potential,if_neg h]\n      exact normal_column_at_nonroot root e x h\n  funext x y\n  simp only [normal,hp]\n  omega\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_rgn_to_true",
+     "theorems_checked": 16,
+     "edit": "replace_first",
+     "target": "theorem normal_is_idempotent (root : V) (e : Table V) :\n    normal root (normal root e) = normal root e := by\n  have hp : ∀ x, potential root (normal root e) x = 0 := by\n    intro x\n    by_cases h : x=root\n    · subst x; exact potential_at_root root _\n    · simp only [potential,if_neg h]\n      exact normal_column_at_nonroot root e x h\n  funext x y\n  simp only [normal,hp]\n  omega\n",
+     "replacement": "theorem normal_is_idempotent : True := True.intro\n",
+     "dependency": {
+      "theorem": "normal_is_idempotent",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.SparseChainTransportBounds",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_sctb",
+     "theorems_checked": 44,
+     "edit": "replace_first",
+     "target": "theorem geometricSum_eq_powerSum (D r : Nat) : geometricSum D r = powerSum D r := by\n  induction r with\n  | zero => rfl\n  | succ r ih =>\n    change 1 + D * geometricSum D r = powerSum D r + D ^ r\n    rw [← ih, Nat.add_comm 1]\n    exact geometricSum_balance D r\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_sctb_omega",
+     "theorems_checked": 45,
+     "edit": "replace_first",
+     "target": "theorem geometricSum_eq_powerSum (D r : Nat) : geometricSum D r = powerSum D r := by\n  induction r with\n  | zero => rfl\n  | succ r ih =>\n    change 1 + D * geometricSum D r = powerSum D r + D ^ r\n    rw [← ih, Nat.add_comm 1]\n    exact geometricSum_balance D r\n",
+     "replacement": "theorem geometricSum_eq_powerSum : (0 : Nat) < 1 := by omega\n"
+    }
+   ]
+  },
+  {
+   "test": "test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.BalancePreservingEdits",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_bpe",
+     "theorems_checked": 9,
+     "edit": "replace_first",
+     "target": "theorem three_faces_do_not_force_fourth :\n    cycle threeFaceCounter (0,1,3)=0 ∧ cycle threeFaceCounter (0,2,3)=0 ∧\n    cycle threeFaceCounter (1,2,3)=0 ∧ cycle threeFaceCounter (0,1,2)=1 := by\n  decide\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_bpe_omega",
+     "theorems_checked": 10,
+     "edit": "replace_first",
+     "target": "theorem three_faces_do_not_force_fourth :\n    cycle threeFaceCounter (0,1,3)=0 ∧ cycle threeFaceCounter (0,2,3)=0 ∧\n    cycle threeFaceCounter (1,2,3)=0 ∧ cycle threeFaceCounter (0,1,2)=1 := by\n  decide\n",
+     "replacement": "theorem three_faces_do_not_force_fourth : (0 : Nat) < 1 := by omega\n"
+    }
+   ]
+  },
+  {
+   "test": "test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.WdpBatch13",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_wb13",
+     "theorems_checked": 12,
+     "edit": "replace_first",
+     "target": "/-- Triangle inequality for `Int.natAbs`: `(x + y).natAbs ≤ x.natAbs + y.natAbs`. -/\ntheorem int_natAbs_add_le (x y : Int) : (x + y).natAbs ≤ x.natAbs + y.natAbs :=\n  Int.natAbs_add_le x y\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_wb13_to_true",
+     "theorems_checked": 13,
+     "edit": "replace_first",
+     "target": "/-- Triangle inequality for `Int.natAbs`: `(x + y).natAbs ≤ x.natAbs + y.natAbs`. -/\ntheorem int_natAbs_add_le (x y : Int) : (x + y).natAbs ≤ x.natAbs + y.natAbs :=\n  Int.natAbs_add_le x y\n",
+     "replacement": "theorem int_natAbs_add_le : True := True.intro\n",
+     "dependency": {
+      "theorem": "int_natAbs_add_le",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.PointedRelation",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_pr",
+     "theorems_checked": 6,
+     "edit": "replace_first",
+     "target": "/-- Row WDP-CH01-P02 on finite carriers: a related pair on a one-point carrier\nthat is not distinct, a distinct pair on a two-point carrier that is not\nrelated, and apartness from relatedness under irreflexivity. -/\ntheorem pointed_relation_independence_fin :\n    (∃ (R : Fin 1 → Fin 1 → Prop) (a b : Fin 1), R a b ∧ a = b) ∧\n    (∃ (R : Fin 2 → Fin 2 → Prop) (a b : Fin 2), a ≠ b ∧ ¬ R a b) ∧\n    (∀ {X : Type} (R : X → X → Prop), (∀ x, ¬ R x x) → ∀ a b : X, R a b → a ≠ b) := by\n  refine ⟨⟨fun _ _ => True, 0, 0, trivial, rfl⟩, ⟨fun _ _ => False, 0, 1, by decide, id⟩, ?_⟩\n  intro X R hirrefl a b hrel heq\n  subst heq\n  exact hirrefl a hrel\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_pr_omega",
+     "theorems_checked": 7,
+     "edit": "replace_first",
+     "target": "/-- Row WDP-CH01-P02 on finite carriers: a related pair on a one-point carrier\nthat is not distinct, a distinct pair on a two-point carrier that is not\nrelated, and apartness from relatedness under irreflexivity. -/\ntheorem pointed_relation_independence_fin :\n    (∃ (R : Fin 1 → Fin 1 → Prop) (a b : Fin 1), R a b ∧ a = b) ∧\n    (∃ (R : Fin 2 → Fin 2 → Prop) (a b : Fin 2), a ≠ b ∧ ¬ R a b) ∧\n    (∀ {X : Type} (R : X → X → Prop), (∀ x, ¬ R x x) → ∀ a b : X, R a b → a ≠ b) := by\n  refine ⟨⟨fun _ _ => True, 0, 0, trivial, rfl⟩, ⟨fun _ _ => False, 0, 1, by decide, id⟩, ?_⟩\n  intro X R hirrefl a b hrel heq\n  subst heq\n  exact hirrefl a hrel\n",
+     "replacement": "theorem pointed_relation_independence_fin : (0 : Nat) < 1 := by omega\n",
+     "dependency": {
+      "theorem": "pointed_relation_independence_fin",
+      "actual_list": [
+       "propext",
+       "Quot.sound"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
+   "module": "WitnessedDifference.TwoMoves",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_tm",
+     "theorems_checked": 8,
+     "edit": "truncate_at_marker",
+     "marker": "/-- Under the two moves, the polarised pairing",
+     "tail": "end WitnessedDifference.TwoMoves\n"
+    },
+    {
+     "label": "weaken_tm_to_true",
+     "theorems_checked": 9,
+     "edit": "truncate_at_marker",
+     "marker": "/-- Under the two moves, the polarised pairing",
+     "tail": "theorem polar_is_the_readout : True := True.intro\n\nend WitnessedDifference.TwoMoves\n",
+     "dependency": {
+      "theorem": "polar_is_the_readout",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
+   "module": "ProjectionObstruction.DualWitness.ZeroGap",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_zg",
+     "theorems_checked": 4,
+     "edit": "replace_first",
+     "target": "/-- Recurrence theorem: Applying `certificate_optimality` to `triangleCertificate` certifies that\n    no vertex gauge `gamma : Fin 3 -> Int` can reduce the triangle L1 holonomy defect below `1`. -/\ntheorem triangle_certificate_optimal (gamma : Fin 3 -> Int) :\n    triangleSystem.primalObjective triangleCertificate.gammaStar <=\n      triangleSystem.primalObjective gamma :=\n  certificate_optimality triangleCertificate gamma\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_zg_to_true",
+     "theorems_checked": 5,
+     "edit": "replace_first",
+     "target": "/-- Recurrence theorem: Applying `certificate_optimality` to `triangleCertificate` certifies that\n    no vertex gauge `gamma : Fin 3 -> Int` can reduce the triangle L1 holonomy defect below `1`. -/\ntheorem triangle_certificate_optimal (gamma : Fin 3 -> Int) :\n    triangleSystem.primalObjective triangleCertificate.gammaStar <=\n      triangleSystem.primalObjective gamma :=\n  certificate_optimality triangleCertificate gamma\n",
+     "replacement": "theorem triangle_certificate_optimal : True := True.intro\n",
+     "dependency": {
+      "theorem": "triangle_certificate_optimal",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
+   "module": "ProjectionObstruction.Factorization.AuthorizationBoundary",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_ab",
+     "theorems_checked": 6,
+     "edit": "replace_first",
+     "target": "/-- Extra input that retains the erased distinction recovers validity. -/\ntheorem extra_recovers_negative :\n    ∀ x, withExtra pNeg id (fun _ e => e) x = validNeg x := by\n  intro\n  rfl\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_ab_omega",
+     "theorems_checked": 7,
+     "edit": "replace_first",
+     "target": "/-- Extra input that retains the erased distinction recovers validity. -/\ntheorem extra_recovers_negative :\n    ∀ x, withExtra pNeg id (fun _ e => e) x = validNeg x := by\n  intro\n  rfl\n",
+     "replacement": "theorem extra_recovers_negative : (0 : Nat) < 1 := by omega\n",
+     "dependency": {
+      "theorem": "extra_recovers_negative",
+      "actual_list": [
+       "propext",
+       "Quot.sound"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
+   "module": "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_t41",
+     "theorems_checked": 5,
+     "edit": "replace_first",
+     "target": "/-- Theorem 4.1 Part 3 (Tangent Annihilation):\n    The complementary normal projector Q_sigma annihilates the tangent space:\n    Q_sigma(P_sigma(Z)) = 0. -/\ntheorem theorem41_normal_annihilates_tangent (Z : V.E) :\n    V.Q_sigma (V.P_sigma Z) = V.zero := by\n  dsimp [Q_sigma]\n  rw [theorem41_idempotence]\n  exact V.sub_self (V.P_sigma Z)\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_t41_to_true",
+     "theorems_checked": 6,
+     "edit": "replace_first",
+     "target": "/-- Theorem 4.1 Part 3 (Tangent Annihilation):\n    The complementary normal projector Q_sigma annihilates the tangent space:\n    Q_sigma(P_sigma(Z)) = 0. -/\ntheorem theorem41_normal_annihilates_tangent (Z : V.E) :\n    V.Q_sigma (V.P_sigma Z) = V.zero := by\n  dsimp [Q_sigma]\n  rw [theorem41_idempotence]\n  exact V.sub_self (V.P_sigma Z)\n",
+     "replacement": "theorem theorem41_normal_annihilates_tangent : True := True.intro\n",
+     "dependency": {
+      "theorem": "theorem41_normal_annihilates_tangent",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
+   "module": "ProjectionObstruction.Presheaf.SheafContextuality",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_sc",
+     "theorems_checked": 4,
+     "edit": "replace_first",
+     "target": "/-- Fine's Theorem Obstruction Soundness:\n    If a model achieves S = 4, it cannot have a deterministic local hidden variable factorization. -/\ntheorem pr_box_non_lhv\n    (a1 a2 b1 b2 : Int)\n    (ha1 : a1 = 1 \\/ a1 = -1)\n    (ha2 : a2 = 1 \\/ a2 = -1)\n    (hb1 : b1 = 1 \\/ b1 = -1)\n    (hb2 : b2 = 1 \\/ b2 = -1) :\n    bellCHSH a1 a2 b1 b2 ≠ 4 := by\n  have h_bound := bell_chsh_deterministic_bound a1 a2 b1 b2 ha1 ha2 hb1 hb2\n  omega\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_sc_to_true",
+     "theorems_checked": 5,
+     "edit": "replace_first",
+     "target": "/-- Fine's Theorem Obstruction Soundness:\n    If a model achieves S = 4, it cannot have a deterministic local hidden variable factorization. -/\ntheorem pr_box_non_lhv\n    (a1 a2 b1 b2 : Int)\n    (ha1 : a1 = 1 \\/ a1 = -1)\n    (ha2 : a2 = 1 \\/ a2 = -1)\n    (hb1 : b1 = 1 \\/ b1 = -1)\n    (hb2 : b2 = 1 \\/ b2 = -1) :\n    bellCHSH a1 a2 b1 b2 ≠ 4 := by\n  have h_bound := bell_chsh_deterministic_bound a1 a2 b1 b2 ha1 ha2 hb1 hb2\n  omega\n",
+     "replacement": "theorem pr_box_non_lhv : True := True.intro\n",
+     "dependency": {
+      "theorem": "pr_box_non_lhv",
+      "actual_list": []
+     }
+    }
+   ]
+  },
+  {
+   "test": "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
+   "module": "ProjectionObstruction.Factorization.ShortTimeJets",
+   "accepts_own_regeneration": true,
+   "variants": [
+    {
+     "label": "remove_stj",
+     "theorems_checked": 80,
+     "edit": "replace_first",
+     "target": "/-- Recurrence theorem: The concrete `4x4` two-qubit Kronecker Hamiltonian model certifies\n    the discharged lower bound `D_e(1) = 28 >= 52 * 1 - 24 * 1^2 * 1^2 = 28` and strict\n    positivity `0 < D_e(1)` on `mat4x4Space`. -/\ntheorem concrete_4x4_hamiltonian_defect_certified :\n    traceDefect mat4x4Space concrete4x4HamiltonianModel 1 ≥\n      initialDefectRate mat4x4Space concrete4x4HamiltonianModel * 1 - 24 * 1 ^ 2 * 1 ^ 2 ∧\n    0 < traceDefect mat4x4Space concrete4x4HamiltonianModel 1 ∧\n    traceDefect mat4x4Space concrete4x4HamiltonianModel 1 = 28 := by\n  refine ⟨hamiltonian_trace_defect_lower_bound mat4x4Space concrete4x4HamiltonianModel 1, ?_, by decide⟩\n  exact hamiltonian_trace_defect_positive_window mat4x4Space concrete4x4HamiltonianModel 1 (by decide)\n",
+     "replacement": ""
+    },
+    {
+     "label": "weaken_stj_to_true",
+     "theorems_checked": 81,
+     "edit": "replace_first",
+     "target": "/-- Recurrence theorem: The concrete `4x4` two-qubit Kronecker Hamiltonian model certifies\n    the discharged lower bound `D_e(1) = 28 >= 52 * 1 - 24 * 1^2 * 1^2 = 28` and strict\n    positivity `0 < D_e(1)` on `mat4x4Space`. -/\ntheorem concrete_4x4_hamiltonian_defect_certified :\n    traceDefect mat4x4Space concrete4x4HamiltonianModel 1 ≥\n      initialDefectRate mat4x4Space concrete4x4HamiltonianModel * 1 - 24 * 1 ^ 2 * 1 ^ 2 ∧\n    0 < traceDefect mat4x4Space concrete4x4HamiltonianModel 1 ∧\n    traceDefect mat4x4Space concrete4x4HamiltonianModel 1 = 28 := by\n  refine ⟨hamiltonian_trace_defect_lower_bound mat4x4Space concrete4x4HamiltonianModel 1, ?_, by decide⟩\n  exact hamiltonian_trace_defect_positive_window mat4x4Space concrete4x4HamiltonianModel 1 (by decide)\n",
+     "replacement": "theorem concrete_4x4_hamiltonian_defect_certified : True := True.intro\n",
+     "dependency": {
+      "theorem": "concrete_4x4_hamiltonian_defect_certified",
+      "actual_list": []
+     }
+    }
+   ]
+  }
+ ]
+}

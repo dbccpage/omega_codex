@@ -5,7 +5,7 @@ The Omega Codex is an axiomatic, constructive mathematics and theoretical physic
 Every mathematical derivation admitted into the codex is governed by a **Tri-Modal Architecture (The Three Pillars)**:
 1. **Pillar 1 (Lean 4 Formalization)**: Formalized in `lean4/` compiling cleanly with zero `sorry` and standard classical axioms (`propext`, `Classical.choice`, `Quot.sound`).
 2. **Pillar 2 (Mathematical Prose)**: Authored in `dag/derivations/` adhering strictly to Claim Hygiene (zero forbidden hype words), constructive valuation, explicit boundary fences, and derivation DAG linkages.
-3. **Pillar 3 (Executable Code & Tests)**: Mechanized in `code/python/` (or `code/rust/` for high-performance computing components) and validated by test suites segregated across four explicit tiers:
+3. **Pillar 3 (Executable Code & Tests)**: Mechanized in Rust in `code/rust/` (the repository is Rust and Lean only; the former `code/python/` was ported to `code/rust/src/` on 2026-11-12) and validated by test suites segregated across four explicit tiers:
    - `unit/`: Local invariant checks, isolated algebraic identities, zero external I/O.
    - `integration/`: Cross-module pipelines, cross-language parity, Lean theorem receipt replay.
    - `e2e/`: End-to-end scenarios covering progressive feature tiers (T1 feature coverage, T2 boundaries, T3 pairwise combinations, T4 real-world workloads).
@@ -16,7 +16,7 @@ Every mathematical derivation admitted into the codex is governed by a **Tri-Mod
 |---|---------|-------------|-----------|--------|
 | F01 | Lean Directory Renaming | Rename `lean/` to `lean4/` across the repository | M1 | R1, Survey 1 |
 | F02 | Lake Build Configuration | Update `lakefile.toml` with 11 `srcDir = "lean4"` entries; verify `lake build` passes | M1 | R1, Survey 1 |
-| F03 | Build/Validation Script Sync | Update hardcoded `lean/` references in `scripts/check_primitive_difference.py`, `scripts/validate_derivation_dag.py`, `scripts/check_admission_replay.py`, `scripts/generate_test_gap_catalog.py`, `dag/derivation_dag.json`, `dag/tripartite_correspondence_audit.json`, and `docs/*_verification.json` | M1 | R1, Survey 1 |
+| F03 | Build/Validation Script Sync | Update hardcoded `lean/` references in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs`, `code/rust/checks/checks_g07/src/bin/check_admission_replay.rs`, `code/rust/checks/checks_g05/src/bin/generate_test_gap_catalog.rs`, `dag/derivation_dag.json`, `dag/tripartite_correspondence_audit.json`, and `docs/*_verification.json` | M1 | R1, Survey 1 |
 | F04 | Derivations Directory Hierarchy | Create `dag/derivations/` with stage subdirectories (`01_pregenesis/`, `03_finite_obstruction/`, `06_wdp/`) matching reference conventions | M1 | R1, Survey 1, Survey 3 |
 | F05 | Code & 4-Tier Test Scaffolding | Create `code/python/`, `code/rust/`, and test tiers `e2e/`, `unit/`, `integration/`, `mutation/` for both Python and Rust | M1 | R1, Survey 1, Survey 3 |
 | F06 | WDP Wave 1 Prerequisite Zero | Port `WitnessedDifference.Core` and `WitnessedDifference.Difference` into `lean4/WitnessedDifference/` | M2 | R3, Survey 2 |
@@ -50,12 +50,12 @@ Every mathematical derivation admitted into the codex is governed by a **Tri-Mod
 - Logical imports inside `.lean` files (e.g. `import WitnessedDifference.Core`, `import PrimitiveDifference`) remain purely namespace-qualified and do not contain filesystem directory prefixes.
 
 ### Verification Scripts ↔ Repository Structure
-- `scripts/check_primitive_difference.py`:
+- `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`:
   - `source_path` must resolve to `ROOT / "lean4" / "PrimitiveDifference.lean"`.
-- `scripts/validate_derivation_dag.py`:
+- `code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs`:
   - `expected_src_rel` must resolve to `lean4/{mod.replace('.', '/')}.lean`.
   - Node metadata in `dag/derivation_dag.json` must record `"lean4/..."`.
-- `scripts/check_admission_replay.py`:
+- `code/rust/checks/checks_g07/src/bin/check_admission_replay.rs`:
   - Source path references must resolve under `lean4/`.
 
 ### Derivations Prose ↔ DAG Ledger & Code
@@ -64,18 +64,16 @@ Every mathematical derivation admitted into the codex is governed by a **Tri-Mod
 - Strict Claim Hygiene: barred words (`proves`, `guarantees`, `mathematically verifies`, `fundamentally`, `true intelligence`, `impossible`, `universal`, `flawless`, `perfectly`, `clearly`, `obviously`, `simply`, `merely`, `weaponized`).
 
 ### Mechanized Code ↔ Four-Tier Test Harnesses
-- Python modules reside in `code/python/src/`.
-- Rust code resides in `code/rust/src/`.
-- Test suites reside in `code/{python,rust}/tests/`:
+- Rust kernel code resides in `code/rust/src/`; the repository checks are the crates in `code/rust/checks/` (one Cargo workspace).
+- Test suites reside in `code/rust/tests/` (and `code/rust/tests/port/` for the port of the former Python suites):
   - `unit/`: Invariant testing, isolated algorithms, zero I/O.
-  - `integration/`: Multi-module pipelines, cross-language parity, Lean JSON receipt verification.
+  - `integration/`: Multi-module pipelines, Lean JSON receipt verification.
   - `e2e/`: Full multi-step scenario workflows.
   - `mutation/`: Adversarial fault injection and fail-closed certificate rejection.
 
 ## Code Layout
 - `lean4/`: Root Lean 4 formalization directory (`AdmissionReplay.lean`, `PrimitiveDifference.lean`, `WitnessedDifference/`, etc.).
 - `dag/derivations/`: Structured prose derivation papers categorized by stage directories (`01_pregenesis/`, `03_finite_obstruction/`, `06_wdp/`, etc.).
-- `code/python/`: Python production modules (`src/`) and test hierarchy (`tests/{e2e,unit,integration,mutation}/`).
-- `code/rust/`: Rust crates (`src/`) and test hierarchy (`tests/{e2e,unit,integration,mutation}/`).
-- `scripts/`: Toolchain, verification, and audit automation.
+- `code/rust/`: the Rust workspace: the kernel crate (`src/`, `tests/{e2e,unit,integration,mutation,port}/`) and the check crates (`checks/`).
+- `scripts/`: the retired local CI files (`scripts/local_ci/`); the verification and audit automation is in `code/rust/checks/`.
 - `atlas/`: Source deposits (`finite_obstruction_calculus/`, `projection_obstruction/`).

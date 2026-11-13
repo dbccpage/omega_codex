@@ -19,12 +19,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch4.readout_quadratic_phase_invariant"
   - "WitnessedDifference.WdpBatch4.gintPow34_mod5"
   - "WitnessedDifference.WdpBatch4.gintPow34_im_ne_zero"
-python_oracle: "code/python/src/wdp/quantum_foundations.py"
+rust_oracle: "code/rust/src/wdp/quantum_foundations.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_quantum_foundations_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/modules.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

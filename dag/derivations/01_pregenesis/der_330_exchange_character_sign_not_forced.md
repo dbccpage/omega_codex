@@ -54,18 +54,19 @@ lean_theorems:
   - "three_cycle_is_not_involution"
   - "three_involution_has_fixed_point"
   - "no_free_three_involution"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "scripts/check_exchange_sign_character.py"
-  - "tests/test_check_exchange_sign_character.py"
-  - "tests/test_exchange_sign_character_mutations.py"
-  - "tests/test_gated_execution.py"
-python_oracle: "code/python/src/wdp/genesis_and_sn.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs"
+  - "code/rust/checks/checks_g08/tests/test_check_exchange_sign_character.rs"
+  - "code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs"
+  - "code/rust/checks/checks_g02/tests/test_gated_execution.rs"
+  - "code/rust/tests/spine/distinction.rs"
+rust_oracle: "code/rust/src/spine/distinction.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_genesis_and_sn_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  unit: "code/rust/tests/spine/distinction.rs"
+  integration: "code/rust/tests/spine/distinction.rs"
+  e2e: "code/rust/tests/spine/distinction.rs"
+  mutation: "code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

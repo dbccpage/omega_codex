@@ -2,7 +2,7 @@
 
 This is the four-part slice approved by the user after the mirror-experiment assessment: construct the two models, establish identical accessible observations, prove the resulting non-identification theorem, and characterize a sufficient additional observation. It supersedes the earlier one-position proposal as the current slice; that proposal remains recorded and deferred.
 
-The [Lean source](../lean4/MirrorNonIdentification.lean) imports only the existing PrimitiveDifference module. The [finite code example](../scripts/mirror_models.py) independently enumerates the small observation interfaces and decoders. No source files were imported from the older Genesis repositories, and no historical evidence was modified.
+The [Lean source](../lean4/MirrorNonIdentification.lean) imports only the existing PrimitiveDifference module. The [finite code example](../code/rust/checks/checks_g10/src/bin/mirror_models.rs) independently enumerates the small observation interfaces and decoders. No source files were imported from the older Genesis repositories, and no historical evidence was modified.
 
 ## The two models and the observation interface
 
@@ -66,8 +66,8 @@ This is `extra_observation_completion`. A Boolean channel satisfies the required
 Run:
 
 ```text
-python scripts/mirror_models.py
-python -m unittest discover -s tests -v
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g10 --bin mirror_models --
+cargo test --offline --manifest-path code/rust/Cargo.toml --workspace
 ```
 
 The code enumerates Boolean decoders on reachable observation values only. The external grading harness uses model tags and hidden projections to assess correctness; those values are not inputs to the decoders being tested. The base interface has one reachable value and two such decoders; neither answers both models correctly.
@@ -93,10 +93,10 @@ The next discussion concerns what permitted interaction could supply a distingui
 
 ```text
 lake build
-python scripts/check_primitive_difference.py
-python scripts/check_primitive_difference.py --module MirrorNonIdentification
-python scripts/verify_genesis_record.py
-python -m unittest discover -s tests -v
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference --
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module MirrorNonIdentification
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin verify_genesis_record --
+cargo test --offline --manifest-path code/rust/Cargo.toml --workspace
 ```
 
 The new module has 19 checked theorems. Its core impossibility and non-descent results require no axioms; five constructive completion-related proofs depend on Lean's standard `propext`. There are no proof placeholders, custom axioms, or native decision shortcuts.

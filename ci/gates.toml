@@ -1,15 +1,15 @@
 # Gates for local-gate (dbccpage/local-gate): `local-gate run` in this checkout.
 # Per PR, only two things are REQUIRED: the Rust compiles and the Lean builds.
-# The deeper checks (mutation suites, receipt replays, pytest) are opt-in until the math settles;
+# The deeper checks (Lean mutation suites, receipt replays, the Rust check suites) are opt-in until the math settles;
 # `suggest_checks` lists which of them a change reaches, without running them.
 
 [[gate]]
 id = "rust_build"
 disposition = "REQUIRED"
-run = ["cargo", "build", "--manifest-path", "code/rust/Cargo.toml"]
+run = ["cargo", "build", "--offline", "--manifest-path", "code/rust/Cargo.toml", "--workspace"]
 paths = ["code/rust/**"]
 timeout = 1200
-why = "The Rust kernels must compile."
+why = "The Rust kernels and every check crate (code/rust/checks/*) must compile. --workspace is needed: the root package is the only default member."
 
 [[gate]]
 id = "lean_build"
@@ -22,6 +22,6 @@ why = "Every default Lean target builds with the pinned toolchain (lean-toolchai
 [[gate]]
 id = "suggest_checks"
 disposition = "ADVISORY"
-run = ["python", "scripts/local_ci/select_checks.py"]
+run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "--bin", "select_checks"]
 timeout = 120
 why = "Lists the deeper checks this change reaches and any changed file no check watches. Runs nothing."

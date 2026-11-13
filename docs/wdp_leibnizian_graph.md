@@ -3,7 +3,7 @@
 Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-332.
 Receipt: `docs/wdp_leibnizian_graph_verification.json` (34 theorems; 22 use no axiom, 5 use
 `propext` only, 7 use `propext` and `Quot.sound`; none uses `Classical.choice`).
-Finite check: `scripts/check_leibnizian_graph.py`, label FINITE_COMPUTATION.
+Finite check: `code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs`, label FINITE_COMPUTATION.
 Owed: OWE-111 (source text), OWE-112 (bound n − 1, faster decision), OWE-113 (graphs that
 are not connected), OWE-114 (behavioural quotient), OWE-115 (large n).
 Registration: `research/leibnizian_graph/leibnizian_register.py`.
@@ -126,7 +126,7 @@ which no such pair exists.
 
 ## Finite check
 
-`python3 scripts/check_leibnizian_graph.py`, exact integers and fractions.
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin check_leibnizian_graph --`, exact integers and fractions.
 
 | n | graphs | connected | connected, no symmetry | connected, all pairs told apart | disagreements (connected / all) |
 | --- | --- | --- | --- | --- | --- |
@@ -162,7 +162,7 @@ argument, not a Lean statement.
 
 ## Mutations
 
-`tests/test_leibnizian_graph_mutations.py`, 12 mutants, each fails to compile; 5 of them
+`code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs`, 12 mutants, each fails to compile; 5 of them
 are also refuted inside the mutant by a concrete counterexample (the path on 3 vertices,
 the graph with no vertices, the graph with one vertex, the list `[2, 2]`). M10 drops the
 totality clause of `IsR`, M11 drops "at least two vertices" from `leibnizian_isR`, M12

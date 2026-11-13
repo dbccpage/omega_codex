@@ -1,0 +1,123 @@
+{
+  "description": "Fixed prose of dag/test_gap_catalog.{json,md}: the claim hygiene summary and the systemic vulnerabilities written for the Milestone 4 review. Read by the generator generate_test_gap_catalog (code/rust/checks/checks_g05). The numbers inside this prose are historical and are not recomputed.",
+  "claim_hygiene_summary": {
+    "supports_tail": "derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
+    "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
+    "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
+  },
+  "systemic_vulnerabilities": [
+    {
+      "id": "VULN-01",
+      "title": "Zero-Assertion and Superficial Check Scripts in Audit Suite",
+      "severity": "CRITICAL",
+      "affected_files": [
+        "audit/2026-11-05_minimal_chain/2_mark_checks.py",
+        "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
+        "audit/2026-11-05_minimal_chain/5_forcing_checks.py",
+        "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py",
+        "audit/2026-11-05_minimal_chain/3_regime_deletions.py"
+      ],
+      "description": "Three of the seven audit check scripts in audit/2026-11-05_minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.",
+      "epistemic_impact": "Validation via scripts/validate_derivation_dag.py --run-checks reports false green success, masking runtime invariant breakages as successful runs.",
+      "remediation": "Convert all stdout print checks into explicit boolean assertions and structured exceptions that exit with non-zero status upon evaluation failure."
+    },
+    {
+      "id": "VULN-02",
+      "title": "Mechanization Facet Inflation in WDP Layer 6 and Host Admissions",
+      "severity": "HIGH",
+      "affected_files": [
+        "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+        "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+        "dag/derivation_dag.json"
+      ],
+      "description": "Exactly 26 nodes (host admission OWE-01 and 25 derived nodes in WDP Layer 6: DER-31, DER-32, DER-34 through DER-56) declare python_checks restricted to scripts/check_primitive_difference.py and scripts/check_admission_replay.py. These scripts only verify Lean toolchain compilation hashes and inspect #print axioms. There is zero executable Python code performing numerical simulation or runtime property testing for discrete Gauss-Bonnet splits (DER-53), cochain window trichotomy (DER-54), pentachoron monopoles (DER-55), rooted tree gauge normalization (DER-47), sparse chain transport norms (DER-48), or primal-dual repair quotients (DER-50, DER-51).",
+      "epistemic_impact": "24 of the 52 nodes classified as PERFECTED in the tri-partite correspondence audit have never been executed or tested in Python; their mechanization facet is administrative meta-validation rather than behavioral execution.",
+      "remediation": "Author dedicated Python calculation modules and property-based test suites in tests/ covering each mathematical structure in WDP Layer 6."
+    },
+    {
+      "id": "VULN-03",
+      "title": "Missing Response Matrix Calculator in Trotter Characteristic Polynomials (DER-49)",
+      "severity": "CRITICAL",
+      "affected_files": [
+        "lean4/WitnessedDifference/TrotterCharPoly.lean",
+        "dag/derivation_dag.json"
+      ],
+      "description": "The header of lean4/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: 'This file does not build the response matrix and does not derive a characteristic polynomial. The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.' However, code/trotter_characteristic_polynomials.py does not exist in omega_codex, and the code/ directory is completely absent. All 33 theorems in TrotterCharPoly.lean only evaluate constant fraction identities of the form a * num - b * den = 0 via rfl (e.g., evalCleared 21 10 m1_root_pos1 = 0 checks 21*10 - 10*21 = 0).",
+      "epistemic_impact": "DER-49 is cataloged as PERFECTED, but its declared computational calculator was never integrated into omega_codex.",
+      "remediation": "Port code/trotter_characteristic_polynomials.py from reference Repository B into scripts/ or a dedicated package, and bind dedicated unit tests in tests/."
+    },
+    {
+      "id": "VULN-04",
+      "title": "Integer Linear Arithmetic Substitutions in Discrete Gauss-Bonnet (DER-53) and Cohomology (DER-55)",
+      "severity": "HIGH",
+      "affected_files": [
+        "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+      ],
+      "description": "In DiscreteGaussBonnet.lean:201-206, discrete_gauss_bonnet_triangulated_surface is a 4-variable integer linear identity 6*V - sumK = 6*(V - E + F) discharged in one step by the integer linear arithmetic tactic omega from hypotheses 2*E = 3*F and sumK = 2*E. There is no triangulated geometric surface, curvature form, or boundary operator. In HigherSimplicialCohomology.lean, Euler characteristics are proven by 'by decide' on static integer arithmetic expressions ((4:Int) - 6 + 4 = 2, (6:Int) - 12 + 8 = 2, (5:Int) - 10 + 10 - 5 = 0) on single Platonic simplices.",
+      "epistemic_impact": "Mathematical prose discusses continuum Regge calculus and General Relativity, whereas formal proofs operate strictly on static integer arithmetic expressions over single small graphs.",
+      "remediation": "Implement generic simplicial mesh data structures and boundary operators in Python and Lean to verify deficit angle sums on non-equilateral and multi-cell meshes."
+    },
+    {
+      "id": "VULN-05",
+      "title": "Memoryless Refusal Register in Primitive Difference (DER-01)",
+      "severity": "MEDIUM",
+      "affected_files": [
+        "lean4/PrimitiveDifference.lean"
+      ],
+      "description": "In lean4/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.",
+      "epistemic_impact": "Downstream prose describes cumulative refusal tracking, whereas the formalized code implements a stateless check.",
+      "remediation": "Formalize stateful refusal registers accumulating historical candidate maps over input sequences, with tests verifying persistence across sequential updates."
+    },
+    {
+      "id": "VULN-06",
+      "title": "Admission Chain Bypasses and Transitive Admission Dropping",
+      "severity": "HIGH",
+      "affected_files": [
+        "dag/derivation_dag.json",
+        "dag/tripartite_correspondence_audit.json"
+      ],
+      "description": "(1) DER-22 is marked DERIVED_CONDITIONALLY on open bridge OWE-08. DER-49 derives directly from DER-22, yet DER-49 is classified as unconditionally PERFECTED without inheriting OWE-08 or an incoming admission edge. (2) 51 of 56 DERIVED nodes drop transitive OWED admission dependencies from their unpriced_inputs_or_admissions (such as OWE-02 S1-S3 substrate, declared only on DER-01 and DER-02).",
+      "epistemic_impact": "Downstream derivations appear unconditionally established despite depending transitively on open bridge debts or unpriced foundational admissions.",
+      "remediation": "Compute transitive closures of admission dependencies during DAG validation and propagate open bridge debts downstream."
+    },
+    {
+      "id": "VULN-07",
+      "title": "Disconnected Open Bridge Obligations in Derivation DAG",
+      "severity": "HIGH",
+      "affected_files": [
+        "dag/derivation_dag.json"
+      ],
+      "description": "Open bridge obligations OWE-05 (diamond-to-root gap), OWE-06 (genesis-to-window gap), and OWE-10 (infinite completion) have zero outgoing edges in dag/derivation_dag.json. Downstream nodes bypass them completely by assuming restricted finite carriers without explicit graph dependency edges.",
+      "epistemic_impact": "The DAG topology masks open foundational debts by isolating bridge nodes rather than explicitly wiring them to consumers.",
+      "remediation": "Connect open bridge obligations to their downstream recipient nodes with explicit requires_admission or motivates_bridge edges."
+    },
+    {
+      "id": "VULN-08",
+      "title": "Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)",
+      "severity": "MEDIUM",
+      "affected_files": [
+        "lean4/AdmissionReplay.lean",
+        "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
+        "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+      ],
+      "description": "Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.",
+      "epistemic_impact": "Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.",
+      "remediation": "Author property-based simulation suites sweeping across non-zero cost vectors and multi-locus configurations."
+    },
+    {
+      "id": "VULN-09",
+      "title": "Scale Divergence between Mathematical Prose and Constructive Formalization",
+      "severity": "MEDIUM",
+      "affected_files": [
+        "docs/research_map.md",
+        "dag/README.md",
+        "lean4/*"
+      ],
+      "description": "Mathematical prose documents employ terminology from continuous physics, differential geometry, and quantum field theory (e.g., Einstein-Hilbert action, Regge calculus, cosmological horizons, quantum state spaces), whereas formal code implements strictly discrete, finite combinatorial structures (e.g., Bool, Fin 3, single Platonic solids, hardcoded fractions).",
+      "epistemic_impact": "Creates semantic inflation where readers may confuse toy combinatorial models with continuous physical theories.",
+      "remediation": "Align mathematical prose strictly with finite discrete structures and explicitly label all continuum descriptions as non-formalized conjectures."
+    }
+  ]
+}

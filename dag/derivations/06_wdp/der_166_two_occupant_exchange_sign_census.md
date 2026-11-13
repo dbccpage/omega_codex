@@ -26,15 +26,16 @@ receipt: "docs/wdp_signed_graph_balance_verification.json"
 lean_theorems:
   - "odd_closed_walk_no_gauge"
   - "even_of_gauge"
-python_checks:
-  - "scripts/check_exchange_sign_index.py"
-  - "tests/test_check_exchange_sign_index.py"
-python_oracle: "code/python/src/wdp/discrete_gauge_and_topology.py"
+rust_checks:
+  - "code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs"
+  - "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs"
+  - "code/rust/tests/spine/distinction.rs"
+rust_oracle: "code/rust/src/spine/distinction.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_discrete_gauge_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/spine/distinction.rs"
+  integration: "code/rust/tests/spine/distinction.rs"
+  e2e: "code/rust/tests/spine/distinction.rs"
+  mutation: "code/rust/tests/spine/distinction.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

@@ -17,12 +17,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch4.dual_pairing_coboundary_invariant"
   - "WitnessedDifference.WdpBatch4.weighted_l1_weak_duality_triangle"
   - "WitnessedDifference.WdpBatch4.certified_primal_dual_optimality"
-python_oracle: "code/python/src/wdp/obstruction.py"
+rust_oracle: "code/rust/src/wdp/obstruction.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_obstruction_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

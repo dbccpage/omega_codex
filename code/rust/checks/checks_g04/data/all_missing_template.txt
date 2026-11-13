@@ -1,0 +1,94 @@
+---
+id: "{nid}"
+code: "{code}"
+title: "{title_slug}"
+stage: "{stage}"
+status: "{status}"
+uuid: "{node_uuid}"
+parents:
+{parents_yaml}
+{children_block}
+ledger_rows:
+{ledger_yaml}
+lean_module: "{lean_module}"
+{thms_block}
+python_oracle: "{python_oracle}"
+test_tiers:
+  unit: "{unit_test}"
+  integration: "{integration_test}"
+  e2e: "{e2e_test}"
+  mutation: "{mutation_test}"
+claim_hygiene: "STRICT_COMPLIANT"
+---
+
+# {nid}: {title_human}
+
+## §1. Mathematical Statement
+
+### 1.1 Context & Scope
+This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `{nid}` (`{code}`) within stage `{stage}`.
+
+### 1.2 Formal Mathematical Statement
+{statement}
+
+### 1.3 Admitted Structural Imports
+- **Declared Host & Regime Admissions**: {adm_str}
+- **Carrier Domain**: {carrier_domain}
+
+### 1.4 Governing Obligation
+{governing_obligation}
+
+### 1.5 Claim Hygiene Scope
+- **What it supports**: {supports_claim}
+- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
+- **Narrowest defensible claim**: {narrow_claim}
+- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `{mutation_test}`.
+
+---
+
+## §2. Formal Proof Correspondence
+
+### 2.1 Lean 4 Module
+- **Module**: `{lean_module}`
+- **Source File**: `{lean_rel}`
+- **Verification Receipt**: `{rec_rel}`
+
+### 2.2 Primary Declarations & Theorems
+{thm_bullets}
+
+### 2.3 Axiom Audit & Proof Tactics
+{axiom_section}
+
+---
+
+## §3. Computational Complexity / Mechanics
+
+### 3.1 Implementation
+- **Primary Python Oracle / Check Script**: `{python_oracle}`
+- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+
+### 3.2 Algorithmic Complexity
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
+
+### 3.3 Exact Arithmetic & Refusal Semantics
+Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
+
+---
+
+## §4. Falsification Criteria / Negative Controls
+
+### 4.1 Epistemic Falsification Boundary
+{falsification_boundary}
+
+### 4.2 Concrete Negative Controls & Countermodels
+Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
+
+### 4.3 Test Suite Integration
+- **Unit Tier**: `{unit_test}`
+- **Integration Tier**: `{integration_test}`
+- **End-to-End Tier**: `{e2e_test}`
+- **Mutation Tier**: `{mutation_test}`
+
+### 4.4 DAG Dependency Linkages
+- **Upstream Parents**: {parents_md}
+- **Downstream Children**: {children_md}

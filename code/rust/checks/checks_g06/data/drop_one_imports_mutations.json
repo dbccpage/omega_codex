@@ -1,0 +1,338 @@
+{
+ "description": "Statement mutations of DropOneImports that must fail to compile, and a refutation of each mutated statement of kind refute. Converted from tests/test_drop_one_imports_mutations.py (MUTATIONS, REFUTATIONS), order kept.",
+ "source": "lean4/WitnessedDifference/DropOneImports.lean",
+ "end_marker": "end WitnessedDifference.DropOneImports",
+ "mutant_file": "DropOneImportsMutant.lean",
+ "declaration_prefixes": [
+  "private theorem",
+  "theorem",
+  "def",
+  "abbrev",
+  "example",
+  "instance",
+  "structure",
+  "macro",
+  "scoped instance"
+ ],
+ "mutations": [
+  {
+   "label": "M1_identity_root_dropped",
+   "old": "    bmul R R = idB ↔ (R = idB ∨ R = swapB) := by",
+   "new": "    bmul R R = idB ↔ R = idB := by",
+   "declaration": "bool_identity_square_roots",
+   "kind": "decide"
+  },
+  {
+   "label": "M2_identity_has_no_boolean_root",
+   "old": "theorem bool_swap_no_square_root (R : M2 Bool) : bmul R R ≠ swapB := by",
+   "new": "theorem bool_swap_no_square_root (R : M2 Bool) : bmul R R ≠ idB := by",
+   "declaration": "bool_swap_no_square_root",
+   "kind": "decide"
+  },
+  {
+   "label": "M3_rational_root_drops_nonzero_scale",
+   "old": "theorem rational_swap_no_square_root (M : M2 Int) (n : Int) (hn : n ≠ 0) :",
+   "new": "theorem rational_swap_no_square_root (M : M2 Int) (n : Int) :",
+   "declaration": "rational_swap_no_square_root",
+   "kind": "refute"
+  },
+  {
+   "label": "M4_half_step_entry_wrong",
+   "old": "def halfStep2 : M2 GaussInt := ⟨⟨1, -1⟩, ⟨1, 1⟩, ⟨1, 1⟩, ⟨1, -1⟩⟩",
+   "new": "def halfStep2 : M2 GaussInt := ⟨⟨1, -1⟩, ⟨1, 1⟩, ⟨1, 1⟩, ⟨1, 1⟩⟩",
+   "declaration": "gaussian_half_steps",
+   "kind": "decide"
+  },
+  {
+   "label": "M5_root_census_drops_nonzero_scale",
+   "old": "theorem gaussian_swap_square_roots (W : M2 GaussInt) (n : Int) (hn : n ≠ 0)",
+   "new": "theorem gaussian_swap_square_roots (W : M2 GaussInt) (n : Int)",
+   "declaration": "gaussian_swap_square_roots",
+   "kind": "refute"
+  },
+  {
+   "label": "M6_root_census_three_roots",
+   "old": "    M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep3 ∨ M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep4 := by",
+   "new": "    M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep3 := by",
+   "declaration": "gaussian_swap_square_roots",
+   "kind": "refute"
+  },
+  {
+   "label": "M7_f3_scale_two",
+   "old": "theorem f3_gram : F3.adj * F3 = M2.smul ⟨3, 0⟩ idG := by decide",
+   "new": "theorem f3_gram : F3.adj * F3 = M2.smul ⟨2, 0⟩ idG := by decide",
+   "declaration": "f3_gram",
+   "kind": "decide"
+  },
+  {
+   "label": "M8_unitary_hypothesis_dropped",
+   "old": "theorem f3_not_induced_by_unitary (W : M2 GaussInt) (n : Int) (hn : n ≠ 0)\n    (hU : W.adj * W = M2.smul ⟨n * n, 0⟩ idG) :",
+   "new": "theorem f3_not_induced_by_unitary (W : M2 GaussInt) (n : Int) (hn : n ≠ 0) :",
+   "declaration": "f3_not_induced_by_unitary",
+   "kind": "refute"
+  },
+  {
+   "label": "M9_antilinear_nonzero_dropped",
+   "old": "theorem f3_not_induced_by_antilinear (W : M2 GaussInt) (hW : W ≠ zeroM) :",
+   "new": "theorem f3_not_induced_by_antilinear (W : M2 GaussInt) :",
+   "declaration": "f3_not_induced_by_antilinear",
+   "kind": "refute"
+  },
+  {
+   "label": "M10_calibration_drops_pair_test",
+   "old": "    (h0 : ip (mulVecG F e0) (mulVecG F e1) = ⟨0, 0⟩)\n    (h1 : ip (mulVecG F (⟨1, 0⟩, ⟨1, 0⟩)) (mulVecG F (⟨1, 0⟩, ⟨-1, 0⟩)) = ⟨0, 0⟩) :",
+   "new": "    (h0 : ip (mulVecG F e0) (mulVecG F e1) = ⟨0, 0⟩) :",
+   "declaration": "orthogonal_calibration",
+   "kind": "refute"
+  },
+  {
+   "label": "M11_real_probe_allows_imaginary",
+   "old": "theorem condConj_real_probe (p x : V2) (h1 : p.1.im = 0) (h2 : p.2.im = 0) :",
+   "new": "theorem condConj_real_probe (p x : V2) (h1 : p.1.im = 0) :",
+   "declaration": "condConj_real_probe",
+   "kind": "refute"
+  },
+  {
+   "label": "M12_orthogonality_strengthened_to_inner_product",
+   "old": "    ip x y = ⟨0, 0⟩ ↔ ip (condConj x) (condConj y) = ⟨0, 0⟩ := by",
+   "new": "    ip x y = ip (condConj x) (condConj y) := by",
+   "declaration": "condConj_orthogonality",
+   "kind": "refute"
+  },
+  {
+   "label": "M13_countermodel_value_kept",
+   "old": "    tpNum (condConj vecA) (condConj vecB) = 1 ∧",
+   "new": "    tpNum (condConj vecA) (condConj vecB) = 9 ∧",
+   "declaration": "condConj_countermodel_values",
+   "kind": "decide"
+  },
+  {
+   "label": "M14_ray_map_fixes_rays",
+   "old": "    Par (condConj (s * x.1, s * x.2)) (condConj x) := by",
+   "new": "    Par (condConj (s * x.1, s * x.2)) x := by",
+   "declaration": "condConj_ray",
+   "kind": "refute"
+  },
+  {
+   "label": "M15_mass_shadow_drops_nonnegativity",
+   "old": "theorem collapse_mass_shadow (w : Int × Int) (h1 : 0 ≤ w.1) (h2 : 0 ≤ w.2) :",
+   "new": "theorem collapse_mass_shadow (w : Int × Int) (h1 : 0 ≤ w.1) :",
+   "declaration": "collapse_mass_shadow",
+   "kind": "refute"
+  },
+  {
+   "label": "M16_census_drops_reversibility",
+   "old": "theorem dilation_census (f g : Bool × Bool → Bool × Bool) (hl : ∀ x, g (f x) = x)\n    (hr : ∀ q, (f (q, false)).1 = collapse q) :",
+   "new": "theorem dilation_census (f g : Bool × Bool → Bool × Bool)\n    (hr : ∀ q, (f (q, false)).1 = collapse q) :",
+   "declaration": "dilation_census",
+   "kind": "refute"
+  },
+  {
+   "label": "M17_census_two_dilations",
+   "old": "(hr : ∀ q, (f (q, false)).1 = collapse q) : ∃ p u : Bool, ∀ x, f x = dilation p u x := by",
+   "new": "(hr : ∀ q, (f (q, false)).1 = collapse q) : ∃ p : Bool, ∀ x, f x = dilation p p x := by",
+   "declaration": "dilation_census",
+   "kind": "refute"
+  },
+  {
+   "label": "M18_inner_derivation_sign",
+   "old": "    D i j = innerS D * unitM i j - unitM i j * innerS D := by",
+   "new": "    D i j = unitM i j * innerS D - innerS D * unitM i j := by",
+   "declaration": "inner_derivation",
+   "kind": "refute"
+  },
+  {
+   "label": "M19_hamiltonian_drops_star",
+   "old": "theorem hamiltonian_generator (D : Bool → Bool → M2 GaussInt) (hL : Leibniz D)\n    (hstar : ∀ i j, D j i = (D i j).adj) :",
+   "new": "theorem hamiltonian_generator (D : Bool → Bool → M2 GaussInt) (hL : Leibniz D) :",
+   "declaration": "hamiltonian_generator",
+   "kind": "refute"
+  },
+  {
+   "label": "M20_hamiltonian_unique_drops_hermitian",
+   "old": "theorem hamiltonian_unique (H1 H2 : M2 GaussInt) (h1 : H1.adj = H1) (h2 : H2.adj = H2)",
+   "new": "theorem hamiltonian_unique (H1 H2 : M2 GaussInt) (h2 : H2.adj = H2)",
+   "declaration": "hamiltonian_unique",
+   "kind": "refute"
+  },
+  {
+   "label": "M21_split_dual_drops_nonzero_scale",
+   "old": "theorem split_dual_no_root_of_minus_one (x : Int × Int) (n : Int) (hn : n ≠ 0) :",
+   "new": "theorem split_dual_no_root_of_minus_one (x : Int × Int) (n : Int) :",
+   "declaration": "split_dual_no_root_of_minus_one",
+   "kind": "refute"
+  },
+  {
+   "label": "M22_embedding_additive_for_products",
+   "old": "theorem cx_mul (z w : GaussInt) : cx (z * w) = cx z * cx w := by",
+   "new": "theorem cx_mul (z w : GaussInt) : cx (z * w) = cx z + cx w := by",
+   "declaration": "cx_mul",
+   "kind": "refute"
+  },
+  {
+   "label": "M23_ring_endo_drops_unit",
+   "old": "    (hmul : ∀ z w, φ (z * w) = φ z * φ w) (hone : φ gone = gone) :",
+   "new": "    (hmul : ∀ z w, φ (z * w) = φ z * φ w) :",
+   "declaration": "gaussian_ring_endo",
+   "kind": "refute"
+  },
+  {
+   "label": "M24_centralizer_drops_commutation",
+   "old": "    (hsq : M * M = ⟨-(n * n), 0, 0, -(n * n)⟩) (hJ : M * Jz = Jz * M) :",
+   "new": "    (hsq : M * M = ⟨-(n * n), 0, 0, -(n * n)⟩) :",
+   "declaration": "realification_centralizer",
+   "kind": "refute"
+  },
+  {
+   "label": "M25_realify_trace_is_complex_trace",
+   "old": "    trace4 (realify A) = 2 * (A.a.re + A.d.re) := by",
+   "new": "    trace4 (realify A) = A.a.re + A.d.re := by",
+   "declaration": "realify_laws",
+   "kind": "refute"
+  },
+  {
+   "label": "M26_quarter_step_scale",
+   "old": "      (⟨⟨0, 0, 0, 0⟩, ⟨16, 0, 0, 0⟩, ⟨16, 0, 0, 0⟩, ⟨0, 0, 0, 0⟩⟩ : M2 Z8) ∧",
+   "new": "      (⟨⟨0, 0, 0, 0⟩, ⟨8, 0, 0, 0⟩, ⟨8, 0, 0, 0⟩, ⟨0, 0, 0, 0⟩⟩ : M2 Z8) ∧",
+   "declaration": "zeta8_quarter_step",
+   "kind": "decide"
+  },
+  {
+   "label": "M27_inner_derivation_drops_leibniz",
+   "old": "theorem inner_derivation (D : Bool → Bool → M2 GaussInt) (hL : Leibniz D) (i j : Bool) :",
+   "new": "theorem inner_derivation (D : Bool → Bool → M2 GaussInt) (i j : Bool) :",
+   "declaration": "inner_derivation",
+   "kind": "refute"
+  },
+  {
+   "label": "M28_ring_endo_drops_multiplicativity",
+   "old": "theorem gaussian_ring_endo (φ : GaussInt → GaussInt) (hadd : ∀ z w, φ (z + w) = φ z + φ w)\n    (hmul : ∀ z w, φ (z * w) = φ z * φ w) (hone : φ gone = gone) :",
+   "new": "theorem gaussian_ring_endo (φ : GaussInt → GaussInt) (hadd : ∀ z w, φ (z + w) = φ z + φ w)\n    (hone : φ gone = gone) :",
+   "declaration": "gaussian_ring_endo",
+   "kind": "refute"
+  },
+  {
+   "label": "M29_f3_unitary_drops_nonzero_scale",
+   "old": "theorem f3_not_induced_by_unitary (W : M2 GaussInt) (n : Int) (hn : n ≠ 0)\n",
+   "new": "theorem f3_not_induced_by_unitary (W : M2 GaussInt) (n : Int)\n",
+   "declaration": "f3_not_induced_by_unitary",
+   "kind": "refute"
+  },
+  {
+   "label": "M30_condConj_le_branch",
+   "old": "    ip x y = ⟨0, 0⟩ ↔ ip (condConj x) (condConj y) = ⟨0, 0⟩ := by",
+   "new": "    ip x y = ⟨0, 0⟩ ↔ ip (if x.1.norm ≤ x.2.norm then conjV x else x)\n      (if y.1.norm ≤ y.2.norm then conjV y else y) = ⟨0, 0⟩ := by",
+   "declaration": "condConj_orthogonality",
+   "kind": "refute"
+  },
+  {
+   "label": "M31_scaled_hadamard_not_unitary",
+   "old": "    (M2.smul s F3).adj * M2.smul s F3 ≠ M2.smul ⟨n * n, 0⟩ idG := by",
+   "new": "    (M2.smul s ⟨⟨1, 0⟩, ⟨1, 0⟩, ⟨1, 0⟩, ⟨-1, 0⟩⟩).adj * M2.smul s ⟨⟨1, 0⟩, ⟨1, 0⟩, ⟨1, 0⟩, ⟨-1, 0⟩⟩ ≠\n      M2.smul ⟨n * n, 0⟩ idG := by",
+   "declaration": "scaled_f3_not_unitary",
+   "kind": "refute"
+  }
+ ],
+ "refutations": [
+  {
+   "label": "M3_rational_root_drops_nonzero_scale",
+   "text": "\nexample (H : ∀ (M : M2 Int) (n : Int), M * M ≠ scaledSwapZ (n * n)) : False :=\n  H ⟨0, 0, 0, 0⟩ 0 (by decide)\n"
+  },
+  {
+   "label": "M5_root_census_drops_nonzero_scale",
+   "text": "\nexample (H : ∀ (W : M2 GaussInt) (n : Int), W * W = scaledSwapG (n * n) →\n    M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep1 ∨ M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep2 ∨\n    M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep3 ∨ M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep4) :\n    False := by\n  have := H ⟨⟨0, 0⟩, ⟨1, 0⟩, ⟨0, 0⟩, ⟨0, 0⟩⟩ 0 (by decide)\n  revert this; decide\n"
+  },
+  {
+   "label": "M6_root_census_three_roots",
+   "text": "\nexample (H : ∀ (W : M2 GaussInt) (n : Int), n ≠ 0 → W * W = scaledSwapG (n * n) →\n    M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep1 ∨ M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep2 ∨\n    M2.smul ⟨2, 0⟩ W = M2.smul ⟨n, 0⟩ halfStep3) : False := by\n  have := H halfStep4 2 (by decide) (by decide)\n  revert this; decide\n"
+  },
+  {
+   "label": "M8_unitary_hypothesis_dropped",
+   "text": "\nexample (H : ∀ (W : M2 GaussInt) (n : Int), n ≠ 0 →\n    ¬ ∀ x : V2, Par (mulVecG W x) (mulVecG F3 x)) : False := by\n  apply H F3 1 (by decide)\n  intro x\n  generalize mulVecG F3 x = u\n  obtain ⟨⟨a, b⟩, ⟨c, d⟩⟩ := u\n  simp only [Par]; gi_unfold; exact ⟨by zring, by zring⟩\n"
+  },
+  {
+   "label": "M9_antilinear_nonzero_dropped",
+   "text": "\nexample (H : ∀ (W : M2 GaussInt), ¬ ∀ x : V2, Par (mulVecG W (conjV x)) (mulVecG F3 x)) :\n    False := by\n  apply H zeroM\n  intro x\n  generalize mulVecG F3 x = u\n  obtain ⟨⟨a, b⟩, ⟨c, d⟩⟩ := u\n  obtain ⟨⟨x1, x2⟩, ⟨x3, x4⟩⟩ := x\n  simp only [Par, mulVecG, conjV, zeroM, GaussInt.conj]; gi_unfold; exact ⟨by lin, by lin⟩\n"
+  },
+  {
+   "label": "M10_calibration_drops_pair_test",
+   "text": "\nexample (H : ∀ (F : M2 GaussInt), ip (mulVecG F e0) (mulVecG F e1) = ⟨0, 0⟩ →\n    F.adj * F = M2.smul ⟨vnorm (mulVecG F e0), 0⟩ idG) : False := by\n  have := H stretch (by decide)\n  revert this; decide\n"
+  },
+  {
+   "label": "M11_real_probe_allows_imaginary",
+   "text": "\nexample (H : ∀ (p x : V2), p.1.im = 0 → tpNum p (condConj x) = tpNum p x) : False := by\n  have := H vecA vecA rfl\n  revert this; decide\n"
+  },
+  {
+   "label": "M12_orthogonality_strengthened_to_inner_product",
+   "text": "\nexample (H : ∀ (x y : V2), ip x y = ip (condConj x) (condConj y)) : False := by\n  have := H vecA vecB\n  revert this; decide\n"
+  },
+  {
+   "label": "M14_ray_map_fixes_rays",
+   "text": "\nexample (H : ∀ (s : GaussInt) (x : V2), Par (condConj (s * x.1, s * x.2)) x) : False := by\n  have := H ⟨1, 0⟩ vecA\n  revert this; decide\n"
+  },
+  {
+   "label": "M15_mass_shadow_drops_nonnegativity",
+   "text": "\nexample (H : ∀ (w : Int × Int), 0 ≤ w.1 →\n    (collapseMass w).1 + (collapseMass w).2 = w.1 + w.2 ∧\n    0 ≤ (collapseMass w).1 ∧ 0 ≤ (collapseMass w).2) : False := by\n  have := (H (0, -1) (by decide)).2.1\n  revert this; decide\n"
+  },
+  {
+   "label": "M16_census_drops_reversibility",
+   "text": "\nexample (H : ∀ (f g : Bool × Bool → Bool × Bool), (∀ q, (f (q, false)).1 = collapse q) →\n    ∃ p u : Bool, ∀ x, f x = dilation p u x) : False := by\n  obtain ⟨p, u, h⟩ := H (fun _ => (false, false)) id (fun q => by cases q <;> rfl)\n  have h1 := h (false, false)\n  have h2 := h (true, false)\n  revert h1 h2\n  cases p <;> cases u <;> decide\n"
+  },
+  {
+   "label": "M17_census_two_dilations",
+   "text": "\nexample (H : ∀ (f g : Bool × Bool → Bool × Bool), (∀ x, g (f x) = x) →\n    (∀ q, (f (q, false)).1 = collapse q) → ∃ p : Bool, ∀ x, f x = dilation p p x) : False := by\n  obtain ⟨p, h⟩ := H (dilation false true) (dilationInv false true)\n    (fun x => by obtain ⟨a, b⟩ := x; exact (four_dilations.1 false true a b).1)\n    (fun q => four_dilations.2.1 false true q)\n  have h1 := h (false, false)\n  have h2 := h (false, true)\n  revert h1 h2\n  cases p <;> decide\n"
+  },
+  {
+   "label": "M18_inner_derivation_sign",
+   "text": "\nexample (H : ∀ (D : Bool → Bool → M2 GaussInt), Leibniz D → ∀ i j : Bool,\n    D i j = unitM i j * innerS D - innerS D * unitM i j) : False := by\n  have := H _ commutator_is_derivation false false\n  revert this; decide\n"
+  },
+  {
+   "label": "M19_hamiltonian_drops_star",
+   "text": "\nexample (H : ∀ (D : Bool → Bool → M2 GaussInt), Leibniz D →\n    (M2.smul gI (innerS D - (innerS D).adj)).adj = M2.smul gI (innerS D - (innerS D).adj) ∧\n    ∀ i j, M2.smul ⟨2, 0⟩ (D i j) =\n      M2.smul ⟨0, -1⟩ (M2.smul gI (innerS D - (innerS D).adj) * unitM i j -\n        unitM i j * M2.smul gI (innerS D - (innerS D).adj))) : False := by\n  -- ad(E_00) is a derivation but not a star-derivation: E_00 + E_00^H is not scalar\n  have hL : Leibniz (fun i j => unitM false false * unitM i j - unitM i j * unitM false false) := by\n    unfold Leibniz; decide\n  have := (H _ hL).2 false true\n  revert this; decide\n"
+  },
+  {
+   "label": "M20_hamiltonian_unique_drops_hermitian",
+   "text": "\nexample (H : ∀ (H1 H2 : M2 GaussInt), H2.adj = H2 →\n    (∀ i j, H1 * unitM i j - unitM i j * H1 = H2 * unitM i j - unitM i j * H2) →\n    ∃ r : Int, H1 - H2 = M2.smul ⟨r, 0⟩ idG) : False := by\n  obtain ⟨r, hr⟩ := H ⟨gI, gzero, gzero, gI⟩ zeroM (by decide) (fun i j => by cases i <;> cases j <;> decide)\n  have := congrArg (fun M : M2 GaussInt => M.a.im) hr\n  simp only [gI, gzero, zeroM, idG, m2sub_def, M2.smul, gsub_def, gmul_def] at this\n  omega\n"
+  },
+  {
+   "label": "M21_split_dual_drops_nonzero_scale",
+   "text": "\nexample (H : ∀ (x : Int × Int) (n : Int),\n    splitMul x x ≠ (-(n * n), 0) ∧ dualMul x x ≠ (-(n * n), 0)) : False :=\n  (H (0, 0) 0).1 (by decide)\n"
+  },
+  {
+   "label": "M22_embedding_additive_for_products",
+   "text": "\nexample (H : ∀ (z w : GaussInt), cx (z * w) = cx z + cx w) : False := by\n  have := H gone gone\n  revert this; decide\n"
+  },
+  {
+   "label": "M23_ring_endo_drops_unit",
+   "text": "\nexample (H : ∀ (φ : GaussInt → GaussInt), (∀ z w, φ (z + w) = φ z + φ w) →\n    (∀ z w, φ (z * w) = φ z * φ w) → (∀ z, φ z = z) ∨ (∀ z, φ z = z.conj)) : False := by\n  rcases H (fun _ => gzero) (fun _ _ => by decide) (fun _ _ => by decide) with h | h\n  · have := h gone; revert this; decide\n  · have := h gone; revert this; decide\n"
+  },
+  {
+   "label": "M24_centralizer_drops_commutation",
+   "text": "\nexample (H : ∀ (M : M2 Int) (n : Int), n ≠ 0 → M * M = ⟨-(n * n), 0, 0, -(n * n)⟩ →\n    M = ⟨0, -n, n, 0⟩ ∨ M = ⟨0, n, -n, 0⟩) : False := by\n  have := H ⟨1, -2, 1, -1⟩ 1 (by decide) (by decide)\n  revert this; decide\n"
+  },
+  {
+   "label": "M25_realify_trace_is_complex_trace",
+   "text": "\nexample (H : ∀ (A B : M2 GaussInt),\n    realify (A * B) = realify A * realify B ∧\n    realify A.adj = blockTranspose (realify A) ∧\n    realify (M2.smul gI A) = blockJ * realify A ∧\n    trace4 (realify A) = A.a.re + A.d.re) : False := by\n  have := (H idG idG).2.2.2\n  revert this; decide\n"
+  },
+  {
+   "label": "M27_inner_derivation_drops_leibniz",
+   "text": "\nexample (H : ∀ (D : Bool → Bool → M2 GaussInt) (i j : Bool),\n    D i j = innerS D * unitM i j - unitM i j * innerS D) : False := by\n  have := H (fun _ _ => unitM false false) false false\n  revert this; decide\n"
+  },
+  {
+   "label": "M28_ring_endo_drops_multiplicativity",
+   "text": "\nexample (H : ∀ (φ : GaussInt → GaussInt), (∀ z w, φ (z + w) = φ z + φ w) → φ gone = gone →\n    (∀ z, φ z = z) ∨ (∀ z, φ z = z.conj)) : False := by\n  -- a + b i ↦ a + 2 b i is additive and unital but not multiplicative\n  rcases H (fun z => ⟨z.re, 2 * z.im⟩)\n      (fun z w => by gi_unfold; refine ⟨?_, ?_⟩ <;> first | trivial | omega) (by decide) with h | h\n  · have := h gI; revert this; decide\n  · have := h gI; revert this; decide\n"
+  },
+  {
+   "label": "M29_f3_unitary_drops_nonzero_scale",
+   "text": "\nexample (H : ∀ (W : M2 GaussInt) (n : Int), W.adj * W = M2.smul ⟨n * n, 0⟩ idG →\n    ¬ ∀ x : V2, Par (mulVecG W x) (mulVecG F3 x)) : False := by\n  -- W = 0 with n = 0 sends every vector onto the ray of its image\n  apply H zeroM 0 (by decide)\n  intro x\n  obtain ⟨⟨x1, x2⟩, ⟨x3, x4⟩⟩ := x\n  simp only [Par, mulVecG, zeroM, F3]; gi_unfold; exact ⟨by lin, by lin⟩\n"
+  },
+  {
+   "label": "M30_condConj_le_branch",
+   "text": "\nexample (H : ∀ x y : V2, ip x y = ⟨0, 0⟩ ↔ ip (if x.1.norm ≤ x.2.norm then conjV x else x)\n      (if y.1.norm ≤ y.2.norm then conjV y else y) = ⟨0, 0⟩) : False := by\n  -- the ≤ branch is not symmetric under orthogonal complement\n  have := (H (⟨1, 0⟩, ⟨0, 2⟩) (⟨0, 2⟩, ⟨1, 0⟩)).mp (by decide)\n  revert this; decide\n"
+  },
+  {
+   "label": "M31_scaled_hadamard_not_unitary",
+   "text": "\nexample (H : ∀ (s : GaussInt) (n : Int), n ≠ 0 →\n    (M2.smul s ⟨⟨1, 0⟩, ⟨1, 0⟩, ⟨1, 0⟩, ⟨-1, 0⟩⟩).adj * M2.smul s ⟨⟨1, 0⟩, ⟨1, 0⟩, ⟨1, 0⟩, ⟨-1, 0⟩⟩ ≠\n      M2.smul ⟨n * n, 0⟩ idG) : False :=\n  -- the Hadamard has Gram 2 I and 2 = 1 + 1 is a norm: s = 1 + i, n = 2\n  H ⟨1, 1⟩ 2 (by decide) (by decide)\n"
+  }
+ ]
+}

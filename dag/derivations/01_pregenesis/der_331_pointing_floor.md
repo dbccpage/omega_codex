@@ -62,17 +62,18 @@ lean_theorems:
   - "half_reverse_iff"
   - "fwd_rev_quiver_differ"
   - "direction_not_recovered"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "scripts/check_pointing_floor.py"
-  - "tests/test_check_pointing_floor.py"
-  - "tests/test_pointing_floor_mutations.py"
-python_oracle: "code/python/src/wdp/genesis_and_sn.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs"
+  - "code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs"
+  - "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs"
+  - "code/rust/tests/spine/floor.rs"
+rust_oracle: "code/rust/src/spine/floor.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_genesis_and_sn_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  unit: "code/rust/tests/spine/floor.rs"
+  integration: "code/rust/tests/spine/floor.rs"
+  e2e: "code/rust/tests/spine/floor.rs"
+  mutation: "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
