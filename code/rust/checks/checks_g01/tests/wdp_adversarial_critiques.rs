@@ -15,11 +15,11 @@ fn data_file_has_documented_shape() {
 }
 
 #[test]
-fn entry_counts_match_the_python_tables() {
-    // Counts of the two dictionaries at the time of conversion (412 ids each, same id set).
+fn entry_counts_match_the_catalog() {
+    // Both review tables cover the same 438 nodes.
     let c = data();
-    assert_eq!(c.adv1.len(), 412);
-    assert_eq!(c.adv2.len(), 412);
+    assert_eq!(c.adv1.len(), 438);
+    assert_eq!(c.adv2.len(), 438);
     assert_eq!(c.adv1.keys().collect::<Vec<_>>(), c.adv2.keys().collect::<Vec<_>>());
 }
 
@@ -31,7 +31,7 @@ fn data_file_bytes_match_the_conversion() {
     let lf: Vec<u8> = bytes.iter().copied().filter(|b| *b != b'\r').collect();
     assert_eq!(
         codex_check_common::sha256_hex(&lf),
-        "a85383d69cc31e1ba977200dffe9f33c27fee58a9eb76d4f63904306f148ec71"
+        "50317ad84eadc6ae6afefbfb228af59ad7a17cd273c3cc4295d0393e3b2a28b1"
     );
 }
 

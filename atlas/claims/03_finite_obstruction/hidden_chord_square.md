@@ -1,6 +1,6 @@
 # DER-338 · Minimum repair with a hidden chord
 
-Fix the four outer bits and the editable-edge mask of [DER-337](editable_chord_square.md).
+Fix the four outer bits and the editable-edge mask of [DER-342](editable_chord_square.md).
 The hidden chord has two possible bits. A deterministic decoder chooses a
 permitted flip set from its report. It must attain the minimum number of flips
 for each completion.

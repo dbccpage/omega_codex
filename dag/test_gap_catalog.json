@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 509 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T06:45:54.687762+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 516 Derivation DAG Nodes",
+  "generated_at": "2026-11-13T07:49:23.569856+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 509 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 516 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,19 +133,19 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 509,
-    "perfected_nodes": 409,
+    "total_nodes_audited": 516,
+    "perfected_nodes": 414,
     "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 94,
+    "non_perfected_nodes": 96,
     "nodes_missing_standalone_rust_mechanization": 6,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2295,
-    "total_missing_integration_tests": 1816,
-    "total_missing_end_to_end_tests": 1784,
-    "total_missing_mutation_tests": 1900,
-    "total_missing_test_items": 7795,
-    "existing_tests_with_sufficient_execution_evidence": 6,
-    "existing_tests_with_insufficient_execution_evidence": 144
+    "total_missing_unit_tests": 2313,
+    "total_missing_integration_tests": 1834,
+    "total_missing_end_to_end_tests": 1802,
+    "total_missing_mutation_tests": 1916,
+    "total_missing_test_items": 7865,
+    "existing_tests_with_sufficient_execution_evidence": 7,
+    "existing_tests_with_insufficient_execution_evidence": 147
   },
   "nodes": {
     "DER-52": {
@@ -1963,7 +1963,8 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs"
+          "code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs",
+          "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -2014,7 +2015,14 @@
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-20 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-20 causes check failure)."
       ],
-      "existing_tests_execution_evidence": []
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "GATED_NO_RECEIPT",
+          "sufficient": false
+        }
+      ]
     },
     "DER-21": {
       "id": "DER-21",
@@ -7317,7 +7325,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/spine/floor.rs"
+          "code/rust/tests/spine/floor.rs",
+          "code/rust/tests/port/wdp.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -8800,7 +8809,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/spine/distinction.rs"
+          "code/rust/tests/spine/distinction.rs",
+          "code/rust/tests/port/wdp.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -31345,6 +31355,76 @@
         }
       ]
     },
+    "DER-337": {
+      "id": "DER-337",
+      "code": "EXT-WITNESS-SELD-THREE-POINT-FLOOR-BRANCH",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "The External Witness as a Side Branch: Given an Asserted Licence, SelD, Irreflexivity and the No-Both-Orientations Law Need Three Places; Two-Point Carriers Are Excluded from That Licensed Class While d2 Stays Initial in Its Own; Inside the Licensed Class the Triad Is Initial Once the Licensor Is Pointed",
+      "current_coverage": {
+        "lean_theorems_count": 32,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 32 Lean theorems in WitnessedDifference.ExternalWitness (26 with no axiom, 3 with propext, 3 with Quot.sound; no Classical.choice). The three-place result (three_distinct_of) is stated over bare relations with each assumption as a separate hypothesis, and four Bool fixtures show that dropping the asserted licence, SelD, irreflexivity, or both the no-both-orientations law and licence-implies-distinction gives a two-place model. Vulnerability: the licensed classes (Lic, P2, P3) are classes chosen for this node; initiality inside them says nothing about the class of DER-102, and exclusion_not_loss records that d2 keeps its initiality there.",
+        "prose_vs_code": "Node statement follows the module docstring and docs/wdp_external_witness.md. The source (Omnisyndetics Vol I v2.1 and its Glossary) was read from PDF text extractions; the axioms LC, CD, C1, C2, the parallel law and SelD are transcribed into the structure Lic by hand, and the two source definitions of NoRev and of Nons are pinned in the page and not merged. The word witness has three uses (the source's closure witness, the licensor, the Codex's provisional use); the Lean statements are about the licensor only.",
+        "boundaries_and_assumptions": "Admissions: S0_lean_core_host. SelD is the admission under test and is recorded as OWE-117; it is not made on the main line. Not carried: any minimum across a common class of objects; the source's closure layer (Inv, Ret, Pres); any statement that a later step forces or excludes an external witness; anything about witness before distinction. The two readings in the page (identity readout, retention in place of a third simultaneous place) are readings and have no Lean statement."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 32 Lean theorems in WitnessedDifference.ExternalWitness (26 with no axiom, 3 with propext, 3 with Quot.sound; no Classical.choice). The three-pl...",
+        "Prose vs code gap: Node statement follows the module docstring and docs/wdp_external_witness.md. The source (Omnisyndetics Vol I v2.1 and its Glossary) was read from PDF text extr...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A Lean statement of the source's axiom C0 and of its Model A failing it",
+        "[Adversary 1 - Formal Soundness] a fixture separating licence-implies-distinction from the no-both-orientations law at the ends, each alone.",
+        "[Adversary 2 - Mechanization] A Lean statement of the source's axiom C0 and of its Model A failing it.",
+        "[Adversary 2 - Mechanization] A fixture separating licence-implies-distinction from the no-both-orientations law at the ends, each alone."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] No Rust mirror (no rust_modules entry): the finite parts, such as the absence of a licence on every irreflexive licensed relation on two places, are not enumerated outside Lean",
+        "[Adversary 1 - Formal Soundness] no statement relating the triad to the three-place law of DER-90 beyond the two independence fixtures.",
+        "[Adversary 2 - Mechanization] A Rust enumeration of the licensed relations on two and three places.",
+        "[Adversary 2 - Mechanization] A statement relating the triad to the three-place law of DER-90 beyond the two independence fixtures."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] No standalone finite-check binary",
+        "[Adversary 1 - Formal Soundness] no comparison of the two floors inside one common class of objects with a stated task and cost measure.",
+        "[Adversary 2 - Mechanization] A standalone finite-check binary for the module.",
+        "[Adversary 2 - Mechanization] A comparison of the two floors inside one common class of objects with a stated task and cost measure."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] The 19 statement mutants do not mutate the definitions of Hom2 and Hom3",
+        "[Adversary 1 - Formal Soundness] no mutant weakens the irreflexivity hypothesis of no_initial_two_pointed or of triad_initial.",
+        "[Adversary 2 - Mechanization] Mutants of the definitions of Hom2 and Hom3.",
+        "[Adversary 2 - Mechanization] A mutant weakening the irreflexivity hypothesis of no_initial_two_pointed or of triad_initial."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
     "OWE-116": {
       "id": "OWE-116",
       "code": "TAW-DISCRETE-FISHER-OPEN-ITEMS",
@@ -31394,6 +31474,64 @@
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] (1) A price for the forward and mean remainders that a changed remainder formula would fail.",
         "[Adversary 2 - Mechanization] A price for the forward and mean remainders."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "OWE-117": {
+      "id": "OWE-117",
+      "code": "EXT-WITNESS-SELD-ADMISSION",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "The External Witness (SelD) as an Admission of the Side Branch Only, and the Open Question It Raises: Whether Witness Depends on Contrast or Only Its Articulation Does",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Open obligation, no Lean statement of its own. DER-337 decides the price of SelD given an asserted licence, irreflexivity and the no-both-orientations law; it does not decide whether witness depends on contrast or only its articulation does, which is recorded here as an open question and not as a result.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_external_witness.md. The source's argument (sections 1.5 to 1.8) is paraphrased from a PDF text extraction; no quotation is bound to a hash. The source's witness (certification of closure) and the Codex's provisional use of the word are kept apart in the text and neither is formalised.",
+        "boundaries_and_assumptions": "Admission: external_witness_selD, used by the side branch only. Admitting SelD on the main line, citing the source's prose, or naming an observer does not discharge the node."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['external_witness_selD']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Open obligation, no Lean statement of its own. DER-337 decides the price of SelD given an asserted licence, irreflexivity and the no-both-orientations law; it d...",
+        "Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_external_witness.md. The source's argument (sections 1.5 to 1.8) is paraphrased from a PDF text extraction; no...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['external_witness_selD']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A formal statement of what would count as witness before the ability to distinguish",
+        "[Adversary 1 - Formal Soundness] Lean statements of the source's closure layer (Inv, Ret, Pres with a unique external unit).",
+        "[Adversary 2 - Mechanization] A formal statement of what would count as witness before the ability to distinguish.",
+        "[Adversary 2 - Mechanization] Lean statements of the source's closure layer (Inv, Ret, Pres with a unique external unit)."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] A statement, either way, on whether the observer, readout or retention steps of the Codex force an external witness",
+        "[Adversary 1 - Formal Soundness] the relation to the identity readout of DER-86.",
+        "[Adversary 2 - Mechanization] A statement, either way, on whether the observer, readout or retention steps of the Codex force an external witness.",
+        "[Adversary 2 - Mechanization] The relation to the identity readout of DER-86."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Exact source quotations beside each reading",
+        "[Adversary 1 - Formal Soundness] a comparison of the two floors' bills inside one common class of objects.",
+        "[Adversary 2 - Mechanization] Exact source quotations beside each reading.",
+        "[Adversary 2 - Mechanization] A comparison of the two floors' bills inside one common class of objects."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) None applies before a statement exists.",
+        "[Adversary 2 - Mechanization] None applies before a statement exists."
       ],
       "existing_tests_execution_evidence": []
     },
@@ -32518,6 +32656,285 @@
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] (1) Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput.",
         "[Adversary 2 - Mechanization] Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-338": {
+      "id": "DER-338",
+      "code": "WDP-BINARY-HIDDEN-CHORD-REPAIR-OBSERVATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Equal Repair Cost and Observation Sufficiency on the Hidden Chord-Square",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The Lean result requires both completions feasible for the report-decoding equivalence. The equal-cost characterization and disjoint-repair statement have their own explicit domains.",
+        "prose_vs_code": "The Rust census visits both completions of each visible pair and the live Lean comparison checks their minimum-edit sets.",
+        "boundaries_and_assumptions": "The graph, Boolean labels, edit mask and unit costs are supplied. One full face parity or the chord distinguishes the completions."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The Lean result requires both completions feasible for the report-decoding equivalence. The equal-cost characterization and disjoint-repair statement have their...",
+        "Prose vs code gap: The Rust census visits both completions of each visible pair and the live Lean comparison checks their minimum-edit sets....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A non-Boolean carrier or a larger cycle requires a separate statement.",
+        "[Adversary 2 - Mechanization] Direct vertex-label search supplies the minimum sets, and the live comparison covers every pair."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A direct decoder replay with nonuniform flip costs would require new semantics.",
+        "[Adversary 2 - Mechanization] The executable checks are for the fixed chord-square and the declared Boolean inputs."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A composition of several hidden chords would require a new census domain.",
+        "[Adversary 2 - Mechanization] The Rust test checks constant and outer parity reports as negative controls."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A Lean mutation dropping the two-feasible condition remains a separate regression.",
+        "[Adversary 2 - Mechanization] Weighted or state-changing observations would require a different executable model."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-339": {
+      "id": "DER-339",
+      "code": "WDP-BINARY-PRICED-HIDDEN-CHORD-REPAIR",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Least Worst-Case Observation Cost for Hidden-Chord Repair",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The policy optimum compares finite deterministic trees and uses a worst-case sum of read prices over the two feasible completions.",
+        "prose_vs_code": "The Rust grid checks optimum cost and all cheapest root reads. The live Lean optimum comparison uses one fixture at 27 price triples.",
+        "boundaries_and_assumptions": "Reads preserve the state and all three specified instruments separate it. The Lean bound allows zero prices, while the Rust grid uses positive prices."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The policy optimum compares finite deterministic trees and uses a worst-case sum of read prices over the two feasible completions....",
+        "Prose vs code gap: The Rust grid checks optimum cost and all cheapest root reads. The live Lean optimum comparison uses one fixture at 27 price triples....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Exercise zero-price ties in a separate Rust grid if that domain is registered.",
+        "[Adversary 2 - Mechanization] Independent search uses direct vertex-label repairs and a recursive policy search for the positive grid."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A direct Lean-to-Rust replay for every visible pair would extend the current fixture replay.",
+        "[Adversary 2 - Mechanization] A constant answer is a separate negative control and cannot replace one of the three separating instruments."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) The total-price extension here assumes both repair costs equal one in the read-price unit.",
+        "[Adversary 2 - Mechanization] The finite price grid is not an exhaustive replay over all natural prices."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A deliberate mutation of the tie set would check preservation of every minimizing root read.",
+        "[Adversary 2 - Mechanization] Policy classes with state change would need a fresh lower bound and replay."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-340": {
+      "id": "DER-340",
+      "code": "WDP-FINITE-PRICED-OBSERVATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS",
+      "title": "Finite Priced Observation",
+      "current_coverage": {
+        "lean_theorems_count": 99,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
+          "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality.",
+        "prose_vs_code": "The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search.",
+        "boundaries_and_assumptions": "OBL-04 is the remaining independent comparison over the declared finite family. The chord specialization has separate bounded computational evidence."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality....",
+        "Prose vs code gap: The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) The independent Rust family oracle remains open under OBL-04.",
+        "[Adversary 2 - Mechanization] The current Rust targets bind statement digests and reject selected Lean mutations."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Compare an independently computed family of fixed and adaptive minima with the Lean outputs.",
+        "[Adversary 2 - Mechanization] No independent family execution receipt is registered for this node."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Reproduce the declared finite family with explicit state, measurement and price limits.",
+        "[Adversary 2 - Mechanization] The two-state chord replay is recorded under the specialization."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) The existing Lean mutation suite checks selected changes; any new Rust oracle will need its own controls.",
+        "[Adversary 2 - Mechanization] An independent generic oracle should exercise infeasibility as well as finite optima."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "GATED_NO_RECEIPT",
+          "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "GATED_NO_RECEIPT",
+          "sufficient": false
+        }
+      ]
+    },
+    "DER-341": {
+      "id": "DER-341",
+      "code": "WDP-SEVEN-TAG-ADAPTER-GATE",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Adapter Gate for the Seven Rust Witness Tags",
+      "current_coverage": {
+        "lean_theorems_count": 3,
+        "rust_checks": [
+          "code/rust/tests/port/wdp.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The three Lean theorems quantify over ordered pair declarations and compare equality and membership. The only axiom dependency is propext.",
+        "prose_vs_code": "The archived role taxonomy is a source for the rule. The formal carrier is the seven Rust tags, and the exhaustive Rust test checks their exact ordered name spellings.",
+        "boundaries_and_assumptions": "The gate checks declaration membership. Truth of a declaration, payload construction and hashing are outside the gate statement."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The three Lean theorems quantify over ordered pair declarations and compare equality and membership. The only axiom dependency is propext....",
+        "Prose vs code gap: The archived role taxonomy is a source for the rule. The formal carrier is the seven Rust tags, and the exhaustive Rust test checks their exact ordered name spe...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A Lean theorem about Rust adapter string parsing would require an explicit string representation.",
+        "[Adversary 2 - Mechanization] The existing Chapter 2 test checks all 49 ordered pairs using names independent of the runtime formatter."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A live cross-language replay could compare the Lean decision output to the observed Rust branch on the fixed name matrix.",
+        "[Adversary 2 - Mechanization] Missing and reversed declarations fail for all 42 off-diagonal pairs, and the exact declaration reaches token construction."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Test a separate downstream token construction failure if that behavior becomes an Atlas claim.",
+        "[Adversary 2 - Mechanization] A valid declaration may still be followed by a payload construction error."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) The reversed-name controls are covered. A compiled Lean gate mutant suite is a separate test obligation.",
+        "[Adversary 2 - Mechanization] A corpus of arbitrary unrecognized names is outside the fixed ordered-pair matrix."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-342": {
+      "id": "DER-342",
+      "code": "WDP-BINARY-EDITABLE-CHORD-SQUARE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Exact Repair with Editable Edges on the Binary Chord-Square",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The Lean cost classification is relative to one fixed binary chord-square, a supplied permission mask, and unit flips. Attainment and the infeasible case are included.",
+        "prose_vs_code": "The direct baseline searches normalized vertex labels. The local-only conflict uses separate edits per face, while the global check uses one shared edit.",
+        "boundaries_and_assumptions": "The edit count is the objective. Propagation and exhaustive-search operation counts have different units."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The Lean cost classification is relative to one fixed binary chord-square, a supplied permission mask, and unit flips. Attainment and the infeasible case are in...",
+        "Prose vs code gap: The direct baseline searches normalized vertex labels. The local-only conflict uses separate edits per face, while the global check uses one shared edit....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A different weighting of the three edit types would require a separate classification.",
+        "[Adversary 2 - Mechanization] The 1,024 assignment-mask grid compares the Lean classifier to direct search."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A permission mask over a larger graph would need a new correspondence proof.",
+        "[Adversary 2 - Mechanization] The direct search respects all locked edges and handles the infeasible branch."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A path-cost replay would require a specified order-dependent objective.",
+        "[Adversary 2 - Mechanization] The propagation pass is a second solver on the same finite input grid."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) The two-flip fixture checks temporary constraint loss, with no claim about general search trajectories.",
+        "[Adversary 2 - Mechanization] The checked operation counts do not compare elapsed time."
       ],
       "existing_tests_execution_evidence": []
     }

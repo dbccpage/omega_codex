@@ -9,7 +9,7 @@ sources. The claim pages link back to the source material they use.
 | DAG node | Claim |
 | --- | --- |
 | DER-20 | [Genesis seed audit custody](01_pregenesis/genesis_seed_audit.md) |
-| DER-337 | [Minimum repair on the editable chord-square](03_finite_obstruction/editable_chord_square.md) |
+| DER-342 | [Minimum repair on the editable chord-square](03_finite_obstruction/editable_chord_square.md) |
 | DER-338 | [Minimum repair with a hidden chord](03_finite_obstruction/hidden_chord_square.md) |
 | DER-339 | [Least observation cost for a hidden-chord repair](03_finite_obstruction/priced_hidden_chord_square.md) |
 | DER-340 | [Finite priced observation](03_finite_obstruction/priced_observation.md) |

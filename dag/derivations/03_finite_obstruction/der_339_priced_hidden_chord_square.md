@@ -27,7 +27,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 The [Atlas account](../../../atlas/claims/03_finite_obstruction/priced_hidden_chord_square.md) states the result for DER-339 in the [DAG JSON](../../derivation_dag.json). DER-338 supplies the hidden-chord repair task and
-DER-337 supplies its exact edit costs. The decision-tree and path-cost model
+DER-342 supplies its exact edit costs. The decision-tree and path-cost model
 comes from [DER-340](der_340_priced_observation.md) and its [PricedObservation module](../../../lean4/PricedObservation.lean) at Omega
 Codex revision `910154fbadfc1de9734452de53a3b0eb50881e88`. Its source SHA-256 is
 `5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d`.

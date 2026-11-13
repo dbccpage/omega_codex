@@ -1,31 +1,31 @@
-# Two-Person Adversarial Test Gap Catalog across 509 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 516 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 509 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 516 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 509 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 516 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 509 | 100.0% |
-| Unconditionally Perfected Nodes | 409 | 80.4% |
+| Total Derivation DAG Nodes Audited | 516 | 100.0% |
+| Unconditionally Perfected Nodes | 414 | 80.2% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 94 | 18.5% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 96 | 18.6% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 6 | 1.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2295 | N/A |
-| Total Missing Integration Test Prescriptions | 1816 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1784 | N/A |
-| Total Missing Mutation Test Prescriptions | 1900 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7795** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 6 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 144 | not missing |
+| Total Missing Unit Test Prescriptions | 2313 | N/A |
+| Total Missing Integration Test Prescriptions | 1834 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1802 | N/A |
+| Total Missing Mutation Test Prescriptions | 1916 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7865** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 7 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 147 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (41 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (45 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -2108,6 +2108,162 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-338` — WDP-BINARY-HIDDEN-CHORD-REPAIR-OBSERVATION: Equal Repair Cost and Observation Sufficiency on the Hidden Chord-Square
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g08/tests/test_editable_chord_square.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The Lean result requires both completions feasible for the report-decoding equivalence. The equal-cost characterization and disjoint-repair statement have their...
+- Prose vs code gap: The Rust census visits both completions of each visible pair and the live Lean comparison checks their minimum-edit sets....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The Lean result requires both completions feasible for the report-decoding equivalence. The equal-cost characterization and disjoint-repair statement have their own explicit domains.
+- *Prose vs Code*: The Rust census visits both completions of each visible pair and the live Lean comparison checks their minimum-edit sets.
+- *Boundaries & Assumptions*: The graph, Boolean labels, edit mask and unit costs are supplied. One full face parity or the chord distinguishes the completions.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A non-Boolean carrier or a larger cycle requires a separate statement.
+- [Adversary 2 - Mechanization] Direct vertex-label search supplies the minimum sets, and the live comparison covers every pair.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A direct decoder replay with nonuniform flip costs would require new semantics.
+- [Adversary 2 - Mechanization] The executable checks are for the fixed chord-square and the declared Boolean inputs.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A composition of several hidden chords would require a new census domain.
+- [Adversary 2 - Mechanization] The Rust test checks constant and outer parity reports as negative controls.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) A Lean mutation dropping the two-feasible condition remains a separate regression.
+- [Adversary 2 - Mechanization] Weighted or state-changing observations would require a different executable model.
+
+---
+
+#### `DER-339` — WDP-BINARY-PRICED-HIDDEN-CHORD-REPAIR: Least Worst-Case Observation Cost for Hidden-Chord Repair
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g08/tests/test_editable_chord_square.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The policy optimum compares finite deterministic trees and uses a worst-case sum of read prices over the two feasible completions....
+- Prose vs code gap: The Rust grid checks optimum cost and all cheapest root reads. The live Lean optimum comparison uses one fixture at 27 price triples....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The policy optimum compares finite deterministic trees and uses a worst-case sum of read prices over the two feasible completions.
+- *Prose vs Code*: The Rust grid checks optimum cost and all cheapest root reads. The live Lean optimum comparison uses one fixture at 27 price triples.
+- *Boundaries & Assumptions*: Reads preserve the state and all three specified instruments separate it. The Lean bound allows zero prices, while the Rust grid uses positive prices.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Exercise zero-price ties in a separate Rust grid if that domain is registered.
+- [Adversary 2 - Mechanization] Independent search uses direct vertex-label repairs and a recursive policy search for the positive grid.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A direct Lean-to-Rust replay for every visible pair would extend the current fixture replay.
+- [Adversary 2 - Mechanization] A constant answer is a separate negative control and cannot replace one of the three separating instruments.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) The total-price extension here assumes both repair costs equal one in the read-price unit.
+- [Adversary 2 - Mechanization] The finite price grid is not an exhaustive replay over all natural prices.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) A deliberate mutation of the tie set would check preservation of every minimizing root read.
+- [Adversary 2 - Mechanization] Policy classes with state change would need a fresh lower bound and replay.
+
+---
+
+#### `DER-340` — WDP-FINITE-PRICED-OBSERVATION: Finite Priced Observation
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 99 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/priced_observation_digests.rs', 'code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality....
+- Prose vs code gap: The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality.
+- *Prose vs Code*: The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search.
+- *Boundaries & Assumptions*: OBL-04 is the remaining independent comparison over the declared finite family. The chord specialization has separate bounded computational evidence.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) The independent Rust family oracle remains open under OBL-04.
+- [Adversary 2 - Mechanization] The current Rust targets bind statement digests and reject selected Lean mutations.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Compare an independently computed family of fixed and adaptive minima with the Lean outputs.
+- [Adversary 2 - Mechanization] No independent family execution receipt is registered for this node.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Reproduce the declared finite family with explicit state, measurement and price limits.
+- [Adversary 2 - Mechanization] The two-state chord replay is recorded under the specialization.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) The existing Lean mutation suite checks selected changes; any new Rust oracle will need its own controls.
+- [Adversary 2 - Mechanization] An independent generic oracle should exercise infeasibility as well as finite optima.
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/priced_observation_digests.rs`: `GATED_NO_RECEIPT` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs`: `GATED_NO_RECEIPT` (insufficient)
+
+---
+
+#### `DER-342` — WDP-BINARY-EDITABLE-CHORD-SQUARE: Exact Repair with Editable Edges on the Binary Chord-Square
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g08/tests/test_editable_chord_square.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The Lean cost classification is relative to one fixed binary chord-square, a supplied permission mask, and unit flips. Attainment and the infeasible case are in...
+- Prose vs code gap: The direct baseline searches normalized vertex labels. The local-only conflict uses separate edits per face, while the global check uses one shared edit....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The Lean cost classification is relative to one fixed binary chord-square, a supplied permission mask, and unit flips. Attainment and the infeasible case are included.
+- *Prose vs Code*: The direct baseline searches normalized vertex labels. The local-only conflict uses separate edits per face, while the global check uses one shared edit.
+- *Boundaries & Assumptions*: The edit count is the objective. Propagation and exhaustive-search operation counts have different units.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A different weighting of the three edit types would require a separate classification.
+- [Adversary 2 - Mechanization] The 1,024 assignment-mask grid compares the Lean classifier to direct search.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A permission mask over a larger graph would need a new correspondence proof.
+- [Adversary 2 - Mechanization] The direct search respects all locked edges and handles the infeasible branch.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A path-cost replay would require a specified order-dependent objective.
+- [Adversary 2 - Mechanization] The propagation pass is a second solver on the same finite input grid.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) The two-flip fixture checks temporary constraint loss, with no claim about general search trajectories.
+- [Adversary 2 - Mechanization] The checked operation counts do not compare elapsed time.
+
+---
+
 ### Layer: 5_INTERNAL_METATHEORY (14 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
@@ -2357,7 +2513,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-20` — EVIDENCE-SEED-AUDIT-BASELINE: Anchored Historical Seed Audit Record and Hash Manifest
 
 - **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs']`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs', 'code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED (lacks Lean 4 formalization; 0 Lean theorems). Verified exclusively in Python via scripts/verify_genesis_record.py and tests/test_ve...
@@ -2400,6 +2556,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Constant perturbation mutation tests (incrementing/decrementing carrier sizes, dimension bounds, or budget thresholds in DER-20).
 - [Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-20 inputs).
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-20 causes check failure).
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs`: `GATED_NO_RECEIPT` (insufficient)
 
 ---
 
@@ -3003,7 +3162,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (18 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (19 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -3672,6 +3831,56 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+
+---
+
+#### `DER-337` — EXT-WITNESS-SELD-THREE-POINT-FLOOR-BRANCH: The External Witness as a Side Branch: Given an Asserted Licence, SelD, Irreflexivity and the No-Both-Orientations Law Need Three Places; Two-Point Carriers Are Excluded from That Licensed Class While d2 Stays Initial in Its Own; Inside the Licensed Class the Triad Is Initial Once the Licensor Is Pointed
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 32 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 32 Lean theorems in WitnessedDifference.ExternalWitness (26 with no axiom, 3 with propext, 3 with Quot.sound; no Classical.choice). The three-pl...
+- Prose vs code gap: Node statement follows the module docstring and docs/wdp_external_witness.md. The source (Omnisyndetics Vol I v2.1 and its Glossary) was read from PDF text extr...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 32 Lean theorems in WitnessedDifference.ExternalWitness (26 with no axiom, 3 with propext, 3 with Quot.sound; no Classical.choice). The three-place result (three_distinct_of) is stated over bare relations with each assumption as a separate hypothesis, and four Bool fixtures show that dropping the asserted licence, SelD, irreflexivity, or both the no-both-orientations law and licence-implies-distinction gives a two-place model. Vulnerability: the licensed classes (Lic, P2, P3) are classes chosen for this node; initiality inside them says nothing about the class of DER-102, and exclusion_not_loss records that d2 keeps its initiality there.
+- *Prose vs Code*: Node statement follows the module docstring and docs/wdp_external_witness.md. The source (Omnisyndetics Vol I v2.1 and its Glossary) was read from PDF text extractions; the axioms LC, CD, C1, C2, the parallel law and SelD are transcribed into the structure Lic by hand, and the two source definitions of NoRev and of Nons are pinned in the page and not merged. The word witness has three uses (the source's closure witness, the licensor, the Codex's provisional use); the Lean statements are about the licensor only.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. SelD is the admission under test and is recorded as OWE-117; it is not made on the main line. Not carried: any minimum across a common class of objects; the source's closure layer (Inv, Ret, Pres); any statement that a later step forces or excludes an external witness; anything about witness before distinction. The two readings in the page (identity readout, retention in place of a third simultaneous place) are readings and have no Lean statement.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A Lean statement of the source's axiom C0 and of its Model A failing it
+- [Adversary 1 - Formal Soundness] a fixture separating licence-implies-distinction from the no-both-orientations law at the ends, each alone.
+- [Adversary 2 - Mechanization] A Lean statement of the source's axiom C0 and of its Model A failing it.
+- [Adversary 2 - Mechanization] A fixture separating licence-implies-distinction from the no-both-orientations law at the ends, each alone.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] No Rust mirror (no rust_modules entry): the finite parts, such as the absence of a licence on every irreflexive licensed relation on two places, are not enumerated outside Lean
+- [Adversary 1 - Formal Soundness] no statement relating the triad to the three-place law of DER-90 beyond the two independence fixtures.
+- [Adversary 2 - Mechanization] A Rust enumeration of the licensed relations on two and three places.
+- [Adversary 2 - Mechanization] A statement relating the triad to the three-place law of DER-90 beyond the two independence fixtures.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] No standalone finite-check binary
+- [Adversary 1 - Formal Soundness] no comparison of the two floors inside one common class of objects with a stated task and cost measure.
+- [Adversary 2 - Mechanization] A standalone finite-check binary for the module.
+- [Adversary 2 - Mechanization] A comparison of the two floors inside one common class of objects with a stated task and cost measure.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] The 19 statement mutants do not mutate the definitions of Hom2 and Hom3
+- [Adversary 1 - Formal Soundness] no mutant weakens the irreflexivity hypothesis of no_initial_two_pointed or of triad_initial.
+- [Adversary 2 - Mechanization] Mutants of the definitions of Hom2 and Hom3.
+- [Adversary 2 - Mechanization] A mutant weakening the irreflexivity hypothesis of no_initial_two_pointed or of triad_initial.
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -6207,7 +6416,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (70 Nodes)
+### Layer: 6_OWED_BRIDGES (71 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -9222,6 +9431,51 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) A price for the forward and mean remainders that a changed remainder formula would fail.
 - [Adversary 2 - Mechanization] A price for the forward and mean remainders.
+
+---
+
+#### `OWE-117` — EXT-WITNESS-SELD-ADMISSION: The External Witness (SelD) as an Admission of the Side Branch Only, and the Open Question It Raises: Whether Witness Depends on Contrast or Only Its Articulation Does
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement of its own. DER-337 decides the price of SelD given an asserted licence, irreflexivity and the no-both-orientations law; it d...
+- Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_external_witness.md. The source's argument (sections 1.5 to 1.8) is paraphrased from a PDF text extraction; no...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['external_witness_selD'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement of its own. DER-337 decides the price of SelD given an asserted licence, irreflexivity and the no-both-orientations law; it does not decide whether witness depends on contrast or only its articulation does, which is recorded here as an open question and not as a result.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_external_witness.md. The source's argument (sections 1.5 to 1.8) is paraphrased from a PDF text extraction; no quotation is bound to a hash. The source's witness (certification of closure) and the Codex's provisional use of the word are kept apart in the text and neither is formalised.
+- *Boundaries & Assumptions*: Admission: external_witness_selD, used by the side branch only. Admitting SelD on the main line, citing the source's prose, or naming an observer does not discharge the node.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['external_witness_selD'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A formal statement of what would count as witness before the ability to distinguish
+- [Adversary 1 - Formal Soundness] Lean statements of the source's closure layer (Inv, Ret, Pres with a unique external unit).
+- [Adversary 2 - Mechanization] A formal statement of what would count as witness before the ability to distinguish.
+- [Adversary 2 - Mechanization] Lean statements of the source's closure layer (Inv, Ret, Pres with a unique external unit).
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] A statement, either way, on whether the observer, readout or retention steps of the Codex force an external witness
+- [Adversary 1 - Formal Soundness] the relation to the identity readout of DER-86.
+- [Adversary 2 - Mechanization] A statement, either way, on whether the observer, readout or retention steps of the Codex force an external witness.
+- [Adversary 2 - Mechanization] The relation to the identity readout of DER-86.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Exact source quotations beside each reading
+- [Adversary 1 - Formal Soundness] a comparison of the two floors' bills inside one common class of objects.
+- [Adversary 2 - Mechanization] Exact source quotations beside each reading.
+- [Adversary 2 - Mechanization] A comparison of the two floors' bills inside one common class of objects.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) None applies before a statement exists.
+- [Adversary 2 - Mechanization] None applies before a statement exists.
 
 ---
 
@@ -13110,12 +13364,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_CHAPTER (146 Nodes)
+### Layer: 6_WDP_CANONICAL_CHAPTER (147 Nodes)
 
 #### `TFQ-0537` — PGW-WDP-POINTED-APARTNESS: Pointed Relation Independence and Local Apartness
 
 - **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/tests/spine/floor.rs']`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/tests/spine/floor.rs', 'code/rust/tests/port/wdp.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorem(s) in WitnessedDifference.PointedRelation with zero sorry and zero Classical.choice. Formalizes Pointed Relation Independence and...
@@ -14190,7 +14444,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `TFQ-0536` — PGW-WDP-FAILED-SAMENESS: Wdp Failed Sameness
 
 - **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/tests/spine/distinction.rs']`
+- **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/tests/spine/distinction.rs', 'code/rust/tests/port/wdp.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 27 Lean theorem(s) in WitnessedDifference.WdpBatch2 with zero sorry and zero Classical.choice. Formalizes Wdp Failed Sameness over finite discre...
@@ -19418,6 +19672,44 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-341` — WDP-SEVEN-TAG-ADAPTER-GATE: Adapter Gate for the Seven Rust Witness Tags
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/port/wdp.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The three Lean theorems quantify over ordered pair declarations and compare equality and membership. The only axiom dependency is propext....
+- Prose vs code gap: The archived role taxonomy is a source for the rule. The formal carrier is the seven Rust tags, and the exhaustive Rust test checks their exact ordered name spe...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The three Lean theorems quantify over ordered pair declarations and compare equality and membership. The only axiom dependency is propext.
+- *Prose vs Code*: The archived role taxonomy is a source for the rule. The formal carrier is the seven Rust tags, and the exhaustive Rust test checks their exact ordered name spellings.
+- *Boundaries & Assumptions*: The gate checks declaration membership. Truth of a declaration, payload construction and hashing are outside the gate statement.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A Lean theorem about Rust adapter string parsing would require an explicit string representation.
+- [Adversary 2 - Mechanization] The existing Chapter 2 test checks all 49 ordered pairs using names independent of the runtime formatter.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A live cross-language replay could compare the Lean decision output to the observed Rust branch on the fixed name matrix.
+- [Adversary 2 - Mechanization] Missing and reversed declarations fail for all 42 off-diagonal pairs, and the exact declaration reaches token construction.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Test a separate downstream token construction failure if that behavior becomes an Atlas claim.
+- [Adversary 2 - Mechanization] A valid declaration may still be followed by a payload construction error.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) The reversed-name controls are covered. A compiled Lean gate mutant suite is a separate test obligation.
+- [Adversary 2 - Mechanization] A corpus of arbitrary unrecognized names is outside the fixed ordered-pair matrix.
+
+---
+
 ### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (70 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
@@ -24274,7 +24566,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 52 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
 | `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 32 | NO | 3 | 4 | 2 | 4 | **13** |
+| `DER-337` | `EXT-WITNESS-SELD-THREE-POINT-FLOOR-BRANCH` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 32 | NO | 4 | 4 | 4 | 4 | **16** |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-117` | `EXT-WITNESS-SELD-ADMISSION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 4 | 4 | 4 | 2 | **14** |
 | `DER-500` | `SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 79 | NO | 6 | 6 | 4 | 4 | **20** |
 | `DER-501` | `INFO-KRAFT-PREFIX-CODES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 24 | NO | 6 | 4 | 5 | 4 | **19** |
 | `DER-502` | `INFO-INTEGER-SOURCE-CODING-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 6 | 6 | 4 | 4 | **20** |
@@ -24294,6 +24588,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-350` | `SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-702` | `SPINE-R7-REACH-CERTIFICATE-CHECKER` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 13 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-703` | `SPINE-R7-CHECKER-INPUTS-ARE-WORDS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 14 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-338` | `WDP-BINARY-HIDDEN-CHORD-REPAIR-OBSERVATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-339` | `WDP-BINARY-PRICED-HIDDEN-CHORD-REPAIR` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-340` | `WDP-FINITE-PRICED-OBSERVATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 99 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-341` | `WDP-SEVEN-TAG-ADAPTER-GATE` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-342` | `WDP-BINARY-EDITABLE-CHORD-SQUARE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

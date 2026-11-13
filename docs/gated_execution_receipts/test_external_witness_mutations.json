@@ -1,0 +1,40 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs",
+  "nodes": [
+    "DER-337"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_external_witness_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "f4e20ba7ef5d9fe8d851cf05e507a8f4fb825042",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-13T06:48:07+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs": "b54422b90452123b7faf7f038f8facd3439d081ae008ee3b0866debd07ce0b3b",
+    "docs/wdp_external_witness_verification.json": "ac1b4c85ef2e651f78568228e00db38fe69e5c21342f0aa6092f2e266279d06c",
+    "lean4/WitnessedDifference/ExternalWitness.lean": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

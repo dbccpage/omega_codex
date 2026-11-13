@@ -3512,6 +3512,18 @@
       "receipt": "docs/computation_reach_certificate_verification.json"
     },
     {
+      "module": "WitnessedDifference.ExternalWitness",
+      "namespace": "WitnessedDifference.ExternalWitness.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.PointedInitiality"
+      ],
+      "receipt": "docs/wdp_external_witness_verification.json"
+    },
+    {
       "module": "WitnessedDifference.EditableChordSquare",
       "namespace": "WitnessedDifference.EditableChordSquare.",
       "allowed_axioms": [

@@ -49,7 +49,7 @@ site; the existence of a crate does not establish that connection.
 
 [Editable edges on the binary chord-square](editable_chord_square.md) gives
 the exact finite repair cost and the case where separate face repairs conflict
-on the shared chord. Its Lean proof and Rust checks are indexed by DER-337.
+on the shared chord. Its Lean proof and Rust checks are indexed by DER-342.
 
 [A hidden chord can conceal the repair even when the cost is known](hidden_chord_square.md)
 gives the exact equal-cost criterion and the extra observation needed to choose

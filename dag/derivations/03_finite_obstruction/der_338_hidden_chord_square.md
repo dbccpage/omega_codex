@@ -3,7 +3,7 @@ id: "DER-338"
 code: "WDP-BINARY-HIDDEN-CHORD-REPAIR-OBSERVATION"
 status: "DERIVED"
 parents:
-  - DER-337
+  - DER-342
   - OWE-01
   - OWE-03
 lean_module: "WitnessedDifference.HiddenChordSquare"
@@ -25,8 +25,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
-The [Atlas account](../../../atlas/claims/03_finite_obstruction/hidden_chord_square.md) states the result for DER-338 in the [DAG JSON](../../derivation_dag.json). The direct source is the DER-337 editable-edge module
-and its source-bound receipt. DER-337 specializes DER-133 from Omega Codex
+The [Atlas account](../../../atlas/claims/03_finite_obstruction/hidden_chord_square.md) states the result for DER-338 in the [DAG JSON](../../derivation_dag.json). The direct source is the DER-342 editable-edge module
+and its source-bound receipt. DER-342 specializes DER-133 from Omega Codex
 revision `9297a5b31b0753e3445125f261b3ecadcf39946c`, with legacy provenance at
 19L57G1 revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`.
 
@@ -48,13 +48,13 @@ exactly when it separates the completions.
    its own face has an editable outer edge. If a side is unavailable, its
    completion can cost two only when the opposite side and chord are editable.
    The other completion then costs one. Thus `equal_finite_cost_iff` holds.
-3. By DER-337 `repair_iff`, a single edit repairs an assignment only when its
+3. By DER-342 `repair_iff`, a single edit repairs an assignment only when its
    defect equals the assignment’s defect. The two completions have distinct
    defects, giving `no_common_edit` for any edit cost.
 4. For a fixed pair of feasible completions, `observation_resolves_iff` states
    that a deterministic minimum-edit policy exists exactly when the supplied
    report has distinct values for chord zero and chord one. The proof uses
-   `no_common_edit` for necessity and DER-337 attainment for sufficiency. The
+   `no_common_edit` for necessity and DER-342 attainment for sufficiency. The
    readout has decidable equality. `one_bit_observations` checks that the chord
    and either full face parity separate the pair. A constant, the outer parity,
    or the common minimum cost leaves the relevant pair unresolved.

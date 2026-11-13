@@ -44,5 +44,5 @@ where the two faces were separately repairable.
 The source is DER-133 in Omega Codex at `9297a5b31b0753e3445125f261b3ecadcf39946c`.
 Its source record pins 19L57G1 at `217130a61a1c591d42f746f7508ffa27b6f7b03b`.
 The new results concern binary labels and a supplied permission mask on that
-fixed graph. The [DER-337 derivation](../../../dag/derivations/03_finite_obstruction/der_337_editable_chord_square.md)
+fixed graph. The [DER-342 derivation](../../../dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md)
 gives the theorem dependencies, direct baseline, and commands.

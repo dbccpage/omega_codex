@@ -8,7 +8,8 @@
 //! What it does to nodes it rebuilds: a node whose id is in the tables, or starts with
 //! `TFQ-`, is dropped and written again from the tables, so any field edited by hand in the
 //! DAG since (a correction note, an added check) is lost, except `artifacts.rust_modules`,
-//! which is carried over from the existing node. `rebuild_report` lists the nodes a run
+//! which is carried over from the existing node. Curated Chapter 1 nodes and modules
+//! outside the receipt table are carried over. `rebuild_report` lists the nodes a run
 //! would change, so a caller can see this before writing.
 
 use crate::pyjson::J;
@@ -602,13 +603,17 @@ fn node_id(n: &J) -> &str {
 /// The rebuilt DAG data (nothing is written).
 pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
     let mut data = data.clone();
-    let (inventory, ext_nodes, ext_edges) = wave2_and_po_extension(inputs, src)?;
+    let (mut inventory, ext_nodes, ext_edges) = wave2_and_po_extension(inputs, src)?;
     let mut new_nodes: Vec<J> = inputs.g("new_nodes").items().to_vec();
     new_nodes.extend(ext_nodes);
     let mut new_edges: Vec<J> = inputs.g("new_edges").items().to_vec();
     new_edges.extend(ext_edges);
 
-    // 1. lean_inventory, from the receipt table
+    // The historical receipt table covers only part of the current DAG.
+    let table_modules: HashSet<String> = inventory.iter().filter_map(|e| e.g("module").as_str().map(str::to_owned)).collect();
+    inventory.extend(data.g("lean_inventory").items().iter().filter(|e| {
+        e.g("module").as_str().is_some_and(|module| !table_modules.contains(module))
+    }).cloned());
     data.set("lean_inventory", J::Arr(inventory));
 
     // 2. admissions_catalog
@@ -622,6 +627,9 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
 
     // 3. nodes; rust_modules of a rebuilt node is carried over from the node it replaces
     let old_nodes = data.g("nodes").items().to_vec();
+    let curated: HashSet<&str> = old_nodes.iter().map(node_id).filter(|id| matches!(*id, "TFQ-0536" | "TFQ-0537")).collect();
+    new_nodes.retain(|node| !curated.contains(node_id(node)));
+    new_edges.retain(|edge| !edge.g("to").as_str().is_some_and(|id| curated.contains(id)));
     let rust_modules: HashMap<String, J> = old_nodes
         .iter()
         .filter_map(|n| Some((node_id(n).to_string(), n.g("artifacts").get("rust_modules")?.clone())))
@@ -638,7 +646,10 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
     }
     let new_ids: HashSet<String> = new_nodes.iter().map(|n| node_id(n).to_string()).collect();
     let mut nodes: Vec<J> =
-        old_nodes.into_iter().filter(|n| !new_ids.contains(node_id(n)) && !node_id(n).starts_with("TFQ-")).collect();
+        old_nodes.iter().filter(|n| {
+            let id = node_id(n);
+            curated.contains(id) || (!new_ids.contains(id) && !id.starts_with("TFQ-"))
+        }).cloned().collect();
     for node in nodes.iter_mut() {
         let (marker, suffix) = match node_id(node) {
             "IMG-03" => ("OWE-14", IMG_03_SUFFIX),
@@ -652,10 +663,13 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
     }
     nodes.extend(new_nodes);
 
-    // every DER node is bound to its derivation manuscript in dag/derivations/
+    // Derivation paths for the original generator range follow its naming convention.
     for node in nodes.iter_mut() {
         let nid = node_id(node).to_string();
         let Some(num) = nid.strip_prefix("DER-").and_then(|n| n.parse::<i64>().ok()) else { continue };
+        if num > 86 {
+            continue;
+        }
         let stage_dir = if num <= 30 || num == 86 { "01_pregenesis" } else { "06_wdp" };
         let der_doc = format!(
             "dag/derivations/{stage_dir}/der_{num:02}_{}.md",
