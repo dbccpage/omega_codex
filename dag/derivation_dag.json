@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0.0",
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
-  "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
+  "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 434 derived results (checked by 9387 constructive Lean 4.33.0 theorems across 318 modules with 100% theorem coverage and Rust check programs), 77 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 71 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 521-node derivation DAG is explicitly typed as DERIVED (434), OWED (77), or IMAGINED (10), all 9387 theorems across 318 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 437 derived results (checked by 9399 constructive Lean 4.33.0 theorems across 321 modules with 100% theorem coverage and Rust check programs), 77 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 66 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 524-node derivation DAG is explicitly typed as DERIVED (437), OWED (77), or IMAGINED (10), all 9399 theorems across 321 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 434,
+      "count": 437,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
       "count": 77,
-      "definition": "Explicitly priced host substrate and modelling admissions, including S0-S5, unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
+      "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
       "count": 10,
@@ -3233,6 +3233,36 @@
       "source": "lean4/IncidenceBudgets.lean",
       "receipt": "docs/incidence_budgets_verification.json",
       "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FamilyRelations",
+      "source": "lean4/WitnessedDifference/FamilyRelations.lean",
+      "receipt": "docs/wdp_family_relations_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ComponentHolonomy",
+      "source": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+      "receipt": "docs/wdp_component_holonomy_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "IncidenceGraphBudgets",
+      "source": "lean4/IncidenceGraphBudgets.lean",
+      "receipt": "docs/incidence_graph_budgets_verification.json",
+      "theorems_checked": 2,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -19236,7 +19266,7 @@
     {
       "id": "TFQ-0657",
       "code": "PGW-WDP-SC10-GENERATIVE-HISTORY",
-      "uuid": "4fafa60a-1c5d-5783-9709-938787751399",
+      "uuid": "4fafa60a-1c5d-5783-9709-939987751399",
       "parents": [
         "TFQ-0656"
       ],
@@ -29103,7 +29133,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced)",
-      "statement": "OWED: For every heterogeneous family D and every forest T on D (no hypothesis that roots are constant along arrows), a natural section of D exists exactly when some assignment of admissible pairs at the roots is fixed by every closed walk at its root. DER-132 carries this equivalence only under the extra hypothesis hroot (section_iff_loops_fixed), together with the generator criterion section_iff_generators and the one-object recovery through the trivial forest, and states that hroot is sufficient and not shown necessary. The module docstring of NaturalSectionHolonomy says the statement without hroot holds classically by selecting a base root in each walk-component; no Lean theorem of the repository states this, and no core-only derivation of it is carried. Nothing is claimed here about whether a choice-free derivation exists. Source: 19L57G1@217130a:research/natural_sections/lean/NaturalSections.lean (holonomy form with hroot) and research/natural_sections/STATUS.md; WAVE3_REPORT.md section 3 and the Not carried or open line of NaturalSectionHolonomy. Admission: a choice of one base root per walk-component of the forest (Classical.choice), used if the criterion is applied without hroot before a core-only derivation exists. Discharge: a core-only Lean theorem of the shape (exists sigma, HIsNatural D sigma) iff (exists p, forall a, LoopFixed D (T.root a) (p (T.root a))) for every Forest T with no hroot argument.",
+      "statement": "OPEN: Does every HFamily with loop-fixed values at all objects have a natural section without supplied component representatives and routes? DER-348 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. This is a necessary logical condition. Sufficiency of weak excluded middle and a host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29122,6 +29152,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
+          "dag/derivations/08_spine/der_348_component_holonomy_and_weak_excluded_middle.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29130,10 +29161,10 @@
       "id": "OWE-29",
       "code": "FAMILY-EMBEDDING-HETEROGENEOUS-CROSSING-CARRIERS",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Natural Sections Across Arrows Between Objects of Different Carrier Types (Heterogeneous Crossing)",
-      "statement": "OWED: Exhibit and decide natural-section existence for an HFamily with two distinct carrier types and an inhabited arrow between them. DER-130 and DER-132 declare HFamily with a carrier per object and state walk transport, the generator criterion and re-presentation invariance over an arbitrary HFamily (section_iff_generators, section_iff_represent), so those statements already range over families with differing carriers; DER-131 carries the embedding of a flat family into a heterogeneous one with natural-section existence preserved both ways (natural_section_iff_embed). No carried instance has an inhabited arrow between objects of different carrier types, and the note of FamilyEmbedding on crossing carriers is not discharged. Source: 19L57G1@217130a research/family_embedding/STATUS.md and research/natural_sections/STATUS.md (which says the crossing-carrier case is covered as far as HFamily reaches). Admission: a supplied PresIso (explicit two-sided bijection of carriers and readouts) for each crossing arrow, as for the one-carrier fixtures. Discharge: a core-only Lean fixture for an HFamily with two carrier types and an inhabited Hom cell whose natural-section existence is decided, or a core-only statement relating the embedding of DER-131 to such families.",
+      "statement": "Discharged by DER-347. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied. Source obligation: 19L57G1 at 217130a, research/family_embedding/STATUS.md and the legacy Wave 4 ledger.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29152,6 +29183,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
+          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29160,10 +29192,10 @@
       "id": "OWE-30",
       "code": "FAMILY-CLOSURE-PRESISO-RECORD-EQUALITY-LAWS",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Record-level laws on presentation isomorphisms: equality of PresIso records for refl, symm and trans",
-      "statement": "OWED: Equality of PresIso records for the operations refl, symm and trans (associativity of trans, refl as a unit on both sides, symm as an inverse), as equalities of the structures and not only of the transported pair map. DER-130 carries the laws on mapPair (mapPair_refl, mapPair_trans, mapPair_comp, mapPair_inv) and says no theorem there states that two PresIso records are equal. Source: 19L57G1@217130a research/closed_family/CLAIM_LEDGER.md (row CF-18, one of its four parts) and STATUS.md; the OPEN paragraph of the FamilyClosureNaturality module. Admission: the reading that the operation laws hold on the transported pair map only (the declared reading of the legacy ledger item CF-17), used as is until record equality is stated. Discharge: core-only Lean theorems of the record equalities, or a carried pair of PresIso records with equal pair maps that are not equal as records.",
+      "statement": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-347 uses the record laws for the interpretation of parallel words. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29182,6 +29214,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
+          "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29190,10 +29223,10 @@
       "id": "OWE-31",
       "code": "FAMILY-CLOSURE-WITH-RELATIONS-AMONG-ARROWS",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure and naturality for a declared family with relations among its arrows",
-      "statement": "OWED: A definition of a declared family with relations among its arrows (two words of arrows declared equal), its closure, and the statement that naturality for the family is equivalent to naturality for its closure. DER-130 carries the closure of a family with free arrows (closureInv, closureComp with mapPair_closureInv and mapPair_closureComp) and the equivalence of naturality for a family and its closure; relations among arrows are not declared there. Source: 19L57G1@217130a research/closed_family/CLAIM_LEDGER.md (row CF-18, one of its four parts) and STATUS.md; the OPEN paragraph of the FamilyClosureNaturality module. Admission: arrows of a declared family are taken as free generators; a relation among arrows enters as a supplied equation where one is used. Discharge: a core-only Lean definition of families with relations and the naturality equivalence for their closure, or a carried family with relations for which the equivalence fails.",
+      "statement": "Discharged by DER-347 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29212,6 +29245,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
+          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29220,10 +29254,10 @@
       "id": "OWE-32",
       "code": "FAMILY-CLOSURE-OF-A-HETEROGENEOUS-FAMILY",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure of a heterogeneous family and its naturality equivalence",
-      "statement": "OWED: A definition of the closure of a heterogeneous HFamily (carrier per object) under inverses and composites of its arrows, and the statement that HIsNatural for the family is equivalent to HIsNatural for its closure. DER-130 declares HFamily, HSec and HIsNatural and states nothing about them; it carries the closure and the naturality equivalence for the flat Family only. DER-131 and DER-132 use the declared HFamily and never close it. Source: 19L57G1@217130a research/closed_family/CLAIM_LEDGER.md (row CF-18, one of its four parts) and STATUS.md; the OPEN paragraph of the FamilyClosureNaturality module. Admission: closure is taken on flat families only; a closed heterogeneous family is a supplied datum where one is used. Discharge: a core-only Lean definition of the closure of an HFamily with the naturality equivalence, or a carried HFamily for which it fails.",
+      "statement": "Discharged by DER-347. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29242,6 +29276,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
+          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29250,10 +29285,10 @@
       "id": "OWE-33",
       "code": "FAMILY-CLOSURE-FIXED-POINT-OBSTRUCTION-WITNESS-INVARIANCE",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Invariance of the fixed-point obstruction witness data under closing a family",
-      "statement": "OWED: A statement of whether the witness data of the fixed-point obstruction of a declared family is invariant under closing the family, as the legacy item asks for its pinned obstruction. DER-130 carries that closing does not manufacture a section (negFam_closure_no_natural beside negFam_no_natural) and the equivalence of naturality for a family and its closure; it states nothing about the witness data. Source: 19L57G1@217130a research/closed_family/CLAIM_LEDGER.md (row CF-18, one of its four parts) and STATUS.md; the OPEN paragraph of the FamilyClosureNaturality module. Admission: the obstruction witness is read on the declared family, before closing. Discharge: a core-only Lean theorem relating the obstruction witness of a family to that of its closure, or a carried family whose witness data differs after closing.",
+      "statement": "Discharged by DER-347. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29272,6 +29307,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
+          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -37243,6 +37279,110 @@
         "doc_refs": [
           "docs/incidence_budgets.md",
           "docs/incidence_identity.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-347",
+      "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Heterogeneous presentation families, compatible arrow equations, and loop actions",
+      "statement": "For a declared HFamily, the free closure uses walks as arrows and imposes exactly the original section equations. Quotienting walks by the groupoid congruence generated by supplied equations gives unit, inverse and associative composition on classes. Full presentation isomorphism records descend exactly when the supplied equations preserve both forward maps. The related closure preserves naturality. Free closure preserves the entire set of actions of closed walks on admissible pairs. In the Bool to Fin 2 crossing fixture, a single supplied crossing admits a section and adding its flipped parallel crossing obstructs one. The latter family has no declared endomorphisms, while free closure contains a fixed-point-free endomorphism represented by a pre-existing walk.",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FamilyRelations.lean",
+        "lean_module": "WitnessedDifference.FamilyRelations",
+        "receipt_json": "docs/wdp_family_relations_verification.json",
+        "lean_theorems": [
+          "heterogeneous_closure_naturality",
+          "groupoid_laws",
+          "relation_descent_iff",
+          "related_closure_naturality",
+          "closed_walk_actions_iff",
+          "heterogeneous_crossing_decided",
+          "closure_exposes_undeclared_obstruction"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-348",
+      "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Unique componentwise gluing and a weak excluded middle lower bound",
+      "statement": "For any supplied forest, loop-fixed assignments at its selected roots exist exactly when there is a loop-fixed assignment at every object. Given component representatives, routes, and a component map constant along declared arrows, prescribed loop-fixed values at the representatives extend uniquely to a natural section, and every such section forces those loop fixes. An unrestricted local-to-global principle for all HFamily instances implies weak excluded middle: on two objects, an identity crossing carries a proof of p and a flipped crossing carries a proof of not p. Each local pair is loop-fixed, and comparing first Boolean coordinates of a natural section recovers not p or not not p.",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+        "lean_module": "WitnessedDifference.ComponentHolonomy",
+        "receipt_json": "docs/wdp_component_holonomy_verification.json",
+        "lean_theorems": [
+          "root_loop_pairs_iff",
+          "component_values_iff_unique_section",
+          "unrestricted_gluing_implies_weak_excluded_middle"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_348_component_holonomy_and_weak_excluded_middle.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-349",
+      "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Graph colouring reduces to incidence budgets, with exact clique budgets",
+      "statement": "For a graph given by vertex and edge types with two declared endpoints per edge, encode each edge as an incidence. A private incidence for each vertex supplies a second pole even for isolated vertices. Linking poles that name the same tagged vertex gives a locally distinct filling with palette Fin k exactly when the graph has a proper k-colouring, for k at least two. The complete graph on Fin n with n at least two has least occupant budget n for this encoding, among fillings respecting the declared links, measured by palette size.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/IncidenceGraphBudgets.lean",
+        "lean_module": "IncidenceGraphBudgets",
+        "receipt_json": "docs/incidence_graph_budgets_verification.json",
+        "lean_theorems": [
+          "graph_coloring_iff_incidence_budget",
+          "clique_budget_iff"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/distinction.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_349_graph_colouring_and_incidence_budgets.md"
         ]
       }
     }
@@ -47039,6 +47179,96 @@
       "to": "DER-346",
       "kind": "requires_admission",
       "note": "Lean core supplies equality and quotients. The incidence model, declared links and locality constraint are inputs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-347",
+      "kind": "requires_admission",
+      "note": "Uses Lean core as the host for the stated constructive arguments."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-348",
+      "kind": "requires_admission",
+      "note": "Uses Lean core as the host for the stated constructive arguments."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-349",
+      "kind": "requires_admission",
+      "note": "Uses Lean core as the host for the stated constructive arguments."
+    },
+    {
+      "from": "DER-130",
+      "to": "DER-347",
+      "kind": "derives",
+      "note": "Uses declared families and presentation isomorphisms."
+    },
+    {
+      "from": "DER-132",
+      "to": "DER-347",
+      "kind": "derives",
+      "note": "Uses typed walks and their transport."
+    },
+    {
+      "from": "DER-700",
+      "to": "DER-347",
+      "kind": "derives",
+      "note": "Uses presentation isomorphism record laws to interpret the quotient of walks."
+    },
+    {
+      "from": "DER-132",
+      "to": "DER-348",
+      "kind": "derives",
+      "note": "Uses the existing forest, transport and closed-walk definitions."
+    },
+    {
+      "from": "DER-346",
+      "to": "DER-349",
+      "kind": "extends_to",
+      "note": "Supplies a family of graph instances for the occupant budget problem."
+    },
+    {
+      "from": "TFQ-0553",
+      "to": "DER-349",
+      "kind": "derives",
+      "note": "Uses the constructive finite pigeonhole theorem for the clique lower bound."
+    },
+    {
+      "from": "DER-348",
+      "to": "OWE-28",
+      "kind": "motivates_bridge",
+      "note": "Gives a conditional construction and a lower bound on unrestricted gluing."
+    },
+    {
+      "from": "DER-347",
+      "to": "OWE-29",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-700",
+      "to": "OWE-30",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-347",
+      "to": "OWE-31",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-347",
+      "to": "OWE-32",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-347",
+      "to": "OWE-33",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
     }
   ],
   "admissions_catalog": {

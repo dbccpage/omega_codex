@@ -414,7 +414,9 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
 
         let cov2 = adv2_c.g("current_coverage");
         let adv2_meta_only = cov2.g("meta_validation_only").truthy() && !rust;
-        let supplied_admission = node.g("status_detail").text() == "SUPPLIED_HOST_ADMISSION";
+        let status_detail = node.g("status_detail").text();
+        let supplied_admission = status_detail == "SUPPLIED_HOST_ADMISSION";
+        let discharged_obligation = status_detail == "DISCHARGED_PROOF_OBLIGATION";
         let adv2_standalone = cov2.g("standalone_python_mechanization").truthy()
             || cov2.g("rust_checks").str_items().iter().any(|check| !is_meta_check(check))
             || rust;
@@ -431,12 +433,12 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                 "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; \
                  no standalone Rust numerical check or executable calculation.",
             ));
-        } else if !adv2_standalone && !supplied_admission {
+        } else if !adv2_standalone && !supplied_admission && !discharged_obligation {
             vulns.push(J::s("Mechanization vulnerability: Missing dedicated executable Rust property tests."));
         }
         let no_admissions = J::Arr(vec![]);
         let admissions = node.get("unpriced_inputs_or_admissions").unwrap_or(&no_admissions);
-        if admissions.truthy() {
+        if admissions.truthy() && !discharged_obligation {
             vulns.push(J::s(format!("Admissions dependency: Relies on unpriced inputs {}.", py_repr(admissions))));
         }
 
@@ -482,6 +484,8 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                         "mechanization_assessment",
                         J::s(if adv2_meta_only {
                             "The checks validate Lean artifacts. Independent executable verification of the result remains open."
+                        } else if discharged_obligation {
+                            "The checked discharge carries the relevant mechanization."
                         } else if supplied_admission && node_checks.is_empty() && !rust {
                             "The node records a supplied admission. Executable checks apply to the results that consume it."
                         } else {
@@ -496,7 +500,11 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                             py_str(&edge("outgoing_edge_count"))
                         )),
                     ),
-                    ("admission_traceability", J::s(format!("Declared unpriced admissions: {}.", py_repr(admissions)))),
+                    ("admission_traceability", if discharged_obligation {
+                        J::s("Historical admission identifiers are retained for traceability.")
+                    } else {
+                        J::s(format!("Declared unpriced admissions: {}.", py_repr(admissions)))
+                    }),
                 ]),
             ),
             ("key_adversarial_vulnerabilities", J::Arr(vulns)),

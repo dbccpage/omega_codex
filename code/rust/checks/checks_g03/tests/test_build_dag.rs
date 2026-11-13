@@ -33,9 +33,9 @@ fn rebuild_is_idempotent_and_keeps_the_node_set() {
     assert!(dag_text(&once) == dag_text(&twice), "a second rebuild changed the DAG");
     let report = rebuild_report(&before, &once);
     assert!(report.removed.is_empty() && report.added.is_empty(), "{:?} {:?}", report.removed, report.added);
-    assert_eq!(summary(&once).g("total_nodes").as_i64(), Some(521));
-    assert_eq!(summary(&once).g("total_edges").as_i64(), Some(1632));
-    for id in ["DER-20", "DER-338", "DER-339", "DER-340", "DER-341", "DER-342", "DER-345", "DER-346", "TFQ-0536", "TFQ-0537"] {
+    assert_eq!(summary(&once).g("total_nodes").as_i64(), Some(524));
+    assert_eq!(summary(&once).g("total_edges").as_i64(), Some(1647));
+    for id in ["DER-20", "DER-338", "DER-339", "DER-340", "DER-341", "DER-342", "DER-345", "DER-346", "DER-347", "DER-348", "DER-349", "TFQ-0536", "TFQ-0537"] {
         let find = |dag: &J| dag.g("nodes").items().iter().find(|n| n.g("id").as_str() == Some(id)).cloned();
         assert!(find(&before).is_some(), "{id}");
         assert_eq!(find(&before), find(&once), "{id}");

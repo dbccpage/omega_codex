@@ -22,10 +22,11 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 | **Total DAG Nodes** | **{n_nodes}** | 100.0% | Complete node population in `derivation_dag.json` |
 | **Perfected Nodes** | **{n_perfected}** | {pct_perfected}% | All three facets verified, unconditionally derived, zero open bridge dependencies |
 | **Conditionally Perfected** | **{n_cond}** | {pct_cond}% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **{n_non}** | {pct_non}% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
-| — *DERIVED (Non-Perfected)* | 1 | {pct_1}% | `DER-20` (empirical genesis record baseline, Rust check only) |
-| — *OWED (Substrate Admissions)* | 4 | {pct_4}% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |
-| — *OWED (Open Bridge Obligations)* | {open_bridges_total} | {pct_open_bridges}% | `OWE-05`–`OWE-10`, `OWE-12`–`OWE-17` |
+| **Non-Perfected Nodes** | **{n_non}** | {pct_non}% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
+| — *DERIVED (Non-Perfected)* | {derived_without_facets} | {pct_derived_without_facets}% | Derived nodes with an incomplete facet |
+| — *OWED (Supplied Premises and Choices)* | {supplied_total} | {pct_supplied_total}% | Priced host substrate, supplied modelling premises, and unfreezing choices |
+| — *OWED (Open Bridge Obligations)* | {open_bridges_total} | {pct_open_bridges}% | Questions awaiting a checked result |
+| — *OWED (Discharged Historical Obligations)* | {discharged_total} | {pct_discharged_total}% | Historical records linked to checked results |
 | — *IMAGINED (Planned Stages)* | {imagined_total} | {pct_imagined}% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
@@ -107,15 +108,15 @@ These {n_cond} nodes have complete Lean 4 formalizations, executable Rust checks
 
 ## Section 3: Non-Perfected Nodes ({n_non} Nodes)
 
-The {n_non} non-perfected nodes are categorized into four distinct groups:
+The {n_non} non-perfected nodes include the following records.
 
-### Group 3.1: DERIVED Node Lacking Lean 4 Formalization (1 Node)
+### Group 3.1: DERIVED Nodes with an Incomplete Facet ({derived_without_facets} Nodes)
 
 | Node ID | Code | Mechanization | Prose Ref | Non-Perfection Rationale |
 |---|---|---|---|---|
 {@BLOCK6}
 
-### Group 3.2: OWED Host Substrate Admissions & Unfreezing Choices (4 Nodes)
+### Group 3.2: OWED Supplied Premises and Choices ({supplied_total} Nodes)
 
 | Node ID | Code | Substrate Role | Lean Status | Rust Checks | Non-Perfection Rationale |
 |---|---|---|---|---|---|
@@ -127,7 +128,13 @@ The {n_non} non-perfected nodes are categorized into four distinct groups:
 |---|---|---|---|---|---|
 {@BLOCK8}
 
-### Group 3.4: IMAGINED Planned Downstream Cosmos Extensions ({imagined_total} Nodes)
+### Group 3.4: OWED Discharged Historical Obligations ({discharged_total} Nodes)
+
+| Node ID | Checked Discharge | Prose References |
+|---|---|---|
+{@DISCHARGED}
+
+### Group 3.5: IMAGINED Planned Downstream Cosmos Extensions ({imagined_total} Nodes)
 
 | Node ID | Code | Target Cosmos Stage | Prose Roadmap References | Status |
 |---|---|---|---|---|

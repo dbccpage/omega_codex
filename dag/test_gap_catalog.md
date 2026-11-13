@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 521 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 524 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 521 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 524 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 521 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 524 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 521 | 100.0% |
-| Unconditionally Perfected Nodes | 418 | 80.2% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 97 | 18.6% |
+| Total Derivation DAG Nodes Audited | 524 | 100.0% |
+| Unconditionally Perfected Nodes | 421 | 80.3% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.1% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 97 | 18.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2327 | N/A |
-| Total Missing Integration Test Prescriptions | 1848 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1816 | N/A |
-| Total Missing Mutation Test Prescriptions | 1930 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7921** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2315 | N/A |
+| Total Missing Integration Test Prescriptions | 1842 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1810 | N/A |
+| Total Missing Mutation Test Prescriptions | 1924 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7891** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 9 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 147 | not missing |
 
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (46 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (49 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -2288,6 +2288,120 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) Dropping connectedness while retaining a single root should be checked against a disconnected graph with an odd cycle in another component.
 - [Adversary 2 - Mechanization] Corrupt a claimed closed-walk parity certificate and check rejection.
+
+---
+
+#### `DER-347` — HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS: Heterogeneous presentation families, compatible arrow equations, and loop actions
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The quotient uses typed walk equations and the record-level isomorphism laws. A pair map can leave readout values unconstrained. The loop-action transfer uses f...
+- Prose vs code gap: The family closure prose and Lean both distinguish the set of loop transports from the set of declared endomorphisms....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The quotient uses typed walk equations and the record-level isomorphism laws. A pair map can leave readout values unconstrained. The loop-action transfer uses free closure.
+- *Prose vs Code*: The family closure prose and Lean both distinguish the set of loop transports from the set of declared endomorphisms.
+- *Boundaries & Assumptions*: Isomorphisms and compatible equations are supplied. The crossing fixture has two explicit equal-size but differently typed carriers.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 4.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A second fixture could exercise different readout cardinalities across different components.
+- [Adversary 2 - Mechanization] Use the related closure in a family with distinct readout actions in disconnected components.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Extend the loop-action correspondence to quotient closure using compatible labelled equations.
+- [Adversary 2 - Mechanization] Check a source-bound example of quotient closure after adding equations relating walks of different lengths.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evaluate a finite presentation whose arrow equations identify several different walks of length greater than two.
+- [Adversary 2 - Mechanization] Compute the full finite quotient group for an example with a nontrivial compatible relation.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Try identifying parallel arrows that agree on all pairs but disagree on unused readouts in a Lean fixture.
+- [Adversary 2 - Mechanization] Check that a relation ignoring the unused readout transposition is refused by record descent.
+
+---
+
+#### `DER-348` — COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE: Unique componentwise gluing and a weak excluded middle lower bound
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The constructive implication takes component routes as data. The logical lower bound uses two observers and a sign indexed by proofs of a proposition or its neg...
+- Prose vs code gap: The document states a necessary weak excluded middle principle. It leaves open sufficiency and the status of unrestricted gluing in the host....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The constructive implication takes component routes as data. The logical lower bound uses two observers and a sign indexed by proofs of a proposition or its negation.
+- *Prose vs Code*: The document states a necessary weak excluded middle principle. It leaves open sufficiency and the status of unrestricted gluing in the host.
+- *Boundaries & Assumptions*: The component map is constant on arrows, its representatives have the prescribed indices, and every object comes with a route.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Check transport from different representative choices in a concrete multi-component family.
+- [Adversary 2 - Mechanization] Check the effect of changing representative paths in a finite component.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Construct component data from a supplied finite arrow census with decidable adjacency.
+- [Adversary 2 - Mechanization] Build a certificate for the component map and every chosen route from a finite arrow list.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Carry a finite example through component selection, loop testing, and the resulting unique section.
+- [Adversary 2 - Mechanization] Compare natural sections constructed from two spanning choices on a larger disconnected family.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Check a malformed route certificate whose declared source does not match its representative.
+- [Adversary 2 - Mechanization] Change one route endpoint in a component certificate and check rejection.
+
+---
+
+#### `DER-349` — GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET: Graph colouring reduces to incidence budgets, with exact clique budgets
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/distinction.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The graph encoding adds a private neighbour per vertex. At least two colours allow every original colouring to extend. The clique lower bound uses injectivity o...
+- Prose vs code gap: The Rust census covers bounded graphs including loops and isolates. The Lean statement gives both directions for general vertex and edge types....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The graph encoding adds a private neighbour per vertex. At least two colours allow every original colouring to extend. The clique lower bound uses injectivity of the original vertex colours.
+- *Prose vs Code*: The Rust census covers bounded graphs including loops and isolates. The Lean statement gives both directions for general vertex and edge types.
+- *Boundaries & Assumptions*: The graph and shared tags are supplied. Exact clique cost measures palette size among link-respecting locally distinct fillings.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Add an explicit non-clique example whose minimum palette exceeds two.
+- [Adversary 2 - Mechanization] Compare a larger sparse graph with its induced incidence graph.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Relate the graph encoding to the repository's concrete finite colouring input format.
+- [Adversary 2 - Mechanization] Bind the translation to the finite tag-colouring certificate input.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Produce a finite clique filling and audit its induced quotient colouring and exact budget together.
+- [Adversary 2 - Mechanization] Measure the size of the graph encoding under a stated representation cost.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Remove one original edge tag correspondence and verify that the resulting incidence constraints can underestimate the original budget.
+- [Adversary 2 - Mechanization] Remove one original-edge incidence and check the difference on a clique whose chromatic number then drops.
 
 ---
 
@@ -7450,45 +7564,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission holonomy_root_choice_...
-- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-132 and no ou...
+- Formal limitation: DER-348 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing....
+- Prose vs code gap: The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['holonomy_root_choice_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission holonomy_root_choice_admission stays a named hypothesis until the discharge condition is met.
-- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-132 and no outgoing edge.
-- *Boundaries & Assumptions*: Admission: A choice of one base root per walk-component of the forest (Classical.choice), needed to state the holonomy criterion without the constant-roots hypothesis. Discharge: A core-only Lean derivation of the holonomy criterion for every Forest without hroot.
+- *Soundness*: DER-348 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.
+- *Prose vs Code*: The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication.
+- *Boundaries & Assumptions*: The positive construction supplies component representatives and routes. Sufficiency of weak excluded middle remains open.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['holonomy_root_choice_admission'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
-- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
-- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
-- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
-- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+- [Adversary 1 - Formal Soundness] (1) Build a model that separates unrestricted gluing from weak excluded middle, or establish sufficiency.
+- [Adversary 2 - Mechanization] A model separating weak excluded middle from unrestricted gluing, or a sufficiency theorem.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test from DER-132 to OWE-28 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-28 is registered in admissions_catalog under holonomy_root_choice_admission.
-- [Adversary 2 - Mechanization] Upstream integration tests from DER-132.
-- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+- [Adversary 1 - Formal Soundness] (1) Connect a finite arrow census to the constructive component certificate.
+- [Adversary 2 - Mechanization] Construct component witnesses from a supplied finite arrow census.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
-- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its legacy source row to the node.
-- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
-- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and the wave OWED table.
+- [Adversary 1 - Formal Soundness] (1) Check the effect of changing the host logic on the unrestricted implication.
+- [Adversary 2 - Mechanization] Compare route construction across hosts with different logical principles.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Reclassify OWE-28 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting holonomy_root_choice_admission.
-- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
-- [Adversary 2 - Mechanization] Status mutation tests marking OWE-28 DERIVED without Lean formalization.
+- [Adversary 1 - Formal Soundness] (1) Test that omitting the component routes is not covered by the constructive section extension.
+- [Adversary 2 - Mechanization] Attempting to erase a route must leave the missing assumption visible.
 
 ---
 
@@ -7498,45 +7603,34 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission heterogeneous_crossin...
-- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-131, DER-132 ...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['heterogeneous_crossing_carrier_admission'].
+- Formal limitation: The historical obligation links to DER-347 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-347 to OWE-29....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission heterogeneous_crossing_carrier_admission stays a named hypothesis until the discharge condition is met.
-- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-131, DER-132 and no outgoing edge.
-- *Boundaries & Assumptions*: Admission: A supplied presentation isomorphism with explicit inverse on each crossing arrow between objects of different carrier types. Discharge: A core-only Lean fixture for a heterogeneous family with two distinct carrier types and an inhabited crossing arrow, deciding natural-section existence, or a core-only statement relating the flat-family embedding to such families.
+- *Soundness*: The historical obligation links to DER-347 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-347 to OWE-29.
+- *Boundaries & Assumptions*: Discharged by DER-347. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['heterogeneous_crossing_carrier_admission'].
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
-- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
-- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
-- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
-- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-347.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test from DER-131 to OWE-29 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-29 is registered in admissions_catalog under heterogeneous_crossing_carrier_admission.
-- [Adversary 2 - Mechanization] Upstream integration tests from DER-131, DER-132.
-- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge edge to the result and its receipts.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
-- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its legacy source row to the node.
-- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
-- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and the wave OWED table.
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Reclassify OWE-29 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting heterogeneous_crossing_carrier_admission.
-- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
-- [Adversary 2 - Mechanization] Status mutation tests marking OWE-29 DERIVED without Lean formalization.
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge edge must fail the DAG validator.
 
 ---
 
@@ -7546,45 +7640,34 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission presentation_record_e...
-- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no ou...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['presentation_record_equality_admission'].
+- Formal limitation: The historical obligation links to DER-700 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-700 to OWE-30....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission presentation_record_equality_admission stays a named hypothesis until the discharge condition is met.
-- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no outgoing edge.
-- *Boundaries & Assumptions*: Admission: The operation laws on presentation isomorphisms are read on the transported pair map, not as equalities of records. Discharge: Core-only Lean theorems of the PresIso record equalities for refl, symm and trans, or a carried countermodel.
+- *Soundness*: The historical obligation links to DER-700 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-700 to OWE-30.
+- *Boundaries & Assumptions*: Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-347 uses the record laws for the interpretation of parallel words.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['presentation_record_equality_admission'].
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
-- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
-- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
-- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
-- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-700.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test from DER-130 to OWE-30 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-30 is registered in admissions_catalog under presentation_record_equality_admission.
-- [Adversary 2 - Mechanization] Upstream integration tests from DER-130.
-- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge edge to the result and its receipts.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
-- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its legacy source row to the node.
-- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
-- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and the wave OWED table.
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Reclassify OWE-30 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting presentation_record_equality_admission.
-- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
-- [Adversary 2 - Mechanization] Status mutation tests marking OWE-30 DERIVED without Lean formalization.
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge edge must fail the DAG validator.
 
 ---
 
@@ -7594,45 +7677,34 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission family_arrow_relation...
-- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no ou...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['family_arrow_relations_admission'].
+- Formal limitation: The historical obligation links to DER-347 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-347 to OWE-31....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission family_arrow_relations_admission stays a named hypothesis until the discharge condition is met.
-- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no outgoing edge.
-- *Boundaries & Assumptions*: Admission: Arrows of a declared family are free generators; a relation among arrows is a supplied equation where one is used. Discharge: A core-only Lean definition of families with relations among arrows with the naturality equivalence for the closure, or a carried countermodel.
+- *Soundness*: The historical obligation links to DER-347 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-347 to OWE-31.
+- *Boundaries & Assumptions*: Discharged by DER-347 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['family_arrow_relations_admission'].
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
-- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
-- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
-- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
-- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-347.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test from DER-130 to OWE-31 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-31 is registered in admissions_catalog under family_arrow_relations_admission.
-- [Adversary 2 - Mechanization] Upstream integration tests from DER-130.
-- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge edge to the result and its receipts.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
-- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its legacy source row to the node.
-- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
-- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and the wave OWED table.
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Reclassify OWE-31 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting family_arrow_relations_admission.
-- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
-- [Adversary 2 - Mechanization] Status mutation tests marking OWE-31 DERIVED without Lean formalization.
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge edge must fail the DAG validator.
 
 ---
 
@@ -7642,45 +7714,34 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission heterogeneous_family_...
-- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no ou...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['heterogeneous_family_closure_admission'].
+- Formal limitation: The historical obligation links to DER-347 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-347 to OWE-32....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission heterogeneous_family_closure_admission stays a named hypothesis until the discharge condition is met.
-- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no outgoing edge.
-- *Boundaries & Assumptions*: Admission: Closure under inverses and composites is defined on flat families only; a closed heterogeneous family is supplied. Discharge: A core-only Lean definition of the closure of an HFamily with the naturality equivalence, or a carried countermodel.
+- *Soundness*: The historical obligation links to DER-347 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-347 to OWE-32.
+- *Boundaries & Assumptions*: Discharged by DER-347. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['heterogeneous_family_closure_admission'].
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
-- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
-- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
-- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
-- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-347.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test from DER-130 to OWE-32 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-32 is registered in admissions_catalog under heterogeneous_family_closure_admission.
-- [Adversary 2 - Mechanization] Upstream integration tests from DER-130.
-- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge edge to the result and its receipts.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
-- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its legacy source row to the node.
-- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
-- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and the wave OWED table.
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Reclassify OWE-32 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting heterogeneous_family_closure_admission.
-- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
-- [Adversary 2 - Mechanization] Status mutation tests marking OWE-32 DERIVED without Lean formalization.
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge edge must fail the DAG validator.
 
 ---
 
@@ -7690,45 +7751,34 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission obstruction_witness_u...
-- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no ou...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['obstruction_witness_under_closure_admission'].
+- Formal limitation: The historical obligation links to DER-347 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-347 to OWE-33....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission obstruction_witness_under_closure_admission stays a named hypothesis until the discharge condition is met.
-- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no outgoing edge.
-- *Boundaries & Assumptions*: Admission: The fixed-point obstruction witness is read on the declared family before closing. Discharge: A core-only Lean theorem relating the obstruction witness of a family to that of its closure, or a carried family whose witness data differs after closing.
+- *Soundness*: The historical obligation links to DER-347 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-347 to OWE-33.
+- *Boundaries & Assumptions*: Discharged by DER-347. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['obstruction_witness_under_closure_admission'].
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
-- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
-- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
-- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
-- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-347.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test from DER-130 to OWE-33 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-33 is registered in admissions_catalog under obstruction_witness_under_closure_admission.
-- [Adversary 2 - Mechanization] Upstream integration tests from DER-130.
-- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge edge to the result and its receipts.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
-- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its legacy source row to the node.
-- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
-- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and the wave OWED table.
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Reclassify OWE-33 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting obstruction_witness_under_closure_admission.
-- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
-- [Adversary 2 - Mechanization] Status mutation tests marking OWE-33 DERIVED without Lean formalization.
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge edge must fail the DAG validator.
 
 ---
 
@@ -24642,12 +24692,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-25` | `RULE-LABEL-MAP-CAPABILITY-FINER-COUNT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-26` | `FEEDBACK-RECORD-CARRYING-CRITERION-SUFFICIENCY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-27` | `RUNG-REGIME-CLASS-COUNT-REPRESENTATIVE-LIST-LENGTH` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `OWE-28` | `NATURAL-SECTION-HOLONOMY-WITHOUT-ROOT-CHOICE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `OWE-29` | `FAMILY-EMBEDDING-HETEROGENEOUS-CROSSING-CARRIERS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `OWE-30` | `FAMILY-CLOSURE-PRESISO-RECORD-EQUALITY-LAWS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `OWE-31` | `FAMILY-CLOSURE-WITH-RELATIONS-AMONG-ARROWS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `OWE-32` | `FAMILY-CLOSURE-OF-A-HETEROGENEOUS-FAMILY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `OWE-33` | `FAMILY-CLOSURE-FIXED-POINT-OBSTRUCTION-WITNESS-INVARIANCE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-28` | `NATURAL-SECTION-HOLONOMY-WITHOUT-ROOT-CHOICE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-29` | `FAMILY-EMBEDDING-HETEROGENEOUS-CROSSING-CARRIERS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-30` | `FAMILY-CLOSURE-PRESISO-RECORD-EQUALITY-LAWS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-31` | `FAMILY-CLOSURE-WITH-RELATIONS-AMONG-ARROWS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-32` | `FAMILY-CLOSURE-OF-A-HETEROGENEOUS-FAMILY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-33` | `FAMILY-CLOSURE-FIXED-POINT-OBSTRUCTION-WITNESS-INVARIANCE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-34` | `TRANSLATION-EVENT-LIST-SELECTION-RULE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-35` | `RECORD-STATE-TO-AGGREGATE-TOTALS-MAP` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-36` | `LEFTOVER-CLASSIFICATION-TOTALITY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -24782,6 +24832,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-118` | `ACT-PATH-AMPLITUDE-CARRIER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-345` | `ACT-PATH-SUM-REINDEX-QUADRATIC` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-346` | `INCIDENCE-OCCUPANT-BUDGETS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-347` | `HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-348` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-349` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 2 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

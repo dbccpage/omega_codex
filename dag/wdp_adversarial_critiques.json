@@ -2728,58 +2728,58 @@
       "missing_mutation": "Mutation: Reclassify OWE-27 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-28": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission holonomy_root_choice_admission stays a named hypothesis until the discharge condition is met.",
-      "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-132 and no outgoing edge.",
-      "boundaries_assumptions": "Admission: A choice of one base root per walk-component of the forest (Classical.choice), needed to state the holonomy criterion without the constant-roots hypothesis. Discharge: A core-only Lean derivation of the holonomy criterion for every Forest without hroot.",
-      "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
-      "missing_integration": "Integration: Seam test from DER-132 to OWE-28 confirming that the carried statements named in the node exist in their receipts.",
-      "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
-      "missing_mutation": "Mutation: Reclassify OWE-28 as DERIVED without Lean theorems; verify DAG validation fails closed."
+      "soundness": "DER-348 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.",
+      "prose_vs_code": "The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication.",
+      "boundaries_assumptions": "The positive construction supplies component representatives and routes. Sufficiency of weak excluded middle remains open.",
+      "missing_unit": "Unit: (1) Build a model that separates unrestricted gluing from weak excluded middle, or establish sufficiency.",
+      "missing_integration": "Integration: (1) Connect a finite arrow census to the constructive component certificate.",
+      "missing_e2e": "End-to-End: (1) Check the effect of changing the host logic on the unrestricted implication.",
+      "missing_mutation": "Mutation: (1) Test that omitting the component routes is not covered by the constructive section extension."
     },
     "OWE-29": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission heterogeneous_crossing_carrier_admission stays a named hypothesis until the discharge condition is met.",
-      "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-131, DER-132 and no outgoing edge.",
-      "boundaries_assumptions": "Admission: A supplied presentation isomorphism with explicit inverse on each crossing arrow between objects of different carrier types. Discharge: A core-only Lean fixture for a heterogeneous family with two distinct carrier types and an inhabited crossing arrow, deciding natural-section existence, or a core-only statement relating the flat-family embedding to such families.",
-      "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
-      "missing_integration": "Integration: Seam test from DER-131 to OWE-29 confirming that the carried statements named in the node exist in their receipts.",
-      "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
-      "missing_mutation": "Mutation: Reclassify OWE-29 as DERIVED without Lean theorems; verify DAG validation fails closed."
+      "soundness": "The historical obligation links to DER-347 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-347 to OWE-29.",
+      "boundaries_assumptions": "Discharged by DER-347. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-30": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission presentation_record_equality_admission stays a named hypothesis until the discharge condition is met.",
-      "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no outgoing edge.",
-      "boundaries_assumptions": "Admission: The operation laws on presentation isomorphisms are read on the transported pair map, not as equalities of records. Discharge: Core-only Lean theorems of the PresIso record equalities for refl, symm and trans, or a carried countermodel.",
-      "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
-      "missing_integration": "Integration: Seam test from DER-130 to OWE-30 confirming that the carried statements named in the node exist in their receipts.",
-      "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
-      "missing_mutation": "Mutation: Reclassify OWE-30 as DERIVED without Lean theorems; verify DAG validation fails closed."
+      "soundness": "The historical obligation links to DER-700 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-700 to OWE-30.",
+      "boundaries_assumptions": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-347 uses the record laws for the interpretation of parallel words.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-31": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission family_arrow_relations_admission stays a named hypothesis until the discharge condition is met.",
-      "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no outgoing edge.",
-      "boundaries_assumptions": "Admission: Arrows of a declared family are free generators; a relation among arrows is a supplied equation where one is used. Discharge: A core-only Lean definition of families with relations among arrows with the naturality equivalence for the closure, or a carried countermodel.",
-      "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
-      "missing_integration": "Integration: Seam test from DER-130 to OWE-31 confirming that the carried statements named in the node exist in their receipts.",
-      "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
-      "missing_mutation": "Mutation: Reclassify OWE-31 as DERIVED without Lean theorems; verify DAG validation fails closed."
+      "soundness": "The historical obligation links to DER-347 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-347 to OWE-31.",
+      "boundaries_assumptions": "Discharged by DER-347 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-32": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission heterogeneous_family_closure_admission stays a named hypothesis until the discharge condition is met.",
-      "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no outgoing edge.",
-      "boundaries_assumptions": "Admission: Closure under inverses and composites is defined on flat families only; a closed heterogeneous family is supplied. Discharge: A core-only Lean definition of the closure of an HFamily with the naturality equivalence, or a carried countermodel.",
-      "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
-      "missing_integration": "Integration: Seam test from DER-130 to OWE-32 confirming that the carried statements named in the node exist in their receipts.",
-      "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
-      "missing_mutation": "Mutation: Reclassify OWE-32 as DERIVED without Lean theorems; verify DAG validation fails closed."
+      "soundness": "The historical obligation links to DER-347 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-347 to OWE-32.",
+      "boundaries_assumptions": "Discharged by DER-347. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-33": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission obstruction_witness_under_closure_admission stays a named hypothesis until the discharge condition is met.",
-      "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-130 and no outgoing edge.",
-      "boundaries_assumptions": "Admission: The fixed-point obstruction witness is read on the declared family before closing. Discharge: A core-only Lean theorem relating the obstruction witness of a family to that of its closure, or a carried family whose witness data differs after closing.",
-      "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
-      "missing_integration": "Integration: Seam test from DER-130 to OWE-33 confirming that the carried statements named in the node exist in their receipts.",
-      "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
-      "missing_mutation": "Mutation: Reclassify OWE-33 as DERIVED without Lean theorems; verify DAG validation fails closed."
+      "soundness": "The historical obligation links to DER-347 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-347 to OWE-33.",
+      "boundaries_assumptions": "Discharged by DER-347. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-34": {
       "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission translation_event_list_selection_admission stays a named hypothesis until the discharge condition is met.",
@@ -3986,6 +3986,33 @@
       "missing_integration": "Integration: (1) A finite certified reachability algorithm could supply the parity decision used by the constructive theorem.",
       "missing_e2e": "End-to-End: (1) A certificate linking a particular filling, its colouring, and the inferred budget could carry the result through a full example.",
       "missing_mutation": "Mutation: (1) Dropping connectedness while retaining a single root should be checked against a disconnected graph with an odd cycle in another component."
+    },
+    "DER-347": {
+      "soundness": "The quotient uses typed walk equations and the record-level isomorphism laws. A pair map can leave readout values unconstrained. The loop-action transfer uses free closure.",
+      "prose_vs_code": "The family closure prose and Lean both distinguish the set of loop transports from the set of declared endomorphisms.",
+      "boundaries_assumptions": "Isomorphisms and compatible equations are supplied. The crossing fixture has two explicit equal-size but differently typed carriers.",
+      "missing_unit": "Unit: (1) A second fixture could exercise different readout cardinalities across different components.",
+      "missing_integration": "Integration: (1) Extend the loop-action correspondence to quotient closure using compatible labelled equations.",
+      "missing_e2e": "End-to-End: (1) Evaluate a finite presentation whose arrow equations identify several different walks of length greater than two.",
+      "missing_mutation": "Mutation: (1) Try identifying parallel arrows that agree on all pairs but disagree on unused readouts in a Lean fixture."
+    },
+    "DER-348": {
+      "soundness": "The constructive implication takes component routes as data. The logical lower bound uses two observers and a sign indexed by proofs of a proposition or its negation.",
+      "prose_vs_code": "The document states a necessary weak excluded middle principle. It leaves open sufficiency and the status of unrestricted gluing in the host.",
+      "boundaries_assumptions": "The component map is constant on arrows, its representatives have the prescribed indices, and every object comes with a route.",
+      "missing_unit": "Unit: (1) Check transport from different representative choices in a concrete multi-component family.",
+      "missing_integration": "Integration: (1) Construct component data from a supplied finite arrow census with decidable adjacency.",
+      "missing_e2e": "End-to-End: (1) Carry a finite example through component selection, loop testing, and the resulting unique section.",
+      "missing_mutation": "Mutation: (1) Check a malformed route certificate whose declared source does not match its representative."
+    },
+    "DER-349": {
+      "soundness": "The graph encoding adds a private neighbour per vertex. At least two colours allow every original colouring to extend. The clique lower bound uses injectivity of the original vertex colours.",
+      "prose_vs_code": "The Rust census covers bounded graphs including loops and isolates. The Lean statement gives both directions for general vertex and edge types.",
+      "boundaries_assumptions": "The graph and shared tags are supplied. Exact clique cost measures palette size among link-respecting locally distinct fillings.",
+      "missing_unit": "Unit: (1) Add an explicit non-clique example whose minimum palette exceeds two.",
+      "missing_integration": "Integration: (1) Relate the graph encoding to the repository's concrete finite colouring input format.",
+      "missing_e2e": "End-to-End: (1) Produce a finite clique filling and audit its induced quotient colouring and exact budget together.",
+      "missing_mutation": "Mutation: (1) Remove one original edge tag correspondence and verify that the resulting incidence constraints can underestimate the original budget."
     }
   },
   "ADV2_WDP_NODES": {
@@ -15108,28 +15135,20 @@
         "python_checks": [],
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 1,
+        "incoming_edge_count": 2,
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Unit tests of the owed statement at its smallest instance.",
-        "Boundary unit tests on the carried neighbours the statement cites.",
-        "Counterexample unit tests searching small instances for a countermodel."
+        "A model separating weak excluded middle from unrestricted gluing, or a sufficiency theorem."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-28 is registered in admissions_catalog under holonomy_root_choice_admission.",
-        "Upstream integration tests from DER-132.",
-        "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        "Construct component witnesses from a supplied finite arrow census."
       ],
       "missing_end_to_end_tests": [
-        "End-to-end ledger audit tracing the item from its legacy source row to the node.",
-        "DAG validation end-to-end tests with the node present.",
-        "Ledger consistency end-to-end tests between the node and the wave OWED table."
+        "Compare route construction across hosts with different logical principles."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting holonomy_root_choice_admission.",
-        "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
-        "Status mutation tests marking OWE-28 DERIVED without Lean formalization."
+        "Attempting to erase a route must leave the missing assumption visible."
       ]
     },
     "OWE-29": {
@@ -15137,8 +15156,36 @@
       "code": "FAMILY-EMBEDDING-HETEROGENEOUS-CROSSING-CARRIERS",
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Natural Sections Across Arrows Between Objects of Different Carrier Types (Heterogeneous Crossing)",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-347."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge edge to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge edge must fail the DAG validator."
+      ]
+    },
+    "OWE-30": {
+      "id": "OWE-30",
+      "code": "FAMILY-CLOSURE-PRESISO-RECORD-EQUALITY-LAWS",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "Record-level laws on presentation isomorphisms: equality of PresIso records for refl, symm and trans",
       "current_coverage": {
         "lean_theorems_count": 0,
         "python_checks": [],
@@ -15148,60 +15195,16 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Unit tests of the owed statement at its smallest instance.",
-        "Boundary unit tests on the carried neighbours the statement cites.",
-        "Counterexample unit tests searching small instances for a countermodel."
+        "Finite checks are attached to DER-700."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-29 is registered in admissions_catalog under heterogeneous_crossing_carrier_admission.",
-        "Upstream integration tests from DER-131, DER-132.",
-        "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        "Follow the discharge edge to the result and its receipts."
       ],
       "missing_end_to_end_tests": [
-        "End-to-end ledger audit tracing the item from its legacy source row to the node.",
-        "DAG validation end-to-end tests with the node present.",
-        "Ledger consistency end-to-end tests between the node and the wave OWED table."
+        "The historical node remains traceable through the generated audit."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting heterogeneous_crossing_carrier_admission.",
-        "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
-        "Status mutation tests marking OWE-29 DERIVED without Lean formalization."
-      ]
-    },
-    "OWE-30": {
-      "id": "OWE-30",
-      "code": "FAMILY-CLOSURE-PRESISO-RECORD-EQUALITY-LAWS",
-      "layer": "6_OWED_BRIDGES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Record-level laws on presentation isomorphisms: equality of PresIso records for refl, symm and trans",
-      "current_coverage": {
-        "lean_theorems_count": 0,
-        "python_checks": [],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": false,
-        "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
-      },
-      "missing_unit_tests": [
-        "Unit tests of the owed statement at its smallest instance.",
-        "Boundary unit tests on the carried neighbours the statement cites.",
-        "Counterexample unit tests searching small instances for a countermodel."
-      ],
-      "missing_integration_tests": [
-        "Integration tests that OWE-30 is registered in admissions_catalog under presentation_record_equality_admission.",
-        "Upstream integration tests from DER-130.",
-        "Tripartite audit integration tests that the node is classified NON_PERFECTED."
-      ],
-      "missing_end_to_end_tests": [
-        "End-to-end ledger audit tracing the item from its legacy source row to the node.",
-        "DAG validation end-to-end tests with the node present.",
-        "Ledger consistency end-to-end tests between the node and the wave OWED table."
-      ],
-      "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting presentation_record_equality_admission.",
-        "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
-        "Status mutation tests marking OWE-30 DERIVED without Lean formalization."
+        "Removing a discharge edge must fail the DAG validator."
       ]
     },
     "OWE-31": {
@@ -15209,35 +15212,27 @@
       "code": "FAMILY-CLOSURE-WITH-RELATIONS-AMONG-ARROWS",
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Closure and naturality for a declared family with relations among its arrows",
       "current_coverage": {
         "lean_theorems_count": 0,
         "python_checks": [],
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 1,
+        "incoming_edge_count": 2,
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Unit tests of the owed statement at its smallest instance.",
-        "Boundary unit tests on the carried neighbours the statement cites.",
-        "Counterexample unit tests searching small instances for a countermodel."
+        "Finite checks are attached to DER-347."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-31 is registered in admissions_catalog under family_arrow_relations_admission.",
-        "Upstream integration tests from DER-130.",
-        "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        "Follow the discharge edge to the result and its receipts."
       ],
       "missing_end_to_end_tests": [
-        "End-to-end ledger audit tracing the item from its legacy source row to the node.",
-        "DAG validation end-to-end tests with the node present.",
-        "Ledger consistency end-to-end tests between the node and the wave OWED table."
+        "The historical node remains traceable through the generated audit."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting family_arrow_relations_admission.",
-        "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
-        "Status mutation tests marking OWE-31 DERIVED without Lean formalization."
+        "Removing a discharge edge must fail the DAG validator."
       ]
     },
     "OWE-32": {
@@ -15245,35 +15240,27 @@
       "code": "FAMILY-CLOSURE-OF-A-HETEROGENEOUS-FAMILY",
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Closure of a heterogeneous family and its naturality equivalence",
       "current_coverage": {
         "lean_theorems_count": 0,
         "python_checks": [],
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 1,
+        "incoming_edge_count": 2,
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Unit tests of the owed statement at its smallest instance.",
-        "Boundary unit tests on the carried neighbours the statement cites.",
-        "Counterexample unit tests searching small instances for a countermodel."
+        "Finite checks are attached to DER-347."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-32 is registered in admissions_catalog under heterogeneous_family_closure_admission.",
-        "Upstream integration tests from DER-130.",
-        "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        "Follow the discharge edge to the result and its receipts."
       ],
       "missing_end_to_end_tests": [
-        "End-to-end ledger audit tracing the item from its legacy source row to the node.",
-        "DAG validation end-to-end tests with the node present.",
-        "Ledger consistency end-to-end tests between the node and the wave OWED table."
+        "The historical node remains traceable through the generated audit."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting heterogeneous_family_closure_admission.",
-        "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
-        "Status mutation tests marking OWE-32 DERIVED without Lean formalization."
+        "Removing a discharge edge must fail the DAG validator."
       ]
     },
     "OWE-33": {
@@ -15281,35 +15268,27 @@
       "code": "FAMILY-CLOSURE-FIXED-POINT-OBSTRUCTION-WITNESS-INVARIANCE",
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Invariance of the fixed-point obstruction witness data under closing a family",
       "current_coverage": {
         "lean_theorems_count": 0,
         "python_checks": [],
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 1,
+        "incoming_edge_count": 2,
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Unit tests of the owed statement at its smallest instance.",
-        "Boundary unit tests on the carried neighbours the statement cites.",
-        "Counterexample unit tests searching small instances for a countermodel."
+        "Finite checks are attached to DER-347."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-33 is registered in admissions_catalog under obstruction_witness_under_closure_admission.",
-        "Upstream integration tests from DER-130.",
-        "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        "Follow the discharge edge to the result and its receipts."
       ],
       "missing_end_to_end_tests": [
-        "End-to-end ledger audit tracing the item from its legacy source row to the node.",
-        "DAG validation end-to-end tests with the node present.",
-        "Ledger consistency end-to-end tests between the node and the wave OWED table."
+        "The historical node remains traceable through the generated audit."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting obstruction_witness_under_closure_admission.",
-        "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
-        "Status mutation tests marking OWE-33 DERIVED without Lean formalization."
+        "Removing a discharge edge must fail the DAG validator."
       ]
     },
     "OWE-34": {
@@ -20076,6 +20055,96 @@
       ],
       "missing_mutation_tests": [
         "Corrupt a claimed closed-walk parity certificate and check rejection."
+      ]
+    },
+    "DER-347": {
+      "id": "DER-347",
+      "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Heterogeneous presentation families, compatible arrow equations, and loop actions",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [
+          "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 4
+      },
+      "missing_unit_tests": [
+        "Use the related closure in a family with distinct readout actions in disconnected components."
+      ],
+      "missing_integration_tests": [
+        "Check a source-bound example of quotient closure after adding equations relating walks of different lengths."
+      ],
+      "missing_end_to_end_tests": [
+        "Compute the full finite quotient group for an example with a nontrivial compatible relation."
+      ],
+      "missing_mutation_tests": [
+        "Check that a relation ignoring the unused readout transposition is refused by record descent."
+      ]
+    },
+    "DER-348": {
+      "id": "DER-348",
+      "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Unique componentwise gluing and a weak excluded middle lower bound",
+      "current_coverage": {
+        "lean_theorems_count": 3,
+        "rust_checks": [
+          "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Check the effect of changing representative paths in a finite component."
+      ],
+      "missing_integration_tests": [
+        "Build a certificate for the component map and every chosen route from a finite arrow list."
+      ],
+      "missing_end_to_end_tests": [
+        "Compare natural sections constructed from two spanning choices on a larger disconnected family."
+      ],
+      "missing_mutation_tests": [
+        "Change one route endpoint in a component certificate and check rejection."
+      ]
+    },
+    "DER-349": {
+      "id": "DER-349",
+      "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Graph colouring reduces to incidence budgets, with exact clique budgets",
+      "current_coverage": {
+        "lean_theorems_count": 2,
+        "rust_checks": [
+          "code/rust/tests/spine/distinction.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Compare a larger sparse graph with its induced incidence graph."
+      ],
+      "missing_integration_tests": [
+        "Bind the translation to the finite tag-colouring certificate input."
+      ],
+      "missing_end_to_end_tests": [
+        "Measure the size of the graph encoding under a stated representation cost."
+      ],
+      "missing_mutation_tests": [
+        "Remove one original-edge incidence and check the difference on a clique whose chromatic number then drops."
       ]
     }
   }
