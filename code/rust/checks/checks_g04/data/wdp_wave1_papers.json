@@ -2,6 +2,7 @@
  "papers": [
   {
    "id": "TFQ-0536",
+   "curated": true,
    "code": "PGW-WDP-FAILED-SAMENESS",
    "title": "wdp-failed-sameness",
    "filename": "tfq_0536_wdp_failed_sameness.md",

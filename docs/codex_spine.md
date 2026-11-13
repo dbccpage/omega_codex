@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 511 nodes: 326 on the seven rungs, 185 in bands off the ladder, 0 unsorted.
+The DAG has 516 nodes: 326 on the seven rungs, 185 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -152,4 +152,4 @@ DER-337, OWE-117
 
 ## Unsorted
 
-none
+DER-338, DER-339, DER-340, DER-341, DER-342

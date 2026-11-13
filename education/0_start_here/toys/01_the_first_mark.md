@@ -99,7 +99,7 @@ The names were given afterwards, as labels. None is a detector or a code inside 
 - [Named failure modes](../../1_pregenesis_empty_mark/04_named_failure_modes.md)
 - [Method lessons](../../1_pregenesis_empty_mark/05_method_lessons.md)
 - [Genesis discussion](../../../docs/genesis_discussion.md)
-- [Seed audit README](../../../evidence/seed_audit_2026-11-01/README.md)
+- [Seed audit README](../../../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md)
 - [Research map](../../../docs/research_map.md)
 - [Derivation graph](../../../dag/derivation_dag.json)
 - [Admission ledger](../../../audit/2026-11-05_minimal_chain/1_admission_ledger.md)

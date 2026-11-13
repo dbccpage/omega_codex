@@ -1,5 +1,6 @@
 # Preserve historical evidence bytes and its original formatting.
-evidence/seed_audit_2026-11-01/** -text -whitespace
+dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/** -text -whitespace
+dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json -text -whitespace
 # This is a verbatim conversation source, including Markdown line breaks.
 docs/genesis_discussion.md -text -whitespace
 

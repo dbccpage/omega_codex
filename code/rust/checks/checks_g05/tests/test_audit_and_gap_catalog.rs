@@ -83,10 +83,10 @@ fn wdp_derivation_papers_audit_and_negative_controls() {
     let errs = run(der20, &bad);
     assert!(errs.iter().any(|e| e.contains("lean_module=null")), "expected lean_module=null error, got {errs:?}");
 
-    // Oracle gaps: the 28 papers whose Python oracle computed nothing declare "NONE_YET" with a
-    // reason. They are listed and counted as gaps, not verified and not hidden.
-    assert!(report.contains("Oracle gaps (no Rust check yet): 28\n"), "{report}");
-    assert_eq!(report.matches("  [GAP] ").count(), 28, "{report}");
+    // The 28 historical gaps and the outstanding generic OBL-04 comparison are reported.
+    assert!(report.contains("Oracle gaps (no Rust check yet): 29\n"), "{report}");
+    assert_eq!(report.matches("  [GAP] ").count(), 29, "{report}");
+    assert!(report.contains("[GAP] der_340_priced_observation.md: OBL-04"), "{report}");
     let gap = "der_31_wdp_generative_history_compression.md";
     let gap_text = audit::read_text(&root.join("dag/derivations/06_wdp").join(gap)).unwrap();
     assert!(audit::oracle_gap_reason(&gap_text).is_some());

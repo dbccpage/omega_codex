@@ -33,8 +33,20 @@ fn rebuild_is_idempotent_and_keeps_the_node_set() {
     assert!(dag_text(&once) == dag_text(&twice), "a second rebuild changed the DAG");
     let report = rebuild_report(&before, &once);
     assert!(report.removed.is_empty() && report.added.is_empty(), "{:?} {:?}", report.removed, report.added);
-    assert_eq!(summary(&once).g("total_nodes").as_i64(), Some(511));
-    assert_eq!(summary(&once).g("total_edges").as_i64(), Some(1603));
+    assert_eq!(summary(&once).g("total_nodes").as_i64(), Some(516));
+    assert_eq!(summary(&once).g("total_edges").as_i64(), Some(1616));
+    for id in ["DER-20", "DER-338", "DER-339", "DER-340", "DER-341", "DER-342", "TFQ-0536", "TFQ-0537"] {
+        let find = |dag: &J| dag.g("nodes").items().iter().find(|n| n.g("id").as_str() == Some(id)).cloned();
+        assert!(find(&before).is_some(), "{id}");
+        assert_eq!(find(&before), find(&once), "{id}");
+    }
+    for module in ["WitnessedDifference.EditableChordSquare", "WitnessedDifference.HiddenChordSquare",
+        "WitnessedDifference.PricedHiddenChordSquare", "PricedObservation", "WitnessedDifference.WitnessRoleAdapter"]
+    {
+        let find = |dag: &J| dag.g("lean_inventory").items().iter().find(|e| e.g("module").as_str() == Some(module)).cloned();
+        assert!(find(&before).is_some(), "{module}");
+        assert_eq!(find(&before), find(&once), "{module}");
+    }
     let again = rebuild_report(&once, &twice);
     assert!(again.changed.is_empty() && !again.inventory_changed && !again.edges_changed);
 }

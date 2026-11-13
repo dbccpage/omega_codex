@@ -382,6 +382,21 @@
    "Quot.sound",
    "propext"
   ],
+  "WitnessedDifference.EditableChordSquare": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.HiddenChordSquare": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.PricedHiddenChordSquare": [
+   "Quot.sound",
+   "propext"
+  ],
+  "WitnessedDifference.WitnessRoleAdapter": [
+   "propext"
+  ],
   "WitnessedDifference.ChshRepairFloor": [
    "Quot.sound",
    "propext"

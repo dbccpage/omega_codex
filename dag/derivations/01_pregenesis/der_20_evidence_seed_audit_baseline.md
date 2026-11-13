@@ -27,70 +27,44 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
-### 1.1 Context & Scope
-This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-20` (`EVIDENCE-SEED-AUDIT-BASELINE`) within stage `01_pregenesis`.
-
-### 1.2 Formal Mathematical Statement
-The historical Genesis seed audit record in evidence/seed_audit_2026-11-01/ is preserved with SHA-256 integrity checks, normalized claim-class counts, and separation between historical narrative and constructive Lean 4 verification.
-
-### 1.3 Admitted Structural Imports
-- **Declared Host & Regime Admissions**: `S0_lean_core_host`
-- **Carrier Domain**: Finite historical archive manifest entries and SHA-256 cryptographic digests in `migration_inventory.json` and `SHA256SUMS`.
-
-### 1.4 Governing Obligation
-Check the cryptographic hash-manifest baseline in `scripts/verify_genesis_record.py` against `migration_inventory.json` and `SHA256SUMS`.
-
-### 1.5 Claim Hygiene Scope
-- **What it supports**: The archive manifest integrity checks in `scripts/verify_genesis_record.py` across the 25 historical seed answers and 9 conversations.
-- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
-- **Narrowest defensible claim**: In the Python manifest verification harness (`scripts/verify_genesis_record.py`) and matching unit test suite (`code/python/tests/unit/test_genesis_and_sn_unit.py`), all recorded seed archive SHA-256 digests match `migration_inventory.json`.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`.
-
----
+The [Atlas custody claim](../../../atlas/claims/01_pregenesis/genesis_seed_audit.md)
+corresponds to `DER-20` in the [DAG JSON](../../derivation_dag.json).
+The 76 archived files match their first published Omega Codex record at
+`1864f8671706b0aa82db2dff8feeec29d440c2fc`. The Rust check verifies the exact
+file set and checksums, the 25 recorded prompt and answer associations, the
+nine separate conversation histories, and the audit and source-chat coverage.
+The anchor establishes custody relative to that publication.
 
 ## §2. Formal Proof Correspondence
 
-### 2.1 Lean 4 Module
-- **Module**: `NONE`
-- **Source File**: `NONE (Python-verified historical seed hash-manifest baseline)`
-- **Verification Receipt**: `migration_inventory.json`
-
-### 2.2 Primary Declarations & Theorems
-- None (`lean_module: null` in `dag/derivation_dag.json`; classified as `NON_PERFECTED` in `dag/tripartite_correspondence_audit.json`).
-
-### 2.3 Axiom Audit & Proof Tactics
-Node `DER-20` is a Python-verified historical archive hash-manifest baseline without a Lean 4 formalization (`lean_module: null` in `dag/derivation_dag.json`). Integrity is checked by `scripts/verify_genesis_record.py` against `migration_inventory.json` and `SHA256SUMS`.
-
----
+DER-20 is a historical record claim with Rust evidence. Its DAG entry has
+no Lean module. The audit's individual judgments and examples retain their
+original scope.
 
 ## §3. Computational Complexity / Mechanics
 
-### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `scripts/verify_genesis_record.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- [Frozen archive](der_20_seed_audit/seed_audit_2026-11-01/README.md) and its two SHA-256 manifests.
+- [Publication inventory](der_20_seed_audit/migration_inventory.json) and [migration record](der_20_seed_audit/migration.md).
+- [Rust verifier](../../../code/rust/checks/checks_g08/src/genesis_record.rs) and [CLI](../../../code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs).
 
-### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
+The verifier checks the inventory against the anchored Git snapshot and maps
+the inventory's original archive prefix to the relocated directory. It checks
+each mapped member's size and digest, exact inventory coverage, both manifests,
+and consistency between protocol, requests, responses, and the reconstructed
+report. The historical Python scripts are archived evidence. Verification
+runs entirely in Rust, offline.
 
-### 3.3 Exact Arithmetic & Refusal Semantics
-Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
-
----
+```text
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin verify_genesis_record --
+cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_verify_genesis_record
+```
 
 ## §4. Falsification Criteria / Negative Controls
 
-### 4.1 Epistemic Falsification Boundary
-This baseline would be falsified by any SHA-256 digest mismatch or missing seed archive entry reported by `scripts/verify_genesis_record.py` against `migration_inventory.json`.
+The [Rust regression tests](../../../code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs)
+check that changed evidence, swapped answers with regenerated hashes, and an
+altered archive with regenerated hashes are rejected. They also compare all
+76 working archive files byte for byte with their first-publication Git blobs.
 
-### 4.2 Concrete Negative Controls & Countermodels
-Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
-
-### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_genesis_and_sn_unit.py`
-- **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
-- **End-to-End Tier**: `code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py`
-- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`
-
-### 4.4 DAG Dependency Linkages
-- **Upstream Parents**: `OWE-01`
-- **Downstream Children**: Terminal / leaf verification node in stage.
+The publication anchor establishes the state of the Omega Codex record at
+first publication. Earlier provenance relies on the preserved migration account.

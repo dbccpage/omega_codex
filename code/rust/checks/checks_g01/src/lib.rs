@@ -45,6 +45,14 @@ pub const COVERAGE_FIELDS: [&str; 6] = [
     "incoming_edge_count",
     "outgoing_edge_count",
 ];
+const RUST_COVERAGE_FIELDS: [&str; 6] = [
+    "lean_theorems_count",
+    "rust_checks",
+    "rust_modules",
+    "meta_validation_only",
+    "incoming_edge_count",
+    "outgoing_edge_count",
+];
 /// The second-adversary fields that copy a DAG node field of the same name.
 pub const ADV2_DAG_COPIED_FIELDS: [&str; 5] = ["code", "layer", "bucket", "status_detail", "title"];
 
@@ -147,10 +155,15 @@ pub fn shape_errors(c: &Critiques) -> Vec<String> {
             }
         }
         let cov_ok = obj.get("current_coverage").and_then(Value::as_object).is_some_and(|cov| {
-            exact_keys(cov, &COVERAGE_FIELDS)
+            let legacy = exact_keys(cov, &COVERAGE_FIELDS)
+                || (cov.len() == COVERAGE_FIELDS.len() + 1
+                    && COVERAGE_FIELDS.iter().all(|key| cov.contains_key(*key))
+                    && cov.get("rust_checks").is_some_and(is_string_list));
+            let legacy = legacy && is_string_list(&cov["python_checks"]) && cov["standalone_python_mechanization"].is_boolean();
+            let rust = exact_keys(cov, &RUST_COVERAGE_FIELDS)
+                && is_string_list(&cov["rust_checks"]) && is_string_list(&cov["rust_modules"]);
+            (legacy || rust)
                 && cov["lean_theorems_count"].is_u64()
-                && is_string_list(&cov["python_checks"])
-                && cov["standalone_python_mechanization"].is_boolean()
                 && cov["meta_validation_only"].is_boolean()
                 && cov["incoming_edge_count"].is_u64()
                 && cov["outgoing_edge_count"].is_u64()

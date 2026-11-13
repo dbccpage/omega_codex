@@ -110,5 +110,5 @@ Pick one row of the wave 3 slice table. Find its module and its DER node in `dag
 - [Computation wave report](../../../research/integration/computation_2026-11-11/REPORT.md)
 - [Finite to continuum report](../../../research/integration/finite_to_continuum_2026-11-11/REPORT.md)
 - [Source relevance audit status](../../../research/source_relevance_audit_2026_11_09/REVIEW_STATUS_2026_11_10.md)
-- [Migration record](../../../docs/migration.md)
+- [DER-20 migration record](../../../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md)
 - In the project Library, not yet in the repository: `repo_catalog_README_START_HERE.md`, `integration_tfqm_pfprust_PLAN.md`, `TFQM_intake_report.md`, `three_action_principles_README.md`

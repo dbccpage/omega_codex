@@ -6,14 +6,17 @@ stage: "06_wdp"
 status: "SOURCE_RECORD"
 uuid: "2048523c-d29b-5a9b-bf70-5fb66f0dcbaa"
 parents:
-  - "TFQ-0536"
+  - "OWE-01"
+  - "DER-06"
 children:
   - "TFQ-0538"
+  - "DER-103"
 ledger_rows:
   - "WDP-CH01-P02"
 lean_module: "WitnessedDifference.PointedRelation"
 lean_theorems:
   - "WitnessedDifference.PointedRelation.pointed_relation_independence_fin"
+  - "WitnessedDifference.PointedRelation.irreflexive_related_implies_distinct"
   - "WitnessedDifference.PointedRelation.pointed_relation_independence"
   - "WitnessedDifference.PointedRelation.self_loop_countermodel"
   - "WitnessedDifference.PointedRelation.empty_two_countermodel"
@@ -26,83 +29,53 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# [TFQ-0537] wdp-pointed-apartness
+# TFQ-0537 · Relatedness and distinctness of a pointed pair
 
-> **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
-> **UUID**: `2048523c-d29b-5a9b-bf70-5fb66f0dcbaa`  
-> **Parent Derivation(s)**: TFQ-0536  
-> **Lean 4 Correspondence**: `WitnessedDifference.PointedRelation` (`lean4/WitnessedDifference/PointedRelation.lean`)  
-> **Python Mechanization**: `code/python/src/wdp/chapters/ch01_admitted_cut.py` (`evaluate_ch01`)  
-
----
+The [Atlas claim](../../../atlas/claims/06_wdp/pointed_relations.md) corresponds
+to node TFQ-0537 in the [DAG JSON](../../derivation_dag.json). The archived
+source is WDP-CH01-P02 in the [claim ledger](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
+and [Chapter 1, §1.4](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-01)
+at Omega Codex revision `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`.
 
 ## §1. Mathematical Statement
 
-### 1.1 Context & Scope
-On a finite carrier X, a pointed binary relation (X, R, a, b) with designated pair a, b evaluates whether relational separation conditions entail global irreflexivity or symmetry.
-
-### 1.2 Formal Mathematical Statement
-For a pointed relation $(X, R, a, b)$ on a finite carrier $X$, the condition $R(a, b)$ does not entail $a \ne b$, and $a \ne b$ does not entail $R(a, b)$. Explicit countermodels on $\mathrm{Fin}(1)$ and $\mathrm{Fin}(2)$ establish complete logical independence between global relational properties and pointed separation.
-
-### 1.3 Admitted Structural Imports
-- **Admitted**: Finite index sets $\mathrm{Fin}(1)$ and $\mathrm{Fin}(2)$ with decidable equality.
-
-### 1.4 Governing Obligation
-Maintain local separation without inferring global irreflexivity or symmetry across the carrier.
-
-### 1.5 Claim Hygiene Scope
-1. **What it supports**: Logical independence of pointed relational distinction from global reflexivity and symmetry on finite carriers.
-2. **What it does not support**: Existence of an ambient topological metric, continuum ordering, or canonical coordinates.
-3. **The narrowest defensible claim**: On $\mathrm{Fin}(1)$ and $\mathrm{Fin}(2)$, pointed relational distinction is independent of global reflexivity and symmetry.
-4. **The next test needed**: Algorithmic enumeration of pointed binary relation equivalence classes on $\mathrm{Fin}(3)$.
-
----
+1. On `Fin 1`, take the total relation and mark its only point twice.
+   Then `R a b` and `a = b`.
+2. On `Fin 2`, take the empty relation and mark 0 and 1. Then
+   `a ≠ b` and `¬ R a b`.
+3. On any `X : Type`, supply `R : X → X → Prop` and irreflexivity
+   `∀ x, ¬ R x x`. A proof of `R a b` implies `a ≠ b`, because
+   equality would turn the witness into the forbidden loop `R a a`.
 
 ## §2. Formal Proof Correspondence
 
-### 2.1 Lean 4 Module
-- **Module**: `WitnessedDifference.PointedRelation`
-- **Source File**: `lean4/WitnessedDifference/PointedRelation.lean`
-
-### 2.2 Primary Declarations & Theorems
-- `WitnessedDifference.PointedRelation.pointed_relation_independence_fin`
-- `WitnessedDifference.PointedRelation.pointed_relation_independence`
-- `WitnessedDifference.PointedRelation.self_loop_countermodel`
-- `WitnessedDifference.PointedRelation.empty_two_countermodel`
-
-### 2.3 Axiom Audit & Proof Tactics
-All theorems compile cleanly under standard foundations (`propext`, `Quot.sound`, `Classical.choice`) with zero unproven placeholders (`sorry`). Proof tactics rely on constructive case analysis, discrete arithmetic (`omega`, `decide`), and induction over finite carriers.
-
----
+[Lean](../../../lean4/WitnessedDifference/PointedRelation.lean) packages these
+three clauses as `pointed_relation_independence_fin`. The same module
+establishes the third clause separately as `irreflexive_related_implies_distinct`
+on any sort. It gives universe-polymorphic non-implications in
+`pointed_relation_independence` using the `PUnit` self-loop and
+`ULift Bool` empty-relation countermodels. The
+[receipt](../../../docs/wdp_pointed_relation_verification.json) records
+`propext` for the bundled finite statement and no axioms for the other
+six declarations.
 
 ## §3. Computational Complexity / Mechanics
 
-### 3.1 Implementation
-- **Module**: `code/python/src/wdp/chapters/ch01_admitted_cut.py`
-- **Function**: `evaluate_ch01`
-
-### 3.2 Algorithmic Complexity
-Time $O(|X|^2)$ to evaluate relational properties; Space $O(|X|^2)$ for adjacency representation.
-
-### 3.3 Exact Arithmetic & Refusal Semantics
-Calculations are executed using exact rational arithmetic (`fractions.Fraction`) and integer combinatorics. Floating-point conversions are strictly barred by runtime type assertions. Refusal paths are typed using Railway-Oriented Programming (`Outcome[T]`).
-
----
+[The Rust implementation](../../../code/rust/src/wdp/chapters/ch01_admitted_cut.rs)
+runs the self-loop, the empty two-point relation, and an irreflexive related
+pair in `evaluate_ch01`. The [census test](../../../code/rust/tests/port/wdp/chapters.rs)
+in the `port_wdp` target runs those fixtures and enumerates all 4,674
+pointed relations on `Fin 1`, `Fin 2`, and `Fin 3`. It checks the
+census counts against the closed forms and finds zero related equal
+endpoints under irreflexivity. The counts use the corrected Rust closed form.
 
 ## §4. Falsification Criteria / Negative Controls
 
-### 4.1 Epistemic Falsification Boundary
-Exhibiting a finite carrier where pointed separation forces global symmetry refutes this derivation.
+The loop and empty-relation fixtures test the two non-implications. A related
+equal pair under a diagonal-free relation would contradict the third clause.
+The census tests for that case over its complete finite domain.
 
-### 4.2 Concrete Negative Controls & Countermodels
-Passing symmetric relations where $R(a, b) = R(b, a)$ to assert distinction between symmetric and asymmetric cases.
-
-### 4.3 Test Suite Integration
-- **Unit Test Tier**: `code/python/tests/unit/test_canonical_chapters_01_to_05_unit.py`
-- **Integration Test Tier**: `code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py`
-- **E2E Test Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
-- **Mutation Test Tier**: `code/python/tests/mutation/test_adversarial_chapter_mutations.py`
-
-### 4.4 DAG Dependency Linkages
-- **Incoming Parent Nodes**: TFQ-0536
-- **Outgoing Downstream Nodes**: TFQ-0538
+```powershell
+cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_wdp chapters::ch01_census_matches_enumeration -- --exact
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.PointedRelation --verify-receipt
+```

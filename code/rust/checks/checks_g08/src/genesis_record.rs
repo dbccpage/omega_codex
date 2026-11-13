@@ -25,7 +25,23 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 
 pub const ANCHOR_COMMIT: &str = "1864f8671706b0aa82db2dff8feeec29d440c2fc";
-const ARCHIVE_REL: &str = "evidence/seed_audit_2026-11-01";
+pub const ANCHORED_ARCHIVE_REL: &str = "evidence/seed_audit_2026-11-01";
+pub const ARCHIVE_REL: &str = "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01";
+pub const INVENTORY_REL: &str = "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json";
+
+/// The frozen inventory uses the archive's first-publication path.
+fn archive_member(published_path: &str) -> Result<&Path, String> {
+    use std::path::Component;
+    let member = Path::new(published_path)
+        .strip_prefix(ANCHORED_ARCHIVE_REL)
+        .map_err(|_| "Unsafe inventory path")?;
+    check(
+        !member.as_os_str().is_empty()
+            && member.components().all(|part| matches!(part, Component::Normal(_))),
+        "Unsafe inventory path",
+    )?;
+    Ok(member)
+}
 
 fn check(condition: bool, message: impl Into<String>) -> Result<(), String> {
     if condition {
@@ -132,16 +148,17 @@ fn git_show(spec: &str) -> Result<Vec<u8>, String> {
 pub fn verify_anchor(root: &Path) -> Result<usize, String> {
     let anchored = git_show(&format!("{ANCHOR_COMMIT}:migration_inventory.json"))?;
     check(
-        read_text(&root.join("migration_inventory.json"))?.into_bytes() == anchored,
+        read_bytes(&root.join(INVENTORY_REL))? == anchored,
         "First-publication inventory anchor mismatch",
     )?;
     let inventory: Value = serde_json::from_slice(&anchored).map_err(|e| e.to_string())?;
     let entries = inventory["files"].as_array().ok_or("anchored inventory has no files")?;
     for entry in entries {
-        let rel = str_of(&entry["path"], "inventory path")?;
+        let published = str_of(&entry["path"], "inventory path")?;
+        let member = archive_member(published)?;
         check(
-            Some(sha256_hex(&read_bytes(&root.join(rel))?).as_str()) == entry["sha256"].as_str(),
-            format!("First-publication archive anchor mismatch: {rel}"),
+            Some(sha256_hex(&read_bytes(&root.join(ARCHIVE_REL).join(member))?).as_str()) == entry["sha256"].as_str(),
+            format!("First-publication archive anchor mismatch: {published}"),
         )?;
     }
     Ok(entries.len())
@@ -151,8 +168,8 @@ pub fn verify_anchor(root: &Path) -> Result<usize, String> {
 /// are directories that hold a `CACHEDIR.TAG` file (the convention by which build tools mark
 /// their output caches, cargo's `target` among them): build output is not the record, can be
 /// many gigabytes, and is being rewritten while a build runs.
-fn walk_files(dir: &Path, repository_scan: bool, out: &mut Vec<PathBuf>) -> Result<(), String> {
-    if repository_scan && dir.join("CACHEDIR.TAG").is_file() {
+fn walk_files(dir: &Path, repository: Option<(&Path, &BTreeSet<String>)>, out: &mut Vec<PathBuf>) -> Result<(), String> {
+    if repository.is_some() && dir.join("CACHEDIR.TAG").is_file() {
         return Ok(());
     }
     let rd = match std::fs::read_dir(dir) {
@@ -165,11 +182,13 @@ fn walk_files(dir: &Path, repository_scan: bool, out: &mut Vec<PathBuf>) -> Resu
     for item in rd {
         let item = item.map_err(|e| e.to_string())?;
         let path = item.path();
-        if repository_scan && item.file_name() == ".git" {
-            continue;
+        if let Some((root, ignored)) = repository {
+            if item.file_name() == ".git" || is_git_ignored(root, &path, ignored) {
+                continue;
+            }
         }
         if path.is_dir() {
-            walk_files(&path, repository_scan, out)?;
+            walk_files(&path, repository, out)?;
         } else if path.is_file() {
             out.push(path);
         }
@@ -287,29 +306,22 @@ pub fn verify(root: &Path) -> Result<J, String> {
     let archive = root.join(ARCHIVE_REL);
     let run = archive.join("run");
     let archive_real = canonical(&archive)?;
-    let inventory = read_json(&root.join("migration_inventory.json"))?;
-    let mut paths: BTreeSet<String> = BTreeSet::new();
+    let inventory = read_json(&root.join(INVENTORY_REL))?;
+    let mut paths = BTreeSet::new();
     for entry in inventory["files"].as_array().ok_or("inventory has no files")? {
         let relative = str_of(&entry["path"], "inventory path")?;
-        let path = root.join(relative);
-        check(
-            std::fs::canonicalize(&path).map(|p| p.starts_with(&archive_real)).unwrap_or(false)
-                || (!path.exists() && path.starts_with(&archive)),
-            "Unsafe inventory path",
-        )?;
+        let path = archive.join(archive_member(relative)?);
+        check(canonical(&path)?.starts_with(&archive_real), "Unsafe inventory path")?;
         let data = read_bytes(&path)?;
         check(
             Some(data.len() as u64) == entry["bytes"].as_u64() && Some(sha256_hex(&data).as_str()) == entry["sha256"].as_str(),
             format!("Inventory mismatch: {relative}"),
         )?;
-        paths.insert(relative.to_string());
+        check(paths.insert(path), format!("Duplicate inventory path: {relative}"))?;
     }
     let mut files = Vec::new();
-    walk_files(&archive, false, &mut files)?;
-    let actual: BTreeSet<String> = files
-        .iter()
-        .map(|p| p.strip_prefix(&root).unwrap().components().map(|c| c.as_os_str().to_string_lossy()).collect::<Vec<_>>().join("/"))
-        .collect();
+    walk_files(&archive, None, &mut files)?;
+    let actual: BTreeSet<_> = files.into_iter().collect();
     check(paths == actual, "Imported file inventory is incomplete")?;
     let manifest_counts = [manifest(&archive)?, manifest(&run)?];
 
@@ -423,9 +435,9 @@ pub fn verify(root: &Path) -> Result<J, String> {
 
     // Reject accidental plaintext credentials without displaying candidate values.
     let mut everything = Vec::new();
-    walk_files(&root, true, &mut everything)?;
     let ignored = git_ignored_paths(&root)?;
-    for path in everything.iter().filter(|p| !is_git_ignored(&root, p, &ignored)) {
+    walk_files(&root, Some((&root, &ignored)), &mut everything)?;
+    for path in &everything {
         let name = path.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
         check(name != ".env" && name != ".env.local", "Credential file in repository")?;
         match std::fs::read(path) {

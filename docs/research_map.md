@@ -81,13 +81,13 @@ At the pinned baseline there are **101 tracked files**, including 76 preserved e
 
 | Area | Contents and role |
 |---|---|
-| Root and governance | `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, Apache-2.0 `LICENSE`, `.gitignore`, `.gitattributes`, `migration_inventory.json`. Small reviewed slices, preservation, source custody, explicit claims. |
+| Root and governance | `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, Apache-2.0 `LICENSE`, `.gitignore`, `.gitattributes`. Small reviewed slices, preservation, source custody, explicit claims. |
 | Lean setup | `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`. Lean 4.33.0; Lean core only; no Mathlib or other Lake packages. |
 | `lean4/` | Two modules: `PrimitiveDifference.lean` (26 theorem declarations), `MirrorNonIdentification.lean` (19). The latter imports the former. |
 | `scripts/` | `check_primitive_difference.py`, `mirror_models.py`, `verify_genesis_record.py`. Build/census, finite decoder enumeration, and offline archive verification. |
 | `tests/` | Two files containing ten tests: five archive custody/corruption cases and five mirror-model cases. |
 | `docs/` at baseline | Discussion transcript; migration record; PR review response; symmetric-difference report; mirror report; two source-bound Lean verification receipts. Seven files. This map is additional documentation. |
-| `evidence/seed_audit_2026-11-01/` | Frozen 76-file experiment and audit archive: exact protocol, 25 answers, nine histories, 25 requests and 25 responses, ledger/settings, checks, source-development snapshot, manifests. |
+| [DER-20 seed audit](../dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md) | Frozen 76-file experiment and audit archive with its migration inventory. It contains the exact protocol, 25 answers, nine histories, 25 requests and 25 responses, ledger, settings, historical checks, source-development snapshot, and manifests. |
 | `.github/workflows/` | Two CI jobs: offline archive plus Python tests; Lean build plus separate theorem-dependency censuses. |
 | Ignored local setup | `.venv` and `.lake` are working environment/build products, not mathematical evidence or imported legacy trees. |
 
@@ -124,7 +124,7 @@ The 45 declarations are not 45 independent discoveries. Some proofs use standard
 
 ### What the archived experiment established
 
-The [25-answer audit](../evidence/seed_audit_2026-11-01/audit.md) concerns one OpenRouter GPT-6.1 Sol run, organized into seven rounds and nine separate conversation histories. It records notation-sensitive baseline answers, compliant opaque-input answers, and conditional witnessing/persistence constructions. All four presentation-clarification replies overcorrected the scope of their earlier wording.
+The [25-answer audit](../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md) concerns one OpenRouter GPT-6.1 Sol run, organized into seven rounds and nine separate conversation histories. It records notation-sensitive baseline answers, compliant opaque-input answers, and conditional witnessing/persistence constructions. All four presentation-clarification replies overcorrected the scope of their earlier wording.
 
 Its strongest narrow mathematical result is inclusion-minimality of three axioms under a fixed deletion class, with countermodels for the deletions. It did not establish a globally minimal foundation, derive a physical universe, or show that anything is forced by an uninterpreted inscription. The prompt-development snapshot contains four retrieved turns, not a demonstrated verbatim origin of the entire final run sheet.
 

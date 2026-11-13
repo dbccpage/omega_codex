@@ -36,14 +36,15 @@ fn milestone4_papers_render() {
 #[test]
 fn wave_papers_render() {
     let (w1, w2) = (papers::wdp_wave1().unwrap(), papers::wdp_wave2().unwrap());
-    assert_eq!((w1.len(), w2.len()), (36, 25));
+    assert_eq!((w1.len(), w2.len()), (35, 24));
     check_shape(&w1, "dag/derivations/06_wdp/");
     check_shape(&w2, "dag/derivations/06_wdp/");
-    assert_eq!(front_matter_value(&w1[0], "id"), "TFQ-0536");
-    assert_eq!(front_matter_value(&w2[0], "id"), "TFQ-0537");
+    assert!(w1.iter().chain(&w2).all(|p| {
+        !matches!(front_matter_value(p, "id"), "TFQ-0536" | "TFQ-0537")
+    }));
     // the two waves name different files
     let names: BTreeSet<&String> = w1.iter().chain(&w2).map(|p| &p.rel_path).collect();
-    assert_eq!(names.len(), 61);
+    assert_eq!(names.len(), 59);
 }
 
 /// KNOWN DEFECT of the source tables, carried over unchanged: in the Python scripts some
@@ -68,6 +69,7 @@ fn der_and_tfq_papers_render_from_the_dag() {
     let der: Vec<&Paper> = papers.iter().filter(|p| p.rel_path.contains("/der_")).collect();
     let tfq: Vec<&Paper> = papers.iter().filter(|p| p.rel_path.contains("/tfq_")).collect();
     assert_eq!(tfq.len(), 24);
+    assert!(der.iter().all(|p| front_matter_value(p, "id") != "DER-20"));
     assert!(der.len() >= 80 && der.len() <= 86, "{}", der.len());
     check_shape(&papers, "dag/derivations/");
     for p in &papers {

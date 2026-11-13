@@ -1,12 +1,11 @@
 //! Adversarial checks of custody and prompt/answer association.
 use checks_g08::genesis_record as verifier;
+use checks_g08::genesis_record::{ANCHORED_ARCHIVE_REL, ARCHIVE_REL as ARCHIVE, INVENTORY_REL};
 use checks_g08::lean_mutation::TempDir;
 use checks_g08::pyjson::J;
 use codex_check_common::{repo_root, sha256_hex};
 use std::path::Path;
 use std::process::Command;
-
-const ARCHIVE: &str = "evidence/seed_audit_2026-11-01";
 
 fn copy_tree(from: &Path, to: &Path) {
     std::fs::create_dir_all(to).unwrap();
@@ -24,8 +23,8 @@ fn copy_tree(from: &Path, to: &Path) {
 /// A private copy of the evidence and the inventory; removed when the guard is dropped.
 fn copied_record() -> TempDir {
     let tmp = TempDir::new("genesis");
-    copy_tree(&repo_root().join("evidence"), &tmp.path().join("evidence"));
-    std::fs::copy(repo_root().join("migration_inventory.json"), tmp.path().join("migration_inventory.json")).unwrap();
+    copy_tree(&repo_root().join(ARCHIVE), &tmp.path().join(ARCHIVE));
+    std::fs::copy(repo_root().join(INVENTORY_REL), tmp.path().join(INVENTORY_REL)).unwrap();
     tmp
 }
 
@@ -42,10 +41,11 @@ fn regenerate_hashes(root: &Path) {
         }
         std::fs::write(&manifest, lines.join("\n") + "\n").unwrap();
     }
-    let inventory_path = root.join("migration_inventory.json");
+    let inventory_path = root.join(INVENTORY_REL);
     let mut inventory = J::parse(&verifier::read_text(&inventory_path).unwrap()).unwrap();
     for entry in inventory.get_mut("files").unwrap().as_arr_mut().unwrap() {
-        let data = std::fs::read(root.join(entry["path"].as_str().unwrap())).unwrap();
+        let published = Path::new(entry["path"].as_str().unwrap());
+        let data = std::fs::read(root.join(ARCHIVE).join(published.strip_prefix(ANCHORED_ARCHIVE_REL).unwrap())).unwrap();
         entry.set("bytes", data.len());
         entry.set("sha256", sha256_hex(&data));
     }
@@ -115,12 +115,26 @@ fn test_rehashed_archive_rejected_by_publication_anchor() {
 }
 
 #[test]
+fn test_inventory_line_endings_are_anchored() {
+    let root = copied_record();
+    let path = root.path().join(INVENTORY_REL);
+    let inventory = verifier::read_text(&path).unwrap();
+    let original = std::fs::read(&path).unwrap();
+    let crlf = inventory.replace('\n', "\r\n").into_bytes();
+    let changed = if original == crlf { inventory.into_bytes() } else { crlf };
+    assert_ne!(original, changed);
+    std::fs::write(path, changed).unwrap();
+    let err = verifier::verify_anchor(root.path()).unwrap_err();
+    assert!(err.contains("First-publication inventory anchor mismatch"), "{err}");
+}
+
+#[test]
 fn test_archive_reconstructs_from_first_publication() {
     let anchor = verifier::ANCHOR_COMMIT;
     let inventory: serde_json::Value =
         serde_json::from_slice(&git(&["show", &format!("{anchor}:migration_inventory.json")])).unwrap();
     let files = inventory["files"].as_array().unwrap();
-    let listed = git(&["ls-tree", "-r", "--name-only", anchor, "--", ARCHIVE]);
+    let listed = git(&["ls-tree", "-r", "--name-only", anchor, "--", ANCHORED_ARCHIVE_REL]);
     let mut archived: Vec<String> = String::from_utf8(listed).unwrap().lines().map(String::from).collect();
     let mut named: Vec<String> = files.iter().map(|e| e["path"].as_str().unwrap().to_string()).collect();
     archived.sort();
@@ -132,7 +146,8 @@ fn test_archive_reconstructs_from_first_publication() {
         let path = entry["path"].as_str().unwrap();
         let data = git(&["show", &format!("{anchor}:{path}")]);
         assert_eq!(Some(sha256_hex(&data).as_str()), entry["sha256"].as_str(), "{path}");
-        assert!(data == std::fs::read(repo_root().join(path)).unwrap(), "{path}: working copy differs from the anchor");
+        let member = Path::new(path).strip_prefix(ANCHORED_ARCHIVE_REL).unwrap();
+        assert!(data == std::fs::read(repo_root().join(ARCHIVE).join(member)).unwrap(), "{path}: working copy differs from the anchor");
     }
 }
 
