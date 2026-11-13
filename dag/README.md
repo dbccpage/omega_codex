@@ -6,6 +6,18 @@ This directory contains the machine-auditable directed acyclic graph ([`derivati
 2. **`OWED` (69 nodes, `OWE-01` through `OWE-63` and `OWE-110` through `OWE-116`; 64 of them open proof obligations)**: The original twelve are described here; later ones are described in their own node text. Explicit host substrate admissions (`S0`–`S5`), post-seal unfreezing mechanism choices (`M1`–`M3`), and open bridge obligations (`OWE-05` through `OWE-10` and `OWE-12` through `OWE-13`, covering `PG-R-GAP`, `N21` endogenous internal witness acquisition/invocation, `N19`–`N20` endogenous sheet-flip holonomy forcing and `n = 10` vs minimal `n = 3` carrier selection, `L1-R-RESIDUAL-TO-WEIGHTS` per-orbit weight selection and continuous $\mathbb{Q}/\mathbb{R}$ cochain extensions, `N23`/`N25`/`N26` infinite/continuum completion, `OQ-08` prose `WDP-CH01-D03` to pinned legacy `Represented`/`Horizon` bridge, and `N22` endogenous state-mutation repair under fixed-radius observation or bounded memory $|M| < 2^k$).
 3. **`IMAGINED` (10 nodes)**: Planned downstream Cosmos extensions still to come (`IMG-01` through `IMG-10`): higher $k$-simplex WDP cohomology, causal-diamond observer functors, $\ell_1$-to-$\ell_2$ Parseval phase bridge, finite quantum mechanics (Born rule, finite Gleason frame functions, CPTP channels), MUBs and entanglement, discrete Noether currents, finite lattice gauge sectors, simplicial Regge gravity, finite constructor theory, and self-hosting Cosmos metatheory.
 
+## Conceptual provenance beside the DAG
+
+[Mark I, Mark II, and witness before identification](../research/conceptual/mark_i_mark_ii_witness/README.md)
+preserves a historical Genesis note, its corrections, and an open conceptual
+question at the author's request. The
+[provenance record](../research/conceptual/mark_i_mark_ii_witness/provenance.json)
+links registry entry `L57-research-13/notes-mark-peirce` to documentation
+references on DER-01, DER-02, OWE-03, OWE-07, and DER-250. Those references supply
+context only: the note is not a theorem, a premise on a derivation edge, or a
+discharge of an OWED obligation. The original registry disposition remains
+historical evidence; the node and edge counts are unchanged.
+
 ## Lean 4.33.0 Inventory Bound to the DAG
 
 Counts on this page were recomputed from `derivation_dag.json` on 2026-11-11 at main `9e98e60` with wave T1 (DER-250..256) merged, plus DER-330's third-review fixes (OWE-110, +10 theorems), DER-331 (pointing floor, 41 theorems) and DER-332 (marked-neighbourhood graph, 34 theorems, with OWE-111..115), plus DER-335 (morphism classes), plus DER-333 (the beginning), plus DER-257–263 (wave T2a), plus DER-336 (finite Fisher form, 26 theorems, with OWE-116): 490 nodes (411 `DERIVED`, 69 `OWED`, 10 `IMAGINED`), 1536 edges (604 `requires_admission`), and a `lean_inventory` of 298 modules with 8805 theorems. `tests/test_dag_scope_counts.py` now fails when these figures, or the ones in `claim_hygiene_scope`, drift from the JSON. The table below is an older partial list of 57 modules, not the first 57 of the inventory, and its per-row theorem counts were not rechecked; the `lean_inventory` block of the JSON is the full list.
