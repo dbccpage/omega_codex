@@ -70,7 +70,7 @@ statements give the law under the hypothesis, and one failure where it has no so
 
 ## Finite check
 
-`cargo test --manifest-path code/rust/Cargo.toml --test spine_succession quadratic_path_sum`
+`cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test spine_succession quadratic_path_sum`
 runs seven tests in checked `i128` arithmetic. The carrier is the integer group ring of
 the cyclic group of order `n`, with `z` the generator.
 

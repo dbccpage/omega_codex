@@ -58,7 +58,7 @@ Step 4 (cases). For `n = 2h + 1` take `v = h + 1`, `t = a + a`; `odd_constant` s
 
 Step 5 (fixtures). The carrier laws of the two pair carriers are checked by normalising products and linear arithmetic. `four_units_no_shift` is a parity argument done by linear arithmetic. The remaining fixtures are decided by evaluation.
 
-**Rust verification.** `cargo test --manifest-path code/rust/Cargo.toml --test spine_succession quadratic_path_sum` runs seven tests in checked `i128` arithmetic, with the integer group ring of the cyclic group of order `n` as carrier: the general law for `n` up to 12 wherever the hypothesis holds; solvability of the hypothesis exactly when `n / gcd(n, 2a)` is odd, for `n` up to 24; the odd law for `n` up to 11; two, six and ten units; the failure at four units in the Gaussian image; the factor at three units in the Eisenstein image; refusal of invalid inputs. A mirror on finite instances, not a proof.
+**Rust verification.** `cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test spine_succession quadratic_path_sum` runs seven tests in checked `i128` arithmetic, with the integer group ring of the cyclic group of order `n` as carrier: the general law for `n` up to 12 wherever the hypothesis holds; solvability of the hypothesis exactly when `n / gcd(n, 2a)` is odd, for `n` up to 24; the odd law for `n` up to 11; two, six and ten units; the failure at four units in the Gaussian image; the factor at three units in the Eisenstein image; refusal of invalid inputs. A mirror on finite instances, not a proof.
 
 ## §3. Lean Correspondence
 
