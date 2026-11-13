@@ -16,10 +16,11 @@ fn data_file_has_documented_shape() {
 
 #[test]
 fn entry_counts_match_the_python_tables() {
-    // Counts of the two dictionaries at the time of conversion (412 ids each, same id set).
+    // 412 ids each at the time of conversion; 433 after the spine rung entries and DER-337 and
+    // OWE-117 (same id set in both).
     let c = data();
-    assert_eq!(c.adv1.len(), 412);
-    assert_eq!(c.adv2.len(), 412);
+    assert_eq!(c.adv1.len(), 433);
+    assert_eq!(c.adv2.len(), 433);
     assert_eq!(c.adv1.keys().collect::<Vec<_>>(), c.adv2.keys().collect::<Vec<_>>());
 }
 
@@ -31,7 +32,7 @@ fn data_file_bytes_match_the_conversion() {
     let lf: Vec<u8> = bytes.iter().copied().filter(|b| *b != b'\r').collect();
     assert_eq!(
         codex_check_common::sha256_hex(&lf),
-        "a85383d69cc31e1ba977200dffe9f33c27fee58a9eb76d4f63904306f148ec71"
+        "15fe1a904d294036b164d32a2e47dc33a7a6c428bf2bd2cef6fdbcbd0dd459dd"
     );
 }
 

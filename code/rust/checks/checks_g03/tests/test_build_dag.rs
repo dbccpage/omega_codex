@@ -33,8 +33,8 @@ fn rebuild_is_idempotent_and_keeps_the_node_set() {
     assert!(dag_text(&once) == dag_text(&twice), "a second rebuild changed the DAG");
     let report = rebuild_report(&before, &once);
     assert!(report.removed.is_empty() && report.added.is_empty(), "{:?} {:?}", report.removed, report.added);
-    assert_eq!(summary(&once).g("total_nodes").as_i64(), Some(509));
-    assert_eq!(summary(&once).g("total_edges").as_i64(), Some(1600));
+    assert_eq!(summary(&once).g("total_nodes").as_i64(), Some(511));
+    assert_eq!(summary(&once).g("total_edges").as_i64(), Some(1603));
     let again = rebuild_report(&once, &twice);
     assert!(again.changed.is_empty() && !again.inventory_changed && !again.edges_changed);
 }
