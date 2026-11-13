@@ -9,7 +9,8 @@
 //! (extracted from the Python sources, not retyped). A generator overwrites the papers it
 //! names under `dag/derivations/`; it does not check that the Lean modules, theorems or
 //! test paths a table names exist, and the fixed template sentences are prose, not checks.
-//! Every paper is rendered and checked before the first one is written.
+//! Curated derivations stay outside template generation. Every generated paper is
+//! rendered and checked before the first one is written.
 
 use crate::hygiene::{capitalize, fill, lf, search, substitute, uuid5_dns};
 use crate::pyjson::{self, J};
@@ -147,6 +148,9 @@ fn wave(table_text: &str, template_text: &str, second: bool) -> Result<Vec<Paper
     let template = lf(template_text);
     let mut out = Vec::new();
     for spec in table.at("papers").arr() {
+        if spec.at("curated") == &J::Bool(true) {
+            continue;
+        }
         let lean_mod = field(spec, "lean_mod")?;
         let (parents, children) = (spec.at("parents").str_list(), spec.at("children").str_list());
         let theorems = spec.at("theorems").str_list();
@@ -183,12 +187,12 @@ fn wave(table_text: &str, template_text: &str, second: bool) -> Result<Vec<Paper
     Ok(out)
 }
 
-/// The 36 WDP wave 1 papers of `dag/derivations/06_wdp/`.
+/// The generated WDP wave 1 papers of `dag/derivations/06_wdp/`.
 pub fn wdp_wave1() -> Result<Vec<Paper>, String> {
     wave(include_str!("../data/wdp_wave1_papers.json"), include_str!("../data/wdp_wave1_template.txt"), false)
 }
 
-/// The 25 WDP wave 2 (canonical chapter) papers of `dag/derivations/06_wdp/`.
+/// The generated WDP wave 2 (canonical chapter) papers of `dag/derivations/06_wdp/`.
 pub fn wdp_wave2() -> Result<Vec<Paper>, String> {
     wave(include_str!("../data/wdp_wave2_papers.json"), include_str!("../data/wdp_wave2_template.txt"), true)
 }
@@ -287,7 +291,6 @@ struct Render<'a> {
     parents: Vec<String>,
     children: Vec<String>,
     ledger_rows: Vec<String>,
-    /// `None` only for the node without a Lean module (DER-20).
     lean: (&'a str, String),
     lean_theorems: Vec<String>,
     tiers: &'a Tiers,
@@ -410,9 +413,6 @@ pub fn all_missing(root: &Path) -> Result<Vec<Paper>, String> {
                 return Err(format!("Expected DER-20 lean_module to be None in DAG, got {}", pyjson::py_repr(raw_mod)));
             }
             // The custody record is maintained alongside the frozen archive.
-            let rel_path = format!("dag/derivations/{stage}/der_{num:02}_{title_slug}.md");
-            let content = std::fs::read_to_string(root.join(&rel_path)).map_err(|e| format!("{rel_path}: {e}"))?;
-            out.push(Paper { rel_path, content: lf(&content) });
             continue;
         }
         let (lean, lean_theorems, node_tiers) = {

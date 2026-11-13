@@ -2,6 +2,7 @@
  "papers": [
   {
    "id": "TFQ-0537",
+   "curated": true,
    "code": "PGW-WDP-POINTED-APARTNESS",
    "title": "wdp-pointed-apartness",
    "filename": "tfq_0537_wdp_pointed_apartness.md",

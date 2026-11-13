@@ -115,6 +115,20 @@ fn test_rehashed_archive_rejected_by_publication_anchor() {
 }
 
 #[test]
+fn test_inventory_line_endings_are_anchored() {
+    let root = copied_record();
+    let path = root.path().join(INVENTORY_REL);
+    let inventory = verifier::read_text(&path).unwrap();
+    let original = std::fs::read(&path).unwrap();
+    let crlf = inventory.replace('\n', "\r\n").into_bytes();
+    let changed = if original == crlf { inventory.into_bytes() } else { crlf };
+    assert_ne!(original, changed);
+    std::fs::write(path, changed).unwrap();
+    let err = verifier::verify_anchor(root.path()).unwrap_err();
+    assert!(err.contains("First-publication inventory anchor mismatch"), "{err}");
+}
+
+#[test]
 fn test_archive_reconstructs_from_first_publication() {
     let anchor = verifier::ANCHOR_COMMIT;
     let inventory: serde_json::Value =

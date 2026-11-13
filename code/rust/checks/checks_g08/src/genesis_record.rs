@@ -148,7 +148,7 @@ fn git_show(spec: &str) -> Result<Vec<u8>, String> {
 pub fn verify_anchor(root: &Path) -> Result<usize, String> {
     let anchored = git_show(&format!("{ANCHOR_COMMIT}:migration_inventory.json"))?;
     check(
-        read_text(&root.join(INVENTORY_REL))?.into_bytes() == anchored,
+        read_bytes(&root.join(INVENTORY_REL))? == anchored,
         "First-publication inventory anchor mismatch",
     )?;
     let inventory: Value = serde_json::from_slice(&anchored).map_err(|e| e.to_string())?;
