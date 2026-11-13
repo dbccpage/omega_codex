@@ -12,6 +12,7 @@ receipt: "docs/wdp_path_sum_verification.json"
 parents:
   - "OWE-01"
   - "OWE-03"
+  - "OWE-118"
   - "TFQ-0550"
   - "DER-343"
 children:
@@ -74,12 +75,13 @@ All 15 theorems are in namespace `WitnessedDifference.PathSum`; their axioms are
 
 ## §4. Admissions and Neighbours
 
-Admissions named in the DAG: `S0_lean_core_host` (OWE-01), `S5_additive_cost_target` (OWE-03). The addition of amplitudes is a hypothesis of every statement (the carrier is a parameter); no admission id is minted for it.
+The DAG names `S0_lean_core_host` (OWE-01), `S5_additive_cost_target` (OWE-03), and `path_amplitude_carrier` (OWE-118). The general path sum takes `AmpCarrier` as a parameter. The integer fixtures instantiate it. The configuration list and the kernel are separate inputs.
 
 Edges:
 
 - from `OWE-01` (requires_admission): Lean 4.33 core is the host logic (S0_lean_core_host).
 - from `OWE-03` (requires_admission): the per-step cost behind the one-step amplitude is an input (S5_additive_cost_target).
+- from `OWE-118` (requires_admission): the amplitude carrier supplies the laws for adding path weights.
 - from `TFQ-0550` (derives): the sum is over the `FinitePath` of TFQ-0550 on the full step relation.
 - from `DER-343` (derives): `PhaseCarrier`, `pow`, `pathPhase` and `intPhases` are imported.
 - to `OWE-49` (motivates_bridge; OWED): only the sign is constructed; the quadratic law at odd `n` needs a carrier with a primitive root.

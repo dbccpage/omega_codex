@@ -3954,11 +3954,20 @@
     "DER-344": {
       "soundness": "Verified across 15 Lean theorems in WitnessedDifference.PathSum (axioms within propext and Quot.sound; no Classical.choice). amp_compose and amp_eq_sum_over_paths hold for every carrier with the stated laws, every list of configurations and every one-step amplitude; the product is not assumed commutative. The fixtures are decided on two configurations. Vulnerability: amp_compose is the associativity of a matrix product written without matrices, so its content is that the stated carrier laws suffice and that no law beyond them is used.",
       "prose_vs_code": "Node statement follows the module docstring and docs/wdp_path_sum.md. The reading of amp as a propagator and of the sum over the middle configuration as a completeness relation is marked as a reading and has no Lean statement. The correction to the study's row 6 (the single quadratic sum is zero at two units to the turn, the middle sum is not) came from a note supplied by the study's requester and is restated here only as far as the two decided fixtures go.",
-      "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. The carrier with its addition, the listed configurations and the one-step amplitude are inputs. The list may repeat or omit configurations; nothing says it enumerates a type. Not carried: a root of one other than -1, the quadratic composition law at odd n, stationarity, conservation, every limit.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target and path_amplitude_carrier (OWE-118). The listed configurations and the one-step amplitude are separate inputs. The list may repeat or omit configurations; nothing says it enumerates a type. Not carried: a root of one other than -1, the quadratic composition law at odd n, stationarity, conservation, every limit.",
       "missing_unit": "Unit: (1) A Lean statement that amp is unchanged when cfg is permuted; (2) a Lean fixture over a carrier with a fourth root of one showing the middle sum that depends on the ends.",
       "missing_integration": "Integration: (1) No theorem joins amp to the walk amplitude of TFQ-0615 or to a matrix power on a declared matrix type; (2) no theorem joins sign_linear_cancels to nontrivial_sum_zero of DER-175.",
       "missing_e2e": "End-to-End: (1) No standalone finite-check binary; the finite checks are the six unit tests of the Rust mirror; (2) no statement yet evaluates amp for a quadratic cost over a ring with a primitive root.",
       "missing_mutation": "Mutation: (1) The 14 statement mutants do not weaken the AmpCarrier laws one at a time; (2) no mutant changes through or the recursive case of amp."
+    },
+    "OWE-118": {
+      "soundness": "The path-sum proofs use AmpCarrier as a supplied structure. Its addition laws and their compatibility with the product are hypotheses. The integer fixtures instantiate those laws.",
+      "prose_vs_code": "OWE-118 names the AmpCarrier parameter of WitnessedDifference.PathSum. DER-344 records the dependency, and the configuration list and kernel remain separate parameters in the module and the written statement.",
+      "boundaries_assumptions": "This admission is scoped to the finite sum and composition in DER-344. The integer fixtures exercise commutative multiplication. The general proof uses only associativity and a unit for multiplication, with distributivity on both sides.",
+      "missing_unit": "Unit: (1) A finite matrix-valued fixture would exercise the carrier laws with a product whose factors need not commute.",
+      "missing_integration": "Integration: (1) A Lean comparison of the list-based sum with finite matrix multiplication over the same supplied carrier would expose where each law is used.",
+      "missing_e2e": "End-to-End: (1) A worked evaluation in a noncommutative carrier would cover list enumeration and composition in the same example.",
+      "missing_mutation": "Mutation: (1) To claim a minimal list of carrier laws, test necessity against a stated comparison class that drops individual laws."
     }
   },
   "ADV2_WDP_NODES": {
@@ -19943,7 +19952,7 @@
         "python_checks": [],
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 4,
+        "incoming_edge_count": 5,
         "outgoing_edge_count": 1
       },
       "missing_unit_tests": [
@@ -19961,6 +19970,34 @@
       "missing_mutation_tests": [
         "Mutants weakening the AmpCarrier laws one at a time.",
         "A mutant of through or of the recursive case of amp."
+      ]
+    },
+    "OWE-118": {
+      "id": "OWE-118",
+      "code": "ACT-PATH-AMPLITUDE-CARRIER",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "OWED",
+      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "title": "Amplitude addition for finite path sums over a supplied carrier",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 0,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A zero-kernel fixture for the empty configuration list would exercise both boundary branches of the consumer's finite sum."
+      ],
+      "missing_integration_tests": [
+        "The graph validator checks that DER-344 declares the admission and has the matching edge. A catalog-provider substitution case would exercise the same contract with the ID present but attributed to a different provider."
+      ],
+      "missing_end_to_end_tests": [
+        "An evaluation with matrix-valued step weights would check the order of multiplication when comparing the two finite sum implementations."
+      ],
+      "missing_mutation_tests": [
+        "The edge removal regression checks the consumer's dependency. Changing the carrier parameter to a structure with only one distributive law would test the proof's use of the opposite law."
       ]
     }
   }

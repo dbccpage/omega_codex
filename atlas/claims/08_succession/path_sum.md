@@ -1,9 +1,9 @@
 # DER-344 · The path sum on finite paths and its composition law
 
-Amplitudes of different paths are added. That rule is supplied: it is the
-addition of a carrier in which step amplitudes multiply and the product
-distributes over the sum. A list of middle configurations and a one-step
-amplitude are also supplied.
+The sum adds the weights of different paths under the supplied carrier laws
+recorded in OWE-118. Step weights multiply, path weights add, and the product
+distributes over addition on both sides. The construction also takes a list of
+middle configurations and a one-step amplitude.
 
 The amplitude between two configurations with `n` middle configurations
 is defined by summing over the middle configurations one at a time. It

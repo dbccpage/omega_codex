@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 518 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 416 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 96 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 519 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 416 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 97 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 416 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 217 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 71 open bridge obligations (OWE-05 through OWE-17)."
@@ -21,26 +21,26 @@
     ]
   },
   "summary": {
-    "total_nodes": 518,
+    "total_nodes": 519,
     "perfected_count": 416,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 96,
+    "non_perfected_count": 97,
     "bucket_counts": {
       "DERIVED": 432,
-      "OWED": 76,
+      "OWED": 77,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 431,
       "lean_partial": 3,
-      "lean_missing": 84,
+      "lean_missing": 85,
       "checks_present": 433,
-      "checks_missing": 85,
+      "checks_missing": 86,
       "gated_nodes": 155,
       "gated_execution_verified": 9,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 217,
-      "prose_documented": 518,
+      "prose_documented": 519,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 432
     },
@@ -574,7 +574,8 @@
     "OWE-201",
     "OWE-202",
     "OWE-350",
-    "DER-340"
+    "DER-340",
+    "OWE-118"
   ],
   "nodes": [
     {
@@ -54246,9 +54247,79 @@
       "admissions_and_bridges": {
         "unpriced_inputs_or_admissions": [
           "S0_lean_core_host",
-          "S5_additive_cost_target"
+          "S5_additive_cost_target",
+          "path_amplitude_carrier"
         ],
         "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-118",
+      "code": "ACT-PATH-AMPLITUDE-CARRIER",
+      "bucket": "OWED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Amplitude addition for finite path sums over a supplied carrier",
+      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Supplied host substrate admission (OWE-118). Functions as an admitted foundation rather than a derived theorem.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "docs/wdp_path_sum.md",
+            "dag/derivations/08_succession/der_344_path_sum_composition.md",
+            "atlas/claims/08_succession/path_sum.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "path_amplitude_carrier"
+        ],
+        "defines_admissions": [
+          "path_amplitude_carrier"
+        ],
         "open_bridge_dependencies": []
       }
     }

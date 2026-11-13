@@ -16,10 +16,10 @@ must be supplied for that sentence to be a theorem on the paths the chain alread
 
 ## Supplied
 
-- The rule that amplitudes of different paths add. It enters as the carrier `AmpCarrier`:
-  a `PhaseCarrier` (DER-343) with a zero and an addition that is associative and
-  commutative, over which the product distributes on both sides. The product is not
-  assumed commutative.
+- The DAG records the rule for adding weights of different paths as `OWE-118`
+  (`path_amplitude_carrier`). `AmpCarrier` extends `PhaseCarrier` (DER-343) with
+  associative, commutative addition with zero as identity. The product distributes
+  over addition on both sides, and zero annihilates the product on both sides.
 - The supplied list `cfg` gives the allowed middle configurations. Repeated entries
   contribute with multiplicity. The full step relation supplies the paths, and a zero
   kernel entry removes the corresponding step's contribution.

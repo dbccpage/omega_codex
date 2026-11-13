@@ -122,7 +122,7 @@ Relabelling sends paths forward and costs back. The totals obtained by these two
 
 The cost of a step is supplied under the additive-cost admission [OWE-03]. The phase carrier is also supplied. Over the integers, 1 and -1 are the phases with a positive full turn. The first gives a constant phase and the second gives the sign by parity of the action. A carrier with a primitive root for a larger period is owed [OWE-49].
 
-The path sum takes an amplitude carrier with commutative addition and multiplication that distributes over it on both sides. It also takes a list of configurations and a one-step kernel. For fixed ends and n middle configurations, it sums the products of the step amplitudes over every word of length n drawn from that list, with multiplicity. The construction uses the full step relation. A kernel may assign zero to a step to remove its contribution. When the step amplitude is a power of the unit phase, the product along a path equals its phase. The amplitude with m + n + 1 middle configurations is the sum over the declared list at the cut of the amplitude before it times the amplitude after it [DER-344].
+The path sum takes an amplitude carrier with commutative addition and multiplication that distributes over it on both sides [OWE-118]. It also takes a list of configurations and a one-step kernel. For fixed ends and n middle configurations, it sums the products of the step amplitudes over every word of length n drawn from that list, with multiplicity. The construction uses the full step relation. A kernel may assign zero to a step to remove its contribution. When the step amplitude is a power of the unit phase, the product along a path equals its phase. The amplitude with m + n + 1 middle configurations is the sum over the declared list at the cut of the amplitude before it times the amplitude after it [DER-344].
 
 On two configurations with signs and the squared difference as cost, the sum over the middle configuration is twice the sign of the direct step for every pair of ends. The single sums of the sign of y squared and of the sign of y both vanish. The stationary-action question for an odd period remains open here and requires a supplied carrier with the relevant root [OWE-49].
 
@@ -220,5 +220,6 @@ Every node cited on this page, as `dag/derivation_dag.json` records it. Place is
 | OWE-41 | OWED | Succession | Attainment of the unobstructed change-count bound for every loop-free well-formed target |  |  |  |
 | OWE-42 | OWED | Succession | Additivity of change cost per relation on states with two given names, and reachability by the r part |  |  |  |
 | OWE-49 | OWED | Presentation | A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n |  |  |  |
+| OWE-118 | OWED | Succession | Amplitude addition for finite path sums over a supplied carrier |  |  |  |
 | OWE-250 | OWED | Succession | Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories |  |  |  |
 | OWE-251 | OWED | Succession | Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations |  |  |  |
