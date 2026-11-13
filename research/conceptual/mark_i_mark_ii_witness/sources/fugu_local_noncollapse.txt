@@ -1,0 +1,66 @@
+**Yes — in the structural sense, on one commitment, at one declared price.** Reciprocity alone does not deliver it.
+
+## Disambiguate "noncollapse" first
+
+| Reading | Claim | Verdict |
+|---|---|---|
+| **Structural** | Constitution does not reduce to self-constitution; the relation is not idle | **Securable**, on the commitment below |
+| **Local numerical** | Within a single incidence, the occupants do not coincide | **Securable**, as a corollary — this is non-identity, not a count |
+| **Global cardinality** | The participants are exactly two | **Not securable.** Aggregating across incidences requires re-identification, which is withdrawn |
+
+Conflating the second and third rows is what makes noncollapse appear to demand identified relata. It demands only the second.
+
+## The commitment that does the work
+
+> **Local anti-co-occupancy.** In any single constitutive incidence, the constituting place and the constituted place are not occupied by the same participant.
+
+**Stating this as *role*-noncoincidence is insufficient, and the difference is decisive.** Distinct roles are routinely filled by one occupant — a self-employed payer and payee are two roles, one person. "The roles differ" is compatible with precisely the collapse being excluded. The exclusion must fall on **co-occupancy**, not on role-distinctness.
+
+As the external author's shorthand, let $C(x,y)$ mean *$x$ constitutes $y$ in one incidence*:
+
+- Reciprocity: $C(x,y) \Rightarrow C(y,x)$
+- Anti-co-occupancy: $\forall x\,\neg C(x,x)$
+
+If $C(x,y)$ obtains and $x = y$, substitution yields $C(x,x)$ — excluded. Hence $x \neq y$, and reciprocity reverses the orientation without merging the occupants.
+
+The operative property is **irreflexivity, not asymmetry**. Global asymmetry, $C(x,y) \Rightarrow \neg C(y,x)$, would prohibit reciprocity outright. A symmetric irreflexive relation is perfectly consistent; orientation is local and reversing, hierarchy is absent. And reciprocity alone permits collapse for an unglamorous reason: **a self-relation is trivially its own reverse.**
+
+## Clearing the three prohibitions
+
+| Prohibition | Why it is not engaged |
+|---|---|
+| **Independently identified participants** | The exclusion is a condition on the *form of an incidence*, not a fact about pre-sorted items. Occupants are individuated relationally, as fillers of non-co-occupiable places. The quantifier $\forall x$ is articulatory (**A**) and does not posit an internally surveyed domain. |
+| **Discriminatory ability** | Nothing tells the places apart. This is **C without D**: a constitutive exclusion, unexercised and undetected. Non-co-occupancy is not a difference anyone registers. |
+| **Third certifier** | The earlier off-diagonal-witness requirement was **epistemic** — needed to *attribute* exteriority. Noncollapse here is not attributed, found, or closed. **A third is required for certification, not for constitution.** |
+
+## Status: an addition, not a consequence
+
+This corrects a tempting shortcut. Anti-co-occupancy is **not** merely determinacy-as-exclusion relocated from witness to the relation. The dependency runs one way only:
+
+- Determinacy-as-exclusion says *some* exclusion is constitutive. Anti-co-occupancy **entails** it (it supplies a nonempty exclusion profile) but is **not entailed by** it — nothing in the general thesis selects *self-constitution* as the excluded case.
+- So a **yes** to the outstanding clarification is **necessary but not sufficient**. A **no** removes anti-co-occupancy along with **C**; a **yes** still leaves the selection to be declared.
+
+Classified by the earlier taxonomy: an **independent assumption** if "constitution" was neutral about self-constitution, or **additional definitional content** if constitution is defined as non-self-constituting. Same addition, two faces. Declaring it is mandatory either way.
+
+## The price
+
+Anti-co-occupancy requires that **"the same occupant in both places" be well-formed** — a primitive constitutive sameness at the structural level. This is strictly weaker than independently identified participants (no identification, no criteria available to anyone, no discrimination) but strictly stronger than nothing. If every constitutive identity condition is refused, noncollapse cannot be *stated*, let alone derived.
+
+<details>
+<summary><strong>Rivals, a variant, and minimality</strong></summary>
+
+**Rivals, each costing more.** *Non-substitutable contribution* requires comparing contributions — denied. *Mutual uncancellability* requires each pole to have "its own operations," i.e. partial independent individuation — unavailable once memory and procedure are withdrawn. *Sequential or positional priority* — denied outright. *Primitive numerical distinctness of relata* — posits distinctness as a brute fact about the participants rather than deriving it from the incidence-form; the difference from anti-co-occupancy is real but fine, and is exactly where the residual worry bites.
+
+**A variant with no saving.** One might make the exclusion *formational* rather than axiomatic: the constitutive nexus is a two-poled form, and co-occupancy is ill-formed rather than false. This either re-imports sameness (to say which configurations are ill-formed) or degenerates into naming the form "two-poled" — a relabeling, which is disallowed as a way of winning the point.
+
+**Minimality.** Within this argument, deleting anti-co-occupancy loses noncollapse and deleting nothing else does; the set is minimal under deletion **here**. No claim about a minimum ontology.
+
+**Indiscernibles.** "Nothing distinguishes them, so they are one" is unavailable — the identity of indiscernibles is comparison-based, and comparison is denied. But symmetry holds: its unavailability removes a defeater and supplies no positive result. Noncollapse comes from the declared exclusion or from nowhere.
+
+</details>
+
+---
+
+**Bounded finding.** Yes, structurally and locally: on the single explicit commitment of **local anti-co-occupancy** — constitutive exclusion located in the form of the incidence, not in the relata. It presupposes no identified participants, grants no discriminatory ability, and requires no certifier, because it is a condition on what the relation *is* rather than an achievement anyone brings off. It is an addition beyond determinacy-as-exclusion, not a corollary of it, and it buys local non-coincidence without buying cardinality.
+
+**Unresolved issue.** Whether the primitive sameness that anti-co-occupancy needs stays confined to the relation — or propagates outward and quietly re-individuates the participants the commitment was designed not to presuppose. Nothing stated settles this, and it is the same question as whether "distinctness without identification" is a stable position or a deferred one.

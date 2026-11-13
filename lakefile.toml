@@ -3,6 +3,7 @@ version = "0.1.0"
 defaultTargets = [
   "PrimitiveDifference",
   "MirrorNonIdentification",
+  "IncidenceIdentity",
   "ZeroEquivalence",
   "TorsorAndOperations",
   "MinimalSeparation",
@@ -44,6 +45,10 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "MirrorNonIdentification"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "IncidenceIdentity"
 srcDir = "lean4"
 
 [[lean_lib]]

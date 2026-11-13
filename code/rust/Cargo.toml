@@ -93,5 +93,9 @@ name = "spine_succession"
 path = "tests/spine/succession.rs"
 
 [[test]]
+name = "incidence_identity"
+path = "tests/spine/incidence_identity.rs"
+
+[[test]]
 name = "spine_information"
 path = "tests/spine/information.rs"

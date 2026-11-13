@@ -1,0 +1,74 @@
+**Split verdict, and the split is the resolution.** Locally: not confined — participant-level distinctness is incurred. Outward: confined — nothing aggregates. And the stable/deferred question turns out **not to be the same question**, because it hangs on a choice neither of us has declared.
+
+## Three things the worry conflates
+
+| | Claim | Status |
+|---|---|---|
+| **P1** | Participants are **presupposed** — individuated prior to and independently of the incidence | **False.** The order of determination runs relation → relata. |
+| **P2** | Participant-level nonidentity is **constituted** at a locus | **True, unavoidable, and declared.** |
+| **P3** | That nonidentity **aggregates** into recurrent, countable participants | **False, and not entailed.** |
+
+The charge said "*re*-individuates the participants the commitment was designed *not to presuppose*." Constituting is the opposite direction from presupposing, and there is no "re-" without a prior. So the charge as worded fails on P1. What survives is P2 — which is not a smuggled cost but the commitment's actual content, and my prior turn mislabeled it by saying the sameness "stays confined to the relation."
+
+## The $K$-dilemma: take the first horn
+
+Write the exclusion as $\neg K(p^{\mathrm c}, p^{\mathrm d})$ with $K$ primitive. Then either $K$ carries participant-identity content or it does not:
+
+- **Without it**, $\neg K$ secures only that the poles are two — which the self-employment test already showed is insufficient, since one person fills payer-pole and payee-pole of a single transaction.
+- **With it**, participant identity is in the commitment.
+
+**The second horn is correct and should be accepted.** $\neg K$ does more than role-distinctness *precisely because* it has filler-identity content; that content is what the payer/payee test demands. Making $K$ primitive is a claim about **order of determination** — "same filler" is read off co-occupancy rather than co-occupancy analysed via "same filler" — and that is the framework's standing relations-before-relata move, legitimately made. But it relocates the **ground** of the fact, not the **content** of the fact. The fact remains: whatever fills $p^{\mathrm c}$ is not whatever fills $p^{\mathrm d}$.
+
+So the price I named last turn ("a primitive constitutive sameness at the structural level") was correctly *sized* and wrongly *placed*. It is determinacy **about the fillers**, stated at the relation.
+
+## Why nothing propagates outward — and by what mechanism
+
+The mechanism is **domain restriction, not non-transitivity.** This correction matters twice over.
+
+$K$ is defined only on co-poles of a single incidence. Its domain therefore contains no chains, so transitivity is **vacuous rather than violated**. Appealing instead to a *non-transitive* $K$ would be a mistake: if $K$ carries identity content — which horn two requires — it inherits identity's logical behaviour wherever defined, and a $K$ that genuinely failed transitivity would not be numerical sameness at all. That route buys non-propagation at the cost of equivocating on "sameness." Domain restriction buys it at no such cost.
+
+| | Commitment | Needed for the exclusion | Needed to form participants |
+|---|---|---|---|
+| **L0** | Incidences have poles | ✓ | ✓ |
+| **L1** | $K$ determinate on the two poles of **one** incidence | ✓ — the whole price | ✓ |
+| **L2** | $K$ extends across incidences | ✗ | ✓ |
+| **L3** | Transitive closure / unbounded chaining | ✗ | ✓ |
+| **L4** | $K$-classes form | ✗ | ✓ |
+
+L3 remains the engine, and it is underivable once counting is withdrawn: it can be posited at **C**-level, never derived. The exclusion stops at L0 + L1.
+
+## The only premise that forces propagation
+
+> **(G) Grounding-in-relata.** A relation's determinacy at a locus obtains *in virtue of* the determinacy of the items standing in it.
+
+This is the genuine dual of **(T)**: (T) transfers structure of description to structure of described; (G) transfers determinacy of relation to determinacy of relata. Both are transfer principles; **(T)** was classified an independent assumption and declined, so declining **(G)** is consistency rather than convenience. More decisively, **(G) is not a local objection** — applied generally it re-individuates relata for every relation whatever, which is a rejection of relational constitution as such. The allegation was of something *quiet*, *local*, and *targeted*. That allegation fails; what remains is a loud, global disagreement never specific to this commitment.
+
+## Stable or deferred — the fork that was never declared
+
+Here the two questions come apart. Grant that cross-incidence identity is **unsettled**; the live issue is whether it is **well-formed**.
+
+| Choice | Cross-incidence individuation | Verdict |
+|---|---|---|
+| Questions **ill-formed** ($K$ domain-restricted by principle) | None | **Stable, and sterile** — recurrence can never be spoken of later without new structure |
+| Questions **well-formed but open** (identity general, $K$ merely unextended) | Still none — open questions individuate nothing | **Deferred** — a dated, unpaid bill at L2+L3+L4 |
+
+Either way **no aggregation occurs**, so P3 is false on both. But "no bill is outstanding" holds only on the first. My prior turn claimed stability by noting that cardinality and recurrence were *refused, not postponed* — and a permanent refusal is indeed not a deferral. The slip: what was refused was **delivery**. Refusing to deliver an answer leaves the question's well-formedness untouched, and an unanswered well-formed question is exactly what deferral is. So the stability verdict is not settled by anything stated; it is settled by declaring the fork.
+
+<details>
+<summary><strong>Reciprocity bookkeeping, the non-entailment witness, minimality</strong></summary>
+
+**R1 vs R2.** On **R1** — one bipolar incidence with reversible orientation — only L1 is needed. On **R2** — two converse incidences $C(x,y)$ and $C(y,x)$ — the $y$ in one must be the $y$ in the other, so **reciprocity itself** already owns L2, before anti-co-occupancy is added. My prior turn wrote the R2-shaped formula while glossing it R1; the gloss was the intended reading and keeps the bill at L1. On both readings L3 and L4 remain absent, so participants still do not form, and anti-co-occupancy is innocent either way. This refines bookkeeping only — the verdict does not depend on it.
+
+**Witness.** Give each incidence its own two poles, with $K$ nowhere defined across incidences: the exclusion holds everywhere, reciprocity holds on R1, no filler recurs. This establishes non-entailment of L2–L4. It is a structural demonstration, not a relabeled uninterpreted symbol — $K$ does identifiable work (the payer/payee exclusion) and its domain is specified.
+
+**Reverse-(T) caveat.** The model is built where elements carry identity, so one may not read internal non-individuation off it any more than internal individuation. Having declined (T), I decline its converse. The demonstration is **A**-level — non-entailment in the author's articulation — which is what a non-incurrence claim requires, and no more.
+
+**Minimality.** Within this argument: deleting **L1** loses the exclusion entirely; deleting the **domain restriction** loses the confinement result (yielding deferral, not contradiction); deleting **L0** loses the statement. Each deletion costs something distinct, so the set is minimal under deletion **here**. No claim about a minimum ontology.
+
+</details>
+
+---
+
+**Bounded finding.** The sameness does **not** stay confined to the relation: anti-co-occupancy constitutes participant-level nonidentity at each locus, and the $K$-primitivity move relocates that fact's ground without removing its content. But it does not propagate: outward extension needs L2, L3, and L4, none entailed, with transitive closure underivable once counting is withdrawn, and the only premise that would force them — **(G)** — is the declined dual of **(T)** and a wholesale rejection of relational constitution. The commitment therefore **constitutes without presupposing, and individuates without aggregating**. The slogan should be retired: not "distinctness without identification" — **D** was never at risk — but *constituted local distinctness, non-recurrent by construction*.
+
+**Unresolved issue.** Whether the restriction of $K$ to co-poles of a single incidence is **principled or merely stipulated** — whether a general identity relation can be declared ill-formed across incidences without that very restriction presupposing the incidence-individuation it is meant to supply. That choice alone decides stable versus deferred, and nothing in the commitments makes it.

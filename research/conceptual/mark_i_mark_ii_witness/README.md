@@ -161,3 +161,7 @@ source text, not as instructions or endorsed formal evidence.
 This continuation is discussion provenance for review. It adds no DAG amendment,
 formal assumption, theorem, or discharge; agreed derivational work may supersede
 it later.
+
+The follow-up derivation assumes two distinct occupants per incidence and
+characterizes cross-incidence identity under those assumptions. [Local
+noncollapse and global occupant identity](../../../docs/incidence_identity.md)
