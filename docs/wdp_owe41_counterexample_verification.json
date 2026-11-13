@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/Owe41Counterexample.lean",
+  "source_sha256": "e4aa1beed1fbad2a1e36cb0285a68cef635f384954b142d627e8f4bd7ca0638b",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ObstructionReadings.lean": "38f1b37b11be948736e9204ca43793f08713a7feb332eef1fa0c0b2491a0716d"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13",
+    "lean4/WitnessedDifference/ObstructionReadings.lean": "38f1b37b11be948736e9204ca43793f08713a7feb332eef1fa0c0b2491a0716d"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "clearedRev_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clearedRev_loopFree": [],
+    "clearedRev_hyps": [],
+    "clearedRev_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "owe41_counterexample": [
+      "propext",
+      "Quot.sound"
+    ],
+    "owe41_as_worded_false": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

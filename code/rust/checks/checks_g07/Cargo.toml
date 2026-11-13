@@ -159,6 +159,26 @@ path = "tests/test_check_discrete_fisher.rs"
 required-features = ["grp_c"]
 
 [[bin]]
+name = "check_succession_naturals"
+path = "src/bin/check_succession_naturals.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_check_succession_naturals"
+path = "tests/test_check_succession_naturals.rs"
+required-features = ["grp_c"]
+
+[[bin]]
+name = "check_source_coding"
+path = "src/bin/check_source_coding.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_check_source_coding"
+path = "tests/test_check_source_coding.rs"
+required-features = ["grp_c"]
+
+[[bin]]
 name = "check_admission_replay"
 path = "src/bin/check_admission_replay.rs"
 required-features = ["grp_c"]

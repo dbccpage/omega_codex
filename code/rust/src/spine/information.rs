@@ -1,0 +1,27 @@
+//! Rung 4. Information. One submodule per DAG node or node group; each names its
+//! DAG id, the Lean module it mirrors, and the legacy source it was ported from.
+pub mod probe_acquisition;
+pub mod binary_coding;
+pub mod circuit_counting;
+pub mod side_record_minimum;
+pub mod discrete_fisher;
+pub mod counting_account;
+pub mod recovery_two_moves;
+pub mod pair_scalars;
+pub mod source_coding;
+pub mod decoder_minimax;
+pub mod adaptive_query_budget;
+pub mod phase_multiplicity;
+pub mod representative_calibration;
+pub mod report_grounded_improvement;
+pub mod family_knowledge;
+pub mod observer_coverage;
+pub mod adjoint_probing;
+pub mod change_cost;
+pub mod triangle_blindness;
+pub mod record_and_fill_cost;
+pub mod functional_classification;
+pub mod local_observation;
+pub mod action_and_path_cost;
+pub mod detector_and_determination;
+pub mod window_capacity;

@@ -3391,6 +3391,42 @@
       "receipt": "docs/wdp_shadow_phase_blind_descent_verification.json"
     },
     {
+      "module": "Computation.SourceCoding",
+      "namespace": "OmegaCodex.Computation.SourceCoding.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.BinaryCoding"
+      ],
+      "receipt": "docs/computation_source_coding_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.SuccessionNaturals",
+      "namespace": "WitnessedDifference.SuccessionNaturals.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.Succession"
+      ],
+      "receipt": "docs/wdp_succession_naturals_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.Owe41Counterexample",
+      "namespace": "WitnessedDifference.Owe41Counterexample.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ObstructionReadings"
+      ],
+      "receipt": "docs/wdp_owe41_counterexample_verification.json"
+    },
+    {
       "module": "OmegaCodex.Presentation",
       "namespace": "OmegaCodex.Presentation.",
       "allowed_axioms": [

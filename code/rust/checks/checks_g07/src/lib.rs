@@ -35,6 +35,10 @@ pub mod check_minimum_hitting_set_retraction;
 pub mod check_orbit_periodicity_census;
 #[cfg(feature = "grp_c")]
 pub mod check_pointing_floor;
+#[cfg(feature = "grp_c")]
+pub mod check_source_coding;
+#[cfg(feature = "grp_c")]
+pub mod check_succession_naturals;
 
 #[cfg(feature = "grp_d")]
 pub mod lean_mutation;

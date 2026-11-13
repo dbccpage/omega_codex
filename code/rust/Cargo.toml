@@ -87,3 +87,11 @@ opt-level = 2
 
 [profile.dev.package.checks_g03]
 opt-level = 2
+
+[[test]]
+name = "spine_succession"
+path = "tests/spine/succession.rs"
+
+[[test]]
+name = "spine_information"
+path = "tests/spine/information.rs"
