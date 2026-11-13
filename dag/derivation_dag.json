@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 432 derived results (checked by 9377 constructive Lean 4.33.0 theorems across 316 modules with 100% theorem coverage and Rust check programs), 77 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 433 derived results (checked by 9395 constructive Lean 4.33.0 theorems across 317 modules with 100% theorem coverage and Rust check programs), 77 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 71 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 519-node derivation DAG is explicitly typed as DERIVED (432), OWED (77), or IMAGINED (10), all 9377 theorems across 316 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 520-node derivation DAG is explicitly typed as DERIVED (433), OWED (77), or IMAGINED (10), all 9395 theorems across 317 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 432,
+      "count": 433,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3213,6 +3213,16 @@
       "source": "lean4/WitnessedDifference/PathSum.lean",
       "receipt": "docs/wdp_path_sum_verification.json",
       "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.QuadraticPathSum",
+      "source": "lean4/WitnessedDifference/QuadraticPathSum.lean",
+      "receipt": "docs/wdp_quadratic_path_sum_verification.json",
+      "theorems_checked": 18,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -37153,6 +37163,64 @@
           "atlas/claims/08_succession/path_sum.md"
         ]
       }
+    },
+    {
+      "id": "DER-345",
+      "code": "ACT-QUADRATIC-MIDDLE-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four",
+      "statement": "In lean4/WitnessedDifference/QuadraticPathSum.lean (new statements for the fifth slice of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.PathSum (DER-344), whose AmpCarrier, sum and its list laws, sq and intAmps are used, and through it PhaseCarrier and pow of DER-343; formal statements on declared finite lists; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a limit or an equation of motion). Supplied and not derived: the quadratic cost a ((x - x0)^2 + (x2 - x)^2) with integers a, x0, x2; the carrier AmpCarrier in which amplitudes add (path_amplitude_carrier, OWE-118), whose product is not assumed commutative; in the general statements an element z with pow z n = one. No statement says z is primitive. (1) Integer phase. iph z n k is pow z of the residue of the integer k modulo n. Adding a multiple of n to k does not change it (iph_add_turns), and with n > 0 and pow z n = one it sends sums to products (iph_add). (2) Shift. A sum over a list respects equality on the members of the list (sum_congr_mem). The sum of f ((x + 1) mod (n + 1)) over x < n + 1 is the sum of f (sum_shift_one). For g : Int -> A with g (y + n) = g y for all y, the sum over x < n of g (x + c) is the sum of g x, for a natural number c (sum_shift) and for an integer c with n > 0 (sum_shift_int). (3) The law. Two integer identities (quad_algebra, square_period, odd_constant) carry the algebra. General form (quadratic_middle_sum_general): if n > 0, pow z n = one and integers v, t satisfy a ((v + v - 1) + (v + v - 1)) = n t, then the sum over x < n of iph (a ((x - x0)^2 + (x2 - x)^2)) equals iph (a (v v + v v - (v + v) + 1) (x2 - x0)^2) times the sum over y < n of iph (a (y y + y y)). The second factor does not contain x0 or x2. Odd case (quadratic_middle_sum): for n = h + h + 1 the first factor is iph (a (h + 1) (x2 - x0)^2), and h + 1 is the inverse of 2 modulo n. Two units (two_units_middle_sum): for n = 2 the first factor is iph (a (x2 - x0)^2). (4) Fixtures. The Gaussian integers are built as pairs of integers with gi = (0, 1) and pow gi 4 = one (gauss, gi_turn). With n = 4 and a = 1 no integers v, t satisfy the hypothesis (four_units_no_shift), and the middle sum with ends 0 and x2 is (0, 0) for x2 in [0, 2] and (0, 4) for x2 in [1, 3] (four_units_middle_sum), so its size depends on the ends. The Eisenstein integers are built as pairs with ew = (0, 1) and pow ew 3 = one (eisenstein, ew_turn); at n = 3 and a = 1 the second factor is (-1, -2) (three_units_factor), and the law holds for all integer ends with that factor (three_units_middle_sum). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the quadratic cost is an input); path_amplitude_carrier (OWE-118). Witnessed in the Rust mirror only, not Lean statements: for n up to 24 and |a| at most n the hypothesis has a solution v exactly when n / gcd(n, 2a) is odd; the general law on the integer group ring of the cyclic group for n up to 12. Compared and not imported: DER-175 nontrivial_sum_zero; DER-107 stationary_iff_variation (stationarity on integer polynomial weights; no theorem joins it to the factor in front). OPEN/OWED, not carried: a carrier with a primitive root for general n (OWE-49); the converse of the hypothesis and the vanishing of the middle sum for ends of one parity when n / gcd(n, 2a) is even, beyond the fixture at four units; the size of the second factor; any statement that the path through the midpoint is stationary; a conserved count and every limit.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "path_amplitude_carrier"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/QuadraticPathSum.lean",
+        "lean_module": "WitnessedDifference.QuadraticPathSum",
+        "receipt_json": "docs/wdp_quadratic_path_sum_verification.json",
+        "lean_theorems": [
+          "iph_add_turns",
+          "iph_add",
+          "sum_congr_mem",
+          "sum_shift_one",
+          "sum_shift",
+          "sum_shift_int",
+          "quad_algebra",
+          "square_period",
+          "quadratic_middle_sum_general",
+          "odd_constant",
+          "quadratic_middle_sum",
+          "two_units_middle_sum",
+          "gi_turn",
+          "four_units_no_shift",
+          "four_units_middle_sum",
+          "ew_turn",
+          "three_units_factor",
+          "three_units_middle_sum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_quadratic_path_sum.md",
+          "dag/derivations/08_succession/der_345_quadratic_middle_sum.md",
+          "atlas/claims/08_succession/quadratic_path_sum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/quadratic_path_sum.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -46917,6 +46985,36 @@
       "to": "DER-344",
       "kind": "requires_admission",
       "note": "AmpCarrier supplies commutative addition with zero, two-sided distributivity and zero annihilation over PhaseCarrier (path_amplitude_carrier)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-345",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-345",
+      "kind": "requires_admission",
+      "note": "the quadratic per-step cost is an input (S5_additive_cost_target)."
+    },
+    {
+      "from": "OWE-118",
+      "to": "DER-345",
+      "kind": "requires_admission",
+      "note": "the sums are taken in an AmpCarrier (path_amplitude_carrier)."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-345",
+      "kind": "derives",
+      "note": "AmpCarrier, sum and its list laws, sq and intAmps are imported; the middle sum is the one-middle-configuration amplitude for the quadratic cost."
+    },
+    {
+      "from": "DER-345",
+      "to": "OWE-49",
+      "kind": "motivates_bridge",
+      "note": "the law is stated for any element with a full turn; carriers are built only for three and four units, and a primitive root for general n is owed."
     }
   ],
   "admissions_catalog": {

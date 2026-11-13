@@ -18,3 +18,4 @@ sources. The claim pages link back to the source material they use.
 | DER-341 | [Adapter gate for the seven Rust witness tags](06_wdp/witness_role_adapter_gate.md) |
 | DER-343 | [Action on finite paths: pairing, additivity and phase](08_succession/path_action.md) |
 | DER-344 | [The path sum on finite paths and its composition law](08_succession/path_sum.md) |
+| DER-345 | [The middle sum for the quadratic cost](08_succession/quadratic_path_sum.md) |
