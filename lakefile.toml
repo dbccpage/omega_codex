@@ -382,7 +382,8 @@ roots = [
   # Where action first appears, slice 4 (DER-344): the path sum over the finite paths of
   # Succession and its composition law; core only, imports PathAction only.
   "WitnessedDifference.PathSum",
-  "WitnessedDifference.PathSumExtensions"
+  "WitnessedDifference.PathSumExtensions",
+  "WitnessedDifference.QuadraticPathSum"
 ]
 
 [[lean_lib]]

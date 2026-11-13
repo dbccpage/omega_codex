@@ -3969,6 +3969,15 @@
       "missing_e2e": "End-to-End: (1) A worked evaluation in a noncommutative carrier would cover list enumeration and composition in the same example.",
       "missing_mutation": "Mutation: (1) To claim a minimal list of carrier laws, test necessity against a stated comparison class that drops individual laws."
     },
+    "DER-347": {
+      "soundness": "Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_general holds for every carrier with the stated laws and every element with a full turn at n; the product is not assumed commutative and z is not assumed primitive. The proof is a shift of the summation variable by v (x2 - x0) plus three integer identities checked by normalising products and linear arithmetic. Vulnerability: when z is not primitive, or the carrier has zero divisors, the second factor may be zero and the law then says only that both sides vanish; the fixture at three units shows it is not zero there.",
+      "prose_vs_code": "Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target, path_amplitude_carrier. The cost is quadratic with integer coefficient a and integer ends; the sum runs over the residues 0 to n - 1. Not carried: a primitive root for general n (OWE-49), the converse of the hypothesis, the vanishing by parity when the hypothesis fails, the size of the second factor, stationarity, conservation, every limit.",
+      "missing_unit": "Unit: (1) A Lean statement that the hypothesis has a solution exactly when n / gcd(n, 2a) is odd; (2) a Lean statement that the second factor times its conjugate is a stated integer, for a carrier with a conjugation.",
+      "missing_integration": "Integration: (1) No theorem writes the middle sum as amp 1 of DER-344 with the kernel iph (a (y - x)^2); (2) no theorem joins the factor in front to stationary_iff_variation of DER-107.",
+      "missing_e2e": "End-to-End: (1) No standalone finite-check binary; the finite checks are the seven unit tests of the Rust mirror; (2) the Rust mirror uses the group ring of the cyclic group, not the cyclotomic integers, except at three and four units.",
+      "missing_mutation": "Mutation: (1) The 15 statement mutants do not mutate the definition of iph; (2) no mutant weakens the period hypothesis of sum_shift, since removing a hypothesis by name is excluded."
+    },
     "DER-345": {
       "soundness": "The seven results use the amplitude carrier of DER-344. The odd-period formula extracts a phase factor but leaves the remaining quadratic sum unevaluated.",
       "prose_vs_code": "The written statement matches the complete residue list in odd_quadratic_path_sum and the explicit Gaussian-integer kernel at period four.",
@@ -20016,6 +20025,38 @@
       ],
       "missing_mutation_tests": [
         "The edge removal regression checks the consumer's dependency. Changing the carrier parameter to a structure with only one distributive law would test the proof's use of the opposite law."
+      ]
+    },
+    "DER-347": {
+      "id": "DER-347",
+      "code": "ACT-QUADRATIC-MIDDLE-SUM",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four",
+      "current_coverage": {
+        "lean_theorems_count": 18,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement that the hypothesis is solvable exactly when n / gcd(n, 2a) is odd.",
+        "A Lean statement of the size of the second factor in a carrier with a conjugation."
+      ],
+      "missing_integration_tests": [
+        "A theorem writing the middle sum as amp 1 of DER-344.",
+        "A theorem joining the factor in front to stationary_iff_variation of DER-107."
+      ],
+      "missing_end_to_end_tests": [
+        "A standalone finite-check binary for the module.",
+        "A mirror in the cyclotomic integers for units other than three and four."
+      ],
+      "missing_mutation_tests": [
+        "A mutant of the definition of iph.",
+        "A mutant weakening the period hypothesis of sum_shift."
       ]
     },
     "DER-345": {
