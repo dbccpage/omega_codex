@@ -3389,6 +3389,30 @@
     "WitnessedDifference.ClassicalCorner"
    ],
    "receipt": "docs/wdp_shadow_phase_blind_descent_verification.json"
+  },
+  {
+   "module": "WitnessedDifference.PresentationIdentity",
+   "namespace": "WitnessedDifference.PresentationIdentity.",
+   "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "imports": [
+    "WitnessedDifference.FamilyClosureNaturality"
+   ],
+   "receipt": "docs/wdp_presentation_identity_verification.json"
+  },
+  {
+   "module": "Computation.ReachCertificate",
+   "namespace": "OmegaCodex.Computation.ReachCertificate.",
+   "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "imports": [
+    "Computation.Rewriting"
+   ],
+   "receipt": "docs/computation_reach_certificate_verification.json"
   }
  ]
 }

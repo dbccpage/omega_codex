@@ -23,7 +23,14 @@
 //! both are present) with a path under `code/rust/src/`, and tier files under
 //! `code/rust/tests/<tier>/` or `code/rust/tests/port/`. For a Rust oracle the unit file
 //! must mention its module path with `::` separators (or, for a nested module, the parent
-//! path), the counterpart of the dotted Python path.
+//! path), the counterpart of the dotted Python path. Tier files may also be the tests of a
+//! check crate, `code/rust/checks/<crate>/tests/`.
+//!
+//! A gap is not an error. A paper whose Python oracle computed nothing and was never ported
+//! declares `rust_oracle: "NONE_YET"` together with a non-empty `rust_oracle_gap: "..."`
+//! saying why. The audit skips the oracle-file and unit-reference checks for that paper, lists
+//! it under "Oracle gaps (no Rust check yet)" and counts it; the paper is not verified by an
+//! oracle. `NONE_YET` without a reason is an error.
 
 use crate::jsonw::J;
 use crate::jsonx::{self, chars, find_all, find_first, lit_at, py_repr_str, skip_ws, text_of, word_at};
@@ -390,12 +397,19 @@ pub fn audit_single_paper_text(
         }
     }
 
-    // 6. Oracle existence and domain-specificity
-    let oracle = key_quoted(&fm, "rust_oracle:")
+    // 6. Oracle existence and domain-specificity (or a declared gap)
+    let declared_gap = key_quoted(&fm, "rust_oracle:").as_deref() == Some(ORACLE_GAP);
+    if declared_gap && oracle_gap_reason(content).is_none() {
+        errors.push(format!(
+            "{paper_name}: rust_oracle \"{ORACLE_GAP}\" needs a non-empty rust_oracle_gap reason"
+        ));
+    }
+    let oracle = if declared_gap { None } else { key_quoted(&fm, "rust_oracle:") }
         .map(|p| ("rust_oracle", p))
         .or_else(|| key_quoted(&fm, "python_oracle:").map(|p| ("python_oracle", p)));
     let mut oracle_rel = String::new();
     match oracle {
+        None if declared_gap => {}
         None => errors.push(format!("{paper_name}: Missing 'rust_oracle' (or 'python_oracle') in YAML frontmatter")),
         Some((key, rel)) => {
             if !root.join(&rel).is_file() {
@@ -426,9 +440,9 @@ pub fn audit_single_paper_text(
         };
         let prefixes =
             [format!("code/python/tests/{tier}/"), format!("code/rust/tests/{tier}/"), "code/rust/tests/port/".to_string()];
-        if !prefixes.iter().any(|p| tier_rel.starts_with(p)) {
+        if !prefixes.iter().any(|p| tier_rel.starts_with(p)) && !is_check_crate_test(&tier_rel) {
             errors.push(format!(
-                "{paper_name}: test_tiers.{tier} '{tier_rel}' must reside under '{}', '{}' or '{}'",
+                "{paper_name}: test_tiers.{tier} '{tier_rel}' must reside under '{}', '{}', '{}' or 'code/rust/checks/<crate>/tests/'",
                 prefixes[0], prefixes[1], prefixes[2]
             ));
         }
@@ -446,6 +460,26 @@ pub fn audit_single_paper_text(
     }
 
     (errors, theorems_verified)
+}
+
+/// The `rust_oracle` value of a paper that has no Rust check yet.
+pub const ORACLE_GAP: &str = "NONE_YET";
+
+/// The reason a paper gives for its oracle gap, when it declares `rust_oracle: "NONE_YET"`
+/// with a non-empty `rust_oracle_gap`.
+pub fn oracle_gap_reason(content: &str) -> Option<String> {
+    let fm = chars(content); // the frontmatter comes first and key_quoted takes the first match
+    if key_quoted(&fm, "rust_oracle:").as_deref() != Some(ORACLE_GAP) {
+        return None;
+    }
+    key_quoted(&fm, "rust_oracle_gap:").filter(|r| !r.trim().is_empty())
+}
+
+/// A test file of a check crate: `code/rust/checks/<crate>/tests/<file>.rs`.
+fn is_check_crate_test(rel: &str) -> bool {
+    let Some(rest) = rel.strip_prefix("code/rust/checks/") else { return false };
+    let parts: Vec<&str> = rest.split('/').collect();
+    parts.len() == 3 && !parts[0].is_empty() && parts[1] == "tests" && parts[2].ends_with(".rs")
 }
 
 /// The DAG nodes keyed by id.
@@ -481,10 +515,14 @@ pub fn audit_papers(root: &Path) -> (i32, String) {
     let mut errors: Vec<String> = Vec::new();
     let mut total = 0usize;
     let mut modules_verified: BTreeSet<String> = BTreeSet::new();
+    let mut gaps: Vec<(String, String)> = Vec::new();
     for path in &files {
         let name = path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
         match read_text(path) {
             Ok(text) => {
+                if let Some(reason) = oracle_gap_reason(&text) {
+                    gaps.push((name.clone(), reason));
+                }
                 let (errs, n) = audit_single_paper_text(&name, &text, &by_id, root, &mut modules_verified);
                 errors.extend(errs);
                 total += n;
@@ -501,13 +539,22 @@ pub fn audit_papers(root: &Path) -> (i32, String) {
         return (1, out);
     }
     out.push_str("\nAUDIT PASSED:\n");
-    out.push_str(&format!("  - Verified papers: {}\n", files.len()));
+    out.push_str(&format!("  - Papers audited: {}\n", files.len()));
+    out.push_str(&format!("  - Papers with a Rust oracle: {}\n", files.len() - gaps.len()));
+    out.push_str(&format!("  - Oracle gaps (no Rust check yet): {}\n", gaps.len()));
     out.push_str(&format!("  - Verified Lean modules: {}\n", modules_verified.len()));
     out.push_str(&format!("  - Verified Lean theorems: {total}\n"));
     out.push_str(
         "  - All structural sections, DAG bindings, domain-bound oracles, \
-         Pillar 3 test_tiers, and Claim Hygiene tokens strictly satisfied.\n",
+         Pillar 3 test_tiers, and Claim Hygiene tokens strictly satisfied, except that the \
+         oracle gaps below have no oracle.\n",
     );
+    if !gaps.is_empty() {
+        out.push_str("\nOracle gaps (no Rust check yet):\n");
+        for (name, reason) in &gaps {
+            out.push_str(&format!("  [GAP] {name}: {reason}\n"));
+        }
+    }
     (0, out)
 }
 

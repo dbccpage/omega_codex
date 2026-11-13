@@ -17,3 +17,10 @@ lean4/OmegaCodex/** -text
 # Preserve migrated atlas/ and education/ bytes across checkouts.
 atlas/** -text -whitespace
 education/** -text -whitespace
+
+# Preserve receipt-bound committed bytes; do not renormalize historical files.
+lean4/** -text
+code/rust/** -text
+docs/*.json -text
+docs/**/*.json -text
+dag/derivation_dag.json -text
