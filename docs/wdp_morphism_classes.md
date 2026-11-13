@@ -5,12 +5,12 @@ Receipt: `docs/wdp_morphism_classes_verification.json` (34 theorems; 25 use no a
 `propext` and `Quot.sound`, through `decide` on `Fin 3`, `simp_all` on `Bool` cases, and the
 statements that depend on them, and 1 uses `Quot.sound` alone, through function
 extensionality).
-Mutations: `tests/test_morphism_classes_mutations.py` (30 statement mutants that must fail
+Mutations: `code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs` (30 statement mutants that must fail
 to compile; each mutated statement is also refuted inside the mutant by a named
 counterexample, and a witness that uses a placeholder is rejected).
-Finite check: `scripts/check_morphism_classes.py`, label FINITE_COMPUTATION, with
-`tests/test_check_morphism_classes.py`. It enumerates all 32 candidates, all 32 classes and
-all objects of carrier size at most 3 in Python, independently of Lean and of the legacy
+Finite check: `code/rust/checks/checks_g08/src/bin/check_morphism_classes.rs`, label FINITE_COMPUTATION, with
+`code/rust/checks/checks_g08/tests/test_check_morphism_classes.rs`. It enumerates all 32 candidates, all 32 classes and
+all objects of carrier size at most 3 in Rust, independently of Lean and of the legacy
 sweep.
 
 Source: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, file

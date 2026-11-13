@@ -18,12 +18,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch4.report_fiber_decoder_iff"
   - "WitnessedDifference.WdpBatch4.event_multiset_loses_final_state"
   - "WitnessedDifference.WdpBatch4.final_state_loses_occurrence_count"
-python_oracle: "code/python/src/wdp/observer_completion.py"
+rust_oracle: "code/rust/src/wdp/observer_completion.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_observer_completion_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/modules.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

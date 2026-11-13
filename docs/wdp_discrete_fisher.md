@@ -3,9 +3,8 @@
 Module: `lean4/WitnessedDifference/DiscreteFisher.lean`, DAG node DER-336.
 Receipt: `docs/wdp_discrete_fisher_verification.json` (32 theorems; 3 use no axiom, 4 use
 `propext`, 25 use `propext` and `Quot.sound`).
-Finite check: `code/rust/checks/discrete_fisher` (Rust, label FINITE_COMPUTATION), which
-reproduces every count of `scripts/check_discrete_fisher.py` and adds the cross-multiplied
-comparison. The Python script stays until the Rust port of the repository removes it.
+Finite check: `code/rust/checks/checks_g07/src/check_discrete_fisher.rs` (binary
+`check_discrete_fisher`), label FINITE_COMPUTATION.
 Owed: OWE-116.
 
 This is the fourth slice of the study "Three action principles, one witness?" (2026-11-12).
@@ -52,7 +51,7 @@ Readings chosen here, each a declared assumption:
    the first-order change of 4 times the sum per unit change of `rho j` is
    -4 (second difference of a at j) / a_j. The two coefficients and their cross-multiplied
    link are Lean statements (statement 7); the quotient as a fraction is computed by the Rust
-   check `code/rust/checks/discrete_fisher`.
+   check `checks_g07::check_discrete_fisher`.
 4. `mid_exact`: (b^2 - a^2)^2 = (b - a)^2 (a + b)^2. Dividing the squared difference of two
    neighbouring rho values by the square of the mean of their square roots gives
    4 (b - a)^2 with no remainder.
@@ -103,10 +102,8 @@ states no limit in which the remainders vanish.
 
 ## Finite check
 
-`cargo run --release --manifest-path code/rust/checks/discrete_fisher/Cargo.toml`, exact
-rationals (the counts below are the same as those of `python3 scripts/check_discrete_fisher.py`,
-except the cross-multiplied lines, which only the Rust check computes). Rings of
-N = 3, 4, 5, 6 points with entries 1, 2, 3: 1080 rings.
+`cargo run --offline --release --manifest-path code/rust/Cargo.toml -p checks_g07 --bin check_discrete_fisher`,
+exact fractions. Rings of N = 3, 4, 5, 6 points with entries 1, 2, 3: 1080 rings.
 
 - Ring step: 29970 cases (ring, site, move), 0 failures of
   G(a + e at j) - G(a) = -2 e (second difference) + 2 e^2.
@@ -124,11 +121,11 @@ N = 3, 4, 5, 6 points with entries 1, 2, 3: 1080 rings.
 
 ## Mutations
 
-`tests/test_discrete_fisher_mutations.py`, 9 mutants, each fails to compile; 8 of them are
+`code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs`, 9 mutants, each fails to compile; 8 of them are
 also refuted in the mutant file by concrete integers. The docstring of the test lists the
 variants left out because the changed statement is still true.
 
-`code/rust/checks/discrete_fisher/tests/mutations.rs`, 6 mutants of the statement-7
-theorems, gated by `OMEGA_TEST_LEAN_MUTATIONS=1`: each fails to compile, and each is refuted
-in the mutant file by concrete integers applied to the mutated theorem. Run with
-`OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --release --manifest-path code/rust/checks/discrete_fisher/Cargo.toml`.
+The same suite holds 6 further mutants (M10 to M15), one for each statement-7 theorem: each fails
+to compile, and each is refuted in the mutant file by concrete integers applied to the mutated
+theorem. 15 mutants in all. Run with
+`OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_discrete_fisher_mutations`.

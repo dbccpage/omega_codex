@@ -18,12 +18,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch5.gaussian_int_one_plus_i_not_invertible"
   - "WitnessedDifference.WdpBatch5.gaussian_rat_one_plus_i_inverse"
   - "WitnessedDifference.WdpBatch5.skew_complex_structure_two_orientations"
-python_oracle: "code/python/src/wdp/chapters/ch05_quantum_carriers.py"
+rust_oracle: "code/rust/src/wdp/chapters/ch05_quantum_carriers.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_canonical_chapters_01_to_05_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

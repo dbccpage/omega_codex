@@ -32,12 +32,12 @@ lean_theorems:
   - "gauge_conjugation_re"
   - "curvature_gauge_invariance"
   - "total_curvature_additive"
-python_oracle: "code/python/src/po/relational_spacetime.py"
+rust_oracle: "code/rust/src/po/relational_spacetime.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_po_relational_spacetime_unit.py"
-  integration: "code/python/tests/integration/test_cross_language_parity.py"
-  e2e: "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/po/unit.rs"
+  integration: "code/rust/tests/port/po/integration.rs"
+  e2e: "code/rust/tests/port/po/e2e.rs"
+  mutation: "code/rust/tests/port/po/mutation.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

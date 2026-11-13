@@ -16,12 +16,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch6.guarded_3cube_boundary_d2_d1_zero"
   - "WitnessedDifference.WdpBatch6.guarded_3cube_all_six_paths_equal"
   - "WitnessedDifference.WdpBatch6.punctured_2face_holonomy_obstruction"
-python_oracle: "code/python/src/wdp/swap_coherence.py"
+rust_oracle: "code/rust/src/wdp/swap_coherence.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_swap_coherence_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/modules.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

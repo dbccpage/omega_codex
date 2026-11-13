@@ -1,0 +1,323 @@
+//! Unit and negative-mutation tests for dag/derivation_dag.json and the DAG validator
+//! (`checks_g03::validate`, the port of scripts/validate_derivation_dag.py).
+//!
+//! Ported from tests/test_derivation_dag.py. Each mutation must be refused with the
+//! message fragment the Python test matched. Moved: the paper audit and its negative
+//! controls are in tests/test_audit_and_gap_catalog.rs. Dropped:
+//! `test_ci_workflow_runs_code_python_tests_and_rejects_failures`, which asserted that the
+//! workflow runs `pytest code/python/tests` and that pytest fails on a failing Python
+//! test; there is no Python left for it to speak about.
+
+use checks_g03::pyjson::J;
+use checks_g03::source::Source;
+use checks_g03::validate::{check_node_id_references, validate_dag_data, Options, Summary};
+use std::collections::HashSet;
+
+fn canonical() -> J {
+    J::parse(&Source::repo().read_text("dag/derivation_dag.json").unwrap()).unwrap()
+}
+
+fn validate(data: &J) -> Result<Summary, String> {
+    validate_dag_data(data, &Source::repo(), Options::default())
+}
+
+fn list<'a>(holder: &'a mut J, key: &str) -> &'a mut Vec<J> {
+    holder.get_mut(key).and_then(J::as_arr_mut).unwrap_or_else(|| panic!("no list {key}"))
+}
+
+fn node<'a>(data: &'a mut J, id: &str) -> &'a mut J {
+    list(data, "nodes").iter_mut().find(|n| n.g("id").as_str() == Some(id)).unwrap_or_else(|| panic!("no node {id}"))
+}
+
+fn artifacts<'a>(data: &'a mut J, id: &str) -> &'a mut J {
+    node(data, id).get_mut("artifacts").unwrap()
+}
+
+fn edge(from: &str, to: &str, kind: &str, note: &str) -> J {
+    J::obj(vec![("from", J::s(from)), ("to", J::s(to)), ("kind", J::s(kind)), ("note", J::s(note))])
+}
+
+fn is_edge(e: &J, from: &str, to: &str) -> bool {
+    e.g("from").as_str() == Some(from) && e.g("to").as_str() == Some(to)
+}
+
+/// The mutated DAG must be refused with a message that contains `expect`.
+fn refused(mutate: impl FnOnce(&mut J), expect: &str) {
+    let mut data = canonical();
+    mutate(&mut data);
+    let err = validate(&data).expect_err("the mutated DAG was accepted");
+    assert!(err.contains(expect), "refused, but not with {expect:?}: {err}");
+}
+
+#[test]
+fn canonical_dag_validates() {
+    let summary = validate(&canonical()).unwrap();
+    assert!(summary.valid);
+    assert_eq!(summary.total_nodes, 490);
+    assert_eq!(summary.total_edges, 1536);
+    assert_eq!(summary.requires_admission_edges, 604);
+    let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
+    assert_eq!(counts, vec![("DERIVED", 411), ("IMAGINED", 10), ("OWED", 69)]);
+    assert_eq!(summary.lean_modules_verified, 298);
+    assert_eq!(summary.total_lean_theorems, 8805);
+}
+
+#[test]
+fn claim_hygiene_violations_fail_closed() {
+    for bad_word in
+        ["proves", "prove", "proved", "proving", "guarantees", "impossible", "universal", "obviously", "metaphysics", "ontology"]
+    {
+        refused(
+            |d| list(d, "nodes")[0].set("statement", J::s(&format!("This node {bad_word} the result."))),
+            "Claim Hygiene forbidden term",
+        );
+    }
+}
+
+#[test]
+fn dangling_node_id_reference_in_statement_fails_closed() {
+    refused(
+        |d| {
+            let n = node(d, "DER-19");
+            let text = format!("{} Still tracked in OWE-11.", n.g("statement").as_str().unwrap());
+            n.set("statement", J::s(&text));
+        },
+        "Dangling node reference 'OWE-11'",
+    );
+}
+
+#[test]
+fn three_digit_node_references_are_validated() {
+    let data = canonical();
+    let valid_ids: HashSet<String> = data.g("nodes").items().iter().map(|n| n.g("id").as_str().unwrap().to_string()).collect();
+    check_node_id_references("Uses DER-100 and DER-113.", &valid_ids, "fixture").unwrap();
+    for r in ["DER-999", "OWE-100", "IMG-100", "DER-1000"] {
+        let err = check_node_id_references(&format!("Uses {r}."), &valid_ids, "fixture").expect_err(r);
+        assert!(err.contains("Dangling node reference"), "{r}: {err}");
+    }
+    check_node_id_references("formerly DER-999", &valid_ids, "fixture").unwrap();
+}
+
+#[test]
+fn missing_theorem_in_receipt_fails_closed() {
+    refused(|d| list(artifacts(d, "DER-01"), "lean_theorems").push(J::s("nonexistent_theorem_xyz")), "not found in");
+}
+
+#[test]
+fn unreferenced_theorem_in_module_fails_closed() {
+    refused(
+        |d| {
+            list(artifacts(d, "DER-01"), "lean_theorems").remove(0);
+        },
+        "unreferenced theorem",
+    );
+}
+
+#[test]
+fn missing_research_map_ref_fails_closed() {
+    refused(
+        |d| {
+            for n in list(d, "nodes").iter_mut() {
+                let refs = list(n, "research_map_refs");
+                refs.retain(|r| r.as_str() != Some("N21"));
+                if refs.is_empty() {
+                    refs.push(J::s("N22"));
+                }
+            }
+        },
+        "missing required research_map/OQ/RT references",
+    );
+}
+
+#[test]
+fn missing_artifact_files_fail_closed() {
+    let cases = [
+        ("lean_file", J::s("lean4/NonExistent.lean")),
+        ("rust_checks", J::strs(&["code/rust/checks/checks_g05/tests/nonexistent_check.rs"])),
+        ("doc_refs", J::strs(&["docs/nonexistent_doc.md"])),
+    ];
+    for (field, bad_val) in cases {
+        refused(|d| artifacts(d, "DER-01").set(field, bad_val), "references missing");
+    }
+}
+
+/// Reproducer: changing DER-01 lean_file to another existing Lean file must fail closed.
+#[test]
+fn wrong_existing_lean_file_fails_closed() {
+    refused(
+        |d| artifacts(d, "DER-01").set("lean_file", J::s("lean4/InternalMetatheory.lean")),
+        "Lean source/receipt binding mismatch",
+    );
+}
+
+#[test]
+fn wrong_lean_module_fails_closed() {
+    refused(
+        |d| artifacts(d, "DER-01").set("lean_module", J::s("InternalMetatheory")),
+        "lean_module 'InternalMetatheory' does not match 'PrimitiveDifference'",
+    );
+}
+
+#[test]
+fn missing_lean_module_fails_closed() {
+    refused(
+        |d| {
+            artifacts(d, "DER-01").remove("lean_module");
+        },
+        "lean_module None does not match 'PrimitiveDifference'",
+    );
+}
+
+#[test]
+fn derived_without_s0_host_admission_fails_closed() {
+    refused(
+        |d| node(d, "DER-01").set("unpriced_inputs_or_admissions", J::strs(&["S1_off_diagonal_pair_witness"])),
+        "DERIVED node DER-01 must declare 'S0_lean_core_host'",
+    );
+}
+
+#[test]
+fn derived_conditionally_without_bridge_provider_fails_closed() {
+    refused(
+        |d| {
+            node(d, "DER-12").set(
+                "unpriced_inputs_or_admissions",
+                J::strs(&["S0_lean_core_host", "S4_retention_state_bit", "S5_additive_cost_target"]),
+            );
+            list(d, "edges")
+                .retain(|e| !(is_edge(e, "OWE-12", "DER-12") && e.g("kind").as_str() == Some("requires_admission")));
+        },
+        "DERIVED_CONDITIONALLY node DER-12 must depend on at least one OWED OPEN_PROOF_OBLIGATION",
+    );
+}
+
+/// Reproducer: removing all requires_admission edges must fail closed.
+#[test]
+fn removing_all_requires_admission_edges_fails_closed() {
+    refused(
+        |d| list(d, "edges").retain(|e| e.g("kind").as_str() != Some("requires_admission")),
+        "missing required 'requires_admission' edge",
+    );
+}
+
+/// Removing one required admission edge must fail even if an unrelated edge preserves the total edge count.
+#[test]
+fn removing_single_requires_admission_edge_with_compensating_edge_fails_closed() {
+    let before = canonical().g("edges").items().len();
+    refused(
+        |d| {
+            let edges = list(d, "edges");
+            edges.retain(|e| !(is_edge(e, "OWE-01", "DER-01") && e.g("kind").as_str() == Some("requires_admission")));
+            edges.push(edge("DER-01", "DER-05", "derives", "Unrelated compensating edge preserving total edge count."));
+            assert_eq!(edges.len(), before);
+        },
+        "missing required 'requires_admission' edge",
+    );
+}
+
+#[test]
+fn unresolved_admission_identifier_fails_closed() {
+    refused(
+        |d| list(node(d, "DER-01"), "unpriced_inputs_or_admissions").push(J::s("unknown_admission_xyz")),
+        "unresolved admission identifier",
+    );
+}
+
+#[test]
+fn derived_node_without_executable_artifacts_fails_closed() {
+    refused(
+        |d| node(d, "DER-01").set("artifacts", J::obj(vec![("doc_refs", J::strs(&["docs/research_map.md"]))])),
+        "DERIVED node DER-01 must bind to",
+    );
+}
+
+#[test]
+fn bucket_count_mismatch_fails_closed() {
+    refused(
+        |d| d.get_mut("buckets").unwrap().get_mut("DERIVED").unwrap().set("count", J::int(999)),
+        "Bucket count mismatch",
+    );
+}
+
+#[test]
+fn cycle_detection_fails_closed() {
+    refused(
+        |d| list(d, "edges").push(edge("DER-02", "DER-01", "derives", "Artificial reverse edge creating a cycle.")),
+        "Cycle detected",
+    );
+}
+
+#[test]
+fn self_loop_and_duplicate_edge_fail_closed() {
+    refused(|d| list(d, "edges").push(edge("DER-01", "DER-01", "derives", "Self loop.")), "Self-loop");
+    refused(
+        |d| {
+            let first = list(d, "edges")[0].clone();
+            list(d, "edges").push(first);
+        },
+        "Duplicate edge",
+    );
+}
+
+#[test]
+fn epistemic_ordering_violations_fail_closed() {
+    refused(
+        |d| list(d, "edges").push(edge("IMG-01", "DER-13", "extends_to", "Invalid dependency of derived node on imagined node.")),
+        "Epistemic ordering violation",
+    );
+    refused(
+        |d| list(d, "edges").push(edge("IMG-01", "OWE-09", "motivates_bridge", "Invalid dependency of owed node on imagined node.")),
+        "Epistemic ordering violation",
+    );
+    refused(
+        |d| {
+            let e = list(d, "edges").iter_mut().find(|e| is_edge(e, "OWE-01", "DER-01")).unwrap();
+            e.set("kind", J::s("derives"));
+        },
+        "must have kind 'requires_admission'",
+    );
+}
+
+#[test]
+fn tfq_0609_conditional_short_time_bound_binding() {
+    let mut data = canonical();
+    let n = node(&mut data, "TFQ-0609");
+    let theorems: Vec<&str> = n.g("lean_theorems").items().iter().filter_map(|t| t.as_str()).collect();
+    for thm in [
+        "short_time_two_site_defect_lower_bound",
+        "short_time_two_site_defect_positive_window",
+        "leibniz_correlation_second_deriv_bound",
+        "hamiltonian_taylor_remainder_norm_bound",
+        "hamiltonian_model_discharges_remainder_envelope",
+        "hamiltonian_trace_defect_lower_bound",
+        "hamiltonian_trace_defect_positive_window",
+        "concrete_commutators_non_zero",
+        "concrete_hamiltonian_defect_certified",
+        "norm1_kron",
+        "partialTrace_kron_unit_trace",
+        "correlationDefectOp_kron_unit_trace",
+        "concrete_4x4_kronecker_partial_trace_witness",
+        "concrete_4x4_hamiltonian_defect_certified",
+        "nSitePartialTraceExceptPair_unit_trace",
+        "nSiteCorrelationDefect_unit_trace",
+        "norm1_partialTraceExceptPair_le",
+        "partialTraceExceptPair_kron3_unit_trace",
+        "edge_degree_eq_vertex_degree_sum_sub_two",
+        "graph_degree_factor_eq_two_mul_deg_sub_two",
+        "multi_edge_adjacent_commutator_degree_factor_bound",
+        "concrete_8x8_multi_edge_partial_trace_and_degree_witness",
+        "concrete_8x8_multi_edge_defect_certified",
+    ] {
+        assert!(theorems.contains(&thm), "{thm}");
+    }
+    let statement = n.g("statement").as_str().unwrap();
+    for name in [
+        "hamiltonian_model_discharges_remainder_envelope",
+        "hamiltonian_trace_defect_lower_bound",
+        "concrete_hamiltonian_defect_certified",
+        "partialTrace_kron_unit_trace",
+        "concrete_4x4_hamiltonian_defect_certified",
+    ] {
+        assert!(statement.contains(name), "{name}");
+    }
+}

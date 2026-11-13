@@ -16,12 +16,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch6.carrier_cut_challenge_floor_iff"
   - "WitnessedDifference.WdpBatch6.inert_seed_cannot_generate_irreflexive_cut"
   - "WitnessedDifference.WdpBatch6.seed_round1_cut_and_residual_collapse"
-python_oracle: "code/python/src/wdp/genesis_and_sn.py"
+rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_genesis_and_sn_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/modules.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

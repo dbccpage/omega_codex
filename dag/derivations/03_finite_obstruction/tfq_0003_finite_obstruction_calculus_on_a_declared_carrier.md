@@ -19,12 +19,12 @@ lean_theorems:
   - "ProjectionObstruction.DualWitness.triangle_witness_is_cocycle"
   - "ProjectionObstruction.DualWitness.triangle_weak_duality"
   - "ProjectionObstruction.DualWitness.triangle_certificate_optimal"
-python_oracle: "code/python/src/po/core.py"
+rust_oracle: "code/rust/src/po/core_types.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_po_core_unit.py"
-  integration: "code/python/tests/integration/test_cross_language_parity.py"
-  e2e: "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/po/unit.rs"
+  integration: "code/rust/tests/port/po/integration.rs"
+  e2e: "code/rust/tests/port/po/e2e.rs"
+  mutation: "code/rust/tests/port/po/mutation.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

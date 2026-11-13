@@ -493,3 +493,11 @@ pub fn replay_admission_ledger(events: &[LedgerEvent], budget: u64) -> Result<Re
         total_cost,
     })
 }
+
+// Ported from code/python (2026-11-12).
+pub mod wdp;
+pub mod po;
+pub mod gauge_selection;
+pub mod wdp_genesis_bridges;
+pub mod wdp_quantum_supplements;
+pub mod wdp_standalone_calculi;

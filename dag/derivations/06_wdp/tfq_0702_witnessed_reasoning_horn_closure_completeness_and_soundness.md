@@ -27,12 +27,12 @@ lean_theorems:
   - "processing_preserves_collision"
   - "history_collision"
   - "constant_question_needs_no_injective_report"
-python_oracle: "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py"
+rust_oracle: "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_standalone_calculi_unit.py"
-  integration: "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py"
+  unit: "code/rust/tests/port/standalone_calculi.rs"
+  integration: "code/rust/tests/port/standalone_calculi.rs"
+  e2e: "code/rust/tests/port/standalone_calculi.rs"
+  mutation: "code/rust/tests/port/standalone_calculi.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

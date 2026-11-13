@@ -15,12 +15,12 @@ lean_module: "ProjectionObstruction.Presheaf.PrimeTriadRouter"
 lean_theorems:
   - "ProjectionObstruction.Presheaf.flat_chain_zero_curvature"
   - "ProjectionObstruction.Presheaf.early_halting_soundness"
-python_oracle: "code/python/src/po/dual_certifier.py"
+rust_oracle: "code/rust/src/po/dual_certifier.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_po_dual_certifier_unit.py"
-  integration: "code/python/tests/integration/test_po_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_e2e_po001_covering_edge_workflow.py"
-  mutation: "code/python/tests/mutation/test_adversarial_float_firewall_mutations.py"
+  unit: "code/rust/tests/port/po/unit.rs"
+  integration: "code/rust/tests/port/po/integration.rs"
+  e2e: "code/rust/tests/port/po/e2e.rs"
+  mutation: "code/rust/tests/port/po/mutation.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
