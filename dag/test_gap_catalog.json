@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 495 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T03:39:54.189839+00:00",
+  "generated_at": "2026-11-13T04:25:09.117775+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,16 +134,16 @@
   ],
   "census_summary": {
     "total_nodes_audited": 495,
-    "perfected_nodes": 395,
+    "perfected_nodes": 399,
     "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 89,
+    "non_perfected_nodes": 90,
     "nodes_missing_standalone_rust_mechanization": 10,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2243,
-    "total_missing_integration_tests": 1763,
-    "total_missing_end_to_end_tests": 1743,
-    "total_missing_mutation_tests": 1852,
-    "total_missing_test_items": 7601,
+    "total_missing_unit_tests": 2248,
+    "total_missing_integration_tests": 1768,
+    "total_missing_end_to_end_tests": 1748,
+    "total_missing_mutation_tests": 1859,
+    "total_missing_test_items": 7623,
     "existing_tests_with_sufficient_execution_evidence": 0,
     "existing_tests_with_insufficient_execution_evidence": 145
   },
@@ -31318,8 +31318,8 @@
       "code": "SPINE-R6-PRESENTATION-ISO-RECORD-LAWS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "UNKNOWN",
-      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record",
       "current_coverage": {
         "lean_theorems_count": 12,
@@ -31330,35 +31330,41 @@
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 0,
-        "outgoing_edge_count": 0
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (9 with Quot.sound only, through funext; 3 with no axiom; no Classical.choice). Record equalities of PresIso: ext from the two forward maps, associativity, units, inverses, involution; a pair of records with equal pair maps that differ.",
+        "prose_vs_code": "Node statement follows the module docstring. It meets the discharge criterion written in OWE-30, but OWE-30 itself is left as it was; the bucket change is for review.",
+        "boundaries_and_assumptions": "Admissions: S0_lean_core_host; carriers in Type; funext (Quot.sound). The off-image witness needs a readout outside the image of delta. The Rust kernel predicate is_iso refuses maps that are not permutations and malformed presentations."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (9 with Quot.sound only, through funext; 3 with no axiom; no Classical.choice). Rec...",
+        "Prose vs code gap: Node statement follows the module docstring. It meets the discharge criterion written in OWE-30, but OWE-30 itself is left as it was; the bucket change is for r...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) A Lean statement that a PresIso is fixed by its carrier map alone when delta is onto the readouts.",
+        "[Adversary 2 - Mechanization] A Lean statement that a PresIso is fixed by its carrier map alone when delta is onto the readouts."
       ],
       "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) Seam to DER-131 (family embedding) restated on record equality.",
+        "[Adversary 2 - Mechanization] Seam to DER-131 (family embedding) restated on record equality."
       ],
       "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) A Lean-side fixture matched with one Rust census automorphism group.",
+        "[Adversary 2 - Mechanization] A Lean-side fixture matched with one Rust census automorphism group."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) Real-Lean statement mutants of PresIso.ext and offImage_records_differ.",
+        "[Adversary 2 - Mechanization] Real-Lean statement mutants of PresIso.ext and offImage_records_differ."
       ],
       "existing_tests_execution_evidence": []
     },
@@ -31367,8 +31373,8 @@
       "code": "SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "UNKNOWN",
-      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity",
       "current_coverage": {
         "lean_theorems_count": 12,
@@ -31379,35 +31385,43 @@
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 0,
-        "outgoing_edge_count": 0
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (10 with no axiom, reading_factor_unique with Quot.sound, identify_iff_iso with propext and Quot.sound). Truncated univalence: equality in the quotient iff isomorphism; readings factor uniquely. With Lean's equality, every automorphism comes from an equality exactly at rigid presentations.",
+        "prose_vs_code": "Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350. The xor-on-Bool fact is a limit of the host's identity type, recorded as such and not as an obstruction for the Codex. Deciding isomorphism is a Rust search only.",
+        "boundaries_and_assumptions": "Admissions: S0_lean_core_host; propext and Quot.sound for the quotient; bundled presentations in Type 1. Finite census bounds: (n, m) in (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2), exhaustive there only."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (10 with no axiom, reading_factor_unique with Quot.sound, identify_iff_iso with pro...",
+        "Prose vs code gap: Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350. The xor-on-Bool fact is a limit of the host's identi...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) A Lean decision procedure for isomorphism of finite presentations with its correctness statement.",
+        "[Adversary 2 - Mechanization] A Lean decision procedure for isomorphism of finite presentations with its correctness statement."
       ],
       "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) The structure identity principle in a univalent host (OWE-350, planned Cubical Agda track).",
+        "[Adversary 2 - Mechanization] The structure identity principle in a univalent host (OWE-350, planned Cubical Agda track)."
       ],
       "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) One census count re-derived from a Lean enumeration.",
+        "[Adversary 2 - Mechanization] One census count re-derived from a Lean enumeration."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] Real-Lean statement mutants of univalent_at_iff_rigid and identify_iff_iso",
+        "[Adversary 1 - Formal Soundness] count mutants of the census beyond the one in test_check_presentation_identity.",
+        "[Adversary 2 - Mechanization] Real-Lean statement mutants of univalent_at_iff_rigid and identify_iff_iso",
+        "[Adversary 2 - Mechanization] count mutants of the census beyond the one in test_check_presentation_identity."
       ],
       "existing_tests_execution_evidence": []
     },
@@ -31416,7 +31430,7 @@
       "code": "SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST",
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
-      "tripartite_status": "UNKNOWN",
+      "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "title": "Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises from the Codex Itself",
       "current_coverage": {
@@ -31424,36 +31438,42 @@
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 0,
+        "incoming_edge_count": 1,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types.",
+        "prose_vs_code": "Plan only (docs/cubical_agda_track.md); nothing installed or built.",
+        "boundaries_and_assumptions": "Admission univalent_identity_host_admission, named and used by no derived node."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['univalent_identity_host_admission']."
       },
       "key_adversarial_vulnerabilities": [
+        "Formal limitation: Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types....",
+        "Prose vs code gap: Plan only (docs/cubical_agda_track.md); nothing installed or built....",
         "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['univalent_identity_host_admission']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) The structure identity principle for presentations in Cubical Agda.",
+        "[Adversary 2 - Mechanization] The structure identity principle for presentations in Cubical Agda."
       ],
       "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) Line-by-line comparison of the Agda and Lean records.",
+        "[Adversary 2 - Mechanization] Line-by-line comparison of the Agda and Lean records."
       ],
       "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) The two automorphisms of xor on Bool as two distinct paths.",
+        "[Adversary 2 - Mechanization] The two automorphisms of xor on Bool as two distinct paths."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) None until the track exists.",
+        "[Adversary 2 - Mechanization] None until the track exists."
       ],
       "existing_tests_execution_evidence": []
     },
@@ -31462,45 +31482,52 @@
       "code": "SPINE-R7-REACH-CERTIFICATE-CHECKER",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "UNKNOWN",
-      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "A Checker of the Codex's Own for Reach: Certificates of Moves, a Boolean Checker, Sound and Complete for Word Rewriting over Admitted Marks",
       "current_coverage": {
         "lean_theorems_count": 13,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 0,
-        "outgoing_edge_count": 0
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "Verified across 13 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most; no Classical.choice). The Boolean checker of move certificates is sound and complete for Reach of DER-182 over Nat marks and a declared rule list.",
+        "prose_vs_code": "Node statement follows the module docstring. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. The Rust census covers all one-rule systems at its bounds and a sample of two-rule systems.",
+        "boundaries_and_assumptions": "Admissions: S0_lean_core_host; marks Nat; declared rule list. An offset past the end behaves as List.drop and List.take do. Rust marks are u32."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 13 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most; no Classical.choice). The Boolean checker of move certificates...",
+        "Prose vs code gap: Node statement follows the module docstring. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) A Lean bound on certificate length in terms of the reach length.",
+        "[Adversary 2 - Mechanization] A Lean bound on certificate length in terms of the reach length."
       ],
       "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) Seam to DER-187 (Turing machines by rewriting): certificates for TM0 runs.",
+        "[Adversary 2 - Mechanization] Seam to DER-187 (Turing machines by rewriting): certificates for TM0 runs."
       ],
       "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) A certificate produced by the Rust search checked by a Lean decide on a fixed small input.",
+        "[Adversary 2 - Mechanization] A certificate produced by the Rust search checked by a Lean decide on a fixed small input."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) Real-Lean statement mutants of check_sound and check_complete.",
+        "[Adversary 2 - Mechanization] Real-Lean statement mutants of check_sound and check_complete."
       ],
       "existing_tests_execution_evidence": []
     },
@@ -31509,45 +31536,52 @@
       "code": "SPINE-R7-CHECKER-INPUTS-ARE-WORDS",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "UNKNOWN",
-      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "The Checker's Inputs Are Words over Marks: Rule Systems, Certificates and Whole Inputs Encoded with One Separator, Decoded Back, and Checked from One Word",
       "current_coverage": {
         "lean_theorems_count": 14,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 0,
-        "outgoing_edge_count": 0
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "Verified across 14 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most). Words, rule systems, certificates and whole inputs encode with one separator and decode back; the one-word checker agrees with check on encoded inputs.",
+        "prose_vs_code": "Lean marks are Nat and unbounded; the Rust encoders use u32 and are checked: a mark above u32::MAX - 1 in a word, or above u32::MAX - 2 in a rule or move (two shifts), is refused rather than wrapped.",
+        "boundaries_and_assumptions": "Admissions: S0_lean_core_host; marks Nat. checkWord is sound and complete on encoded inputs only; a malformed word is refused."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 14 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most). Words, rule systems, certificates and whole inputs encode wit...",
+        "Prose vs code gap: Lean marks are Nat and unbounded; the Rust encoders use u32 and are checked: a mark above u32::MAX - 1 in a word, or above u32::MAX - 2 in a rule or move (two s...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) A Lean statement that checkWord refuses every word that is not an encoded input of four fields.",
+        "[Adversary 2 - Mechanization] A Lean statement that checkWord refuses every word that is not an encoded input of four fields."
       ],
       "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) The checker itself written as a rule system of the Codex (rung 7, IMG-10).",
+        "[Adversary 2 - Mechanization] The checker itself written as a rule system of the Codex (rung 7, IMG-10)."
       ],
       "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) Rust and Lean agreement on a family of encoded inputs, not only the swap fixture.",
+        "[Adversary 2 - Mechanization] Rust and Lean agreement on a family of encoded inputs, not only the swap fixture."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
+        "[Adversary 1 - Formal Soundness] (1) Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput.",
+        "[Adversary 2 - Mechanization] Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput."
       ],
       "existing_tests_execution_evidence": []
     }

@@ -15,6 +15,7 @@ children:
   - "IMG-10"
 rust_checks:
   - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

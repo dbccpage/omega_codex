@@ -34931,7 +34931,8 @@
           "wrong_target_refused"
         ],
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
         ],
         "doc_refs": [
           "dag/derivations/08_spine/der_702_reach_certificate_checker.md"
@@ -34978,7 +34979,8 @@
           "malformed_input_refused"
         ],
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
         ],
         "doc_refs": [
           "dag/derivations/08_spine/der_703_checker_inputs_are_words.md"
