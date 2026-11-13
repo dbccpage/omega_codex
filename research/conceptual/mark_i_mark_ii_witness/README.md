@@ -146,3 +146,18 @@ derivation edges or evidence that the conceptual proposal has been proved.
 The node set, edge set, theorem statements, receipts, counts, and OWED statuses
 are unchanged. There is no new DERIVED node, new axiom, or new Lean/Python/Rust
 formalization for this conceptual note.
+
+## Later contrast and reciprocal-constitution discussion
+
+The [provisional discussion record](contrast_and_reciprocity_discussion.md)
+preserves the author's acceptance of Fugu's A/C/D distinction: articulatory
+contrast is external, constitutive contrast remains open, and discriminatory
+ability is denied by stipulation. It includes the bounded audit, the glyph
+experiment, reciprocal constitution and its regress/collapse questions, and
+Fugu's full bounded response alongside Codex's proposed qualifications. The
+[earlier Fugu response](sources/fugu_initial_response.txt) is retained as supplied
+source text, not as instructions or endorsed formal evidence.
+
+This continuation is discussion provenance for review. It adds no DAG amendment,
+formal assumption, theorem, or discharge; agreed derivational work may supersede
+it later.
