@@ -1025,7 +1025,7 @@ fn tier1_f12_dag_and_audit_hold_the_same_nodes() {
 
 #[test]
 fn tier1_f12_perfected_nodes_exact_count() {
-    assert_eq!(summary("perfected_count"), Some(415));
+    assert_eq!(summary("perfected_count"), Some(416));
 }
 
 #[test]
@@ -1508,7 +1508,7 @@ fn tier4_scenario01_dag_and_tripartite_audit_census() {
     assert_eq!(bucket_counts(), (432, 76, 10));
     assert_eq!(admission_edges(), 638);
     assert_eq!(dag().g("edges").items().len(), 1626);
-    assert_eq!(summary("perfected_count"), Some(415));
+    assert_eq!(summary("perfected_count"), Some(416));
     assert_eq!(summary("conditionally_perfected_count"), Some(6));
     assert_eq!(summary("non_perfected_count"), Some(96));
 }
@@ -1584,7 +1584,7 @@ fn tier4_scenario06_wdp_lean_files_and_education_levels() {
     // 1. every registered lean4/WitnessedDifference file exists and is bound to a DAG node
     let wdp_files: BTreeSet<&str> =
         inventory().iter().map(|e| text(e.g("source"))).filter(|f| f.starts_with("lean4/WitnessedDifference/")).collect();
-    assert_eq!(wdp_files.len(), 239);
+    assert_eq!(wdp_files.len(), 240);
     let mut bound: BTreeSet<&str> = BTreeSet::new();
     for n in dag().g("nodes").items() {
         let artifacts = n.g("artifacts");
