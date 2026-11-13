@@ -52,7 +52,7 @@ Run from the repository root with the pinned `lean-toolchain` file.
 ```powershell
 lake build IncidenceIdentity
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module IncidenceIdentity --verify-receipt
-cargo test --offline --manifest-path code/rust/Cargo.toml --test incidence_identity -- --nocapture
+cargo test --offline --manifest-path code/rust/Cargo.toml --test spine_distinction incidence_identity -- --nocapture
 ```
 
 Lean 4.33.0 accepted the module. The census binds the source and all its theorem names and axiom dependencies. [Verification receipt](incidence_identity_verification.json)
@@ -70,6 +70,6 @@ The table lists the axiom dependencies of the main statements.
 | `three_links_have_no_completion` | `propext`, `Quot.sound` |
 | `each_two_links_have_completion` | `propext` |
 
-The Rust checker compares closure against enumeration of equality partitions. Of the 15 partitions of four poles, 7 satisfy both local exclusions. Of the 203 partitions of six poles, 87 satisfy all three local exclusions. The two methods agree on all 4,096 subsets of the 12 possible unordered cross-incidence links for three incidences. Exactly 243 link sets admit a completion and 3,853 force local collapse. The checker also verified 2,916 forced-identity queries in consistent cases, 49,152 possible-identity queries, and all seven proper subsets of the displayed obstruction. [Rust census](../code/rust/tests/spine/incidence_identity.rs)
+The Rust checker compares closure against enumeration of equality partitions. Of the 15 partitions of four poles, 7 satisfy both local exclusions. Of the 203 partitions of six poles, 87 satisfy all three local exclusions. The two methods agree on all 4,096 subsets of the 12 possible unordered cross-incidence links for three incidences. Exactly 243 link sets admit a completion and 3,853 force local collapse. The checker also verified 2,916 forced-identity queries in consistent cases, 49,152 possible-identity queries, and all seven proper subsets of the displayed obstruction. [Rust census](../code/rust/tests/spine/distinction.rs)
 
 The counts are finite computations over the declared incidence and link sets. The two general existence criteria are Lean proofs. Both concern what follows after the stated assumptions on incidences and local nonidentity. The question of witness before these admissions remains open in the earlier discussion. [Conceptual provenance](../research/conceptual/mark_i_mark_ii_witness/contrast_and_reciprocity_discussion.md)
