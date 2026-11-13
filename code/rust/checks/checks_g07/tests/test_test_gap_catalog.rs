@@ -228,18 +228,18 @@ fn census_summary_arithmetic_consistency() {
     let status = |s: &str| nodes.values().filter(|x| x["tripartite_status"] == s).count();
 
     assert_eq!(n("total_nodes_audited"), nodes.len());
-    assert_eq!(n("total_nodes_audited"), 495);
+    assert_eq!(n("total_nodes_audited"), 502);
     let (perfected, cond, non) = (status("PERFECTED"), status("CONDITIONALLY_PERFECTED"), status("NON_PERFECTED"));
     assert_eq!(n("perfected_nodes"), perfected);
     assert_eq!(n("conditionally_perfected_nodes"), cond);
     assert_eq!(n("non_perfected_nodes"), non);
-    assert_eq!(perfected + cond + non, 495);
+    assert_eq!(perfected + cond + non, 502);
 
     let meta_only = nodes.values().filter(|x| x["current_coverage"]["meta_validation_only"] == true).count();
     assert_eq!(n("nodes_missing_standalone_rust_mechanization"), meta_only);
     // the nodes whose other checks were the historical audit/ Python scripts (now
     // legacy_audit_scripts, not run) are left with the meta-validation runners only
-    assert_eq!(n("nodes_missing_standalone_rust_mechanization"), 10);
+    assert_eq!(n("nodes_missing_standalone_rust_mechanization"), 7);
 
     let meta_only_scripts = [
         "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",

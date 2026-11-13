@@ -107,11 +107,11 @@ fn non_perfected_derived_baseline() {
         .filter(|n| n["bucket"] == "DERIVED" && n["classification"] == "NON_PERFECTED")
         .map(|n| n["id"].as_str().unwrap())
         .collect();
-    // DER-20, and the nine nodes whose only checks are the historical audit/ Python scripts
+    // DER-20, and the remaining nodes whose only checks are the historical audit/ Python scripts
     // (legacy_audit_scripts, not run), which have no Rust check yet
     assert_eq!(
         derived_non_perfected,
-        ["DER-03", "DER-07", "DER-08", "DER-10", "DER-11", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24"]
+        ["DER-07","DER-08","DER-10","DER-11","DER-13","DER-14","DER-19","DER-20","DER-24"]
     );
 }
 
