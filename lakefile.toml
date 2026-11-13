@@ -5,6 +5,7 @@ defaultTargets = [
   "MirrorNonIdentification",
   "IncidenceIdentity",
   "IncidenceBudgets",
+  "IncidenceGraphBudgets",
   "ZeroEquivalence",
   "TorsorAndOperations",
   "MinimalSeparation",
@@ -54,6 +55,10 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "IncidenceBudgets"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "IncidenceGraphBudgets"
 srcDir = "lean4"
 
 [[lean_lib]]
@@ -281,6 +286,8 @@ roots = [
   "WitnessedDifference.PresentationIdentity",
   "WitnessedDifference.FamilyEmbedding",
   "WitnessedDifference.NaturalSectionHolonomy",
+  "WitnessedDifference.FamilyRelations",
+  "WitnessedDifference.ComponentHolonomy",
   "WitnessedDifference.ChordSquareRepairPrice",
   "WitnessedDifference.EditableChordSquare",
   "WitnessedDifference.HiddenChordSquare",
