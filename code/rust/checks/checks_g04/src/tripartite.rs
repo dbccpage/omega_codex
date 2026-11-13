@@ -291,6 +291,14 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     }
     let receipt_of = |module: &J| module.as_str().and_then(|m| receipts.iter().rev().find(|(k, _)| k == m)).map(|(_, v)| v);
 
+    let mut discharge_sources: BTreeMap<&str, Vec<&str>> = BTreeMap::new();
+    for edge in edges {
+        if edge.at("kind").as_str() == Some("extends_to") {
+            if let (Some(from), Some(to)) = (edge.at("from").as_str(), edge.at("to").as_str()) {
+                discharge_sources.entry(to).or_default().push(from);
+            }
+        }
+    }
     let open_bridge_ids: Vec<&str> = nodes.iter().filter(|n| n.at("status_detail").as_str() == Some("OPEN_PROOF_OBLIGATION")).filter_map(|n| n.at("id").as_str()).collect();
     let mut bridge_deps: BTreeMap<&str, Vec<String>> = BTreeMap::new();
     for e in edges {
@@ -518,6 +526,11 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             } else {
                 let lead = match status_detail {
                     "SUPPLIED_HOST_ADMISSION" => Some((format!("Supplied host substrate admission ({nid}). Functions as an admitted foundation rather than a derived theorem."), false)),
+                    "DISCHARGED_PROOF_OBLIGATION" => {
+                        let sources = discharge_sources.get(nid.as_str())
+                            .map(|sources| sources.join(", ")).unwrap_or_default();
+                        Some((format!("Historical proof obligation. Checked discharge: {sources}."), false))
+                    }
                     "UNFREEZING_CHOICE" => Some((format!("Post-seal unfreezing mechanism choice ({nid}). Represents an extrinsic operational selection rather than a derived theorem."), false)),
                     "OPEN_PROOF_OBLIGATION" => Some((format!("Open bridge proof obligation ({nid}). Awaiting constructive discharge or minimal-premise reduction."), true)),
                     "PLANNED_STAGE" => Some((
@@ -528,7 +541,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                 };
                 if let Some((first, also_mechanization)) = lead {
                     reasons.push(first);
-                    if lean_missing {
+                    if lean_missing && status_detail != "DISCHARGED_PROOF_OBLIGATION" {
                         reasons.push("Lacks Lean 4 formalization.".into());
                     }
                     if also_mechanization && mech_missing {
@@ -609,10 +622,13 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     let owed_total = audited.iter().filter(|n| bucket_is(n, "OWED")).count();
     let imagined_total = audited.iter().filter(|n| bucket_is(n, "IMAGINED")).count();
     let open_bridges_total = audited.iter().filter(|n| bucket_is(n, "OWED") && status_is(n, "OPEN_PROOF_OBLIGATION")).count();
+    let discharged_total = audited.iter().filter(|n| status_is(n, "DISCHARGED_PROOF_OBLIGATION")).count();
+    let supplied_total = owed_total - discharged_total - open_bridges_total;
     let owed_with_checks = audited.iter().filter(|n| bucket_is(n, "OWED") && mech(n).at("status").as_str() == Some("PRESENT")).count();
     let derived_with_checks = audited.iter().filter(|n| bucket_is(n, "DERIVED") && mech(n).at("status").as_str() == Some("PRESENT")).count();
     fc.nodes_with_ungated_checks = audited.iter().filter(|n| mech(n).at("ungated_checks").truthy()).count();
     let total = nodes.len();
+    let derived_without_facets = derived_total - perfected.len() - cond_perfected.len();
 
     let chs_supports = format!(
         "A strict, deterministic audit of all {total} nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying {} nodes as unconditionally perfected, {} nodes as conditionally perfected, and {} nodes as non-perfected.",
@@ -627,7 +643,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         fc.rust_mechanized
     );
     let chs_next = format!(
-        "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the {open_bridges_total} open bridge obligations (OWE-05 through OWE-17)."
+        "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the {open_bridges_total} remaining open bridge obligations."
     );
     let id_list = |ids: &[String]| J::Arr(ids.iter().map(|i| s(i.as_str())).collect());
     let audit = obj(vec![
@@ -722,6 +738,11 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         rows.push(format!("| `{}` | `{}` | `{}` | {} | {} | {} |", f(n, "id"), f(n, "code"), f(n, "layer"), lean_cell(n, "None"), or_none(scripts(n)), first_reason(n)?));
     }
     blocks.insert("@BLOCK8".into(), rows);
+    let mut rows = Vec::new();
+    for n in audited.iter().filter(|n| status_is(n, "DISCHARGED_PROOF_OBLIGATION")) {
+        rows.push(format!("| `{}` | {} | {} |", f(n, "id"), first_reason(n)?, ticked(&docs(n))));
+    }
+    blocks.insert("@DISCHARGED".into(), rows);
     let rows = audited
         .iter()
         .filter(|n| bucket_is(n, "IMAGINED"))
@@ -754,8 +775,12 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     v.insert("pct_perfected", pct(perfected.len(), total));
     v.insert("pct_cond", pct(cond_perfected.len(), total));
     v.insert("pct_non", pct(non_perfected.len(), total));
-    v.insert("pct_1", pct(1, total));
-    v.insert("pct_4", pct(4, total));
+    v.insert("derived_without_facets", derived_without_facets.to_string());
+    v.insert("pct_derived_without_facets", pct(derived_without_facets, total));
+    v.insert("supplied_total", supplied_total.to_string());
+    v.insert("pct_supplied_total", pct(supplied_total, total));
+    v.insert("discharged_total", discharged_total.to_string());
+    v.insert("pct_discharged_total", pct(discharged_total, total));
     v.insert("pct_open_bridges", pct(open_bridges_total, total));
     v.insert("pct_imagined", pct(imagined_total, total));
     v.insert("total_lean_modules", total_lean_modules.to_string());

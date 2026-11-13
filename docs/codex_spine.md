@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 522 nodes: 332 on the seven rungs, 185 in bands off the ladder, 5 unsorted.
+The DAG has 525 nodes: 335 on the seven rungs, 185 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ The DAG has 522 nodes: 332 on the seven rungs, 185 in bands off the ladder, 5 un
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 59 | 15 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 53 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 44 | 4 |
-| 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 45 | 15 |
+| 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 48 | 15 |
 | 7 | Own language | The Omega engine builds from the Codex alone. | not met | 20 | 14 |
 
 | Band off the ladder | What it holds | Derived | Owed | Imagined |
@@ -93,10 +93,10 @@ Isomorphism, transport, natural sections, holonomy and gluing.
 
 - Exit test: A univalence statement for finite presentations, or a recorded obstruction to one.
 - Status: partly met.
-- Forced, given the admissions: A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701).
-- Admitted: Family closure (OWE-31, OWE-32), heterogeneous crossing (OWE-29). The identity type is Lean's, where an equality has at most one proof.
-- Missing: The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Deciding isomorphism of finite presentations is checked by search in two independent Rust censuses, not in Lean.
-- Derived nodes (45): DER-12, DER-15, DER-22, DER-25, DER-28, DER-42, DER-43, DER-57, DER-64, TFQ-0540, TFQ-0588, TFQ-0593, TFQ-0572, TFQ-0568, TFQ-0601, TFQ-0633, TFQ-0639, TFQ-0640, TFQ-0641, TFQ-0660, TFQ-0678, TFQ-0699, DER-105, DER-106, DER-121, DER-128, DER-130, DER-131, DER-132, DER-133, DER-135, DER-141, DER-162, DER-169, DER-170, DER-173, DER-195, DER-197, DER-198, DER-206, DER-256, DER-332, DER-700, DER-701, DER-346
+- Forced, given the admissions: A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701). Heterogeneous closures preserve naturality and free closure preserves loop actions (DER-360). With component data, loop-fixed values extend uniquely (DER-361). Incidence budgets encode graph colouring (DER-362).
+- Admitted: Per-arrow isomorphisms and parallel equations, with equality of interpretations for descent (DER-360). Component index, representatives and routes for unique gluing (DER-361).
+- Missing: The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Unrestricted holonomy gluing remains open and implies weak excluded middle (OWE-28, DER-361). Deciding finite presentation isomorphism is checked in two Rust censuses.
+- Derived nodes (48): DER-12, DER-15, DER-22, DER-25, DER-28, DER-42, DER-43, DER-57, DER-64, TFQ-0540, TFQ-0588, TFQ-0593, TFQ-0572, TFQ-0568, TFQ-0601, TFQ-0633, TFQ-0639, TFQ-0640, TFQ-0641, TFQ-0660, TFQ-0678, TFQ-0699, DER-105, DER-106, DER-121, DER-128, DER-130, DER-131, DER-132, DER-133, DER-135, DER-141, DER-162, DER-169, DER-170, DER-173, DER-195, DER-197, DER-198, DER-206, DER-256, DER-332, DER-700, DER-701, DER-346, DER-360, DER-361, DER-362
 - Owed nodes (15): OWE-08, OWE-23, OWE-28, OWE-29, OWE-30, OWE-31, OWE-32, OWE-33, OWE-39, OWE-111, OWE-112, OWE-113, OWE-114, OWE-115, OWE-350
 
 ## Rung 7. Own language

@@ -743,6 +743,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
     let mut actual_providers: HashMap<&str, BTreeSet<String>> =
         node_order.iter().map(|n| (n.as_str(), BTreeSet::new())).collect();
 
+    let mut discharged_with_receipt = HashSet::new();
     for (idx, edge) in edges.iter().enumerate() {
         let known = |v: &J| v.as_str().and_then(|s| node_by_id.get_key_value(s)).map(|(k, _)| k.as_str());
         let Some(from) = known(edge.g("from")) else {
@@ -789,9 +790,26 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             }
             actual_providers.get_mut(to).unwrap().insert(from.to_string());
         }
+        if kind == "extends_to"
+            && src_bucket == "DERIVED"
+            && node_by_id[from].g("artifacts").g("lean_theorems").truthy()
+        {
+            discharged_with_receipt.insert(to);
+        }
         seen_edges.insert((from, to));
         adj.get_mut(from).unwrap().push(to);
         *indegree.get_mut(to).unwrap() += 1;
+    }
+
+    // The historical obligation remains in the graph and names its checked discharge.
+    for nid in &node_order {
+        if node_by_id[nid.as_str()].g("status_detail").as_str() == Some("DISCHARGED_PROOF_OBLIGATION")
+            && (bucket_of(nid) != "OWED" || !discharged_with_receipt.contains(nid.as_str()))
+        {
+            return Err(format!(
+                "Discharged obligation {nid} must be OWED with an incoming extends_to edge from a DERIVED node with verified Lean theorems"
+            ));
+        }
     }
 
     // Exact correspondence between required OWED admission providers and requires_admission edges

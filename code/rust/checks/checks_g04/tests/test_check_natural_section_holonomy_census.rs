@@ -192,3 +192,161 @@ fn main_prints_pass() {
     assert!(text.contains("PASS"));
     assert!(text.contains("FINITE_COMPUTATION"));
 }
+
+// Compare direct reachability on (object, permutation) states with the
+// generator closure. Each record below is an actual permutation.
+fn transport_closure(base: usize, arrows: &[nsh::Arrow], size: usize) -> std::collections::HashSet<(usize, Perm)> {
+    use std::collections::HashSet;
+    let start = (base, Perm::id(size));
+    let mut reached = HashSet::from([start]);
+    let mut todo = vec![start];
+    while let Some((node, map)) = todo.pop() {
+        for &(a, b, arrow) in arrows {
+            if node == a {
+                let next = (b, arrow.after(&map));
+                if reached.insert(next) {
+                    todo.push(next);
+                }
+            }
+            if node == b {
+                let next = (a, arrow.inv().after(&map));
+                if reached.insert(next) {
+                    todo.push(next);
+                }
+            }
+        }
+    }
+    reached
+}
+
+#[test]
+fn related_families_preserve_closed_walks_and_unique_component_extensions() {
+    let permutations = nsh::all_perms(3);
+    let absent = permutations.len();
+    let choices = absent + 1;
+    let endpoints = [(0, 1), (0, 2), (1, 2), (1, 2)];
+    for mut code in 0..choices.pow(endpoints.len() as u32) {
+        let mut arrows = Vec::new();
+        for (a, b) in endpoints {
+            let choice = code % choices;
+            code /= choices;
+            if choice != absent {
+                arrows.push((a, b, permutations[choice]));
+            }
+        }
+        for component in nsh::components(4, &arrows) {
+            let inside: Vec<_> = arrows.iter().copied()
+                .filter(|(x, _, _)| component.contains(x))
+                .collect();
+            for &base in &component {
+                let order: Vec<_> = std::iter::once(base)
+                    .chain(component.iter().copied().filter(|&v| v != base))
+                    .collect();
+                let loop_group = nsh::holonomy(&order, &arrows, 3);
+                let reachable = transport_closure(base, &arrows, 3);
+                let direct: std::collections::HashSet<_> = reachable
+                    .iter()
+                    .filter_map(|&(v, p)| (v == base).then_some(p))
+                    .collect();
+                assert_eq!(loop_group.group, direct, "at {base}, with {arrows:?}");
+
+                let closed: Vec<_> = reachable.iter().map(|&(v, p)| (base, v, p)).collect();
+                assert_eq!(transport_closure(base, &closed, 3), reachable);
+                for point in 0..3u8 {
+                    let mut extensions = 0;
+                    for state in 0..3usize.pow(4) {
+                        let [a, b, c, d] = [1, 3, 9, 27].map(|place| ((state / place) % 3) as u8);
+                        let values = [a, b, c, d];
+                        if values[base] != point {
+                            continue;
+                        }
+                        let natural = nsh::verify_section(&inside, &values);
+                        assert_eq!(natural, nsh::verify_section(&closed, &values));
+                        extensions += usize::from(natural);
+                    }
+                    // Free choices at objects outside this component were enumerated too.
+                    let outside = 3usize.pow((4 - component.len()) as u32);
+                    assert_eq!(extensions, outside * usize::from(loop_group.fixed.contains(&point)));
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn related_family_descent_checks_the_readout_map() {
+    // Two independent involutions. The second flips two unused readouts.
+    let carrier_swap = swap();
+    let readout_swap = Perm::new(&[0, 1, 3, 2]);
+    let record = |i: usize| {
+        let carrier = if i & 1 == 0 { ident() } else { carrier_swap };
+        let readout = if i & 2 == 0 { Perm::id(4) } else { readout_swap };
+        (carrier, readout)
+    };
+    for i in 0..4 {
+        let (c, r) = record(i);
+        assert_eq!((c.inv(), r.inv()), (c, r));
+        for j in 0..4 {
+            let (d, s) = record(j);
+            assert_eq!((d.after(&c), s.after(&r)), record(i ^ j));
+        }
+    }
+
+    // Three pairs of equal and unequal interpretations, with two ways of
+    // spelling each record. Test every subset of the declared equations.
+    let words = [0usize, 1, 2, 3, 1, 0, 2, 3];
+    let equations = [(0, 5), (1, 4), (2, 6), (0, 1), (0, 2), (1, 7)];
+    for mask in 0..(1 << equations.len()) {
+        let declared: Vec<_> = equations.iter().enumerate().filter_map(|(bit, &(a, b))| {
+            (mask & (1 << bit) != 0).then_some((words[a], words[b]))
+        }).collect();
+        let mut equal = [[false; 4]; 4];
+        for (i, row) in equal.iter_mut().enumerate() {
+            row[i] = true;
+        }
+        for &(a, b) in &declared {
+            for offset in 0..4 {
+                equal[a ^ offset][b ^ offset] = true;
+                equal[b ^ offset][a ^ offset] = true;
+            }
+        }
+        for via in 0..4 {
+            for i in 0..4 {
+                for j in 0..4 {
+                    equal[i][j] |= equal[i][via] && equal[via][j];
+                }
+            }
+        }
+        let descends = (0..4).all(|a| (0..4).all(|b| !equal[a][b] || record(a) == record(b)));
+        assert_eq!(descends, declared.iter().all(|&(a, b)| record(a) == record(b)));
+    }
+
+    // The pair transport misses the equation's failure on the unused readouts.
+    assert_eq!(record(0).0, record(2).0);
+    assert_ne!(record(0), record(2));
+}
+
+#[test]
+fn heterogeneous_crossings_and_unconstrained_local_root_values() {
+    // Bool and Fin 2 use distinct vertex types and retain the same two admissible pairs.
+    let plain = [(0, 1, ident())];
+    let flipped = [(0, 1, ident()), (0, 1, swap())];
+    assert_eq!(nsh::section_points_by_search(2, &plain, 2), [0b11]);
+    assert_eq!(nsh::section_points_by_search(2, &flipped, 2), [0]);
+    assert!(nsh::holonomy(&[0, 1], &flipped, 2).fixed.is_empty());
+
+    // Each Boolean alternative permits only its own connecting sign. Both
+    // endpoints have the same local loop-fixed candidates in the two families.
+    for (negated, arrow) in [(false, ident()), (true, swap())] {
+        let arrows = [(0, 1, arrow)];
+        for base in 0..2 {
+            assert_eq!(transport_closure(base, &arrows, 2).iter()
+                .filter(|(v, _)| *v == base).count(), 1);
+        }
+        for a in 0..2 {
+            for b in 0..2 {
+                assert_eq!(nsh::verify_section(&arrows, &[a, b]), (a != b) == negated);
+            }
+        }
+    }
+}

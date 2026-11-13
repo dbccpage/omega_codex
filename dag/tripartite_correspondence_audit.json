@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 522 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 419 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 97 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 525 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 422 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 97 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 419 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 218 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 71 open bridge obligations (OWE-05 through OWE-17)."
+    "narrowest_defensible_claim": "All 422 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 218 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 66 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,33 +21,33 @@
     ]
   },
   "summary": {
-    "total_nodes": 522,
-    "perfected_count": 419,
+    "total_nodes": 525,
+    "perfected_count": 422,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 97,
     "bucket_counts": {
-      "DERIVED": 435,
+      "DERIVED": 438,
       "OWED": 77,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 434,
+      "lean_verified": 437,
       "lean_partial": 3,
       "lean_missing": 85,
-      "checks_present": 436,
+      "checks_present": 439,
       "checks_missing": 86,
       "gated_nodes": 156,
       "gated_execution_verified": 10,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 218,
-      "prose_documented": 522,
+      "prose_documented": 525,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 435
+      "nodes_with_ungated_checks": 438
     },
-    "lean_formalized_total_theorems": 9405,
-    "lean_formalized_total_modules": 319,
+    "lean_formalized_total_theorems": 9417,
+    "lean_formalized_total_modules": 322,
     "unique_rust_checks": 259,
-    "nodes_with_rust_checks_count": 436,
+    "nodes_with_rust_checks_count": 439,
     "rust_verified": true,
     "rust_files_present": 661,
     "rust_mechanized_nodes_count": 218
@@ -471,7 +471,10 @@
     "DER-344",
     "DER-347",
     "DER-345",
-    "DER-346"
+    "DER-346",
+    "DER-360",
+    "DER-361",
+    "DER-362"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -39065,8 +39068,9 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
+            "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39093,14 +39097,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Natural Sections Across Arrows Between Objects of Different Carrier Types (Heterogeneous Crossing)",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-29). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-360."
       ],
       "facets": {
         "lean_4": {
@@ -39134,8 +39136,9 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39162,14 +39165,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Record-level laws on presentation isomorphisms: equality of PresIso records for refl, symm and trans",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-30). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-700."
       ],
       "facets": {
         "lean_4": {
@@ -39203,8 +39204,9 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
+            "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39231,14 +39233,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure and naturality for a declared family with relations among its arrows",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-31). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-360."
       ],
       "facets": {
         "lean_4": {
@@ -39272,8 +39272,9 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39300,14 +39301,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure of a heterogeneous family and its naturality equivalence",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-32). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-360."
       ],
       "facets": {
         "lean_4": {
@@ -39341,8 +39340,9 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39369,14 +39369,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Invariance of the fixed-point obstruction witness data under closing a family",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-33). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-360."
       ],
       "facets": {
         "lean_4": {
@@ -39410,8 +39408,9 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -41055,7 +41054,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "f8e3f9f7f9534bb9a09ad94e4fdf65f0d95d58ac6278dde8f70f72c0bec4efdb",
+            "code/rust/checks/checks_g03/src/validate.rs": "6db1409837f34b6e98446f2a85d5cb01401440ba514249119d27bf345b91f133",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41183,7 +41182,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "f8e3f9f7f9534bb9a09ad94e4fdf65f0d95d58ac6278dde8f70f72c0bec4efdb",
+            "code/rust/checks/checks_g03/src/validate.rs": "6db1409837f34b6e98446f2a85d5cb01401440ba514249119d27bf345b91f133",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41207,7 +41206,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "f8e3f9f7f9534bb9a09ad94e4fdf65f0d95d58ac6278dde8f70f72c0bec4efdb",
+            "code/rust/checks/checks_g03/src/validate.rs": "6db1409837f34b6e98446f2a85d5cb01401440ba514249119d27bf345b91f133",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41367,7 +41366,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "f8e3f9f7f9534bb9a09ad94e4fdf65f0d95d58ac6278dde8f70f72c0bec4efdb",
+            "code/rust/checks/checks_g03/src/validate.rs": "6db1409837f34b6e98446f2a85d5cb01401440ba514249119d27bf345b91f133",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -54578,6 +54577,230 @@
           "doc_files": [
             "docs/incidence_budgets.md",
             "docs/incidence_identity.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-360",
+      "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Heterogeneous presentation families, compatible arrow equations, and loop actions",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FamilyRelations",
+          "source_file": "lean4/WitnessedDifference/FamilyRelations.lean",
+          "receipt_file": "docs/wdp_family_relations_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "heterogeneous_closure_naturality",
+            "groupoid_laws",
+            "relation_descent_iff",
+            "related_closure_naturality",
+            "closed_walk_actions_iff",
+            "heterogeneous_crossing_decided",
+            "closure_exposes_undeclared_obstruction"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-361",
+      "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Unique componentwise gluing and a weak excluded middle lower bound",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ComponentHolonomy",
+          "source_file": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+          "receipt_file": "docs/wdp_component_holonomy_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "root_loop_pairs_iff",
+            "component_values_iff_unique_section",
+            "unrestricted_gluing_implies_weak_excluded_middle"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-362",
+      "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Graph colouring reduces to incidence budgets, with exact clique budgets",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "IncidenceGraphBudgets",
+          "source_file": "lean4/IncidenceGraphBudgets.lean",
+          "receipt_file": "docs/incidence_graph_budgets_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "graph_coloring_iff_incidence_budget",
+            "clique_budget_iff"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/spine/distinction.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/spine/distinction.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md"
           ],
           "research_map_refs": [
             "N03",
