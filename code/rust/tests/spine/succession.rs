@@ -41,3 +41,96 @@ pub mod path_action;
 pub mod path_sum;
 pub mod quadratic_path_sum;
 }
+
+mod path_sum_extensions {
+    use super::succession::path_sum::{amp, Kernel};
+
+    fn kernel_from_mask(mask: usize) -> Kernel {
+        (0..2)
+            .map(|a| (0..2).map(|b| ((mask >> (a * 2 + b)) & 1) as i128 * 2 - 1).collect())
+            .collect()
+    }
+
+    #[test]
+    fn permutation_relabelling_and_gauge() {
+        for mask in 0..16 {
+            let k = kernel_from_mask(mask);
+            let swapped: Kernel = (0..2).map(|a| (0..2).map(|b| k[1-a][1-b]).collect()).collect();
+            let gauge = [1, -1];
+            let gauged: Kernel = (0..2)
+                .map(|a| (0..2).map(|b| gauge[a] * k[a][b] * gauge[b]).collect())
+                .collect();
+            for n in 0..=5 {
+                for a in 0..2 {
+                    for b in 0..2 {
+                        let expected = amp(&k, &[0, 0, 1], n, a, b);
+                        assert_eq!(amp(&k, &[1, 0, 0], n, a, b), expected);
+                        assert_eq!(amp(&swapped, &[1, 1, 0], n, 1-a, 1-b), expected);
+                        assert_eq!(amp(&gauged, &[0, 0, 1], n, a, b), expected.map(|x| gauge[a]*x*gauge[b]));
+                    }
+                }
+            }
+        }
+        // A noninjective relabelling preserves the three occurrences.
+        let flat = vec![vec![2; 2]; 2];
+        let collapsed = vec![vec![2]];
+        for n in 0..=5 {
+            assert_eq!(amp(&flat, &[0, 0, 1], n, 0, 1), amp(&collapsed, &[0, 0, 0], n, 0, 0));
+        }
+    }
+
+    #[test]
+    fn zero_incoming_pruning_retains_endpoint_roles() {
+        let k = vec![vec![2, 0], vec![-3, 0]];
+        for n in 0..=5 {
+            for a in 0..2 {
+                for b in 0..2 {
+                    assert_eq!(amp(&k, &[1, 0, 1], n, a, b), amp(&k, &[0], n, a, b));
+                    assert_eq!(amp(&k, &[1, 1], n, a, b), amp(&k, &[], n, a, b));
+                }
+            }
+        }
+    }
+
+    fn action(a: i64, x: i64, b: i64) -> i64 {
+        (x - a).pow(2) + (b - x).pow(2)
+    }
+
+    // Coefficients in the cyclic group ring. This compares exact phase sums
+    // before evaluating the formal phase in any chosen amplitude carrier.
+    fn phase_histogram(n: i64, exponent: impl Fn(i64) -> i64) -> Vec<usize> {
+        let mut bins = vec![0; n as usize];
+        for x in 0..n {
+            bins[exponent(x).rem_euclid(n) as usize] += 1;
+        }
+        bins
+    }
+
+    #[test]
+    fn odd_period_quadratic_sum() {
+        for k in 0..=18 {
+            let n = 2 * k + 1;
+            let prefactor = phase_histogram(n, |x| 2 * x * x);
+            for a in -n..n {
+                for b in -n..n {
+                    let mid = ((k + 1) * (a + b)).rem_euclid(n);
+                    assert!((0..n).all(|x| ((2*x-a-b).rem_euclid(n) == 0) == (x == mid)));
+                    let mut shifted = prefactor.clone();
+                    shifted.rotate_right(action(a, mid, b).rem_euclid(n) as usize);
+                    assert_eq!(phase_histogram(n, |x| action(a, x, b)), shifted);
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn period_four_gaussian_obstruction() {
+        let gaussian_value = |a, b| {
+            let bins = phase_histogram(4, |x| action(a, x, b));
+            (bins[0] as i32 - bins[2] as i32, bins[1] as i32 - bins[3] as i32)
+        };
+        assert_eq!(gaussian_value(0, 0), (0, 0));
+        assert_eq!(gaussian_value(0, 1), (0, 4));
+        assert!((0i64..4).all(|x| (2*x - 1).rem_euclid(4) != 0));
+    }
+}

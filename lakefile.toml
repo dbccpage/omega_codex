@@ -4,6 +4,7 @@ defaultTargets = [
   "PrimitiveDifference",
   "MirrorNonIdentification",
   "IncidenceIdentity",
+  "IncidenceBudgets",
   "ZeroEquivalence",
   "TorsorAndOperations",
   "MinimalSeparation",
@@ -49,6 +50,10 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "IncidenceIdentity"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "IncidenceBudgets"
 srcDir = "lean4"
 
 [[lean_lib]]
@@ -377,8 +382,7 @@ roots = [
   # Where action first appears, slice 4 (DER-344): the path sum over the finite paths of
   # Succession and its composition law; core only, imports PathAction only.
   "WitnessedDifference.PathSum",
-  # Where action first appears, slice 5 (DER-347): the middle sum for the quadratic cost with an
-  # odd number of units to the turn, and its failure at four; core only, imports PathSum only.
+  "WitnessedDifference.PathSumExtensions",
   "WitnessedDifference.QuadraticPathSum"
 ]
 

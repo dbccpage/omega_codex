@@ -3614,6 +3614,31 @@
       ],
       "imports": [],
       "receipt": "lean4/WitnessedDifference/WitnessRoleAdapter.verification.json"
+    },
+    {
+      "module": "IncidenceBudgets",
+      "namespace": "OmegaCodex.IncidenceBudgets.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "IncidenceIdentity"
+      ],
+      "receipt": "docs/incidence_budgets_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.PathSumExtensions",
+      "namespace": "WitnessedDifference.PathSumExtensions.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.PathSum",
+        "FiniteToContinuum.CharacterOrthogonality"
+      ],
+      "receipt": "docs/wdp_path_sum_extensions_verification.json"
     }
   ]
 }

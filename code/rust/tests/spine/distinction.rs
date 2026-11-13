@@ -3442,4 +3442,57 @@ mod incidence_identity {
             "The full three-link example forces collapse. All seven proper subsets admit completion."
         );
     }
+
+    #[test]
+    fn quotient_budget_and_parity_census() {
+        let all = partitions(6);
+        let cross_links = cross_incidence_links(6);
+        for mask in 0..(1 << cross_links.len()) {
+            let links: Vec<_> = cross_links.iter().copied().enumerate()
+                .filter_map(|(bit, edge)| (mask & (1 << bit) != 0).then_some(edge))
+                .collect();
+            let closure = generated_identity(6, &links);
+            let classes: Vec<_> = closure.iter().map(|row| row.iter().position(|&v| v).unwrap()).collect();
+            let representatives: Vec<_> = (0..6).filter(|&p| classes[p] == p).collect();
+            let mut quotient_index = [0; 6];
+            for (color_slot, &representative) in representatives.iter().enumerate() {
+                quotient_index[representative] = color_slot;
+            }
+            let incompatibilities: Vec<_> = (0..6).step_by(2)
+                .map(|p| (quotient_index[classes[p]], quotient_index[classes[p + 1]]))
+                .collect();
+            let mut possible = [false; 7];
+            for model in all.iter().filter(|p| locally_distinct(p) && respects(p, &links)) {
+                possible[model.iter().max().unwrap() + 1] = true;
+            }
+            for k in 1usize..=6 {
+                let colorable = (0..k.pow(representatives.len() as u32)).any(|encoding| {
+                    incompatibilities.iter().all(|&(a,b)| {
+                        (encoding / k.pow(a as u32)) % k != (encoding / k.pow(b as u32)) % k
+                    })
+                });
+                assert_eq!(colorable, possible[1..=k].iter().any(|&ok| ok), "links {links:?}, budget {k}");
+            }
+
+            // Lift each incidence to two parity states. An odd closed walk
+            // exists exactly when those two states can reach each other.
+            let lifted: Vec<_> = links.iter().flat_map(|&(p,q)| {
+                let delta = (p ^ q) & 1;
+                let (i, j) = (p / 2, q / 2);
+                [(2*i, 2*j + delta), (2*i + 1, 2*j + (1 ^ delta))]
+            }).collect();
+            assert_eq!(preserves_local_distinction(&generated_identity(6, &lifted)), possible[2]);
+        }
+    }
+
+    #[test]
+    fn unlinked_budget_construction_uses_all_occupants() {
+        for n in 1..=40 {
+            for k in 2..=2*n {
+                let occupants: Vec<_> = (0..2*n).map(|p| if p < k { p } else { p % 2 }).collect();
+                assert!(locally_distinct(&occupants));
+                assert!((0..k).all(|c| occupants.contains(&c)));
+            }
+        }
+    }
 }

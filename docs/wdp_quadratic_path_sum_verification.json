@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/QuadraticPathSum.lean",
-  "source_sha256": "9410dc33cc991c6a9e0a7a1c8b2c8c8f48e4d7d07bd4e3056681c565b4cef66f",
+  "source_sha256": "3c4ed411e6281a6247aa92c78f1bef0c2a32dd0549553ae2246f4aacf03ba878",
   "direct_imports": {
     "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
   },
@@ -12,7 +12,7 @@
     "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 18,
   "allowed_axioms": [
     "Quot.sound",
