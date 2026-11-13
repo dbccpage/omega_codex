@@ -1313,10 +1313,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "audit/2026-11-05_minimal_chain/1_admission_ledger.md",
-            "audit/2026-11-05_minimal_chain/6_minimal_chain.md"
+            "audit/2026-11-05_minimal_chain/6_minimal_chain.md",
+            "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N04",
@@ -1505,11 +1506,12 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 4,
           "doc_files": [
             "docs/symmetric_primitive_difference.md",
             "audit/2026-11-05_minimal_chain/2_mark_alone.md",
-            "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md"
+            "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+            "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N03",
@@ -1613,11 +1615,12 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 4,
           "doc_files": [
             "audit/2026-11-05_minimal_chain/2_mark_alone.md",
             "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
-            "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md"
+            "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
+            "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N04",
@@ -6669,10 +6672,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/8_open.md"
+            "audit/2026-11-05_minimal_chain/8_open.md",
+            "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N21",
@@ -48158,11 +48162,12 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 4,
           "doc_files": [
             "docs/research_map.md",
             "docs/occurrence_ladder.md",
-            "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md"
+            "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
+            "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N03",

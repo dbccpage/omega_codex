@@ -22,7 +22,9 @@ its own (no `rust_modules` entry).
   licence: the `c` of `L c x y`.
 * **The Codex's witness** is the provisional name for whatever might come before the
   ability to distinguish. No statement of this node is about it. Importing the source's
-  witness predicate would change that question, so it is not imported.
+  witness predicate would change that question, so it is not imported. The question itself
+  is kept in `research/conceptual/mark_i_mark_ii_witness/README.md` ("Witness before
+  identification: the open question").
 
 ## Source and pinned definitions
 
@@ -152,7 +154,9 @@ to compile against the module's own proofs. The compiling tests run with
    available has not been admitted", and it does not show that the second must contain the
    first. On the Codex side it is equally open what gives witness any content before it
    can identify, distinguish, register a difference or support an attribution. This is
-   recorded as owed, not as a result.
+   recorded as owed, not as a result. The Codex-side question has its own record in
+   `research/conceptual/mark_i_mark_ii_witness/README.md`; this item adds the source's
+   side of it and does not replace that record.
 2. Whether any later step of the Codex (observer, readout, retention) forces an external
    witness. The two readings above are readings.
 3. The closure layer of the source (`Inv`, `Ret`, `Pres` with a unique external unit, the
