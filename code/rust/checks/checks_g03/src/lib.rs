@@ -1,0 +1,14 @@
+//! Repository checks, group 03: the derivation DAG validator and builder, the exact check
+//! of contextual fraction against minimal negative mass, the discretization defect
+//! carriers, and the OWE-12 cost replay model. Each binary in `src/bin` replaces the
+//! Python script of the same name.
+
+pub mod evidence_class;
+pub mod pyjson;
+pub mod source;
+pub mod textscan;
+pub mod validate;
+pub mod build_dag;
+pub mod cf_negative_mass;
+pub mod ftc_defect;
+pub mod owe12;

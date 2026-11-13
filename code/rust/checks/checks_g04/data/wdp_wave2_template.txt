@@ -1,0 +1,100 @@
+---
+id: "{id}"
+code: "{code}"
+title: "{title}"
+stage: "06_wdp"
+status: "{status}"
+uuid: "{uuid}"
+parents:{parents_str}
+children:{children_str}
+ledger_rows:
+  - "{ledger}"
+lean_module: "{lean_mod}"
+lean_theorems:
+{theorems_str}
+python_oracle: "{py_mod}"
+test_tiers:
+  unit: "{unit_test}"
+  integration: "code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py"
+  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
+  mutation: "code/python/tests/mutation/test_adversarial_chapter_mutations.py"
+claim_hygiene: "STRICT_COMPLIANT"
+---
+
+# [{id}] {title}
+
+> **Stage**: `06_wdp` | **Status**: `{status}`  
+> **UUID**: `{uuid}`  
+> **Parent Derivation(s)**: {parents_md}  
+> **Lean 4 Correspondence**: `{lean_mod}` (`lean4/{lean_path}.lean`)  
+> **Python Mechanization**: `{py_mod}` (`{py_fn}`)  
+
+---
+
+## §1. Mathematical Statement
+
+### 1.1 Context & Scope
+{ctx}
+
+### 1.2 Formal Mathematical Statement
+{formal}
+
+### 1.3 Admitted Structural Imports
+- **Admitted**: {imports}
+
+### 1.4 Governing Obligation
+{obligation}
+
+### 1.5 Claim Hygiene Scope
+1. **What it supports**: {supports}
+2. **What it does not support**: {does_not}
+3. **The narrowest defensible claim**: {narrowest}
+4. **The next test needed**: {next_test}
+
+---
+
+## §2. Formal Proof Correspondence
+
+### 2.1 Lean 4 Module
+- **Module**: `{lean_mod}`
+- **Source File**: `lean4/{lean_path}.lean`
+
+### 2.2 Primary Declarations & Theorems
+{theorems_list_md}
+
+### 2.3 Axiom Audit & Proof Tactics
+All theorems compile cleanly under standard foundations (`propext`, `Quot.sound`, `Classical.choice`) with zero unproven placeholders (`sorry`). Proof tactics rely on constructive case analysis, discrete arithmetic (`omega`, `decide`), and induction over finite carriers.
+
+---
+
+## §3. Computational Complexity / Mechanics
+
+### 3.1 Implementation
+- **Module**: `{py_mod}`
+- **Function**: `{py_fn}`
+
+### 3.2 Algorithmic Complexity
+{complexity}
+
+### 3.3 Exact Arithmetic & Refusal Semantics
+Calculations are executed using exact rational arithmetic (`fractions.Fraction`) and integer combinatorics. Floating-point conversions are strictly barred by runtime type assertions. Refusal paths are typed using Railway-Oriented Programming (`Outcome[T]`).
+
+---
+
+## §4. Falsification Criteria / Negative Controls
+
+### 4.1 Epistemic Falsification Boundary
+{falsification}
+
+### 4.2 Concrete Negative Controls & Countermodels
+{negative_controls}
+
+### 4.3 Test Suite Integration
+- **Unit Test Tier**: `{unit_test}`
+- **Integration Test Tier**: `code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py`
+- **E2E Test Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
+- **Mutation Test Tier**: `code/python/tests/mutation/test_adversarial_chapter_mutations.py`
+
+### 4.4 DAG Dependency Linkages
+- **Incoming Parent Nodes**: {parents_md}
+- **Outgoing Downstream Nodes**: {children_md}

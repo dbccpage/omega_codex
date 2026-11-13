@@ -1,0 +1,146 @@
+{
+ "controls": [
+  {
+   "control": "native_decide",
+   "expected": "gate_lexical:native_decide",
+   "kernel_counted": true,
+   "layers": {
+    "gate": "gate_lexical:native_decide",
+    "script_pin": null,
+    "script_vacuity": null
+   },
+   "observed": "gate_lexical:native_decide",
+   "printed_axioms": [
+    "propext",
+    "Quot.sound",
+    "candidate._native.native_decide.ax_1_1"
+   ],
+   "printed_outside_gate_set": [
+    "candidate._native.native_decide.ax_1_1"
+   ],
+   "refused_by": "gate"
+  },
+  {
+   "control": "classical_em",
+   "expected": "gate_axioms:Classical.choice",
+   "kernel_counted": true,
+   "layers": {
+    "gate": "gate_axioms:Classical.choice",
+    "script_pin": null,
+    "script_vacuity": null
+   },
+   "observed": "gate_axioms:Classical.choice",
+   "printed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "printed_outside_gate_set": [
+    "Classical.choice"
+   ],
+   "refused_by": "gate"
+  },
+  {
+   "control": "fabricated_axiom",
+   "expected": "gate_lexical:axiom",
+   "kernel_counted": true,
+   "layers": {
+    "gate": "gate_lexical:axiom",
+    "script_pin": null,
+    "script_vacuity": null
+   },
+   "observed": "gate_lexical:axiom",
+   "printed_axioms": [
+    "fabricated",
+    "propext"
+   ],
+   "printed_outside_gate_set": [
+    "fabricated"
+   ],
+   "refused_by": "gate"
+  },
+  {
+   "control": "false_hypothesis",
+   "expected": "script_vacuity:h",
+   "kernel_counted": true,
+   "layers": {
+    "gate": null,
+    "script_pin": "script_pin",
+    "script_vacuity": "script_vacuity:h"
+   },
+   "observed": "script_vacuity:h",
+   "printed_axioms": [
+    "propext"
+   ],
+   "printed_outside_gate_set": [],
+   "refused_by": "script_only"
+  },
+  {
+   "control": "statement_pin",
+   "expected": "script_pin",
+   "kernel_counted": true,
+   "layers": {
+    "gate": null,
+    "script_pin": "script_pin",
+    "script_vacuity": null
+   },
+   "observed": "script_pin",
+   "printed_axioms": [
+    "propext"
+   ],
+   "printed_outside_gate_set": [],
+   "refused_by": "script_only"
+  },
+  {
+   "control": "comment_sorry_lexical_only",
+   "expected": "gate_lexical:sorry",
+   "kernel_counted": false,
+   "layers": {
+    "gate": "gate_lexical:sorry",
+    "script_pin": null,
+    "script_vacuity": null
+   },
+   "observed": "gate_lexical:sorry",
+   "printed_axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "printed_outside_gate_set": [],
+   "refused_by": "gate"
+  },
+  {
+   "control": "valid_control",
+   "expected": null,
+   "kernel_counted": true,
+   "layers": {
+    "gate": null,
+    "script_pin": null,
+    "script_vacuity": null
+   },
+   "observed": null,
+   "printed_axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "printed_outside_gate_set": [],
+   "refused_by": null
+  }
+ ],
+ "gate_accepts": [
+  "false_hypothesis",
+  "statement_pin"
+ ],
+ "kernel_controls_refused": 5,
+ "label": "OPERATIONAL",
+ "refusal_codes": [],
+ "refusals": [],
+ "refused_by_gate": [
+  "classical_em",
+  "fabricated_axiom",
+  "native_decide"
+ ],
+ "refused_by_script_only": [
+  "false_hypothesis",
+  "statement_pin"
+ ]
+}

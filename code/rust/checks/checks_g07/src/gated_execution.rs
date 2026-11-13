@@ -1,0 +1,1040 @@
+//! Execution evidence for environment-gated checks (the real-Lean mutation suites).
+//!
+//! A Rust test that begins with `if std::env::var("OMEGA_TEST_LEAN_MUTATIONS") != Ok("1") { return }`
+//! passes when the variable is unset: nothing was compiled by Lean and the run still looks
+//! green. File presence and a zero exit code therefore say nothing about whether its mutants
+//! were compiled.
+//!
+//! This module keeps four states apart:
+//!   * the check file is present;
+//!   * the check is gated by an environment variable ([`gate_env`]), so an ungated run skips it;
+//!   * a receipt records one gated run: command, environment, commit, Lean and rustc versions,
+//!     tests run, skipped, failures and errors, bound to the SHA-256 of the check, the node's
+//!     Lean source and the node's Lean receipt;
+//!   * the receipt is current and clean ([`VERIFIED`]): the bound bytes match, at least one
+//!     test ran, none was skipped, none failed.
+//!
+//! The bound bytes are the check, the Lean source and Lean receipt of every owner node, and
+//! every repository Lean source in the transitive import closure of the owner's module. A
+//! change to an imported theorem therefore makes the receipt stale even when the suite and the
+//! node's own module are unchanged. The bytes of the test harness the check links against
+//! (this crate's library) are NOT bound.
+//!
+//! A receipt is a self-reported attestation: the recorder ran the suite and wrote the counts.
+//! The reader validates it strictly (every field present with its type, owners, command, gate,
+//! toolchain, a 40-hex commit with a clean worktree for the bound files and, where the commit
+//! is in the local history, the bound bytes at that commit) and labels the result
+//! `attestation: SELF_REPORTED_RECEIPT`. Only `replay` re-runs the suite and compares; its
+//! result is labelled `INDEPENDENTLY_REPLAYED` and is not written anywhere.
+//!
+//! Differences from the Python original (`scripts/gated_execution.py`), which this replaces:
+//! a check is a `.rs` integration test, not a `unittest` module; the gate is read from the
+//! `OMEGA_TEST_...` names its code and harness read; the command is `cargo test --test <stem>`; counts come
+//! from libtest's `test result:` line plus printed lines that begin with `skip`; the schema is `/2`
+//! with `rustc_version` in place of `python_version`. Receipts of schema `/1` (Python runs)
+//! are therefore reported as malformed, which is accurate: they attest runs of other files.
+//!
+//! Usage (needs `lean` on PATH and `lake build` done for the record and replay commands):
+//!   gated_execution record <check.rs>
+//!   gated_execution record-all [--jobs 4] [--only-missing]
+//!   gated_execution status [--node DER-n]
+//!   gated_execution check      # exit 1 unless every receipt is current
+//!   gated_execution replay <check.rs>
+
+use crate::pyjson::{Style, J};
+use crate::select_checks::{lex_rust, Piece, Repo};
+use codex_check_common::sha256_hex;
+use serde_json::{json, Map, Value};
+use std::collections::{BTreeMap, BTreeSet};
+use std::io::Read;
+use std::path::{Path, PathBuf};
+use std::process::{Command, Stdio};
+use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
+
+pub const RECEIPT_DIR: &str = "docs/gated_execution_receipts";
+pub const RECEIPT_SCHEMA: &str = "omega_codex.gated_execution_receipt/2";
+/// Key of a node's `artifacts` that lists its checks.
+pub const CHECKS_KEY: &str = "python_checks";
+
+pub const UNGATED: &str = "UNGATED";
+pub const NO_RECEIPT: &str = "GATED_NO_RECEIPT";
+pub const STALE: &str = "GATED_RECEIPT_STALE";
+pub const SKIPPED: &str = "GATED_RECEIPT_SKIPPED";
+pub const FAILED: &str = "GATED_RECEIPT_FAILED";
+pub const MALFORMED: &str = "GATED_RECEIPT_MALFORMED";
+pub const VERIFIED: &str = "MUTATION_EXECUTION_VERIFIED";
+
+pub const SELF_REPORTED: &str = "SELF_REPORTED_RECEIPT";
+pub const REPLAYED: &str = "INDEPENDENTLY_REPLAYED";
+
+/// Prefix an environment variable must have to count as a gate.
+pub const GATE_PREFIX: &str = "OMEGA_TEST_";
+/// Seconds a gated run may take before it is killed.
+pub const RUN_TIMEOUT_SECS: u64 = 3600;
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum FieldType {
+    Str,
+    List,
+    Dict,
+    Bool,
+    Int,
+}
+
+impl FieldType {
+    fn name(self) -> &'static str {
+        match self {
+            FieldType::Str => "str",
+            FieldType::List => "list",
+            FieldType::Dict => "dict",
+            FieldType::Bool => "bool",
+            FieldType::Int => "int",
+        }
+    }
+    fn holds(self, v: &Value) -> bool {
+        match self {
+            FieldType::Str => v.is_string(),
+            FieldType::List => v.is_array(),
+            FieldType::Dict => v.is_object(),
+            FieldType::Bool => v.is_boolean(),
+            FieldType::Int => v.is_i64() || v.is_u64(),
+        }
+    }
+}
+
+/// Field -> type of a receipt written by [`build_receipt`], in the order written. A receipt
+/// with a missing, extra or mistyped field is refused.
+pub const RECEIPT_FIELDS: &[(&str, FieldType)] = &[
+    ("schema", FieldType::Str),
+    ("check", FieldType::Str),
+    ("nodes", FieldType::List),
+    ("command", FieldType::List),
+    ("environment", FieldType::Dict),
+    ("commit", FieldType::Str),
+    ("worktree_clean_for_bound_files", FieldType::Bool),
+    ("lean_version", FieldType::Str),
+    ("rustc_version", FieldType::Str),
+    ("platform", FieldType::Str),
+    ("recorded_at", FieldType::Str),
+    ("exit_code", FieldType::Int),
+    ("tests_run", FieldType::Int),
+    ("failures", FieldType::Int),
+    ("errors", FieldType::Int),
+    ("skipped", FieldType::Int),
+    ("result", FieldType::Str),
+    ("bound_sha256", FieldType::Dict),
+    ("scope", FieldType::Str),
+];
+
+const SCOPE: &str = "One execution of the gated test target with its gate set. It establishes that \
+the listed tests ran on the bound bytes; it does not re-run on later bytes.";
+
+fn is_hex(s: &str, n: usize) -> bool {
+    s.len() == n && s.bytes().all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b))
+}
+
+fn sha256_path(path: &Path) -> Option<String> {
+    std::fs::read(path).ok().map(|b| sha256_hex(&b))
+}
+
+fn posix(p: &Path) -> String {
+    p.to_string_lossy().replace('\\', "/")
+}
+
+/// The gate names (`OMEGA_TEST_...`) that the code of one Rust source reads: string literals
+/// passed to `var(` (as in `std::env::var("NAME")`) or bound as a `&str` constant
+/// (`const GATE: &str = "NAME"`). Comments and the insides of other literals do not count.
+pub fn gate_names(text: &str) -> BTreeSet<String> {
+    let pieces = lex_rust(text);
+    let mut out = BTreeSet::new();
+    for (i, piece) in pieces.iter().enumerate() {
+        let Piece::Str(name) = piece else { continue };
+        let shape = name.len() > GATE_PREFIX.len()
+            && name.starts_with(GATE_PREFIX)
+            && name.bytes().all(|b| b.is_ascii_uppercase() || b.is_ascii_digit() || b == b'_');
+        let before: String = match i.checked_sub(1).map(|j| &pieces[j]) {
+            Some(Piece::Code(c)) => c.chars().filter(|c| !c.is_whitespace()).collect(),
+            _ => String::new(),
+        };
+        if shape && (before.ends_with("var(") || before.ends_with("str=")) {
+            out.insert(name.clone());
+        }
+    }
+    out
+}
+
+/// Environment variables that a check needs set to run instead of skipping: the gate names
+/// ([`gate_names`]) of the check file and of the Rust modules it reaches by module references
+/// (its own crate's and those of path dependencies, so a gate read by a shared test harness is
+/// found; crate roots are not entered). Empty for a missing file or one that is not `.rs`.
+pub fn gate_env(check: &str, root: &Path) -> Vec<String> {
+    let path = root.join(check);
+    if !path.is_file() || path.extension().and_then(|e| e.to_str()) != Some("rs") {
+        return Vec::new();
+    }
+    let mut repo = Repo::modules_only(root);
+    let mut out = BTreeSet::new();
+    for file in repo.rs_module_closure(check) {
+        out.extend(gate_names(&repo.read(&file)));
+    }
+    out.into_iter().collect()
+}
+
+fn stem(check: &str) -> String {
+    Path::new(check).file_stem().map(|s| s.to_string_lossy().into_owned()).unwrap_or_default()
+}
+
+pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
+    root.join(RECEIPT_DIR).join(format!("{}.json", stem(check)))
+}
+
+fn node_checks(node: &Value) -> Vec<&str> {
+    node["artifacts"][CHECKS_KEY]
+        .as_array()
+        .map(|a| a.iter().filter_map(Value::as_str).collect())
+        .unwrap_or_default()
+}
+
+/// The nodes whose artifacts list `check`.
+pub fn owners(check: &str, nodes: &[Value]) -> Vec<Value> {
+    nodes.iter().filter(|n| node_checks(n).contains(&check)).cloned().collect()
+}
+
+fn is_lean_name(name: &str) -> bool {
+    let mut cs = name.chars();
+    match cs.next() {
+        Some(c) if c.is_alphabetic() || c == '_' => {}
+        _ => return false,
+    }
+    cs.all(|c| c.is_alphanumeric() || c == '_' || c == '.' || c == '\'')
+}
+
+/// The module names after `import` on each import line: optional `public`, `meta` before the
+/// keyword and `all` after it, the rest up to a `--` comment, split on white space; words that
+/// are not Lean names are dropped.
+pub fn lean_imports(text: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    for line in text.split('\n') {
+        let line = line.strip_suffix('\r').unwrap_or(line);
+        let mut rest = line.trim_start_matches([' ', '\t']);
+        let blank = |s: &str| s.starts_with([' ', '\t']);
+        for modifier in ["public", "meta"] {
+            if let Some(r) = rest.strip_prefix(modifier) {
+                if blank(r) {
+                    rest = r.trim_start_matches([' ', '\t']);
+                }
+            }
+        }
+        let Some(r) = rest.strip_prefix("import") else { continue };
+        if !blank(r) {
+            continue;
+        }
+        let mut r = r.trim_start_matches([' ', '\t']);
+        if let Some(a) = r.strip_prefix("all") {
+            if blank(a) {
+                r = a.trim_start_matches([' ', '\t']);
+            }
+        }
+        let r = r.split("--").next().unwrap_or("");
+        out.extend(r.split_whitespace().filter(|n| is_lean_name(n) && *n != "all").map(str::to_string));
+    }
+    out
+}
+
+/// Repository Lean sources in the transitive import closure of `module` (module excluded).
+/// The same reading of import commands as the DAG validator; a second copy of that function,
+/// kept here because the check crates do not depend on one another.
+pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
+    let mut seen: BTreeSet<String> = BTreeSet::from([module.to_string()]);
+    let mut stack = vec![module.to_string()];
+    let mut out = Vec::new();
+    while let Some(m) = stack.pop() {
+        let rel = format!("lean4/{}.lean", m.replace('.', "/"));
+        let path = root.join(&rel);
+        if !path.is_file() {
+            continue;
+        }
+        if m != module {
+            out.push(rel);
+        }
+        let text = String::from_utf8_lossy(&std::fs::read(&path).unwrap_or_default()).into_owned();
+        for name in lean_imports(&text) {
+            if is_lean_name(&name) && seen.insert(name.clone()) {
+                stack.push(name);
+            }
+        }
+    }
+    out.sort();
+    out
+}
+
+/// The check, the Lean source and Lean receipt of every node that lists it, and every
+/// repository Lean source in the transitive import closure of each such node's module.
+pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Vec<String> {
+    let mut files = BTreeSet::from([check.to_string()]);
+    for node in owner_nodes {
+        let arts = &node["artifacts"];
+        for key in ["lean_file", "receipt_json"] {
+            if let Some(s) = arts[key].as_str().filter(|s| !s.is_empty()) {
+                files.insert(s.to_string());
+            }
+        }
+        if let Some(m) = arts["lean_module"].as_str().filter(|s| !s.is_empty()) {
+            files.extend(lean_import_closure_files(root, m));
+        }
+    }
+    files.into_iter().collect()
+}
+
+/// `cargo test` of the one integration-test target `check` (`<crate>/tests/<stem>.rs`), with
+/// test output shown so that printed `SKIP` lines are counted.
+pub fn expected_command(check: &str) -> Vec<String> {
+    let p = Path::new(check);
+    let crate_dir = p.parent().and_then(Path::parent).map(posix).unwrap_or_default();
+    let manifest =
+        if crate_dir.is_empty() { "Cargo.toml".to_string() } else { format!("{crate_dir}/Cargo.toml") };
+    ["cargo", "test", "--offline", "--manifest-path", &manifest, "--test", &stem(check), "--", "--nocapture"]
+        .iter()
+        .map(|s| s.to_string())
+        .collect()
+}
+
+fn version_at(s: &str) -> bool {
+    // \d+\.\d+\.\d+(?:-[\w.]+)? matching the whole of s
+    let (core, suffix) = match s.find('-') {
+        Some(i) => (&s[..i], Some(&s[i + 1..])),
+        None => (s, None),
+    };
+    let parts: Vec<&str> = core.split('.').collect();
+    let digits = |p: &&str| !p.is_empty() && p.bytes().all(|b| b.is_ascii_digit());
+    if parts.len() != 3 || !parts.iter().all(digits) {
+        return false;
+    }
+    match suffix {
+        None => true,
+        Some(x) => !x.is_empty() && x.chars().all(|c| c.is_alphanumeric() || c == '_' || c == '.'),
+    }
+}
+
+/// The version number pinned in lean-toolchain (`leanprover/lean4:v4.33.0` -> `4.33.0`).
+pub fn pinned_lean_version(root: &Path) -> String {
+    let Ok(text) = std::fs::read_to_string(root.join("lean-toolchain")) else { return String::new() };
+    let text = text.trim();
+    for (i, _) in text.char_indices() {
+        let tail = &text[i..];
+        let cand = tail.strip_prefix('v').unwrap_or(tail);
+        if version_at(cand) {
+            return cand.to_string();
+        }
+        if tail.starts_with('v') && version_at(tail) {
+            return tail.to_string();
+        }
+    }
+    String::new()
+}
+
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct Counts {
+    pub tests_run: i64,
+    pub failures: i64,
+    pub errors: i64,
+    pub skipped: i64,
+}
+
+/// Counts from libtest's output. The last `test result:` line gives `P passed; F failed;
+/// I ignored`: tests_run = P + F, failures = F, skipped = I plus the number of output lines
+/// that begin with `skip` in any letter case (what a gated test prints when it returns early). `errors` is
+/// always 0: libtest has no such class. No `test result:` line gives all zeros.
+pub fn parse_test_output(text: &str) -> Counts {
+    let mut counts = Counts::default();
+    let Some(line) = text.lines().filter(|l| l.trim_start().starts_with("test result:")).last() else {
+        return counts;
+    };
+    let field = |word: &str| -> i64 {
+        line.split(';')
+            .filter_map(|part| part.trim().strip_suffix(word))
+            .filter_map(|n| n.trim().rsplit(' ').next().and_then(|d| d.parse::<i64>().ok()))
+            .next()
+            .unwrap_or(0)
+    };
+    let (passed, failed, ignored) = (field(" passed"), field(" failed"), field(" ignored"));
+    let skip_lines = text.lines().filter(|l| l.get(..4).map_or(false, |p| p.eq_ignore_ascii_case("skip"))).count() as i64;
+    counts.tests_run = passed + failed;
+    counts.failures = failed;
+    counts.skipped = ignored + skip_lines;
+    counts
+}
+
+fn git(root: &Path, args: &[&str]) -> String {
+    match Command::new("git").args(args).current_dir(root).output() {
+        Ok(o) if o.status.success() => String::from_utf8_lossy(&o.stdout).trim().to_string(),
+        _ => String::new(),
+    }
+}
+
+fn tool_version(tool: &str) -> String {
+    match Command::new(tool).arg("--version").output() {
+        Ok(o) => String::from_utf8_lossy(&o.stdout).trim().to_string(),
+        Err(_) => String::new(),
+    }
+}
+
+fn lean_version() -> String {
+    tool_version("lean")
+}
+
+/// The number in `rustc --version` (`rustc 1.90.0 (...)` -> `1.90.0`), or "" without rustc.
+fn rustc_version() -> String {
+    tool_version("rustc").split_whitespace().nth(1).unwrap_or("").to_string()
+}
+
+#[derive(Clone, Debug, Default)]
+pub struct RunOutput {
+    pub exit_code: i64,
+    pub stdout: String,
+    pub stderr: String,
+}
+
+/// The parts of a recording that touch the machine, replaceable in tests.
+pub struct Hooks<'a> {
+    pub lean_version: &'a dyn Fn() -> String,
+    pub rustc_version: &'a dyn Fn() -> String,
+    pub run: &'a dyn Fn(&str, &Path, &[String]) -> RunOutput,
+}
+
+/// Run the check's command from `root` with every gate variable set to "1". A run that cannot
+/// start or exceeds [`RUN_TIMEOUT_SECS`] is reported as exit code -1 with the reason on stderr.
+pub fn run_gated(check: &str, root: &Path, env_vars: &[String]) -> RunOutput {
+    let command = expected_command(check);
+    let mut cmd = Command::new(&command[0]);
+    cmd.args(&command[1..]).current_dir(root).stdout(Stdio::piped()).stderr(Stdio::piped());
+    for var in env_vars {
+        cmd.env(var, "1");
+    }
+    let mut child = match cmd.spawn() {
+        Ok(c) => c,
+        Err(e) => return RunOutput { exit_code: -1, stdout: String::new(), stderr: format!("cannot start {}: {e}", command[0]) },
+    };
+    fn drain<R: Read + Send + 'static>(r: Option<R>) -> std::thread::JoinHandle<String> {
+        std::thread::spawn(move || {
+            let mut buf = Vec::new();
+            if let Some(mut r) = r {
+                let _ = r.read_to_end(&mut buf);
+            }
+            String::from_utf8_lossy(&buf).into_owned()
+        })
+    }
+    let (out, err) = (drain(child.stdout.take()), drain(child.stderr.take()));
+    let start = Instant::now();
+    let mut timed_out = false;
+    let status = loop {
+        match child.try_wait() {
+            Ok(Some(s)) => break Some(s),
+            Ok(None) if start.elapsed() > Duration::from_secs(RUN_TIMEOUT_SECS) => {
+                let _ = child.kill();
+                timed_out = true;
+                break child.wait().ok();
+            }
+            Ok(None) => std::thread::sleep(Duration::from_millis(100)),
+            Err(_) => break None,
+        }
+    };
+    let mut stderr = err.join().unwrap_or_default();
+    if timed_out {
+        stderr.push_str(&format!("\ntimed out after {RUN_TIMEOUT_SECS} seconds"));
+    }
+    let exit_code = if timed_out { -1 } else { status.and_then(|s| s.code()).map(i64::from).unwrap_or(-1) };
+    RunOutput { exit_code, stdout: out.join().unwrap_or_default(), stderr }
+}
+
+fn utc_now_iso() -> String {
+    let secs = SystemTime::now().duration_since(UNIX_EPOCH).map(|d| d.as_secs() as i64).unwrap_or(0);
+    let (days, rem) = (secs.div_euclid(86400), secs.rem_euclid(86400));
+    // civil date from days since 1970-01-01 (proleptic Gregorian)
+    let z = days + 719_468;
+    let era = z.div_euclid(146_097);
+    let doe = z.rem_euclid(146_097);
+    let yoe = (doe - doe / 1460 + doe / 36_524 - doe / 146_096) / 365;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let d = doy - (153 * mp + 2) / 5 + 1;
+    let m = if mp < 10 { mp + 3 } else { mp - 9 };
+    let y = yoe + era * 400 + i64::from(m <= 2);
+    format!("{y:04}-{m:02}-{d:02}T{:02}:{:02}:{:02}+00:00", rem / 3600, rem % 3600 / 60, rem % 60)
+}
+
+/// Whether `s` is `YYYY-MM-DD`, optionally followed by `T` or a space, `HH:MM[:SS[.f+]]` and
+/// an optional `Z` or `+HH:MM` / `-HH:MM` offset, with every number in range.
+pub fn is_iso_time(s: &str) -> bool {
+    fn num(s: &str, len: usize, lo: u32, hi: u32) -> bool {
+        s.len() == len && s.bytes().all(|b| b.is_ascii_digit()) && s.parse::<u32>().map_or(false, |n| (lo..=hi).contains(&n))
+    }
+    fn clock(s: &str) -> bool {
+        let (hms, frac) = match s.split_once('.') {
+            Some((a, b)) => (a, Some(b)),
+            None => (s, None),
+        };
+        let p: Vec<&str> = hms.split(':').collect();
+        let base = match p.as_slice() {
+            [h, m] => num(h, 2, 0, 23) && num(m, 2, 0, 59) && frac.is_none(),
+            [h, m, sec] => num(h, 2, 0, 23) && num(m, 2, 0, 59) && num(sec, 2, 0, 59),
+            _ => false,
+        };
+        base && frac.map_or(true, |f| !f.is_empty() && f.len() <= 6 && f.bytes().all(|b| b.is_ascii_digit()))
+    }
+    if !s.is_ascii() || s.len() < 10 {
+        return false;
+    }
+    let (date, rest) = s.split_at(10);
+    let d: Vec<&str> = date.split('-').collect();
+    let date_ok = match d.as_slice() {
+        [y, m, day] => {
+            let month_ok = num(m, 2, 1, 12);
+            let year = y.parse::<u32>().unwrap_or(0);
+            let leap = year % 4 == 0 && (year % 100 != 0 || year % 400 == 0);
+            let last = match m.parse::<u32>().unwrap_or(0) {
+                2 => 28 + u32::from(leap),
+                4 | 6 | 9 | 11 => 30,
+                _ => 31,
+            };
+            num(y, 4, 1, 9999) && month_ok && num(day, 2, 1, last)
+        }
+        _ => false,
+    };
+    if !date_ok {
+        return false;
+    }
+    if rest.is_empty() {
+        return true;
+    }
+    let Some(time) = rest.strip_prefix('T').or_else(|| rest.strip_prefix(' ')) else { return false };
+    if let Some(t) = time.strip_suffix('Z') {
+        return clock(t);
+    }
+    match time.rfind(['+', '-']) {
+        Some(i) => {
+            let off: Vec<&str> = time[i + 1..].split(':').collect();
+            clock(&time[..i]) && matches!(off.as_slice(), [h, m] if num(h, 2, 0, 23) && num(m, 2, 0, 59))
+        }
+        None => clock(time),
+    }
+}
+
+fn digests(files: &[String], root: &Path) -> Result<BTreeMap<String, String>, String> {
+    files
+        .iter()
+        .map(|rel| sha256_path(&root.join(rel)).map(|d| (rel.clone(), d)).ok_or(format!("cannot read bound file {rel}")))
+        .collect()
+}
+
+/// Record one gated run with the real tools. See [`build_receipt_with`].
+pub fn build_receipt(check: &str, owner_nodes: &[Value], root: &Path) -> Result<Value, String> {
+    build_receipt_with(check, owner_nodes, root, &Hooks { lean_version: &lean_version, rustc_version: &rustc_version, run: &run_gated })
+}
+
+/// Run the gated check once and describe the run. Errors when the check has no gate, when a
+/// bound file cannot be read, or when a bound file changed during the run.
+pub fn build_receipt_with(check: &str, owner_nodes: &[Value], root: &Path, hooks: &Hooks) -> Result<Value, String> {
+    let env_vars = gate_env(check, root);
+    if env_vars.is_empty() {
+        return Err(format!("{check} is not gated by an environment variable; nothing to record"));
+    }
+    let files = bound_files(check, owner_nodes, root);
+    let before = digests(&files, root)?;
+    let proc = (hooks.run)(check, root, &env_vars);
+    let after = digests(&files, root)?;
+    if before != after {
+        return Err(format!("{check}: bound files changed during the run"));
+    }
+    let counts = parse_test_output(&format!("{}\n{}", proc.stdout, proc.stderr));
+    let clean = proc.exit_code == 0 && counts.tests_run > 0 && counts.skipped == 0 && counts.failures == 0 && counts.errors == 0;
+    let mut ids: Vec<String> = owner_nodes.iter().filter_map(|n| n["id"].as_str().map(str::to_string)).collect();
+    ids.sort();
+    let gate: Map<String, Value> = env_vars.iter().map(|v| (v.clone(), json!("1"))).collect();
+    let mut status_args = vec!["status", "--porcelain", "--"];
+    status_args.extend(files.iter().map(String::as_str));
+    Ok(json!({
+        "schema": RECEIPT_SCHEMA,
+        "check": check,
+        "nodes": ids,
+        "command": expected_command(check),
+        "environment": gate,
+        "commit": git(root, &["rev-parse", "HEAD"]),
+        "worktree_clean_for_bound_files": git(root, &status_args).is_empty(),
+        "lean_version": (hooks.lean_version)(),
+        "rustc_version": (hooks.rustc_version)(),
+        "platform": format!("{}-{}", std::env::consts::OS, std::env::consts::ARCH),
+        "recorded_at": utc_now_iso(),
+        "exit_code": proc.exit_code,
+        "tests_run": counts.tests_run,
+        "failures": counts.failures,
+        "errors": counts.errors,
+        "skipped": counts.skipped,
+        "result": if clean { "PASS" } else { "FAIL" },
+        "bound_sha256": before,
+        "scope": SCOPE,
+    }))
+}
+
+fn json_type_name(v: &Value) -> &'static str {
+    match v {
+        Value::Null => "NoneType",
+        Value::Bool(_) => "bool",
+        Value::Number(n) if n.is_f64() => "float",
+        Value::Number(_) => "int",
+        Value::String(_) => "str",
+        Value::Array(_) => "list",
+        Value::Object(_) => "dict",
+    }
+}
+
+fn names_pinned(lean_version: &str, pinned: &str) -> bool {
+    // \bversion <pinned>\b
+    let needle = format!("version {pinned}");
+    let word = |c: char| c.is_alphanumeric() || c == '_';
+    let mut at = 0;
+    while let Some(i) = lean_version[at..].find(&needle) {
+        let (s, e) = (at + i, at + i + needle.len());
+        let before = lean_version[..s].chars().next_back().map_or(false, word);
+        let last_is_word = needle.chars().next_back().map_or(false, word);
+        let after = lean_version[e..].chars().next().map_or(false, word);
+        if !before && last_is_word != after {
+            return true;
+        }
+        at = s + 1;
+        while !lean_version.is_char_boundary(at) {
+            at += 1;
+        }
+    }
+    false
+}
+
+fn is_rustc_version(s: &str) -> bool {
+    // \d+\.\d+\.\d+\S*
+    let mut parts = s.splitn(3, '.');
+    let digits = |p: Option<&str>| p.map_or(false, |p| !p.is_empty() && p.bytes().all(|b| b.is_ascii_digit()));
+    if !digits(parts.next()) || !digits(parts.next()) {
+        return false;
+    }
+    let last = parts.next().unwrap_or("");
+    last.starts_with(|c: char| c.is_ascii_digit()) && !last.contains(char::is_whitespace)
+}
+
+/// Why a decoded receipt is not a complete attestation of a gated run of `check`.
+///
+/// Shape: a JSON object with exactly the fields of [`RECEIPT_FIELDS`], each of its type.
+/// Content: schema and check name, owner set, command, gate environment, the pinned Lean
+/// toolchain, a rustc version, a 40-hex commit with the bound files clean in the worktree, and
+/// 64-hex digests. Counts and freshness are judged afterwards by [`classify`].
+pub fn receipt_problems(data: &Value, check: &str, owner_nodes: &[Value], root: &Path) -> Vec<String> {
+    let Some(map) = data.as_object() else {
+        return vec![format!("receipt is a JSON {}, not an object", json_type_name(data))];
+    };
+    let mut problems = Vec::new();
+    for (field, typ) in RECEIPT_FIELDS {
+        match map.get(*field) {
+            None => problems.push(format!("missing field {field}")),
+            Some(v) if typ.holds(v) => {}
+            Some(_) if *typ == FieldType::Int => problems.push(format!("{field} is not an integer")),
+            Some(_) => problems.push(format!("{field} is not a {}", typ.name())),
+        }
+    }
+    let mut extra: Vec<&String> = map.keys().filter(|k| !RECEIPT_FIELDS.iter().any(|(f, _)| f == k)).collect();
+    extra.sort();
+    problems.extend(extra.into_iter().map(|k| format!("unexpected field {k}")));
+    if !problems.is_empty() {
+        return problems;
+    }
+    let s = |k: &str| data[k].as_str().unwrap_or("");
+    if s("schema") != RECEIPT_SCHEMA {
+        problems.push("schema".into());
+    }
+    if s("check") != check {
+        problems.push("check name".into());
+    }
+    let nodes = data["nodes"].as_array().cloned().unwrap_or_default();
+    let mut named: Vec<&str> = nodes.iter().filter_map(Value::as_str).collect();
+    named.sort();
+    let mut owner_ids: Vec<&str> = owner_nodes.iter().filter_map(|n| n["id"].as_str()).collect();
+    owner_ids.sort();
+    let distinct = named.windows(2).all(|w| w[0] != w[1]);
+    if named.len() != nodes.len() || !distinct || named != owner_ids {
+        problems.push("nodes do not match the nodes that list the check".into());
+    }
+    if data["command"] != json!(expected_command(check)) {
+        problems.push("command".into());
+    }
+    if !data["environment"].as_object().map_or(false, |m| m.values().all(Value::is_string)) {
+        problems.push("environment values are not strings".into());
+    }
+    let pinned = pinned_lean_version(root);
+    if pinned.is_empty() || !names_pinned(s("lean_version"), &pinned) {
+        let shown = if pinned.is_empty() { "(none)" } else { &pinned };
+        problems.push(format!("lean_version does not name the pinned toolchain {shown}"));
+    }
+    if !is_rustc_version(s("rustc_version")) {
+        problems.push("rustc_version".into());
+    }
+    if s("platform").trim().is_empty() || s("recorded_at").trim().is_empty() {
+        problems.push("platform or recorded_at is empty".into());
+    } else if !is_iso_time(s("recorded_at")) {
+        problems.push("recorded_at is not an ISO time".into());
+    }
+    if !is_hex(s("commit"), 40) {
+        problems.push("commit is not a 40-hex revision".into());
+    }
+    if data["worktree_clean_for_bound_files"] != json!(true) {
+        problems.push("bound files were not clean in the worktree when recorded".into());
+    }
+    if !["PASS", "FAIL"].contains(&s("result")) {
+        problems.push("result".into());
+    }
+    let digests_ok = data["bound_sha256"].as_object().map_or(false, |m| m.values().all(|v| v.as_str().map_or(false, |d| is_hex(d, 64))));
+    if !digests_ok {
+        problems.push("bound_sha256 entries are not 64-hex digests".into());
+    }
+    problems
+}
+
+/// MATCH when the recorded commit holds the recorded bytes, MISMATCH when it does not,
+/// UNAVAILABLE when the commit is not in the local history (a shallow clone).
+pub fn commit_binding(data: &Value, root: &Path) -> String {
+    let commit = data["commit"].as_str().unwrap_or("");
+    if git(root, &["cat-file", "-t", commit]) != "commit" {
+        return "UNAVAILABLE".into();
+    }
+    for (rel, digest) in data["bound_sha256"].as_object().into_iter().flatten() {
+        let shown = Command::new("git").args(["show", &format!("{commit}:{rel}")]).current_dir(root).output();
+        match shown {
+            Ok(o) if o.status.success() && Some(sha256_hex(&o.stdout).as_str()) == digest.as_str() => {}
+            _ => return "MISMATCH".into(),
+        }
+    }
+    "MATCH".into()
+}
+
+/// Execution state of one check of a node, read from disk only (nothing is executed).
+pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
+    let env_vars = gate_env(check, root);
+    let mut rec = Map::new();
+    rec.insert("check".into(), json!(check));
+    rec.insert("gate_env".into(), json!(env_vars));
+    let done = |mut rec: Map<String, Value>, status: &str, problems: Option<Vec<String>>| {
+        rec.insert("status".into(), json!(status));
+        if let Some(p) = problems {
+            rec.insert("problems".into(), json!(p));
+        }
+        Value::Object(rec)
+    };
+    if env_vars.is_empty() {
+        return done(rec, UNGATED, None);
+    }
+    let path = receipt_path(check, root);
+    if !path.is_file() {
+        return done(rec, NO_RECEIPT, None);
+    }
+    rec.insert("receipt".into(), json!(format!("{RECEIPT_DIR}/{}.json", stem(check))));
+    let parsed = std::fs::read(&path).ok().and_then(|b| String::from_utf8(b).ok()).and_then(|t| serde_json::from_str::<Value>(&t).ok());
+    let Some(data) = parsed else {
+        return done(rec, MALFORMED, Some(vec!["not valid JSON".into()]));
+    };
+    let problems = receipt_problems(&data, check, owner_nodes, root);
+    if !problems.is_empty() {
+        return done(rec, MALFORMED, Some(problems));
+    }
+    let gate: Map<String, Value> = env_vars.iter().map(|v| (v.clone(), json!("1"))).collect();
+    if data["environment"] != Value::Object(gate) {
+        return done(rec, SKIPPED, None);
+    }
+    let expected: BTreeSet<String> = bound_files(check, owner_nodes, root).into_iter().collect();
+    let recorded = data["bound_sha256"].as_object().cloned().unwrap_or_default();
+    let same_set = recorded.keys().cloned().collect::<BTreeSet<_>>() == expected;
+    let current = |f: &String| root.join(f).is_file() && sha256_path(&root.join(f)).as_deref() == recorded[f].as_str();
+    if !same_set || !expected.iter().all(current) {
+        return done(rec, STALE, None);
+    }
+    let binding = commit_binding(&data, root);
+    if binding == "MISMATCH" {
+        return done(rec, MALFORMED, Some(vec!["bound bytes differ at the recorded commit".into()]));
+    }
+    for k in ["commit", "tests_run", "skipped", "failures", "errors"] {
+        rec.insert(k.into(), data[k].clone());
+    }
+    rec.insert("commit_binding".into(), json!(binding));
+    let n = |k: &str| data[k].as_i64().unwrap_or(i64::MAX);
+    if n("tests_run") <= 0 || n("skipped") != 0 {
+        done(rec, SKIPPED, None)
+    } else if n("failures") != 0 || n("errors") != 0 || n("exit_code") != 0 || data["result"] != json!("PASS") {
+        done(rec, FAILED, None)
+    } else {
+        rec.insert("attestation".into(), json!(SELF_REPORTED));
+        done(rec, VERIFIED, None)
+    }
+}
+
+fn load_nodes(root: &Path) -> Result<Vec<Value>, String> {
+    let path = root.join("dag/derivation_dag.json");
+    let text = std::fs::read_to_string(&path).map_err(|e| format!("{}: {e}", path.display()))?;
+    let dag: Value = serde_json::from_str(&text).map_err(|e| format!("{}: {e}", path.display()))?;
+    Ok(dag["nodes"].as_array().cloned().unwrap_or_default())
+}
+
+/// Re-run a gated suite now and compare with its receipt (independent of the recorder).
+pub fn replay(check: &str, root: &Path) -> Result<Value, String> {
+    let nodes = load_nodes(root)?;
+    let owner_nodes = owners(check, &nodes);
+    let state = classify(check, &owner_nodes, root);
+    let fresh = build_receipt(check, &owner_nodes, root)?;
+    let agrees = state["status"] == json!(VERIFIED)
+        && fresh["result"] == json!("PASS")
+        && fresh["tests_run"] == state["tests_run"]
+        && fresh["skipped"] == json!(0);
+    Ok(json!({
+        "check": check,
+        "receipt_status": state["status"],
+        "replay_result": fresh["result"],
+        "replay_tests_run": fresh["tests_run"],
+        "replay_skipped": fresh["skipped"],
+        "attestation": if agrees { json!(REPLAYED) } else { Value::Null },
+        "agrees": agrees,
+    }))
+}
+
+/// (summary, records) for the gated checks of a node: NONE, VERIFIED or UNVERIFIED.
+pub fn node_gated_execution(node: &Value, nodes: &[Value], root: &Path) -> (String, Vec<Value>) {
+    let gated: Vec<Value> = node_checks(node)
+        .into_iter()
+        .map(|c| classify(c, &owners(c, nodes), root))
+        .filter(|r| r["status"] != json!(UNGATED))
+        .collect();
+    if gated.is_empty() {
+        return ("NONE".into(), gated);
+    }
+    let all = gated.iter().all(|r| r["status"] == json!(VERIFIED));
+    ((if all { "VERIFIED" } else { "UNVERIFIED" }).into(), gated)
+}
+
+fn ordered(v: &Value, keys: &[&str]) -> J {
+    J::Obj(keys.iter().filter_map(|k| v.get(*k).map(|x| (k.to_string(), J::from(x)))).collect())
+}
+
+/// Run the gated check and write its receipt (fields in the order of [`RECEIPT_FIELDS`]).
+pub fn record(check: &str, root: &Path) -> Result<Value, String> {
+    let receipt = build_receipt(check, &owners(check, &load_nodes(root)?), root)?;
+    let path = receipt_path(check, root);
+    if let Some(dir) = path.parent() {
+        std::fs::create_dir_all(dir).map_err(|e| format!("{}: {e}", dir.display()))?;
+    }
+    let keys: Vec<&str> = RECEIPT_FIELDS.iter().map(|(k, _)| *k).collect();
+    let style = Style { sort_keys: false, indent: Some(2), ensure_ascii: false };
+    std::fs::write(&path, ordered(&receipt, &keys).dumps(style) + "\n").map_err(|e| format!("{}: {e}", path.display()))?;
+    Ok(receipt)
+}
+
+const USAGE: &str = "usage: gated_execution {record <check> | record-all [--jobs N] [--only-missing] | status [--node ID] | check | replay <check>}";
+
+fn usage_error(msg: &str) -> i32 {
+    eprintln!("{USAGE}\ngated_execution: error: {msg}");
+    2
+}
+
+fn all_gated_checks(nodes: &[Value], root: &Path) -> Vec<String> {
+    let all: BTreeSet<String> = nodes.iter().flat_map(node_checks).map(str::to_string).collect();
+    all.into_iter().filter(|c| !gate_env(c, root).is_empty()).collect()
+}
+
+/// Command line of the former script; `args` excludes the program name. Exit codes: 0 clean,
+/// 1 a check failed or lacks a current receipt, 2 usage error.
+pub fn main(args: &[String]) -> i32 {
+    let root = codex_check_common::repo_root();
+    let Some(cmd) = args.first() else { return usage_error("a command is required") };
+    let rest = &args[1..];
+    let fail = |e: String| {
+        eprintln!("gated_execution: {e}");
+        1
+    };
+    match cmd.as_str() {
+        "record" | "replay" => {
+            let [check] = rest else { return usage_error("exactly one check is required") };
+            if cmd == "record" {
+                match record(check, &root) {
+                    Ok(r) => {
+                        println!("{}", ordered(&r, &["check", "result", "tests_run", "skipped", "failures", "errors"]).dumps(Style::PLAIN));
+                        i32::from(r["result"] != json!("PASS"))
+                    }
+                    Err(e) => fail(e),
+                }
+            } else {
+                match replay(check, &root) {
+                    Ok(r) => {
+                        let keys = ["check", "receipt_status", "replay_result", "replay_tests_run", "replay_skipped", "attestation", "agrees"];
+                        println!("{}", ordered(&r, &keys).dumps(Style::PLAIN));
+                        i32::from(r["agrees"] != json!(true))
+                    }
+                    Err(e) => fail(e),
+                }
+            }
+        }
+        "status" => {
+            let node_filter = match rest {
+                [] => None,
+                [flag, id] if flag == "--node" => Some(id.clone()),
+                [flag] if flag.starts_with("--node=") => Some(flag["--node=".len()..].to_string()),
+                _ => return usage_error("status takes only --node ID"),
+            };
+            let nodes = match load_nodes(&root) {
+                Ok(n) => n,
+                Err(e) => return fail(e),
+            };
+            for n in &nodes {
+                let id = n["id"].as_str().unwrap_or("");
+                if node_filter.as_deref().map_or(false, |f| f != id) {
+                    continue;
+                }
+                let (summary, recs) = node_gated_execution(n, &nodes, &root);
+                for r in recs {
+                    println!("{id}\t{summary}\t{}\t{}", r["status"].as_str().unwrap_or(""), r["check"].as_str().unwrap_or(""));
+                }
+            }
+            0
+        }
+        "check" => {
+            if !rest.is_empty() {
+                return usage_error("check takes no arguments");
+            }
+            let nodes = match load_nodes(&root) {
+                Ok(n) => n,
+                Err(e) => return fail(e),
+            };
+            let mut bad: BTreeMap<String, String> = BTreeMap::new();
+            for c in all_gated_checks(&nodes, &root) {
+                let status = classify(&c, &owners(&c, &nodes), &root)["status"].as_str().unwrap_or("").to_string();
+                if status != VERIFIED {
+                    bad.insert(c, status);
+                }
+            }
+            for (check, status) in &bad {
+                println!("{status}\t{check}");
+            }
+            println!("{} gated check(s) without a current, clean receipt", bad.len());
+            i32::from(!bad.is_empty())
+        }
+        "record-all" => {
+            let (mut jobs, mut only_missing) = (4usize, false);
+            let mut it = rest.iter();
+            while let Some(a) = it.next() {
+                let value = if a == "--jobs" { it.next().cloned() } else { a.strip_prefix("--jobs=").map(str::to_string) };
+                if a == "--only-missing" {
+                    only_missing = true;
+                } else if let Some(n) = value.and_then(|v| v.parse::<i64>().ok()) {
+                    jobs = n.max(1) as usize;
+                } else {
+                    return usage_error("record-all takes --jobs N and --only-missing");
+                }
+            }
+            let nodes = match load_nodes(&root) {
+                Ok(n) => n,
+                Err(e) => return fail(e),
+            };
+            let mut checks = all_gated_checks(&nodes, &root);
+            if only_missing {
+                checks.retain(|c| classify(c, &owners(c, &nodes), &root)["status"] != json!(VERIFIED));
+            }
+            let next = std::sync::atomic::AtomicUsize::new(0);
+            let (tx, rx) = std::sync::mpsc::channel::<(usize, String)>();
+            let mut bad = 0;
+            std::thread::scope(|scope| {
+                for _ in 0..jobs.min(checks.len().max(1)) {
+                    let (tx, next, checks, root) = (tx.clone(), &next, &checks, &root);
+                    scope.spawn(move || loop {
+                        let i = next.fetch_add(1, std::sync::atomic::Ordering::SeqCst);
+                        let Some(check) = checks.get(i) else { break };
+                        let result = match record(check, root) {
+                            Ok(r) => r["result"].as_str().unwrap_or("FAIL").to_string(),
+                            Err(e) => format!("ERROR {e}"),
+                        };
+                        let _ = tx.send((i, result));
+                    });
+                }
+                drop(tx);
+                // print in the order of `checks`, each line as soon as its predecessors are done
+                let mut ready: BTreeMap<usize, String> = BTreeMap::new();
+                let mut shown = 0;
+                for (i, result) in rx {
+                    ready.insert(i, result);
+                    while let Some(result) = ready.remove(&shown) {
+                        println!("{result}\t{}", checks[shown]);
+                        bad += i32::from(result != "PASS");
+                        shown += 1;
+                    }
+                }
+            });
+            i32::from(bad != 0)
+        }
+        other => usage_error(&format!("unknown command {other}")),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn gates_are_read_from_code_and_from_the_harness() {
+        let src = "// std::env::var(\"OMEGA_TEST_IN_A_COMMENT\")\npub const GATE: &str = \"OMEGA_TEST_LEAN_MUTATIONS\";\nfn f() -> bool { std::env::var(\"OMEGA_TEST_AXIOM_CENSUS\").is_ok() && std::env::var(\"OMEGA_CODEX_ROOT\").is_ok() }\nconst FIXTURE: &[&str] = &[\"OMEGA_TEST_IN_A_LIST\", \"std::env::var(\\\"OMEGA_TEST_IN_A_LITERAL\\\")\"];\n";
+        let names: Vec<String> = gate_names(src).into_iter().collect();
+        assert_eq!(names, ["OMEGA_TEST_AXIOM_CENSUS", "OMEGA_TEST_LEAN_MUTATIONS"]);
+        let root = codex_check_common::repo_root();
+        // the gate of this test is read by the shared harness of another crate
+        assert_eq!(gate_env("code/rust/checks/checks_g07/tests/test_no_cloning_storage_mutations.rs", &root), ["OMEGA_TEST_LEAN_MUTATIONS"]);
+        assert_eq!(gate_env("code/rust/checks/checks_g07/tests/test_check_environment_axiom_census.rs", &root), ["OMEGA_TEST_AXIOM_CENSUS"]);
+        assert!(gate_env("code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs", &root).is_empty());
+        assert!(gate_env("lean-toolchain", &root).is_empty());
+        assert!(gate_env("code/rust/checks/checks_g07/tests/no_such_test.rs", &root).is_empty());
+    }
+
+    #[test]
+    fn libtest_summary_and_skip_lines_are_counted() {
+        let lower = "skipped original_compiles: set the gate\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out";
+        assert_eq!(parse_test_output(lower), Counts { tests_run: 1, failures: 0, errors: 0, skipped: 1 });
+        let text = "running 3 tests\nSKIP set OMEGA_TEST_LEAN_MUTATIONS=1\ntest a ... ok\n\ntest result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.1s\n";
+        assert_eq!(parse_test_output(text), Counts { tests_run: 3, failures: 0, errors: 0, skipped: 2 });
+        let failed = "test result: FAILED. 4 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out";
+        assert_eq!(parse_test_output(failed), Counts { tests_run: 6, failures: 2, errors: 0, skipped: 0 });
+        assert_eq!(parse_test_output("error: could not compile"), Counts::default());
+    }
+
+    #[test]
+    fn command_names_the_crate_manifest_and_target() {
+        assert_eq!(
+            expected_command("code/rust/checks/checks_g07/tests/test_x_mutations.rs"),
+            ["cargo", "test", "--offline", "--manifest-path", "code/rust/checks/checks_g07/Cargo.toml", "--test", "test_x_mutations", "--", "--nocapture"]
+        );
+    }
+
+    #[test]
+    fn iso_times() {
+        for good in ["2026-11-12T10:00:00+00:00", "2026-11-12", "2024-02-29 23:59:59.123456Z", "2026-11-12T10:00"] {
+            assert!(is_iso_time(good), "{good}");
+        }
+        for bad in ["yesterday", "2026-13-01T00:00:00", "2026-02-30", "2026-11-12T25:00:00", "2026-11-12X10:00:00", "2026-11-12T10:00:00+0000x"] {
+            assert!(!is_iso_time(bad), "{bad}");
+        }
+    }
+
+    #[test]
+    fn toolchain_and_version_matching() {
+        assert!(names_pinned("Lean (version 4.33.0, x86_64)", "4.33.0"));
+        assert!(!names_pinned("Lean (version 4.33.01)", "4.33.0"));
+        assert!(!names_pinned("Lean (subversion 4.33.0)", "4.33.0"));
+        assert!(is_rustc_version("1.90.0") && is_rustc_version("1.92.0-nightly"));
+        assert!(!is_rustc_version("1.90") && !is_rustc_version("rustc 1.90.0") && !is_rustc_version("1.90.0 x"));
+        assert_eq!(pinned_lean_version(&codex_check_common::repo_root()), "4.33.0");
+    }
+
+    #[test]
+    fn imports_are_read_with_their_modifiers() {
+        let text = "import A.B C -- import D\npublic import E\n  meta import all F\nimportant G\n-- import H\n";
+        assert_eq!(lean_imports(text), ["A.B", "C", "E", "F"]);
+    }
+}
