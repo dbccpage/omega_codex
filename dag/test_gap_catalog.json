@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 525 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T23:16:06.156054+00:00",
+  "generated_at": "2026-11-13T23:27:29.310100+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -24253,7 +24253,7 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "DER-349 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.",
+        "soundness_critique": "DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.",
         "prose_vs_code": "The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication.",
         "boundaries_and_assumptions": "The positive construction supplies component representatives and routes. Sufficiency of weak excluded middle remains open."
       },
@@ -24264,7 +24264,7 @@
         "admission_traceability": "Declared unpriced admissions: ['holonomy_root_choice_admission']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: DER-349 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing....",
+        "Formal limitation: DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing....",
         "Prose vs code gap: The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication....",
         "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['holonomy_root_choice_admission']."
@@ -24305,9 +24305,9 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
-        "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-29.",
-        "boundaries_and_assumptions": "Discharged by DER-348. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied."
+        "soundness_critique": "The historical obligation links to DER-360 and the corresponding Lean receipt.",
+        "prose_vs_code": "A checked result supplies the evidence on the edge from DER-360 to OWE-29.",
+        "boundaries_and_assumptions": "Discharged by DER-360. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -24316,12 +24316,12 @@
         "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: The historical obligation links to DER-348 and the corresponding Lean receipt....",
-        "Prose vs code gap: A checked result supplies the evidence on the edge from DER-348 to OWE-29...."
+        "Formal limitation: The historical obligation links to DER-360 and the corresponding Lean receipt....",
+        "Prose vs code gap: A checked result supplies the evidence on the edge from DER-360 to OWE-29...."
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.",
-        "[Adversary 2 - Mechanization] Finite checks are attached to DER-348."
+        "[Adversary 2 - Mechanization] Finite checks are attached to DER-360."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.",
@@ -24357,7 +24357,7 @@
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "The historical obligation links to DER-700 and the corresponding Lean receipt.",
         "prose_vs_code": "A checked result supplies the evidence on the edge from DER-700 to OWE-30.",
-        "boundaries_and_assumptions": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-348 uses the record laws for the interpretation of parallel words."
+        "boundaries_and_assumptions": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-360 uses the record laws for the interpretation of parallel words."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -24405,9 +24405,9 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
-        "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-31.",
-        "boundaries_and_assumptions": "Discharged by DER-348 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality."
+        "soundness_critique": "The historical obligation links to DER-360 and the corresponding Lean receipt.",
+        "prose_vs_code": "A checked result supplies the evidence on the edge from DER-360 to OWE-31.",
+        "boundaries_and_assumptions": "Discharged by DER-360 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -24416,12 +24416,12 @@
         "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: The historical obligation links to DER-348 and the corresponding Lean receipt....",
-        "Prose vs code gap: A checked result supplies the evidence on the edge from DER-348 to OWE-31...."
+        "Formal limitation: The historical obligation links to DER-360 and the corresponding Lean receipt....",
+        "Prose vs code gap: A checked result supplies the evidence on the edge from DER-360 to OWE-31...."
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.",
-        "[Adversary 2 - Mechanization] Finite checks are attached to DER-348."
+        "[Adversary 2 - Mechanization] Finite checks are attached to DER-360."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.",
@@ -24455,9 +24455,9 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
-        "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-32.",
-        "boundaries_and_assumptions": "Discharged by DER-348. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure."
+        "soundness_critique": "The historical obligation links to DER-360 and the corresponding Lean receipt.",
+        "prose_vs_code": "A checked result supplies the evidence on the edge from DER-360 to OWE-32.",
+        "boundaries_and_assumptions": "Discharged by DER-360. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -24466,12 +24466,12 @@
         "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: The historical obligation links to DER-348 and the corresponding Lean receipt....",
-        "Prose vs code gap: A checked result supplies the evidence on the edge from DER-348 to OWE-32...."
+        "Formal limitation: The historical obligation links to DER-360 and the corresponding Lean receipt....",
+        "Prose vs code gap: A checked result supplies the evidence on the edge from DER-360 to OWE-32...."
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.",
-        "[Adversary 2 - Mechanization] Finite checks are attached to DER-348."
+        "[Adversary 2 - Mechanization] Finite checks are attached to DER-360."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.",
@@ -24505,9 +24505,9 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
-        "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-33.",
-        "boundaries_and_assumptions": "Discharged by DER-348. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism."
+        "soundness_critique": "The historical obligation links to DER-360 and the corresponding Lean receipt.",
+        "prose_vs_code": "A checked result supplies the evidence on the edge from DER-360 to OWE-33.",
+        "boundaries_and_assumptions": "Discharged by DER-360. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -24516,12 +24516,12 @@
         "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: The historical obligation links to DER-348 and the corresponding Lean receipt....",
-        "Prose vs code gap: A checked result supplies the evidence on the edge from DER-348 to OWE-33...."
+        "Formal limitation: The historical obligation links to DER-360 and the corresponding Lean receipt....",
+        "Prose vs code gap: A checked result supplies the evidence on the edge from DER-360 to OWE-33...."
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.",
-        "[Adversary 2 - Mechanization] Finite checks are attached to DER-348."
+        "[Adversary 2 - Mechanization] Finite checks are attached to DER-360."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.",
@@ -33213,8 +33213,8 @@
       ],
       "existing_tests_execution_evidence": []
     },
-    "DER-348": {
-      "id": "DER-348",
+    "DER-360": {
+      "id": "DER-360",
       "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
@@ -33266,8 +33266,8 @@
       ],
       "existing_tests_execution_evidence": []
     },
-    "DER-349": {
-      "id": "DER-349",
+    "DER-361": {
+      "id": "DER-361",
       "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
@@ -33319,8 +33319,8 @@
       ],
       "existing_tests_execution_evidence": []
     },
-    "DER-350": {
-      "id": "DER-350",
+    "DER-362": {
+      "id": "DER-362",
       "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",

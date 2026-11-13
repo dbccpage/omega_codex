@@ -2291,7 +2291,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-348` — HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS: Heterogeneous presentation families, compatible arrow equations, and loop actions
+#### `DER-360` — HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS: Heterogeneous presentation families, compatible arrow equations, and loop actions
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs']`
@@ -2329,7 +2329,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-349` — COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE: Unique componentwise gluing and a weak excluded middle lower bound
+#### `DER-361` — COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE: Unique componentwise gluing and a weak excluded middle lower bound
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs']`
@@ -2367,7 +2367,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-350` — GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET: Graph colouring reduces to incidence budgets, with exact clique budgets
+#### `DER-362` — GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET: Graph colouring reduces to incidence budgets, with exact clique budgets
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/distinction.rs']`
@@ -7564,13 +7564,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: DER-349 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing....
+- Formal limitation: DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing....
 - Prose vs code gap: The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['holonomy_root_choice_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: DER-349 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.
+- *Soundness*: DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.
 - *Prose vs Code*: The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication.
 - *Boundaries & Assumptions*: The positive construction supplies component representatives and routes. Sufficiency of weak excluded middle remains open.
 
@@ -7603,13 +7603,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: The historical obligation links to DER-348 and the corresponding Lean receipt....
-- Prose vs code gap: A checked result supplies the evidence on the edge from DER-348 to OWE-29....
+- Formal limitation: The historical obligation links to DER-360 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-360 to OWE-29....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: The historical obligation links to DER-348 and the corresponding Lean receipt.
-- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-348 to OWE-29.
-- *Boundaries & Assumptions*: Discharged by DER-348. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied.
+- *Soundness*: The historical obligation links to DER-360 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-360 to OWE-29.
+- *Boundaries & Assumptions*: Discharged by DER-360. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -7618,7 +7618,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
-- [Adversary 2 - Mechanization] Finite checks are attached to DER-348.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-360.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
@@ -7646,7 +7646,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The historical obligation links to DER-700 and the corresponding Lean receipt.
 - *Prose vs Code*: A checked result supplies the evidence on the edge from DER-700 to OWE-30.
-- *Boundaries & Assumptions*: Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-348 uses the record laws for the interpretation of parallel words.
+- *Boundaries & Assumptions*: Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-360 uses the record laws for the interpretation of parallel words.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -7677,13 +7677,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: The historical obligation links to DER-348 and the corresponding Lean receipt....
-- Prose vs code gap: A checked result supplies the evidence on the edge from DER-348 to OWE-31....
+- Formal limitation: The historical obligation links to DER-360 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-360 to OWE-31....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: The historical obligation links to DER-348 and the corresponding Lean receipt.
-- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-348 to OWE-31.
-- *Boundaries & Assumptions*: Discharged by DER-348 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality.
+- *Soundness*: The historical obligation links to DER-360 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-360 to OWE-31.
+- *Boundaries & Assumptions*: Discharged by DER-360 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -7692,7 +7692,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
-- [Adversary 2 - Mechanization] Finite checks are attached to DER-348.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-360.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
@@ -7714,13 +7714,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: The historical obligation links to DER-348 and the corresponding Lean receipt....
-- Prose vs code gap: A checked result supplies the evidence on the edge from DER-348 to OWE-32....
+- Formal limitation: The historical obligation links to DER-360 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-360 to OWE-32....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: The historical obligation links to DER-348 and the corresponding Lean receipt.
-- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-348 to OWE-32.
-- *Boundaries & Assumptions*: Discharged by DER-348. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure.
+- *Soundness*: The historical obligation links to DER-360 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-360 to OWE-32.
+- *Boundaries & Assumptions*: Discharged by DER-360. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -7729,7 +7729,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
-- [Adversary 2 - Mechanization] Finite checks are attached to DER-348.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-360.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
@@ -7751,13 +7751,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: The historical obligation links to DER-348 and the corresponding Lean receipt....
-- Prose vs code gap: A checked result supplies the evidence on the edge from DER-348 to OWE-33....
+- Formal limitation: The historical obligation links to DER-360 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the edge from DER-360 to OWE-33....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: The historical obligation links to DER-348 and the corresponding Lean receipt.
-- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-348 to OWE-33.
-- *Boundaries & Assumptions*: Discharged by DER-348. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism.
+- *Soundness*: The historical obligation links to DER-360 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the edge from DER-360 to OWE-33.
+- *Boundaries & Assumptions*: Discharged by DER-360. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -7766,7 +7766,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
-- [Adversary 2 - Mechanization] Finite checks are attached to DER-348.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-360.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
@@ -24882,9 +24882,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-347` | `ACT-QUADRATIC-MIDDLE-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 4 | 4 | 4 | 4 | **16** |
 | `DER-345` | `ACT-PATH-SUM-REINDEX-QUADRATIC` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-346` | `INCIDENCE-OCCUPANT-BUDGETS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-348` | `HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-349` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-350` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 2 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-360` | `HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-361` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-362` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 2 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

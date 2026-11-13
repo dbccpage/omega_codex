@@ -472,9 +472,9 @@
     "DER-347",
     "DER-345",
     "DER-346",
-    "DER-348",
-    "DER-349",
-    "DER-350"
+    "DER-360",
+    "DER-361",
+    "DER-362"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -39070,7 +39070,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md",
+            "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39102,7 +39102,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-348."
+        "Historical proof obligation. Checked discharge: DER-360."
       ],
       "facets": {
         "lean_4": {
@@ -39138,7 +39138,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39238,7 +39238,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-348."
+        "Historical proof obligation. Checked discharge: DER-360."
       ],
       "facets": {
         "lean_4": {
@@ -39274,7 +39274,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39306,7 +39306,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-348."
+        "Historical proof obligation. Checked discharge: DER-360."
       ],
       "facets": {
         "lean_4": {
@@ -39342,7 +39342,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39374,7 +39374,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-348."
+        "Historical proof obligation. Checked discharge: DER-360."
       ],
       "facets": {
         "lean_4": {
@@ -39410,7 +39410,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -54594,7 +54594,7 @@
       }
     },
     {
-      "id": "DER-348",
+      "id": "DER-360",
       "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
       "bucket": "DERIVED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
@@ -54653,7 +54653,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md"
+            "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md"
           ],
           "research_map_refs": [
             "N11",
@@ -54672,7 +54672,7 @@
       }
     },
     {
-      "id": "DER-349",
+      "id": "DER-361",
       "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
       "bucket": "DERIVED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
@@ -54727,7 +54727,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md"
+            "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md"
           ],
           "research_map_refs": [
             "N11",
@@ -54746,7 +54746,7 @@
       }
     },
     {
-      "id": "DER-350",
+      "id": "DER-362",
       "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
       "bucket": "DERIVED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
@@ -54800,7 +54800,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/08_spine/der_350_graph_colouring_and_incidence_budgets.md"
+            "dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md"
           ],
           "research_map_refs": [
             "N03",

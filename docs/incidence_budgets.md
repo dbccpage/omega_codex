@@ -24,7 +24,7 @@ index order, then use the local pole label as the value for each remaining
 pole. The one incidence that may straddle the cutoff still has distinct
 values because the retained pole has an even index.
 
-The [graph encoding](../dag/derivations/08_spine/der_350_graph_colouring_and_incidence_budgets.md)
+The [graph encoding](../dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md)
 gives the converse reduction and forces arbitrarily large budgets on cliques.
 
 The model begins after local distinction and uses externally supplied links.

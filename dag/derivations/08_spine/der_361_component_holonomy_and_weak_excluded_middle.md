@@ -1,4 +1,4 @@
-# DER-349. Loop-fixed values, component routes, and the logical price of gluing
+# DER-361. Loop-fixed values, component routes, and the logical price of gluing
 
 ## §1. Statement
 

@@ -2728,7 +2728,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-27 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-28": {
-      "soundness": "DER-349 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.",
+      "soundness": "DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.",
       "prose_vs_code": "The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication.",
       "boundaries_assumptions": "The positive construction supplies component representatives and routes. Sufficiency of weak excluded middle remains open.",
       "missing_unit": "Unit: (1) Build a model that separates unrestricted gluing from weak excluded middle, or establish sufficiency.",
@@ -2737,9 +2737,9 @@
       "missing_mutation": "Mutation: (1) Test that omitting the component routes is not covered by the constructive section extension."
     },
     "OWE-29": {
-      "soundness": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
-      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-29.",
-      "boundaries_assumptions": "Discharged by DER-348. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied.",
+      "soundness": "The historical obligation links to DER-360 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-360 to OWE-29.",
+      "boundaries_assumptions": "Discharged by DER-360. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -2748,34 +2748,34 @@
     "OWE-30": {
       "soundness": "The historical obligation links to DER-700 and the corresponding Lean receipt.",
       "prose_vs_code": "A checked result supplies the evidence on the edge from DER-700 to OWE-30.",
-      "boundaries_assumptions": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-348 uses the record laws for the interpretation of parallel words.",
+      "boundaries_assumptions": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-360 uses the record laws for the interpretation of parallel words.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-31": {
-      "soundness": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
-      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-31.",
-      "boundaries_assumptions": "Discharged by DER-348 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality.",
+      "soundness": "The historical obligation links to DER-360 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-360 to OWE-31.",
+      "boundaries_assumptions": "Discharged by DER-360 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-32": {
-      "soundness": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
-      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-32.",
-      "boundaries_assumptions": "Discharged by DER-348. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure.",
+      "soundness": "The historical obligation links to DER-360 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-360 to OWE-32.",
+      "boundaries_assumptions": "Discharged by DER-360. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-33": {
-      "soundness": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
-      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-33.",
-      "boundaries_assumptions": "Discharged by DER-348. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism.",
+      "soundness": "The historical obligation links to DER-360 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-360 to OWE-33.",
+      "boundaries_assumptions": "Discharged by DER-360. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -3996,7 +3996,7 @@
       "missing_e2e": "End-to-End: (1) A certificate linking a particular filling, its colouring, and the inferred budget could carry the result through a full example.",
       "missing_mutation": "Mutation: (1) Dropping connectedness while retaining a single root should be checked against a disconnected graph with an odd cycle in another component."
     },
-    "DER-348": {
+    "DER-360": {
       "soundness": "The quotient uses typed walk equations and the record-level isomorphism laws. A pair map can leave readout values unconstrained. The loop-action transfer uses free closure.",
       "prose_vs_code": "The family closure prose and Lean both distinguish the set of loop transports from the set of declared endomorphisms.",
       "boundaries_assumptions": "Isomorphisms and compatible equations are supplied. The crossing fixture has two explicit equal-size but differently typed carriers.",
@@ -4005,7 +4005,7 @@
       "missing_e2e": "End-to-End: (1) Evaluate a finite presentation whose arrow equations identify several different walks of length greater than two.",
       "missing_mutation": "Mutation: (1) Try identifying parallel arrows that agree on all pairs but disagree on unused readouts in a Lean fixture."
     },
-    "DER-349": {
+    "DER-361": {
       "soundness": "The constructive implication takes component routes as data. The logical lower bound uses two observers and a sign indexed by proofs of a proposition or its negation.",
       "prose_vs_code": "The document states a necessary weak excluded middle principle. It leaves open sufficiency and the status of unrestricted gluing in the host.",
       "boundaries_assumptions": "The component map is constant on arrows, its representatives have the prescribed indices, and every object comes with a route.",
@@ -4014,7 +4014,7 @@
       "missing_e2e": "End-to-End: (1) Carry a finite example through component selection, loop testing, and the resulting unique section.",
       "missing_mutation": "Mutation: (1) Check a malformed route certificate whose declared source does not match its representative."
     },
-    "DER-350": {
+    "DER-362": {
       "soundness": "The graph encoding adds a private neighbour per vertex. At least two colours allow every original colouring to extend. The clique lower bound uses injectivity of the original vertex colours.",
       "prose_vs_code": "The Rust census covers bounded graphs including loops and isolates. The Lean statement gives both directions for general vertex and edge types.",
       "boundaries_assumptions": "The graph and shared tags are supplied. Exact clique cost measures palette size among link-respecting locally distinct fillings.",
@@ -15176,7 +15176,7 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Finite checks are attached to DER-348."
+        "Finite checks are attached to DER-360."
       ],
       "missing_integration_tests": [
         "Follow the discharge edge to the result and its receipts."
@@ -15232,7 +15232,7 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Finite checks are attached to DER-348."
+        "Finite checks are attached to DER-360."
       ],
       "missing_integration_tests": [
         "Follow the discharge edge to the result and its receipts."
@@ -15260,7 +15260,7 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Finite checks are attached to DER-348."
+        "Finite checks are attached to DER-360."
       ],
       "missing_integration_tests": [
         "Follow the discharge edge to the result and its receipts."
@@ -15288,7 +15288,7 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Finite checks are attached to DER-348."
+        "Finite checks are attached to DER-360."
       ],
       "missing_integration_tests": [
         "Follow the discharge edge to the result and its receipts."
@@ -20098,8 +20098,8 @@
         "Corrupt a claimed closed-walk parity certificate and check rejection."
       ]
     },
-    "DER-348": {
-      "id": "DER-348",
+    "DER-360": {
+      "id": "DER-360",
       "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
@@ -20128,8 +20128,8 @@
         "Check that a relation ignoring the unused readout transposition is refused by record descent."
       ]
     },
-    "DER-349": {
-      "id": "DER-349",
+    "DER-361": {
+      "id": "DER-361",
       "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
@@ -20158,8 +20158,8 @@
         "Change one route endpoint in a component certificate and check rejection."
       ]
     },
-    "DER-350": {
-      "id": "DER-350",
+    "DER-362": {
+      "id": "DER-362",
       "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",

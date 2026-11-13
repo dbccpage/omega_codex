@@ -70,7 +70,7 @@ fn self_loop_fails_and_recovers() {
 #[test]
 fn discharged_obligation_needs_a_checked_result() {
     drop_edge(
-        "DER-348", "OWE-32",
+        "DER-360", "OWE-32",
         "Discharged obligation OWE-32 must be OWED with an incoming extends_to edge from a DERIVED node with verified Lean theorems",
     );
 }

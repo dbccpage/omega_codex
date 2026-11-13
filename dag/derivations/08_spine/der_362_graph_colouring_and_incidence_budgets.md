@@ -1,4 +1,4 @@
-# DER-350. Graph colouring and occupant budgets
+# DER-362. Graph colouring and occupant budgets
 
 ## §1. Statement
 

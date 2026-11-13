@@ -29143,7 +29143,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced)",
-      "statement": "OPEN: Does every HFamily with loop-fixed values at all objects have a natural section without supplied component representatives and routes? DER-349 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. This is a necessary logical condition. Sufficiency of weak excluded middle and a host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.",
+      "statement": "OPEN: Does every HFamily with loop-fixed values at all objects have a natural section without supplied component representatives and routes? DER-361 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. This is a necessary logical condition. Sufficiency of weak excluded middle and a host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29162,7 +29162,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md",
+          "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29174,7 +29174,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Natural Sections Across Arrows Between Objects of Different Carrier Types (Heterogeneous Crossing)",
-      "statement": "Discharged by DER-348. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied. Source obligation: 19L57G1 at 217130a, research/family_embedding/STATUS.md and the legacy Wave 4 ledger.",
+      "statement": "Discharged by DER-360. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied. Source obligation: 19L57G1 at 217130a, research/family_embedding/STATUS.md and the legacy Wave 4 ledger.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29193,7 +29193,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
+          "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29205,7 +29205,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Record-level laws on presentation isomorphisms: equality of PresIso records for refl, symm and trans",
-      "statement": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-348 uses the record laws for the interpretation of parallel words. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-360 uses the record laws for the interpretation of parallel words. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29236,7 +29236,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure and naturality for a declared family with relations among its arrows",
-      "statement": "Discharged by DER-348 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-360 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29255,7 +29255,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
+          "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29267,7 +29267,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure of a heterogeneous family and its naturality equivalence",
-      "statement": "Discharged by DER-348. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-360. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29286,7 +29286,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
+          "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29298,7 +29298,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Invariance of the fixed-point obstruction witness data under closing a family",
-      "statement": "Discharged by DER-348. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-360. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29317,7 +29317,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
+          "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -37351,7 +37351,7 @@
       }
     },
     {
-      "id": "DER-348",
+      "id": "DER-360",
       "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
@@ -37384,12 +37384,12 @@
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md"
+          "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md"
         ]
       }
     },
     {
-      "id": "DER-349",
+      "id": "DER-361",
       "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
@@ -37418,12 +37418,12 @@
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md"
+          "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md"
         ]
       }
     },
     {
-      "id": "DER-350",
+      "id": "DER-362",
       "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
@@ -37450,7 +37450,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_350_graph_colouring_and_incidence_budgets.md"
+          "dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md"
         ]
       }
     }
@@ -47280,66 +47280,66 @@
     },
     {
       "from": "OWE-01",
-      "to": "DER-348",
+      "to": "DER-360",
       "kind": "requires_admission",
       "note": "Uses Lean core as the host for the stated constructive arguments."
     },
     {
       "from": "OWE-01",
-      "to": "DER-349",
+      "to": "DER-361",
       "kind": "requires_admission",
       "note": "Uses Lean core as the host for the stated constructive arguments."
     },
     {
       "from": "OWE-01",
-      "to": "DER-350",
+      "to": "DER-362",
       "kind": "requires_admission",
       "note": "Uses Lean core as the host for the stated constructive arguments."
     },
     {
       "from": "DER-130",
-      "to": "DER-348",
+      "to": "DER-360",
       "kind": "derives",
       "note": "Uses declared families and presentation isomorphisms."
     },
     {
       "from": "DER-132",
-      "to": "DER-348",
+      "to": "DER-360",
       "kind": "derives",
       "note": "Uses typed walks and their transport."
     },
     {
       "from": "DER-700",
-      "to": "DER-348",
+      "to": "DER-360",
       "kind": "derives",
       "note": "Uses presentation isomorphism record laws to interpret the quotient of walks."
     },
     {
       "from": "DER-132",
-      "to": "DER-349",
+      "to": "DER-361",
       "kind": "derives",
       "note": "Uses the existing forest, transport and closed-walk definitions."
     },
     {
       "from": "DER-346",
-      "to": "DER-350",
+      "to": "DER-362",
       "kind": "extends_to",
       "note": "Supplies a family of graph instances for the occupant budget problem."
     },
     {
       "from": "TFQ-0553",
-      "to": "DER-350",
+      "to": "DER-362",
       "kind": "derives",
       "note": "Uses the constructive finite pigeonhole theorem for the clique lower bound."
     },
     {
-      "from": "DER-349",
+      "from": "DER-361",
       "to": "OWE-28",
       "kind": "motivates_bridge",
       "note": "Gives a conditional construction and a lower bound on unrestricted gluing."
     },
     {
-      "from": "DER-348",
+      "from": "DER-360",
       "to": "OWE-29",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."
@@ -47351,19 +47351,19 @@
       "note": "The receipt on the derived result discharges this historical obligation."
     },
     {
-      "from": "DER-348",
+      "from": "DER-360",
       "to": "OWE-31",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."
     },
     {
-      "from": "DER-348",
+      "from": "DER-360",
       "to": "OWE-32",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."
     },
     {
-      "from": "DER-348",
+      "from": "DER-360",
       "to": "OWE-33",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."

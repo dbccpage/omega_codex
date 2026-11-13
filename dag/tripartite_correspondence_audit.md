@@ -497,9 +497,9 @@ The nodes:
 | `DER-347` | `ACT-QUADRATIC-MIDDLE-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.QuadraticPathSum` | 18 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-345` | `ACT-PATH-SUM-REINDEX-QUADRATIC` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PathSumExtensions` | 7 | `code/rust/tests/spine/succession.rs` | `docs/wdp_path_sum_extensions.md` |
 | `DER-346` | `INCIDENCE-OCCUPANT-BUDGETS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `IncidenceBudgets` | 3 | `code/rust/tests/spine/distinction.rs` | `docs/incidence_budgets.md` |
-| `DER-348` | `HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FamilyRelations` | 7 | `code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs` | `dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md` |
-| `DER-349` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ComponentHolonomy` | 3 | `code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs` | `dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md` |
-| `DER-350` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `IncidenceGraphBudgets` | 2 | `code/rust/tests/spine/distinction.rs` | `dag/derivations/08_spine/der_350_graph_colouring_and_incidence_budgets.md` |
+| `DER-360` | `HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FamilyRelations` | 7 | `code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs` | `dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md` |
+| `DER-361` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ComponentHolonomy` | 3 | `code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs` | `dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md` |
+| `DER-362` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `IncidenceGraphBudgets` | 2 | `code/rust/tests/spine/distinction.rs` | `dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md` |
 
 ---
 
@@ -645,11 +645,11 @@ The 97 non-perfected nodes include the following records.
 
 | Node ID | Checked Discharge | Prose References |
 |---|---|---|
-| `OWE-29` | Historical proof obligation. Checked discharge: DER-348. | `dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
+| `OWE-29` | Historical proof obligation. Checked discharge: DER-360. | `dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
 | `OWE-30` | Historical proof obligation. Checked discharge: DER-700. | `dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
-| `OWE-31` | Historical proof obligation. Checked discharge: DER-348. | `dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
-| `OWE-32` | Historical proof obligation. Checked discharge: DER-348. | `dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
-| `OWE-33` | Historical proof obligation. Checked discharge: DER-348. | `dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
+| `OWE-31` | Historical proof obligation. Checked discharge: DER-360. | `dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
+| `OWE-32` | Historical proof obligation. Checked discharge: DER-360. | `dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
+| `OWE-33` | Historical proof obligation. Checked discharge: DER-360. | `dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md`, `research/integration/legacy_2026-11-09/WAVE4_OWED.md` |
 
 ### Group 3.5: IMAGINED Planned Downstream Cosmos Extensions (10 Nodes)
 
@@ -1194,9 +1194,9 @@ The 97 non-perfected nodes include the following records.
 | `DER-347` | `ACT-QUADRATIC-MIDDLE-SUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.QuadraticPathSum` | 18 | 3 scripts | `PERFECTED` |
 | `DER-345` | `ACT-PATH-SUM-REINDEX-QUADRATIC` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PathSumExtensions` | 7 | 1 scripts | `PERFECTED` |
 | `DER-346` | `INCIDENCE-OCCUPANT-BUDGETS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `IncidenceBudgets` | 3 | 1 scripts | `PERFECTED` |
-| `DER-348` | `HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FamilyRelations` | 7 | 1 scripts | `PERFECTED` |
-| `DER-349` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComponentHolonomy` | 3 | 1 scripts | `PERFECTED` |
-| `DER-350` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `IncidenceGraphBudgets` | 2 | 1 scripts | `PERFECTED` |
+| `DER-360` | `HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FamilyRelations` | 7 | 1 scripts | `PERFECTED` |
+| `DER-361` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ComponentHolonomy` | 3 | 1 scripts | `PERFECTED` |
+| `DER-362` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `IncidenceGraphBudgets` | 2 | 1 scripts | `PERFECTED` |
 
 ---
 
