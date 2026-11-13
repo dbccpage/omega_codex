@@ -9,7 +9,13 @@
 //! Variants that are deliberately absent because the changed statement is still true:
 //! - weakening `amp_step_min_strict` to `<=`: that is `amp_step_min`;
 //! - swapping the two entries in `mid_exact` or `mean_split`: both are symmetric in `a, b`;
-//! - replacing `i + 1 < n` in `energy_bump` by `i + 2 <= n`: the same hypothesis.
+//! - replacing `i + 1 < n` in `energy_bump` by `i + 2 <= n`: the same hypothesis;
+//! - swapping `d1` and `d2` in the conclusion of `density_coeff_unique`;
+//! - writing `2 * c = p + q` for `p + q = 2 * c` in `density_coeff_zero_iff`.
+//!
+//! M1 to M9 are the mutants of the former Python suite; M10 to M15, one for each
+//! density-coefficient theorem, were added with PR 76 (first written in a standalone crate,
+//! `code/rust/checks/discrete_fisher`, now folded in here).
 //!
 //! Two kinds of evidence. A nonzero return code shows only that the mutant does not compile.
 //! For the mutants in WITNESSES the test also shows that the mutated statement elaborates and
@@ -73,6 +79,37 @@ const MUTATIONS: &[Mutation] = &[
         "  | n + 1 => energy a n + pair (a n) (a (n + 1))\n",
         "  | n + 1 => energy a n + pair (a n) (a n)\n",
     ),
+    // M10 to M15: one mutant for each density-coefficient theorem (PR 76).
+    (
+        "M10_cross_without_the_factor_two",
+        "    d * (2 * c) = 2 * (2 * c - p - q) ↔ d * c + (p + q - 2 * c) = 0 := by\n",
+        "    d * c = 2 * (2 * c - p - q) ↔ d * c + (p + q - 2 * c) = 0 := by\n",
+    ),
+    (
+        "M11_density_change_without_the_factor_two_c",
+        "    (∀ e : Int, e * (2 * (2 * c - p - q)) = d * (e * (2 * c))) ↔\n",
+        "    (∀ e : Int, e * (2 * (2 * c - p - q)) = d * (e * c)) ↔\n",
+    ),
+    (
+        "M12_unique_without_a_nonzero_amplitude",
+        "theorem density_coeff_unique (p c q d1 d2 : Int) (hc : c ≠ 0)\n",
+        "theorem density_coeff_unique (p c q d1 d2 : Int)\n",
+    ),
+    (
+        "M13_zero_coefficient_means_sum_equals_middle",
+        "    (h : d * c + (p + q - 2 * c) = 0) : d = 0 ↔ p + q = 2 * c := by\n",
+        "    (h : d * c + (p + q - 2 * c) = 0) : d = 0 ↔ p + q = c := by\n",
+    ),
+    (
+        "M14_uniqueness_holds_at_a_zero_amplitude",
+        "    ¬ ∀ p c q d1 d2 : Int, d1 * c + (p + q - 2 * c) = 0 → d2 * c + (p + q - 2 * c) = 0 →\n",
+        "    ∀ p c q d1 d2 : Int, d1 * c + (p + q - 2 * c) = 0 → d2 * c + (p + q - 2 * c) = 0 →\n",
+    ),
+    (
+        "M15_no_integer_coefficient_for_an_even_difference",
+        "    ¬ ∃ d : Int, d * 2 + (0 + 1 - 2 * 2) = 0 := by\n",
+        "    ¬ ∃ d : Int, d * 2 + (0 + 2 - 2 * 2) = 0 := by\n",
+    ),
 ];
 
 const WITNESS_HEADER: &str = "\n-- witness block\nnamespace WitnessedDifference.DiscreteFisher\n";
@@ -96,7 +133,56 @@ const WITNESSES: &[(&str, &str)] = &[
     ("M7_mean_form_at_least_four_pair", "absurd (mean_le 1 2) (by decide)"),
     // The zero table on two entries, the last one moved by 1: the sum goes from 0 to 1, not 2.
     ("M8_chain_step_at_an_end_entry", "absurd (energy_bump (fun _ => 0) 0 1 1 (by decide)) (by decide)"),
+    // p = 0, c = 1, q = 0, d = 2 satisfies 2 * 1 + (0 - 2) = 0, and 2 * 1 is not 4.
+    ("M10_cross_without_the_factor_two", "absurd ((density_coeff_cross 0 1 0 2).2 (by decide)) (by decide)"),
+    // The same entries and the move 1: 4 on the left, 2 on the right.
+    ("M11_density_change_without_the_factor_two_c", "absurd ((density_coeff_all_moves 0 1 0 2).2 (by decide) 1) (by decide)"),
+    // c = p = q = 0: d = 0 and d = 1 both satisfy the equation.
+    ("M12_unique_without_a_nonzero_amplitude", "absurd (density_coeff_unique 0 0 0 0 1 (by decide) (by decide)) (by decide)"),
+    // 1, 1, 1 with d = 0: the coefficient is zero and 1 + 1 is not 1.
+    ("M13_zero_coefficient_means_sum_equals_middle", "absurd ((density_coeff_zero_iff 1 1 1 0 (by decide) (by decide)).1 rfl) (by decide)"),
+    // The witness of M12, now against the unnegated statement.
+    ("M14_uniqueness_holds_at_a_zero_amplitude", "absurd (density_coeff_unique_needs_nonzero 0 0 0 0 1 (by decide) (by decide)) (by decide)"),
+    // d = 1 solves d * 2 = 2.
+    ("M15_no_integer_coefficient_for_an_even_difference", "density_coeff_not_integral ⟨1, by decide⟩"),
 ];
+
+/// Each witness of M10 to M15, appended to the unmutated source, must fail: it refutes only
+/// its mutant, not the original statement.
+const NEW_WITNESS_LABELS: &[&str] = &[
+    "M10_cross_without_the_factor_two",
+    "M11_density_change_without_the_factor_two_c",
+    "M12_unique_without_a_nonzero_amplitude",
+    "M13_zero_coefficient_means_sum_equals_middle",
+    "M14_uniqueness_holds_at_a_zero_amplitude",
+    "M15_no_integer_coefficient_for_an_even_difference",
+];
+
+#[test]
+fn table_counts() {
+    assert_eq!(MUTATIONS.len(), 15);
+    assert_eq!(WITNESSES.len(), 14);
+    for l in NEW_WITNESS_LABELS {
+        assert!(WITNESSES.iter().any(|w| w.0 == *l), "{l}");
+    }
+}
+
+#[test]
+fn new_witnesses_fail_on_the_original() {
+    if !gate_on("new_witnesses_fail_on_the_original") {
+        return;
+    }
+    let original = HARNESS.original();
+    let mut faults = Vec::new();
+    for label in NEW_WITNESS_LABELS {
+        let term = WITNESSES.iter().find(|w| w.0 == *label).expect("witness").1;
+        let r = HARNESS.compile(&format!("{original}{WITNESS_HEADER}example : False :=\n  {term}\n{WITNESS_FOOTER}"));
+        if r.ok() {
+            faults.push(format!("{label}: the witness proves False against the original"));
+        }
+    }
+    assert!(faults.is_empty(), "{}", faults.join("\n"));
+}
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
