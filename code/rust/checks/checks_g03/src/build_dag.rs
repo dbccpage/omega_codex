@@ -210,7 +210,11 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
     legacy.extend(c.extra_checks);
     let checks = rust_checks_of(root, &legacy)?;
     // the input tables name the Python module a node was checked against; the node names its port
-    let rust_module = map_kernel_source(root, c.python_module);
+    let rust_module = if c.python_module.starts_with("code/rust/") {
+        Some(c.python_module.to_string())
+    } else {
+        map_kernel_source(root, c.python_module)
+    };
     let has_module = rust_module.is_some();
     let mut node = J::obj(vec![
         ("id", J::s(c.id)),
@@ -328,7 +332,8 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         let content = read_paper(&doc_rel)?;
         let (uuid, code) = (field(&content, "uuid", &doc_rel)?, field(&content, "code", &doc_rel)?);
         let module = field(&content, "lean_module", &doc_rel)?;
-        let oracle = field(&content, "python_oracle", &doc_rel)?;
+        // papers name the Rust port (`rust_oracle`); one whose oracle was never ported keeps `python_oracle`
+        let oracle = field(&content, "rust_oracle", &doc_rel).or_else(|_| field(&content, "python_oracle", &doc_rel))?;
         let children = match w2_ids.get(idx + 1) {
             Some(next) => vec![next.clone()],
             None => vec![w1_ids[0].clone()],
