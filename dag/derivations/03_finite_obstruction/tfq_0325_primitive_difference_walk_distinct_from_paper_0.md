@@ -15,12 +15,12 @@ lean_module: "ProjectionObstruction.Factorization.AuthorizationBoundary"
 lean_theorems:
   - "ProjectionObstruction.Factorization.extra_recovers_negative"
   - "ProjectionObstruction.Factorization.negative_model"
-python_oracle: "code/python/src/po/receipts.py"
+rust_oracle: "code/rust/src/po/receipts.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_po_core_unit.py"
-  integration: "code/python/tests/integration/test_po_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier1_feature_coverage.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/po/unit.rs"
+  integration: "code/rust/tests/port/po/integration.rs"
+  e2e: "code/rust/tests/port/po/e2e.rs"
+  mutation: "code/rust/tests/port/po/mutation.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

@@ -185,7 +185,7 @@ The referenced files were checked locally against these exact repository heads; 
 To reproduce the new census without rewriting its stored receipt:
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/check_primitive_difference.py --module ZeroEquivalence
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module ZeroEquivalence
 ```
 
 The receipt is a checked source snapshot, not a claim about physical witnessing, publication, a universal minimum, or the legacy projects' full builds.

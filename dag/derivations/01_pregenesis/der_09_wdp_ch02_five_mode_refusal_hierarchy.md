@@ -32,12 +32,12 @@ lean_theorems:
   - "fact_state_changes_on_dup"
   - "reifyUntagged_grows_carrier_on_dup"
   - "tag_separates_reified_modes"
-python_oracle: "code/python/src/wdp/sameness_and_refinement.py"
+rust_oracle: "code/rust/src/wdp/sameness_and_refinement.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_sameness_and_refinement_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

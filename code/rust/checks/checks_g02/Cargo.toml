@@ -1,0 +1,17 @@
+[package]
+name = "checks_g02"
+version = "0.1.0"
+edition = "2021"
+description = "Omega Codex repository checks, group 02: Lean theorem census and receipts, Trotter response matrices, WDP layer suites, real-Lean mutation tests"
+
+[dependencies]
+codex_check_common = { path = "../common" }
+serde_json = "1"
+sha2 = "0.10"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+checks_g03 = { path = "../checks_g03" }
+checks_g05 = { path = "../checks_g05" }
+checks_g07 = { path = "../checks_g07" }

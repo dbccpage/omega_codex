@@ -15,12 +15,12 @@ lean_module: "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1"
 lean_theorems:
   - "ProjectionObstruction.GaugeRigidity.ce2_weighted_l1_not_uniform"
   - "ProjectionObstruction.GaugeRigidity.ce3_cross_edge_coupling_not_edge_local"
-python_oracle: "code/python/src/gauge_selection/gs001_m_compatible.py"
+rust_oracle: "code/rust/src/gauge_selection/gs001_m_compatible.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_gauge_selection_unit.py"
-  integration: "code/python/tests/integration/test_gauge_selection_pipeline.py"
-  e2e: "code/python/tests/e2e/test_tier1_feature_coverage.py"
-  mutation: "code/python/tests/mutation/test_adversarial_float_firewall_mutations.py"
+  unit: "code/rust/tests/port/po/unit.rs"
+  integration: "code/rust/tests/port/po/integration.rs"
+  e2e: "code/rust/tests/port/po/e2e.rs"
+  mutation: "code/rust/tests/port/po/mutation.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

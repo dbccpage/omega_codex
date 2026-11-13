@@ -1,24 +1,25 @@
-# Local CI images for omega_codex. Three small targets instead of one big one:
+# Local CI images for omega_codex. RETIRED runner (see README.md): not built since the
+# Python entry points were replaced by Rust binaries. Three targets:
 #
-#   docker build --target py   -t omega-ci:py   scripts/local_ci   # ~ +60 MB over python:3.12-slim
+#   docker build --target py   -t omega-ci:py   scripts/local_ci   # base: git, curl, zstd (old stage name)
 #   docker build --target lean -t omega-ci:lean scripts/local_ci   # + Lean 4.33.0 (~1.2 GB)
 #   docker build --target rust -t omega-ci:rust scripts/local_ci   # + Rust 1.99.0 minimal (~0.6 GB)
 #
 # run.ps1 builds a target only the first time a change needs it. No Mathlib, no elan,
 # no GitHub runner agent: the repo pins Lean 4.33.0 and uses core Lean only.
 
-# Same base you already have locally (python:3.12-slim, Debian bookworm), pinned by digest.
-FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b AS py
+# Debian bookworm, no Python. Not pinned by digest yet: pin it on the first build.
+FROM debian:bookworm-slim AS py
 RUN apt-get update \
  && apt-get install -y --no-install-recommends git ca-certificates curl zstd \
  && rm -rf /var/lib/apt/lists/* \
- && pip install --no-cache-dir --no-deps \
-      pytest==9.2.0 pluggy==1.7.0 iniconfig==2.3.1 packaging==26.3 pygments==2.20.0 numpy==2.5.4 \
  && git config --system --add safe.directory /work/repo
-# run.ps1 mounts the checkout's scripts/local_ci over this path; the copy is only a fallback.
-COPY select_checks.py ci_entry.py /opt/omega-ci/
+# The entry point and the selector are the Rust binaries ci_entry (crate checks_g06) and
+# select_checks (crate checks_g07), built on the host with
+#   cargo build --release --manifest-path code/rust/Cargo.toml -p checks_g06 -p checks_g07
+# and expected under /opt/omega-ci/bin.
 WORKDIR /work
-ENTRYPOINT ["python3", "/opt/omega-ci/ci_entry.py"]
+ENTRYPOINT ["/opt/omega-ci/bin/ci_entry"]
 
 # Lean: the exact release tarball the hosted workflow unpacks, no elan.
 FROM py AS lean

@@ -1,0 +1,65 @@
+{
+ "description": "Lean output and gate verdicts of the seven controls, recorded 2026-11-11 on Lean 4.33.0 (x86_64-unknown-linux-gnu), every exit 0; the gate verdicts are those of check() of scripts/check_primitive_difference.py. Converted from RECORDED of tests/test_check_gate_mutation_controls.py.",
+ "runs": [
+  {
+   "control": "native_decide",
+   "returncode": 0,
+   "output": "'candidate' depends on axioms: [propext, Quot.sound, candidate._native.native_decide.ax_1_1]\nOMEGA_GATE_CONTROL\t{\"anchored\":true,\"collected_axioms\":[\"propext\",\"Quot.sound\",\"candidate._native.native_decide.ax_1_1\"],\"is_theorem\":true,\"pinned\":true,\"vacuous_binders\":[]}\n",
+   "gate_verdict": {
+    "accepted": false,
+    "error": "Unsupported declaration or proof placeholder in module"
+   }
+  },
+  {
+   "control": "classical_em",
+   "returncode": 0,
+   "output": "'candidate' depends on axioms: [propext, Classical.choice, Quot.sound]\nOMEGA_GATE_CONTROL\t{\"anchored\":true,\"collected_axioms\":[\"propext\",\"Classical.choice\",\"Quot.sound\"],\"is_theorem\":true,\"pinned\":true,\"vacuous_binders\":[]}\n",
+   "gate_verdict": {
+    "accepted": false,
+    "error": "Unexpected theorem dependencies: candidate ['propext', 'Classical.choice', 'Quot.sound']"
+   }
+  },
+  {
+   "control": "fabricated_axiom",
+   "returncode": 0,
+   "output": "'candidate' depends on axioms: [fabricated, propext]\nOMEGA_GATE_CONTROL\t{\"anchored\":true,\"collected_axioms\":[\"fabricated\",\"propext\"],\"is_theorem\":true,\"pinned\":true,\"vacuous_binders\":[]}\n",
+   "gate_verdict": {
+    "accepted": false,
+    "error": "Unsupported declaration or proof placeholder in module"
+   }
+  },
+  {
+   "control": "false_hypothesis",
+   "returncode": 0,
+   "output": "'candidate' depends on axioms: [propext]\nOMEGA_GATE_CONTROL\t{\"anchored\":true,\"collected_axioms\":[\"propext\"],\"is_theorem\":true,\"pinned\":false,\"vacuous_binders\":[\"h\"]}\n",
+   "gate_verdict": {
+    "accepted": true
+   }
+  },
+  {
+   "control": "statement_pin",
+   "returncode": 0,
+   "output": "'candidate' depends on axioms: [propext]\nOMEGA_GATE_CONTROL\t{\"anchored\":true,\"collected_axioms\":[\"propext\"],\"is_theorem\":true,\"pinned\":false,\"vacuous_binders\":[]}\n",
+   "gate_verdict": {
+    "accepted": true
+   }
+  },
+  {
+   "control": "comment_sorry_lexical_only",
+   "returncode": 0,
+   "output": "'candidate' depends on axioms: [propext, Quot.sound]\nOMEGA_GATE_CONTROL\t{\"anchored\":true,\"collected_axioms\":[\"propext\",\"Quot.sound\"],\"is_theorem\":true,\"pinned\":true,\"vacuous_binders\":[]}\n",
+   "gate_verdict": {
+    "accepted": false,
+    "error": "Unsupported declaration or proof placeholder in module"
+   }
+  },
+  {
+   "control": "valid_control",
+   "returncode": 0,
+   "output": "'candidate' depends on axioms: [propext, Quot.sound]\nOMEGA_GATE_CONTROL\t{\"anchored\":true,\"collected_axioms\":[\"propext\",\"Quot.sound\"],\"is_theorem\":true,\"pinned\":true,\"vacuous_binders\":[]}\n",
+   "gate_verdict": {
+    "accepted": true
+   }
+  }
+ ]
+}

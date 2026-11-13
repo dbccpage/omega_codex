@@ -16,12 +16,12 @@ lean_module: "WitnessedDifference.RefinementFactorization"
 lean_theorems:
   - "WitnessedDifference.RefinementFactorization.factorization_requires_kernel"
   - "WitnessedDifference.RefinementFactorization.section_factorization"
-python_oracle: "code/python/src/wdp/genesis_bridges/refinement_factorization.py"
+rust_oracle: "code/rust/src/wdp_genesis_bridges/refinement_factorization.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_genesis_bridges_unit.py"
-  integration: "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  unit: "code/rust/tests/port/genesis_bridges.rs"
+  integration: "code/rust/tests/port/genesis_bridges.rs"
+  e2e: "code/rust/tests/port/genesis_bridges.rs"
+  mutation: "code/rust/tests/port/genesis_bridges.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

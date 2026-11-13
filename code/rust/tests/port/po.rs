@@ -1,0 +1,12 @@
+//! Port of the Python tests that exercise `po` and `gauge_selection`
+//! (code/python/tests/{unit,integration,e2e,mutation}). Float and bool
+//! injection tests have no Rust counterpart: those inputs do not type-check.
+
+#[path = "po/e2e.rs"]
+mod e2e;
+#[path = "po/integration.rs"]
+mod integration;
+#[path = "po/mutation.rs"]
+mod mutation;
+#[path = "po/unit.rs"]
+mod unit;

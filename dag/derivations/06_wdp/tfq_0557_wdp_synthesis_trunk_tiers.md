@@ -14,12 +14,12 @@ lean_module: "AdmissionReplay"
 lean_theorems:
   - "OmegaCodex.AdmissionReplay.rooted_accepted_history"
   - "OmegaCodex.AdmissionReplay.replay_eq_applyDelta"
-python_oracle: "code/python/src/wdp/chapters/ch22_synthesis_calculus.py"
+rust_oracle: "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py"
-  integration: "code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_chapter_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

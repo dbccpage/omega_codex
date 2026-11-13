@@ -1,0 +1,102 @@
+---
+id: "{id}"
+code: "PGW-{code}"
+title: "{title}"
+stage: "03_finite_obstruction"
+status: "{status}"
+uuid: "{uuid}"
+parents:
+{parents_yaml}
+children:
+{children_yaml}
+ledger_rows:
+{ledger_yaml}
+lean_module: "{lean_module}"
+lean_theorems:
+{theorems_yaml}
+python_oracle: "{python_oracle}"
+test_tiers:
+  unit: "{test_unit}"
+  integration: "{test_integration}"
+  e2e: "{test_e2e}"
+  mutation: "{test_mutation}"
+claim_hygiene: "STRICT_COMPLIANT"
+---
+
+# [{id}] {title}
+
+> **Stage**: `03_finite_obstruction` | **Status**: `{status}`  
+> **UUID**: `{uuid}`  
+> **Parent Derivation(s)**: {parents_md}  
+> **Lean 4 Correspondence**: `{lean_module}` (`lean4/{lean_path}.lean`)  
+> **Python Mechanization**: `{python_oracle}` (`{callable}`)  
+
+---
+
+## §1. Mathematical Statement
+
+### 1.1 Context & Scope
+{context}
+
+### 1.2 Formal Mathematical Statement
+{statement}
+
+### 1.3 Admitted Structural Imports
+- **Admitted**: {imports}
+
+### 1.4 Governing Obligation
+{obligation}
+
+### 1.5 Claim Hygiene Scope
+1. **What it supports**: {supports}
+2. **What it does not support**: {not_supports}
+3. **The narrowest defensible claim**: {narrowest}
+4. **The next test needed**: {next_test}
+
+---
+
+## §2. Formal Proof Correspondence
+
+### 2.1 Lean 4 Module
+- **Module**: `{lean_module}`
+- **Source File**: `lean4/{lean_path}.lean`
+
+### 2.2 Primary Declarations & Theorems
+{theorems_list}
+
+### 2.3 Axiom Audit & Proof Tactics
+All declarations evaluate under standard Lean 4 foundations (`Quot.sound`, `propext`) with zero unproven placeholders (`sorry`), zero `admit`, and zero `Classical.choice`. Proofs evaluate constructively via `omega`, `decide`, or structural induction.
+
+---
+
+## §3. Computational Complexity / Mechanics
+
+### 3.1 Implementation
+- **Module**: `{python_oracle}`
+- **Callable**: `{callable}`
+
+### 3.2 Algorithmic Complexity
+{complexity}
+
+### 3.3 Exact Arithmetic & Refusal Semantics
+Calculations are executed using exact rational arithmetic (`fractions.Fraction`) and integer combinatorics. Float conversion is rejected by runtime float firewalls (`require_fraction`). Refusal paths are typed using Railway-Oriented Programming (`Outcome[T]`).
+
+---
+
+## §4. Falsification Criteria / Negative Controls
+
+### 4.1 Epistemic Falsification Boundary
+{falsification}
+
+### 4.2 Concrete Negative Controls & Countermodels
+{countermodel}
+
+### 4.3 Test Suite Integration
+- **Unit Test Tier**: `{test_unit}`
+- **Integration Test Tier**: `{test_integration}`
+- **E2E Test Tier**: `{test_e2e}`
+- **Mutation Test Tier**: `{test_mutation}`
+
+### 4.4 DAG Dependency Linkages
+- **Incoming Parent Nodes**: {parents_md}
+- **Outgoing Downstream Nodes**: {children_md}

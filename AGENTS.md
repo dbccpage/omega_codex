@@ -22,7 +22,7 @@ This repository is the home for the user's Genesis-to-Cosmos reconstruction.
 
 ## Verification and communication
 
-- Use the pinned Lean toolchain and the repository's own Python environment; the Python checks currently use only the standard library.
+- The repository is Rust and Lean only; it holds no Python. Use the pinned Lean toolchain and the Rust workspace in `code/rust` (`cargo test --offline --workspace`, `lake build`); see CONTRIBUTING.md for the check commands.
 - Build only the agreed slice and run the relevant existing checks. Do not silently expand to legacy-project builds or download large dependencies.
 - Report the actual theorem statements and axiom dependencies. Do not infer general mathematical, physical, or publication claims from passing checks.
 - Give concise progress updates during sustained work. Surface substantive design choices before committing to them.

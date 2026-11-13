@@ -15,12 +15,12 @@ lean_module: "WitnessedDifference.WdpBatch7"
 lean_theorems:
   - "WitnessedDifference.WdpBatch7.no_hom_from_self_loop_to_strict_clock"
   - "WitnessedDifference.WdpBatch7.stuttered_adequate_process_not_state_minimal"
-python_oracle: "code/python/src/wdp/rejection_and_compression.py"
+rust_oracle: "code/rust/src/wdp/rejection_and_compression.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_rejection_and_compression_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/modules.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

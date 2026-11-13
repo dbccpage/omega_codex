@@ -3,7 +3,7 @@
 Module: `lean4/WitnessedDifference/RelativePhaseWitness.lean`, DAG node DER-173.
 Receipt: `docs/wdp_relative_phase_witness_verification.json` (12 theorems; axioms used are
 `propext` and `Quot.sound` only).
-Finite check: `scripts/check_relative_phase_witness.py`, label FINITE_COMPUTATION.
+Finite check: `code/rust/checks/checks_g05/src/bin/check_relative_phase_witness.rs`, label FINITE_COMPUTATION.
 
 This is slice P1 of the study "Three action principles, one witness?" (2026-11-11). The
 study compared three programmes: quantum Hamilton-Jacobi dynamics, the Barbour-Smolin
@@ -147,10 +147,10 @@ cited, not imported; no text was copied.
 
 ```
 lake build WitnessedDifference.RelativePhaseWitness
-python3 scripts/check_primitive_difference.py --module WitnessedDifference.RelativePhaseWitness --verify-receipt
-python3 scripts/check_relative_phase_witness.py
-python3 -m unittest tests.test_check_relative_phase_witness
-OMEGA_TEST_LEAN_MUTATIONS=1 python3 -m unittest tests.test_relative_phase_witness_mutations
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.RelativePhaseWitness --verify-receipt
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g05 --bin check_relative_phase_witness --
+cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_check_relative_phase_witness
+OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_relative_phase_witness_mutations
 ```
 
 The mutation test compiles the unmutated source first, then 20 false variants; each

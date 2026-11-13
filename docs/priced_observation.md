@@ -9,7 +9,7 @@ Module: [`lean4/PricedObservation.lean`](../lean4/PricedObservation.lean), names
 `OmegaCodex.PricedObservation`. No imports; core Lean v4.33.0; no Mathlib.
 Receipt: [`priced_observation_verification.json`](priced_observation_verification.json).
 Statement digests: [`priced_observation_statement_digests.json`](priced_observation_statement_digests.json).
-Mutations: [`tests/test_priced_observation_mutations.py`](../tests/test_priced_observation_mutations.py).
+Mutations: [`code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs`](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs).
 
 The module has 154 declarations, 99 of them theorems. Their axioms are within
 `{propext, Quot.sound}`: 17 theorems use none, 29 use `propext` only, and 53 use both.
@@ -43,7 +43,7 @@ for the parts listed below; it does not change the section's text or status.
 | A2 supplied `p`, `q`, `m_i` | fields `report`, `question`, `meas` |
 | A3 positive exact rational prices | `price : Fin k → Nat` over `den`; positivity is `Instance.Admissible`, used only by T0's argmin statements (as `0 < c`) |
 | A4 outcome equality is label equality | outcome types carry `DecidableEq`; one outcome type `M` for all instruments |
-| A5 reference caps | none in Lean; the caps belong to the Rust and Python references |
+| A5 reference caps | none in Lean; the caps belong to the Rust reference |
 | A6 worst case, not expected | `wc t C` = maximum over `x ∈ C` of the price paid along `x`'s path |
 | A7 measurements leave the state unchanged | `pathCost` evaluates every measurement at the same state |
 | A8 a fixed suite costs the sum of its prices | `cost S` sums each member once (`members S`) |
@@ -118,10 +118,10 @@ from the release tarball:
 
 ```text
 lake build PricedObservation
-python3 scripts/check_primitive_difference.py --module PricedObservation --verify-receipt
-OMEGA_TEST_LEAN_MUTATIONS=1 python3 -m unittest discover -s tests -p test_priced_observation_mutations.py -v
-python3 scripts/priced_observation_digests.py --check
-python3 -m unittest discover -s tests
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module PricedObservation --verify-receipt
+OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_priced_observation_mutations
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --bin priced_observation_digests -- --check
+cargo test --offline --manifest-path code/rust/Cargo.toml --workspace
 ```
 
 The receipt check verified 99 theorems; all 19 statement mutations failed to compile and the
