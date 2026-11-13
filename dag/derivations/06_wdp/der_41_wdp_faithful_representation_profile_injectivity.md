@@ -41,7 +41,8 @@ lean_theorems:
   - "reentry_cannot_reset"
   - "whole_space_repair_does_not_solve"
   - "realized_repair_is_sound"
-python_oracle: "code/python/src/wdp/standalone_calculi/faithful_rep.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/faithful_rep.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"

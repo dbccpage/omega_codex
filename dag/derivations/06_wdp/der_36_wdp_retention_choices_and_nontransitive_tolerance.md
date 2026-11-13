@@ -38,7 +38,8 @@ lean_theorems:
   - "identity_updates_word_compatible_iff"
   - "declared_tolerance_reflexive_symmetric"
   - "static_tolerance_nontransitive_countermodel"
-python_oracle: "code/python/src/wdp/standalone_calculi/retention_choices.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/retention_choices.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"

@@ -15,7 +15,8 @@ lean_module: "WitnessedDifference.ExactProgressQuotient"
 lean_theorems:
   - "WitnessedDifference.ExactProgressQuotient.fiber_laws_construct_exact"
   - "WitnessedDifference.ExactProgressQuotient.exact_quotient_exists_iff"
-python_oracle: "code/python/src/wdp/standalone_calculi/exact_progress.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/exact_progress.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"
