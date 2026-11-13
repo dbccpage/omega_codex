@@ -34,3 +34,11 @@ disposition = "ADVISORY"
 run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "--bin", "select_checks"]
 timeout = 120
 why = "Lists the deeper checks this change reaches and any changed file no check watches. Runs nothing."
+
+[[gate]]
+id = "atlas_receipts"
+disposition = "ADVISORY"
+run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "tools/atlas_receipts/Cargo.toml", "--", "--root", ".", "--check"]
+paths = ["atlas/GENESIS.md", "atlas/codex/**", "dag/**", "tools/atlas_receipts/**"]
+timeout = 600
+why = "Every node the Atlas story cites exists in the DAG, the declared page inventory is complete, and each page's receipts table (evidence pointers) matches the DAG."
