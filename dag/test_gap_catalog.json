@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 522 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T22:43:18.995242+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 523 Derivation DAG Nodes",
+  "generated_at": "2026-11-13T23:02:41.048461+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 522 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 523 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 522,
-    "perfected_nodes": 419,
+    "total_nodes_audited": 523,
+    "perfected_nodes": 420,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 97,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2331,
-    "total_missing_integration_tests": 1852,
-    "total_missing_end_to_end_tests": 1820,
-    "total_missing_mutation_tests": 1934,
-    "total_missing_test_items": 7937,
-    "existing_tests_with_sufficient_execution_evidence": 10,
+    "total_missing_unit_tests": 2335,
+    "total_missing_integration_tests": 1856,
+    "total_missing_end_to_end_tests": 1824,
+    "total_missing_mutation_tests": 1938,
+    "total_missing_test_items": 7953,
+    "existing_tests_with_sufficient_execution_evidence": 11,
     "existing_tests_with_insufficient_execution_evidence": 147
   },
   "nodes": {
@@ -33276,6 +33276,76 @@
         "[Adversary 2 - Mechanization] Corrupt a claimed closed-walk parity certificate and check rejection."
       ],
       "existing_tests_execution_evidence": []
+    },
+    "DER-348": {
+      "id": "DER-348",
+      "code": "ACT-RELABEL-NOETHER",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step",
+      "current_coverage": {
+        "lean_theorems_count": 10,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 10 Lean theorems in WitnessedDifference.RelabelNoether (axioms within propext and Quot.sound; no Classical.choice). odd_variation rewrites L (s x) x2 as L x (t x2) and L (t x) x2 as L x (s x2) with the two halves of the symmetry and closes by linear arithmetic; stationary_iff_charge_kept and charge_conserved follow by linear arithmetic and an induction on the step index. Vulnerability: StationaryAt compares the middle configuration moved forward with the same configuration moved back, so for a relabelling that is its own inverse it holds for every path and the conserved charge is zero (involution_charge_zero); the statement has content only when s and t differ.",
+        "prose_vs_code": "Node statement follows the module docstring and docs/wdp_relabel_noether.md. The word 'Noether' names the shape of the statement (a symmetry of the cost, stationarity, a count that is the same on every step); no derivative, momentum or physical reading is stated. The reading of 4 a (v - u) as a discrete momentum is marked as a reading and has no Lean statement.",
+        "boundaries_and_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. The relabelling and its inverse are hypotheses. Costs are integers. Only the variation along the relabelling is considered, one place forward and one place back. Not carried: real configurations and one-parameter groups (OWE-46), relabellings without an inverse, costs kept only up to a function of the ends, any link to phases or the path sum, every limit."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 10 Lean theorems in WitnessedDifference.RelabelNoether (axioms within propext and Quot.sound; no Classical.choice). odd_variation rewrites L (s ...",
+        "Prose vs code gap: Node statement follows the module docstring and docs/wdp_relabel_noether.md. The word 'Noether' names the shape of the statement (a symmetry of the cost, statio...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A Lean statement of the converse of charge_conserved (the same charge on every step gives a stationary interior); it follows from stationary_iff_charge_kept and is checked in the Rust mirror only",
+        "[Adversary 1 - Formal Soundness] a statement for a cost with values in an additive group other than the integers.",
+        "[Adversary 2 - Mechanization] A Lean statement of the converse of charge_conserved.",
+        "[Adversary 2 - Mechanization] A statement for costs in an additive group other than the integers."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] No theorem joins the charge to charge_const of DER-107 for a cost given by an integer polynomial",
+        "[Adversary 1 - Formal Soundness] no theorem joins the relabelling to amp_relabel of DER-345 or to a phase of DER-343.",
+        "[Adversary 2 - Mechanization] A theorem joining the charge to charge_const of DER-107 for a polynomial cost.",
+        "[Adversary 2 - Mechanization] A theorem joining the relabelling to amp_relabel of DER-345 or to a phase of DER-343."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] No standalone finite-check binary; the finite checks are the seven unit tests of the Rust mirror",
+        "[Adversary 1 - Formal Soundness] the Rust mirror uses rotations of three and four residues and the shift of the integers; other permutations are not searched.",
+        "[Adversary 2 - Mechanization] A standalone finite-check binary for the module.",
+        "[Adversary 2 - Mechanization] A mirror over permutations other than rotations."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] The 14 statement mutants do not mutate the three fields of Symmetry",
+        "[Adversary 1 - Formal Soundness] no mutant drops the hypothesis a not zero or the symmetry hypothesis, since removing a hypothesis by name is excluded; needs_symmetry is the countermodel for the second.",
+        "[Adversary 2 - Mechanization] A mutant of each field of Symmetry.",
+        "[Adversary 2 - Mechanization] A mutant dropping the hypothesis a not zero of quad_stationary_has_equal_steps."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     }
   }
-}
+}
