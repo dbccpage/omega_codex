@@ -136,7 +136,7 @@ The analysis band touches the ladder almost only through the host [OWE-01]. Its 
 
 ## Receipts
 
-Every node cited on this page, as `dag/derivation_dag.json` records it. Place is the node's position in the Codex spine (`dag/codex_spine.json`). A Lean receipt records a checked statement in a supplied model; it is not a physical claim.
+Every node cited on this page, as `dag/derivation_dag.json` records it. Place is the node's position in the Codex spine (`dag/codex_spine.json`). These are evidence pointers: they say where each node's statement, Lean file, verification receipt and derivation paper are kept. The table is generated mechanically and does not check that a sentence of the prose follows from the node it cites; that was checked by review, and where the review found the node's statement and its Lean file disagree, the prose says so. A Lean receipt records a checked statement in a supplied model; it is not a physical claim.
 
 | Node | Bucket | Place | Title | Lean | Receipt | Paper |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -126,7 +126,7 @@ On the geometric side the projection-obstruction line holds a discrete Regge-Bia
 
 ## Certified dynamics: bounds on declared models
 
-A cluster of nodes concerns error bounds for a scheme the sources call certified adaptive quantum dynamics. One node states that under Hölder duality and contractive dual propagators the cumulative observable error is bounded by $B_O(K) = \|O\|_\infty \sum_k \|R_k\|_1$ [TFQ-0606]. Its recorded Lean theorems are only two zero-norm lemmas, so the Hölder bound is the node's statement and not one of its named theorems. A theorem named `duhamel_observable_bound` is recorded with a sibling, whose own statement is the Pythagorean rate law $\nu_{\text{global}}^2 = \sum_e \nu_e^2$ across cut edges, for which it records no named theorem [TFQ-0610]. Step-error accumulation and refinement monotonicity, the edge-sum decomposition of trajectory residuals, and the short-time alignment of single-step residuals with summed edge rates are each three checked declarations [TFQ-0679, TFQ-0680, TFQ-0681].
+A cluster of nodes concerns error bounds for a scheme the sources call certified adaptive quantum dynamics. One node states that under Hölder duality and contractive dual propagators the cumulative observable error is bounded by $B_O(K) = \|O\|_\infty \sum_k \|R_k\|_1$ [TFQ-0606]. Its recorded Lean theorems are only two zero-norm lemmas, so the Hölder bound is the node's statement and not one of its named theorems. A sibling node states the Pythagorean rate law $\nu_{\text{global}}^2 = \sum_e \nu_e^2$ across cut edges [TFQ-0610]. The theorem recorded with it, `duhamel_observable_bound`, is a Duhamel observable bound, not that rate law, and no theorem named for the rate law is recorded; the rate law is the node's statement and an open evidence gap. Step-error accumulation and refinement monotonicity, the edge-sum decomposition of trajectory residuals, and the short-time alignment of single-step residuals with summed edge rates are each three checked declarations [TFQ-0679, TFQ-0680, TFQ-0681].
 
 The lower bound in this cluster is conditional in form and states its terms. Under an explicit Taylor remainder envelope $E_2(t) \le 24 g^2 t^2$, any nonnegative trace defect with initial slope $\nu_e$ satisfies
 
@@ -166,7 +166,7 @@ The third is the bridge at $\sqrt{2}$. The Hadamard obstruction, the Parseval id
 
 ## Receipts
 
-Every node cited on this page, as `dag/derivation_dag.json` records it. Place is the node's position in the Codex spine (`dag/codex_spine.json`). A Lean receipt records a checked statement in a supplied model; it is not a physical claim.
+Every node cited on this page, as `dag/derivation_dag.json` records it. Place is the node's position in the Codex spine (`dag/codex_spine.json`). These are evidence pointers: they say where each node's statement, Lean file, verification receipt and derivation paper are kept. The table is generated mechanically and does not check that a sentence of the prose follows from the node it cites; that was checked by review, and where the review found the node's statement and its Lean file disagree, the prose says so. A Lean receipt records a checked statement in a supplied model; it is not a physical claim.
 
 | Node | Bucket | Place | Title | Lean | Receipt | Paper |
 | --- | --- | --- | --- | --- | --- | --- |
