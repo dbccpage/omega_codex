@@ -1,30 +1,30 @@
-# Two-Person Adversarial Test Gap Catalog across 519 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 520 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 519 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 520 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 519 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 520 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 519 | 100.0% |
-| Unconditionally Perfected Nodes | 416 | 80.2% |
+| Total Derivation DAG Nodes Audited | 520 | 100.0% |
+| Unconditionally Perfected Nodes | 417 | 80.2% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 97 | 18.7% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2323 | N/A |
-| Total Missing Integration Test Prescriptions | 1844 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1812 | N/A |
-| Total Missing Mutation Test Prescriptions | 1926 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7905** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 9 | not missing |
+| Total Missing Unit Test Prescriptions | 2327 | N/A |
+| Total Missing Integration Test Prescriptions | 1848 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1816 | N/A |
+| Total Missing Mutation Test Prescriptions | 1930 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7921** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 10 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 147 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -10177,7 +10177,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (64 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (65 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -13278,6 +13278,55 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) To claim a minimal list of carrier laws, test necessity against a stated comparison class that drops individual laws.
 - [Adversary 2 - Mechanization] The edge removal regression checks the consumer's dependency. Changing the carrier parameter to a structure with only one distributive law would test the proof's use of the opposite law.
+
+---
+
+#### `DER-345` — ACT-QUADRATIC-MIDDLE-SUM: The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs', 'code/rust/tests/spine/succession.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_gener...
+- Prose vs code gap: Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path throug...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'path_amplitude_carrier'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_general holds for every carrier with the stated laws and every element with a full turn at n; the product is not assumed commutative and z is not assumed primitive. The proof is a shift of the summation variable by v (x2 - x0) plus three integer identities checked by normalising products and linear arithmetic. Vulnerability: when z is not primitive, or the carrier has zero divisors, the second factor may be zero and the law then says only that both sides vanish; the fixture at three units shows it is not zero there.
+- *Prose vs Code*: Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host, S5_additive_cost_target, path_amplitude_carrier. The cost is quadratic with integer coefficient a and integer ends; the sum runs over the residues 0 to n - 1. Not carried: a primitive root for general n (OWE-49), the converse of the hypothesis, the vanishing by parity when the hypothesis fails, the size of the second factor, stationarity, conservation, every limit.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'path_amplitude_carrier'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A Lean statement that the hypothesis has a solution exactly when n / gcd(n, 2a) is odd
+- [Adversary 1 - Formal Soundness] a Lean statement that the second factor times its conjugate is a stated integer, for a carrier with a conjugation.
+- [Adversary 2 - Mechanization] A Lean statement that the hypothesis is solvable exactly when n / gcd(n, 2a) is odd.
+- [Adversary 2 - Mechanization] A Lean statement of the size of the second factor in a carrier with a conjugation.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] No theorem writes the middle sum as amp 1 of DER-344 with the kernel iph (a (y - x)^2)
+- [Adversary 1 - Formal Soundness] no theorem joins the factor in front to stationary_iff_variation of DER-107.
+- [Adversary 2 - Mechanization] A theorem writing the middle sum as amp 1 of DER-344.
+- [Adversary 2 - Mechanization] A theorem joining the factor in front to stationary_iff_variation of DER-107.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] No standalone finite-check binary; the finite checks are the seven unit tests of the Rust mirror
+- [Adversary 1 - Formal Soundness] the Rust mirror uses the group ring of the cyclic group, not the cyclotomic integers, except at three and four units.
+- [Adversary 2 - Mechanization] A standalone finite-check binary for the module.
+- [Adversary 2 - Mechanization] A mirror in the cyclotomic integers for units other than three and four.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] The 15 statement mutants do not mutate the definition of iph
+- [Adversary 1 - Formal Soundness] no mutant weakens the period hypothesis of sum_shift, since removing a hypothesis by name is excluded.
+- [Adversary 2 - Mechanization] A mutant of the definition of iph.
+- [Adversary 2 - Mechanization] A mutant weakening the period hypothesis of sum_shift.
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -24704,6 +24753,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-343` | `ACT-PATH-ACTION-PAIRING-ADDITIVITY-PHASE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | NO | 4 | 4 | 4 | 4 | **16** |
 | `DER-344` | `ACT-PATH-SUM-COMPOSITION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 15 | NO | 4 | 4 | 4 | 4 | **16** |
 | `OWE-118` | `ACT-PATH-AMPLITUDE-CARRIER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-345` | `ACT-QUADRATIC-MIDDLE-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 4 | 4 | 4 | 4 | **16** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

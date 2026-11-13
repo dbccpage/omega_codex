@@ -26,7 +26,7 @@ depend on the ends. The question is for which numbers of units to the turn that 
   primitive. A carrier with a primitive root for general `n` is owed (OWE-49).
 
 Built here, not supplied: the Gaussian integers and the Eisenstein integers as pairs of
-integers, with their carrier laws proved.
+integers, with their carrier laws checked in Lean.
 
 ## Statements
 

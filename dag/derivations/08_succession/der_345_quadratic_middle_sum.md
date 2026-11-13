@@ -56,7 +56,7 @@ Step 3 (general law). Put `m = x0 + v d` and `G y` the term at `x = y + m`. The 
 
 Step 4 (cases). For `n = 2h + 1` take `v = h + 1`, `t = a + a`; `odd_constant` shows `a (2v² − 2v + 1) d² = a (h + 1) d² + n (a h d²)`. For `n = 2` take `v = 0`, `t = −a`.
 
-Step 5 (fixtures). The carrier laws of the two pair carriers are proved by normalising products and linear arithmetic. `four_units_no_shift` is a parity argument done by linear arithmetic. The remaining fixtures are decided by evaluation.
+Step 5 (fixtures). The carrier laws of the two pair carriers are checked by normalising products and linear arithmetic. `four_units_no_shift` is a parity argument done by linear arithmetic. The remaining fixtures are decided by evaluation.
 
 **Rust verification.** `cargo test --manifest-path code/rust/Cargo.toml --test spine_succession quadratic_path_sum` runs seven tests in checked `i128` arithmetic, with the integer group ring of the cyclic group of order `n` as carrier: the general law for `n` up to 12 wherever the hypothesis holds; solvability of the hypothesis exactly when `n / gcd(n, 2a)` is odd, for `n` up to 24; the odd law for `n` up to 11; two, six and ten units; the failure at four units in the Gaussian image; the factor at three units in the Eisenstein image; refusal of invalid inputs. A mirror on finite instances, not a proof.
 
@@ -90,7 +90,7 @@ Compared and not imported: DER-107 (`stationary_iff_variation`), DER-175 (`nontr
 
 ## §5. Source Provenance and Differences from the Source
 
-New statements for the fifth slice of the study "where action first appears" of 2026-11-13. Nothing is copied from a legacy repository. The target for odd `n`, the failure at four units and the dividing line `n / gcd(n, 2a)` odd were Supplied in two notes by the requester, where they are reported as witnessed in exact arithmetic for small `n`. The Lean statements here were written and proved from those targets. The general law is stated under the hypothesis that `n` divides `2a(2v − 1)` for some `v`; the notes' form with `4u = 1` modulo the reduced modulus is not stated.
+New statements for the fifth slice of the study "where action first appears" of 2026-11-13. Nothing is copied from a legacy repository. The target for odd `n`, the failure at four units and the dividing line `n / gcd(n, 2a)` odd were Supplied in two notes by the requester, where they are reported as witnessed in exact arithmetic for small `n`. The Lean statements here were written and checked from those targets. The general law is stated under the hypothesis that `n` divides `2a(2v − 1)` for some `v`; the notes' form with `4u = 1` modulo the reduced modulus is not stated.
 
 Named modelling inputs (not Lean axioms): the carrier, the element `z` with a full turn, the quadratic cost, and the fixtures `gauss`, `gi`, `eisenstein`, `ew`.
 
