@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 411 derived results (checked by 8805 constructive Lean 4.33.0 theorems across 298 modules with 100% theorem coverage and Python 3 standard-library check scripts), 69 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 64 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 490-node derivation DAG is explicitly typed as DERIVED (411), OWED (69), or IMAGINED (10), all 8805 theorems across 298 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 414 derived results (checked by 8946 constructive Lean 4.33.0 theorems across 300 modules with 100% theorem coverage and Python 3 standard-library check scripts), 71 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 66 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 495-node derivation DAG is explicitly typed as DERIVED (414), OWED (71), or IMAGINED (10), all 8946 theorems across 300 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 411,
+      "count": 414,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 69,
+      "count": 71,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -3039,6 +3039,26 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.SuccessionNaturals",
+      "source": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+      "receipt": "docs/wdp_succession_naturals_verification.json",
+      "theorems_checked": 79,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.SourceCoding",
+      "source": "lean4/Computation/SourceCoding.lean",
+      "receipt": "docs/computation_source_coding_verification.json",
+      "theorems_checked": 62,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -3095,6 +3115,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/local_observation.rs"
         ]
       },
       "defines_admissions": []
@@ -4401,7 +4424,10 @@
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md"
         ],
-        "lean_module": "InternalMetatheory"
+        "lean_module": "InternalMetatheory",
+        "rust_modules": [
+          "code/rust/src/spine/succession/regime4_no_return.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -4611,7 +4637,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Conditional Supplied-Rule Generator Growth, Lower Bound, and Radius-d Profile Collision (N21-N22)",
-      "statement": "DERIVED_CONDITIONALLY: Under the externally supplied two-constructor item type MItem (tok vs. receipt in MState), supplied transition rules stepM and stepRefl on PState, and external Nat-indexed iteration reflState, shows in Lean: (1) a 2-step closure witness min_witnessed_route_closes paired with the lower-bound theorem stepM_lower_bound_two_steps over all stepM traces from empty state ⟨[], []⟩ measured by step count; and (2) linear growth of reflState n (n + 1 elements List.range (n + 1), n successor edges (k, k + 1), and n tags at round n in reflective_chain_growth, reflective_chain_is_initial_segment, reflective_chain_successor_relation), depth-1 and radius-d profile collisions for interior vertices when 1 + d <= i < j <= n - 1 - d (depth1_obstructions_are_exactly_middle_pairs, depth_d_obstruction, profileD_deep), and outrunning of any finite valued mark set (finite_marks_outrun, depth_d_outrun). Together with the exact radius-d separation threshold (n <= 2 * d + 2), endogenous tag-count adaptive horizon (adaptiveRadius), and 2^k binary memory capacity lower bound in DER-26, endogenous acquisition/invocation of the witnessing rule remains open in OWE-07 and endogenous non-supplied rule acquisition/repair without external PState structure remains open in OWE-13.",
+      "statement": "DERIVED_CONDITIONALLY: Under the externally supplied two-constructor item type MItem (tok vs. receipt in MState), supplied transition rules stepM and stepRefl on PState, and external Nat-indexed iteration reflState, shows in Lean: (1) a 2-step closure witness min_witnessed_route_closes paired with the lower-bound theorem stepM_lower_bound_two_steps over all stepM traces from empty state \u27e8[], []\u27e9 measured by step count; and (2) linear growth of reflState n (n + 1 elements List.range (n + 1), n successor edges (k, k + 1), and n tags at round n in reflective_chain_growth, reflective_chain_is_initial_segment, reflective_chain_successor_relation), depth-1 and radius-d profile collisions for interior vertices when 1 + d <= i < j <= n - 1 - d (depth1_obstructions_are_exactly_middle_pairs, depth_d_obstruction, profileD_deep), and outrunning of any finite valued mark set (finite_marks_outrun, depth_d_outrun). Together with the exact radius-d separation threshold (n <= 2 * d + 2), endogenous tag-count adaptive horizon (adaptiveRadius), and 2^k binary memory capacity lower bound in DER-26, endogenous acquisition/invocation of the witnessing rule remains open in OWE-07 and endogenous non-supplied rule acquisition/repair without external PState structure remains open in OWE-13.",
       "research_map_refs": [
         "N21",
         "N22",
@@ -4673,6 +4699,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/generator_trace.rs"
         ]
       },
       "defines_admissions": []
@@ -4834,6 +4863,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_26_slice_xi_multi_round_capacity_scaling_and_adaptive_horizon.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/window_capacity.rs"
         ]
       },
       "defines_admissions": []
@@ -4937,7 +4969,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
-      "title": "Endogenous Pair-Quotient Multiplicity Bridge (Bool × Bool → Fin 3) and S2Bool × S2Bool Symmetry-Floor Intertwiners",
+      "title": "Endogenous Pair-Quotient Multiplicity Bridge (Bool \u00d7 Bool \u2192 Fin 3) and S2Bool \u00d7 S2Bool Symmetry-Floor Intertwiners",
       "statement": "Constructs the 4-element pair space Bool x Bool with diagonal S2Bool action diagSwap and coordinate exchange transposePair (diagSwap_involutive_and_free, transposePair_fixed_iff_diagonal) and exhibits two canonical surjective 3-class quotients pairToFin3 and pairToFin3Dual onto Fin 3 (pairToFin3_surjective, pairToFin3_kernel_iff) that collapse the diagonal or off-diagonal orbit to the fixed point 0 of swap3 and intertwine diagSwap / transposePair with swap3 and offer12 (pairToFin3_intertwines_swap3_and_offer12, pairToFin3Dual_intertwines_swap3), narrowing OWE-06 to non-quotient single-copy carrier extension beyond 2 elements without product formation.",
       "research_map_refs": [
         "N10",
@@ -4968,6 +5000,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_29_slice_xiv_pair_quotient_multiplicity_and_symmetry_floor_bridge.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/pair_quotient.rs"
         ]
       },
       "defines_admissions": []
@@ -4978,7 +5013,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
-      "title": "Triangle and Tetrahedron Simplicial Cochain Exactness (ker d1 = im d0 on Δ², ker d2 = im d1 on Δ³) and Primal-Dual L1 Minimum Defect Theorem",
+      "title": "Triangle and Tetrahedron Simplicial Cochain Exactness (ker d1 = im d0 on \u0394\u00b2, ker d2 = im d1 on \u0394\u00b3) and Primal-Dual L1 Minimum Defect Theorem",
       "statement": "Establishes exactness of the simplicial cochain complexes on the 2-simplex Delta^2 over F2 and Z (ker d1 = im d0 via explicit rooted primitives primTriangleF2 and primTriangleInt in triangle_f2_exact_iff and triangle_int_exact_iff) and on the 3-simplex tetrahedron Delta^3 over Z (ker d2 = im d1 via primTet1Int in tet_int_exact_iff), and establishes the primal-dual L1 minimum defect theorem on Delta^2 showing that d1SignedCycInt is gauge-invariant across all 0-cochain shifts (d1SignedCycInt_residual_invariant), |d1 h| lower-bounds ||h - d0 c||_1 for every c in C^0 (triangle_l1_weak_duality_bound), and c* = primTriangleInt h attains ||h - d0 c*||_1 = |d1 h| with zero duality gap (triangle_l1_strong_duality_attained), narrowing OWE-10 and grounding IMG-01.",
       "research_map_refs": [
         "N26",
@@ -5074,6 +5109,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_31_wdp_generative_history_compression.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/history_compression.rs"
         ]
       },
       "defines_admissions": []
@@ -5273,6 +5311,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_34_wdp_finite_distinction_horizon_and_minimal_quotient.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/finite_distinction.rs"
         ]
       },
       "defines_admissions": []
@@ -5330,6 +5371,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_35_wdp_relational_retention_bisimulation_and_acyclic_reachability.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/relational_retention.rs"
         ]
       },
       "defines_admissions": []
@@ -5385,6 +5429,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_36_wdp_retention_choices_and_nontransitive_tolerance.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/retention_choices.rs"
         ]
       },
       "defines_admissions": []
@@ -6990,6 +7037,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_60_wdp_additive_tensor_completion_and_grothendieck_factorization.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/additive_tensor_completion.rs"
         ]
       },
       "defines_admissions": []
@@ -7482,6 +7532,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_69_wdp_functional_classification_and_blind_spot_linkage.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/functional_classification.rs"
         ]
       },
       "defines_admissions": []
@@ -7904,6 +7957,9 @@
           "docs/one_way_of_seeing/03_master_chain.md",
           "docs/one_way_of_seeing/04_module_map.md",
           "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/counting_account.rs"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -7975,6 +8031,9 @@
           "docs/one_way_of_seeing/seam_slices.md",
           "docs/one_way_of_seeing/03_master_chain.md",
           "dag/derivations/06_wdp/der_84_ows_recovery_capacity_bound_and_two_moves.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/recovery_two_moves.rs"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -8054,6 +8113,9 @@
           "docs/one_way_of_seeing/03_master_chain.md",
           "docs/one_way_of_seeing/06_upstream_map.md",
           "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/pair_scalars.rs"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -8270,6 +8332,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_77_wdp_counting_account_ceiling_four_and_defect.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/counting_account.rs"
         ]
       }
     },
@@ -8306,6 +8371,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_78_wdp_counting_cost_one_way_independence.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/counting_account.rs"
         ]
       }
     },
@@ -8346,6 +8414,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_79_wdp_witness_capacity_violation_and_bound.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/counting_account.rs"
         ]
       }
     },
@@ -8391,6 +8462,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_80_wdp_readout_plurality_quartic_and_qs2_conjugate.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/pair_scalars.rs"
         ]
       }
     },
@@ -8428,6 +8502,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_81_wdp_reducible_bookkeeping_and_finite_symmetry_obstruction.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/counting_account.rs"
         ]
       }
     },
@@ -8475,6 +8552,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/recovery_two_moves.rs"
         ]
       }
     },
@@ -8822,6 +8902,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/finite_distinction.rs"
         ]
       }
     },
@@ -9329,6 +9412,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/succession_paths.rs"
         ]
       }
     },
@@ -9408,6 +9494,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/succession_paths.rs"
         ]
       }
     },
@@ -9457,6 +9546,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0552_wdp_finite_valuations.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/local_observation.rs"
         ]
       }
     },
@@ -9536,6 +9628,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/local_observation.rs"
         ]
       }
     },
@@ -9975,6 +10070,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/semiring_lumpability.rs"
         ]
       }
     },
@@ -11106,6 +11204,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejection_rule_reuse.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/rejection_reuse.rs"
         ]
       }
     },
@@ -12988,6 +13089,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0451_no_endogenous_demand_generator.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/demand_closure.rs"
         ]
       }
     },
@@ -13382,6 +13486,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0381_cost_two_first_separation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/local_observation.rs"
         ]
       }
     },
@@ -13401,7 +13508,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Edgewise Weighted L1",
-      "statement": "Under admitted observer hypotheses H1 through H5, edgewise weighted L1 emerges as the unique admissible difference aggregator. Under H1–H5, edgewise weighted L1 satisfies scaling and additivity, collapsing on orbit-constant weights.",
+      "statement": "Under admitted observer hypotheses H1 through H5, edgewise weighted L1 emerges as the unique admissible difference aggregator. Under H1\u2013H5, edgewise weighted L1 satisfies scaling and additivity, collapsing on orbit-constant weights.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -13581,6 +13688,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0449_closed_baseline_terminates.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/demand_closure.rs"
         ]
       }
     },
@@ -17785,6 +17895,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0646_wdp_gb21_local_observation_completion_blind_collision.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/local_observation.rs"
         ]
       }
     },
@@ -18003,6 +18116,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0648_wdp_sc01_additive_tensor_completion_grothendieck.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/additive_tensor_completion.rs"
         ]
       }
     },
@@ -18169,6 +18285,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0650_wdp_sc03_finite_process_composition_unitary_reversal.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/finite_process_composition.rs"
         ]
       }
     },
@@ -18371,6 +18490,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0652_wdp_sc05_certified_progress_ranked_termination.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/certified_progress.rs"
         ]
       }
     },
@@ -18507,6 +18629,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0654_wdp_sc07_exact_progress_quotient_fiber_laws.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/certified_progress.rs"
         ]
       }
     },
@@ -19757,6 +19882,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0668_wdp_sc21_relational_retention_strong_bisimulation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/relational_retention.rs"
         ]
       }
     },
@@ -19836,6 +19964,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0669_wdp_sc22_retention_choices_word_forward_compatibility.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/retention_choices.rs"
         ]
       }
     },
@@ -21143,6 +21274,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0689_wdp_core_finite_carrier_swap_and_summation_primitives.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/finite_carrier_core.rs"
         ]
       }
     },
@@ -21457,6 +21591,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0693_history_prefix_suffix_decomposition_and_weight_additivity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/finite_carrier_core.rs"
         ]
       }
     },
@@ -21712,6 +21849,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0696_rejection_reuse_retraction_chain_and_pullback_soundness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/rejection_reuse.rs"
         ]
       }
     },
@@ -21768,6 +21908,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0697_relation_laws_coordinate_retention_and_destructive_overwrite.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/relation_laws.rs"
         ]
       }
     },
@@ -22367,7 +22510,11 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "dag/README.md"
+          "dag/README.md",
+          "dag/derivations/09_information/der_88_pair_excess_exact_change_minimum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/change_cost.rs"
         ]
       },
       "defines_admissions": []
@@ -22602,7 +22749,11 @@
           "tests/test_admission_acyclicity_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/regime4_no_return.rs"
         ]
       },
       "defines_admissions": []
@@ -22767,7 +22918,8 @@
           "tests/test_obstruction_readings_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_95_obstruction_readings_refuse_perform_rename_cost.md"
         ]
       }
     },
@@ -22829,7 +22981,8 @@
           "tests/test_obstruction_protocol_witnesses_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_96_obstruction_protocol_witnesses_refusal_memory_guard.md"
         ]
       }
     },
@@ -23045,7 +23198,11 @@
           "tests/test_gauge_cost_distance_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_97_gauge_cost_n_plus_least_shift_sum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/change_cost.rs"
         ]
       }
     },
@@ -23095,7 +23252,11 @@
           "tests/test_triangle_blindness_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_98_triangle_blindness_and_cone_deciding_sets.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/triangle_blindness.rs"
         ]
       }
     },
@@ -23168,7 +23329,11 @@
           "tests/test_two_relation_change_cost_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_99_two_relation_change_cost_equals_size.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/change_cost.rs"
         ]
       }
     },
@@ -23246,7 +23411,11 @@
           "tests/test_local_strategy_capacity_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_100_coloured_window_capacity_local_strategy_class.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/window_capacity.rs"
         ]
       }
     },
@@ -23337,7 +23506,11 @@
           "tests/test_family_knowledge_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_101_family_knowledge_exceeds_correspondence_ballot.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/family_knowledge.rs"
         ]
       }
     },
@@ -24040,7 +24213,11 @@
           "tests/test_observer_redundancy_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_109_seat_redundancy_robustness_threshold.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/family_knowledge.rs"
         ]
       }
     },
@@ -24097,7 +24274,11 @@
           "tests/test_observer_visibility_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/observer_coverage.rs"
         ]
       }
     },
@@ -24155,7 +24336,11 @@
           "tests/test_phase_multiplicity_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_111_phase_multiplicity_reversal_orbit_count.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_multiplicity.rs"
         ]
       }
     },
@@ -24498,7 +24683,11 @@
           "scripts/check_acquisition_minimax.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_117_action_sufficiency_helly2_act1_id11.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/action_and_path_cost.rs"
         ]
       }
     },
@@ -24603,7 +24792,11 @@
           "tests/test_representative_calibration_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_119_representative_calibration_minimum_probes.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/representative_calibration.rs"
         ]
       }
     },
@@ -24771,7 +24964,11 @@
           "tests/test_probe_acquisition_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_122_probe_acquisition_cost_exact.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/probe_acquisition.rs"
         ]
       }
     },
@@ -24986,7 +25183,11 @@
           "tests/test_path_dependent_cost_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_125_path_dependent_cost_additive_vs_exact.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/action_and_path_cost.rs"
         ]
       }
     },
@@ -25062,7 +25263,11 @@
           "tests/test_prefix_threads_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_126_prefix_threads_twin_quotient_orbit_periodicity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/prefix_threads.rs"
         ]
       }
     },
@@ -25135,7 +25340,11 @@
           "tests/test_simulation_cycle_collapse_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_127_simulation_cycle_collapse_counter_encoding.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/simulation_cycle.rs"
         ]
       }
     },
@@ -25280,7 +25489,11 @@
           "tests/test_check_certificate_refusal.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_129_cancellation_certificate_domination.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/cancellation.rs"
         ]
       }
     },
@@ -25637,7 +25850,11 @@
           "tests/test_rung_round_counts_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/rung_counts.rs"
         ]
       }
     },
@@ -25765,7 +25982,8 @@
           "tests/test_stake_demand_inertia_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_136_stake_demand_inertia_wf_contexts.md"
         ]
       }
     },
@@ -25836,7 +26054,11 @@
           "tests/test_two_ness_floor_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_137_two_ness_floor_and_step_keep.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/two_ness_floor.rs"
         ]
       }
     },
@@ -25937,7 +26159,11 @@
           "tests/test_rung_succession_count_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_139_rung_succession_count_exact_changing.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/rung_counts.rs"
         ]
       }
     },
@@ -26306,7 +26532,11 @@
           "tests/test_feedback_record_cost_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_144_feedback_record_cost.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/record_and_fill_cost.rs"
         ]
       }
     },
@@ -26369,7 +26599,8 @@
           "tests/test_feedback_record_reach_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_145_feedback_record_reach.md"
         ]
       }
     },
@@ -26434,7 +26665,8 @@
           "tests/test_identification_undo_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md"
         ]
       }
     },
@@ -26491,7 +26723,11 @@
           "tests/test_carrying_map_obstruction_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/carrying_map.rs"
         ]
       }
     },
@@ -26628,7 +26864,11 @@
           "tests/test_filled_mark_cost_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_148_filled_mark_cost.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/record_and_fill_cost.rs"
         ]
       }
     },
@@ -26746,7 +26986,11 @@
           "tests/test_additive_reach_containment_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_149_additive_reach_containment.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/additive_reach_containment.rs"
         ]
       }
     },
@@ -26858,7 +27102,11 @@
           "tests/test_observer_coverage_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_151_observer_coverage_bound_blind_mode_countermodels.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/observer_coverage.rs"
         ]
       }
     },
@@ -26906,7 +27154,11 @@
           "tests/test_adaptive_query_budget_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_152_adaptive_query_budget_depth_2_versus_fixed_3.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/adaptive_query_budget.rs"
         ]
       }
     },
@@ -26972,7 +27224,11 @@
           "tests/test_fiber_minimax_acceptor_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_153_fiber_minimax_greatest_sound_acceptor_k_pair_floor.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/decoder_minimax.rs"
         ]
       }
     },
@@ -27016,7 +27272,11 @@
           "tests/test_report_grounded_improvement_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/report_grounded_improvement.rs"
         ]
       }
     },
@@ -27152,7 +27412,11 @@
           "tests/test_involution_cancellation_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_156_involution_cancellation_survivors.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/cancellation.rs"
         ]
       }
     },
@@ -27226,7 +27490,11 @@
           "tests/test_detector_admission_lemmas_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_157_detector_admission_lemmas_a_b_c.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/detector_and_determination.rs"
         ]
       }
     },
@@ -27379,7 +27647,11 @@
           "tests/test_record_determination_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_160_record_relative_determination_operator.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/detector_and_determination.rs"
         ]
       }
     },
@@ -27684,7 +27956,8 @@
           "tests/test_check_obstruction_readings_census.py"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/08_succession/der_165_obstruction_readings_census.md"
         ]
       }
     },
@@ -27763,7 +28036,11 @@
           "tests/test_check_sharp_observer_census.py"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/family_knowledge.rs"
         ]
       }
     },
@@ -27800,7 +28077,11 @@
           "tests/test_check_orbit_periodicity_census.py"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/08_succession/der_168_orbit_periodicity_census.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/prefix_threads.rs"
         ]
       }
     },
@@ -27919,7 +28200,11 @@
           "tests/test_check_probe_acquisition_census.py"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/09_information/der_171_probe_acquisition_census.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/probe_acquisition.rs"
         ]
       }
     },
@@ -27962,7 +28247,8 @@
           "tests/test_check_identification_undo_census.py"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/08_succession/der_172_identification_undo_census.md"
         ]
       }
     },
@@ -27991,7 +28277,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md"
         ]
       }
     },
@@ -28020,7 +28307,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md"
         ]
       }
     },
@@ -28234,7 +28522,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md"
         ]
       }
     },
@@ -28473,7 +28762,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md"
         ]
       }
     },
@@ -28502,7 +28792,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md"
         ]
       }
     },
@@ -28531,7 +28822,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_succession/owe_36_leftover_classification_totality.md"
         ]
       }
     },
@@ -28590,7 +28882,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md"
         ]
       }
     },
@@ -28650,7 +28943,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md"
         ]
       }
     },
@@ -28679,7 +28973,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md"
         ]
       }
     },
@@ -28708,7 +29003,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md"
         ]
       }
     },
@@ -28737,7 +29033,8 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md"
         ]
       }
     },
@@ -29466,6 +29763,9 @@
         "doc_refs": [
           "dag/derivations/07_computation/der_184_binary_coding.md",
           "research/integration/computation_2026-11-11/REPORT.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/binary_coding.rs"
         ]
       }
     },
@@ -29541,6 +29841,9 @@
         "doc_refs": [
           "dag/derivations/07_computation/der_185_circuit_counting.md",
           "research/integration/computation_2026-11-11/REPORT.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/circuit_counting.rs"
         ]
       }
     },
@@ -30657,7 +30960,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Shannon entropy and the coding theorems need a real-number host",
-      "statement": "OWED: Shannon entropy H(p) = -sum p_i log2 p_i, the source coding theorem (expected code length at least H, achievable within one bit) and the noisy channel coding theorem. Carried today in core Lean: the counting (Hartley) form, an injective fixed-width binary code of N letters exists exactly at width w with N <= 2^w (Computation.BinaryCoding), Shannon expansion and NAND completeness (Computation.BooleFromDifference), and the circuit-counting obstruction (Computation.CircuitCounting). The probabilistic and asymptotic statements need real logarithms and limits, which core Lean does not supply; they belong with the finite-to-continuum bridge. Source: route of integration_computation/PLAN.md (Boole to Shannon); not in the legacy Lean. Discharge: a declared real-analysis host admission and Kraft's inequality first (Kraft is rational and could be carried in core).",
+      "statement": "OWED: Shannon entropy H(p) = -sum p_i log2 p_i, the source coding theorem (expected code length at least H, achievable within one bit) and the noisy channel coding theorem. Carried today in core Lean: the counting (Hartley) form, an injective fixed-width binary code of N letters exists exactly at width w with N <= 2^w (Computation.BinaryCoding), Shannon expansion and NAND completeness (Computation.BooleFromDifference), and the circuit-counting obstruction (Computation.CircuitCounting). The probabilistic and asymptotic statements need real logarithms and limits, which core Lean does not supply; they belong with the finite-to-continuum bridge. Source: route of integration_computation/PLAN.md (Boole to Shannon); not in the legacy Lean. Discharge: a declared real-analysis host admission and Kraft's inequality first (Kraft is rational and could be carried in core). Update 2026-11-12: the single-shot source coding theorem for sources given by integer counts is now carried in core Lean without a real host, with logarithms cleared: Kraft's inequality and its converse (DER-501) and n^n <= 2^(sum n_i l_i) * prod n_i^n_i with attainment within one bit per symbol (DER-502). Still owed here: real-valued entropy, irrational probabilities, block coding and limit theorems, uniquely decodable non-prefix codes (McMillan), and the noisy channel coding theorem.",
       "research_map_refs": [
         "N09"
       ],
@@ -31967,7 +32270,11 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/prefix_endpoint.rs"
         ]
       }
     },
@@ -32037,7 +32344,11 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/side_record_minimum.rs"
         ]
       }
     },
@@ -32342,7 +32653,11 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/adjoint_probing.rs"
         ]
       }
     },
@@ -32787,7 +33102,11 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/decoder_minimax.rs"
         ]
       }
     },
@@ -32887,9 +33206,13 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "docs/occurrence_ladder.md"
+          "docs/occurrence_ladder.md",
+          "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md"
         ],
-        "receipt_checker_after_registration": "scripts/check_primitive_difference.py (runs once the MODULES/RECEIPTS entries land; it is not a Python recomputation)"
+        "receipt_checker_after_registration": "scripts/check_primitive_difference.py (runs once the MODULES/RECEIPTS entries land; it is not a Python recomputation)",
+        "rust_modules": [
+          "code/rust/src/spine/succession/primitive_passage.rs"
+        ]
       }
     },
     {
@@ -32991,7 +33314,11 @@
           "tests/test_sink_totalised_dynamics_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/08_succession/der_251_sink_totalised_partial_dynamics.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/sink_totalised.rs"
         ]
       }
     },
@@ -33054,7 +33381,11 @@
           "tests/test_signature_census_mutations.py"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/der_252_retention_and_functional_signature_census.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/functional_classification.rs"
         ]
       }
     },
@@ -33966,7 +34297,7 @@
           "classical_values",
           "pauli_settings",
           "pauli_commutators_nonzero",
-          "bellφ_pos",
+          "bell\u03c6_pos",
           "pauli_square_tight",
           "pauli_sos",
           "perm_settings",
@@ -34682,7 +35013,11 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "docs/wdp_discrete_fisher.md"
+          "docs/wdp_discrete_fisher.md",
+          "dag/derivations/09_information/der_336_discrete_fisher_exact_step_and_three_forms.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/discrete_fisher.rs"
         ]
       }
     },
@@ -34711,7 +35046,308 @@
         "lean_theorems": [],
         "python_checks": [],
         "doc_refs": [
-          "docs/wdp_discrete_fisher.md"
+          "docs/wdp_discrete_fisher.md",
+          "dag/derivations/09_information/owe_116_discrete_fisher_open_items.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-500",
+      "code": "SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences",
+      "statement": "In lean4/WitnessedDifference/SuccessionNaturals.lean (new derivation, no legacy source; layer formal distinction with countermodels as structural obstructions): a pointed step structure is a carrier with an origin and a step, with three separate clauses, step injective (I), origin not a step image (O) and minimality as induction (M). The iterate map iter S : Nat -> carrier commutes with origin and step and is the only such map (iter_unique, no clause), is injective under I and O (iter_injective), surjective under M (iter_surjective), and is a bijection exactly when the three clauses hold (iter_bijective_iff); Nat with zero and successor is one such structure with identity iterate map (natSucc_isSuccession, iter_natSucc) and any two correspond by a relation total and single-valued both ways that respects origin and step (corr_bijective). The bijection is stated as injective plus surjective; no inverse function is built. Each clause is priced by a model where the other two hold and the iterate map is not a bijection: boolRho drops I (boolRho_not_bijective), cycle n drops O (cycle_not_bijective), twoChain on Nat + Nat drops M (twoChain_not_bijective). Composition law Plus S a b c (c is reached from a by as many steps as reach b from the origin; a relation): identity, step law and associativity in existence form use no clause (plus_origin_right, plus_origin_left_eq, plus_step_right, plus_assoc_exists); totality and commutativity use M (plus_total, plus_comm); single-valuedness uses Coherent, which follows from M alone and from I with O (plus_functional, coherent_of_minimal, coherent_of_inj_fresh); right cancellation uses I with Coherent and left cancellation I with M (plus_cancel_right, plus_cancel_left); that only the origin has an inverse uses O (plus_conical). The law is forced by the step (plus_unique_law), is Nat addition on Nat (nat_plus_iff) and addition of step counts under I and O (plus_iter_iff). Negative fixtures: boolRho_cancel_fails, cycle_conical_fails, twoChain_plus_not_total, twoChain_comm_fails, loopSwap_not_functional, loopSwap_not_coherent. Occurrences: extending a history (a finite list of occurrences of any type) by one occurrence is a step with I and O (history_injective, history_fresh); length sends it to the successor whatever the occurrence (length_step, length_class_step, history_length_iter); histories of one kind of occurrence satisfy I, O and M (unitHistory_isSuccession); forgetting occurrences gives the iterate of the length (forget_eq_iter); append is the law on lengths (count_append, count_append_plus); length is the only map to Nat additive over append that sends each single occurrence to 1 (count_unique). The step count of a FinitePath is additive and equals the TFQ-0550 duration with unit weight (steps_append, steps_eq_duration). Minima: none in Lean; a Rust-only finite check (code/rust/src/spine/succession/naturals.rs) gives carrier size 2 as least for O and M without I among carriers of 1 to 4 elements. The step is a hypothesis of every theorem, supplied and not generated; OWE-07 stays open and is not assumed. Host Nat indexes iteration and host List carries histories (S0), so this characterises the naturals and does not construct them without the host. OPEN/OWED: OWE-250 (host-free index and histories), OWE-251 (recursion and sum as functions rather than relations).",
+      "research_map_refs": [
+        "N12",
+        "N14",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+        "lean_module": "WitnessedDifference.SuccessionNaturals",
+        "receipt_json": "docs/wdp_succession_naturals_verification.json",
+        "lean_theorems": [
+          "iter_zero",
+          "iter_succ",
+          "stepN_add",
+          "stepN_iter",
+          "iter_unique",
+          "iter_injective",
+          "iter_surjective",
+          "iter_bijective",
+          "minimal_of_iter_surjective",
+          "stepInjective_of_iter_bijective",
+          "originFresh_of_iter_bijective",
+          "iter_bijective_iff",
+          "natSucc_injective",
+          "natSucc_fresh",
+          "natSucc_minimal",
+          "natSucc_isSuccession",
+          "stepN_natSucc",
+          "iter_natSucc",
+          "corr_bijective",
+          "coherent_of_minimal",
+          "coherent_of_inj_fresh",
+          "plus_origin_right",
+          "plus_origin_left_eq",
+          "plus_origin_left",
+          "plus_step_right",
+          "plus_total",
+          "plus_functional",
+          "plus_comm",
+          "plus_assoc_exists",
+          "plus_assoc",
+          "stepN_injective",
+          "plus_cancel_right",
+          "plus_cancel_left",
+          "plus_conical",
+          "law_iter",
+          "plus_unique_law",
+          "plus_iter_iff",
+          "nat_plus_iff",
+          "boolRho_fresh",
+          "boolRho_minimal",
+          "boolRho_not_injective",
+          "boolRho_iter_collision",
+          "boolRho_not_bijective",
+          "boolRho_cancel_fails",
+          "cycle_step_val",
+          "cycle_injective",
+          "cycle_minimal",
+          "cycle_step_last",
+          "cycle_not_fresh",
+          "cycle_iter_val",
+          "cycle_iter_wrap",
+          "cycle_not_bijective",
+          "cycle_conical_fails",
+          "twoChain_injective",
+          "twoChain_fresh",
+          "iter_twoChain",
+          "twoChain_not_surjective",
+          "twoChain_not_minimal",
+          "twoChain_not_bijective",
+          "twoChain_plus_not_total",
+          "twoChain_comm_fails",
+          "loopSwap_injective",
+          "loopSwap_not_functional",
+          "loopSwap_not_coherent",
+          "history_injective",
+          "history_fresh",
+          "unitHistory_minimal",
+          "unitHistory_isSuccession",
+          "length_step",
+          "length_class_step",
+          "history_length_iter",
+          "forget_eq_iter",
+          "count_append",
+          "count_single",
+          "count_append_plus",
+          "count_unique",
+          "steps_cons",
+          "steps_append",
+          "steps_eq_duration"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_succession_naturals.py",
+          "tests/test_check_succession_naturals.py"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/08_succession/der_500_naturals_from_succession.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/naturals.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-501",
+      "code": "INFO-KRAFT-PREFIX-CODES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Kraft's Inequality for Prefix-Free Binary Codes, Its Converse by the Canonical Code, and Unique Decoding",
+      "statement": "In lean4/Computation/SourceCoding.lean (core-only new derivation of Kraft 1949; no legacy Lean or Rust is reconstructed, anomalon@cdbd787a9f011d6e3391db12a04d3c9e5436e8a5 omega_finite_probability and TFQM@e45ed2e133920aa3790af8c5e072ee9829898490 finite_probability carry no Kraft sum; layer structural obstruction and operational specification, no physical reading): a code is a list of Bool words, PrefixFree when no codeword is a prefix of a codeword at another position; kraftL L ls is the sum of 2^(L - l) and kraftSum L C that of the codeword lengths. Kraft: a prefix-free code with lengths at most L has kraftSum L C <= 2^L (kraft), by splitting on the first bit (branch, mem_branch, prefixFree_branch, prefixFree_nil_mem, kraftSum_split) and induction on L. Converse: labelled lengths at most L with Kraft sum at most 2^L are, up to the order of the list, the lengths of the prefix-free code kraftCode L, which sorts by length (isort, ins_perm, isort_perm, ins_sorted, isort_sorted) and hands out consecutive blocks as big-endian words built from toBits of Computation.BinaryCoding (canon, canon_spec, kraft_converse; block nesting start_of_prefix from ofBits_append, bval_append, bval_lt, bval_word, word_length); both directions on length vectors in kraft_iff; the Kraft sum is order-independent (lsum_perm, kraftL_perm, kraftL_cons). Lossless: over a prefix-free code without the empty word a concatenation of codewords determines the sequence (prefixFree_eq, prefix_decode_unique). Decided fixture: the code 0, 10, 11 is prefix-free with Kraft sum exactly 2^2 (fixture_code_prefix_free). Comparison class is prefix-free codes over two marks; McMillan's extension to uniquely decodable codes is not derived.",
+      "research_map_refs": [
+        "N09"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/SourceCoding.lean",
+        "lean_module": "Computation.SourceCoding",
+        "receipt_json": "docs/computation_source_coding_verification.json",
+        "lean_theorems": [
+          "lsum_perm",
+          "kraftL_cons",
+          "kraftL_perm",
+          "mem_branch",
+          "prefixFree_branch",
+          "prefixFree_nil_mem",
+          "kraftSum_split",
+          "kraft",
+          "prefixFree_eq",
+          "prefix_decode_unique",
+          "ofBits_append",
+          "word_length",
+          "bval_word",
+          "bval_lt",
+          "bval_append",
+          "start_of_prefix",
+          "canon_spec",
+          "ins_perm",
+          "isort_perm",
+          "ins_sorted",
+          "isort_sorted",
+          "kraft_converse",
+          "kraft_iff",
+          "fixture_code_prefix_free"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_source_coding.py",
+          "tests/test_check_source_coding.py"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/09_information/der_501_kraft_inequality.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/source_coding.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-502",
+      "code": "INFO-INTEGER-SOURCE-CODING-BOUND",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Single-Shot Source Coding over Integer Counts: n^n <= 2^(sum n_i l_i) * prod n_i^n_i for Prefix Codes, Met within One Bit per Symbol by Shannon Lengths",
+      "statement": "In lean4/Computation/SourceCoding.lean (core-only new derivation of the single-shot form of Shannon 1948 Theorem 9; no legacy Lean or Rust is reconstructed; layer structural obstruction and operational specification, no physical reading): a source is a list of positive natural counts n_i with total n, a code gives lengths l_i, and cost is sum n_i l_i. With H = sum (n_i/n) log2(n/n_i), the real inequality H <= sum (n_i/n) l_i is, after multiplying by n and exponentiating, the natural-number inequality n^n <= 2^cost * prod n_i^n_i, and sum (n_i/n) l_i < H + 1 is 2^cost * prod n_i^n_i < 2^n * n^n; only the integer forms are Lean statements. Floor, with task lossless prefix coding of the declared source, comparison class every prefix-free Bool code (source_coding_bound, through kraft of DER-501) and more widely every length vector with Kraft sum at most 2^L (shannon_bound), cost measure total length in bits, the codebook, the counts and encoder or decoder running cost excluded: n^n <= 2^cost * prod n_i^n_i. Route: integer AM-GM n^n prod y <= (sum y)^n (amgm, from the homogeneous Bernoulli inequality bernoulli via two_mul_le_sq and amgm_step), the two-point and n-ary integer Gibbs inequality n^n prod q_i^n_i <= (sum q_i)^n prod n_i^n_i (gibbs_two, gibbs), then q_i = 2^(L - l_i) (total_weights, selfProd_weights, wsum_weights, wprod_cost); no division or subtraction is used. Attainment: shLen N m is the least l with N <= m 2^l (shAux_spec, shLen_spec, shLen_upper); Shannon lengths satisfy Kraft (kraft_of_dominated, shannon_lengths_kraft) and give 2^cost * prod n_i^n_i < 2^n * n^n strictly (cost_upper_le, cost_upper_lt, shannon_lengths_cost); with kraft_converse of DER-501 a prefix-free code with those lengths exists and satisfies both inequalities (shannon_code_exists). Decided fixtures: counts (2,1,1) with lengths (1,2,2) give equality 4^4 = 2^6 * 4 and are the Shannon lengths with canonical code 0, 10, 11 (fixture_dyadic_equality, fixture_dyadic_shannon); counts (3,1) give Shannon cost 5 with 256 <= 864 < 4096 while the code 0, 1 costs 4, so Shannon lengths are not the minimum (fixture_three_one); lengths (1,1,2) fail Kraft and the conclusion fails, 256 > 128 (fixture_kraft_needed); eight unit counts give 8^8 = 2^24, the fixed-width case of DER-184 (fixture_uniform_eight); a zero count has no Shannon length (fixture_zero_count). Not recovered: no limit theorem, no typical-set or block-coding asymptotics, no real-valued entropy, no irrational probabilities, no exact minimum (Huffman), no floor for uniquely decodable non-prefix codes (McMillan), no channel coding; these stay with OWE-59.",
+      "research_map_refs": [
+        "N09"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/SourceCoding.lean",
+        "lean_module": "Computation.SourceCoding",
+        "receipt_json": "docs/computation_source_coding_verification.json",
+        "lean_theorems": [
+          "lsum_append",
+          "lprod_append",
+          "lsum_replicate",
+          "lprod_replicate",
+          "lprod_perm",
+          "le_lsum_of_mem",
+          "pow_self_pos",
+          "two_mul_le_sq",
+          "bernoulli",
+          "amgm_step",
+          "amgm",
+          "gibbs_two",
+          "gibbs",
+          "total_weights",
+          "selfProd_weights",
+          "wsum_weights",
+          "wprod_cost",
+          "shannon_bound",
+          "le_maxLen",
+          "lens_snd",
+          "source_coding_bound",
+          "shAux_spec",
+          "shLen_spec",
+          "shLen_upper",
+          "total_shSrc",
+          "shSrc_fst",
+          "kraft_of_dominated",
+          "shannon_lengths_kraft",
+          "cost_upper_le",
+          "cost_upper_lt",
+          "shannon_lengths_cost",
+          "shannon_code_exists",
+          "fixture_dyadic_equality",
+          "fixture_dyadic_shannon",
+          "fixture_three_one",
+          "fixture_kraft_needed",
+          "fixture_uniform_eight",
+          "fixture_zero_count"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_source_coding.py",
+          "tests/test_check_source_coding.py"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/09_information/der_502_integer_source_coding_bound.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/source_coding.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-250",
+      "code": "SPINE-R3-HOST-FREE-NATURALS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories",
+      "statement": "OWED: DER-500 characterises the naturals: any pointed step structure with an injective step, a fresh origin and minimality corresponds uniquely to the host Nat, and histories of one kind of occurrence are such a structure. It indexes iteration by the host Nat and carries histories as host Lists (S0), so it does not construct the naturals from the Codex's own occurrences. Owed: a recovery in which the iteration index and the histories are built from Codex data (for example from DER-333's beginning and supplied occurrences) and shown to satisfy the three clauses, with the host Nat used only as a comparison target. Partial results: iter_bijective_iff, unitHistory_isSuccession and count_unique in WitnessedDifference.SuccessionNaturals. Discharge would also need the step itself, which stays supplied (OWE-07).",
+      "research_map_refs": [
+        "N12"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "docs/codex_spine.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-251",
+      "code": "SPINE-R3-RECURSION-AND-SUM-AS-FUNCTIONS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations",
+      "statement": "OWED: DER-500 carries the correspondence with Nat (Corr) and the composition law (Plus) as relations shown in Lean to be total and single-valued; it does not define them as functions on an abstract carrier, because turning a total single-valued relation into a function needs unique choice, which core Lean without Classical.choice does not supply. Owed: either a recursion principle on the structure that yields functions directly (for example a Type-valued eliminator as an extra clause, priced), or a recorded proof that the Prop-valued minimality clause cannot yield one in this setting. Partial results: corr_bijective, plus_total, plus_functional, plus_unique_law.",
+      "research_map_refs": [
+        "N12"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "docs/codex_spine.md"
         ]
       }
     }
@@ -43932,6 +44568,108 @@
       "to": "OWE-116",
       "kind": "motivates_bridge",
       "note": "the step is stated for a chain of integers and the three forms term by term; the source text, the closed ring, the quotient, the particle form, the choice of form and every limit stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-500",
+      "kind": "requires_admission",
+      "note": "DER-500 names S0_lean_core_host, provided by OWE-01; host Nat indexes iteration and host List carries histories."
+    },
+    {
+      "from": "TFQ-0550",
+      "to": "DER-500",
+      "kind": "derives",
+      "note": "imports WitnessedDifference.Succession; steps_append and steps_eq_duration tie the step count to FinitePath duration with unit weight."
+    },
+    {
+      "from": "DER-500",
+      "to": "OWE-07",
+      "kind": "motivates_bridge",
+      "note": "every theorem of DER-500 is stated for a supplied step; nothing derives that anything happens next, so OWE-07 stays open and is not assumed discharged."
+    },
+    {
+      "from": "DER-500",
+      "to": "DER-60",
+      "kind": "extends_to",
+      "note": "I and M give the commutative cancellative count that DER-60 completes to a group; the CommMonoid instance is not constructed; cited, not imported."
+    },
+    {
+      "from": "DER-500",
+      "to": "DER-139",
+      "kind": "extends_to",
+      "note": "reading only: the changing count is a count of occurrences of a chosen kind; no theorem links the two modules."
+    },
+    {
+      "from": "DER-500",
+      "to": "DER-149",
+      "kind": "extends_to",
+      "note": "reading only: the unique length of additions-only reachability is a count of steps; no theorem links the two modules."
+    },
+    {
+      "from": "DER-500",
+      "to": "OWE-250",
+      "kind": "motivates_bridge",
+      "note": "recovery without host Nat as iteration index and host List as histories is open."
+    },
+    {
+      "from": "DER-500",
+      "to": "OWE-251",
+      "kind": "motivates_bridge",
+      "note": "recursion and the sum are carried as relations (Corr, Plus); function forms need unique choice."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-250",
+      "kind": "requires_admission",
+      "note": "OWE-250 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-251",
+      "kind": "requires_admission",
+      "note": "OWE-251 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-501",
+      "kind": "requires_admission",
+      "note": "DER-501 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-184",
+      "to": "DER-501",
+      "kind": "derives",
+      "note": "imports Computation.BinaryCoding and uses toBits, ofBits, ofBits_toBits, ofBits_lt, toBits_length for the big-endian words of the canonical code."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-502",
+      "kind": "requires_admission",
+      "note": "DER-502 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-501",
+      "to": "DER-502",
+      "kind": "derives",
+      "note": "source_coding_bound uses kraft; shannon_code_exists uses kraft_converse; same module."
+    },
+    {
+      "from": "DER-184",
+      "to": "DER-502",
+      "kind": "extends_to",
+      "note": "at a uniform source of 2^k letters the floor is met with equality by fixed width k (fixture_uniform_eight); cited, not imported beyond DER-501's import."
+    },
+    {
+      "from": "DER-501",
+      "to": "OWE-59",
+      "kind": "motivates_bridge",
+      "note": "OWE-59 names Kraft's inequality as its first discharge step; it is carried here in both directions for prefix-free codes, in natural numbers."
+    },
+    {
+      "from": "DER-502",
+      "to": "OWE-59",
+      "kind": "motivates_bridge",
+      "note": "the single-shot source coding bound (length at least H, achievable within one bit) is carried for integer-count sources with logarithms cleared and no real-number host; OWE-59 still owes real-valued entropy, irrational probabilities, block coding and limits, and the noisy channel theorem."
     }
   ],
   "admissions_catalog": {

@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 490 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 495 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 490 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 495 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 490 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 495 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 490 | 100.0% |
-| Unconditionally Perfected Nodes | 404 | 82.4% |
+| Total Derivation DAG Nodes Audited | 495 | 100.0% |
+| Unconditionally Perfected Nodes | 407 | 82.2% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 80 | 16.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 82 | 16.6% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2238 | N/A |
-| Total Missing Integration Test Prescriptions | 1758 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1591 | N/A |
-| Total Missing Mutation Test Prescriptions | 1847 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7434** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2260 | N/A |
+| Total Missing Integration Test Prescriptions | 1778 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1608 | N/A |
+| Total Missing Mutation Test Prescriptions | 1863 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7509** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 145 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 26 | not missing |
 
@@ -5792,7 +5792,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (64 Nodes)
+### Layer: 6_OWED_BRIDGES (66 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -8804,6 +8804,84 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `OWE-250` — SPINE-R3-HOST-FREE-NATURALS: Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement. DER-500 indexes iteration by the host Nat and carries histories as host Lists. This node asks for an index and histories bui...
+- Prose vs code gap: Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. The partial results it names (iter_bijective_iff, unitHistory_isSuccessio...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement. DER-500 indexes iteration by the host Nat and carries histories as host Lists. This node asks for an index and histories built from Codex data and shown to satisfy the three clauses, with the host Nat as a comparison target only. Nothing discharges it. The finite checks of DER-500 do not bear on it: they also count steps with host integers.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. The partial results it names (iter_bijective_iff, unitHistory_isSuccession, count_unique) are theorems of DER-500 about host types.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Every carrier defined in Lean is a type of the host, so a discharge needs a stated criterion for what counts as built from Codex data; the node does not give one. It also needs the step, which stays supplied (OWE-07). Nat or List under another name does not discharge it.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A criterion, checkable on a definition, for a carrier built from Codex data and not from the host.
+- [Adversary 2 - Mechanization] A checkable criterion for a carrier built from Codex data and not from the host.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Histories built from DER-333's beginning and supplied occurrences, with the three clauses shown or refused.
+- [Adversary 2 - Mechanization] Histories built from DER-333's beginning and supplied occurrences, with the three clauses.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) The recovered structure used in place of Nat in one later node, with the host Nat only in a comparison theorem.
+- [Adversary 2 - Mechanization] The recovered structure in place of Nat in one later node.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) A check that refuses a candidate carrier that is Nat or List renamed.
+- [Adversary 2 - Mechanization] A check that refuses Nat or List renamed.
+
+---
+
+#### `OWE-251` — SPINE-R3-RECURSION-AND-SUM-AS-FUNCTIONS: Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement. DER-500 shows Corr and Plus total and single-valued as relations and defines no function on an abstract carrier. The reason ...
+- Prose vs code gap: Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. On the concrete carriers of DER-500 (Nat, Fin, List Unit) the functions e...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement. DER-500 shows Corr and Plus total and single-valued as relations and defines no function on an abstract carrier. The reason given, that core Lean without Classical.choice has no unique choice from Prop to Type, is prose: no Lean statement records that the Prop-valued minimality clause cannot yield the function.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. On the concrete carriers of DER-500 (Nat, Fin, List Unit) the functions exist by the host's recursion; the obligation concerns the abstract structure only.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Two routes are named and neither is taken: a Type-valued eliminator as a further clause with its price, or a recorded proof that the Prop-valued clause cannot do it. Classical.choice or an added axiom of unique choice does not discharge it under the repository's axiom rule.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A Type-valued recursion clause as a structure field, with Nat and List Unit as instances.
+- [Adversary 2 - Mechanization] A Type-valued recursion clause as a structure field, with Nat and List Unit as instances.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) The sum as a function under that clause, shown to agree with the relation Plus of DER-500.
+- [Adversary 2 - Mechanization] The sum as a function under that clause, agreeing with the relation Plus of DER-500.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Multiplication defined by the recursion and compared with Nat multiplication through Corr.
+- [Adversary 2 - Mechanization] Multiplication by the recursion compared with Nat multiplication through Corr.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) A model, or a recorded argument, that separates the Prop-valued clause from the Type-valued one.
+- [Adversary 2 - Mechanization] A model or recorded argument separating the Prop-valued clause from the Type-valued one.
+
+---
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -9296,7 +9374,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (60 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (61 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -12195,6 +12273,56 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `tests/test_car_jordan_wigner_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-500` — SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION: Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 79 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_succession_naturals.py', 'tests/test_check_succession_naturals.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 79 Lean theorems in WitnessedDifference.SuccessionNaturals (67 with no axiom, 9 with propext, 3 with propext and Quot.sound; no Classical.choice...
+- Prose vs code gap: Node statement follows the module docstring. 'Bijection' is injective plus surjective on iter. 'The law is forced by the step' is plus_unique_law: an operation ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 79 Lean theorems in WitnessedDifference.SuccessionNaturals (67 with no axiom, 9 with propext, 3 with propext and Quot.sound; no Classical.choice). iter_bijective_iff quantifies over every pointed step structure. The module characterises the naturals and does not construct them: iteration is indexed by the host Nat and histories are host Lists, so natSucc_isSuccession and unitHistory_isSuccession restate properties of host types. Plus and Corr are relations shown total and single-valued under stated clauses; no function on an abstract carrier is defined and no inverse of the iterate map is built. Each price is one named countermodel: it shows the clause does not follow from the other two, not that it is the weakest clause that would do. The step is a hypothesis of every theorem.
+- *Prose vs Code*: Node statement follows the module docstring. 'Bijection' is injective plus surjective on iter. 'The law is forced by the step' is plus_unique_law: an operation with the two laws agrees with Plus where Plus holds; where Plus has no value (twoChain) it says nothing. The node's one minimum (carrier size 2 for O and M without I, among carriers of 1 to 4 elements, cost the number of elements) is a Rust finite check and a Python count, not a Lean statement. The Python check reads the clauses on finite tables whose step may be undefined; that reading is the check's own and is not a Lean statement.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host (Nat as index, List as histories, the host's induction behind natSucc_minimal and unitHistory_minimal). OWE-07 stays open: nothing derives that a step exists or that anything happens next. Not carried: an index or histories built without the host (OWE-250), recursion and the sum as functions (OWE-251), multiplication, order, a reason why occurrences are of one kind (unitHistory chooses Unit), any physical reading of an occurrence. The edges to DER-139 and DER-149 are readings; no theorem links the modules.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 6.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] plus_assoc and plus_cancel_right instantiated on twoChain, which is Coherent and not Minimal
+- [Adversary 1 - Formal Soundness] a countermodel with O alone, to read off which laws O alone leaves standing
+- [Adversary 1 - Formal Soundness] corr_bijective instantiated between unitHistory and natSucc as a named statement.
+- [Adversary 2 - Mechanization] plus_assoc and plus_cancel_right instantiated on twoChain (Coherent, not Minimal).
+- [Adversary 2 - Mechanization] A countermodel with O alone.
+- [Adversary 2 - Mechanization] corr_bijective between unitHistory and natSucc as a named statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] A seam from history and steps to DER-333's beginning, which OWE-250 names
+- [Adversary 1 - Formal Soundness] a theorem, or a recorded refusal, linking the count of DER-139 or the unique length of DER-149 to iter
+- [Adversary 1 - Formal Soundness] the commutative cancellative structure that the edge to DER-60 describes, as an instance.
+- [Adversary 2 - Mechanization] Seam from history and steps to DER-333's beginning.
+- [Adversary 2 - Mechanization] A theorem or recorded refusal linking DER-139 or DER-149 to iter.
+- [Adversary 2 - Mechanization] The commutative cancellative instance that the edge to DER-60 describes.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Cross-check of one count of the Python check (k! tables with the three clauses on k elements) against a Lean statement
+- [Adversary 1 - Formal Soundness] receipt regeneration, the Python check and the Rust check in one run.
+- [Adversary 2 - Mechanization] Cross-check of one count of the Python check against a Lean statement.
+- [Adversary 2 - Mechanization] Receipt regeneration, the Python check and the Rust check in one run.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Lean mutants that drop one clause from iter_bijective_iff, plus_total, plus_cancel_left and plus_conical
+- [Adversary 1 - Formal Soundness] mutants of the countermodel tables in the Rust check.
+- [Adversary 2 - Mechanization] Lean mutants dropping one clause from iter_bijective_iff, plus_total, plus_cancel_left, plus_conical.
+- [Adversary 2 - Mechanization] Mutants of the countermodel tables in the Rust check.
 
 ---
 
@@ -22105,7 +22233,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 9_COMPUTATION_AND_COMPLEXITY (15 Nodes)
+### Layer: 9_COMPUTATION_AND_COMPLEXITY (17 Nodes)
 
 #### `DER-182` — COMP-WORD-REWRITING-BASE: Word Rewriting over Admitted Marks: One Step, Reach, Contexts
 
@@ -22842,6 +22970,105 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-501` — INFO-KRAFT-PREFIX-CODES: Kraft's Inequality for Prefix-Free Binary Codes, Its Converse by the Canonical Code, and Unique Decoding
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 24 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_source_coding.py', 'tests/test_check_source_coding.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 24 Lean theorems in Computation.SourceCoding (1 with no axiom, 6 with propext, 17 with propext and Quot.sound; no Classical.choice). kraft quant...
+- Prose vs code gap: Node statement follows the module. The Kraft sum is the natural number sum of 2^(L - l) at a chosen level L that bounds the lengths, not the rational sum of 2^(...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 24 Lean theorems in Computation.SourceCoding (1 with no axiom, 6 with propext, 17 with propext and Quot.sound; no Classical.choice). kraft quantifies over every list of Bool words with lengths at most L; kraft_converse builds kraftCode and shows it prefix-free with the given labelled lengths up to the order of the list. The comparison class is prefix-free codes over two marks. McMillan's inequality is not derived, so the Kraft sum is not shown to bound uniquely decodable codes that are not prefix-free. prefix_decode_unique says a concatenation determines the sequence of codewords; no decoder is defined or run.
+- *Prose vs Code*: Node statement follows the module. The Kraft sum is the natural number sum of 2^(L - l) at a chosen level L that bounds the lengths, not the rational sum of 2^(-l); that the condition does not depend on L is not a Lean theorem (the Python check compares the two forms at its bounds). PrefixFree is by position, so a word listed twice is refused. kraft_iff is on length vectors up to permutation. The receipt covers the whole module and is shared with DER-502.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host; toBits and ofBits of Computation.BinaryCoding (DER-184). Chosen: the alphabet Bool, finite lists of words, a level L. Not carried: alphabets of other sizes, infinite codes, uniquely decodable codes that are not prefix-free, the case of equality in Kraft, any cost of building or running a code. No physical reading.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] kraftL (L + 1) ls = 2 * kraftL L ls for lengths at most L, so feasibility does not depend on the level
+- [Adversary 1 - Formal Soundness] equality in kraft exactly when no word can be added
+- [Adversary 1 - Formal Soundness] kraft_converse on a source with repeated labels and with the empty list.
+- [Adversary 2 - Mechanization] kraftL (L + 1) ls = 2 * kraftL L ls for lengths at most L.
+- [Adversary 2 - Mechanization] Equality in kraft exactly when no word can be added.
+- [Adversary 2 - Mechanization] kraft_converse with repeated labels and with the empty list.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The fixed-width code of DER-184 as kraftCode on equal lengths
+- [Adversary 1 - Formal Soundness] a list of the items of OWE-59 that this node narrows and those it leaves.
+- [Adversary 2 - Mechanization] The fixed-width code of DER-184 as kraftCode on equal lengths.
+- [Adversary 2 - Mechanization] The items of OWE-59 this node narrows and those it leaves.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] A decoder function with a round-trip theorem, run on the fixture code 0, 10, 11
+- [Adversary 1 - Formal Soundness] cross-check of the number of prefix-free codes at level 2 in the Python check
+- [Adversary 1 - Formal Soundness] against a decided Lean statement.
+- [Adversary 2 - Mechanization] A decoder function with a round-trip theorem on the fixture code.
+- [Adversary 2 - Mechanization] Cross-check of the number of prefix-free codes at level 2 against a decided Lean statement.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Lean mutants: PrefixFree that lets a word occur twice, kraft without the bound on lengths, canon without the sort
+- [Adversary 1 - Formal Soundness] mutants of the canonical code in the Rust check.
+- [Adversary 2 - Mechanization] Lean mutants: PrefixFree letting a word occur twice, kraft without the length bound, canon without the sort.
+- [Adversary 2 - Mechanization] Mutants of the canonical code in the Rust check.
+
+---
+
+#### `DER-502` — INFO-INTEGER-SOURCE-CODING-BOUND: Single-Shot Source Coding over Integer Counts: n^n <= 2^(sum n_i l_i) * prod n_i^n_i for Prefix Codes, Met within One Bit per Symbol by Shannon Lengths
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 38 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_source_coding.py', 'tests/test_check_source_coding.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 38 Lean theorems in Computation.SourceCoding (12 with no axiom, 5 with propext, 21 with propext and Quot.sound; no Classical.choice). The floor ...
+- Prose vs code gap: Node statement follows the module. 'H <= average length' and 'average length < H + 1' are readings of n^n <= 2^cost * prod n_i^n_i and 2^cost * prod n_i^n_i < 2...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 38 Lean theorems in Computation.SourceCoding (12 with no axiom, 5 with propext, 21 with propext and Quot.sound; no Classical.choice). The floor is single-shot and over integer counts: one list of positive counts, one codeword per letter, cost sum n_i l_i. Lean holds the natural-number inequality n^n <= 2^cost * prod n_i^n_i and no entropy, logarithm or real number; the passage to H <= average length is prose. The comparison class is prefix-free codes (source_coding_bound) and length vectors with Kraft sum at most 2^L (shannon_bound); without McMillan it is not a floor for every uniquely decodable code. Shannon lengths meet the floor within the factor 2^n and are not the least cost (fixture_three_one); no minimum is derived (no Huffman).
+- *Prose vs Code*: Node statement follows the module. 'H <= average length' and 'average length < H + 1' are readings of n^n <= 2^cost * prod n_i^n_i and 2^cost * prod n_i^n_i < 2^n * n^n. A source is a list of counts; no probability measure, no sequence of symbols and no encoder acting on a message appear. shannon_code_exists gives the code up to a permutation of the counts. The cases of equality are two fixtures and not a characterisation; the Python check reports equality exactly when n_i * 2^l_i = n at its bounds, and that is not a Lean statement.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host; DER-501 for Kraft and its converse. Chosen: positive counts (fixture_zero_count shows the length search has no answer at a zero count), two marks, cost in bits of the coded letters. Not counted in the cost: the codebook, the counts, encoder and decoder running cost. Not carried: block coding, typical sets, any limit, real-valued entropy, irrational probabilities, channel coding, the exact minimum; these stay with OWE-59.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Equality in shannon_bound exactly when n_i * 2^l_i = n for every i
+- [Adversary 1 - Formal Soundness] the bound for counts c * n_i compared with the bound for n_i
+- [Adversary 1 - Formal Soundness] shLen compared with a closed form on a decided table.
+- [Adversary 2 - Mechanization] Equality in shannon_bound exactly when n_i * 2^l_i = n for every i.
+- [Adversary 2 - Mechanization] The bound for counts c * n_i compared with the bound for n_i.
+- [Adversary 2 - Mechanization] shLen compared with a closed form on a decided table.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The same inequality for the product of two count vectors, as a first block statement
+- [Adversary 1 - Formal Soundness] a Lean object for H on rational weights from the finite-probability modules, so the reading has a statement to refer to
+- [Adversary 1 - Formal Soundness] the uniform case of DER-184 for every 2^k and not only 8.
+- [Adversary 2 - Mechanization] The inequality for the product of two count vectors.
+- [Adversary 2 - Mechanization] A Lean object for H on rational weights from the finite-probability modules.
+- [Adversary 2 - Mechanization] The uniform case of DER-184 for every 2^k.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] A concrete message coded with kraftCode on its own counts, decoded, and its length compared with both bounds
+- [Adversary 1 - Formal Soundness] cross-check of one count of the Python check against a decided Lean statement.
+- [Adversary 2 - Mechanization] A concrete message coded with kraftCode, decoded, and its length compared with both bounds.
+- [Adversary 2 - Mechanization] Cross-check of one count of the Python check against a decided Lean statement.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Lean mutants: shannon_bound without the Kraft hypothesis, without positive counts, and shannon_lengths_cost with <= in place of <
+- [Adversary 1 - Formal Soundness] mutants of the constants in gibbs_two and amgm_step.
+- [Adversary 2 - Mechanization] Lean mutants: shannon_bound without the Kraft hypothesis or positive counts; shannon_lengths_cost with <= in place of <.
+- [Adversary 2 - Mechanization] Mutants of the constants in gibbs_two and amgm_step.
+
+---
+
 ## 4. Master Cross-Facet Synthesis Matrix
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
@@ -23336,6 +23563,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
 | `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 4 | 4 | 2 | 4 | **14** |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-500` | `SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 79 | NO | 6 | 6 | 4 | 4 | **20** |
+| `DER-501` | `INFO-KRAFT-PREFIX-CODES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 24 | NO | 6 | 4 | 5 | 4 | **19** |
+| `DER-502` | `INFO-INTEGER-SOURCE-CODING-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 6 | 6 | 4 | 4 | **20** |
+| `OWE-250` | `SPINE-R3-HOST-FREE-NATURALS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-251` | `SPINE-R3-RECURSION-AND-SUM-AS-FUNCTIONS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

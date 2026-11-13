@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 490 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 404 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 80 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 495 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 407 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 82 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 404 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 64 open bridge obligations (OWE-05 through OWE-17)."
+    "narrowest_defensible_claim": "All 407 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 66 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,34 +21,34 @@
     ]
   },
   "summary": {
-    "total_nodes": 490,
-    "perfected_count": 404,
+    "total_nodes": 495,
+    "perfected_count": 407,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 80,
+    "non_perfected_count": 82,
     "bucket_counts": {
-      "DERIVED": 411,
-      "OWED": 69,
+      "DERIVED": 414,
+      "OWED": 71,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 410,
+      "lean_verified": 413,
       "lean_partial": 3,
-      "lean_missing": 77,
-      "python_verified": 425,
-      "python_missing": 65,
+      "lean_missing": 79,
+      "python_verified": 428,
+      "python_missing": 67,
       "gated_nodes": 145,
       "gated_execution_verified": 145,
       "rust_mechanized": 42,
-      "prose_documented": 490,
+      "prose_documented": 495,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 425
+      "nodes_with_ungated_checks": 428
     },
-    "lean_formalized_total_theorems": 8805,
-    "lean_formalized_total_modules": 298,
-    "python_unique_check_scripts": 239,
-    "python_mechanized_nodes_count": 425,
+    "lean_formalized_total_theorems": 8946,
+    "lean_formalized_total_modules": 300,
+    "python_unique_check_scripts": 243,
+    "python_mechanized_nodes_count": 428,
     "rust_verified": true,
-    "rust_files_present": 5,
+    "rust_files_present": 60,
     "rust_mechanized_nodes_count": 42
   },
   "perfected_nodes": [
@@ -455,7 +455,10 @@
     "DER-261",
     "DER-262",
     "DER-263",
-    "DER-336"
+    "DER-336",
+    "DER-500",
+    "DER-501",
+    "DER-502"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -545,7 +548,9 @@
     "OWE-113",
     "OWE-114",
     "OWE-115",
-    "OWE-116"
+    "OWE-116",
+    "OWE-250",
+    "OWE-251"
   ],
   "nodes": [
     {
@@ -27019,10 +27024,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "dag/README.md"
+            "dag/README.md",
+            "dag/derivations/09_information/der_88_pair_excess_exact_change_minimum.md"
           ],
           "research_map_refs": [
             "N27",
@@ -27535,9 +27541,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md"
           ],
           "research_map_refs": [
             "N18"
@@ -27810,9 +27817,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_95_obstruction_readings_refuse_perform_rename_cost.md"
           ],
           "research_map_refs": [
             "N04",
@@ -27927,9 +27935,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_96_obstruction_protocol_witnesses_refusal_memory_guard.md"
           ],
           "research_map_refs": [
             "N04",
@@ -28198,9 +28207,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_97_gauge_cost_n_plus_least_shift_sum.md"
           ],
           "research_map_refs": [
             "N27",
@@ -28308,9 +28318,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_98_triangle_blindness_and_cone_deciding_sets.md"
           ],
           "research_map_refs": [
             "N26",
@@ -28434,9 +28445,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_99_two_relation_change_cost_equals_size.md"
           ],
           "research_map_refs": [
             "N27",
@@ -28569,9 +28581,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_100_coloured_window_capacity_local_strategy_class.md"
           ],
           "research_map_refs": [
             "N21",
@@ -28718,9 +28731,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_101_family_knowledge_exceeds_correspondence_ballot.md"
           ],
           "research_map_refs": [
             "N15",
@@ -29868,9 +29882,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_109_seat_redundancy_robustness_threshold.md"
           ],
           "research_map_refs": [
             "N14",
@@ -29981,9 +29996,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md"
           ],
           "research_map_refs": [
             "N28",
@@ -30096,9 +30112,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_111_phase_multiplicity_reversal_orbit_count.md"
           ],
           "research_map_refs": [
             "N30"
@@ -30774,9 +30791,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_117_action_sufficiency_helly2_act1_id11.md"
           ],
           "research_map_refs": [
             "N14",
@@ -30989,9 +31007,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_119_representative_calibration_minimum_probes.md"
           ],
           "research_map_refs": [
             "N14",
@@ -31326,9 +31345,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_122_probe_acquisition_cost_exact.md"
           ],
           "research_map_refs": [
             "N15",
@@ -31709,9 +31729,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_125_path_dependent_cost_additive_vs_exact.md"
           ],
           "research_map_refs": [
             "N14",
@@ -31840,9 +31861,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_126_prefix_threads_twin_quotient_orbit_periodicity.md"
           ],
           "research_map_refs": [
             "N23",
@@ -31970,9 +31992,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_127_simulation_cycle_collapse_counter_encoding.md"
           ],
           "research_map_refs": [
             "N14",
@@ -32230,9 +32253,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_129_cancellation_certificate_domination.md"
           ],
           "research_map_refs": [
             "N26",
@@ -32864,9 +32888,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md"
           ],
           "research_map_refs": [
             "N12",
@@ -33104,9 +33129,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_136_stake_demand_inertia_wf_contexts.md"
           ],
           "research_map_refs": [
             "N12",
@@ -33230,9 +33256,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_137_two_ness_floor_and_step_keep.md"
           ],
           "research_map_refs": [
             "N26",
@@ -33445,9 +33472,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_139_rung_succession_count_exact_changing.md"
           ],
           "research_map_refs": [
             "N12",
@@ -34094,9 +34122,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_144_feedback_record_cost.md"
           ],
           "research_map_refs": [
             "N27",
@@ -34214,9 +34243,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_145_feedback_record_reach.md"
           ],
           "research_map_refs": [
             "N27",
@@ -34335,9 +34365,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md"
           ],
           "research_map_refs": [
             "N27",
@@ -34448,9 +34479,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md"
           ],
           "research_map_refs": [
             "N04",
@@ -34639,9 +34671,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_148_filled_mark_cost.md"
           ],
           "research_map_refs": [
             "N27",
@@ -34813,9 +34846,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_149_additive_reach_containment.md"
           ],
           "research_map_refs": [
             "N12",
@@ -35038,9 +35072,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_151_observer_coverage_bound_blind_mode_countermodels.md"
           ],
           "research_map_refs": [
             "N14",
@@ -35144,9 +35179,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_152_adaptive_query_budget_depth_2_versus_fixed_3.md"
           ],
           "research_map_refs": [
             "N14",
@@ -35266,9 +35302,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_153_fiber_minimax_greatest_sound_acceptor_k_pair_floor.md"
           ],
           "research_map_refs": [
             "N14",
@@ -35367,9 +35404,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon.md"
           ],
           "research_map_refs": [
             "N22"
@@ -35613,9 +35651,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_156_involution_cancellation_survivors.md"
           ],
           "research_map_refs": [
             "N27",
@@ -35743,9 +35782,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_157_detector_admission_lemmas_a_b_c.md"
           ],
           "research_map_refs": [
             "N14",
@@ -36064,9 +36104,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_160_record_relative_determination_operator.md"
           ],
           "research_map_refs": [
             "N09",
@@ -36633,9 +36674,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+            "dag/derivations/08_succession/der_165_obstruction_readings_census.md"
           ],
           "research_map_refs": [
             "N04",
@@ -36796,9 +36838,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+            "dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md"
           ],
           "research_map_refs": [
             "N15",
@@ -36872,9 +36915,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+            "dag/derivations/08_succession/der_168_orbit_periodicity_census.md"
           ],
           "research_map_refs": [
             "N23",
@@ -37115,9 +37159,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+            "dag/derivations/09_information/der_171_probe_acquisition_census.md"
           ],
           "research_map_refs": [
             "N15",
@@ -37199,9 +37244,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+            "dag/derivations/08_succession/der_172_identification_undo_census.md"
           ],
           "research_map_refs": [
             "N27",
@@ -37266,9 +37312,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md"
           ],
           "research_map_refs": [
             "N15",
@@ -37334,9 +37381,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md"
           ],
           "research_map_refs": [
             "N15",
@@ -37821,9 +37869,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md"
           ],
           "research_map_refs": [
             "N27",
@@ -38372,9 +38421,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md"
           ],
           "research_map_refs": [
             "N14",
@@ -38440,9 +38490,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md"
           ],
           "research_map_refs": [
             "N27",
@@ -38508,9 +38559,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_succession/owe_36_leftover_classification_totality.md"
           ],
           "research_map_refs": [
             "N27",
@@ -38645,9 +38697,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md"
           ],
           "research_map_refs": [
             "N04",
@@ -38782,9 +38835,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md"
           ],
           "research_map_refs": [
             "N12",
@@ -38851,9 +38905,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md"
           ],
           "research_map_refs": [
             "N04",
@@ -38919,9 +38974,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md"
           ],
           "research_map_refs": [
             "N27",
@@ -38987,9 +39043,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md"
           ],
           "research_map_refs": [
             "N21",
@@ -45122,10 +45179,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md"
           ],
           "research_map_refs": [
             "RT-07"
@@ -45247,10 +45305,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md"
           ],
           "research_map_refs": [
             "N22",
@@ -45777,10 +45836,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md"
           ],
           "research_map_refs": [
             "RT-07"
@@ -46557,10 +46617,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md"
           ],
           "research_map_refs": [
             "N14",
@@ -46709,10 +46770,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "docs/occurrence_ladder.md"
+            "docs/occurrence_ladder.md",
+            "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md"
           ],
           "research_map_refs": [
             "N03",
@@ -46872,9 +46934,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/08_succession/der_251_sink_totalised_partial_dynamics.md"
           ],
           "research_map_refs": [
             "N14",
@@ -46993,9 +47056,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/der_252_retention_and_functional_signature_census.md"
           ],
           "research_map_refs": [
             "N14",
@@ -49779,10 +49843,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "docs/wdp_discrete_fisher.md"
+            "docs/wdp_discrete_fisher.md",
+            "dag/derivations/09_information/der_336_discrete_fisher_exact_step_and_three_forms.md"
           ],
           "research_map_refs": [
             "N30",
@@ -49846,9 +49911,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/wdp_discrete_fisher.md"
+            "docs/wdp_discrete_fisher.md",
+            "dag/derivations/09_information/owe_116_discrete_fisher_open_items.md"
           ],
           "research_map_refs": [
             "N30",
@@ -49864,6 +49930,501 @@
         "defines_admissions": [
           "discrete_fisher_form_open_items"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-500",
+      "code": "SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SuccessionNaturals",
+          "source_file": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "receipt_file": "docs/wdp_succession_naturals_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 79,
+          "theorems": [
+            "iter_zero",
+            "iter_succ",
+            "stepN_add",
+            "stepN_iter",
+            "iter_unique",
+            "iter_injective",
+            "iter_surjective",
+            "iter_bijective",
+            "minimal_of_iter_surjective",
+            "stepInjective_of_iter_bijective",
+            "originFresh_of_iter_bijective",
+            "iter_bijective_iff",
+            "natSucc_injective",
+            "natSucc_fresh",
+            "natSucc_minimal",
+            "natSucc_isSuccession",
+            "stepN_natSucc",
+            "iter_natSucc",
+            "corr_bijective",
+            "coherent_of_minimal",
+            "coherent_of_inj_fresh",
+            "plus_origin_right",
+            "plus_origin_left_eq",
+            "plus_origin_left",
+            "plus_step_right",
+            "plus_total",
+            "plus_functional",
+            "plus_comm",
+            "plus_assoc_exists",
+            "plus_assoc",
+            "stepN_injective",
+            "plus_cancel_right",
+            "plus_cancel_left",
+            "plus_conical",
+            "law_iter",
+            "plus_unique_law",
+            "plus_iter_iff",
+            "nat_plus_iff",
+            "boolRho_fresh",
+            "boolRho_minimal",
+            "boolRho_not_injective",
+            "boolRho_iter_collision",
+            "boolRho_not_bijective",
+            "boolRho_cancel_fails",
+            "cycle_step_val",
+            "cycle_injective",
+            "cycle_minimal",
+            "cycle_step_last",
+            "cycle_not_fresh",
+            "cycle_iter_val",
+            "cycle_iter_wrap",
+            "cycle_not_bijective",
+            "cycle_conical_fails",
+            "twoChain_injective",
+            "twoChain_fresh",
+            "iter_twoChain",
+            "twoChain_not_surjective",
+            "twoChain_not_minimal",
+            "twoChain_not_bijective",
+            "twoChain_plus_not_total",
+            "twoChain_comm_fails",
+            "loopSwap_injective",
+            "loopSwap_not_functional",
+            "loopSwap_not_coherent",
+            "history_injective",
+            "history_fresh",
+            "unitHistory_minimal",
+            "unitHistory_isSuccession",
+            "length_step",
+            "length_class_step",
+            "history_length_iter",
+            "forget_eq_iter",
+            "count_append",
+            "count_single",
+            "count_append_plus",
+            "count_unique",
+            "steps_cons",
+            "steps_append",
+            "steps_eq_duration"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 3,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_succession_naturals.py",
+            "tests/test_check_succession_naturals.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_succession_naturals.py",
+            "tests/test_check_succession_naturals.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/08_succession/der_500_naturals_from_succession.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N14",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-501",
+      "code": "INFO-KRAFT-PREFIX-CODES",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Kraft's Inequality for Prefix-Free Binary Codes, Its Converse by the Canonical Code, and Unique Decoding",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.SourceCoding",
+          "source_file": "lean4/Computation/SourceCoding.lean",
+          "receipt_file": "docs/computation_source_coding_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 24,
+          "theorems": [
+            "lsum_perm",
+            "kraftL_cons",
+            "kraftL_perm",
+            "mem_branch",
+            "prefixFree_branch",
+            "prefixFree_nil_mem",
+            "kraftSum_split",
+            "kraft",
+            "prefixFree_eq",
+            "prefix_decode_unique",
+            "ofBits_append",
+            "word_length",
+            "bval_word",
+            "bval_lt",
+            "bval_append",
+            "start_of_prefix",
+            "canon_spec",
+            "ins_perm",
+            "isort_perm",
+            "ins_sorted",
+            "isort_sorted",
+            "kraft_converse",
+            "kraft_iff",
+            "fixture_code_prefix_free"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 3,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_source_coding.py",
+            "tests/test_check_source_coding.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_source_coding.py",
+            "tests/test_check_source_coding.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/09_information/der_501_kraft_inequality.md"
+          ],
+          "research_map_refs": [
+            "N09"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-502",
+      "code": "INFO-INTEGER-SOURCE-CODING-BOUND",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Single-Shot Source Coding over Integer Counts: n^n <= 2^(sum n_i l_i) * prod n_i^n_i for Prefix Codes, Met within One Bit per Symbol by Shannon Lengths",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.SourceCoding",
+          "source_file": "lean4/Computation/SourceCoding.lean",
+          "receipt_file": "docs/computation_source_coding_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 38,
+          "theorems": [
+            "lsum_append",
+            "lprod_append",
+            "lsum_replicate",
+            "lprod_replicate",
+            "lprod_perm",
+            "le_lsum_of_mem",
+            "pow_self_pos",
+            "two_mul_le_sq",
+            "bernoulli",
+            "amgm_step",
+            "amgm",
+            "gibbs_two",
+            "gibbs",
+            "total_weights",
+            "selfProd_weights",
+            "wsum_weights",
+            "wprod_cost",
+            "shannon_bound",
+            "le_maxLen",
+            "lens_snd",
+            "source_coding_bound",
+            "shAux_spec",
+            "shLen_spec",
+            "shLen_upper",
+            "total_shSrc",
+            "shSrc_fst",
+            "kraft_of_dominated",
+            "shannon_lengths_kraft",
+            "cost_upper_le",
+            "cost_upper_lt",
+            "shannon_lengths_cost",
+            "shannon_code_exists",
+            "fixture_dyadic_equality",
+            "fixture_dyadic_shannon",
+            "fixture_three_one",
+            "fixture_kraft_needed",
+            "fixture_uniform_eight",
+            "fixture_zero_count"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 3,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_source_coding.py",
+            "tests/test_check_source_coding.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_source_coding.py",
+            "tests/test_check_source_coding.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/09_information/der_502_integer_source_coding_bound.md"
+          ],
+          "research_map_refs": [
+            "N09"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-250",
+      "code": "SPINE-R3-HOST-FREE-NATURALS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-250). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/codex_spine.md"
+          ],
+          "research_map_refs": [
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-251",
+      "code": "SPINE-R3-RECURSION-AND-SUM-AS-FUNCTIONS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-251). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/codex_spine.md"
+          ],
+          "research_map_refs": [
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     }

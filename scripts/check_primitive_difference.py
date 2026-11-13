@@ -1239,6 +1239,11 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ('ProfilePreorderAndGenerator',),
     },
+    "Computation.SourceCoding": {
+        "namespace": "OmegaCodex.Computation.SourceCoding.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('Computation.BinaryCoding',),
+    },
     "Computation.CircuitCounting": {
         "namespace": "OmegaCodex.Computation.CircuitCounting.",
         "allowed_axioms": {"propext", "Quot.sound"},
@@ -1520,6 +1525,11 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("WitnessedDifference.ClassicalCorner",),
     },
+    "WitnessedDifference.SuccessionNaturals": {
+        "namespace": "WitnessedDifference.SuccessionNaturals.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.Succession",),
+    },
 }
 
 
@@ -1772,6 +1782,7 @@ RECEIPTS = {
     "Computation.Rewriting": "docs/computation_rewriting_verification.json",
     "Computation.BooleFromDifference": "docs/computation_boole_from_difference_verification.json",
     "Computation.BinaryCoding": "docs/computation_binary_coding_verification.json",
+    "Computation.SourceCoding": "docs/computation_source_coding_verification.json",
     "Computation.CircuitCounting": "docs/computation_circuit_counting_verification.json",
     "Computation.WordRewriting": "docs/computation_word_rewriting_verification.json",
     "Computation.TuringRewriting": "docs/computation_turing_rewriting_verification.json",
@@ -1827,6 +1838,7 @@ RECEIPTS = {
     "WitnessedDifference.CarJordanWigner": "docs/wdp_car_jordan_wigner_verification.json",
     "WitnessedDifference.DropOneImports": "docs/wdp_drop_one_imports_verification.json",
     "WitnessedDifference.ShadowPhaseBlindDescent": "docs/wdp_shadow_phase_blind_descent_verification.json",
+    "WitnessedDifference.SuccessionNaturals": "docs/wdp_succession_naturals_verification.json",
 }
 
 

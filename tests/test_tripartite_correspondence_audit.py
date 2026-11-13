@@ -52,16 +52,16 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
     def test_schema_and_summary_totals(self) -> None:
         self.assertEqual(self.audit["schema_version"], "1.0.0")
         summary = self.audit["summary"]
-        self.assertEqual(summary["total_nodes"], 490)
-        self.assertEqual(summary["perfected_count"], 404)
+        self.assertEqual(summary["total_nodes"], 495)
+        self.assertEqual(summary["perfected_count"], 407)
         self.assertEqual(summary["conditionally_perfected_count"], 6)
-        self.assertEqual(summary["non_perfected_count"], 80)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 411, "OWED": 69, "IMAGINED": 10})
-        self.assertEqual(summary["lean_formalized_total_theorems"], 8805)
-        self.assertEqual(summary["lean_formalized_total_modules"], 298)
-        self.assertEqual(summary["python_unique_check_scripts"], 239)
+        self.assertEqual(summary["non_perfected_count"], 82)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 414, "OWED": 71, "IMAGINED": 10})
+        self.assertEqual(summary["lean_formalized_total_theorems"], 8946)
+        self.assertEqual(summary["lean_formalized_total_modules"], 300)
+        self.assertEqual(summary["python_unique_check_scripts"], 243)
         self.assertTrue(summary["rust_verified"])
-        self.assertEqual(summary["rust_files_present"], 5)
+        self.assertEqual(summary["rust_files_present"], 60)
         self.assertEqual(summary["rust_mechanized_nodes_count"], 42)
 
     def test_node_set_parity_with_dag(self) -> None:
@@ -73,9 +73,9 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
         cond_perfected = set(self.audit["conditionally_perfected_nodes"])
         non_perfected = set(self.audit["non_perfected_nodes"])
 
-        self.assertEqual(len(perfected), 404)
+        self.assertEqual(len(perfected), 407)
         self.assertEqual(len(cond_perfected), 6)
-        self.assertEqual(len(non_perfected), 80)
+        self.assertEqual(len(non_perfected), 82)
         self.assertEqual(perfected | cond_perfected | non_perfected, dag_ids)
         self.assertTrue(perfected.isdisjoint(cond_perfected))
         self.assertTrue(perfected.isdisjoint(non_perfected))

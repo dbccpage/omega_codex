@@ -28,9 +28,9 @@
       "about": "Composition, cancellation, the swap, histories, retention and counting.",
       "exit_test": "Counting and the naturals recovered from succession of occurrences, with the composition law priced.",
       "status": "PARTLY_MET",
-      "forced": "Given a step rule: no-return and growth bounds, retention as greatest bisimulation, exact reachability by additions, Grothendieck completion of a cancellative count (DER-18, DER-35, DER-149, DER-60).",
+      "forced": "Given a step rule: no-return and growth bounds, retention as greatest bisimulation, exact reachability by additions, Grothendieck completion of a cancellative count (DER-18, DER-35, DER-149, DER-60); and the naturals characterised: a structure whose step is injective, whose origin is fresh and which satisfies induction is the naturals up to unique correspondence, each clause priced by a countermodel, addition forced by the step with each law priced, and counting the count of occurrences (DER-500).",
       "admitted": "The composition law and the retention axis (OWE-03), an unfreezing mechanism (OWE-04), and every step rule, which is supplied and not generated (OWE-07, OWE-13).",
-      "missing": "A step that is not supplied. No node derives that anything happens next. The naturals are used from the host, not recovered."
+      "missing": "A step that is not supplied: no node derives that anything happens next (OWE-07). The naturals are characterised, not constructed from the Codex alone: host Nat still indexes iteration and host List carries histories (OWE-250), and recursion and the sum are relations, not functions (OWE-251)."
     },
     {
       "key": "R4",
@@ -38,9 +38,9 @@
       "about": "What it costs to tell things apart: probes, capacity, coding, readouts.",
       "exit_test": "Shannon's source coding bound recovered in the Codex's terms.",
       "status": "PARTLY_MET",
-      "forced": "Exact probe cost n(n-1)/2 (DER-122), fixed-width coding N <= 2^w (DER-184), circuit counting (DER-185), side-record minimum (DER-209), counting forces an l1 cost on a declared window (DER-76).",
+      "forced": "Exact probe cost n(n-1)/2 (DER-122), fixed-width coding N <= 2^w (DER-184), circuit counting (DER-185), side-record minimum (DER-209), counting forces an l1 cost on a declared window (DER-76); Kraft's inequality and its converse for prefix codes (DER-501); the single-shot source coding bound for integer-count sources, n^n <= 2^(sum n_i l_i) * prod n_i^n_i, met within one bit per symbol by Shannon lengths, with no real host (DER-502).",
       "admitted": "The cost target (OWE-03), reciprocity and capacity conservation (OWE-14, OWE-15), a real-number host for entropy (OWE-59).",
-      "missing": "Entropy and the coding theorems themselves (OWE-59 is open). Present results are counting bounds, not rates."
+      "missing": "Rates and limits: real-valued entropy, irrational probabilities, block coding and the asymptotic theorem, McMillan's extension to uniquely decodable codes, and the noisy channel theorem (OWE-59). The exact minimum (Huffman) is not carried."
     },
     {
       "key": "R5",
@@ -595,6 +595,11 @@
     "DER-262": "B-PHYS",
     "DER-263": "B-PHYS",
     "DER-336": "R4",
-    "OWE-116": "R4"
+    "OWE-116": "R4",
+    "DER-500": "R3",
+    "OWE-250": "R3",
+    "OWE-251": "R3",
+    "DER-501": "R4",
+    "DER-502": "R4"
   }
 }

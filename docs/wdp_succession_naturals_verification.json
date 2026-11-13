@@ -1,0 +1,128 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+  "source_sha256": "502cdbb5d111ebe76f39aeddaedfb0713e1d7c718ee133d05adb26b0a0580fed",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 79,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "iter_zero": [],
+    "iter_succ": [],
+    "stepN_add": [],
+    "stepN_iter": [],
+    "iter_unique": [],
+    "iter_injective": [],
+    "iter_surjective": [],
+    "iter_bijective": [],
+    "minimal_of_iter_surjective": [],
+    "stepInjective_of_iter_bijective": [],
+    "originFresh_of_iter_bijective": [
+      "propext"
+    ],
+    "iter_bijective_iff": [
+      "propext"
+    ],
+    "natSucc_injective": [],
+    "natSucc_fresh": [
+      "propext"
+    ],
+    "natSucc_minimal": [],
+    "natSucc_isSuccession": [
+      "propext"
+    ],
+    "stepN_natSucc": [],
+    "iter_natSucc": [],
+    "corr_bijective": [],
+    "coherent_of_minimal": [],
+    "coherent_of_inj_fresh": [],
+    "plus_origin_right": [],
+    "plus_origin_left_eq": [],
+    "plus_origin_left": [],
+    "plus_step_right": [],
+    "plus_total": [],
+    "plus_functional": [],
+    "plus_comm": [],
+    "plus_assoc_exists": [],
+    "plus_assoc": [],
+    "stepN_injective": [],
+    "plus_cancel_right": [],
+    "plus_cancel_left": [],
+    "plus_conical": [],
+    "law_iter": [],
+    "plus_unique_law": [],
+    "plus_iter_iff": [],
+    "nat_plus_iff": [],
+    "boolRho_fresh": [],
+    "boolRho_minimal": [],
+    "boolRho_not_injective": [],
+    "boolRho_iter_collision": [],
+    "boolRho_not_bijective": [],
+    "boolRho_cancel_fails": [],
+    "cycle_step_val": [],
+    "cycle_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_minimal": [],
+    "cycle_step_last": [],
+    "cycle_not_fresh": [],
+    "cycle_iter_val": [],
+    "cycle_iter_wrap": [],
+    "cycle_not_bijective": [
+      "propext"
+    ],
+    "cycle_conical_fails": [
+      "propext"
+    ],
+    "twoChain_injective": [],
+    "twoChain_fresh": [
+      "propext"
+    ],
+    "iter_twoChain": [],
+    "twoChain_not_surjective": [],
+    "twoChain_not_minimal": [],
+    "twoChain_not_bijective": [],
+    "twoChain_plus_not_total": [],
+    "twoChain_comm_fails": [],
+    "loopSwap_injective": [],
+    "loopSwap_not_functional": [],
+    "loopSwap_not_coherent": [],
+    "history_injective": [],
+    "history_fresh": [],
+    "unitHistory_minimal": [],
+    "unitHistory_isSuccession": [],
+    "length_step": [],
+    "length_class_step": [],
+    "history_length_iter": [],
+    "forget_eq_iter": [],
+    "count_append": [
+      "propext"
+    ],
+    "count_single": [],
+    "count_append_plus": [
+      "propext"
+    ],
+    "count_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "steps_cons": [],
+    "steps_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "steps_eq_duration": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

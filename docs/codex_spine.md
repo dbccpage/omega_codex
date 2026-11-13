@@ -6,14 +6,14 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 490 nodes: 307 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
+The DAG has 495 nodes: 312 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Floor | The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known. | met, with two-ness borrowed from the host | 13 | 3 |
 | 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | partly met | 25 | 5 |
-| 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 53 | 12 |
-| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 51 | 9 |
+| 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 54 | 14 |
+| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 53 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | partly met | 43 | 4 |
 | 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | not met | 42 | 14 |
 | 7 | Own language | The Omega engine builds from the Codex alone. | not met | 18 | 14 |
@@ -56,11 +56,11 @@ Composition, cancellation, the swap, histories, retention and counting.
 
 - Exit test: Counting and the naturals recovered from succession of occurrences, with the composition law priced.
 - Status: partly met.
-- Forced, given the admissions: Given a step rule: no-return and growth bounds, retention as greatest bisimulation, exact reachability by additions, Grothendieck completion of a cancellative count (DER-18, DER-35, DER-149, DER-60).
+- Forced, given the admissions: Given a step rule: no-return and growth bounds, retention as greatest bisimulation, exact reachability by additions, Grothendieck completion of a cancellative count (DER-18, DER-35, DER-149, DER-60); and the naturals characterised: a structure whose step is injective, whose origin is fresh and which satisfies induction is the naturals up to unique correspondence, each clause priced by a countermodel, addition forced by the step with each law priced, and counting the count of occurrences (DER-500).
 - Admitted: The composition law and the retention axis (OWE-03), an unfreezing mechanism (OWE-04), and every step rule, which is supplied and not generated (OWE-07, OWE-13).
-- Missing: A step that is not supplied. No node derives that anything happens next. The naturals are used from the host, not recovered.
-- Derived nodes (53): DER-08, DER-09, DER-10, DER-18, DER-23, DER-24, DER-29, DER-31, DER-32, DER-34, DER-35, DER-36, DER-60, TFQ-0539, TFQ-0541, TFQ-0550, TFQ-0551, TFQ-0594, TFQ-0574, TFQ-0451, TFQ-0449, TFQ-0634, TFQ-0648, TFQ-0650, TFQ-0652, TFQ-0654, TFQ-0668, TFQ-0669, TFQ-0689, TFQ-0693, TFQ-0696, TFQ-0697, DER-93, DER-95, DER-96, DER-126, DER-127, DER-129, DER-134, DER-136, DER-137, DER-139, DER-145, DER-146, DER-147, DER-149, DER-156, DER-165, DER-168, DER-172, DER-208, DER-250, DER-251
-- Owed nodes (12): OWE-04, OWE-06, OWE-07, OWE-13, OWE-26, OWE-34, OWE-35, OWE-36, OWE-38, OWE-40, OWE-41, OWE-42
+- Missing: A step that is not supplied: no node derives that anything happens next (OWE-07). The naturals are characterised, not constructed from the Codex alone: host Nat still indexes iteration and host List carries histories (OWE-250), and recursion and the sum are relations, not functions (OWE-251).
+- Derived nodes (54): DER-08, DER-09, DER-10, DER-18, DER-23, DER-24, DER-29, DER-31, DER-32, DER-34, DER-35, DER-36, DER-60, TFQ-0539, TFQ-0541, TFQ-0550, TFQ-0551, TFQ-0594, TFQ-0574, TFQ-0451, TFQ-0449, TFQ-0634, TFQ-0648, TFQ-0650, TFQ-0652, TFQ-0654, TFQ-0668, TFQ-0669, TFQ-0689, TFQ-0693, TFQ-0696, TFQ-0697, DER-93, DER-95, DER-96, DER-126, DER-127, DER-129, DER-134, DER-136, DER-137, DER-139, DER-145, DER-146, DER-147, DER-149, DER-156, DER-165, DER-168, DER-172, DER-208, DER-250, DER-251, DER-500
+- Owed nodes (14): OWE-04, OWE-06, OWE-07, OWE-13, OWE-26, OWE-34, OWE-35, OWE-36, OWE-38, OWE-40, OWE-41, OWE-42, OWE-250, OWE-251
 
 ## Rung 4. Information
 
@@ -68,10 +68,10 @@ What it costs to tell things apart: probes, capacity, coding, readouts.
 
 - Exit test: Shannon's source coding bound recovered in the Codex's terms.
 - Status: partly met.
-- Forced, given the admissions: Exact probe cost n(n-1)/2 (DER-122), fixed-width coding N <= 2^w (DER-184), circuit counting (DER-185), side-record minimum (DER-209), counting forces an l1 cost on a declared window (DER-76).
+- Forced, given the admissions: Exact probe cost n(n-1)/2 (DER-122), fixed-width coding N <= 2^w (DER-184), circuit counting (DER-185), side-record minimum (DER-209), counting forces an l1 cost on a declared window (DER-76); Kraft's inequality and its converse for prefix codes (DER-501); the single-shot source coding bound for integer-count sources, n^n <= 2^(sum n_i l_i) * prod n_i^n_i, met within one bit per symbol by Shannon lengths, with no real host (DER-502).
 - Admitted: The cost target (OWE-03), reciprocity and capacity conservation (OWE-14, OWE-15), a real-number host for entropy (OWE-59).
-- Missing: Entropy and the coding theorems themselves (OWE-59 is open). Present results are counting bounds, not rates.
-- Derived nodes (51): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336
+- Missing: Rates and limits: real-valued entropy, irrational probabilities, block coding and the asymptotic theorem, McMillan's extension to uniquely decodable codes, and the noisy channel theorem (OWE-59). The exact minimum (Huffman) is not carried.
+- Derived nodes (53): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502
 - Owed nodes (9): OWE-17, OWE-14, OWE-15, OWE-16, OWE-18, OWE-19, OWE-43, OWE-59, OWE-116
 
 ## Rung 5. Presentation
