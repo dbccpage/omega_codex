@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 495 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 399 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 90 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 502 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 404 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 92 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 399 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 46 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 65 open bridge obligations (OWE-05 through OWE-17)."
+    "narrowest_defensible_claim": "All 404 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 84 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 68 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 495,
-    "perfected_count": 399,
+    "total_nodes": 502,
+    "perfected_count": 404,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 90,
+    "non_perfected_count": 92,
     "bucket_counts": {
-      "DERIVED": 415,
-      "OWED": 70,
+      "DERIVED": 419,
+      "OWED": 73,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 414,
+      "lean_verified": 418,
       "lean_partial": 3,
-      "lean_missing": 78,
-      "checks_present": 415,
-      "checks_missing": 80,
-      "gated_nodes": 145,
-      "gated_execution_verified": 1,
+      "lean_missing": 81,
+      "checks_present": 420,
+      "checks_missing": 82,
+      "gated_nodes": 149,
+      "gated_execution_verified": 5,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 46,
-      "prose_documented": 495,
+      "rust_mechanized": 84,
+      "prose_documented": 502,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 415
+      "nodes_with_ungated_checks": 420
     },
-    "lean_formalized_total_theorems": 8862,
-    "lean_formalized_total_modules": 300,
-    "unique_rust_checks": 235,
-    "nodes_with_rust_checks_count": 415,
+    "lean_formalized_total_theorems": 8961,
+    "lean_formalized_total_modules": 304,
+    "unique_rust_checks": 242,
+    "nodes_with_rust_checks_count": 420,
     "rust_verified": true,
-    "rust_files_present": 559,
-    "rust_mechanized_nodes_count": 46
+    "rust_files_present": 569,
+    "rust_mechanized_nodes_count": 84
   },
   "perfected_nodes": [
     "DER-52",
@@ -60,6 +60,7 @@
     "DER-56",
     "DER-01",
     "DER-02",
+    "DER-03",
     "DER-04",
     "DER-05",
     "DER-06",
@@ -448,6 +449,10 @@
     "DER-262",
     "DER-263",
     "DER-336",
+    "DER-400",
+    "DER-401",
+    "DER-402",
+    "DER-403",
     "DER-700",
     "DER-701",
     "DER-702",
@@ -466,7 +471,6 @@
     "OWE-02",
     "OWE-03",
     "OWE-04",
-    "DER-03",
     "DER-07",
     "DER-08",
     "DER-10",
@@ -551,6 +555,9 @@
     "OWE-114",
     "OWE-115",
     "OWE-116",
+    "OWE-200",
+    "OWE-201",
+    "OWE-202",
     "OWE-350"
   ],
   "nodes": [
@@ -1567,9 +1574,10 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 1,
+          "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -1578,10 +1586,15 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -1622,12 +1635,10 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Root-to-Two-Point Carrier Bounds, List-Length Radix Bound, and Symmetry Floor (OQ-01 / RT-03 / N16)",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -1656,19 +1667,27 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
-          "language": null,
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/spine/floor.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
-          "rust_mechanization": null
+          "ungated_checks": [
+            "code/rust/tests/spine/floor.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -1748,9 +1767,10 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 1,
+          "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -1759,10 +1779,15 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -1886,9 +1911,10 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 1,
+          "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -1897,10 +1923,15 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -3326,10 +3357,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
-            "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs"
+            "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -3339,10 +3371,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
-            "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs"
+            "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5655,11 +5692,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -5670,10 +5708,15 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5745,11 +5788,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -5760,10 +5804,15 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -10809,10 +10858,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -10822,10 +10872,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -10886,10 +10941,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -10899,10 +10955,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -13103,10 +13164,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -13116,10 +13178,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -15762,10 +15829,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -15775,10 +15843,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -15845,10 +15918,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -15858,10 +15932,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -19816,10 +19895,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -19829,10 +19909,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20074,10 +20159,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -20087,10 +20173,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20157,10 +20248,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -20170,10 +20262,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -25523,11 +25620,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-            "code/rust/tests/port/standalone_calculi.rs"
+            "code/rust/tests/port/standalone_calculi.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -25538,10 +25636,15 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-            "code/rust/tests/port/standalone_calculi.rs"
+            "code/rust/tests/port/standalone_calculi.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -26312,11 +26415,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-            "code/rust/tests/port/standalone_calculi.rs"
+            "code/rust/tests/port/standalone_calculi.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -26327,10 +26431,15 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-            "code/rust/tests/port/standalone_calculi.rs"
+            "code/rust/tests/port/standalone_calculi.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -26483,11 +26592,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-            "code/rust/tests/port/standalone_calculi.rs"
+            "code/rust/tests/port/standalone_calculi.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -26498,10 +26608,15 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-            "code/rust/tests/port/standalone_calculi.rs"
+            "code/rust/tests/port/standalone_calculi.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -26612,10 +26727,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs"
+            "code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -26644,10 +26760,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -26724,10 +26845,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs"
+            "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -26756,10 +26878,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -27124,10 +27251,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs"
+            "code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -27156,10 +27284,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -28779,10 +28912,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs"
+            "code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -28811,10 +28945,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -29015,10 +29154,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs"
+            "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -29047,10 +29187,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -29125,10 +29270,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs"
+            "code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -29157,10 +29303,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -30196,10 +30347,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs"
+            "code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -30228,10 +30380,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -31623,10 +31780,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs"
+            "code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -31655,10 +31813,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -33432,10 +33595,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs"
+            "code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -33464,10 +33628,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -33660,10 +33829,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs"
+            "code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -33692,10 +33862,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -36926,10 +37101,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
-            "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs"
+            "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -36939,10 +37115,15 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
-            "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs"
+            "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -40117,7 +40298,7 @@
           "local_imports": {
             "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be",
             "code/rust/checks/checks_g08/src/chord_square.rs": "a35e13adc04539eb51191d26bba1979f3ade17abbd5ee5c28074c48a5ba43a6b",
-            "code/rust/checks/checks_g08/src/codex_spine.rs": "cdc1d03621e368c577fe0c1c514ba33d26c09be20271511548676ff70be74b1a",
+            "code/rust/checks/checks_g08/src/codex_spine.rs": "b5f02b8cd296c351ce7a2ef9f41ad46f38a535c7c717288eea6cdee51a0602c1",
             "code/rust/checks/checks_g08/src/dag_evidence_class.rs": "3db15123e45a7ad417be610f1c1cf3516ec598da203ae9946b73b6beaeef5aef",
             "code/rust/checks/checks_g08/src/exchange_sign.rs": "f1098db36b5045ad7eb754765035cb4bc94a2400d9d1aab209f8484e97e3f51a",
             "code/rust/checks/checks_g08/src/frontmatter.rs": "79440f54f0cbfebe56fc7ed21b989b71c3820c4b1eee21580945837709562fec",
@@ -40429,7 +40610,7 @@
           "local_imports": {
             "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be",
             "code/rust/checks/checks_g08/src/chord_square.rs": "a35e13adc04539eb51191d26bba1979f3ade17abbd5ee5c28074c48a5ba43a6b",
-            "code/rust/checks/checks_g08/src/codex_spine.rs": "cdc1d03621e368c577fe0c1c514ba33d26c09be20271511548676ff70be74b1a",
+            "code/rust/checks/checks_g08/src/codex_spine.rs": "b5f02b8cd296c351ce7a2ef9f41ad46f38a535c7c717288eea6cdee51a0602c1",
             "code/rust/checks/checks_g08/src/dag_evidence_class.rs": "3db15123e45a7ad417be610f1c1cf3516ec598da203ae9946b73b6beaeef5aef",
             "code/rust/checks/checks_g08/src/exchange_sign.rs": "f1098db36b5045ad7eb754765035cb4bc94a2400d9d1aab209f8484e97e3f51a",
             "code/rust/checks/checks_g08/src/frontmatter.rs": "79440f54f0cbfebe56fc7ed21b989b71c3820c4b1eee21580945837709562fec",
@@ -40911,10 +41092,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs"
+            "code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -40943,10 +41125,15 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -43852,13 +44039,14 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 5,
+          "scripts_count": 6,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs",
             "code/rust/checks/checks_g08/tests/test_check_exchange_sign_character.rs",
             "code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs",
-            "code/rust/checks/checks_g02/tests/test_gated_execution.rs"
+            "code/rust/checks/checks_g02/tests/test_gated_execution.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -43890,10 +44078,15 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs",
             "code/rust/checks/checks_g08/tests/test_check_exchange_sign_character.rs",
-            "code/rust/checks/checks_g02/tests/test_gated_execution.rs"
+            "code/rust/checks/checks_g02/tests/test_gated_execution.rs",
+            "code/rust/tests/spine/distinction.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/distinction.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -48309,12 +48502,13 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 4,
+          "scripts_count": 5,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs",
             "code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs",
-            "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs"
+            "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -48345,10 +48539,15 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs",
-            "code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs"
+            "code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -48910,12 +49109,13 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 4,
+          "scripts_count": 5,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g08/src/bin/check_morphism_classes.rs",
             "code/rust/checks/checks_g08/tests/test_check_morphism_classes.rs",
-            "code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs"
+            "code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -48946,10 +49146,15 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g08/src/bin/check_morphism_classes.rs",
-            "code/rust/checks/checks_g08/tests/test_check_morphism_classes.rs"
+            "code/rust/checks/checks_g08/tests/test_check_morphism_classes.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -49041,13 +49246,14 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 5,
+          "scripts_count": 6,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g06/src/bin/check_beginning.rs",
             "code/rust/checks/checks_g06/tests/test_check_beginning.rs",
             "code/rust/checks/checks_g07/tests/test_beginning_mutations.rs",
-            "code/rust/checks/checks_g03/tests/test_first_50_steps_note.rs"
+            "code/rust/checks/checks_g03/tests/test_first_50_steps_note.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -49079,10 +49285,15 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g06/src/bin/check_beginning.rs",
             "code/rust/checks/checks_g06/tests/test_check_beginning.rs",
-            "code/rust/checks/checks_g03/tests/test_first_50_steps_note.rs"
+            "code/rust/checks/checks_g03/tests/test_first_50_steps_note.rs",
+            "code/rust/tests/spine/floor.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/floor.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -50470,6 +50681,679 @@
         "defines_admissions": [
           "discrete_fisher_form_open_items"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-400",
+      "code": "LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LocatedCellPrices",
+          "source_file": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+          "receipt_file": "docs/wdp_located_cell_prices_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 37,
+          "theorems": [
+            "boolComp_em",
+            "boolComp_uniqueChoice",
+            "boolComp_of_em_uniqueChoice",
+            "boolComp_iff",
+            "boolComp_of_decision",
+            "uniqueChoiceBool_iff_decided_readout",
+            "located_of_boolComp",
+            "lvlR_edge",
+            "lvlR_irrefl",
+            "lvlR_read",
+            "lvlS_read",
+            "lvlR_cotrans",
+            "encO_a",
+            "encO_f",
+            "encS_bs",
+            "twoR_irrefl",
+            "encTwo_bc",
+            "cell_bc_bl_em",
+            "char_of_located_lvlR",
+            "char_of_located_lvlS",
+            "cell_a_bl_iff",
+            "cell_bs_bl_iff",
+            "cell_bc_bl_iff",
+            "cell_f_bl_iff",
+            "open_cells_priced",
+            "open_cells_give_em",
+            "bl_iff_located_of_a",
+            "edge_located_iff",
+            "edge_located_schema_em",
+            "sumView_apart",
+            "located_schema_iff_negBoolComp",
+            "negBoolComp_wlem",
+            "negBoolComp_uniqueChoice",
+            "negBoolComp_of_wlem_uniqueChoice",
+            "negBoolComp_iff",
+            "located_schema_iff",
+            "negBoolComp_of_boolComp"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
+            "code/rust/tests/spine/supply.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
+              "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_located_cell_prices_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/supply.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/supply.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/06_wdp/der_400_located_cell_prices_boolean_comprehension.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-401",
+      "code": "TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TwonessSupply",
+          "source_file": "lean4/WitnessedDifference/TwonessSupply.lean",
+          "receipt_file": "docs/wdp_twoness_supply_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 34,
+          "theorems": [
+            "not_two_of_atMostOne",
+            "ne_iff_pred_separates",
+            "ne_iff_irrefl_related",
+            "ne_iff_readout",
+            "ne_iff_bool_embeds",
+            "floor_supply_iff_bool_embeds",
+            "two_iff_bool_embeds",
+            "ne_reflected",
+            "atMostOne_image",
+            "atMostOne_of_onto",
+            "two_of_onto",
+            "no_irrefl_related_of_atMostOne",
+            "loop_terminal",
+            "one_point_quotient",
+            "two_reflected_by_hom",
+            "forward_property_holds_of_loop",
+            "two_not_from_forward_property",
+            "interp_atMostOne",
+            "no_floor_on_code",
+            "atMostOne_subtype",
+            "atMostOne_quot",
+            "atMostOne_sigma",
+            "atMostOne_pi",
+            "sum_two",
+            "option_two",
+            "bool_two",
+            "prop_two",
+            "unit_ne_empty",
+            "propSetting_a",
+            "label_ends_irrefl_iff",
+            "label_ends_need_two",
+            "boolSeparation_wlem",
+            "boolSeparation_of_boolComp",
+            "bool_separates_of_decidableEq"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
+            "code/rust/tests/spine/supply.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
+              "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_twoness_supply_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/supply.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/supply.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S1_off_diagonal_pair_witness"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-402",
+      "code": "POINTING-EXTRACTION-UNIQUE-CHOICE",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PointingExtraction",
+          "source_file": "lean4/WitnessedDifference/PointingExtraction.lean",
+          "receipt_file": "docs/wdp_pointing_extraction_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "singleEdge_irrefl",
+            "singleEdge_pair_unique",
+            "singleEdge_edge",
+            "pointingExtraction_of_uniqueChoice",
+            "optR_singleEdge",
+            "getSome_spec",
+            "uniqueChoice_of_pointingExtraction",
+            "pointingExtraction_iff_uniqueChoice",
+            "uniqueChoice_bool",
+            "one_occurrence_pointing",
+            "one_occurrence_singleEdge_iff",
+            "mem_pairs",
+            "firstEdge_finds",
+            "firstEdge_is_pointing"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
+            "code/rust/tests/spine/supply.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
+              "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_pointing_extraction_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/supply.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/supply.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/06_wdp/der_402_pointing_extraction_unique_choice.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-403",
+      "code": "HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.HornAbovePointConverse",
+          "source_file": "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+          "receipt_file": "docs/wdp_horn_above_point_converse_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "bool_pair_search",
+            "clause_search",
+            "set_search",
+            "exists_violation",
+            "atom_transfer",
+            "upd_keeps",
+            "falseCount_upd_lt",
+            "below_upd",
+            "one_round",
+            "search_ends",
+            "seed_below",
+            "transfers_above_point_imp_entails_forces_singleton",
+            "transfers_above_point_iff_entails_forces_singleton",
+            "predicate_carrier_instance"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
+            "code/rust/tests/spine/supply.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
+              "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_horn_above_point_converse_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/supply.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/supply.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/codex_spine.md",
+            "dag/derivations/06_wdp/der_403_horn_above_point_converse_every_carrier.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-200",
+      "code": "SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-200). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/codex_spine.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-201",
+      "code": "SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-201). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/codex_spine.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-202",
+      "code": "SPINE-R1-UNORDERED-POINTING-EXTRACTION",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-202). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/codex_spine.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     },

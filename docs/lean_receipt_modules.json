@@ -3306,6 +3306,53 @@
    "receipt": "docs/wdp_beginning_verification.json"
   },
   {
+   "module": "WitnessedDifference.LocatedCellPrices",
+   "namespace": "WitnessedDifference.LocatedCellPrices.",
+   "allowed_axioms": [
+    "propext"
+   ],
+   "imports": [
+    "WitnessedDifference.PointingFloor"
+   ],
+   "receipt": "docs/wdp_located_cell_prices_verification.json"
+  },
+  {
+   "module": "WitnessedDifference.TwonessSupply",
+   "namespace": "WitnessedDifference.TwonessSupply.",
+   "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "imports": [
+    "WitnessedDifference.LocatedCellPrices"
+   ],
+   "receipt": "docs/wdp_twoness_supply_verification.json"
+  },
+  {
+   "module": "WitnessedDifference.PointingExtraction",
+   "namespace": "WitnessedDifference.PointingExtraction.",
+   "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "imports": [
+    "WitnessedDifference.LocatedCellPrices"
+   ],
+   "receipt": "docs/wdp_pointing_extraction_verification.json"
+  },
+  {
+   "module": "WitnessedDifference.HornAbovePointConverse",
+   "namespace": "WitnessedDifference.HornAbovePointConverse.",
+   "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "imports": [
+    "HornSoundnessTransfer"
+   ],
+   "receipt": "docs/wdp_horn_above_point_converse_verification.json"
+  },
+  {
    "module": "WitnessedDifference.TsirelsonOperatorSOS",
    "namespace": "WitnessedDifference.TsirelsonOperatorSOS.",
    "allowed_axioms": [

@@ -440,9 +440,11 @@ pub fn audit_single_paper_text(
         };
         let prefixes =
             [format!("code/python/tests/{tier}/"), format!("code/rust/tests/{tier}/"), "code/rust/tests/port/".to_string()];
-        if !prefixes.iter().any(|p| tier_rel.starts_with(p)) && !is_check_crate_test(&tier_rel) {
+        if !prefixes.iter().any(|p| tier_rel.starts_with(p)) && !is_check_crate_test(&tier_rel)
+            && !tier_rel.starts_with("code/rust/tests/spine/")
+            && !tier_rel.starts_with("code/rust/tests/presentation/") {
             errors.push(format!(
-                "{paper_name}: test_tiers.{tier} '{tier_rel}' must reside under '{}', '{}', '{}' or 'code/rust/checks/<crate>/tests/'",
+                "{paper_name}: test_tiers.{tier} '{tier_rel}' must reside under '{}', '{}', '{}', 'code/rust/tests/spine/', 'code/rust/tests/presentation/' or 'code/rust/checks/<crate>/tests/'",
                 prefixes[0], prefixes[1], prefixes[2]
             ));
         }

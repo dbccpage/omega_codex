@@ -6,12 +6,12 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 495 nodes: 312 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
+The DAG has 502 nodes: 319 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Floor | The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known. | met, with two-ness borrowed from the host | 13 | 3 |
-| 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | partly met | 25 | 5 |
+| 1 | Floor | The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known. | met, with two-ness borrowed from the host | 15 | 5 |
+| 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 27 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 53 | 12 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 51 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | partly met | 43 | 4 |
@@ -32,23 +32,23 @@ One occurrence with unglued ends; the host, the pointing and the asserted pair.
 
 - Exit test: The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known.
 - Status: met, with two-ness borrowed from the host.
-- Forced, given the admissions: Given the supplied pair: the least relation on it, a != b, initiality of the oriented two-point object, and which of 32 classes of maps keep it initial (DER-102, DER-331, DER-333, DER-335).
+- Forced, given the admissions: Given the supplied pair: the least relation on it, a != b, initiality of the oriented two-point object, and which of 32 classes of maps keep it initial (DER-102, DER-331, DER-333, DER-335). The floor supply is one proposition in five forms (an irreflexive related pair is an embedded Bool), and it is not created by maps, by properties kept along the DER-102 morphisms, or by Unit, Empty, product, function, subtype, quotient and dependent formers (DER-401). The pointing of a single-edge relation is free from a one-occurrence quiver or an enumerated table (DER-402).
 - Admitted: The host logic (OWE-01) and the off-diagonal mark (OWE-02). Two-ness comes from the host's false != true and is not derived.
-- Missing: A derivation of two-ness or a recorded proof that none exists in this setting; the pointing as data extracted from a single edge.
-- Derived nodes (13): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333
-- Owed nodes (3): OWE-01, OWE-02, OWE-05
+- Missing: Two-ness outside the three comparison classes of DER-401 (OWE-201); it stays borrowed from the host. Extracting the pointing as data from a Prop-valued single edge is priced as unique choice (DER-402); the unordered case is open (OWE-202).
+- Derived nodes (15): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333, DER-401, DER-402
+- Owed nodes (5): OWE-01, OWE-02, OWE-05, OWE-201, OWE-202
 
 ## Rung 2. Distinction
 
 Apartness, sameness, the both-ways pair, the bit, and the logic that follows.
 
 - Exit test: Boolean logic recovered from the difference, with the price of excluded middle stated.
-- Status: partly met.
-- Forced, given the admissions: The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330).
-- Admitted: The symmetry extension S2 inside OWE-03; excluded middle wherever a located reading is used.
-- Missing: The four OPEN cells into the located reading (OWE-44); they are priced (Boolean comprehension) on a research page but not on the DAG.
-- Derived nodes (25): DER-02, DER-04, DER-05, DER-06, DER-21, DER-46, TFQ-0538, TFQ-0536, TFQ-0452, TFQ-0321, TFQ-0627, TFQ-0631, TFQ-0691, TFQ-0700, TFQ-0702, DER-90, DER-103, DER-104, DER-112, DER-124, DER-138, DER-140, DER-166, DER-183, DER-330
-- Owed nodes (5): OWE-03, OWE-20, OWE-44, OWE-45, OWE-110
+- Status: met, with the price of excluded middle stated.
+- Forced, given the admissions: The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330). Each of the four cells into the located reading is Boolean comprehension, that is excluded middle plus unique choice into Bool, and the locatedness schema is the weak law plus unique choice into Bool (DER-400). The Horn above-point converse holds on every carrier without decidable equality (DER-403).
+- Admitted: The symmetry extension S2 inside OWE-03; excluded middle with unique choice into Bool wherever a located reading is used (the price, DER-400).
+- Missing: Whether the pricing principles are provable in the host is not carried (OWE-200). The exchange-sign items OWE-20 and OWE-110 stay open; OWE-110 needs an agreed observation type.
+- Derived nodes (27): DER-02, DER-04, DER-05, DER-06, DER-21, DER-46, TFQ-0538, TFQ-0536, TFQ-0452, TFQ-0321, TFQ-0627, TFQ-0631, TFQ-0691, TFQ-0700, TFQ-0702, DER-90, DER-103, DER-104, DER-112, DER-124, DER-138, DER-140, DER-166, DER-183, DER-330, DER-400, DER-403
+- Owed nodes (6): OWE-03, OWE-20, OWE-44, OWE-45, OWE-110, OWE-200
 
 ## Rung 3. Succession
 

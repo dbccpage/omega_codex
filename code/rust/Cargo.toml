@@ -51,6 +51,18 @@ path = "tests/port/quantum_supplements.rs"
 name = "port_standalone_calculi"
 path = "tests/port/standalone_calculi.rs"
 
+[[test]]
+name = "spine_floor"
+path = "tests/spine/floor.rs"
+
+[[test]]
+name = "spine_distinction"
+path = "tests/spine/distinction.rs"
+
+[[test]]
+name = "spine_supply"
+path = "tests/spine/supply.rs"
+
 [workspace]
 members = [".", "checks/*"]
 resolver = "2"
