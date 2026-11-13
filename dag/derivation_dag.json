@@ -3563,7 +3563,8 @@
         ],
         "doc_refs": [
           "audit/2026-11-05_minimal_chain/1_admission_ledger.md",
-          "audit/2026-11-05_minimal_chain/6_minimal_chain.md"
+          "audit/2026-11-05_minimal_chain/6_minimal_chain.md",
+          "research/conceptual/mark_i_mark_ii_witness/README.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -3670,7 +3671,8 @@
         "doc_refs": [
           "docs/symmetric_primitive_difference.md",
           "audit/2026-11-05_minimal_chain/2_mark_alone.md",
-          "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md"
+          "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+          "research/conceptual/mark_i_mark_ii_witness/README.md"
         ],
         "lean_module": "PrimitiveDifference"
       },
@@ -3740,7 +3742,8 @@
         "doc_refs": [
           "audit/2026-11-05_minimal_chain/2_mark_alone.md",
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
-          "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md"
+          "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
+          "research/conceptual/mark_i_mark_ii_witness/README.md"
         ],
         "lean_module": "TorsorAndOperations",
         "rust_modules": [
@@ -6515,7 +6518,8 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/8_open.md"
+          "audit/2026-11-05_minimal_chain/8_open.md",
+          "research/conceptual/mark_i_mark_ii_witness/README.md"
         ],
         "rust_checks": []
       },
@@ -33661,7 +33665,8 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/occurrence_ladder.md",
-          "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md"
+          "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
+          "research/conceptual/mark_i_mark_ii_witness/README.md"
         ],
         "receipt_checker_after_registration": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs (runs once the MODULES/RECEIPTS entries land; it is not a recomputation)",
         "rust_modules": [
