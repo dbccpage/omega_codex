@@ -12,3 +12,4 @@ pub mod build_dag;
 pub mod cf_negative_mass;
 pub mod ftc_defect;
 pub mod owe12;
+pub mod migrate_rust_checks;

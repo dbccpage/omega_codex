@@ -44,15 +44,15 @@ pub const RUST_RECEIPT_REL: &str = "docs/rust_kernels_verification.json";
 /// check is not its execution, and a gated receipt is an attestation by whoever recorded it.
 pub const PERFECTED_CERTIFIES: [&str; 5] = [
     "a Lean receipt for the node's module that matches the current source, its direct imports and its transitive import closure, with zero sorry and no Classical.choice",
-    "every registered Python check of the node is present on disk",
+    "every registered Rust check of the node is present on disk",
     "every environment-gated check of the node (real-Lean mutation suite) has a receipt that passes strict validation and is bound to the current bytes of the suite, the node's Lean source and receipt, and the module's import closure",
     "the node's prose documents are present",
     "PERFECTED only: no open bridge obligation upstream",
 ];
 
 pub const PERFECTED_DOES_NOT_CERTIFY: [&str; 2] = [
-    "that ungated Python checks were executed: the audit does not run them; CI and scripts/validate_derivation_dag.py --run-checks do, and leave no receipt (ungated_execution_evidence: NONE_RECORDED)",
-    "an independent replay of a gated suite: a receipt is self-reported (attestation SELF_REPORTED_RECEIPT); scripts/gated_execution.py replay re-runs one",
+    "that ungated Rust checks were executed: the audit does not run them; CI and validate_derivation_dag --run-checks (crate checks_g03) do, and leave no receipt (ungated_execution_evidence: NONE_RECORDED)",
+    "an independent replay of a gated suite: a receipt is self-reported (attestation SELF_REPORTED_RECEIPT); gated_execution replay (crate checks_g07) re-runs one",
 ];
 
 pub const RUST_MECHANIZED_LEAN_MODULES: [&str; 18] = [
@@ -237,8 +237,8 @@ struct FacetCounts {
     lean_verified: usize,
     lean_partial: usize,
     lean_missing: usize,
-    python_verified: usize,
-    python_missing: usize,
+    checks_present: usize,
+    checks_missing: usize,
     gated_nodes: usize,
     gated_execution_verified: usize,
     rust_mechanized: usize,
@@ -253,8 +253,8 @@ impl FacetCounts {
             ("lean_verified", J::from(self.lean_verified)),
             ("lean_partial", J::from(self.lean_partial)),
             ("lean_missing", J::from(self.lean_missing)),
-            ("python_verified", J::from(self.python_verified)),
-            ("python_missing", J::from(self.python_missing)),
+            ("checks_present", J::from(self.checks_present)),
+            ("checks_missing", J::from(self.checks_missing)),
             ("gated_nodes", J::from(self.gated_nodes)),
             ("gated_execution_verified", J::from(self.gated_execution_verified)),
             ("rust_mechanized", J::from(self.rust_mechanized)),
@@ -361,8 +361,8 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         };
         let lean_facet = reorder_lean(lean_facet);
 
-        // 2. Mechanization facet (Python / Rust)
-        let py_checks = arts.at("python_checks").str_list();
+        // 2. Mechanization facet (Rust checks)
+        let py_checks = arts.at("rust_checks").str_list();
         let in_fixed_list = bucket == "DERIVED" && rust_verified && lean_module.as_str().map_or(false, |m| RUST_MECHANIZED_LEAN_MODULES.contains(&m));
         let rust_modules_present: Vec<String> = arts.at("rust_modules").str_list().into_iter().filter(|p| root.join(p).is_file()).collect();
         let rust_mech = if in_fixed_list || !rust_modules_present.is_empty() {
@@ -387,9 +387,9 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         let mut mech_items: Vec<(&str, J)>;
         if !py_checks.is_empty() {
             if !py_checks.iter().all(|p| root.join(p).is_file()) {
-                return Err(format!("Missing python checks for node {nid}: {}", py_repr(arts.at("python_checks"))));
+                return Err(format!("Missing Rust checks for node {nid}: {}", py_repr(arts.at("rust_checks"))));
             }
-            fc.python_verified += 1;
+            fc.checks_present += 1;
             // The audit establishes presence only. An environment-gated check skips in an
             // ungated run and still exits 0; its execution is read from a receipt bound to
             // the current bytes.
@@ -404,9 +404,9 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             mech_status = "PRESENT";
             mech_items = vec![
                 ("status", s("PRESENT")),
-                ("language", s(if rust_mech.is_null() { "python" } else { "python+rust" })),
+                ("language", s("rust")),
                 ("scripts_count", J::from(py_checks.len())),
-                ("scripts", arts.at("python_checks").clone()),
+                ("scripts", arts.at("rust_checks").clone()),
                 ("all_scripts_exist", J::Bool(true)),
                 ("presence_status", s("ALL_PRESENT")),
                 ("execution_status", s("NOT_EXECUTED_BY_AUDIT")),
@@ -427,7 +427,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             gated_status = summary;
             gated_records = records;
         } else {
-            fc.python_missing += 1;
+            fc.checks_missing += 1;
             mech_status = "MISSING";
             gated_status = "NONE".to_string();
             gated_records = Vec::new();
@@ -483,7 +483,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         // Classification
         let mut reasons: Vec<String> = Vec::new();
         let facets_pass = bucket == "DERIVED" && lean_status == "VERIFIED" && mech_status == "PRESENT" && prose_status == "DOCUMENTED" && gated_status != "UNVERIFIED";
-        let classification = if facets_pass && status_detail == "LEAN4_AND_PYTHON_VERIFIED" && open_deps.is_empty() {
+        let classification = if facets_pass && status_detail == "LEAN4_AND_RUST_VERIFIED" && open_deps.is_empty() {
             perfected.push(nid.clone());
             "PERFECTED"
         } else if facets_pass && status_detail == "DERIVED_CONDITIONALLY" {
@@ -510,7 +510,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             let lean_missing = lean_status == "MISSING";
             let mech_missing = mech_status == "MISSING";
             if nid == "DER-20" {
-                reasons.push("Lacks Lean 4 formalization. Serves as empirical seed-record audit baseline checked solely by Python script scripts/verify_genesis_record.py.".into());
+                reasons.push("Lacks Lean 4 formalization. Serves as empirical seed-record audit baseline checked solely by the Rust check code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs.".into());
             } else {
                 let lead = match status_detail {
                     "SUPPLIED_HOST_ADMISSION" => Some((format!("Supplied host substrate admission ({nid}). Functions as an admitted foundation rather than a derived theorem."), false)),
@@ -528,9 +528,20 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                         reasons.push("Lacks Lean 4 formalization.".into());
                     }
                     if also_mechanization && mech_missing {
-                        reasons.push("Lacks Python/Rust mechanization.".into());
+                        reasons.push("Lacks Rust mechanization.".into());
                     }
                 }
+            }
+            if reasons.is_empty() && mech_missing {
+                let legacy = arts.at("legacy_audit_scripts").str_list();
+                reasons.push(if legacy.is_empty() {
+                    "Lacks Rust mechanization: no Rust check is registered.".to_string()
+                } else {
+                    format!(
+                        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ ({}), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet.",
+                        ticked(&legacy)
+                    )
+                });
             }
             "NON_PERFECTED"
         };
@@ -580,9 +591,9 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         audited.push(obj(node));
     }
 
-    let mut unique_py: Vec<String> = nodes.iter().flat_map(|n| n.at("artifacts").at("python_checks").str_list()).collect();
-    unique_py.sort();
-    unique_py.dedup();
+    let mut unique_checks: Vec<String> = nodes.iter().flat_map(|n| n.at("artifacts").at("rust_checks").str_list()).collect();
+    unique_checks.sort();
+    unique_checks.dedup();
     let total_lean_modules = lean_inv.len();
     let total_lean_theorems: i64 = lean_inv.iter().map(|e| e.at("theorems_checked").as_i64().unwrap_or(0)).sum();
     let rust_rs_count = if rust_verified { rust_info.rs_files.len() } else { 0 };
@@ -594,19 +605,20 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     let owed_total = audited.iter().filter(|n| bucket_is(n, "OWED")).count();
     let imagined_total = audited.iter().filter(|n| bucket_is(n, "IMAGINED")).count();
     let open_bridges_total = audited.iter().filter(|n| bucket_is(n, "OWED") && status_is(n, "OPEN_PROOF_OBLIGATION")).count();
-    let owed_with_py = audited.iter().filter(|n| bucket_is(n, "OWED") && mech(n).at("status").as_str() == Some("PRESENT")).count();
+    let owed_with_checks = audited.iter().filter(|n| bucket_is(n, "OWED") && mech(n).at("status").as_str() == Some("PRESENT")).count();
+    let derived_with_checks = audited.iter().filter(|n| bucket_is(n, "DERIVED") && mech(n).at("status").as_str() == Some("PRESENT")).count();
     fc.nodes_with_ungated_checks = audited.iter().filter(|n| mech(n).at("ungated_checks").truthy()).count();
     let total = nodes.len();
 
     let chs_supports = format!(
-        "A strict, deterministic audit of all {total} nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying {} nodes as unconditionally perfected, {} nodes as conditionally perfected, and {} nodes as non-perfected.",
+        "A strict, deterministic audit of all {total} nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying {} nodes as unconditionally perfected, {} nodes as conditionally perfected, and {} nodes as non-perfected.",
         perfected.len(),
         cond_perfected.len(),
         non_perfected.len()
     );
     let chs_does_not = "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.".to_string();
     let chs_narrowest = format!(
-        "All {} perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on {} nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+        "All {} perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on {} nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
         perfected.len(),
         fc.rust_mechanized
     );
@@ -638,8 +650,8 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                 ("facet_counts", fc.to_json()),
                 ("lean_formalized_total_theorems", J::Int(total_lean_theorems)),
                 ("lean_formalized_total_modules", J::from(total_lean_modules)),
-                ("python_unique_check_scripts", J::from(unique_py.len())),
-                ("python_mechanized_nodes_count", J::from(fc.python_verified)),
+                ("unique_rust_checks", J::from(unique_checks.len())),
+                ("nodes_with_rust_checks_count", J::from(fc.checks_present)),
                 ("rust_verified", J::Bool(rust_verified)),
                 ("rust_files_present", J::from(rust_rs_count)),
                 ("rust_mechanized_nodes_count", J::from(fc.rust_mechanized)),
@@ -668,11 +680,11 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     let mut b1 = Vec::new();
     if !anchored.is_empty() {
         b1.push(format!(
-            "A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Python check relies on; the Python implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: {}.",
+            "A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Rust check relies on; the Rust implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: {}.",
             ticked(&anchored)
         ));
         b1.push(String::new());
-        b1.push("For these nodes the generator executed every computational check on its current bytes and records, under `computational_execution` in the JSON, `COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND` with the SHA-256 of the check and of the local modules it imports; a failing check refuses the audit, and a check changed afterwards no longer matches its recorded hash. Every other `python_checks` entry is `COMPUTATIONAL_CHECK_REGISTERED`: listed, not executed by this generator.".into());
+        b1.push("For these nodes the generator executed every computational check on its current bytes and records, under `computational_execution` in the JSON, `COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND` with the SHA-256 of the check and of the local modules it imports; a failing check refuses the audit, and a check changed afterwards no longer matches its recorded hash. Every other `rust_checks` entry is `COMPUTATIONAL_CHECK_REGISTERED`: listed, not executed by this generator.".into());
         b1.push(String::new());
     }
     blocks.insert("@BLOCK1".into(), b1);
@@ -747,11 +759,12 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     v.insert("rust_rs_count", rust_rs_count.to_string());
     v.insert("rust_receipt_rel", RUST_RECEIPT_REL.to_string());
     v.insert("derived_total", derived_total.to_string());
+    v.insert("derived_with_checks", derived_with_checks.to_string());
     v.insert("owed_total", owed_total.to_string());
     v.insert("imagined_total", imagined_total.to_string());
     v.insert("open_bridges_total", open_bridges_total.to_string());
-    v.insert("owed_with_py", owed_with_py.to_string());
-    v.insert("unique_py_count", unique_py.len().to_string());
+    v.insert("owed_with_checks", owed_with_checks.to_string());
+    v.insert("unique_checks_count", unique_checks.len().to_string());
     v.insert("chs_supports", chs_supports);
     v.insert("chs_does_not_support", chs_does_not);
     v.insert("chs_narrowest_defensible_claim", chs_narrowest);
@@ -759,8 +772,8 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     v.insert("fc_lean_verified", fc.lean_verified.to_string());
     v.insert("fc_lean_partial", fc.lean_partial.to_string());
     v.insert("fc_lean_missing", fc.lean_missing.to_string());
-    v.insert("fc_python_verified", fc.python_verified.to_string());
-    v.insert("fc_python_missing", fc.python_missing.to_string());
+    v.insert("fc_checks_present", fc.checks_present.to_string());
+    v.insert("fc_checks_missing", fc.checks_missing.to_string());
     v.insert("fc_gated_nodes", fc.gated_nodes.to_string());
     v.insert("fc_gated_execution_verified", fc.gated_execution_verified.to_string());
     v.insert("fc_rust_mechanized", fc.rust_mechanized.to_string());

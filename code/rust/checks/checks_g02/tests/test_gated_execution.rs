@@ -531,7 +531,7 @@ mod gap_catalog_split {
     fn test_catalog_lists_no_existing_check_as_missing() {
         let catalog = super::catalog();
         for (nid, n) in catalog["nodes"].as_object().unwrap() {
-            let checks = super::string_list(&n["current_coverage"]["python_checks"]);
+            let checks = super::string_list(&n["current_coverage"]["rust_checks"]);
             for key in ["missing_unit_tests", "missing_integration_tests", "missing_end_to_end_tests", "missing_mutation_tests"] {
                 let (_, existing) = split_existing_execution_items(&super::string_list(&n[key]), &checks);
                 assert!(existing.is_empty(), "{nid} {key}: an existing check listed as missing");

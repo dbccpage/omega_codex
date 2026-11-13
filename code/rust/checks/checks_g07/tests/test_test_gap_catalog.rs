@@ -33,7 +33,7 @@ const NODE_FIELDS: &[&str] = &[
     "missing_integration_tests", "missing_end_to_end_tests", "missing_mutation_tests",
 ];
 const COVERAGE_FIELDS: &[&str] = &[
-    "lean_theorems_count", "python_checks", "standalone_python_mechanization", "meta_validation_only",
+    "lean_theorems_count", "rust_checks", "standalone_rust_mechanization", "meta_validation_only",
     "incoming_edge_count", "outgoing_edge_count",
 ];
 const ADV1_FIELDS: &[&str] = &["role", "soundness_critique", "prose_vs_code", "boundaries_and_assumptions"];
@@ -236,8 +236,8 @@ fn census_summary_arithmetic_consistency() {
     assert_eq!(perfected + cond + non, 490);
 
     let meta_only = nodes.values().filter(|x| x["current_coverage"]["meta_validation_only"] == true).count();
-    assert_eq!(n("nodes_missing_standalone_python_mechanization"), meta_only);
-    assert_eq!(n("nodes_missing_standalone_python_mechanization"), 0);
+    assert_eq!(n("nodes_missing_standalone_rust_mechanization"), meta_only);
+    assert_eq!(n("nodes_missing_standalone_rust_mechanization"), 0);
 
     let meta_only_scripts = ["scripts/check_primitive_difference.py", "scripts/check_admission_replay.py"];
     let dag = codex_check_common::dag().unwrap();
@@ -245,11 +245,11 @@ fn census_summary_arithmetic_consistency() {
     for (nid, node) in nodes {
         let dag_node = codex_check_common::dag_nodes(&dag).iter().find(|d| d["id"] == nid.as_str()).unwrap_or_else(|| panic!("{nid} not in DAG"));
         let empty = Vec::new();
-        let py_checks = dag_node["artifacts"]["python_checks"].as_array().unwrap_or(&empty);
+        let py_checks = dag_node["artifacts"]["rust_checks"].as_array().unwrap_or(&empty);
         let cov = &node["current_coverage"];
         assert!(cov["meta_validation_only"] == false, "{nid} still marked meta_validation_only");
         if !py_checks.is_empty() {
-            assert!(cov["standalone_python_mechanization"] == true, "{nid} missing standalone python");
+            assert!(cov["standalone_rust_mechanization"] == true, "{nid} missing standalone Rust mechanization");
             assert!(py_checks.iter().any(|c| !meta_only_scripts.contains(&c.as_str().unwrap_or(""))), "{nid} binds only meta-validation scripts: {py_checks:?}");
         }
         if py_checks.iter().any(|c| c == "tests/test_wdp_earlier_layers_suites.py") {
@@ -258,7 +258,7 @@ fn census_summary_arithmetic_consistency() {
         if py_checks.iter().any(|c| c == "tests/test_wdp_layer6_suites.py") {
             layer6.insert(nid.clone());
         }
-        assert_eq!(cov["python_checks"].as_array().unwrap_or(&empty), py_checks, "{nid} python_checks differ from the DAG");
+        assert_eq!(cov["rust_checks"].as_array().unwrap_or(&empty), py_checks, "{nid} rust_checks differ from the DAG");
     }
     assert_eq!(earlier.len(), 18);
     assert_eq!(layer6.len(), 26);

@@ -22,7 +22,7 @@ impl AuditDeps for Stub {
         Ok(node.at("evidence_class").as_str().map(str::to_string))
     }
     fn execute_computational_checks(&self, _: &J, _: &Path, _: &mut BTreeMap<String, J>) -> Result<Vec<J>, String> {
-        Ok(vec![obj(vec![("check", s("scripts/check_a.py")), ("status", s("COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND"))])])
+        Ok(vec![obj(vec![("check", s("code/rust/checks/k/src/bin/check_a.rs")), ("status", s("COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND"))])])
     }
 }
 
@@ -31,7 +31,7 @@ fn strs(items: &[&str]) -> J {
 }
 
 fn node(id: &str, bucket: &str, status: &str, lean: Option<&str>, checks: &[&str], rust_modules: &[&str]) -> J {
-    let mut arts = vec![("python_checks", strs(checks)), ("doc_refs", strs(&["docs/a.md"])), ("rust_modules", strs(rust_modules))];
+    let mut arts = vec![("rust_checks", strs(checks)), ("doc_refs", strs(&["docs/a.md"])), ("rust_modules", strs(rust_modules))];
     if let Some(m) = lean {
         arts.push(("lean_file", s(format!("lean4/{m}.lean"))));
         arts.push(("lean_module", s(m)));
@@ -54,26 +54,26 @@ fn node(id: &str, bucket: &str, status: &str, lean: Option<&str>, checks: &[&str
 fn fixture(name: &str, extra_title: &str) -> PathBuf {
     let root = std::env::temp_dir().join(format!("checks_g04_tripartite_{}_{name}", std::process::id()));
     let _ = std::fs::remove_dir_all(&root);
-    for dir in ["dag", "docs", "lean4", "scripts", "code/rust/src"] {
+    for dir in ["dag", "docs", "lean4", "code/rust/checks/k/src/bin", "code/rust/src"] {
         std::fs::create_dir_all(root.join(dir)).unwrap();
     }
     for (rel, text) in [
         ("docs/a.md", "prose"),
         ("lean4/A.lean", "theorem t : True := trivial"),
-        ("scripts/check_a.py", "print(1)"),
+        ("code/rust/checks/k/src/bin/check_a.rs", "fn main() {}"),
         ("code/rust/src/a.rs", "pub fn a() {}"),
         ("docs/a_verification.json", r#"{"verified": true, "allowed_axioms": ["propext"]}"#),
     ] {
         std::fs::write(root.join(rel), text).unwrap();
     }
-    let mut a = node("DER-A", "DERIVED", "LEAN4_AND_PYTHON_VERIFIED", Some("A"), &["scripts/check_a.py"], &["code/rust/src/a.rs", "code/rust/src/missing.rs"]);
+    let mut a = node("DER-A", "DERIVED", "LEAN4_AND_RUST_VERIFIED", Some("A"), &["code/rust/checks/k/src/bin/check_a.rs"], &["code/rust/src/a.rs", "code/rust/src/missing.rs"]);
     a.set("title", s(format!("Title of DER-A{extra_title}")));
     let dag = obj(vec![
         (
             "nodes",
             J::Arr(vec![
                 a,
-                node("DER-B", "DERIVED", "DERIVED_CONDITIONALLY", Some("A"), &["scripts/check_a.py"], &["code/rust/src/missing.rs"]),
+                node("DER-B", "DERIVED", "DERIVED_CONDITIONALLY", Some("A"), &["code/rust/checks/k/src/bin/check_a.rs"], &["code/rust/src/missing.rs"]),
                 node("OWE-C", "OWED", "OPEN_PROOF_OBLIGATION", None, &[], &["code/rust/src/a.rs"]),
             ]),
         ),
@@ -105,7 +105,7 @@ fn classification_and_facets_on_a_small_dag() {
     assert!(b.at("non_perfection_reasons").arr()[0].as_str().unwrap().starts_with("Conditional on open bridge obligation(s): OWE-C."));
     let c = node_of(&audit, "OWE-C");
     assert_eq!(c.at("non_perfection_reasons").str_list().len(), 3);
-    assert!(md.contains("| `DER-A` | `CODE-DER-A` | `L0` | `A` | 1 | `scripts/check_a.py` | `docs/a.md` |"));
+    assert!(md.contains("| `DER-A` | `CODE-DER-A` | `L0` | `A` | 1 | `code/rust/checks/k/src/bin/check_a.rs` | `docs/a.md` |"));
     assert!(md.contains("| **Total DAG Nodes** | **3** | 100.0% |"));
     assert!(md.contains("| **Perfected Nodes** | **1** | 33.3% |"));
     assert!(md.ends_with("(Human-readable report)\n"));
@@ -122,10 +122,10 @@ fn rust_modules_on_disk_count_as_rust_mechanization() {
     let mech = |id: &str| node_of(&audit, id).at("facets").at("mechanization").clone();
     // DER-A: one of its two listed paths exists
     assert_eq!(mech("DER-A").at("rust_mechanization"), &obj(vec![("rust_modules", strs(&["code/rust/src/a.rs"]))]));
-    assert_eq!(mech("DER-A").at("language").as_str(), Some("python+rust"));
+    assert_eq!(mech("DER-A").at("language").as_str(), Some("rust"));
     // DER-B: its only listed path is missing
     assert!(mech("DER-B").at("rust_mechanization").is_null());
-    assert_eq!(mech("DER-B").at("language").as_str(), Some("python"));
+    assert_eq!(mech("DER-B").at("language").as_str(), Some("rust"));
     // OWE-C: no check script, but a present Rust module is still reported
     assert_eq!(mech("OWE-C").at("status").as_str(), Some("MISSING"));
     assert_eq!(mech("OWE-C").at("language").as_str(), Some("rust"));
@@ -154,9 +154,9 @@ fn strict_rust_refuses_without_the_kernel_receipt() {
 #[test]
 fn a_missing_registered_check_refuses_the_audit() {
     let root = fixture("missing_check", "");
-    std::fs::remove_file(root.join("scripts/check_a.py")).unwrap();
+    std::fs::remove_file(root.join("code/rust/checks/k/src/bin/check_a.rs")).unwrap();
     let err = build_audit(&root, &Stub { validate: Ok(()) }, &Options::default()).unwrap_err();
-    assert_eq!(err, "Missing python checks for node DER-A: ['scripts/check_a.py']");
+    assert_eq!(err, "Missing Rust checks for node DER-A: ['code/rust/checks/k/src/bin/check_a.rs']");
     std::fs::remove_dir_all(&root).unwrap();
 }
 

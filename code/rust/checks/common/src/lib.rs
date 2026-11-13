@@ -1,6 +1,8 @@
 //! Shared helpers for the repository checks that replaced the Python scripts.
 //! Kept small on purpose: repository root, JSON reading, SHA-256 of files, and the DAG.
 
+pub mod python_port;
+
 use serde_json::Value;
 use sha2::{Digest, Sha256};
 use std::path::{Path, PathBuf};

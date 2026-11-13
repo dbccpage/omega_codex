@@ -14,9 +14,9 @@
 //!   check relies on; the check's implementation is not shown correct in Lean. Witnesses: the
 //!   same Lean receipt conditions, and at least one computational check that exists on disk.
 //!
-//! Check roles. Every entry of the node's check list (`artifacts.python_checks`, the field
-//! name the DAG uses) is a computational check of the node's claim unless its exact path is
-//! declared in CHECK_ROLES as something else. The default is computational wherever the file
+//! Check roles. Every entry of the node's check list (`artifacts.rust_checks`) is a
+//! computational check of the node's claim unless its exact path is declared in CHECK_ROLES
+//! as something else. The default is computational wherever the file
 //! lives, so moving a computation cannot promote a node.
 //!
 //! Execution binding. A computational check listed on a node is only REGISTERED.
@@ -47,14 +47,11 @@ pub const COMPUTATIONAL: &str = "computational";
 pub const DAG_META: &str = "dag_meta";
 pub const LEAN_MUTATION: &str = "lean_mutation";
 /// The DAG field that lists a node's checks.
-pub const CHECKS_FIELD: &str = "python_checks";
+pub const CHECKS_FIELD: &str = "rust_checks";
 /// Declared roles of the checks that are not a computation of a node's claim. Anything not
-/// listed here is COMPUTATIONAL (fail closed). The two `.py` paths are the ones the DAG names
-/// today; the `.rs` path is the port of the second. The port of the first lives in another
-/// crate and has to be added here under its exact path when the DAG is rewired.
-pub const CHECK_ROLES: [(&str, &str); 3] = [
-    ("scripts/check_primitive_difference.py", DAG_META),
-    ("tests/test_ftc_lean_mutations.py", LEAN_MUTATION),
+/// listed here is COMPUTATIONAL (fail closed).
+pub const CHECK_ROLES: [(&str, &str); 2] = [
+    ("code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs", DAG_META),
     ("code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs", LEAN_MUTATION),
 ];
 pub const REGISTERED: &str = "COMPUTATIONAL_CHECK_REGISTERED";
@@ -456,7 +453,7 @@ mod tests {
             "artifacts" => crate::jobj! {
                 "lean_file" => "lean4/A.lean", "lean_module" => "A", "receipt_json" => "docs/a.json",
                 "lean_theorems" => vec!["A.t"],
-                CHECKS_FIELD => vec!["code/rust/checks/k/src/bin/c.rs", "scripts/check_primitive_difference.py"],
+                CHECKS_FIELD => vec!["code/rust/checks/k/src/bin/c.rs", "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"],
             },
         };
         (tmp, node)
@@ -502,7 +499,7 @@ mod tests {
         n.set("evidence_class", FORMALLY_CORRESPONDENT);
         assert!(evidence_class_problems(&n, tmp.path())[0].contains("rests on computational checks ['code/rust/checks/k/src/bin/c.rs']"));
         let mut n = node.clone();
-        n.get_mut("artifacts").unwrap().set(CHECKS_FIELD, vec!["scripts/check_primitive_difference.py"]);
+        n.get_mut("artifacts").unwrap().set(CHECKS_FIELD, vec!["code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"]);
         assert!(evidence_class_problems(&n, tmp.path())[0].contains("needs a computational check script"));
         n.set("evidence_class", FORMALLY_CORRESPONDENT);
         assert_eq!(evidence_class_problems(&n, tmp.path()), Vec::<String>::new());

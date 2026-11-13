@@ -27,9 +27,8 @@
 //! - Auditor policy. The axiom auditor (`code/rust/src/wdp_standalone_calculi/
 //!   axiom_auditor.rs`, the port of the Python auditor) declares its own ALLOWED_AXIOMS,
 //!   read here from its source text, not linked. A Lean module is bound to that auditor
-//!   when some DAG node with that lean_module has a `python_module` or an
-//!   `artifacts.rust_modules` entry in the auditor's directory (or, for the Rust auditor,
-//!   in the Python package it was ported from, which DAG nodes may still name). A node
+//!   when some DAG node with that lean_module has a `rust_module` or an
+//!   `artifacts.rust_modules` entry in the auditor's directory. A node
 //!   that claims excludes:A for such a module while the auditor allows A is reported as
 //!   AUDITOR_WIDER_THAN_CLAIM; it is refused only with `--strict-auditor`.
 //! - A top-level DAG key with a verdict name (verified, status, passed, ...) is refused
@@ -61,8 +60,6 @@ use std::path::{Path, PathBuf};
 
 pub const DEFAULT_DAG: &str = "dag/derivation_dag.json";
 pub const AUDITOR: &str = "code/rust/src/wdp_standalone_calculi/axiom_auditor.rs";
-/// The Python package the Rust auditor was ported from; DAG `python_module` strings name it.
-pub const AUDITOR_LEGACY_PACKAGE: &str = "code/python/src/wdp/standalone_calculi/";
 
 pub const REFUSAL_CODES: [&str; 9] = [
     "CLAIM_SCOPE_EXCEEDS_EVIDENCE",
@@ -355,16 +352,16 @@ pub fn auditor_allowed(path: &Path) -> Option<BTreeSet<String>> {
     None
 }
 
-/// Lean modules bound to the auditor: a node with that lean_module has a `python_module`
+/// Lean modules bound to the auditor: a node with that lean_module has a `rust_module`
 /// or an `artifacts.rust_modules` entry under one of `prefixes`.
 pub fn auditor_modules(nodes: &[J], prefixes: &[&str]) -> BTreeSet<String> {
     let mut out = BTreeSet::new();
     for node in nodes {
         let artifacts = node.g("artifacts");
         let under = |s: &str| prefixes.iter().any(|p| s.starts_with(p));
-        let by_python = matches!(node.g("python_module").as_str(), Some(s) if under(s));
+        let by_module = matches!(node.g("rust_module").as_str(), Some(s) if under(s));
         let by_rust = artifacts.g("rust_modules").str_items().into_iter().any(under);
-        if by_python || by_rust {
+        if by_module || by_rust {
             if let Some(m) = artifacts.g("lean_module").as_str() {
                 if !m.is_empty() {
                     out.insert(m.to_string());
@@ -536,11 +533,7 @@ pub fn check_dag(data: &J, opts: &Options) -> J {
             },
             _ => posix(parent) + "/",
         };
-        let mut prefixes = vec![package.as_str()];
-        if format!("{package}axiom_auditor.rs") == AUDITOR {
-            prefixes.push(AUDITOR_LEGACY_PACKAGE);
-        }
-        bound = auditor_modules(nodes, &prefixes);
+        bound = auditor_modules(nodes, &[package.as_str()]);
     }
     let auditor_name =
         opts.auditor_path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
@@ -753,9 +746,9 @@ pub mod fixture {
                 "lean_inventory": [{"module": "Toy", "theorems_checked": 2}],
                 "nodes": [{"id": "DER-1", "bucket": "DERIVED", "title": "Toy",
                            "statement": "Toy (2 theorems, zero sorry, zero Classical.choice): a toy.",
-                           "python_module": null,
+                           "rust_module": null,
                            "artifacts": {"lean_module": "Toy", "receipt_json": "docs/toy_verification.json",
-                                         "lean_theorems": ["a", "b"], "python_checks": []}}]}"#,
+                                         "lean_theorems": ["a", "b"], "rust_checks": []}}]}"#,
         )
         .expect("fixture dag")
     }
@@ -786,7 +779,7 @@ pub mod fixture {
     }
 
     pub fn auditor_dag() -> J {
-        with_node(&[("python_module", J::s("pkg/toy.py"))])
+        with_node(&[("rust_module", J::s("pkg/toy.rs"))])
     }
 
     #[derive(Clone)]

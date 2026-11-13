@@ -21,7 +21,8 @@
 //!   disk is treated as having standalone executable mechanization, so it is not "meta
 //!   validation only" and does not get the "missing executable property tests" line, even
 //!   when its registered checks are only the two Lean meta-validation runners. The JSON
-//!   keys keep their names (`standalone_python_mechanization`, `python_checks`).
+//!   keys are `standalone_rust_mechanization` and `rust_checks` (the adversary table keeps its
+//!   historical key `standalone_python_mechanization`, which is read as it is).
 //! - The two meta-validation runners are recognised by file stem
 //!   (`check_primitive_difference`, `check_admission_replay`) in any directory and with
 //!   any extension, so a renamed runner path is still meta validation.
@@ -378,7 +379,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         let adv1_c = inp.adv1.get(&nid).unwrap_or(&empty);
         let adv2_c = inp.adv2.get(&nid).unwrap_or(&empty);
         let artifacts = node.g("artifacts");
-        let node_checks: Vec<String> = artifacts.g("python_checks").str_items().into_iter().map(String::from).collect();
+        let node_checks: Vec<String> = artifacts.g("rust_checks").str_items().into_iter().map(String::from).collect();
         let rust = has_rust_modules(node, root);
 
         let mut lists: Vec<Vec<String>> = Vec::new();
@@ -421,10 +422,10 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         if adv2_meta_only {
             vulns.push(J::s(
                 "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; \
-                 no standalone Python numerical simulation or executable calculation.",
+                 no standalone Rust numerical check or executable calculation.",
             ));
         } else if !adv2_standalone {
-            vulns.push(J::s("Mechanization vulnerability: Missing dedicated executable Python property tests."));
+            vulns.push(J::s("Mechanization vulnerability: Missing dedicated executable Rust property tests."));
         }
         let no_admissions = J::Arr(vec![]);
         let admissions = node.get("unpriced_inputs_or_admissions").unwrap_or(&no_admissions);
@@ -450,8 +451,8 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                 "current_coverage",
                 J::obj([
                     ("lean_theorems_count", J::i(artifacts.g("lean_theorems").items().len())),
-                    ("python_checks", artifacts.get("python_checks").cloned().unwrap_or_else(|| J::Arr(vec![]))),
-                    ("standalone_python_mechanization", J::Bool(standalone)),
+                    ("rust_checks", artifacts.get("rust_checks").cloned().unwrap_or_else(|| J::Arr(vec![]))),
+                    ("standalone_rust_mechanization", J::Bool(standalone)),
                     ("meta_validation_only", J::Bool(meta_only)),
                     ("incoming_edge_count", edge("incoming_edge_count")),
                     ("outgoing_edge_count", edge("outgoing_edge_count")),
@@ -473,9 +474,9 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                     (
                         "mechanization_assessment",
                         J::s(if adv2_meta_only {
-                            "Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation."
+                            "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation."
                         } else {
-                            "Has dedicated Python check scripts, but requires assertion hardening and boundary testing."
+                            "Has dedicated Rust checks, but requires assertion hardening and boundary testing."
                         }),
                     ),
                     (
@@ -521,7 +522,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         ("conditionally_perfected_nodes", count_where(&nodes_out, status_is("CONDITIONALLY_PERFECTED"))),
         ("non_perfected_nodes", count_where(&nodes_out, status_is("NON_PERFECTED"))),
         (
-            "nodes_missing_standalone_python_mechanization",
+            "nodes_missing_standalone_rust_mechanization",
             count_where(&nodes_out, |x| x.g("current_coverage").g("meta_validation_only") == &J::Bool(true)),
         ),
         ("zero_assertion_check_scripts_count", J::i(3)),
@@ -630,9 +631,9 @@ pub fn generate_markdown(catalog: &J) -> Result<String, String> {
         pct("non_perfected_nodes")?
     ));
     md.push(format!(
-        "| Nodes Missing Standalone Python Simulation (Meta-Only) | {} | {}% |",
-        c("nodes_missing_standalone_python_mechanization"),
-        pct("nodes_missing_standalone_python_mechanization")?
+        "| Nodes Missing Standalone Rust Mechanization (Meta-Only) | {} | {}% |",
+        c("nodes_missing_standalone_rust_mechanization"),
+        pct("nodes_missing_standalone_rust_mechanization")?
     ));
     md.push(format!("| Zero-Assertion Audit Check Scripts | {} | N/A |", c("zero_assertion_check_scripts_count")));
     md.push(format!("| Total Missing Unit Test Prescriptions | {} | N/A |", c("total_missing_unit_tests")));
@@ -692,11 +693,11 @@ pub fn generate_markdown(catalog: &J) -> Result<String, String> {
                 py_str(n.g("tripartite_status"))
             ));
             md.push(format!(
-                "- **Current Coverage**: {} Lean theorems; Standalone Python: `{}`; Meta-Validation Only: `{}`; Checks: `{}`",
+                "- **Current Coverage**: {} Lean theorems; Standalone Rust: `{}`; Meta-Validation Only: `{}`; Checks: `{}`",
                 py_str(cov.g("lean_theorems_count")),
-                py_bool(cov.g("standalone_python_mechanization")),
+                py_bool(cov.g("standalone_rust_mechanization")),
                 py_bool(cov.g("meta_validation_only")),
-                py_repr(cov.g("python_checks"))
+                py_repr(cov.g("rust_checks"))
             ));
 
             md.push("\n**Key Adversarial Vulnerabilities**:".into());
@@ -773,9 +774,9 @@ pub fn generate_markdown(catalog: &J) -> Result<String, String> {
          - Port `trotter_characteristic_polynomials.py` into `scripts/` or `code/`.\n   \
          - Author dedicated unit tests verifying cyclic trace invariance, response matrix generation, and char poly roots.\n\n\
          3. **Phase 3: WDP Layer 6 Standalone Mechanization (DER-31..DER-56)**\n   \
-         - Develop standalone Python numerical simulation engines for discrete Gauss-Bonnet, cochain transport, \
+         - Develop standalone Rust numerical checks for discrete Gauss-Bonnet, cochain transport, \
          and simplicial cohomology.\n   \
-         - Replace Lean meta-script reliance with dynamic property-based tests in `tests/`.\n\n\
+         - Replace Lean meta-script reliance with property-based tests in `code/rust/checks/`.\n\n\
          4. **Phase 4: Admission Closure and Graph Re-wiring**\n   \
          - Explicitly wire open bridges `OWE-05`, `OWE-06`, and `OWE-10` to downstream consumers.\n   \
          - Propagate conditional bridge debt `OWE-08` from `DER-22` into `DER-49`.\n"

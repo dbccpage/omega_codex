@@ -116,7 +116,7 @@ pub fn register(
             ("claim_type", J::str("SOURCE_RECORD")),
             ("bucket", J::str("DERIVED")),
             ("layer", J::str("6_WDP_CANONICAL_CHAPTER")),
-            ("status_detail", J::str("LEAN4_AND_PYTHON_VERIFIED")),
+            ("status_detail", J::str("LEAN4_AND_RUST_VERIFIED")),
             ("title", J::Str(clean_title(slug))),
             ("statement", J::Str(clean_statement(slug, &thms))),
             ("research_map_refs", strs(&["N14", "RT-07"])),
@@ -124,7 +124,7 @@ pub fn register(
             ("defines_admissions", J::Arr(vec![])),
             ("lean_module", J::str(text(p, "lean_module")?)),
             ("lean_theorems", thms_json),
-            ("python_module", J::str(text(p, "python_oracle")?)),
+            ("rust_module", codex_check_common::python_port::map_kernel_source(&codex_check_common::repo_root(), text(p, "python_oracle")?).map(J::Str).unwrap_or(J::Null)),
             (
                 "artifacts",
                 J::obj(vec![
@@ -132,7 +132,7 @@ pub fn register(
                     ("lean_module", J::Null),
                     ("receipt_json", J::Null),
                     ("lean_theorems", J::Arr(vec![])),
-                    ("python_checks", strs(&["scripts/check_primitive_difference.py"])),
+                    ("rust_checks", strs(&["code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"])),
                     ("doc_refs", strs(&["docs/research_map.md", &format!("{PAPERS_DIR}/{filename}")])),
                 ]),
             ),

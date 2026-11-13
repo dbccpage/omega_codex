@@ -19,7 +19,7 @@
 //!       - Lean imports of every watched Lean file;
 //!       - entries declared in `scripts/local_ci/declared_deps.json`, for dependencies no
 //!         static reading can recover.
-//!   * DAG edge: a node whose lean_file / receipt_json / python_module is in reach selects the
+//!   * DAG edge: a node whose lean_file / receipt_json / rust_module is in reach selects the
 //!     node's checks.
 //!
 //! The reading of Rust is textual (comments and literals are told apart, nothing is type
@@ -50,7 +50,7 @@ pub const EXTRA_CHECK_BINS: &[&str] = &["validate_derivation_dag", "verify_genes
 /// The binary selected on every run (sub-second structural gate).
 pub const ALWAYS_BIN: &str = "validate_derivation_dag";
 /// Key of a node's `artifacts` that lists its checks.
-pub const CHECKS_KEY: &str = "python_checks";
+pub const CHECKS_KEY: &str = "rust_checks";
 
 // ---------------------------------------------------------------- reading Rust source
 
@@ -962,7 +962,7 @@ pub fn select(root: &Path, changed: &[String], run_all: bool, waive: &[String]) 
     let dag: serde_json::Value = serde_json::from_str(&repo.read("dag/derivation_dag.json")).unwrap_or(serde_json::Value::Null);
     for node in dag["nodes"].as_array().into_iter().flatten() {
         let a = &node["artifacts"];
-        let touched: Vec<&str> = [&a["lean_file"], &a["receipt_json"], &node["python_module"]]
+        let touched: Vec<&str> = [&a["lean_file"], &a["receipt_json"], &node["rust_module"]]
             .into_iter()
             .filter_map(|x| x.as_str())
             .filter(|x| !x.is_empty() && reach.contains(*x))

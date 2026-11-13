@@ -279,7 +279,7 @@ fn unearned_promotion_of_open_bridge_obligations_fails_closed() {
                 let n = node(d, bridge);
                 let saved = (n.g("bucket").clone(), n.get("status_detail").cloned());
                 n.set("bucket", J::s("DERIVED"));
-                n.set("status_detail", J::s("LEAN4_AND_PYTHON_VERIFIED"));
+                n.set("status_detail", J::s("LEAN4_AND_RUST_VERIFIED"));
                 saved
             },
             |d, (bucket, status)| {
@@ -303,7 +303,7 @@ fn unearned_promotion_of_conditional_derivations_fails_closed() {
         break_and_recover(
             |d| {
                 let status = node(d, cond).g("status_detail").clone();
-                node(d, cond).set("status_detail", J::s("LEAN4_AND_PYTHON_VERIFIED"));
+                node(d, cond).set("status_detail", J::s("LEAN4_AND_RUST_VERIFIED"));
                 (status, pop_edge(d, bridge, cond))
             },
             |d, (status, (idx, e))| {

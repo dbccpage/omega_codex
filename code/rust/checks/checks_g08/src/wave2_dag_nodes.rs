@@ -10,9 +10,10 @@
 //! this one may not depend on, so this binary refuses to write unless `--write-unvalidated`
 //! is given, and then says that the validator has to be run afterwards.
 //!
-//! The registered nodes list `scripts/check_primitive_difference.py` and
-//! `scripts/check_admission_replay.py` under `python_checks`, as the original registration
-//! did; this module does not decide what those paths become.
+//! The registered nodes list the Rust checks that replaced the two checks the original
+//! registration named (`check_primitive_difference`, `check_admission_replay`) under
+//! `rust_checks`, and under `rust_module` the kernel port of the Python oracle the paper names
+//! (see `codex_check_common::python_port`).
 
 use crate::pyjson::J;
 use codex_check_common::repo_path;
@@ -114,7 +115,7 @@ pub fn build() -> Result<(Vec<J>, Vec<J>), String> {
             "claim_type" => "SOURCE_RECORD",
             "bucket" => "DERIVED",
             "layer" => "6_WDP_CANONICAL_CHAPTER",
-            "status_detail" => "LEAN4_AND_PYTHON_VERIFIED",
+            "status_detail" => "LEAN4_AND_RUST_VERIFIED",
             "title" => title,
             "statement" => statement,
             "research_map_refs" => vec!["N14", "RT-07"],
@@ -122,13 +123,13 @@ pub fn build() -> Result<(Vec<J>, Vec<J>), String> {
             "defines_admissions" => Vec::<String>::new(),
             "lean_module" => get("lean_module"),
             "lean_theorems" => theorem_list(&content),
-            "python_module" => get("python_oracle"),
+            "rust_module" => codex_check_common::python_port::map_kernel_source(&codex_check_common::repo_root(), &get("python_oracle")).map(J::from).unwrap_or(J::Null),
             "artifacts" => crate::jobj! {
                 "lean_file" => J::Null,
                 "lean_module" => J::Null,
                 "receipt_json" => J::Null,
                 "lean_theorems" => Vec::<String>::new(),
-                "python_checks" => vec!["scripts/check_primitive_difference.py", "scripts/check_admission_replay.py"],
+                "rust_checks" => vec!["code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs", "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs"],
                 "doc_refs" => vec!["docs/research_map.md".to_string(), format!("dag/derivations/06_wdp/{paper_name}")],
             },
         });

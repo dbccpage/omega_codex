@@ -14,6 +14,7 @@
 use crate::pyjson::J;
 use crate::source::Source;
 use crate::textscan::{find_phrase, find_phrases};
+use codex_check_common::python_port::{map_check, map_kernel_source};
 use std::collections::{HashMap, HashSet};
 
 pub const DAG_REL: &str = "dag/derivation_dag.json";
@@ -204,9 +205,14 @@ struct Chapter<'a> {
 
 fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
     let (rec_rel, source, theorems) = receipts.of(c.module)?;
-    let mut checks = vec!["scripts/check_primitive_difference.py".to_string(), "scripts/check_wave2_and_po.py".to_string()];
-    checks.extend(c.extra_checks);
-    Ok(J::obj(vec![
+    let root = receipts.src.root();
+    let mut legacy = vec!["scripts/check_primitive_difference.py".to_string(), "scripts/check_wave2_and_po.py".to_string()];
+    legacy.extend(c.extra_checks);
+    let checks = rust_checks_of(root, &legacy)?;
+    // the input tables name the Python module a node was checked against; the node names its port
+    let rust_module = map_kernel_source(root, c.python_module);
+    let has_module = rust_module.is_some();
+    let mut node = J::obj(vec![
         ("id", J::s(c.id)),
         ("code", J::s(c.code)),
         ("uuid", J::s(c.uuid)),
@@ -216,7 +222,7 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
         ("claim_type", J::s(c.claim_type)),
         ("bucket", J::s("DERIVED")),
         ("layer", J::s(c.layer)),
-        ("status_detail", J::s("LEAN4_AND_PYTHON_VERIFIED")),
+        ("status_detail", J::s("LEAN4_AND_RUST_VERIFIED")),
         ("title", J::Str(c.title)),
         ("statement", J::Str(c.statement)),
         ("research_map_refs", J::strs(&c.refs)),
@@ -224,7 +230,7 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
         ("defines_admissions", J::Arr(Vec::new())),
         ("lean_module", J::s(c.module)),
         ("lean_theorems", J::strs(&theorems)),
-        ("python_module", J::s(c.python_module)),
+        ("rust_module", rust_module.map(|m| J::Str(m)).unwrap_or(J::Null)),
         (
             "artifacts",
             J::obj(vec![
@@ -232,11 +238,16 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
                 ("lean_module", J::s(c.module)),
                 ("receipt_json", J::Str(rec_rel)),
                 ("lean_theorems", J::strs(&theorems)),
-                ("python_checks", J::strs(&checks)),
+                ("rust_checks", J::strs(&checks)),
                 ("doc_refs", J::strs(&["docs/research_map.md".to_string(), c.doc_rel])),
             ]),
         ),
-    ]))
+    ]);
+    // a module whose functions were not ported has no Rust module to name
+    if !has_module {
+        node.remove("rust_module");
+    }
+    Ok(node)
 }
 
 fn owe01_edge(nid: &str) -> J {
@@ -525,7 +536,7 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         ("id", J::s("DER-86")),
         ("code", J::s("OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED")),
         ("bucket", J::s("DERIVED")),
-        ("status_detail", J::s("LEAN4_AND_PYTHON_VERIFIED")),
+        ("status_detail", J::s("LEAN4_AND_RUST_VERIFIED")),
         ("layer", J::s("1_MINIMAL_CHAIN_CORE")),
         (
             "title",
@@ -546,8 +557,11 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
                 ("receipt_json", J::Str(occ_rec)),
                 ("lean_theorems", J::strs(&occ_theorems)),
                 (
-                    "python_checks",
-                    J::strs(&["scripts/check_primitive_difference.py", "tests/test_occurrence_ladder_mutations.py"]),
+                    "rust_checks",
+                    J::strs(&rust_checks_of(
+                        src.root(),
+                        &["scripts/check_primitive_difference.py".to_string(), "tests/test_occurrence_ladder_mutations.py".to_string()],
+                    )?),
                 ),
                 ("doc_refs", J::strs(&["docs/occurrence_ladder.md", "docs/research_map.md"])),
             ]),
@@ -763,4 +777,17 @@ mod tests {
         let h = Hygiene::from_inputs(&inputs);
         assert_eq!(h.sanitize("It proves X. Clearly improves.").unwrap(), "It establishes X. Established improves.");
     }
+}
+
+/// The Rust checks that replaced the Python checks named in the input tables, in order and
+/// without duplicates; an entry with no Rust replacement is an error.
+fn rust_checks_of(root: &std::path::Path, legacy: &[String]) -> Result<Vec<String>, String> {
+    let mut out: Vec<String> = Vec::new();
+    for py in legacy {
+        let rs = map_check(root, py)?.ok_or_else(|| format!("{py}: no Rust check replaces it"))?;
+        if !out.contains(&rs) {
+            out.push(rs);
+        }
+    }
+    Ok(out)
 }

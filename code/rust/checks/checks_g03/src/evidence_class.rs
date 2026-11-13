@@ -17,18 +17,18 @@ pub const LEAN_MUTATION: &str = "lean_mutation";
 /// Declared roles of the checks that are not a computation of a node's claim. Anything not
 /// listed is COMPUTATIONAL (fail closed), wherever the file lives.
 pub const CHECK_ROLES: [(&str, &str); 2] = [
-    ("scripts/check_primitive_difference.py", DAG_META),
-    ("tests/test_ftc_lean_mutations.py", LEAN_MUTATION),
+    ("code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs", DAG_META),
+    ("code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs", LEAN_MUTATION),
 ];
 
 pub fn check_role(path: &str) -> &'static str {
     CHECK_ROLES.iter().find(|(p, _)| *p == path).map(|(_, r)| *r).unwrap_or(COMPUTATIONAL)
 }
 
-/// The entries of `artifacts.python_checks` whose role is computational.
+/// The entries of `artifacts.rust_checks` whose role is computational.
 pub fn computational_checks(node: &J) -> Vec<String> {
     node.g("artifacts")
-        .g("python_checks")
+        .g("rust_checks")
         .items()
         .iter()
         .filter_map(|c| match c.as_str() {

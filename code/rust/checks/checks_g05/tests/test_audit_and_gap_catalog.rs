@@ -232,7 +232,7 @@ fn catalog_of_the_current_dag_is_consistent() {
     // a node is never both standalone and meta-only, and a node with existing Rust modules is standalone
     for (dag_node, (id, e)) in dag.g("nodes").items().iter().zip(nodes) {
         let cov = e.g("current_coverage");
-        let standalone = cov.g("standalone_python_mechanization") == &J::Bool(true);
+        let standalone = cov.g("standalone_rust_mechanization") == &J::Bool(true);
         assert!(!(standalone && cov.g("meta_validation_only") == &J::Bool(true)), "{id}");
         if cat::has_rust_modules(dag_node, &root) {
             assert!(standalone, "{id}");

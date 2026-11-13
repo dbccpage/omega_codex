@@ -90,11 +90,12 @@ fn pinned_classes() {
 #[test]
 fn check_roles_are_declared_not_inferred_from_directory() {
     // a computation moved out of scripts/ is still a computation
-    assert_eq!(check_role("tests/test_check_ftc_python_slices.py"), COMPUTATIONAL);
     assert_eq!(check_role(MOVED_COMPUTATION), COMPUTATIONAL);
-    assert_eq!(check_role("audit/anything.py"), COMPUTATIONAL);
-    assert_eq!(check_role("scripts/check_primitive_difference.py"), DAG_META);
-    assert_eq!(check_role("tests/test_ftc_lean_mutations.py"), LEAN_MUTATION);
+    assert_eq!(check_role("code/rust/checks/checks_g05/src/bin/anything.rs"), COMPUTATIONAL);
+    assert_eq!(check_role("code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"), DAG_META);
+    assert_eq!(check_role("code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"), LEAN_MUTATION);
+    // a former Python path has no declared role any more
+    assert_eq!(check_role("scripts/check_primitive_difference.py"), COMPUTATIONAL);
 }
 
 #[test]
@@ -103,7 +104,7 @@ fn computation_moved_to_tests_cannot_promote() {
     refused(
         |d| {
             node_by_code(d, ANCHORED).set("evidence_class", J::s(FORMALLY_CORRESPONDENT));
-            artifacts(d, ANCHORED).set("python_checks", J::strs(&[MOVED_COMPUTATION]));
+            artifacts(d, ANCHORED).set("rust_checks", J::strs(&[MOVED_COMPUTATION]));
         },
         "rests on computational checks",
     );
@@ -111,7 +112,7 @@ fn computation_moved_to_tests_cannot_promote() {
 
 #[test]
 fn formal_with_any_extra_computation_refused() {
-    refused(|d| list(artifacts(d, FORMAL), "python_checks").push(J::s(MOVED_COMPUTATION)), "rests on computational checks");
+    refused(|d| list(artifacts(d, FORMAL), "rust_checks").push(J::s(MOVED_COMPUTATION)), "rests on computational checks");
 }
 
 #[test]
@@ -137,7 +138,7 @@ fn stale_receipt_hash_refused_in_schema() {
                 ("lean_module", J::s("Fake")),
                 ("receipt_json", J::s("receipt.json")),
                 ("lean_theorems", J::strs(&["bogus"])),
-                ("python_checks", J::Arr(vec![])),
+                ("rust_checks", J::Arr(vec![])),
             ]),
         ),
     ]);
@@ -215,7 +216,7 @@ fn no_lean_theorems_refused() {
 #[test]
 fn anchored_without_computation_refused() {
     refused(
-        |d| list(artifacts(d, ANCHORED), "python_checks").retain(|c| c.as_str().is_some_and(|p| check_role(p) != COMPUTATIONAL)),
+        |d| list(artifacts(d, ANCHORED), "rust_checks").retain(|c| c.as_str().is_some_and(|p| check_role(p) != COMPUTATIONAL)),
         "needs a computational check",
     );
 }

@@ -52,12 +52,12 @@ impl Summary {
             ("requires_admission_edges", n(self.requires_admission_edges)),
             ("lean_modules_verified", n(self.lean_modules_verified)),
             ("total_lean_theorems", J::int(self.total_lean_theorems)),
-            ("python_checks_executed", n(self.checks_executed)),
+            ("rust_checks_executed", n(self.checks_executed)),
             (
-                "python_checks_with_skipped_tests",
+                "rust_checks_with_skipped_tests",
                 J::Obj(self.checks_with_skipped_tests.iter().map(|(k, v)| (k.clone(), n(*v))).collect()),
             ),
-            ("python_checks_executed_without_skips", n(self.checks_executed_without_skips)),
+            ("rust_checks_executed_without_skips", n(self.checks_executed_without_skips)),
         ])
     }
 }
@@ -534,13 +534,23 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             }
         }
 
-        let checks = str_list(artifacts.g("python_checks")).unwrap_or_default();
+        let checks = str_list(artifacts.g("rust_checks")).unwrap_or_default();
         for check_rel in &checks {
+            if !(check_rel.starts_with("code/rust/") && check_rel.ends_with(".rs")) {
+                return Err(format!("Node {nid} lists a rust_check that is not a Rust source under code/rust: {check_rel}"));
+            }
             if !memo.is_file(check_rel) {
-                return Err(format!("Node {nid} references missing python_check: {check_rel}"));
+                return Err(format!("Node {nid} references missing rust_check: {check_rel}"));
             }
             if seen_checks.insert(check_rel.clone()) {
                 all_checks.push(check_rel.clone());
+            }
+        }
+        // legacy_audit_scripts: historical Python records under audit/, kept unchanged and
+        // never run. Optional; when present each entry must be an existing file under audit/.
+        for rel in str_list(artifacts.g("legacy_audit_scripts")).unwrap_or_default() {
+            if !rel.starts_with("audit/") || !memo.is_file(&rel) {
+                return Err(format!("Node {nid} references a legacy_audit_script that is not a file under audit/: {rel}"));
             }
         }
         for doc_rel in str_list(artifacts.g("doc_refs")).unwrap_or_default() {
@@ -571,7 +581,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             let has_lean = lean_file.truthy() && lean_theorems.truthy() && receipt_json.truthy();
             if !(has_lean || !checks.is_empty()) {
                 return Err(format!(
-                    "DERIVED node {nid} must bind to verified Lean theorems or Python check scripts"
+                    "DERIVED node {nid} must bind to verified Lean theorems or Rust checks"
                 ));
             }
             if !adm_ids.iter().any(|a| a == "S0_lean_core_host") {
@@ -870,14 +880,17 @@ pub enum Runner {
 /// The Rust target that carries a listed check, or `None` when there is none.
 ///
 /// A path `code/rust/checks/<package>/src/bin/<name>.rs` or `.../tests/<name>.rs` names its
-/// target directly. A legacy entry `scripts/<name>.py` or `tests/<name>.py` is looked up by
-/// file stem among the check crates (a binary for `scripts/`, a test target for `tests/`).
-/// No interpreter is ever started: a listed check without a Rust target is an error for the
-/// caller.
+/// target directly. A path `code/rust/tests/...rs` is a test target of the kernel crate
+/// `omega_codex_kernels`, named by the `[[test]]` entry of `code/rust/Cargo.toml` whose
+/// `path` it is. Anything else (a `.py` path in particular) has no runner: no interpreter is
+/// ever started, and a listed check without a Rust target is an error for the caller.
 pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
     let parts: Vec<&str> = check_rel.split('/').collect();
     let stem = |file: &str| file.rsplit_once('.').map(|(s, _)| s.to_string()).unwrap_or_else(|| file.to_string());
-    if parts.len() >= 6 && parts[..3] == ["code", "rust", "checks"] && check_rel.ends_with(".rs") {
+    if !check_rel.ends_with(".rs") {
+        return None;
+    }
+    if parts.len() >= 6 && parts[..3] == ["code", "rust", "checks"] {
         let package = parts[3].to_string();
         return match &parts[4..] {
             ["src", "bin", file] => Some(Runner::Bin { package, name: stem(file) }),
@@ -885,21 +898,53 @@ pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
             _ => None,
         };
     }
-    let (sub, is_bin) = match parts.as_slice() {
-        ["scripts", file] if file.ends_with(".py") => (format!("src/bin/{}.rs", stem(file)), true),
-        ["tests", file] if file.ends_with(".py") => (format!("tests/{}.rs", stem(file)), false),
-        _ => return None,
+    let in_crate = check_rel.strip_prefix("code/rust/")?;
+    if !in_crate.starts_with("tests/") {
+        return None;
+    }
+    let manifest = std::fs::read_to_string(root.join("code/rust/Cargo.toml")).ok()?;
+    kernel_test_name(&manifest, in_crate).map(|name| Runner::Test { package: KERNEL_PACKAGE.into(), name })
+}
+
+/// The package name of the kernel crate in `code/rust`.
+pub const KERNEL_PACKAGE: &str = "omega_codex_kernels";
+
+/// The name of the `[[test]]` target of a Cargo manifest whose `path` is `path`.
+pub fn kernel_test_name(manifest: &str, path: &str) -> Option<String> {
+    let value = |line: &str, key: &str| -> Option<String> {
+        let rest = line.trim().strip_prefix(key)?.trim_start().strip_prefix('=')?.trim();
+        rest.strip_prefix('"').and_then(|r| r.strip_suffix('"')).map(str::to_string)
     };
-    let name = stem(parts[1]);
-    let mut crates: Vec<String> = std::fs::read_dir(root.join("code/rust/checks"))
-        .ok()?
-        .filter_map(|e| e.ok())
-        .filter(|e| e.path().join(&sub).is_file())
-        .map(|e| e.file_name().to_string_lossy().into_owned())
-        .collect();
-    crates.sort();
-    let package = crates.into_iter().next()?;
-    Some(if is_bin { Runner::Bin { package, name } } else { Runner::Test { package, name } })
+    let (mut in_test, mut name, mut found) = (false, None::<String>, None::<String>);
+    let flush = |name: &mut Option<String>, found: &mut Option<String>| -> Option<String> {
+        let r = if found.as_deref() == Some(path) { name.clone() } else { None };
+        *name = None;
+        *found = None;
+        r
+    };
+    for line in manifest.lines() {
+        let t = line.trim();
+        if t.starts_with('[') {
+            if in_test {
+                if let Some(n) = flush(&mut name, &mut found) {
+                    return Some(n);
+                }
+            }
+            in_test = t == "[[test]]";
+            continue;
+        }
+        if in_test {
+            if let Some(v) = value(t, "name") {
+                name = Some(v);
+            } else if let Some(v) = value(t, "path") {
+                found = Some(v);
+            }
+        }
+    }
+    if in_test {
+        return flush(&mut name, &mut found);
+    }
+    None
 }
 
 pub struct CheckRun {
@@ -980,5 +1025,24 @@ mod tests {
             Some(Runner::Test { package: "checks_g03".into(), name: "test_cf_negative_mass".into() })
         );
         assert_eq!(resolve_runner(root, "audit/x.py"), None);
+    }
+
+    #[test]
+    fn kernel_test_targets_by_manifest_path() {
+        let manifest = "[package]
+name = \"k\"
+
+[[test]]
+name = \"port_wdp\"
+path = \"tests/port/wdp.rs\"
+
+[[test]]
+path = \"tests/port/po.rs\"
+name = \"port_po\"
+";
+        assert_eq!(kernel_test_name(manifest, "tests/port/wdp.rs").as_deref(), Some("port_wdp"));
+        assert_eq!(kernel_test_name(manifest, "tests/port/po.rs").as_deref(), Some("port_po"));
+        assert_eq!(kernel_test_name(manifest, "tests/port/none.rs"), None);
+        assert_eq!(resolve_runner(Path::new("/nowhere"), "scripts/check_cf_negative_mass.py"), None);
     }
 }

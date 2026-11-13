@@ -133,7 +133,7 @@ fn missing_research_map_ref_fails_closed() {
 fn missing_artifact_files_fail_closed() {
     let cases = [
         ("lean_file", J::s("lean4/NonExistent.lean")),
-        ("python_checks", J::strs(&["scripts/nonexistent_check.py"])),
+        ("rust_checks", J::strs(&["scripts/nonexistent_check.py"])),
         ("doc_refs", J::strs(&["docs/nonexistent_doc.md"])),
     ];
     for (field, bad_val) in cases {
