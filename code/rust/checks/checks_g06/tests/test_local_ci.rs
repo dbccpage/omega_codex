@@ -649,16 +649,27 @@ fn list_of(gate: &[(String, Toml)], key: &str) -> Vec<String> {
     }
 }
 
-/// Per PR, exactly the Rust build and the Lean build are REQUIRED.
+/// Required gates cover the workspace builds and the Fisher test compilation.
 #[test]
-fn required_gates_are_exactly_rust_and_lean_builds() {
+fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let gates = load_gates();
     let required: Vec<&Vec<(String, Toml)>> = gates.iter().filter(|g| text_of(g, "disposition") == "REQUIRED").collect();
     let mut ids: Vec<String> = required.iter().map(|g| text_of(g, "id")).collect();
     ids.sort();
-    assert_eq!(ids, ["lean_build", "rust_build"]);
+    assert_eq!(ids, ["lean_build", "rust_build", "rust_fisher_check_tests_build"]);
     let by_id = |id: &str| *required.iter().find(|g| text_of(g, "id") == id).unwrap();
-    assert_eq!(list_of(by_id("rust_build"), "run").join(" "), "cargo build --manifest-path code/rust/Cargo.toml");
+    assert_eq!(
+        list_of(by_id("rust_build"), "run").join(" "),
+        "cargo build --offline --manifest-path code/rust/Cargo.toml --workspace"
+    );
+    let fisher = by_id("rust_fisher_check_tests_build");
+    assert_eq!(
+        list_of(fisher, "run").join(" "),
+        concat!("cargo test --offline --manifest-path code/rust/Cargo.toml ",
+            "-p checks_g07 -p checks_g09 --test test_check_discrete_fisher ",
+            "--test test_discrete_fisher_mutations --no-run")
+    );
+    assert!(list_of(fisher, "paths").contains(&"lean4/WitnessedDifference/DiscreteFisher.lean".to_string()));
     assert_eq!(list_of(by_id("lean_build"), "run").join(" "), "lake build");
     assert!(list_of(by_id("lean_build"), "paths").contains(&"lean-toolchain".to_string()));
 }

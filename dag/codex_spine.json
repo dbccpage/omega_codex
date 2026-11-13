@@ -29,7 +29,7 @@
       "exit_test": "Counting and the naturals recovered from succession of occurrences, with the composition law priced.",
       "status": "PARTLY_MET",
       "forced": "Given a step rule: no-return and growth bounds, retention as greatest bisimulation, exact reachability by additions, Grothendieck completion of a cancellative count (DER-18, DER-35, DER-149, DER-60); and the naturals characterised: a structure whose step is injective, whose origin is fresh and which satisfies induction is the naturals up to unique correspondence, each clause priced by a countermodel, addition forced by the step with each law priced, and counting the count of occurrences (DER-500).",
-      "admitted": "The composition law and the retention axis (OWE-03), an unfreezing mechanism (OWE-04), and every step rule, which is supplied and not generated (OWE-07, OWE-13).",
+      "admitted": "The composition law and the retention axis (OWE-03), an unfreezing mechanism (OWE-04), and every step rule, which is supplied and not generated (OWE-07, OWE-13). Finite path sums also take amplitude addition and its laws as a supplied input (OWE-118).",
       "missing": "A step that is not supplied: no node derives that anything happens next (OWE-07). The naturals are characterised, not constructed from the Codex alone: host Nat still indexes iteration and host List carries histories (OWE-250), and recursion and the sum are relations, not functions (OWE-251)."
     },
     {
@@ -622,6 +622,9 @@
     "DER-702": "R7",
     "DER-703": "R7",
     "DER-337": "B-BRANCH",
-    "OWE-117": "B-BRANCH"
+    "OWE-117": "B-BRANCH",
+    "DER-343": "R3",
+    "DER-344": "R3",
+    "OWE-118": "R3"
   }
 }
