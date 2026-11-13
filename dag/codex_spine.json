@@ -47,10 +47,10 @@
       "name": "Presentation",
       "about": "Presentations, compressed presentations, emission, quotients and normal forms.",
       "exit_test": "For two presentations of one thing, sameness is decided or the price of deciding it is stated.",
-      "status": "PARTLY_MET",
-      "forced": "Coarsest behavioural quotient (DER-39), congruence completion as initial (DER-40), Newman's lemma and normal-form quotient (DER-89), faithful representation transport (DER-41).",
+      "status": "MET_FOR_FINITE",
+      "forced": "Coarsest behavioural quotient (DER-39), congruence completion as initial (DER-40), Newman's lemma and normal-form quotient (DER-89), faithful representation transport (DER-41); for finite presentations, a finite context list and decidable readout equality, sameness decided by refinement, stable within n*m - 1 rounds with any difference on a word shorter than n*m (DER-600).",
       "admitted": "The carrier of each presentation and its observer; completions and limits (OWE-10, OWE-47, OWE-48, OWE-49).",
-      "missing": "A single definition of presentation, compressed presentation and emission that these nodes share. Each node carries its own."
+      "missing": "For the exit test on finite presentations, nothing. Qualifications: the lookup figure is a supplied accounting expression (lookupBudget, price_total), not a measured count or runtime result; no lower bound on the n*m price; the coarsest-compression theorem takes a section as data. Infinite presentations are not decided. Completions and limits stay admitted (OWE-10, OWE-47, OWE-48, OWE-49)."
     },
     {
       "key": "R6",
@@ -595,6 +595,7 @@
     "DER-262": "B-PHYS",
     "DER-263": "B-PHYS",
     "DER-336": "R4",
-    "OWE-116": "R4"
+    "OWE-116": "R4",
+    "DER-600": "R5"
   }
 }

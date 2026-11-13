@@ -3389,6 +3389,20 @@
     "WitnessedDifference.ClassicalCorner"
    ],
    "receipt": "docs/wdp_shadow_phase_blind_descent_verification.json"
+  },
+  {
+   "module": "OmegaCodex.Presentation",
+   "namespace": "OmegaCodex.Presentation.",
+   "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "imports": [
+    "WitnessedDifference.BehavioralQuotient",
+    "WitnessedDifference.LocalToGlobalConfluence",
+    "WitnessedDifference.FiniteDistinction"
+   ],
+   "receipt": "docs/omega_codex_presentation_verification.json"
   }
  ]
 }

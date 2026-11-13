@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 490 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 395 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 89 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 491 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 396 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 89 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 395 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 396 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 85 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 64 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 490,
-    "perfected_count": 395,
+    "total_nodes": 491,
+    "perfected_count": 396,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 89,
     "bucket_counts": {
-      "DERIVED": 411,
+      "DERIVED": 412,
       "OWED": 69,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 410,
+      "lean_verified": 411,
       "lean_partial": 3,
       "lean_missing": 77,
-      "checks_present": 411,
+      "checks_present": 412,
       "checks_missing": 79,
       "gated_nodes": 145,
       "gated_execution_verified": 0,
       "gated_recorded_under_python": 145,
-      "rust_mechanized": 42,
-      "prose_documented": 490,
+      "rust_mechanized": 85,
+      "prose_documented": 491,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 411
+      "nodes_with_ungated_checks": 412
     },
-    "lean_formalized_total_theorems": 8805,
-    "lean_formalized_total_modules": 298,
-    "unique_rust_checks": 232,
-    "nodes_with_rust_checks_count": 411,
+    "lean_formalized_total_theorems": 8871,
+    "lean_formalized_total_modules": 299,
+    "unique_rust_checks": 233,
+    "nodes_with_rust_checks_count": 412,
     "rust_verified": true,
-    "rust_files_present": 550,
-    "rust_mechanized_nodes_count": 42
+    "rust_files_present": 573,
+    "rust_mechanized_nodes_count": 85
   },
   "perfected_nodes": [
     "DER-52",
@@ -447,7 +447,8 @@
     "DER-261",
     "DER-262",
     "DER-263",
-    "DER-336"
+    "DER-336",
+    "DER-600"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -4927,7 +4928,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/pair_transport.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5117,7 +5122,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/behavioral.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5209,7 +5218,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/reflection.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5308,7 +5321,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/faithful.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5580,7 +5597,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/genesis.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -7886,7 +7907,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/adapters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -8612,7 +8637,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/constraints.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -8707,7 +8736,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/dyadic.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -12800,7 +12833,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/faithful.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -13418,7 +13455,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -13630,7 +13671,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -13842,7 +13887,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -14482,7 +14531,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -16874,6 +16927,9 @@
               "code/rust/tests/integration/test_wdp_po_integration.rs",
               "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
               "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ],
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
             ]
           }
         },
@@ -16955,7 +17011,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -17035,7 +17095,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -19910,7 +19974,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/pair_transport.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20529,7 +20597,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/genesis.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20607,7 +20679,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/adapters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20688,7 +20764,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/adapters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20788,7 +20868,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/adapters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -21162,7 +21246,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/protected.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -21237,7 +21325,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/protected.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -21312,7 +21404,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/protected.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -21392,7 +21488,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/protected.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -22335,7 +22435,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/faithful.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -22434,7 +22538,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/constraints.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -22528,7 +22636,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -22624,7 +22736,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/component.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -23011,7 +23127,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/dyadic.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -23087,7 +23207,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/dyadic.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -23196,7 +23320,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -23399,7 +23527,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/component.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -24337,7 +24469,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/reflection.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -26406,7 +26542,11 @@
             "code/rust/tests/port/standalone_calculi.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -26629,7 +26769,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_occurrence_ladder_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_occurrence_ladder_mutations.py",
@@ -26741,7 +26881,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_identification_obstruction_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_identification_obstruction_mutations.py",
@@ -26928,7 +27068,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_pair_excess_cost_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_pair_excess_cost_mutations.py",
@@ -27041,7 +27181,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_local_to_global_confluence_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_local_to_global_confluence_mutations.py",
@@ -27054,7 +27194,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/rewriting.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -27141,7 +27285,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_apartness_schema_prices_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_apartness_schema_prices_mutations.py",
@@ -27258,7 +27402,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_general_boundary_cancellation_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_general_boundary_cancellation_mutations.py",
@@ -27361,7 +27505,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_requirement_channel_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_requirement_channel_mutations.py",
@@ -27466,7 +27610,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_admission_acyclicity_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_admission_acyclicity_mutations.py",
@@ -27574,7 +27718,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_cabello_parity_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_cabello_parity_mutations.py",
@@ -27749,7 +27893,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_obstruction_readings_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_obstruction_readings_mutations.py",
@@ -27870,7 +28014,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_obstruction_protocol_witnesses_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_obstruction_protocol_witnesses_mutations.py",
@@ -28145,7 +28289,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_gauge_cost_distance_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_gauge_cost_distance_mutations.py",
@@ -28259,7 +28403,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_triangle_blindness_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_triangle_blindness_mutations.py",
@@ -28389,7 +28533,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_two_relation_change_cost_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_two_relation_change_cost_mutations.py",
@@ -28528,7 +28672,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_local_strategy_capacity_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_local_strategy_capacity_mutations.py",
@@ -28681,7 +28825,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_family_knowledge_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_family_knowledge_mutations.py",
@@ -28796,7 +28940,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_pointed_initiality_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_pointed_initiality_mutations.py",
@@ -29032,7 +29176,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_nine_readings_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_nine_readings_mutations.py",
@@ -29142,7 +29286,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_rule_coverage_blindness_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_rule_coverage_blindness_mutations.py",
@@ -29296,7 +29440,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_regime4_renaming_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_regime4_renaming_mutations.py",
@@ -29499,7 +29643,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_rung_iso_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_rung_iso_mutations.py",
@@ -29634,7 +29778,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_discrete_noether_ladder_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_discrete_noether_ladder_mutations.py",
@@ -29737,7 +29881,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_diagonal_flip_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_diagonal_flip_mutations.py",
@@ -29863,7 +30007,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_observer_redundancy_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_observer_redundancy_mutations.py",
@@ -29980,7 +30124,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_observer_visibility_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_observer_visibility_mutations.py",
@@ -30099,7 +30243,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_phase_multiplicity_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_phase_multiplicity_mutations.py",
@@ -30213,7 +30357,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_horn_soundness_transfer_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_horn_soundness_transfer_mutations.py",
@@ -30320,7 +30464,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_finite_commutator_trace_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_finite_commutator_trace_mutations.py",
@@ -30454,7 +30598,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_cycle_l1_minimum_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_cycle_l1_minimum_mutations.py",
@@ -30568,7 +30712,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_po_dual_witness_general_certificate_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_po_dual_witness_general_certificate_mutations.py",
@@ -30684,7 +30828,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_context_parity_certificates_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_context_parity_certificates_mutations.py",
@@ -30800,7 +30944,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_action_sufficiency_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_action_sufficiency_mutations.py",
@@ -30904,7 +31048,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_universal_image_descent_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_universal_image_descent_mutations.py",
@@ -30917,7 +31061,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -31024,7 +31172,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_representative_calibration_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_representative_calibration_mutations.py",
@@ -31135,7 +31283,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_po_curvature_cochain_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_po_curvature_cochain_mutations.py",
@@ -31244,7 +31392,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_tolerance_holonomy_bound_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_tolerance_holonomy_bound_mutations.py",
@@ -31373,7 +31521,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_probe_acquisition_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_probe_acquisition_mutations.py",
@@ -31500,7 +31648,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_scoped_authorization_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_scoped_authorization_mutations.py",
@@ -31640,7 +31788,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_regime4_uncollapse_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_regime4_uncollapse_mutations.py",
@@ -31768,7 +31916,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_path_dependent_cost_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_path_dependent_cost_mutations.py",
@@ -31903,7 +32051,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_prefix_threads_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_prefix_threads_mutations.py",
@@ -32037,7 +32185,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_simulation_cycle_collapse_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_simulation_cycle_collapse_mutations.py",
@@ -32181,7 +32329,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_footprint_commutation_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_footprint_commutation_mutations.py",
@@ -32303,7 +32451,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_cancellation_certificate_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_cancellation_certificate_mutations.py",
@@ -32424,7 +32572,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_family_closure_naturality_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_family_closure_naturality_mutations.py",
@@ -32529,7 +32677,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_family_embedding_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_family_embedding_mutations.py",
@@ -32670,7 +32818,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_natural_section_holonomy_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_natural_section_holonomy_mutations.py",
@@ -32815,7 +32963,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_chord_square_repair_price_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_chord_square_repair_price_mutations.py",
@@ -32959,7 +33107,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_rung_round_counts_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_rung_round_counts_mutations.py",
@@ -33087,7 +33235,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_genesis_iso_transport_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_genesis_iso_transport_mutations.py",
@@ -33207,7 +33355,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_stake_demand_inertia_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_stake_demand_inertia_mutations.py",
@@ -33337,7 +33485,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_two_ness_floor_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_two_ness_floor_mutations.py",
@@ -33449,7 +33597,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_separation_needs_mention_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_separation_needs_mention_mutations.py",
@@ -33560,7 +33708,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_rung_succession_count_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_rung_succession_count_mutations.py",
@@ -33677,7 +33825,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_binary_visibility_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_binary_visibility_mutations.py",
@@ -33837,7 +33985,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_rung_automorphism_meet_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_rung_automorphism_meet_mutations.py",
@@ -33943,7 +34091,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_lawful_diagonal_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_lawful_diagonal_mutations.py",
@@ -34081,7 +34229,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_interpreter_verdict_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_interpreter_verdict_mutations.py",
@@ -34229,7 +34377,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_feedback_record_cost_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_feedback_record_cost_mutations.py",
@@ -34353,7 +34501,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_feedback_record_reach_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_feedback_record_reach_mutations.py",
@@ -34478,7 +34626,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_identification_undo_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_identification_undo_mutations.py",
@@ -34595,7 +34743,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_carrying_map_obstruction_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_carrying_map_obstruction_mutations.py",
@@ -34790,7 +34938,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_filled_mark_cost_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_filled_mark_cost_mutations.py",
@@ -34968,7 +35116,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_additive_reach_containment_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_additive_reach_containment_mutations.py",
@@ -35090,7 +35238,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_po_dual_witness_certificate_countermodels_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_po_dual_witness_certificate_countermodels_mutations.py",
@@ -35201,7 +35349,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_observer_coverage_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_observer_coverage_mutations.py",
@@ -35311,7 +35459,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_adaptive_query_budget_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_adaptive_query_budget_mutations.py",
@@ -35437,7 +35585,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_fiber_minimax_acceptor_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_fiber_minimax_acceptor_mutations.py",
@@ -35542,7 +35690,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_report_grounded_improvement_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_report_grounded_improvement_mutations.py",
@@ -35675,7 +35823,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_signed_graph_balance_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_signed_graph_balance_mutations.py",
@@ -35796,7 +35944,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_involution_cancellation_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_involution_cancellation_mutations.py",
@@ -35930,7 +36078,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_detector_admission_lemmas_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_detector_admission_lemmas_mutations.py",
@@ -36042,7 +36190,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_kernel_join_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_kernel_join_mutations.py",
@@ -36055,7 +36203,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -36153,7 +36305,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_annulus_repair_minimum_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_annulus_repair_minimum_mutations.py",
@@ -36263,7 +36415,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_record_determination_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_record_determination_mutations.py",
@@ -36380,7 +36532,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_tseitin_parity_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_tseitin_parity_mutations.py",
@@ -36526,7 +36678,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_evaluator_gluing_defect_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_evaluator_gluing_defect_mutations.py",
@@ -36644,7 +36796,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_completion_relative_obstruction_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_completion_relative_obstruction_mutations.py",
@@ -36657,7 +36809,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/component.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -36768,7 +36924,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_cf_negative_mass_fixtures_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_cf_negative_mass_fixtures_mutations.py",
@@ -39525,7 +39681,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_ftc_lean_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_ftc_lean_mutations.py",
@@ -39538,7 +39694,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/characters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -39635,7 +39795,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_ftc_lean_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_ftc_lean_mutations.py",
@@ -39648,7 +39808,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/characters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -39756,7 +39920,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_ftc_lean_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_ftc_lean_mutations.py",
@@ -39769,7 +39933,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/characters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -39861,7 +40029,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_ftc_lean_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_ftc_lean_mutations.py",
@@ -39874,7 +40042,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/characters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -39963,7 +40135,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_ftc_lean_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_ftc_lean_mutations.py",
@@ -40064,7 +40236,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_ftc_lean_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_ftc_lean_mutations.py",
@@ -40112,7 +40284,7 @@
           "local_imports": {
             "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be",
             "code/rust/checks/checks_g08/src/chord_square.rs": "a35e13adc04539eb51191d26bba1979f3ade17abbd5ee5c28074c48a5ba43a6b",
-            "code/rust/checks/checks_g08/src/codex_spine.rs": "88584154b4793fb7e2fcb6b294f6400392e48fc6ff849d2487b821d0f9bd63a8",
+            "code/rust/checks/checks_g08/src/codex_spine.rs": "d0abec949076f7ffcd6746425866df696bd7467ddf729834dd44a4debf995f0c",
             "code/rust/checks/checks_g08/src/dag_evidence_class.rs": "3db15123e45a7ad417be610f1c1cf3516ec598da203ae9946b73b6beaeef5aef",
             "code/rust/checks/checks_g08/src/exchange_sign.rs": "f1098db36b5045ad7eb754765035cb4bc94a2400d9d1aab209f8484e97e3f51a",
             "code/rust/checks/checks_g08/src/frontmatter.rs": "79440f54f0cbfebe56fc7ed21b989b71c3820c4b1eee21580945837709562fec",
@@ -40122,18 +40294,19 @@
             "code/rust/checks/checks_g08/src/genesis_record.rs": "fb30f909947683a91ea0986063bdc554b14136349cc808081aacb4d20857f93d",
             "code/rust/checks/checks_g08/src/lean_mutation.rs": "654f38b6117db34c35f40a3e7b86fd6831ad9f6b148646d64ddaaf55e891335f",
             "code/rust/checks/checks_g08/src/lib.rs": "7753600e80ae4e3912ee16d3ff90be5d0af2fa13bbc5dfe709596f1425447095",
-            "code/rust/checks/checks_g08/src/m5_papers.rs": "46efbc4826151e1c9f300e4accd9e606bb984397eb184d80cbabc8189b8a54b8",
+            "code/rust/checks/checks_g08/src/m5_papers.rs": "004663a5c535e3c4eaa2b92e3cab1696162c92cce5a20ab2b31713b9dfb7f625",
             "code/rust/checks/checks_g08/src/m5_template.rs": "445b53b7d6b25db7f23b6d5e3a61ac82ad71f6991b2b35399d9aa08b902d467e",
             "code/rust/checks/checks_g08/src/morphism_classes.rs": "0768191e7f081aa5fba8d95105684d09aa4f6dcd470158d7dca0bcafc479fbe6",
             "code/rust/checks/checks_g08/src/mutation_census.rs": "c813bd1454e8b22cebb3aeca13998b6d6081c4f920884117fa9f591a67b1f572",
             "code/rust/checks/checks_g08/src/one_way_of_seeing.rs": "2c42911cb9ad720b051d5bcdb7ebeb5285fe70e8dee5bf9d6494b880cc3d853e",
             "code/rust/checks/checks_g08/src/oq05_to_oq08.rs": "50ff2ca2bb98a108b01b938d5261b034ac6f09e5d16243774221e855de18247f",
-            "code/rust/checks/checks_g08/src/po_papers.rs": "4dc381f30fa2ad69d92a9d02783ee85c9773d4b1d8cddc7fda9175267d7c6b2e",
+            "code/rust/checks/checks_g08/src/po_papers.rs": "5c9312335b3534318956f41347e4cc409eaf2c8aba94d7f017fb0e169fc57f5f",
             "code/rust/checks/checks_g08/src/proc.rs": "1e49e7649b914d63e2aa5c2b14ab75c59e7c810918a3ee907b7f8c6cf9e0e284",
             "code/rust/checks/checks_g08/src/pyjson.rs": "064c8c86e78058952c61e0c37f9e2688d4f2b305feff0c9e79735d461b7b2901",
             "code/rust/checks/checks_g08/src/wave2_dag_nodes.rs": "a55073728f0720fd0fcf4e75a0de1f62fb3e7ec67a43263e4473ae7b2689bb29",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
-            "code/rust/checks/common/src/lib.rs": "f717044f3ecb54797693f1b4a916bc9bd1dde18b36547cd4671655abaa00c0f7",
+            "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
+            "code/rust/checks/common/src/papers_port.rs": "a98a8debd7f766d814ae258fcbf9e92633d8286708a8278bcb4e94969f3a1694",
             "code/rust/checks/common/src/python_port.rs": "2bf0706c8b618ce4176422dd49adfdd15871557b13fd24970ac24fac0c9129d0"
           }
         },
@@ -40144,7 +40317,7 @@
           "sha256": "a90586f67fcecd8d97951fc3250e01d4dd1647a5254cbd1659689c4fc5713274",
           "local_imports": {
             "code/rust/checks/checks_g03/Cargo.toml": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "ee68db9f5e0863eef2725817cf0f0d9daf088ab7b14ca83376410f7ddcea9142",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "5506385a21621cc7a312246038de89d03dd54150d254dc1ac8495c2e29f69300",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "b6e4af72ecac346513ec26715b9e4f0f9717537fc5b2a74801bd140cb02a8a55",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
@@ -40156,7 +40329,8 @@
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
             "code/rust/checks/checks_g03/src/validate.rs": "f8e3f9f7f9534bb9a09ad94e4fdf65f0d95d58ac6278dde8f70f72c0bec4efdb",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
-            "code/rust/checks/common/src/lib.rs": "f717044f3ecb54797693f1b4a916bc9bd1dde18b36547cd4671655abaa00c0f7",
+            "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
+            "code/rust/checks/common/src/papers_port.rs": "a98a8debd7f766d814ae258fcbf9e92633d8286708a8278bcb4e94969f3a1694",
             "code/rust/checks/common/src/python_port.rs": "2bf0706c8b618ce4176422dd49adfdd15871557b13fd24970ac24fac0c9129d0"
           }
         }
@@ -40224,7 +40398,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_ftc_lean_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_ftc_lean_mutations.py",
@@ -40271,7 +40445,7 @@
           "sha256": "793913420da4d7dcc96affb40d5acd26170654bb190f3b73b937c8c0cff59b5e",
           "local_imports": {
             "code/rust/checks/checks_g03/Cargo.toml": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "ee68db9f5e0863eef2725817cf0f0d9daf088ab7b14ca83376410f7ddcea9142",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "5506385a21621cc7a312246038de89d03dd54150d254dc1ac8495c2e29f69300",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "b6e4af72ecac346513ec26715b9e4f0f9717537fc5b2a74801bd140cb02a8a55",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
@@ -40283,7 +40457,8 @@
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
             "code/rust/checks/checks_g03/src/validate.rs": "f8e3f9f7f9534bb9a09ad94e4fdf65f0d95d58ac6278dde8f70f72c0bec4efdb",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
-            "code/rust/checks/common/src/lib.rs": "f717044f3ecb54797693f1b4a916bc9bd1dde18b36547cd4671655abaa00c0f7",
+            "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
+            "code/rust/checks/common/src/papers_port.rs": "a98a8debd7f766d814ae258fcbf9e92633d8286708a8278bcb4e94969f3a1694",
             "code/rust/checks/common/src/python_port.rs": "2bf0706c8b618ce4176422dd49adfdd15871557b13fd24970ac24fac0c9129d0"
           }
         },
@@ -40294,7 +40469,7 @@
           "sha256": "a90586f67fcecd8d97951fc3250e01d4dd1647a5254cbd1659689c4fc5713274",
           "local_imports": {
             "code/rust/checks/checks_g03/Cargo.toml": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "ee68db9f5e0863eef2725817cf0f0d9daf088ab7b14ca83376410f7ddcea9142",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "5506385a21621cc7a312246038de89d03dd54150d254dc1ac8495c2e29f69300",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "b6e4af72ecac346513ec26715b9e4f0f9717537fc5b2a74801bd140cb02a8a55",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
@@ -40306,7 +40481,8 @@
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
             "code/rust/checks/checks_g03/src/validate.rs": "f8e3f9f7f9534bb9a09ad94e4fdf65f0d95d58ac6278dde8f70f72c0bec4efdb",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
-            "code/rust/checks/common/src/lib.rs": "f717044f3ecb54797693f1b4a916bc9bd1dde18b36547cd4671655abaa00c0f7",
+            "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
+            "code/rust/checks/common/src/papers_port.rs": "a98a8debd7f766d814ae258fcbf9e92633d8286708a8278bcb4e94969f3a1694",
             "code/rust/checks/common/src/python_port.rs": "2bf0706c8b618ce4176422dd49adfdd15871557b13fd24970ac24fac0c9129d0"
           }
         }
@@ -40371,7 +40547,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_ftc_lean_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_ftc_lean_mutations.py",
@@ -40419,7 +40595,7 @@
           "local_imports": {
             "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be",
             "code/rust/checks/checks_g08/src/chord_square.rs": "a35e13adc04539eb51191d26bba1979f3ade17abbd5ee5c28074c48a5ba43a6b",
-            "code/rust/checks/checks_g08/src/codex_spine.rs": "88584154b4793fb7e2fcb6b294f6400392e48fc6ff849d2487b821d0f9bd63a8",
+            "code/rust/checks/checks_g08/src/codex_spine.rs": "d0abec949076f7ffcd6746425866df696bd7467ddf729834dd44a4debf995f0c",
             "code/rust/checks/checks_g08/src/dag_evidence_class.rs": "3db15123e45a7ad417be610f1c1cf3516ec598da203ae9946b73b6beaeef5aef",
             "code/rust/checks/checks_g08/src/exchange_sign.rs": "f1098db36b5045ad7eb754765035cb4bc94a2400d9d1aab209f8484e97e3f51a",
             "code/rust/checks/checks_g08/src/frontmatter.rs": "79440f54f0cbfebe56fc7ed21b989b71c3820c4b1eee21580945837709562fec",
@@ -40429,18 +40605,19 @@
             "code/rust/checks/checks_g08/src/genesis_record.rs": "fb30f909947683a91ea0986063bdc554b14136349cc808081aacb4d20857f93d",
             "code/rust/checks/checks_g08/src/lean_mutation.rs": "654f38b6117db34c35f40a3e7b86fd6831ad9f6b148646d64ddaaf55e891335f",
             "code/rust/checks/checks_g08/src/lib.rs": "7753600e80ae4e3912ee16d3ff90be5d0af2fa13bbc5dfe709596f1425447095",
-            "code/rust/checks/checks_g08/src/m5_papers.rs": "46efbc4826151e1c9f300e4accd9e606bb984397eb184d80cbabc8189b8a54b8",
+            "code/rust/checks/checks_g08/src/m5_papers.rs": "004663a5c535e3c4eaa2b92e3cab1696162c92cce5a20ab2b31713b9dfb7f625",
             "code/rust/checks/checks_g08/src/m5_template.rs": "445b53b7d6b25db7f23b6d5e3a61ac82ad71f6991b2b35399d9aa08b902d467e",
             "code/rust/checks/checks_g08/src/morphism_classes.rs": "0768191e7f081aa5fba8d95105684d09aa4f6dcd470158d7dca0bcafc479fbe6",
             "code/rust/checks/checks_g08/src/mutation_census.rs": "c813bd1454e8b22cebb3aeca13998b6d6081c4f920884117fa9f591a67b1f572",
             "code/rust/checks/checks_g08/src/one_way_of_seeing.rs": "2c42911cb9ad720b051d5bcdb7ebeb5285fe70e8dee5bf9d6494b880cc3d853e",
             "code/rust/checks/checks_g08/src/oq05_to_oq08.rs": "50ff2ca2bb98a108b01b938d5261b034ac6f09e5d16243774221e855de18247f",
-            "code/rust/checks/checks_g08/src/po_papers.rs": "4dc381f30fa2ad69d92a9d02783ee85c9773d4b1d8cddc7fda9175267d7c6b2e",
+            "code/rust/checks/checks_g08/src/po_papers.rs": "5c9312335b3534318956f41347e4cc409eaf2c8aba94d7f017fb0e169fc57f5f",
             "code/rust/checks/checks_g08/src/proc.rs": "1e49e7649b914d63e2aa5c2b14ab75c59e7c810918a3ee907b7f8c6cf9e0e284",
             "code/rust/checks/checks_g08/src/pyjson.rs": "064c8c86e78058952c61e0c37f9e2688d4f2b305feff0c9e79735d461b7b2901",
             "code/rust/checks/checks_g08/src/wave2_dag_nodes.rs": "a55073728f0720fd0fcf4e75a0de1f62fb3e7ec67a43263e4473ae7b2689bb29",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
-            "code/rust/checks/common/src/lib.rs": "f717044f3ecb54797693f1b4a916bc9bd1dde18b36547cd4671655abaa00c0f7",
+            "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
+            "code/rust/checks/common/src/papers_port.rs": "a98a8debd7f766d814ae258fcbf9e92633d8286708a8278bcb4e94969f3a1694",
             "code/rust/checks/common/src/python_port.rs": "2bf0706c8b618ce4176422dd49adfdd15871557b13fd24970ac24fac0c9129d0"
           }
         },
@@ -40451,7 +40628,7 @@
           "sha256": "a90586f67fcecd8d97951fc3250e01d4dd1647a5254cbd1659689c4fc5713274",
           "local_imports": {
             "code/rust/checks/checks_g03/Cargo.toml": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "ee68db9f5e0863eef2725817cf0f0d9daf088ab7b14ca83376410f7ddcea9142",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "5506385a21621cc7a312246038de89d03dd54150d254dc1ac8495c2e29f69300",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "b6e4af72ecac346513ec26715b9e4f0f9717537fc5b2a74801bd140cb02a8a55",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
@@ -40463,7 +40640,8 @@
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
             "code/rust/checks/checks_g03/src/validate.rs": "f8e3f9f7f9534bb9a09ad94e4fdf65f0d95d58ac6278dde8f70f72c0bec4efdb",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
-            "code/rust/checks/common/src/lib.rs": "f717044f3ecb54797693f1b4a916bc9bd1dde18b36547cd4671655abaa00c0f7",
+            "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
+            "code/rust/checks/common/src/papers_port.rs": "a98a8debd7f766d814ae258fcbf9e92633d8286708a8278bcb4e94969f3a1694",
             "code/rust/checks/common/src/python_port.rs": "2bf0706c8b618ce4176422dd49adfdd15871557b13fd24970ac24fac0c9129d0"
           }
         }
@@ -40804,7 +40982,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_rewriting_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_rewriting_mutations.py",
@@ -40920,7 +41098,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_boole_from_difference_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_boole_from_difference_mutations.py",
@@ -41033,7 +41211,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_binary_coding_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_binary_coding_mutations.py",
@@ -41170,7 +41348,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_circuit_counting_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_circuit_counting_mutations.py",
@@ -41352,7 +41530,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_word_rewriting_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_word_rewriting_mutations.py",
@@ -41507,7 +41685,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_turing_rewriting_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_turing_rewriting_mutations.py",
@@ -41637,7 +41815,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_diagonal_halting_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_diagonal_halting_mutations.py",
@@ -41784,7 +41962,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_authorization_boundary_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_authorization_boundary_mutations.py",
@@ -41928,7 +42106,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_authorization_machines_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_authorization_machines_mutations.py",
@@ -42104,7 +42282,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_poly_time_classes_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_poly_time_classes_mutations.py",
@@ -42279,7 +42457,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_tag_colouring_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_tag_colouring_mutations.py",
@@ -42437,7 +42615,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_signed_sum_count_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_signed_sum_count_mutations.py",
@@ -42599,7 +42777,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_fault_tolerance_recurrences_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_fault_tolerance_recurrences_mutations.py",
@@ -43595,7 +43773,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_relative_phase_witness_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_relative_phase_witness_mutations.py",
@@ -43735,7 +43913,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_relative_holonomy_bridge_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_relative_holonomy_bridge_mutations.py",
@@ -43864,7 +44042,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_exchange_sign_character_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_exchange_sign_character_mutations.py",
@@ -44034,7 +44212,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_group_plaquette_holonomy_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_group_plaquette_holonomy_mutations.py",
@@ -44147,7 +44325,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_walk_transport_covariance_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_walk_transport_covariance_mutations.py",
@@ -44308,7 +44486,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_discrete_hodge_split_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_discrete_hodge_split_mutations.py",
@@ -44472,7 +44650,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_chsh_repair_floor_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_chsh_repair_floor_mutations.py",
@@ -44648,7 +44826,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_contextual_fraction_certificates_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_contextual_fraction_certificates_mutations.py",
@@ -44800,7 +44978,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_linear_certificates_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_linear_certificates_mutations.py",
@@ -44942,7 +45120,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_combinatorial_certificates_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_combinatorial_certificates_mutations.py",
@@ -45064,7 +45242,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_torsion_pairing_certificate_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_torsion_pairing_certificate_mutations.py",
@@ -45191,7 +45369,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_toric_code_small_surfaces_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_toric_code_small_surfaces_mutations.py",
@@ -45309,7 +45487,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_z2_associator_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_z2_associator_mutations.py",
@@ -45453,7 +45631,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_forward_difference_certificates_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_forward_difference_certificates_mutations.py",
@@ -45576,7 +45754,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_prefix_endpoint_admissibility_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_prefix_endpoint_admissibility_mutations.py",
@@ -45705,7 +45883,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_side_record_minimum_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_side_record_minimum_mutations.py",
@@ -45835,7 +46013,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_separated_words_state_bound_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_separated_words_state_bound_mutations.py",
@@ -45976,7 +46154,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_sorting_network_obstructions_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_sorting_network_obstructions_mutations.py",
@@ -46108,7 +46286,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_minkowski_repair_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_minkowski_repair_mutations.py",
@@ -46251,7 +46429,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_adjoint_probing_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_adjoint_probing_mutations.py",
@@ -46397,7 +46575,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_detector_carrier_collapse_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_detector_carrier_collapse_mutations.py",
@@ -46515,7 +46693,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_zero_obstruction_without_fidelity_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_zero_obstruction_without_fidelity_mutations.py",
@@ -46655,7 +46833,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_forced_sign_slackness_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_forced_sign_slackness_mutations.py",
@@ -46788,7 +46966,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_hollow_sphere_dualities_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_hollow_sphere_dualities_mutations.py",
@@ -46925,7 +47103,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_rational_repair_minima_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_rational_repair_minima_mutations.py",
@@ -47055,7 +47233,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_decoder_minimax_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_decoder_minimax_mutations.py",
@@ -47211,7 +47389,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_primitive_passage_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_primitive_passage_mutations.py",
@@ -47378,7 +47556,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_sink_totalised_dynamics_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_sink_totalised_dynamics_mutations.py",
@@ -47501,7 +47679,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_signature_census_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_signature_census_mutations.py",
@@ -47647,7 +47825,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_smith_certificate_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_smith_certificate_mutations.py",
@@ -47806,7 +47984,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_f2_witness_trichotomy_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_f2_witness_trichotomy_mutations.py",
@@ -47979,7 +48157,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_gamma_reconciliation_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_gamma_reconciliation_mutations.py",
@@ -48119,7 +48297,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_groupoid_coordinates_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_groupoid_coordinates_mutations.py",
@@ -48320,7 +48498,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_pointing_floor_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_pointing_floor_mutations.py",
@@ -48450,7 +48628,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_leibnizian_graph_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_leibnizian_graph_mutations.py",
@@ -48921,7 +49099,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_morphism_classes_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_morphism_classes_mutations.py",
@@ -49053,7 +49231,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_beginning_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_beginning_mutations.py",
@@ -49252,7 +49430,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_tsirelson_operator_sos_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_tsirelson_operator_sos_mutations.py",
@@ -49399,7 +49577,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_no_cloning_storage_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_no_cloning_storage_mutations.py",
@@ -49574,7 +49752,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_local_tomography_tensor_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_local_tomography_tensor_mutations.py",
@@ -49705,7 +49883,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_pauli_strings_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_pauli_strings_mutations.py",
@@ -49864,7 +50042,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_car_jordan_wigner_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_car_jordan_wigner_mutations.py",
@@ -50013,7 +50191,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_drop_one_imports_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_drop_one_imports_mutations.py",
@@ -50229,7 +50407,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_shadow_phase_blind_descent_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_shadow_phase_blind_descent_mutations.py",
@@ -50351,7 +50529,7 @@
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "PRESENT",
+              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_discrete_fisher_mutations.json",
               "receipt_schema": "omega_codex.gated_execution_receipt/1",
               "recorded_check": "tests/test_discrete_fisher_mutations.py",
@@ -50455,6 +50633,150 @@
         "defines_admissions": [
           "discrete_fisher_form_open_items"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-600",
+      "code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "OmegaCodex.Presentation",
+          "source_file": "lean4/OmegaCodex/Presentation.lean",
+          "receipt_file": "docs/omega_codex_presentation_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 66,
+          "theorems": [
+            "emit_nil",
+            "emit_cons",
+            "same_iff",
+            "Same.refl",
+            "Same.symm",
+            "Same.trans",
+            "same_iff_behavioralEq",
+            "map_run",
+            "emit_eq",
+            "same",
+            "preserves_same",
+            "ext",
+            "kernel_le_behavioral",
+            "quotient_same_iff_eq",
+            "factor_spec",
+            "factor_unique",
+            "quotient_coarsest_of_section",
+            "kernelComparison_unique",
+            "rewrite_emit",
+            "rewrite_same_iff_nf_eq",
+            "rewrite_same_iff_eqv",
+            "sameOn_iff_same",
+            "countTrue_le_length",
+            "countTrue_mono",
+            "eq_of_countTrue_eq",
+            "all_false_of_countTrue_zero",
+            "length_flatMap_const",
+            "mem_allPairs",
+            "allPairs_length",
+            "bool_not_inj",
+            "rel_true_iff",
+            "exists_word_of_rel_false",
+            "rel_succ_eq_of_stable",
+            "stable_succ",
+            "stable_add",
+            "rel_add_eq_of_stable",
+            "rel_true_iff_of_stable",
+            "falseCount_le",
+            "rel_succ_imp",
+            "falseCount_step_imp",
+            "falseCount_mono",
+            "stable_of_falseCount_eq",
+            "stable_zero_of_falseCount_zero",
+            "stable_or_count",
+            "price_rounds",
+            "rounds_lt",
+            "strict_run_length_le",
+            "lookup_tabulate",
+            "entries_map_const",
+            "entries_tabulate",
+            "lookup_tables",
+            "decideSame_eq_rel",
+            "decideSame_correct",
+            "decideSame_iff_same",
+            "distinguishing_word_lt",
+            "not_sameOn_iff_short_word",
+            "readoutComparisons_eq",
+            "entries_tables",
+            "price_arith",
+            "price_total",
+            "unit_mem_singleton",
+            "parity2_parity4_decided",
+            "parity2_same_parity4",
+            "parity2_isThree4_decided",
+            "parity2_isThree4_word",
+            "parity2_not_same_isThree4"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/presentation/observers.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/presentation/observers.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/sameness.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/codex_spine.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N15",
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     }

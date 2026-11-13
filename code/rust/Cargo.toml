@@ -51,6 +51,14 @@ path = "tests/port/quantum_supplements.rs"
 name = "port_standalone_calculi"
 path = "tests/port/standalone_calculi.rs"
 
+[[test]]
+name = "presentation_observers"
+path = "tests/presentation/observers.rs"
+
+[[test]]
+name = "presentation_completions"
+path = "tests/presentation/completions.rs"
+
 [workspace]
 members = [".", "checks/*"]
 resolver = "2"
