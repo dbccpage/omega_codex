@@ -28,6 +28,14 @@
 //!     difference between the forward form's first-order coefficient and -4 Lap(a)_j / a_j,
 //!     divided by the latter, at j = 1, as an exact fraction for each M. Reported, and checked
 //!     to shrink in absolute value along these three values. No limit is claimed.
+//!  6. Cross-multiplied, as exact integers, at every site of every ring (the finite
+//!     counterpart of `density_coeff_cross`, added with PR 76). With top = d(4 G)/d a_j and
+//!     bottom = d(rho_j)/d a_j, both integers ([`coefficients_in_a`]): top = -8 Lap(a)_j,
+//!     bottom = 2 a_j, slope * bottom = top, and slope * a_j = -4 Lap(a)_j, where slope is
+//!     the first-order change of the first form (4 G, equal to F_mid) per unit of rho_j.
+//!     Factor of four: the Lean coefficient `d` of `density_coeff_cross` is for G itself (one
+//!     pair sum, `amp_step`), so slope = 4 d. Counted: sites where the slope is not an
+//!     integer, so the quotient is a fraction there.
 //!
 //! Task, comparison class, cost measure of the one minimum (statement 3 with step 1). Task:
 //! choose the entry a_j given its two neighbours. Comparison class: all rational moves e of
@@ -36,7 +44,8 @@
 //!
 //! Negative cases, each must be refused: "the forward form equals 4 G on every ring"; "the
 //! forward remainder has one sign"; "some ring that is not constant has Lap(a)_j = 0 for all
-//! j"; "the mean form exceeds 4 G on some ring"; "the ring step has a remainder beyond 2 e^2".
+//! j"; "the mean form exceeds 4 G on some ring"; "the ring step has a remainder beyond 2 e^2";
+//! "the density coefficient is an integer at every site".
 //!
 //! Source: new code for the slice "discrete Fisher form" of the study "Three action
 //! principles, one witness?" (2026-11-12). Nothing is copied from a legacy repository. The
@@ -169,10 +178,18 @@ pub fn slope_in_rho(form: fn(&[Jet]) -> Jet, rho: &[Q], j: usize) -> Q {
 /// Exact partial derivative of 4 G(a) in rho_j = a_j^2: the slope in a_j divided by the slope
 /// of rho_j in a_j, both computed by [`Jet`].
 pub fn slope_of_energy_in_rho(a: &[Q], j: usize) -> Q {
+    let (top, bottom) = coefficients_in_a(a, j);
+    top / bottom
+}
+
+/// The two first-order coefficients in a_j: of 4 G (top) and of rho_j = a_j^2 (bottom). On an
+/// integer table both are integers: 4 times the coefficient of `amp_step`, and that of
+/// `rho_step`.
+pub fn coefficients_in_a(a: &[Q], j: usize) -> (Q, Q) {
     let js = jets(a, j);
     let top = (Jet::int(4) * energy(&js)).slope;
     let bottom = (js[j].clone() * js[j].clone()).slope;
-    top / bottom
+    (top, bottom)
 }
 
 fn pow(x: &Q, n: usize) -> Q {
@@ -196,6 +213,7 @@ pub fn run() -> J {
     let (mut flat, mut constant, mut flat_not_constant) = (0u64, 0u64, 0u64);
     let (mut slope_cases, mut slope_failures, mut forward_same, mut mean_same) = (0u64, 0u64, 0u64, 0u64);
     let (mut fwd_differs_const, mut mean_differs_const) = (0u64, 0u64);
+    let (mut cross_cases, mut cross_failures, mut slope_not_integer) = (0u64, 0u64, 0u64);
     let (two, four) = (q(2, 1), q(4, 1));
     let moves = moves();
     for n in SIZES {
@@ -238,11 +256,26 @@ pub fn run() -> J {
             constant += u64::from(is_constant);
             flat_not_constant += u64::from(is_flat && !is_constant);
             for j in 0..n {
-                let target = -&four * lap(&a, j) / &a[j];
+                let l = lap(&a, j);
+                let target = -&four * &l / &a[j];
                 slope_cases += 1;
-                if slope_of_energy_in_rho(&a, j) != target {
+                let slope = slope_of_energy_in_rho(&a, j);
+                if slope != target {
                     slope_failures += 1;
                 }
+                // Step 6: every comparison below is between integers.
+                cross_cases += 1;
+                let (top, bottom) = coefficients_in_a(&a, j);
+                let product = &slope * &a[j];
+                let cross_ok = top.is_integer()
+                    && bottom.is_integer()
+                    && top == q(-8, 1) * &l
+                    && bottom == &two * &a[j]
+                    && &slope * &bottom == top
+                    && product.is_integer()
+                    && product == -&four * &l;
+                cross_failures += u64::from(!cross_ok);
+                slope_not_integer += u64::from(!slope.is_integer());
                 let same_fwd = slope_in_rho(form_forward::<Jet>, &rho, j) == target;
                 let same_mean = slope_in_rho(form_mean::<Jet>, &rho, j) == target;
                 forward_same += u64::from(same_fwd);
@@ -279,6 +312,7 @@ pub fn run() -> J {
         ("a_ring_that_is_not_constant_is_flat", flat_not_constant == 0),
         ("mean_form_exceeds_4G", mean_positive == 0),
         ("ring_step_has_a_further_remainder", step_failures == 0),
+        ("density_coefficient_is_an_integer_at_every_site", slope_not_integer > 0),
     ];
     let ok = step_failures == 0
         && mid_failures == 0
@@ -286,6 +320,7 @@ pub fn run() -> J {
         && slope_failures == 0
         && fwd_differs_const == 0
         && mean_differs_const == 0
+        && cross_failures == 0
         && shrinking
         && flat == constant
         && negatives.iter().all(|(_, r)| *r);
@@ -307,6 +342,9 @@ pub fn run() -> J {
         ("mean_slope_equals_target", J::from(mean_same)),
         ("forward_slope_differs_on_constant_rings", J::from(fwd_differs_const)),
         ("mean_slope_differs_on_constant_rings", J::from(mean_differs_const)),
+        ("cross_multiplied_cases", J::from(cross_cases)),
+        ("cross_multiplied_failures", J::from(cross_failures)),
+        ("density_coefficient_not_integer", J::from(slope_not_integer)),
         ("family_relative_difference_at_j1", J::Obj(family)),
         ("family_shrinks_over_the_three_values", J::from(shrinking)),
         ("negative_cases", J::Obj(negatives.iter().map(|(k, r)| (k.to_string(), refused(*r))).collect())),

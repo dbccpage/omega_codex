@@ -37,14 +37,14 @@
       "checks_present": 415,
       "checks_missing": 80,
       "gated_nodes": 145,
-      "gated_execution_verified": 0,
-      "gated_recorded_under_python": 145,
+      "gated_execution_verified": 1,
+      "gated_recorded_under_python": 144,
       "rust_mechanized": 46,
       "prose_documented": 495,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 415
     },
-    "lean_formalized_total_theorems": 8856,
+    "lean_formalized_total_theorems": 8862,
     "lean_formalized_total_modules": 300,
     "unique_rust_checks": 235,
     "nodes_with_rust_checks_count": 415,
@@ -50299,7 +50299,7 @@
           "source_file": "lean4/WitnessedDifference/DiscreteFisher.lean",
           "receipt_file": "docs/wdp_discrete_fisher_verification.json",
           "receipt_verified": true,
-          "theorems_count": 26,
+          "theorems_count": 32,
           "theorems": [
             "two_mul_sum",
             "three_mul_sum",
@@ -50315,6 +50315,12 @@
             "amp_step_min_strict",
             "amp_step_not_flat",
             "rho_step",
+            "density_coeff_cross",
+            "density_coeff_all_moves",
+            "density_coeff_unique",
+            "density_coeff_zero_iff",
+            "density_coeff_unique_needs_nonzero",
+            "density_coeff_not_integral",
             "bump_at",
             "bump_off",
             "energy_bump_before",
@@ -50350,27 +50356,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs",
-              "commit": "01024e5c2f7c52564564b28a05ff0f4b1982fb7d",
+              "commit": "5b27de006f467d8e3a5bf6f85654956813bafebd",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_discrete_fisher_mutations.json",
-              "receipt_schema": "omega_codex.gated_execution_receipt/1",
-              "recorded_check": "tests/test_discrete_fisher_mutations.py",
               "skipped": 0,
-              "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-              "tests_run": 5
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 8
             }
           ],
           "ungated_checks": [

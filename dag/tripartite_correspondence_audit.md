@@ -2,8 +2,8 @@
 
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 495 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (300 modules, 8856 theorems).
-2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 415 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 559 Rust source files covering 46 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 145 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (0 nodes with every gated check verified by a receipt of its own run; 145 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (300 modules, 8862 theorems).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 415 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 559 Rust source files covering 46 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 145 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (1 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
@@ -32,8 +32,8 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 414 derived + 3 partial | 78 missing | 8856 theorems across 300 modules |
-| **Facet 2: Rust Mechanization** | 415 derived + 9 owed (46 Rust-mechanized) | 80 missing | 235 Rust checks + 559 Rust kernel files (presence; 0/145 gated nodes with verified Rust execution receipts, 145 recorded under Python) |
+| **Facet 1: Lean 4 Formalization** | 414 derived + 3 partial | 78 missing | 8862 theorems across 300 modules |
+| **Facet 2: Rust Mechanization** | 415 derived + 9 owed (46 Rust-mechanized) | 80 missing | 235 Rust checks + 559 Rust kernel files (presence; 1/145 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
 | **Facet 3: Mathematical Prose** | 495 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
@@ -471,7 +471,7 @@ The nodes:
 | `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CarJordanWigner` | 66 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DropOneImports` | 52 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ShadowPhaseBlindDescent` | 120 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
-| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DiscreteFisher` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DiscreteFisher` | 32 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-700` | `SPINE-R6-PRESENTATION-ISO-RECORD-LAWS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.PresentationIdentity` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md` |
 | `DER-701` | `SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.PresentationIdentity` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_701_univalence_for_finite_presentations.md` |
 | `DER-702` | `SPINE-R7-REACH-CERTIFICATE-CHECKER` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.ReachCertificate` | 13 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_702_reach_certificate_checker.md` |
@@ -1124,7 +1124,7 @@ The 90 non-perfected nodes are categorized into four distinct groups:
 | `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CarJordanWigner` | 66 | 4 scripts | `PERFECTED` |
 | `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DropOneImports` | 52 | 4 scripts | `PERFECTED` |
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ShadowPhaseBlindDescent` | 120 | 4 scripts | `PERFECTED` |
-| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteFisher` | 26 | 4 scripts | `PERFECTED` |
+| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteFisher` | 32 | 4 scripts | `PERFECTED` |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-700` | `SPINE-R6-PRESENTATION-ISO-RECORD-LAWS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PresentationIdentity` | 12 | 3 scripts | `PERFECTED` |
 | `DER-701` | `SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PresentationIdentity` | 12 | 3 scripts | `PERFECTED` |
@@ -1138,7 +1138,7 @@ The 90 non-perfected nodes are categorized into four distinct groups:
 
 ### 5.1 Lean 4.33.0 Formalization Facet
 - **Total Modules Bound**: 300 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 8856 theorems checked in constructive core Lean 4.33.0.
+- **Total Theorems Audited**: 8862 theorems checked in constructive core Lean 4.33.0.
 - **Axiom Audit**: Verified `#print axioms` across all 300 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
 - **Coverage**: 414 of 415 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
