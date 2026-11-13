@@ -42,7 +42,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-02: Mechanization Facet Inflation in WDP Layer 6 and Host Admissions
 
 - **Severity**: `HIGH`
-- **Affected Files**: `scripts/check_primitive_difference.py, scripts/check_admission_replay.py, dag/derivation_dag.json`
+- **Affected Files**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs, code/rust/checks/checks_g07/src/bin/check_admission_replay.rs, dag/derivation_dag.json`
 - **Description**: Exactly 26 nodes (host admission OWE-01 and 25 derived nodes in WDP Layer 6: DER-31, DER-32, DER-34 through DER-56) declare python_checks restricted to scripts/check_primitive_difference.py and scripts/check_admission_replay.py. These scripts only verify Lean toolchain compilation hashes and inspect #print axioms. There is zero executable Python code performing numerical simulation or runtime property testing for discrete Gauss-Bonnet splits (DER-53), cochain window trichotomy (DER-54), pentachoron monopoles (DER-55), rooted tree gauge normalization (DER-47), sparse chain transport norms (DER-48), or primal-dual repair quotients (DER-50, DER-51).
 - **Epistemic Impact**: 24 of the 52 nodes classified as PERFECTED in the tri-partite correspondence audit have never been executed or tested in Python; their mechanization facet is administrative meta-validation rather than behavioral execution.
 - **Remediation**: Author dedicated Python calculation modules and property-based test suites in tests/ covering each mathematical structure in WDP Layer 6.

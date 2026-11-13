@@ -1,6 +1,7 @@
 //! Shared helpers for the repository checks that replaced the Python scripts.
 //! Kept small on purpose: repository root, JSON reading, SHA-256 of files, and the DAG.
 
+pub mod papers_port;
 pub mod python_port;
 
 use serde_json::Value;

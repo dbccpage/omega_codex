@@ -23,12 +23,12 @@ lean_theorems:
   - "modelC_joint_close"
   - "license_in_report_is_fiber_constant"
   - "extra_recovers_A"
-python_oracle: "code/python/src/po/covering_edge.py"
+rust_oracle: "code/rust/src/po/covering_edge.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_po_covering_edge_unit.py"
-  integration: "code/python/tests/integration/test_cross_language_parity.py"
-  e2e: "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/po/unit.rs"
+  integration: "code/rust/tests/port/po/integration.rs"
+  e2e: "code/rust/tests/port/po/e2e.rs"
+  mutation: "code/rust/tests/port/po/mutation.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

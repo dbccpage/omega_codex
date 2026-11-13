@@ -16,12 +16,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch3.deformed_probability_normalized"
   - "WitnessedDifference.WdpBatch3.deformed_probability_nonnegative"
   - "WitnessedDifference.WdpBatch3.born_rule_nonselection_gen_wdp_65"
-python_oracle: "code/python/src/wdp/quantum_foundations.py"
+rust_oracle: "code/rust/src/wdp/quantum_foundations.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_quantum_foundations_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/modules.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

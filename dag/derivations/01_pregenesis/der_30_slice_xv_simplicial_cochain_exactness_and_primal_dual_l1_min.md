@@ -34,12 +34,12 @@ lean_theorems:
   - "d1SignedCycInt_residual_invariant"
   - "triangle_l1_weak_duality_bound"
   - "triangle_l1_strong_duality_attained"
-python_oracle: "code/python/src/wdp/obstruction.py"
+rust_oracle: "code/rust/src/wdp/obstruction.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_obstruction_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

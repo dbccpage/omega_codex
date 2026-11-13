@@ -54,7 +54,7 @@ pub const EXPECTED_IDS: [&str; 31] = [
 
 pub const REQUIRED_KEYS: [&str; 14] = [
     "id", "code", "title", "stage", "status", "uuid", "parents", "children", "ledger_rows", "lean_module",
-    "lean_theorems", "python_oracle", "test_tiers", "claim_hygiene",
+    "lean_theorems", "rust_oracle", "test_tiers", "claim_hygiene",
 ];
 
 /// The first forbidden phrase in the text, as written there: leftmost position, and at one
@@ -111,9 +111,11 @@ pub fn audit_paper(paper_path: &Path, root: &Path) -> Result<J, String> {
     if fm["claim_hygiene"].as_str() != Some("STRICT_COMPLIANT") {
         return Err(format!("Invalid claim_hygiene value {:?} in {name}", fm["claim_hygiene"].as_str().unwrap_or("")));
     }
-    let oracle = text_of(&fm, "python_oracle", &name)?;
+    // the oracle is the Rust port of the former Python oracle (`rust_oracle`, written by
+    // checks_g05 migrate_papers_to_rust)
+    let oracle = text_of(&fm, "rust_oracle", &name)?;
     if !root.join(oracle).is_file() {
-        return Err(format!("Missing python_oracle file {oracle:?} referenced in {name}"));
+        return Err(format!("Missing rust_oracle file {oracle:?} referenced in {name}"));
     }
     for tier in ["unit", "integration", "e2e", "mutation"] {
         let Some(rel) = fm["test_tiers"].get(tier) else {

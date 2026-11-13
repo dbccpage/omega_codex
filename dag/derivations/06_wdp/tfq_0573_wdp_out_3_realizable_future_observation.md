@@ -15,12 +15,12 @@ lean_module: "WitnessedDifference.WdpBatch3"
 lean_theorems:
   - "WitnessedDifference.WdpBatch3.obs_decoder_unique_on_nonempty"
   - "WitnessedDifference.WdpBatch3.eight_state_realizable_observation_gen_wdp_71"
-python_oracle: "code/python/src/wdp/observer_completion.py"
+rust_oracle: "code/rust/src/wdp/observer_completion.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_observer_completion_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/modules.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

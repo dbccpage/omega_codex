@@ -17,12 +17,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch6.toric_star_syndrome_sum_zero"
   - "WitnessedDifference.WdpBatch6.toric_restricted_tree_error_injective"
   - "WitnessedDifference.WdpBatch6.toric_cycle_error_in_syndrome_kernel"
-python_oracle: "code/python/src/wdp/discrete_gauge_and_topology.py"
+rust_oracle: "code/rust/src/wdp/discrete_gauge_and_topology.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_discrete_gauge_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

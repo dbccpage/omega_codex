@@ -136,6 +136,13 @@ pub fn render_paper(row: &J) -> (String, String) {
         u: &u,
         u_test,
     });
+    // the frontmatter names the Rust port of the oracle and the Rust test files, as
+    // checks_g05 migrate_papers_to_rust rewrites the papers on disk
+    let root = codex_check_common::repo_root();
+    let content = match codex_check_common::papers_port::migrate_paper(&root, &codex_check_common::papers_port::port_test_files(&root), &content) {
+        Some((migrated, _)) => migrated,
+        None => content,
+    };
     (filename.to_string(), content)
 }
 
