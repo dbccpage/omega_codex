@@ -31,7 +31,9 @@ its own (no `rust_modules` entry).
 Omnisyndetics, Volume I, *Formal Logical Foundations* v2.1 (T. G. Anderson, 2 March 2026,
 CC BY-SA 4.0; omnisyndetics.org, OSF archive), section 0.3 (signature, mode table, models)
 and section 1.9 (axioms), with the Glossary v1.0 symbol ledger. Both were read from text
-extractions of the PDFs. The licence `L c x y` ("c licenses x → y") obeys:
+extractions of the PDFs. The public [Volume I landing page](https://omnisyndetics.org/volume1)
+and [Glossary landing page](https://omnisyndetics.org/glossary-download) locate the source
+series; source-version fidelity remains the open item below. The licence `L c x y` ("c licenses x → y") obeys:
 
 * `LC`, `CD`: a licence implies a condition, which implies a distinction;
 * `C1`, `C2`: distinction is irreflexive and symmetric;
@@ -91,10 +93,15 @@ The source gives two versions of two abbreviations. They are pinned, not combine
 6. **The triad's directed site is `D2` on its ends.** It is the single one-way edge `a → b`
    (`triad_unc_iff`, `triad_site_iso_d2`). As a DER-102 pointed relation it is not initial,
    because the licensor is unrelated there (`triad_site_not_initial`).
-7. **SelD and cotransitivity are independent.** Cotransitivity is the three-place law that
-   DER-90 prices as weak excluded middle. `≠` on `Bool` is cotransitive and carries no
-   licence (`cotrans_without_licence`). A licensed irreflexive relation on four places can
-   fail cotransitivity (`licence_without_cotrans`).
+7. **The two non-implications use different fixtures.** The first conjunct of
+   `cotrans_without_licence` establishes cotransitivity of `≠` on `Bool`. Combining that
+   fact with the bare licence relation in `needs_selD` gives cotransitivity with an
+   asserted licence, symmetry, irreflexivity and the no-both-orientations law, while
+   SelD fails. `cotrans_without_licence` alone does not establish that non-implication:
+   its second conjunct already quantifies over `Lic`, which assumes SelD. In the other
+   direction, `licence_without_cotrans` supplies a four-place irreflexive licensed
+   relation with an asserted licence and SelD, but without cotransitivity. These
+   fixtures support the independence claim for the stated bare-relation comparison.
 
 ## What this carries
 
@@ -142,6 +149,11 @@ to compile against the module's own proofs. The compiling tests run with
 | M17: `Initial triadSite` | the triad's site is initial in DER-102 |
 | M18: `Initial2 P` | two points suffice in the licensed class |
 | M19: `Cotrans quadLic.D` | the licensed fixture is cotransitive |
+
+The mutation run establishes failure against the existing proof terms. A compilation
+failure alone is not a semantic counterexample: some mutations remove hypotheses still
+referenced by the proof. The explicit Bool and Quad fixtures above carry the corresponding
+mathematical scope claims.
 
 ## Open (OWE-117)
 
