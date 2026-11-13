@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 490 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 495 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 490 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 495 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 490 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 495 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 490 | 100.0% |
-| Unconditionally Perfected Nodes | 395 | 80.6% |
+| Total Derivation DAG Nodes Audited | 495 | 100.0% |
+| Unconditionally Perfected Nodes | 399 | 80.6% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 89 | 18.2% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 90 | 18.2% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 10 | 2.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2238 | N/A |
-| Total Missing Integration Test Prescriptions | 1758 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1738 | N/A |
-| Total Missing Mutation Test Prescriptions | 1847 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7581** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2248 | N/A |
+| Total Missing Integration Test Prescriptions | 1768 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1748 | N/A |
+| Total Missing Mutation Test Prescriptions | 1859 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7623** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 0 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 145 | not missing |
 
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (39 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (41 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -2028,6 +2028,84 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g06/tests/test_gamma_reconciliation_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+
+---
+
+#### `DER-700` — SPINE-R6-PRESENTATION-ISO-RECORD-LAWS: Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs', 'code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (9 with Quot.sound only, through funext; 3 with no axiom; no Classical.choice). Rec...
+- Prose vs code gap: Node statement follows the module docstring. It meets the discharge criterion written in OWE-30, but OWE-30 itself is left as it was; the bucket change is for r...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (9 with Quot.sound only, through funext; 3 with no axiom; no Classical.choice). Record equalities of PresIso: ext from the two forward maps, associativity, units, inverses, involution; a pair of records with equal pair maps that differ.
+- *Prose vs Code*: Node statement follows the module docstring. It meets the discharge criterion written in OWE-30, but OWE-30 itself is left as it was; the bucket change is for review.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host; carriers in Type; funext (Quot.sound). The off-image witness needs a readout outside the image of delta. The Rust kernel predicate is_iso refuses maps that are not permutations and malformed presentations.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A Lean statement that a PresIso is fixed by its carrier map alone when delta is onto the readouts.
+- [Adversary 2 - Mechanization] A Lean statement that a PresIso is fixed by its carrier map alone when delta is onto the readouts.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Seam to DER-131 (family embedding) restated on record equality.
+- [Adversary 2 - Mechanization] Seam to DER-131 (family embedding) restated on record equality.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A Lean-side fixture matched with one Rust census automorphism group.
+- [Adversary 2 - Mechanization] A Lean-side fixture matched with one Rust census automorphism group.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Real-Lean statement mutants of PresIso.ext and offImage_records_differ.
+- [Adversary 2 - Mechanization] Real-Lean statement mutants of PresIso.ext and offImage_records_differ.
+
+---
+
+#### `DER-701` — SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION: Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs', 'code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (10 with no axiom, reading_factor_unique with Quot.sound, identify_iff_iso with pro...
+- Prose vs code gap: Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350. The xor-on-Bool fact is a limit of the host's identi...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (10 with no axiom, reading_factor_unique with Quot.sound, identify_iff_iso with propext and Quot.sound). Truncated univalence: equality in the quotient iff isomorphism; readings factor uniquely. With Lean's equality, every automorphism comes from an equality exactly at rigid presentations.
+- *Prose vs Code*: Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350. The xor-on-Bool fact is a limit of the host's identity type, recorded as such and not as an obstruction for the Codex. Deciding isomorphism is a Rust search only.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host; propext and Quot.sound for the quotient; bundled presentations in Type 1. Finite census bounds: (n, m) in (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2), exhaustive there only.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A Lean decision procedure for isomorphism of finite presentations with its correctness statement.
+- [Adversary 2 - Mechanization] A Lean decision procedure for isomorphism of finite presentations with its correctness statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) The structure identity principle in a univalent host (OWE-350, planned Cubical Agda track).
+- [Adversary 2 - Mechanization] The structure identity principle in a univalent host (OWE-350, planned Cubical Agda track).
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) One census count re-derived from a Lean enumeration.
+- [Adversary 2 - Mechanization] One census count re-derived from a Lean enumeration.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Real-Lean statement mutants of univalent_at_iff_rigid and identify_iff_iso
+- [Adversary 1 - Formal Soundness] count mutants of the census beyond the one in test_check_presentation_identity.
+- [Adversary 2 - Mechanization] Real-Lean statement mutants of univalent_at_iff_rigid and identify_iff_iso
+- [Adversary 2 - Mechanization] count mutants of the census beyond the one in test_check_presentation_identity.
 
 ---
 
@@ -5885,7 +5963,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (64 Nodes)
+### Layer: 6_OWED_BRIDGES (65 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -8900,6 +8978,45 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) A price for the forward and mean remainders that a changed remainder formula would fail.
 - [Adversary 2 - Mechanization] A price for the forward and mean remainders.
+
+---
+
+#### `OWE-350` — SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST: Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises from the Codex Itself
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types....
+- Prose vs code gap: Plan only (docs/cubical_agda_track.md); nothing installed or built....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['univalent_identity_host_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types.
+- *Prose vs Code*: Plan only (docs/cubical_agda_track.md); nothing installed or built.
+- *Boundaries & Assumptions*: Admission univalent_identity_host_admission, named and used by no derived node.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['univalent_identity_host_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) The structure identity principle for presentations in Cubical Agda.
+- [Adversary 2 - Mechanization] The structure identity principle for presentations in Cubical Agda.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Line-by-line comparison of the Agda and Lean records.
+- [Adversary 2 - Mechanization] Line-by-line comparison of the Agda and Lean records.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) The two automorphisms of xor on Bool as two distinct paths.
+- [Adversary 2 - Mechanization] The two automorphisms of xor on Bool as two distinct paths.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) None until the track exists.
+- [Adversary 2 - Mechanization] None until the track exists.
 
 ---
 
@@ -22259,7 +22376,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 9_COMPUTATION_AND_COMPLEXITY (15 Nodes)
+### Layer: 9_COMPUTATION_AND_COMPLEXITY (17 Nodes)
 
 #### `DER-182` — COMP-WORD-REWRITING-BASE: Word Rewriting over Admitted Marks: One Step, Reach, Contexts
 
@@ -23011,6 +23128,82 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-702` — SPINE-R7-REACH-CERTIFICATE-CHECKER: A Checker of the Codex's Own for Reach: Certificates of Moves, a Boolean Checker, Sound and Complete for Word Rewriting over Admitted Marks
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 13 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most; no Classical.choice). The Boolean checker of move certificates...
+- Prose vs code gap: Node statement follows the module docstring. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 13 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most; no Classical.choice). The Boolean checker of move certificates is sound and complete for Reach of DER-182 over Nat marks and a declared rule list.
+- *Prose vs Code*: Node statement follows the module docstring. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. The Rust census covers all one-rule systems at its bounds and a sample of two-rule systems.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host; marks Nat; declared rule list. An offset past the end behaves as List.drop and List.take do. Rust marks are u32.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A Lean bound on certificate length in terms of the reach length.
+- [Adversary 2 - Mechanization] A Lean bound on certificate length in terms of the reach length.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Seam to DER-187 (Turing machines by rewriting): certificates for TM0 runs.
+- [Adversary 2 - Mechanization] Seam to DER-187 (Turing machines by rewriting): certificates for TM0 runs.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A certificate produced by the Rust search checked by a Lean decide on a fixed small input.
+- [Adversary 2 - Mechanization] A certificate produced by the Rust search checked by a Lean decide on a fixed small input.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Real-Lean statement mutants of check_sound and check_complete.
+- [Adversary 2 - Mechanization] Real-Lean statement mutants of check_sound and check_complete.
+
+---
+
+#### `DER-703` — SPINE-R7-CHECKER-INPUTS-ARE-WORDS: The Checker's Inputs Are Words over Marks: Rule Systems, Certificates and Whole Inputs Encoded with One Separator, Decoded Back, and Checked from One Word
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 14 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most). Words, rule systems, certificates and whole inputs encode wit...
+- Prose vs code gap: Lean marks are Nat and unbounded; the Rust encoders use u32 and are checked: a mark above u32::MAX - 1 in a word, or above u32::MAX - 2 in a rule or move (two s...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 14 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most). Words, rule systems, certificates and whole inputs encode with one separator and decode back; the one-word checker agrees with check on encoded inputs.
+- *Prose vs Code*: Lean marks are Nat and unbounded; the Rust encoders use u32 and are checked: a mark above u32::MAX - 1 in a word, or above u32::MAX - 2 in a rule or move (two shifts), is refused rather than wrapped.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host; marks Nat. checkWord is sound and complete on encoded inputs only; a malformed word is refused.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A Lean statement that checkWord refuses every word that is not an encoded input of four fields.
+- [Adversary 2 - Mechanization] A Lean statement that checkWord refuses every word that is not an encoded input of four fields.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) The checker itself written as a rule system of the Codex (rung 7, IMG-10).
+- [Adversary 2 - Mechanization] The checker itself written as a rule system of the Codex (rung 7, IMG-10).
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Rust and Lean agreement on a family of encoded inputs, not only the swap fixture.
+- [Adversary 2 - Mechanization] Rust and Lean agreement on a family of encoded inputs, not only the swap fixture.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput.
+- [Adversary 2 - Mechanization] Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput.
+
+---
+
 ## 4. Master Cross-Facet Synthesis Matrix
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
@@ -23505,6 +23698,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
 | `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 4 | 4 | 2 | 4 | **14** |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-700` | `SPINE-R6-PRESENTATION-ISO-RECORD-LAWS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-701` | `SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 2 | 2 | 2 | 4 | **10** |
+| `OWE-350` | `SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-702` | `SPINE-R7-REACH-CERTIFICATE-CHECKER` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 13 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-703` | `SPINE-R7-CHECKER-INPUTS-ARE-WORDS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 14 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

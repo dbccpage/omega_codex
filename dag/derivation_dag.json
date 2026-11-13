@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 411 derived results (checked by 8805 constructive Lean 4.33.0 theorems across 298 modules with 100% theorem coverage and Rust check programs), 69 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 64 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 490-node derivation DAG is explicitly typed as DERIVED (411), OWED (69), or IMAGINED (10), all 8805 theorems across 298 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 415 derived results (checked by 8856 constructive Lean 4.33.0 theorems across 300 modules with 100% theorem coverage and Rust check programs), 70 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 65 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 495-node derivation DAG is explicitly typed as DERIVED (415), OWED (70), or IMAGINED (10), all 8856 theorems across 300 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 411,
+      "count": 415,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 69,
+      "count": 70,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -3035,6 +3035,26 @@
       "source": "lean4/WitnessedDifference/DiscreteFisher.lean",
       "receipt": "docs/wdp_discrete_fisher_verification.json",
       "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PresentationIdentity",
+      "source": "lean4/WitnessedDifference/PresentationIdentity.lean",
+      "receipt": "docs/wdp_presentation_identity_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ReachCertificate",
+      "source": "lean4/Computation/ReachCertificate.lean",
+      "receipt": "docs/computation_reach_certificate_verification.json",
+      "theorems_checked": 27,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -34748,6 +34768,227 @@
           "docs/wdp_discrete_fisher.md"
         ]
       }
+    },
+    {
+      "id": "DER-700",
+      "code": "SPINE-R6-PRESENTATION-ISO-RECORD-LAWS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "statement": "In lean4/WitnessedDifference/PresentationIdentity.lean (new statements for spine rung 6, Identity of presentations; objects DiffObs, Bij, PresIso from DER-130; layer formal distinction; nothing copied from a legacy repository): a bijection with explicit inverse is fixed by its forward map (Bij.bwd_eq_of_fwd_eq, Bij.ext); a presentation isomorphism is fixed by its carrier and readout forward maps (PresIso.ext); as equalities of records, trans is associative (PresIso.trans_assoc), refl is a unit on both sides (PresIso.refl_trans, PresIso.trans_refl), symm is an inverse on both sides (PresIso.trans_symm, PresIso.symm_trans) and an involution (PresIso.symm_symm). The pair map does not fix the record: on offImageObs (one carrier point, readouts Bool x Bool, delta constantly (false, false), zero meaning first component false) the automorphism offImageSwap, which swaps the two readouts off the image of delta, has the pair map of refl (offImage_pair_maps_equal) and is a different record (offImage_records_differ; helper swapHigh_swapHigh). This meets the discharge criterion written in OWE-30 (legacy 19L57G1@217130a CLAIM_LEDGER row CF-18, first part); OWE-30 itself is left as it was. Rust census code/rust/src/spine/identity.rs and the independent Rust census code/rust/checks/checks_g08 (check_presentation_identity) find the off-image automorphism and check that automorphisms close under composition and inverse at the stated bounds. The kernel's public isomorphism predicate refuses maps that are not permutations and malformed presentations.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PresentationIdentity.lean",
+        "lean_module": "WitnessedDifference.PresentationIdentity",
+        "receipt_json": "docs/wdp_presentation_identity_verification.json",
+        "lean_theorems": [
+          "Bij.bwd_eq_of_fwd_eq",
+          "Bij.ext",
+          "PresIso.ext",
+          "PresIso.trans_assoc",
+          "PresIso.refl_trans",
+          "PresIso.trans_refl",
+          "PresIso.trans_symm",
+          "PresIso.symm_trans",
+          "PresIso.symm_symm",
+          "swapHigh_swapHigh",
+          "offImage_pair_maps_equal",
+          "offImage_records_differ"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/identity.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-701",
+      "code": "SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "statement": "In lean4/WitnessedDifference/PresentationIdentity.lean (spine rung 6 exit test: a univalence statement for finite presentations, or a recorded obstruction to one; layer formal distinction): PresIso.ofEq turns P = Q into an isomorphism, sends rfl to refl (PresIso.ofEq_rfl) and is one-to-one since a Lean equality has at most one proof (ofEq_injective). Untruncated univalence at P (every automorphism is ofEq h for some h : P = P) holds exactly when refl is the only automorphism (univalent_at_iff_rigid). xorObs (carrier Bool, readout xor, zero meaning false) has the automorphism negIso (negate the carrier, keep the readout), negIso is not refl (negIso_ne_refl), so not every automorphism there comes from a Lean equality (xorObs_aut_not_from_host_eq). This is a limit of the host's identity type (at most one proof of an equality), not a statement about the Codex; the untruncated form is owed to a host with univalent identity types (OWE-350, the planned Cubical Agda track). Truncated form: bundled presentations Pres (types vary, in Type 1) under 'some PresIso exists' form a setoid (iso_refl, iso_symm, iso_trans); in the quotient PresClass equal is the same as isomorphic (identify_iff_iso); a reading constant on isomorphic presentations factors through the quotient (reading_factors), uniquely (reading_factor_unique); the quotient keeps whether an isomorphism exists and forgets which, and at xorObs there are two (truncation_forgets_choice). Executable census, Rust code/rust/src/spine/identity.rs and the independent Rust census code/rust/checks/checks_g08 (check_presentation_identity), every lawful presentation with carrier size n and readout size m for (n, m) in (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2): presentations 1, 4, 12, 1, 20, 156, 1, 522; rigid 1, 4, 6, 0, 8, 72, 0, 420; classes 1, 2, 3, 1, 8, 21, 1, 55; a canonical form is constant on classes and isomorphic to its presentation, so isomorphism is decided by comparing canonical forms at these bounds (task: decide isomorphism; comparison class: carrier and readout permutations; cost: at most n! m! images per presentation; no lower bound stated). The decision procedure is not stated in Lean. Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PresentationIdentity.lean",
+        "lean_module": "WitnessedDifference.PresentationIdentity",
+        "receipt_json": "docs/wdp_presentation_identity_verification.json",
+        "lean_theorems": [
+          "PresIso.ofEq_rfl",
+          "ofEq_injective",
+          "univalent_at_iff_rigid",
+          "negIso_ne_refl",
+          "xorObs_aut_not_from_host_eq",
+          "iso_refl",
+          "iso_symm",
+          "iso_trans",
+          "identify_iff_iso",
+          "reading_factors",
+          "reading_factor_unique",
+          "truncation_forgets_choice"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_701_univalence_for_finite_presentations.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/identity.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-350",
+      "code": "SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises from the Codex Itself",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "statement": "OWED: for finite presentations (DiffObs with PresIso, DER-700), the map from identifications of two presentations to their isomorphisms is an equivalence, every isomorphism kept, not only their existence. DER-701 states the truncated form in Lean and shows that with Lean's equality the untruncated form holds only at presentations whose sole automorphism is refl (xorObs_aut_not_from_host_eq): a limit of the host, since a Lean equality has at most one proof. Planned track (docs/cubical_agda_track.md): restate DiffObs, Bij and PresIso in Cubical Agda, where univalence is a theorem of the host, and state the structure identity principle for presentations there; separately, ask whether the Codex's own notion of identification (rung 7) yields it without a univalent host. Nothing is installed or built for this track yet. Admission: the univalent host, named here and not used by any derived node. Discharge: a checked Cubical Agda statement of the equivalence for finite presentations, with xorObs as the worked case, or a Codex-native derivation.",
+      "unpriced_inputs_or_admissions": [
+        "univalent_identity_host_admission"
+      ],
+      "defines_admissions": [
+        "univalent_identity_host_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "docs/cubical_agda_track.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-702",
+      "code": "SPINE-R7-REACH-CERTIFICATE-CHECKER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "A Checker of the Codex's Own for Reach: Certificates of Moves, a Boolean Checker, Sound and Complete for Word Rewriting over Admitted Marks",
+      "research_map_refs": [
+        "N02",
+        "N12"
+      ],
+      "statement": "In lean4/Computation/ReachCertificate.lean (new statements for spine rung 7, Own language; model Step, Reach, inRules of DER-182 over marks Nat; layer operational specification; nothing copied from a legacy repository): a certificate for 's reaches t under the rule list RL' is a list of moves (rule index, offset). stripPrefix l w = some v exactly when w = l ++ v (stripPrefix_eq_some_iff); applyMove looks up the rule, matches its left side at the offset and replaces it, and is sound and complete for one Step (applyMove_sound, applyMove_complete); run makes a list of moves, splits over concatenation (run_append) and its result is a Reach (run_sound); the Boolean checker check RL s t c (check_true_iff) is sound, an accepted certificate gives Reach (check_sound), and complete, every Reach has an accepted certificate (check_complete). Fixtures: under 1 2 -> 2 1 the certificate (0,0), (0,1) takes 1 2 2 to 2 2 1 (swap_certificate_accepted, swap_reach); refused: a rule index past the end (move_past_rules_refused), an offset where the left side does not occur (move_wrong_offset_refused), a certificate ending at another word (wrong_target_refused). The same checker runs outside Lean in code/rust/src/spine/own_language.rs; its bounded census (119 rule systems with one or two rules, sides of length at most 2 over marks {0, 1}; 15 start words of length at most 3; search depth 3) finds an accepted certificate for every word reached (10893 pairs) and no accepted one-move certificate outside the reached set, at those bounds only; the 49 one-rule systems are exhaustive at those bounds, the 70 two-rule systems are a sample (every fifth single rule paired with every seventh), not all two-rule systems. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. Not here: a checker for any other judgement, a checker of the checker, the Omega engine's build.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ReachCertificate.lean",
+        "lean_module": "Computation.ReachCertificate",
+        "receipt_json": "docs/computation_reach_certificate_verification.json",
+        "lean_theorems": [
+          "stripPrefix_eq_some_iff",
+          "applyMove_sound",
+          "applyMove_complete",
+          "run_append",
+          "run_sound",
+          "check_true_iff",
+          "check_sound",
+          "check_complete",
+          "swap_certificate_accepted",
+          "swap_reach",
+          "move_past_rules_refused",
+          "move_wrong_offset_refused",
+          "wrong_target_refused"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_702_reach_certificate_checker.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/own_language.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-703",
+      "code": "SPINE-R7-CHECKER-INPUTS-ARE-WORDS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "The Checker's Inputs Are Words over Marks: Rule Systems, Certificates and Whole Inputs Encoded with One Separator, Decoded Back, and Checked from One Word",
+      "research_map_refs": [
+        "N02",
+        "N12"
+      ],
+      "statement": "In lean4/Computation/ReachCertificate.lean (spine rung 7; layer operational specification): every mark is shifted up by one so that 0 is the one separator (shift); a list of words is each shifted word followed by 0 (encodeWords), read back word by word (readWord_shift) and decoded to the same list (decode_encodeWords, through decodeWordsFuel_encode and length_encodeWords_cons). A rule system is the word list l1, r1, l2, r2, ... (wordsToRules_rulesToWords, decode_encodeRules); a certificate is the word list of its moves [i, k] (wordsToCert_certToWords, decode_encodeCert). The whole input (RL, s, t, c) is one word, the encoded list of four words (encodeInput); the checker checkWord reads one word and on encoded inputs agrees with check (checkWord_encodeInput), so it is sound (checkWord_sound) and complete (checkWord_complete) there. Fixtures: the swap input of DER-702 is the word 3 4 1 4 3 1 0 2 3 3 0 3 3 2 0 2 2 1 2 3 1 0 (swap_input_word), accepted (swap_input_word_accepted); the word 5 0 is refused (malformed_input_refused). The Rust checker of code/rust/src/spine/own_language.rs uses u32 marks, so its encoders are checked: a mark is refused above u32::MAX - 1 in a word and above u32::MAX - 2 in a rule or move (two shifts), and every value within those bounds round-trips; it produces the same word as Lean and accepts every censused certificate through its encoded input. Not here: the checker written as a rule system of the Codex, or a checker of its own encoding.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ReachCertificate.lean",
+        "lean_module": "Computation.ReachCertificate",
+        "receipt_json": "docs/computation_reach_certificate_verification.json",
+        "lean_theorems": [
+          "readWord_shift",
+          "length_encodeWords_cons",
+          "decodeWordsFuel_encode",
+          "decode_encodeWords",
+          "wordsToRules_rulesToWords",
+          "decode_encodeRules",
+          "wordsToCert_certToWords",
+          "decode_encodeCert",
+          "checkWord_encodeInput",
+          "checkWord_sound",
+          "checkWord_complete",
+          "swap_input_word",
+          "swap_input_word_accepted",
+          "malformed_input_refused"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_703_checker_inputs_are_words.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/own_language.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -43966,6 +44207,66 @@
       "to": "OWE-116",
       "kind": "motivates_bridge",
       "note": "the step is stated for a chain of integers and the three forms term by term; the source text, the closed ring, the quotient, the particle form, the choice of form and every limit stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-700",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-130",
+      "to": "DER-700",
+      "kind": "extends_to",
+      "note": "parent: DiffObs, Bij, PresIso and the mapPair laws; the laws are restated as equalities of records."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-701",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-701",
+      "to": "OWE-350",
+      "kind": "motivates_bridge",
+      "note": "the truncated form is stated in Lean; the untruncated form needs univalent identity types, which Lean does not have."
+    },
+    {
+      "from": "DER-700",
+      "to": "DER-701",
+      "kind": "derives",
+      "note": "PresIso.ext and the record laws give the setoid and the rigidity criterion."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-702",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-182",
+      "to": "DER-702",
+      "kind": "extends_to",
+      "note": "parent: Step, Reach and inRules; the reach judgement gets a certificate syntax and a Boolean checker."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-703",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-702",
+      "to": "DER-703",
+      "kind": "derives",
+      "note": "check_sound and check_complete carry over to the one-word checker on encoded inputs."
+    },
+    {
+      "from": "DER-703",
+      "to": "IMG-10",
+      "kind": "extends_to",
+      "note": "a first syntax and checker of the Codex's own, for the reach judgement only; the self-hosting checker stays planned."
     }
   ],
   "admissions_catalog": {
@@ -44053,6 +44354,7 @@
     "marked_neighbourhood_graph_behavioural_quotient": "OWE-114",
     "marked_neighbourhood_graph_large_n_variety": "OWE-115",
     "marked_neighbourhood_graph_open_items": "OWE-111",
-    "discrete_fisher_form_open_items": "OWE-116"
+    "discrete_fisher_form_open_items": "OWE-116",
+    "univalent_identity_host_admission": "OWE-350"
   }
 }
