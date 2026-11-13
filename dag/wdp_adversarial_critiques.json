@@ -19810,11 +19810,8 @@
           "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
           "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs"
         ],
-        "rust_modules": [
-          "code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs",
-          "code/rust/checks/checks_g09/src/priced_observation_digests.rs"
-        ],
-        "meta_validation_only": false,
+        "rust_modules": [],
+        "meta_validation_only": true,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 1
       },

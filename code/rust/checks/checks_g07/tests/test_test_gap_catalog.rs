@@ -237,37 +237,38 @@ fn census_summary_arithmetic_consistency() {
 
     let meta_only = nodes.values().filter(|x| x["current_coverage"]["meta_validation_only"] == true).count();
     assert_eq!(n("nodes_missing_standalone_rust_mechanization"), meta_only);
-    // the nodes whose other checks were the historical audit/ Python scripts (now
-    // legacy_audit_scripts, not run) are left with the meta-validation runners only
-    assert_eq!(n("nodes_missing_standalone_rust_mechanization"), 6);
+    // Six nodes retain only the Lean receipt runners. DER-340 adds the priced
+    // observation digest and Lean mutation checks.
+    assert_eq!(n("nodes_missing_standalone_rust_mechanization"), 7);
 
     let meta_only_scripts = [
         "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
         "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+        "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
+        "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs",
     ];
     let dag = codex_check_common::dag().unwrap();
     let (mut earlier, mut layer6) = (BTreeSet::new(), BTreeSet::new());
     for (nid, node) in nodes {
         let dag_node = codex_check_common::dag_nodes(&dag).iter().find(|d| d["id"] == nid.as_str()).unwrap_or_else(|| panic!("{nid} not in DAG"));
         let empty = Vec::new();
-        let py_checks = dag_node["artifacts"]["rust_checks"].as_array().unwrap_or(&empty);
+        let artifacts = &dag_node["artifacts"];
+        let rust_checks = artifacts["rust_checks"].as_array().unwrap_or(&empty);
         let cov = &node["current_coverage"];
-        let legacy = dag_node["artifacts"]["legacy_audit_scripts"].as_array().is_some_and(|a| !a.is_empty());
-        if cov["meta_validation_only"] == true {
-            assert!(legacy, "{nid} marked meta_validation_only without legacy audit scripts");
-            continue;
-        }
-        if !py_checks.is_empty() {
-            assert!(cov["standalone_rust_mechanization"] == true, "{nid} missing standalone Rust mechanization");
-            assert!(py_checks.iter().any(|c| !meta_only_scripts.contains(&c.as_str().unwrap_or(""))), "{nid} binds only meta-validation scripts: {py_checks:?}");
-        }
-        if py_checks.iter().any(|c| c == "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs") {
+        let has_rust_module = artifacts["rust_modules"].as_array().into_iter().flatten()
+            .filter_map(Value::as_str).any(|path| repo_path(path).is_file());
+        let has_direct_check = rust_checks.iter()
+            .any(|check| !meta_only_scripts.contains(&check.as_str().unwrap_or("")));
+        let standalone = has_direct_check || has_rust_module;
+        assert_eq!(cov["standalone_rust_mechanization"], standalone, "{nid}");
+        assert_eq!(cov["meta_validation_only"], !rust_checks.is_empty() && !standalone, "{nid}");
+        if rust_checks.iter().any(|c| c == "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs") {
             earlier.insert(nid.clone());
         }
-        if py_checks.iter().any(|c| c == "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs") {
+        if rust_checks.iter().any(|c| c == "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs") {
             layer6.insert(nid.clone());
         }
-        assert_eq!(cov["rust_checks"].as_array().unwrap_or(&empty), py_checks, "{nid} rust_checks differ from the DAG");
+        assert_eq!(cov["rust_checks"].as_array().unwrap_or(&empty), rust_checks, "{nid} rust_checks differ from the DAG");
     }
     assert_eq!(earlier.len(), 18);
     assert_eq!(layer6.len(), 26);

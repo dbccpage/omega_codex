@@ -36902,10 +36902,6 @@
           "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
           "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs"
         ],
-        "rust_modules": [
-          "code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs",
-          "code/rust/checks/checks_g09/src/priced_observation_digests.rs"
-        ],
         "doc_refs": [
           "atlas/claims/03_finite_obstruction/priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",

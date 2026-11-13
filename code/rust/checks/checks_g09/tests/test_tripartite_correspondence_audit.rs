@@ -64,7 +64,7 @@ fn schema_and_summary_totals() {
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
     assert_eq!(summary["rust_files_present"], 657);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 217);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 216);
 }
 
 #[test]
