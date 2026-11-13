@@ -1,5 +1,5 @@
 //! Validation of dag/test_gap_catalog.json and dag/test_gap_catalog.md against the derivation
-//! DAG (495 nodes).
+//! DAG (502 nodes).
 //!
 //! Checked: both artifacts exist and exceed 50 kB; top-level metadata; the catalog's node ids
 //! are the DAG's node ids; per-node fields and sub-fields are present; the four gap lists of
@@ -130,10 +130,10 @@ fn top_level_metadata() {
 fn covers_all_derivation_dag_nodes() {
     let dag = codex_check_common::dag().unwrap();
     let dag_ids: Vec<&str> = codex_check_common::dag_nodes(&dag).iter().filter_map(|n| n["id"].as_str()).collect();
-    assert_eq!(dag_ids.len(), 495);
+    assert_eq!(dag_ids.len(), 502);
     let c = catalog();
     let catalog_ids: BTreeSet<&str> = nodes(&c).keys().map(String::as_str).collect();
-    assert_eq!(catalog_ids.len(), 495);
+    assert_eq!(catalog_ids.len(), 502);
     assert_eq!(dag_ids.into_iter().collect::<BTreeSet<_>>(), catalog_ids);
 }
 
