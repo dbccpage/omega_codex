@@ -267,6 +267,8 @@ roots = [
   "WitnessedDifference.FootprintCommutation",
   "WitnessedDifference.CancellationCertificate",
   "WitnessedDifference.FamilyClosureNaturality",
+  # Spine rung 6 (DER-700, DER-701): presentation identity; core only.
+  "WitnessedDifference.PresentationIdentity",
   "WitnessedDifference.FamilyEmbedding",
   "WitnessedDifference.NaturalSectionHolonomy",
   "WitnessedDifference.ChordSquareRepairPrice",
@@ -347,7 +349,12 @@ roots = [
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
   # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
-  "WitnessedDifference.PointingFloor"
+  "WitnessedDifference.PointingFloor",
+  # Rungs 1 and 2 of the Codex spine (OWE-44, two-ness, pointing as data, OWE-45); core only.
+  "WitnessedDifference.LocatedCellPrices",
+  "WitnessedDifference.TwonessSupply",
+  "WitnessedDifference.PointingExtraction",
+  "WitnessedDifference.HornAbovePointConverse"
 ]
 
 [[lean_lib]]
@@ -478,6 +485,8 @@ roots = [
   "Computation.TagColouring",
   "Computation.SignedSumCount",
   "Computation.FaultToleranceRecurrences",
+  # Spine rung 7 (DER-702, DER-703): reach certificates and their checker; core only.
+  "Computation.ReachCertificate",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "Computation.SeparatedWordsStateBound",
   "Computation.SortingNetworkObstructions"

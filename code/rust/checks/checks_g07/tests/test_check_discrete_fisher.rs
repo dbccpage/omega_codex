@@ -79,8 +79,49 @@ fn counts() {
 #[test]
 fn negative_cases_refused() {
     let Some(J::Obj(neg)) = res().get("negative_cases") else { panic!("no negative cases") };
-    assert_eq!(neg.len(), 5);
+    assert_eq!(neg.len(), 6);
     assert!(neg.iter().all(|(_, v)| *v == J::from("REFUSED")), "{neg:?}");
+}
+
+/// Step 6, the cross-multiplied link: every site checked, none fails, and the slope is a
+/// fraction at some sites but not all.
+#[test]
+fn cross_multiplied_counts() {
+    assert_eq!(int("cross_multiplied_cases"), int("slope_cases"));
+    assert_eq!(int("slope_cases"), 27 * 3 + 81 * 4 + 243 * 5 + 729 * 6);
+    assert_eq!(int("cross_multiplied_failures"), 0);
+    assert_eq!(int("density_coefficient_not_integer"), 1332);
+    assert_eq!(int("forward_slope_equals_target"), 666);
+    assert_eq!(int("mean_slope_equals_target"), 666);
+}
+
+/// The witness of `density_coeff_not_integral`: entries 0, 2, 1 in a row (the ring 0, 2, 1 at
+/// j = 1). Second difference -3. The slope of 4 G per unit of rho is 6 = 4 d, where d is the
+/// coefficient of the Lean statements (one pair sum G, no factor 4): d * 2 = 3, so d = 3/2.
+#[test]
+fn cross_multiplied_on_the_lean_witness() {
+    let a: Vec<Q> = [0, 2, 1].iter().map(|x| q(*x, 1)).collect();
+    let l = m::lap(&a, 1);
+    assert_eq!(l, q(-3, 1));
+    let (top, bottom) = m::coefficients_in_a(&a, 1);
+    assert_eq!((top.clone(), bottom.clone()), (q(24, 1), q(4, 1)));
+    let slope = top / bottom;
+    assert_eq!(&slope * &a[1], q(-4, 1) * &l);
+    let d = slope / q(4, 1);
+    assert_eq!(d, q(3, 2));
+    assert_eq!(&d * q(2, 1), q(3, 1));
+    assert!(!d.is_integer());
+}
+
+/// A wrong cross-multiplied link (wrong sign, missing factor) must be told from the right one.
+#[test]
+fn broken_cross_multiplied_links_are_noticed() {
+    let a: Vec<Q> = [1, 2, 4].iter().map(|x| q(*x, 1)).collect();
+    let slope = m::slope_of_energy_in_rho(&a, 1);
+    assert_eq!(&slope * &a[1], q(-4, 1) * m::lap(&a, 1));
+    assert_ne!(&slope * &a[1], q(4, 1) * m::lap(&a, 1));
+    assert_ne!(&slope * &a[1], q(-2, 1) * m::lap(&a, 1));
+    assert_ne!(&slope * &a[1] * &a[1], q(-4, 1) * m::lap(&a, 1));
 }
 
 #[test]

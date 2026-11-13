@@ -504,3 +504,5 @@ pub mod wdp_standalone_calculi;
 
 /// Rung 5 (Presentation) kernels; see docs/codex_spine.md.
 pub mod presentation;
+
+pub mod spine;

@@ -2399,7 +2399,7 @@ mod der_600 {
         }
     }
 
-    /// Declared enumeration: every pair of presentations with n, m in {1, 2} over 2 contexts,
+    /// Declared enumeration: every presentation and start pair for (n, m) = (1, 1), (1, 2), (2, 2) over 2 contexts,
     /// and every pair with n = 3, m = 2 over 1 context, Bool readouts, every start pair.
     /// Checks decideSame_correct (against literal all-words comparison up to n*m) and
     /// distinguishing_word_lt (a shortest difference has length < n*m).
