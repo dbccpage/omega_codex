@@ -36,8 +36,8 @@ All Witnessed. Names are those of the Lean file.
 
 **Pairing.**
 
-- `Relabel N M`: a map of configurations that carries steps of `N` to steps of `M`. `push`
-  sends a path forward along it; `pull` brings a per-step value back.
+- `Relabel N M` maps configurations and carries steps of `N` to steps of `M`.
+  `push` sends paths forward and `pull` brings per-step values back.
 - `push_append`: `push r (append p q) = append (push r p) (push r q)`.
 - `pairing_invariant`: `duration wt (push r p) = duration (pull r wt) p`, for values in any
   additive monoid.
@@ -77,7 +77,7 @@ All Witnessed. Names are those of the Lean file.
 ## Readings (not Lean statements)
 
 - "The Lagrangian is the per-step cost": `additive_is_action` is the finite content.
-  Additivity under concatenation is the only assumption.
+  The functional must vanish on empty paths and add under concatenation.
 - "hbar is the number of action units in one full turn": `phase_of_action_mod` is the finite
   content, with `n` in the place of that number.
 - "The sign is the first rung": `sign_of_path` with `int_turn_is_sign`. Over the
@@ -107,7 +107,10 @@ All Witnessed. Names are those of the Lean file.
 ## Finite check
 
 `cargo test --manifest-path code/rust/Cargo.toml --test spine_succession path_action`
-runs six tests, exact integers only:
+runs six finite mirror tests and an input-validation regression. The Rust mirror
+returns `None` for invalid paths or relabellings and for arithmetic outside its
+bounded representation. Action uses checked `i128` partial sums. Phase costs
+must fit in `u64`, and every intermediate phase product must fit its carrier.
 
 | Test | Range | Count |
 |---|---|---|
@@ -116,7 +119,8 @@ runs six tests, exact integers only:
 | `action_adds_and_is_fixed_by_its_steps` | all 81 tables, composable pairs of paths of at most 3 steps | 36450 pairs; control: the squared step count does not add |
 | `action_tells_paths_apart` | the Lean fixture; potentials in -8..8 | none reproduces the cost |
 | `phase_is_the_unit_phase_to_the_action` | integers with `-1`, `1`, `3`; Gaussian integers with `i` and `1 + 2i`; turns of 1/3 and 1/12 | 36450 pairs per carrier |
-| `sign_and_the_integers` | all 81 tables, paths of at most 4 steps; `z` in -40..40, `n` in 1..12 | the integers with a turn are `-1` and `1` |
+| `sign_and_the_integers` | all 81 tables, paths of at most 4 steps, `z` in -40..40, `n` in 1..12 | the integers with a turn are `-1` and `1` |
+| `path_action_refuses_invalid_input_and_overflow` | invalid vertices and relabellings, action and phase bounds, large modular products | invalid inputs return `None` and large residues reduce exactly |
 
 ## Mutations
 
