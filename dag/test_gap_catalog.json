@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 516 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T07:49:23.569856+00:00",
+  "generated_at": "2026-11-13T07:58:36.810481+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -32692,6 +32692,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: The Lean result requires both completions feasible for the report-decoding equivalence. The equal-cost characterization and disjoint-repair statement have their...",
         "Prose vs code gap: The Rust census visits both completions of each visible pair and the live Lean comparison checks their minimum-edit sets....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -32745,6 +32746,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: The policy optimum compares finite deterministic trees and uses a worst-case sum of read prices over the two feasible completions....",
         "Prose vs code gap: The Rust grid checks optimum cost and all cheapest root reads. The live Lean optimum comparison uses one fixture at 27 price triples....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -32918,6 +32920,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: The Lean cost classification is relative to one fixed binary chord-square, a supplied permission mask, and unit flips. Attainment and the infeasible case are in...",
         "Prose vs code gap: The direct baseline searches normalized vertex labels. The local-only conflict uses separate edits per face, while the global check uses one shared edit....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [

@@ -2116,6 +2116,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: The Lean result requires both completions feasible for the report-decoding equivalence. The equal-cost characterization and disjoint-repair statement have their...
 - Prose vs code gap: The Rust census visits both completions of each visible pair and the live Lean comparison checks their minimum-edit sets....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2154,6 +2155,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: The policy optimum compares finite deterministic trees and uses a worst-case sum of read prices over the two feasible completions....
 - Prose vs code gap: The Rust grid checks optimum cost and all cheapest root reads. The live Lean optimum comparison uses one fixture at 27 price triples....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2234,6 +2236,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: The Lean cost classification is relative to one fixed binary chord-square, a supplied permission mask, and unit flips. Attainment and the infeasible case are in...
 - Prose vs code gap: The direct baseline searches normalized vertex labels. The local-only conflict uses separate edits per face, while the global check uses one shared edit....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:

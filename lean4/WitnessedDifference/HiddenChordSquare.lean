@@ -3,7 +3,7 @@ import WitnessedDifference.EditableChordSquare
 /-!
 # Repair from observations on the binary chord-square
 
-DER-337 supplies the repair semantics and cost. Here the four outer labels and
+DER-342 supplies the repair semantics and cost. Here the four outer labels and
 the permission mask are visible, the chord label is hidden, and the output is
 one fixed edit chosen before it is applied. A supplementary report is supplied
 as a function of the hidden bit. The cost of acquiring that report is open.
@@ -120,7 +120,7 @@ theorem one_bit_observations (outer : OuterBits) :
   generalize secondSide outer = b
   cases a <;> cases b <;> decide
 
-/-- The checkable predicate uses the cost and repair criteria already proved in DER-337. -/
+/-- The checkable predicate uses the cost and repair criteria already proved in DER-342. -/
 def isMinimumEdit (mask w edit : EdgeBits) : Bool :=
   permits mask edit && decide (faceDefect edit = faceDefect w) &&
     decide (minimumCost mask w = some (editCost edit))

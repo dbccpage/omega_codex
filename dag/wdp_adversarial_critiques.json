@@ -19737,10 +19737,10 @@
       "title": "Equal Repair Cost and Observation Sufficiency on the Hidden Chord-Square",
       "current_coverage": {
         "lean_theorems_count": 7,
-        "python_checks": [
+        "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
-        "standalone_python_mechanization": true,
+        "rust_modules": [],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
         "outgoing_edge_count": 1
@@ -19767,10 +19767,10 @@
       "title": "Least Worst-Case Observation Cost for Hidden-Chord Repair",
       "current_coverage": {
         "lean_theorems_count": 9,
-        "python_checks": [
+        "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
-        "standalone_python_mechanization": true,
+        "rust_modules": [],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
         "outgoing_edge_count": 0
@@ -19797,11 +19797,14 @@
       "title": "Finite Priced Observation",
       "current_coverage": {
         "lean_theorems_count": 99,
-        "python_checks": [
+        "rust_checks": [
           "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
           "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs"
         ],
-        "standalone_python_mechanization": false,
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs",
+          "code/rust/checks/checks_g09/src/priced_observation_digests.rs"
+        ],
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 1
@@ -19828,10 +19831,12 @@
       "title": "Adapter Gate for the Seven Rust Witness Tags",
       "current_coverage": {
         "lean_theorems_count": 3,
-        "python_checks": [
+        "rust_checks": [
           "code/rust/tests/port/wdp.rs"
         ],
-        "standalone_python_mechanization": true,
+        "rust_modules": [
+          "code/rust/src/wdp/chapters/ch02_residuals_witness.rs"
+        ],
         "meta_validation_only": false,
         "incoming_edge_count": 1,
         "outgoing_edge_count": 0
@@ -19858,10 +19863,10 @@
       "title": "Exact Repair with Editable Edges on the Binary Chord-Square",
       "current_coverage": {
         "lean_theorems_count": 9,
-        "python_checks": [
+        "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
-        "standalone_python_mechanization": true,
+        "rust_modules": [],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
         "outgoing_edge_count": 1
