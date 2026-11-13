@@ -85,7 +85,8 @@ generic decision-tree model via its repair-correctness equivalence.
 - `checks_g02` [`check_primitive_difference`](../../../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
   verifies the source binding and theorem axiom inventory for the module.
 - `checks_g09` [`priced_observation_digests` binary](../../../code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs)
-  recomputes the [statement digest table](../../../docs/priced_observation_statement_digests.json)
+  uses the [digest implementation](../../../code/rust/checks/checks_g09/src/priced_observation_digests.rs)
+  to recompute the [statement digest table](../../../docs/priced_observation_statement_digests.json)
   from Lean. The [same-named test target](../../../code/rust/checks/checks_g09/tests/priced_observation_digests.rs)
   verifies the table covers the source declarations.
 - `checks_g09` [`test_priced_observation_mutations`](../../../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs)
