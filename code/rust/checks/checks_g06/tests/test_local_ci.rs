@@ -276,12 +276,12 @@ fn container_layout_matches_run_ps1_and_dockerfile() {
 }
 
 #[test]
-fn the_python_invocation_table_is_the_selector_beside_the_entry_point() {
-    assert_eq!(entry::PYTHON_INVOCATIONS.len(), 1);
-    let selector = &entry::PYTHON_INVOCATIONS[0];
+fn the_program_table_is_the_rust_selector_beside_the_entry_point() {
+    assert_eq!(entry::PROGRAM_INVOCATIONS.len(), 1);
+    let selector = &entry::PROGRAM_INVOCATIONS[0];
     assert_eq!(selector.role, "selector");
-    assert_eq!(selector.argv, ["python3", "/opt/omega-ci/select_checks.py"]);
-    assert!(neighbour("scripts/local_ci/Dockerfile").contains("COPY select_checks.py ci_entry.py /opt/omega-ci/"));
+    assert_eq!(selector.argv, ["/opt/omega-ci/bin/select_checks"]);
+    assert!(neighbour("scripts/local_ci/Dockerfile").contains("ENTRYPOINT [\"/opt/omega-ci/bin/ci_entry\"]"));
     let req = entry::SelectorRequest {
         files: strs(&["a.py", ODD_NAME]),
         run_all: false,
@@ -573,17 +573,10 @@ fn lean_tarball_digest_is_pinned() {
 }
 
 #[test]
-fn pip_packages_are_pinned() {
+fn the_images_install_no_python() {
     let text = neighbour("scripts/local_ci/Dockerfile");
-    let block = text.split_once("pip install").expect("pip install present").1.split("&&").next().unwrap();
-    let pkgs: Vec<&str> = block.split_whitespace().filter(|t| !t.starts_with('-') && *t != "\\").collect();
-    assert!(!pkgs.is_empty());
-    for p in pkgs {
-        // ^[A-Za-z0-9_.-]+==[0-9][\w.]*$
-        let (name, version) = p.split_once("==").unwrap_or_else(|| panic!("{p} is not pinned"));
-        assert!(!name.is_empty() && name.chars().all(|c| c.is_ascii_alphanumeric() || "_.-".contains(c)), "{p}");
-        assert!(version.starts_with(|c: char| c.is_ascii_digit()), "{p}");
-        assert!(version.chars().all(|c| c.is_alphanumeric() || c == '_' || c == '.'), "{p}");
+    for word in ["pip install", "python3", ".py"] {
+        assert!(!text.contains(word), "{word}");
     }
 }
 

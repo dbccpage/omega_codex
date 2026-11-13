@@ -9,10 +9,10 @@ reads `ci/gates.toml`. It runs natively on this machine, with no Docker, WSL or 
 |---|---|---|---|
 | `rust_build` | REQUIRED | `code/rust/**` changes | `cargo build --manifest-path code/rust/Cargo.toml` |
 | `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
-| `suggest_checks` | ADVISORY | every run | `python scripts/local_ci/select_checks.py` (lists deeper checks; runs nothing) |
+| `suggest_checks` | ADVISORY | every run | `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin select_checks --` (lists deeper checks; runs nothing) |
 
 That is the whole per-PR rule: the Rust compiles and the Lean builds. The mutation suites,
-receipt replays and pytest suites are opt-in until the mathematics is settled.
+receipt replays and the Rust check suites are opt-in until the mathematics is settled.
 
 ```powershell
 local-gate run        # gates this change triggers
@@ -22,10 +22,14 @@ local-gate list       # the catalog, as trusted from the base commit
 
 ## Retired: the Docker runner
 
-`run.ps1`, `ci_entry.py` and `Dockerfile` below describe the container runner. That runner is
-retired, because Docker Desktop and WSL were too heavy for this laptop and have been
-uninstalled. The files are kept unchanged, as the repository keeps existing files. The
-selector, `select_checks.py`, still works on its own and backs `suggest_checks`.
+`run.ps1` and `Dockerfile` below describe the container runner. That runner is retired,
+because Docker Desktop and WSL were too heavy for this laptop and have been uninstalled. Its
+Python entry points were replaced by the Rust binaries `ci_entry` (crate checks_g06) and
+`select_checks` (crate checks_g07); the `Dockerfile` names them and no longer installs Python,
+but it has not been rebuilt since. The selector still works on its own and backs
+`suggest_checks`. The description below was written for the Python selector; the Rust port
+reads Rust module references in place of Python imports (see
+`code/rust/checks/checks_g07/src/select_checks.rs`).
 
 ---
 
@@ -60,11 +64,11 @@ A check is selected when its **watch set** meets the change's **reach**.
     That covers every import form (`public`, `meta`, `all`, several modules on one line).
   - Entries in `declared_deps.json`, for dependencies no static reading can recover.
 - **DAG edge.** A node in `dag/derivation_dag.json` whose `lean_file`, `receipt_json` or
-  `python_module` is reached selects that node's `python_checks`.
+  `rust_module` is reached selects that node's `rust_checks`.
 - A check is a Lean item only if its code actually reads `OMEGA_TEST_LEAN_MUTATIONS` or
   `OMEGA_REQUIRE_LEAN_ARTIFACTS`, or launches `lake` or `lean`. A mention inside a string literal
   does not count.
-- `scripts/validate_derivation_dag.py` always runs. It takes under a second.
+- `code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs` always runs. It takes under a second.
 
 ## Verdicts
 
@@ -100,7 +104,7 @@ nothing more. An unselected check has not been run.
 
 | Target | Contents |
 |---|---|
-| `omega-ci:py` | `python:3.12-slim` (pinned by digest), git, pinned pytest and numpy, and the selector |
+| `omega-ci:py` | `debian:bookworm-slim` (not yet pinned by digest) and git; the Rust binaries `ci_entry` and `select_checks` are expected under `/opt/omega-ci/bin` |
 | `omega-ci:lean` | `py` plus the complete pinned Lean 4.33.0 distribution, including the libraries used by verification scripts |
 | `omega-ci:rust` | `py` plus Rust 1.99.0, minimal profile |
 

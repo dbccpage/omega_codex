@@ -3,7 +3,7 @@
 Module: `lean4/WitnessedDifference/RelativeHolonomyBridge.lean`, DAG node DER-195.
 Receipt: `docs/wdp_relative_holonomy_bridge_verification.json` (43 theorems; axioms used
 are `propext` and `Quot.sound` only).
-Finite check: `scripts/check_relative_holonomy_bridge.py`, label FINITE_COMPUTATION.
+Finite check: `code/rust/checks/checks_g05/src/bin/check_relative_holonomy_bridge.rs`, label FINITE_COMPUTATION.
 
 This is the second slice of the study "Three action principles, one witness?"
 (2026-11-11). The first slice, `RelativePhaseWitness` (DER-173), states cost bounds and
@@ -214,10 +214,10 @@ The slice was proposed with 23 trial statements. The module differs in these poi
 
 ```
 lake build WitnessedDifference.RelativeHolonomyBridge
-python3 scripts/check_primitive_difference.py --module WitnessedDifference.RelativeHolonomyBridge --verify-receipt
-python3 scripts/check_relative_holonomy_bridge.py
-python3 -m unittest tests.test_check_relative_holonomy_bridge
-OMEGA_TEST_LEAN_MUTATIONS=1 python3 -m unittest tests.test_relative_holonomy_bridge_mutations
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.RelativeHolonomyBridge --verify-receipt
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g05 --bin check_relative_holonomy_bridge --
+cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_check_relative_holonomy_bridge
+OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_relative_holonomy_bridge_mutations
 ```
 
 The mutation test compiles the unmutated source first, then 44 false variants; each

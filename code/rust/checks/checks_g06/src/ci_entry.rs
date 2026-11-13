@@ -20,10 +20,10 @@
 //! tests on temporary git repositories and scripted runners; no container was
 //! started and the POSIX-only parts (process-group kill) were not compiled or
 //! run on the Windows host this was written on. `scripts/local_ci/README.md`
-//! calls the Docker runner retired; the neighbour files (`run.ps1`,
-//! `Dockerfile`) still name the Python entry point and are not edited here.
+//! calls the Docker runner retired; its `Dockerfile` names this binary as the entry point
+//! and the selector binary under `/opt/omega-ci/bin`.
 //!
-//! Python still invoked: see [`PYTHON_INVOCATIONS`], the one place to rewire.
+//! Programs started: see [`PROGRAM_INVOCATIONS`] (the Rust selector), the one place to rewire.
 //! The commands of the individual checks are not in this module at all: they
 //! are the `cmd` arrays of plan.json, written by the selector.
 //!
@@ -46,7 +46,7 @@ use std::time::{Duration, Instant};
 // ---------------------------------------------------------------- the one rewiring table
 
 /// A Python program this entry point starts.
-pub struct PythonInvocation {
+pub struct ProgramInvocation {
     /// What the program is used for here.
     pub role: &'static str,
     /// The command line up to, not including, the arguments this module adds.
@@ -55,8 +55,8 @@ pub struct PythonInvocation {
     pub contract: &'static str,
 }
 
-/// Every Python program this module starts itself. Rewiring to a Rust binary is
-/// an edit of `argv` here and nowhere else.
+/// Every program this module starts itself: the Rust selector `select_checks` (crate
+/// checks_g07). Moving it is an edit of `argv` here and nowhere else.
 ///
 /// `ci_entry.py` imported `select_checks` from its own directory and called
 /// `select_checks.select(files, run_all, waive)` in-process with
@@ -64,15 +64,15 @@ pub struct PythonInvocation {
 /// as a program with `OMEGA_ROOT` set to the checkout; its `--json` output is
 /// the same dictionary. `/opt/omega-ci` is where `run.ps1` mounts
 /// `scripts/local_ci` and where the `Dockerfile` copies it.
-pub const PYTHON_INVOCATIONS: [PythonInvocation; 1] = [PythonInvocation {
+pub const PROGRAM_INVOCATIONS: [ProgramInvocation; 1] = [ProgramInvocation {
     role: "selector",
-    argv: &["python3", "/opt/omega-ci/select_checks.py"],
+    argv: &["/opt/omega-ci/bin/select_checks"],
     contract: "--json [--all] [--waive GLOB ...] [--files PATH ...] with OMEGA_ROOT=<checkout>; \
                prints one JSON object with a `plan` array on stdout and exits 0",
 }];
 
-fn selector_invocation() -> &'static PythonInvocation {
-    PYTHON_INVOCATIONS.iter().find(|p| p.role == "selector").expect("selector entry")
+fn selector_invocation() -> &'static ProgramInvocation {
+    PROGRAM_INVOCATIONS.iter().find(|p| p.role == "selector").expect("selector entry")
 }
 
 // ---------------------------------------------------------------- constants
@@ -600,7 +600,7 @@ pub struct SelectorRequest {
     pub root: PathBuf,
 }
 
-/// The selector's argument list after the program of [`PYTHON_INVOCATIONS`].
+/// The selector's argument list after the program of [`PROGRAM_INVOCATIONS`].
 /// A changed path that begins with `-` would be read as an option by the
 /// selector's argument parser; the in-process call of the original had no such
 /// limit.
@@ -618,7 +618,7 @@ pub fn selector_arguments(req: &SelectorRequest) -> Vec<String> {
     args
 }
 
-/// Starts the selector of [`PYTHON_INVOCATIONS`] and returns its stdout.
+/// Starts the selector of [`PROGRAM_INVOCATIONS`] and returns its stdout.
 pub fn run_selector(req: &SelectorRequest) -> Result<String, CiError> {
     let inv = selector_invocation();
     let out = Command::new(inv.argv[0])

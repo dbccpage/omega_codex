@@ -8,10 +8,10 @@ The migration inventory in [migration_inventory.json](../migration_inventory.jso
 
 ## Offline verification
 
-From the repository root, using Python 3.9 or newer:
+From the repository root, with the Rust toolchain (cargo):
 
 ```text
-python scripts/verify_genesis_record.py
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin verify_genesis_record --
 ```
 
 The verifier checks the imported inventory, both preserved manifests, exact prompts and order, isolated histories, fixed request settings, sequential ledger timestamps, raw-response hashes, all 25 normal completions, the saved transcript, audit coverage, and the small binary/countermodel examples. It makes no API calls and does not rewrite the archived evidence. Successful verification establishes custody and those scoped examples, not correctness of every model answer or a general minimality theorem.
@@ -26,4 +26,4 @@ The current entry point is the repository README. We will continue by examining 
 
 The PFP source directory was untracked, so no original PFP source commit exists. The verifier now anchors the archive to first-publication commit `1864f8671706b0aa82db2dff8feeec29d440c2fc`, reconstructs the full report for exact prompt/answer association, and checks unchanged archive bytes. This verifies equality to the first published omega_codex record, not independent proof of the earlier PFP origin. Full Git history is needed (`git fetch --unshallow` for a shallow clone). See [the review response](pr1_review_response.md) for the reconstruction and corruption tests.
 
-The workflow runs the verifier and `python -m unittest discover -s tests -v`. It makes no model calls.
+The workflow runs the verifier and `cargo test --offline --manifest-path code/rust/Cargo.toml --workspace`. It makes no model calls.

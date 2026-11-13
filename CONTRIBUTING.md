@@ -6,8 +6,8 @@ Omega Codex develops one reviewed piece at a time. Existing files remain in plac
 
 The approved finite-route slice adds the explicit `AdmissionReplay` target.
 Run `lake build AdmissionReplay`, then
-`.\.venv\Scripts\python.exe scripts/check_admission_replay.py` and
-`.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_admission_replay.py -v`.
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin check_admission_replay --` and
+`cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --test test_admission_replay`.
 The checker builds only this target and its dependencies, prints every adapter
 theorem's axiom dependencies into its report, runs the actual Lean walk, and
 checks independent finite outputs and rejected mutations. Use `--report PATH`
@@ -46,11 +46,11 @@ python -m venv --without-pip .venv
 On Windows, run the checks using that environment directly; activation is optional:
 
 ```powershell
-.\.venv\Scripts\python.exe scripts\check_primitive_difference.py --verify-receipt
-.\.venv\Scripts\python.exe scripts\check_primitive_difference.py --module MirrorNonIdentification --verify-receipt
-.\.venv\Scripts\python.exe scripts\check_primitive_difference.py --module ZeroEquivalence --verify-receipt
-.\.venv\Scripts\python.exe scripts\verify_genesis_record.py
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --verify-receipt
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module MirrorNonIdentification --verify-receipt
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module ZeroEquivalence --verify-receipt
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin verify_genesis_record --
+cargo test --offline --manifest-path code/rust/Cargo.toml --workspace
 ```
 
 On Linux or macOS, the corresponding interpreter is `.venv/bin/python`. CI uses its runner Python. Archive verification requires the first-publication commit in Git history; a shallow checkout must obtain that history first.
@@ -94,7 +94,7 @@ Before implementation, the discussion should settle whether this is the right ne
 
 The user approved the two-model mirror proposal: identical accessible observations, an exact non-identification theorem, and an extra-observation completion criterion. See [the implementation report](docs/mirror_non_identification.md). The four-step lift and the older one-position reconstruction remain deferred. This approval covers that slice only; review its result before choosing the next one.
 
-After `lake build`, run the existing census and also `python scripts/check_primitive_difference.py --module MirrorNonIdentification`. The finite example is `python scripts/mirror_models.py`; the full test command includes its five tests alongside archive, finite-quotient and receipt regressions.
+After `lake build`, run the existing census and also `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module MirrorNonIdentification`. The finite example is `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g10 --bin mirror_models --`; the full test command includes its five tests alongside archive, finite-quotient and receipt regressions.
 
 ## Deferred torsor comparison proposal
 
@@ -117,9 +117,9 @@ reconciliation with the read-only 19L57G1 `lean4/Derivation` sources at
 `lean4/OccurrenceLadder.lean` (imports PrimitiveDifference and
 TorsorAndOperations; axioms within `propext`, `Quot.sound`), its receipt, and a
 statement-mutation test. Run `lake build OccurrenceLadder`,
-`python scripts/check_primitive_difference.py --module OccurrenceLadder --verify-receipt`
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module OccurrenceLadder --verify-receipt`
 and, with `OMEGA_TEST_LEAN_MUTATIONS=1`,
-`python -m unittest discover -s tests -p test_occurrence_ladder_mutations.py -v`.
+`cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_occurrence_ladder_mutations`.
 It does not authorize the deferred slices listed in that document.
 
 ## Reviewed receipt gate
@@ -134,10 +134,10 @@ is supported without rewriting it.
 verification. Regeneration acknowledges a source change; it does not establish
 that a changed theorem preserves its earlier mathematical strength.
 
-The independent finite checks are `python scripts/zero_equivalence_models.py`.
+The independent finite checks are `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g10 --bin zero_equivalence_models --`.
 Ordinary unit discovery includes their mutation cases. To run the real Lean
 removal/weakening regressions on Windows, set `OMEGA_TEST_LEAN_MUTATIONS=1` and run
-`python -m unittest discover -s tests -p test_lean_receipts.py -v`. CI runs those
+`cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts`. CI runs those
 mutations in the Lean job; the offline archive job does not require Lean.
 
 ## Priced observation slice (Codex slice C)
@@ -148,9 +148,9 @@ CODEX-C-SLICE): Lean for GEN-WDP-47, section 14.6 of the WDP text at `2362584`. 
 `lean4/PricedObservation.lean` (no imports; axioms within `propext`, `Quot.sound`), its
 receipt, a statement-digest table and a statement-mutation test. Run
 `lake build PricedObservation`,
-`python scripts/check_primitive_difference.py --module PricedObservation --verify-receipt`,
-`python scripts/priced_observation_digests.py --check` and, with
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module PricedObservation --verify-receipt`,
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --bin priced_observation_digests -- --check` and, with
 `OMEGA_TEST_LEAN_MUTATIONS=1`,
-`python -m unittest discover -s tests -p test_priced_observation_mutations.py -v`.
+`cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_priced_observation_mutations`.
 It does not authorize OBL-04 (the Rust comparison over the declared family) or the
 report-monotonicity, LP-bound and approximate-decoding parts it lists as not attempted.
