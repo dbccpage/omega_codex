@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 502 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 404 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 92 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 503 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 405 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 92 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 404 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 84 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 405 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 127 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 68 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 502,
-    "perfected_count": 404,
+    "total_nodes": 503,
+    "perfected_count": 405,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 92,
     "bucket_counts": {
-      "DERIVED": 419,
+      "DERIVED": 420,
       "OWED": 73,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 418,
+      "lean_verified": 419,
       "lean_partial": 3,
       "lean_missing": 81,
-      "checks_present": 420,
+      "checks_present": 421,
       "checks_missing": 82,
       "gated_nodes": 149,
       "gated_execution_verified": 5,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 84,
-      "prose_documented": 502,
+      "rust_mechanized": 127,
+      "prose_documented": 503,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 420
+      "nodes_with_ungated_checks": 421
     },
-    "lean_formalized_total_theorems": 8961,
-    "lean_formalized_total_modules": 304,
-    "unique_rust_checks": 242,
-    "nodes_with_rust_checks_count": 420,
+    "lean_formalized_total_theorems": 9027,
+    "lean_formalized_total_modules": 305,
+    "unique_rust_checks": 243,
+    "nodes_with_rust_checks_count": 421,
     "rust_verified": true,
-    "rust_files_present": 569,
-    "rust_mechanized_nodes_count": 84
+    "rust_files_present": 590,
+    "rust_mechanized_nodes_count": 127
   },
   "perfected_nodes": [
     "DER-52",
@@ -449,6 +449,7 @@
     "DER-262",
     "DER-263",
     "DER-336",
+    "DER-600",
     "DER-400",
     "DER-401",
     "DER-402",
@@ -4969,7 +4970,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/pair_transport.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5159,7 +5164,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/behavioral.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5251,7 +5260,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/reflection.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5350,7 +5363,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/faithful.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -5622,7 +5639,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/genesis.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -7940,7 +7961,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/adapters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -8666,7 +8691,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/constraints.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -8761,7 +8790,11 @@
             "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/dyadic.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -12866,7 +12899,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/faithful.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -13490,7 +13527,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -13702,7 +13743,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -13914,7 +13959,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -14554,7 +14603,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -16958,6 +17011,9 @@
               "code/rust/tests/integration/test_wdp_po_integration.rs",
               "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
               "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ],
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
             ]
           }
         },
@@ -17039,7 +17095,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -17119,7 +17179,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20000,7 +20064,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/pair_transport.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20631,7 +20699,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/genesis.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20709,7 +20781,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/adapters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20790,7 +20866,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/adapters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -20890,7 +20970,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/adapters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -21264,7 +21348,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/protected.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -21339,7 +21427,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/protected.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -21414,7 +21506,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/protected.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -21494,7 +21590,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/protected.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -22437,7 +22537,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/faithful.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -22536,7 +22640,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/constraints.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -22630,7 +22738,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -22726,7 +22838,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/component.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -23113,7 +23229,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/dyadic.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -23189,7 +23309,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/dyadic.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -23298,7 +23422,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/histories.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -23501,7 +23629,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/component.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -24439,7 +24571,11 @@
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/reflection.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -26520,7 +26656,11 @@
             "code/rust/tests/port/standalone_calculi.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -27186,7 +27326,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/rewriting.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -31079,7 +31223,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -36235,7 +36383,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -36837,7 +36989,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/component.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -39724,7 +39880,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/characters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -39834,7 +39994,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/characters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -39955,7 +40119,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/characters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -40060,7 +40228,11 @@
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/completions/characters.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
@@ -40298,7 +40470,7 @@
           "local_imports": {
             "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be",
             "code/rust/checks/checks_g08/src/chord_square.rs": "a35e13adc04539eb51191d26bba1979f3ade17abbd5ee5c28074c48a5ba43a6b",
-            "code/rust/checks/checks_g08/src/codex_spine.rs": "b5f02b8cd296c351ce7a2ef9f41ad46f38a535c7c717288eea6cdee51a0602c1",
+            "code/rust/checks/checks_g08/src/codex_spine.rs": "cd7edfeef367cca7d00aaa7ea429ce33f049338087f8f09f5d33dca561b406de",
             "code/rust/checks/checks_g08/src/dag_evidence_class.rs": "3db15123e45a7ad417be610f1c1cf3516ec598da203ae9946b73b6beaeef5aef",
             "code/rust/checks/checks_g08/src/exchange_sign.rs": "f1098db36b5045ad7eb754765035cb4bc94a2400d9d1aab209f8484e97e3f51a",
             "code/rust/checks/checks_g08/src/frontmatter.rs": "79440f54f0cbfebe56fc7ed21b989b71c3820c4b1eee21580945837709562fec",
@@ -40610,7 +40782,7 @@
           "local_imports": {
             "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be",
             "code/rust/checks/checks_g08/src/chord_square.rs": "a35e13adc04539eb51191d26bba1979f3ade17abbd5ee5c28074c48a5ba43a6b",
-            "code/rust/checks/checks_g08/src/codex_spine.rs": "b5f02b8cd296c351ce7a2ef9f41ad46f38a535c7c717288eea6cdee51a0602c1",
+            "code/rust/checks/checks_g08/src/codex_spine.rs": "cd7edfeef367cca7d00aaa7ea429ce33f049338087f8f09f5d33dca561b406de",
             "code/rust/checks/checks_g08/src/dag_evidence_class.rs": "3db15123e45a7ad417be610f1c1cf3516ec598da203ae9946b73b6beaeef5aef",
             "code/rust/checks/checks_g08/src/exchange_sign.rs": "f1098db36b5045ad7eb754765035cb4bc94a2400d9d1aab209f8484e97e3f51a",
             "code/rust/checks/checks_g08/src/frontmatter.rs": "79440f54f0cbfebe56fc7ed21b989b71c3820c4b1eee21580945837709562fec",
@@ -50681,6 +50853,150 @@
         "defines_admissions": [
           "discrete_fisher_form_open_items"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-600",
+      "code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "OmegaCodex.Presentation",
+          "source_file": "lean4/OmegaCodex/Presentation.lean",
+          "receipt_file": "docs/omega_codex_presentation_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 66,
+          "theorems": [
+            "emit_nil",
+            "emit_cons",
+            "same_iff",
+            "Same.refl",
+            "Same.symm",
+            "Same.trans",
+            "same_iff_behavioralEq",
+            "map_run",
+            "emit_eq",
+            "same",
+            "preserves_same",
+            "ext",
+            "kernel_le_behavioral",
+            "quotient_same_iff_eq",
+            "factor_spec",
+            "factor_unique",
+            "quotient_coarsest_of_section",
+            "kernelComparison_unique",
+            "rewrite_emit",
+            "rewrite_same_iff_nf_eq",
+            "rewrite_same_iff_eqv",
+            "sameOn_iff_same",
+            "countTrue_le_length",
+            "countTrue_mono",
+            "eq_of_countTrue_eq",
+            "all_false_of_countTrue_zero",
+            "length_flatMap_const",
+            "mem_allPairs",
+            "allPairs_length",
+            "bool_not_inj",
+            "rel_true_iff",
+            "exists_word_of_rel_false",
+            "rel_succ_eq_of_stable",
+            "stable_succ",
+            "stable_add",
+            "rel_add_eq_of_stable",
+            "rel_true_iff_of_stable",
+            "falseCount_le",
+            "rel_succ_imp",
+            "falseCount_step_imp",
+            "falseCount_mono",
+            "stable_of_falseCount_eq",
+            "stable_zero_of_falseCount_zero",
+            "stable_or_count",
+            "price_rounds",
+            "rounds_lt",
+            "strict_run_length_le",
+            "lookup_tabulate",
+            "entries_map_const",
+            "entries_tabulate",
+            "lookup_tables",
+            "decideSame_eq_rel",
+            "decideSame_correct",
+            "decideSame_iff_same",
+            "distinguishing_word_lt",
+            "not_sameOn_iff_short_word",
+            "readoutComparisons_eq",
+            "entries_tables",
+            "price_arith",
+            "price_total",
+            "unit_mem_singleton",
+            "parity2_parity4_decided",
+            "parity2_same_parity4",
+            "parity2_isThree4_decided",
+            "parity2_isThree4_word",
+            "parity2_not_same_isThree4"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/presentation/observers.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/presentation/observers.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/sameness.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/codex_spine.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N15",
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     },
