@@ -4,6 +4,7 @@ defaultTargets = [
   "PrimitiveDifference",
   "MirrorNonIdentification",
   "IncidenceIdentity",
+  "IncidenceBudgets",
   "ZeroEquivalence",
   "TorsorAndOperations",
   "MinimalSeparation",
@@ -49,6 +50,10 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "IncidenceIdentity"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "IncidenceBudgets"
 srcDir = "lean4"
 
 [[lean_lib]]
@@ -376,7 +381,8 @@ roots = [
   "WitnessedDifference.PathAction",
   # Where action first appears, slice 4 (DER-344): the path sum over the finite paths of
   # Succession and its composition law; core only, imports PathAction only.
-  "WitnessedDifference.PathSum"
+  "WitnessedDifference.PathSum",
+  "WitnessedDifference.PathSumExtensions"
 ]
 
 [[lean_lib]]
