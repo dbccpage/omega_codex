@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 414 derived results (checked by 8946 constructive Lean 4.33.0 theorems across 300 modules with 100% theorem coverage and Rust check programs), 71 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 415 derived results (checked by 8952 constructive Lean 4.33.0 theorems across 301 modules with 100% theorem coverage and Rust check programs), 71 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 66 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 495-node derivation DAG is explicitly typed as DERIVED (414), OWED (71), or IMAGINED (10), all 8946 theorems across 300 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 496-node derivation DAG is explicitly typed as DERIVED (415), OWED (71), or IMAGINED (10), all 8952 theorems across 301 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 414,
+      "count": 415,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3119,7 +3119,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4457,7 +4458,8 @@
         ],
         "receipt_json": "docs/internal_metatheory_verification.json",
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "legacy_audit_scripts": [
           "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
@@ -4737,7 +4739,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
-          "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs"
+          "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4902,7 +4905,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
-          "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs"
+          "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -5042,7 +5046,8 @@
           "pairToFin3Dual_intertwines_swap3"
         ],
         "rust_checks": [
-          "code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs"
+          "code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "legacy_audit_scripts": [
           "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
@@ -5155,7 +5160,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "research/route/2026-11-06-admission-replay-report.md",
@@ -5358,7 +5364,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -5418,7 +5425,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -5476,7 +5484,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -7091,7 +7100,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -7586,7 +7596,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -8009,7 +8020,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs",
           "code/rust/checks/checks_g08/tests/test_one_way_of_seeing.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/one_way_of_seeing/02_glossary.md",
@@ -8084,7 +8096,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs",
           "code/rust/checks/checks_g08/tests/test_one_way_of_seeing.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/one_way_of_seeing/02_glossary.md",
@@ -8165,7 +8178,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs",
           "code/rust/checks/checks_g08/tests/test_one_way_of_seeing.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/one_way_of_seeing/02_glossary.md",
@@ -8386,7 +8400,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
+          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -8425,7 +8440,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
+          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -8468,7 +8484,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
+          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -8516,7 +8533,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
+          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -8556,7 +8574,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
+          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -8606,7 +8625,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
+          "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -8957,7 +8977,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -9467,7 +9488,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -9549,7 +9571,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -9601,7 +9624,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -9683,7 +9707,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -10125,7 +10150,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -11259,7 +11285,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -13144,7 +13171,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -13541,7 +13569,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -13743,7 +13772,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -17949,7 +17979,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -18169,7 +18200,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -18336,7 +18368,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -18541,7 +18574,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -18679,7 +18713,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -19927,7 +19962,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -20008,7 +20044,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -21313,7 +21350,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -21630,7 +21668,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -21888,7 +21927,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/port/standalone_calculi.rs"
+          "code/rust/tests/port/standalone_calculi.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -21947,7 +21987,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/port/standalone_calculi.rs"
+          "code/rust/tests/port/standalone_calculi.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -22550,7 +22591,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs",
           "code/rust/checks/checks_g06/src/bin/check_pair_excess_counts.rs",
-          "code/rust/checks/checks_g06/tests/test_pair_excess_counts.rs"
+          "code/rust/checks/checks_g06/tests/test_pair_excess_counts.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -22790,7 +22832,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -23239,7 +23282,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_gauge_cost_distance_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_gauge_cost_distance_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -23293,7 +23337,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_triangle_blindness_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_triangle_blindness_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -23370,7 +23415,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_two_relation_change_cost_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_two_relation_change_cost_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -23452,7 +23498,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/tests/test_local_strategy_capacity_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_local_strategy_capacity_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -23547,7 +23594,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_family_knowledge_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_family_knowledge_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -24254,7 +24302,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_observer_redundancy_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_observer_redundancy_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -24315,7 +24364,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -24377,7 +24427,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs"
+          "code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -24724,7 +24775,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/tests/test_action_sufficiency_mutations.rs",
-          "code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs"
+          "code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -24833,7 +24885,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -25005,7 +25058,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_probe_acquisition_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_probe_acquisition_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -25224,7 +25278,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_path_dependent_cost_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_path_dependent_cost_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -25304,7 +25359,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -25381,7 +25437,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -25530,7 +25587,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_cancellation_certificate_mutations.rs",
           "code/rust/checks/checks_g07/src/bin/check_certificate_refusal.rs",
-          "code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs"
+          "code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -25891,7 +25949,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_rung_round_counts_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_rung_round_counts_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -26095,7 +26154,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -26200,7 +26260,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_rung_succession_count_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_rung_succession_count_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -26573,7 +26634,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_feedback_record_cost_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_feedback_record_cost_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -26764,7 +26826,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_carrying_map_obstruction_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_carrying_map_obstruction_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -26905,7 +26968,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/tests/test_filled_mark_cost_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_filled_mark_cost_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -27027,7 +27091,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -27143,7 +27208,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -27195,7 +27261,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_adaptive_query_budget_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_adaptive_query_budget_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -27265,7 +27332,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -27313,7 +27381,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -27453,7 +27522,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -27531,7 +27601,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/tests/test_detector_admission_lemmas_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_detector_admission_lemmas_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -27688,7 +27759,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -28077,7 +28149,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g05/src/bin/check_sharp_observer_census.rs",
-          "code/rust/checks/checks_g05/tests/test_check_sharp_observer_census.rs"
+          "code/rust/checks/checks_g05/tests/test_check_sharp_observer_census.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
@@ -28118,7 +28191,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g07/src/bin/check_orbit_periodicity_census.rs",
-          "code/rust/checks/checks_g07/tests/test_check_orbit_periodicity_census.rs"
+          "code/rust/checks/checks_g07/tests/test_check_orbit_periodicity_census.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
@@ -28220,7 +28294,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Bounded census (n <= 6): exact equality-probe game values for all, exactly-N and at-most-N class families",
-      "statement": "FINITE_COMPUTATION. Exhaustive minimax, partitions of n <= 6 points; task: determine the partition; comparison class: adaptive pair-equality probe strategies; cost: probes, worst case. Script cost: 320200 consistent-family states visited by the bitmask minimax (plus 95571 states of a second transcript recursion, sharing the partition generator, for n <= 5; 35 families, 0 disagreements). Family of all partitions: values 0,1,3,6,10,15 for n = 1..6, equal to n(n-1)/2 at every n <= 6. Family exactly N classes: value 0 at n = N for each N from 2 to 6 (one partition in the family), which differs from the promised count N(N-1)/2; the Lean module decides n = N = 2 only and the other cells are finite observations of this script; for N < n <= 6 it equals N(N-1)/2 + (n-N)(N-1). Family at most N classes: values for all 1 <= N <= n <= 6; the table equals N(N-1)/2 + (n-N)(N-1) in all 21 cells with n <= 6, an observation at this bound, no closed form asserted. Negative cases refused: a complete table one probe short leaves two partitions; every fixed probe order of fewer than 3 probes at n = 3 leaves a pair the merge partition separates; the two-member family needs one probe. Object difference: here acquisition is a partition-fixing criterion (actor = its partition, at most one consistent partition); the module states Sharp evaluators computed by a rule from a transcript and records the converse from fixing to an evaluator as open. These tables are finite computation, not conclusions of the three shared DER-122 theorems; the counts instantiate uncovered_pair, lower_bound and empty_transcript_fixes_nothing of node DER-122; the other seven module theorems, about Sharp evaluators or information, are related, not instantiated. A pass does not show any value for n >= 7, any closed form for the at-most or exactly-N families, or the statement for every n. Source: 19L57G1@217130a (research/actor_institution/model.py, verify.py, CLAIMS.md, RECEIPT.md, input.json, tests/test_model.py), as recorded in the historical census script scripts/check_probe_acquisition_census.py at omega_codex c4247148381623c7006717dd558b4b81ae74f9e1.",
+      "statement": "FINITE_COMPUTATION. Exhaustive minimax, partitions of n <= 6 points; task: determine the partition; comparison class: adaptive pair-equality probe strategies; cost: probes, worst case. Script cost: 320200 consistent-family states visited by the bitmask minimax (plus 95571 states of a second transcript recursion, sharing the partition generator, for n <= 5; 35 families, 0 disagreements). Family of all partitions: values 0,1,3,6,10,15 for n = 1..6, equal to n(n-1)/2 at every n <= 6. Family exactly N classes: value 0 at n = N for each N from 2 to 6 (one partition in the family), which differs from the promised count N(N-1)/2; the Lean module decides n = N = 2 only and the other cells are finite observations of this script; for N < n <= 6 it equals N(N-1)/2 + (n-N)(N-1). Family at most N classes: values for all 1 <= N <= n <= 6; the table equals N(N-1)/2 + (n-N)(N-1) in all 21 cells with n <= 6, an observation at this bound, no closed form asserted. Negative cases refused: a complete table one probe short leaves two partitions; every fixed probe order of fewer than 3 probes at n = 3 leaves a pair the merge partition separates; the two-member family needs one probe. Object difference: here acquisition is a partition-fixing criterion (actor = its partition, at most one consistent partition); the module states Sharp evaluators computed by a rule from a transcript and records the converse from fixing to an evaluator as open. These tables are finite computation, not conclusions of the three shared DER-122 theorems; the counts instantiate uncovered_pair, lower_bound and empty_transcript_fixes_nothing of node DER-122; the other seven module theorems, about Sharp evaluators or information, are related, not instantiated. A pass does not show any value for n >= 7, any closed form for the at-most or exactly-N families, or the statement for every n. Source: 19L57G1@217130a (research/actor_institution/model.py, verify.py, CLAIMS.md, RECEIPT.md, input.json, tests/test_model.py), as recorded in the docstring of the historical Python census script check_probe_acquisition_census.py at omega_codex c4247148381623c7006717dd558b4b81ae74f9e1 (its Rust port is code/rust/checks/checks_g07/src/bin/check_probe_acquisition_census.rs).",
       "research_map_refs": [
         "N15",
         "N16"
@@ -28241,7 +28315,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g07/src/bin/check_probe_acquisition_census.rs",
-          "code/rust/checks/checks_g07/tests/test_check_probe_acquisition_census.rs"
+          "code/rust/checks/checks_g07/tests/test_check_probe_acquisition_census.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
@@ -29802,7 +29877,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_184_binary_coding.md",
@@ -29880,7 +29956,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_185_circuit_counting.md",
@@ -32310,7 +32387,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -32384,7 +32462,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -32693,7 +32772,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -33142,7 +33222,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -33246,7 +33327,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -33355,7 +33437,8 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -33422,7 +33505,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g06/src/bin/check_signature_census.rs",
           "code/rust/checks/checks_g06/tests/test_signature_census.rs",
-          "code/rust/checks/checks_g09/tests/test_signature_census_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_signature_census_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -35053,7 +35137,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs",
           "code/rust/checks/checks_g07/tests/test_check_discrete_fisher.rs",
-          "code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs",
+          "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -35207,7 +35292,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_succession_naturals.rs",
-          "code/rust/checks/checks_g07/tests/test_check_succession_naturals.rs"
+          "code/rust/checks/checks_g07/tests/test_check_succession_naturals.rs",
+          "code/rust/tests/spine/succession.rs"
         ]
       }
     },
@@ -35266,7 +35352,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_source_coding.rs",
-          "code/rust/checks/checks_g07/tests/test_check_source_coding.rs"
+          "code/rust/checks/checks_g07/tests/test_check_source_coding.rs",
+          "code/rust/tests/spine/information.rs"
         ]
       }
     },
@@ -35339,7 +35426,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_source_coding.rs",
-          "code/rust/checks/checks_g07/tests/test_check_source_coding.rs"
+          "code/rust/checks/checks_g07/tests/test_check_source_coding.rs",
+          "code/rust/tests/spine/information.rs"
         ]
       }
     },
@@ -35403,7 +35491,10 @@
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "OWE-41 as Worded on Listings Is Refuted: the Fixture clearedRev Meets Every Hypothesis and Misses the Cost Bound",
       "statement": "In lean4/WitnessedDifference/Owe41Counterexample.lean (review of PR #77, item 77-C, 2026-11-13; the counterexample text was compiled by the reviewer against c4247148381623c7006717dd558b4b81ae74f9e1 and is reconstructed unchanged apart from naming; layer structural obstruction): the fixture clearedRev of WitnessedDifference.ObstructionReadings (DER-95) is well formed (clearedRev_wf), loop-free (clearedRev_loopFree), has a = 0 and b = 0 or 1 (clearedRev_hyps) and costA clearedRev = 4 (clearedRev_cost); no n has Reach17 givenA clearedRev n with n + 3 = costA clearedRev (owe41_counterexample), since that would force n = 1 and fewest_depends_on_listing excludes a one-change run through Reach17.toReachAll; hence the givenA half of OWE-41 as stated on St listings is false (owe41_as_worded_false). Not claimed: anything about the givenB half with costB, and any replacement statement; a candidate replacement (a listing hypothesis, or a conclusion up to permutation of listings) is open under OWE-41.",
-      "research_map_refs": [],
+      "research_map_refs": [
+        "N04",
+        "N12"
+      ],
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -35421,7 +35512,8 @@
           "owe41_as_worded_false"
         ],
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs"
         ],
         "doc_refs": [
           "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md"

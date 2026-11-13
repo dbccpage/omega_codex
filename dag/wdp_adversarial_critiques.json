@@ -3752,6 +3752,15 @@
       "missing_integration": "Integration: (1) The sum as a function under that clause, shown to agree with the relation Plus of DER-500.",
       "missing_e2e": "End-to-End: (1) Multiplication defined by the recursion and compared with Nat multiplication through Corr.",
       "missing_mutation": "Mutation: (1) A model, or a recorded argument, that separates the Prop-valued clause from the Type-valued one."
+    },
+    "DER-503": {
+      "soundness": "Verified across 6 Lean theorems in WitnessedDifference.Owe41Counterexample (2 with no axiom, 4 with propext and Quot.sound; no Classical.choice). owe41_as_worded_false quantifies the OWE-41 hypotheses over every St and shows one state, clearedRev, where the conclusion fails; it uses fewest_depends_on_listing and Reach17.toReachAll of DER-95.",
+      "prose_vs_code": "Node statement follows the module docstring and the review text of item 77-C. Only the givenA half of OWE-41 is refuted; the givenB half with costB is not addressed. The counterexample text is the reviewer's, reconstructed unchanged apart from naming.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host. The refutation is on St listings as defined in WitnessedDifference.ObstructionReadings. Not carried: any replacement statement for OWE-41 (a listing hypothesis or a conclusion up to permutation of listings), and the givenB half.",
+      "missing_unit": "Unit: (1) the givenB half of OWE-41 at clearedRev or another fixture, stated or refuted.",
+      "missing_integration": "Integration: (1) a replacement OWE-41 statement, once agreed, checked against cleared and clearedRev.",
+      "missing_e2e": "End-to-End: (1) receipt regeneration and verification for WitnessedDifference.Owe41Counterexample.",
+      "missing_mutation": "Mutation: (1) weakening mutants that keep the statement true, to show which OWE-41 hypotheses the refutation needs; the five falsifying mutants of code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs exist."
     }
   },
   "ADV2_WDP_NODES": {
@@ -19024,6 +19033,38 @@
       ],
       "missing_mutation_tests": [
         "A model or recorded argument separating the Prop-valued clause from the Type-valued one."
+      ]
+    },
+    "DER-503": {
+      "id": "DER-503",
+      "code": "SPINE-R3-OWE41-AS-WORDED-REFUTED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "OWE-41 as Worded on Listings Is Refuted: the Fixture clearedRev Meets Every Hypothesis and Misses the Cost Bound",
+      "current_coverage": {
+        "lean_theorems_count": 6,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Boundary unit tests at clearedRev and cleared for both halves of OWE-41."
+      ],
+      "missing_integration_tests": [
+        "Upstream integration tests from OWE-01 and DER-95.",
+        "Receipt integration tests on docs/wdp_owe41_counterexample_verification.json."
+      ],
+      "missing_end_to_end_tests": [
+        "End-to-end receipt regeneration and verification."
+      ],
+      "missing_mutation_tests": [
+        "Weakening mutants that keep the statement true (for example dropping the LoopFree hypothesis) to show which hypotheses the refutation uses."
       ]
     }
   }
