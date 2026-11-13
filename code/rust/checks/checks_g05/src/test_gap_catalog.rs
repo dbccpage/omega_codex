@@ -20,12 +20,11 @@
 //! - Rust code counts. A node whose `artifacts.rust_modules` lists a path that exists on
 //!   disk is treated as having standalone executable mechanization, so it is not "meta
 //!   validation only" and does not get the "missing executable property tests" line, even
-//!   when its registered checks are only the two Lean meta-validation runners. The JSON
-//!   keys are `standalone_rust_mechanization` and `rust_checks` (the adversary table keeps its
-//!   historical key `standalone_python_mechanization`, which is read as it is).
-//! - The two meta-validation runners are recognised by file stem
-//!   (`check_primitive_difference`, `check_admission_replay`) in any directory and with
-//!   any extension, so a renamed runner path is still meta validation.
+//!   when its registered checks validate Lean artifacts only. The JSON keys are
+//!   `standalone_rust_mechanization` and `rust_checks`. The adversary table can supply
+//!   either Rust check paths or the historical `standalone_python_mechanization` flag.
+//! - The meta-validation checks are recognised by the file stems in `META_STEMS`,
+//!   regardless of directory or extension.
 //! - Percentages are rounded half-to-even from the exact ratio, not from a binary float.
 //! - `--out-dir DIR` (not in the Python script) writes the two files elsewhere.
 //!
@@ -46,7 +45,12 @@ pub const CRITIQUES_PATH: &str = "dag/wdp_adversarial_critiques.json";
 pub const VERIFIED_EXECUTION: &str = "MUTATION_EXECUTION_VERIFIED";
 const ADV1_TAG: &str = "[Adversary 1 - Formal Soundness]";
 const ADV2_TAG: &str = "[Adversary 2 - Mechanization]";
-const META_STEMS: [&str; 2] = ["check_primitive_difference", "check_admission_replay"];
+const META_STEMS: [&str; 4] = [
+    "check_primitive_difference",
+    "check_admission_replay",
+    "priced_observation_digests",
+    "test_priced_observation_mutations",
+];
 
 /// Forbidden phrases of the project claim hygiene rules, in match order. A space stands
 /// for one or more whitespace characters.
@@ -410,7 +414,9 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
 
         let cov2 = adv2_c.g("current_coverage");
         let adv2_meta_only = cov2.g("meta_validation_only").truthy() && !rust;
-        let adv2_standalone = cov2.g("standalone_python_mechanization").truthy() || rust;
+        let adv2_standalone = cov2.g("standalone_python_mechanization").truthy()
+            || cov2.g("rust_checks").str_items().iter().any(|check| !is_meta_check(check))
+            || rust;
 
         let mut vulns: Vec<J> = Vec::new();
         if adv1_c.g("soundness").truthy() {
@@ -474,7 +480,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                     (
                         "mechanization_assessment",
                         J::s(if adv2_meta_only {
-                            "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation."
+                            "The checks validate Lean artifacts. Independent executable verification of the result remains open."
                         } else {
                             "Has dedicated Rust checks, but requires assertion hardening and boundary testing."
                         }),

@@ -4,7 +4,7 @@
   "claim_hygiene_scope": {
     "supports": "A strict, deterministic audit of all 516 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 414 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 96 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 414 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 216 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 414 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 215 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 71 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
@@ -39,7 +39,7 @@
       "gated_nodes": 153,
       "gated_execution_verified": 7,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 216,
+      "rust_mechanized": 215,
       "prose_documented": 516,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 430
@@ -50,7 +50,7 @@
     "nodes_with_rust_checks_count": 431,
     "rust_verified": true,
     "rust_files_present": 655,
-    "rust_mechanized_nodes_count": 216
+    "rust_mechanized_nodes_count": 215
   },
   "perfected_nodes": [
     "DER-52",
@@ -53825,12 +53825,7 @@
           ],
           "ungated_checks": [],
           "ungated_execution_evidence": null,
-          "rust_mechanization": {
-            "rust_modules": [
-              "code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs",
-              "code/rust/checks/checks_g09/src/priced_observation_digests.rs"
-            ]
-          }
+          "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",

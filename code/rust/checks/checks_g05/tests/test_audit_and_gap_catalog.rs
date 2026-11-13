@@ -235,6 +235,9 @@ fn catalog_of_the_current_dag_is_consistent() {
     let n = |k: &str| census.g(k).as_int().unwrap().clone();
     assert_eq!(nodes.len(), dag.g("nodes").items().len());
     assert_eq!(n("total_nodes_audited"), nodes.len().into());
+    let priced = catalog.g("nodes").g("DER-340").g("current_coverage");
+    assert_eq!(priced.g("standalone_rust_mechanization"), &J::Bool(false));
+    assert_eq!(priced.g("meta_validation_only"), &J::Bool(true));
     assert_eq!(n("perfected_nodes") + n("conditionally_perfected_nodes") + n("non_perfected_nodes"), nodes.len().into());
     let listed = |k: &str| -> usize { nodes.iter().map(|(_, e)| e.g(k).items().len()).sum() };
     assert_eq!(n("total_missing_unit_tests"), listed("missing_unit_tests").into());
