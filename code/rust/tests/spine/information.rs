@@ -1,0 +1,38 @@
+//! Kernel test target for spine rung module `src/spine/information/`: compiles each mirror file again
+//! inside this test crate so its unit tests run as the [[test]] target `spine_information`, which
+//! DAG nodes can name in `artifacts.rust_checks`. Finite checks on bounded instances, not proofs;
+//! each file's own header states its DAG ids, Lean statements and bounds.
+
+#![allow(dead_code, unused_imports)]
+
+// Crate-root names that some mirror files reach through `crate::`.
+pub use omega_codex_kernels::{gcd_u128, ExactRat};
+
+#[path = "../../src/spine/information"]
+mod information {
+pub mod probe_acquisition;
+pub mod binary_coding;
+pub mod circuit_counting;
+pub mod side_record_minimum;
+pub mod discrete_fisher;
+pub mod counting_account;
+pub mod recovery_two_moves;
+pub mod pair_scalars;
+pub mod source_coding;
+pub mod decoder_minimax;
+pub mod adaptive_query_budget;
+pub mod phase_multiplicity;
+pub mod representative_calibration;
+pub mod report_grounded_improvement;
+pub mod family_knowledge;
+pub mod observer_coverage;
+pub mod adjoint_probing;
+pub mod change_cost;
+pub mod triangle_blindness;
+pub mod record_and_fill_cost;
+pub mod functional_classification;
+pub mod local_observation;
+pub mod action_and_path_cost;
+pub mod detector_and_determination;
+pub mod window_capacity;
+}

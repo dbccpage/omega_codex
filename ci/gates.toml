@@ -1,15 +1,24 @@
 # Gates for local-gate (dbccpage/local-gate): `local-gate run` in this checkout.
-# Per PR, only two things are REQUIRED: the Rust compiles and the Lean builds.
-# The deeper checks (mutation suites, receipt replays, pytest) are opt-in until the math settles;
+# Per PR, only these are REQUIRED: the Rust compiles, the Lean builds, and (when their paths
+# change) the two DER-336 Fisher test targets compile.
+# The deeper checks (Lean mutation suites, receipt replays, the Rust check suites) are opt-in until the math settles;
 # `suggest_checks` lists which of them a change reaches, without running them.
 
 [[gate]]
 id = "rust_build"
 disposition = "REQUIRED"
-run = ["cargo", "build", "--manifest-path", "code/rust/Cargo.toml"]
+run = ["cargo", "build", "--offline", "--manifest-path", "code/rust/Cargo.toml", "--workspace"]
 paths = ["code/rust/**"]
 timeout = 1200
-why = "The Rust kernels must compile."
+why = "The Rust kernels and every check crate (code/rust/checks/*) must compile. --workspace is needed: the root package is the only default member."
+
+[[gate]]
+id = "rust_fisher_check_tests_build"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "-p", "checks_g09", "--test", "test_check_discrete_fisher", "--test", "test_discrete_fisher_mutations", "--no-run"]
+paths = ["code/rust/checks/checks_g07/**", "code/rust/checks/checks_g09/**", "code/rust/checks/common/**", "lean4/WitnessedDifference/DiscreteFisher.lean"]
+timeout = 1200
+why = "rust_build compiles libraries and binaries, not integration tests. This compiles (does not run) the two DER-336 test targets, so the six density-coefficient mutants (M10 to M15) and the cross-multiplied tests cannot stop compiling unnoticed (PR 76 review, 76-B)."
 
 [[gate]]
 id = "lean_build"
@@ -22,6 +31,14 @@ why = "Every default Lean target builds with the pinned toolchain (lean-toolchai
 [[gate]]
 id = "suggest_checks"
 disposition = "ADVISORY"
-run = ["python", "scripts/local_ci/select_checks.py"]
+run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "--bin", "select_checks"]
 timeout = 120
 why = "Lists the deeper checks this change reaches and any changed file no check watches. Runs nothing."
+
+[[gate]]
+id = "atlas_receipts"
+disposition = "ADVISORY"
+run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "tools/atlas_receipts/Cargo.toml", "--", "--root", ".", "--check"]
+paths = ["atlas/GENESIS.md", "atlas/codex/**", "dag/**", "tools/atlas_receipts/**"]
+timeout = 600
+why = "Every node the Atlas story cites exists in the DAG, the declared page inventory is complete, and each page's receipts table (evidence pointers) matches the DAG."

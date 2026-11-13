@@ -9,13 +9,13 @@ of ends by gluing (`ofEnds_injective`), by function extensionality in the unique
 `bill_leaves_open`, which calls `wideObj_irrefl` of DER-102, itself `propext` and
 `Quot.sound` in its own receipt. The checker's allowed set for this module is `propext` and
 `Quot.sound`, so a use of `Classical.choice` fails the receipt.
-Mutations: `tests/test_beginning_mutations.py` (45 statement mutants that must fail to
+Mutations: `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs` (45 statement mutants that must fail to
 compile; every one of the 35 statements has at least one, each mutated statement is also
 refuted inside the mutant by a named counterexample, and a witness that uses a placeholder
 is rejected).
-Finite check: `scripts/check_beginning.py`, label FINITE_COMPUTATION, with
-`tests/test_check_beginning.py`. It enumerates quivers, maps of places, pointed relations
-and counts on small carriers in Python, independently of Lean.
+Finite check: `code/rust/checks/checks_g06/src/bin/check_beginning.rs`, label FINITE_COMPUTATION, with
+`code/rust/checks/checks_g06/tests/test_check_beginning.rs`. It enumerates quivers, maps of places, pointed relations
+and counts on small carriers in Rust, independently of Lean.
 
 Source: `research/cosmos_beginning/CosmosBeginningChecks.lean`, the check file of the note
 `research/cosmos_beginning/FIRST_50_STEPS.md` (2026-11-11). The slice was proposed in

@@ -14,12 +14,12 @@ ledger_rows:
   - "N24"
 lean_module: "NONE"
 lean_theorems: []
-python_oracle: "scripts/verify_genesis_record.py"
+rust_oracle: "code/rust/checks/checks_g08/src/genesis_record.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_genesis_and_sn_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  unit: "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
+  integration: "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
+  e2e: "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
+  mutation: "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

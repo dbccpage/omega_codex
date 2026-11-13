@@ -1,0 +1,3648 @@
+{
+  "description": "Static inputs of the DAG builder (code/rust/checks/checks_g03, binary build_dag): the node, edge and admission tables of the retired scripts/build_dag.py and the fields it read from the tables of seven other retired scripts. Exported once; edit here.",
+  "receipts": [
+    [
+      "OccurrenceLadder",
+      "docs/occurrence_ladder_verification.json"
+    ],
+    [
+      "PrimitiveDifference",
+      "docs/primitive_difference_verification.json"
+    ],
+    [
+      "MirrorNonIdentification",
+      "docs/mirror_non_identification_verification.json"
+    ],
+    [
+      "ZeroEquivalence",
+      "docs/zero_equivalence_verification.json"
+    ],
+    [
+      "TorsorAndOperations",
+      "docs/torsor_and_operations_verification.json"
+    ],
+    [
+      "MinimalSeparation",
+      "docs/minimal_separation_verification.json"
+    ],
+    [
+      "RetentionAndRefusal",
+      "docs/retention_and_refusal_verification.json"
+    ],
+    [
+      "LocalGlobalObstruction",
+      "docs/local_global_obstruction_verification.json"
+    ],
+    [
+      "InternalMetatheory",
+      "docs/internal_metatheory_verification.json"
+    ],
+    [
+      "ProfilePreorderAndGenerator",
+      "docs/profile_preorder_and_generator_verification.json"
+    ],
+    [
+      "WitnessedDifference.GenerativeHistoryCompression",
+      "docs/wdp_generative_history_compression_verification.json"
+    ],
+    [
+      "WitnessedDifference.GenesisConstruction",
+      "docs/wdp_genesis_construction_verification.json"
+    ],
+    [
+      "AdmissionReplay",
+      "docs/admission_replay_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiniteDistinction",
+      "docs/wdp_finite_distinction_verification.json"
+    ],
+    [
+      "WitnessedDifference.RelationalRetention",
+      "docs/wdp_relational_retention_verification.json"
+    ],
+    [
+      "WitnessedDifference.RetentionChoices",
+      "docs/wdp_retention_choices_verification.json"
+    ],
+    [
+      "WitnessedDifference.Source25PairTransport",
+      "docs/wdp_source25_pair_transport_verification.json"
+    ],
+    [
+      "WitnessedDifference.CochainTransport",
+      "docs/wdp_cochain_transport_verification.json"
+    ],
+    [
+      "WitnessedDifference.BehavioralQuotient",
+      "docs/wdp_behavioral_quotient_verification.json"
+    ],
+    [
+      "WitnessedDifference.ContextReflection",
+      "docs/wdp_context_reflection_verification.json"
+    ],
+    [
+      "WitnessedDifference.FaithfulRepresentation",
+      "docs/wdp_faithful_representation_verification.json"
+    ],
+    [
+      "WitnessedDifference.GuardedHistoryCoherence",
+      "docs/wdp_guarded_history_coherence_verification.json"
+    ],
+    [
+      "WitnessedDifference.ObserverDescent",
+      "docs/wdp_observer_descent_verification.json"
+    ],
+    [
+      "WitnessedDifference.OriginalGenesisObserver",
+      "docs/wdp_original_genesis_observer_verification.json"
+    ],
+    [
+      "WitnessedDifference.PrimitiveAdmissionFloor",
+      "docs/wdp_primitive_admission_floor_verification.json"
+    ],
+    [
+      "WitnessedDifference.PrimitiveContextFloor",
+      "docs/wdp_primitive_context_floor_verification.json"
+    ],
+    [
+      "WitnessedDifference.RootGaugeNormalization",
+      "docs/wdp_root_gauge_normalization_verification.json"
+    ],
+    [
+      "WitnessedDifference.SparseChainTransportBounds",
+      "docs/wdp_sparse_chain_transport_bounds_verification.json"
+    ],
+    [
+      "WitnessedDifference.TrotterCharPoly",
+      "docs/wdp_trotter_char_poly_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch9",
+      "docs/wdp_batch9_verification.json"
+    ],
+    [
+      "WitnessedDifference.Obstruction",
+      "docs/wdp_obstruction_verification.json"
+    ],
+    [
+      "WitnessedDifference.LocalCompatibility",
+      "docs/wdp_local_compatibility_verification.json"
+    ],
+    [
+      "WitnessedDifference.DiscreteGaussBonnet",
+      "docs/wdp_discrete_gauss_bonnet_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiniteWindowObstruction",
+      "docs/wdp_finite_window_obstruction_verification.json"
+    ],
+    [
+      "WitnessedDifference.HigherSimplicialCohomology",
+      "docs/wdp_higher_simplicial_cohomology_verification.json"
+    ],
+    [
+      "WitnessedDifference.BridgeObligationReductions",
+      "docs/wdp_bridge_obligation_reductions_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch13",
+      "docs/wdp_batch13_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch12",
+      "docs/wdp_batch12_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch11",
+      "docs/wdp_batch11_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch10",
+      "docs/wdp_batch10_verification.json"
+    ],
+    [
+      "WitnessedDifference.BalancePreservingEdits",
+      "docs/wdp_balance_preserving_edits_verification.json"
+    ],
+    [
+      "WitnessedDifference.AdmissionCount",
+      "docs/wdp_admission_count_verification.json"
+    ],
+    [
+      "WitnessedDifference.FunctionalClassification",
+      "docs/wdp_functional_classification_verification.json"
+    ],
+    [
+      "WitnessedDifference.SelfReferenceBridges",
+      "docs/wdp_self_reference_bridges_verification.json"
+    ],
+    [
+      "WitnessedDifference.DyadicPresentation",
+      "docs/wdp_dyadic_presentation_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiniteConstraintRepresentation",
+      "docs/wdp_finite_constraint_representation_verification.json"
+    ],
+    [
+      "WitnessedDifference.MeronThermoLimitConstants",
+      "docs/wdp_meron_thermo_limit_constants_verification.json"
+    ],
+    [
+      "WitnessedDifference.MarkedGaugeTransport",
+      "docs/wdp_marked_gauge_transport_verification.json"
+    ],
+    [
+      "WitnessedDifference.ComplexTensorBalancing",
+      "docs/wdp_complex_tensor_balancing_verification.json"
+    ],
+    [
+      "WitnessedDifference.GaussianIntQuantumReadout",
+      "docs/wdp_gaussian_int_quantum_readout_verification.json"
+    ],
+    [
+      "WitnessedDifference.DaggerObserverPairing",
+      "docs/wdp_dagger_observer_pairing_verification.json"
+    ],
+    [
+      "WitnessedDifference.AdditiveTensorCompletion",
+      "docs/wdp_additive_tensor_completion_verification.json"
+    ],
+    [
+      "WitnessedDifference.ObserverAdapterCompleteness",
+      "docs/wdp_observer_adapter_completeness_verification.json"
+    ],
+    [
+      "WitnessedDifference.FoundationalBridges",
+      "docs/wdp_foundational_bridges_verification.json"
+    ],
+    [
+      "WitnessedDifference.GuardedScheduleTopology",
+      "docs/wdp_guarded_schedule_topology_verification.json"
+    ],
+    [
+      "WitnessedDifference.CountingCost",
+      "docs/wdp_counting_cost_verification.json"
+    ],
+    [
+      "WitnessedDifference.CountingFailure",
+      "docs/wdp_counting_failure_verification.json"
+    ],
+    [
+      "WitnessedDifference.ReadoutPlurality",
+      "docs/wdp_readout_plurality_verification.json"
+    ],
+    [
+      "WitnessedDifference.BookkeepingObstruction",
+      "docs/wdp_bookkeeping_obstruction_verification.json"
+    ],
+    [
+      "WitnessedDifference.TwoMoves",
+      "docs/wdp_two_moves_verification.json"
+    ],
+    [
+      "WitnessedDifference.Descent",
+      "docs/wdp_descent_verification.json"
+    ],
+    [
+      "WitnessedDifference.Difference",
+      "docs/wdp_difference_verification.json"
+    ],
+    [
+      "WitnessedDifference.Measurement",
+      "docs/wdp_measurement_verification.json"
+    ],
+    [
+      "WitnessedDifference.Observer",
+      "docs/wdp_observer_verification.json"
+    ],
+    [
+      "WitnessedDifference.ObserverResolution",
+      "docs/wdp_observer_resolution_verification.json"
+    ],
+    [
+      "WitnessedDifference.PacketAdapter",
+      "docs/wdp_packet_adapter_verification.json"
+    ],
+    [
+      "WitnessedDifference.PointedRelation",
+      "docs/wdp_pointed_relation_verification.json"
+    ],
+    [
+      "WitnessedDifference.Probability",
+      "docs/wdp_probability_verification.json"
+    ],
+    [
+      "WitnessedDifference.ReconstructionClassification",
+      "docs/wdp_reconstruction_classification_verification.json"
+    ],
+    [
+      "WitnessedDifference.SemiringCoarseGraining",
+      "docs/wdp_semiring_coarse_graining_verification.json"
+    ],
+    [
+      "WitnessedDifference.Succession",
+      "docs/wdp_succession_verification.json"
+    ],
+    [
+      "WitnessedDifference.Symmetry",
+      "docs/wdp_symmetry_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch6",
+      "docs/wdp_batch6_verification.json"
+    ],
+    [
+      "ProjectionObstruction.CAQD.Core",
+      "docs/po_caqd_core_verification.json"
+    ],
+    [
+      "ProjectionObstruction.CAQD.Duhamel",
+      "docs/po_caqd_duhamel_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Curvature.CurvedDerivation",
+      "docs/po_curvature_curved_derivation_verification.json"
+    ],
+    [
+      "ProjectionObstruction.DualWitness.WeakDuality",
+      "docs/po_dual_witness_weak_duality_verification.json"
+    ],
+    [
+      "ProjectionObstruction.DualWitness.ZeroGap",
+      "docs/po_dual_witness_zero_gap_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Factorization.AuthorizationBoundary",
+      "docs/po_factorization_authorization_boundary_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Factorization.ProjectionFactor",
+      "docs/po_factorization_projection_factor_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Factorization.ShortTimeJets",
+      "docs/po_factorization_short_time_jets_verification.json"
+    ],
+    [
+      "ProjectionObstruction.GaugeRigidity.CycleQuotient",
+      "docs/po_gauge_rigidity_cycle_quotient_verification.json"
+    ],
+    [
+      "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+      "docs/po_gauge_rigidity_discrete_coordinate_l1_verification.json"
+    ],
+    [
+      "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+      "docs/po_higher_cell_theorem41_idempotence_verification.json"
+    ],
+    [
+      "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
+      "docs/po_operator_norm_schatten_orthogonal_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Presheaf.PrimeTriadRouter",
+      "docs/po_presheaf_prime_triad_router_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Presheaf.SheafContextuality",
+      "docs/po_presheaf_sheaf_contextuality_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Presheaf.StrictCompletion",
+      "docs/po_presheaf_strict_completion_verification.json"
+    ],
+    [
+      "ProjectionObstruction.CAQD.ErrorBound",
+      "docs/po_caqd_error_bound_verification.json"
+    ],
+    [
+      "ProjectionObstruction.CAQD.LocalDecomposition",
+      "docs/po_caqd_local_decomposition_verification.json"
+    ],
+    [
+      "ProjectionObstruction.CAQD.ShortTimeRate",
+      "docs/po_caqd_short_time_rate_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Curvature.ReggeBianchi",
+      "docs/po_curvature_regge_bianchi_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Curvature.SU2Curvature",
+      "docs/po_curvature_su2_curvature_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Factorization.EvalAuthFactor",
+      "docs/po_factorization_eval_auth_factor_verification.json"
+    ],
+    [
+      "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+      "docs/po_higher_cell_theorem42_isolation_verification.json"
+    ],
+    [
+      "WitnessedDifference.AmplitudeBridge",
+      "docs/wdp_amplitude_bridge_verification.json"
+    ],
+    [
+      "WitnessedDifference.BeliefGameQuotient",
+      "docs/wdp_belief_game_quotient_verification.json"
+    ],
+    [
+      "WitnessedDifference.CARResponseWitness",
+      "docs/wdp_car_response_witness_verification.json"
+    ],
+    [
+      "WitnessedDifference.CertifiedPreservers",
+      "docs/wdp_certified_preservers_verification.json"
+    ],
+    [
+      "WitnessedDifference.CertifiedProgress",
+      "docs/wdp_certified_progress_verification.json"
+    ],
+    [
+      "WitnessedDifference.ClassicalCorner",
+      "docs/wdp_classical_corner_verification.json"
+    ],
+    [
+      "WitnessedDifference.ClassicalPackage",
+      "docs/wdp_classical_package_verification.json"
+    ],
+    [
+      "WitnessedDifference.ComplexGrowth",
+      "docs/wdp_complex_growth_verification.json"
+    ],
+    [
+      "WitnessedDifference.ComponentCompletion",
+      "docs/wdp_component_completion_verification.json"
+    ],
+    [
+      "WitnessedDifference.ComponentQuantum",
+      "docs/wdp_component_quantum_verification.json"
+    ],
+    [
+      "WitnessedDifference.ComponentRepair",
+      "docs/wdp_component_repair_verification.json"
+    ],
+    [
+      "WitnessedDifference.ComponentReports",
+      "docs/wdp_component_reports_verification.json"
+    ],
+    [
+      "WitnessedDifference.Composition",
+      "docs/wdp_composition_verification.json"
+    ],
+    [
+      "WitnessedDifference.Core",
+      "docs/wdp_core_verification.json"
+    ],
+    [
+      "WitnessedDifference.DistinctImageCompletion",
+      "docs/wdp_distinct_image_completion_verification.json"
+    ],
+    [
+      "WitnessedDifference.DyadicCompactOpen",
+      "docs/wdp_dyadic_compact_open_verification.json"
+    ],
+    [
+      "WitnessedDifference.EmpiricalModel",
+      "docs/wdp_empirical_model_verification.json"
+    ],
+    [
+      "WitnessedDifference.EmpiricalRepair",
+      "docs/wdp_empirical_repair_verification.json"
+    ],
+    [
+      "WitnessedDifference.ExactProgressQuotient",
+      "docs/wdp_exact_progress_quotient_verification.json"
+    ],
+    [
+      "WitnessedDifference.ExecutableReasoning",
+      "docs/wdp_executable_reasoning_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiniteHermitianization",
+      "docs/wdp_finite_hermitianization_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiniteProcessComposition",
+      "docs/wdp_finite_process_composition_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiniteRouting",
+      "docs/wdp_finite_routing_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiniteStateEffectReadout",
+      "docs/wdp_finite_state_effect_readout_verification.json"
+    ],
+    [
+      "WitnessedDifference.GenesisIncidence",
+      "docs/wdp_genesis_incidence_verification.json"
+    ],
+    [
+      "WitnessedDifference.GuardedChainTransport",
+      "docs/wdp_guarded_chain_transport_verification.json"
+    ],
+    [
+      "WitnessedDifference.History",
+      "docs/wdp_history_verification.json"
+    ],
+    [
+      "WitnessedDifference.InstrumentAdapter",
+      "docs/wdp_instrument_adapter_verification.json"
+    ],
+    [
+      "WitnessedDifference.InstrumentRepeatability",
+      "docs/wdp_instrument_repeatability_verification.json"
+    ],
+    [
+      "WitnessedDifference.Interference",
+      "docs/wdp_interference_verification.json"
+    ],
+    [
+      "WitnessedDifference.LegacyObserverAdapters",
+      "docs/wdp_legacy_observer_adapters_verification.json"
+    ],
+    [
+      "WitnessedDifference.LocalObservationCompletion",
+      "docs/wdp_local_observation_completion_verification.json"
+    ],
+    [
+      "WitnessedDifference.NativeFutureCompression",
+      "docs/wdp_native_future_compression_verification.json"
+    ],
+    [
+      "WitnessedDifference.PolicyObserverAdapter",
+      "docs/wdp_policy_observer_adapter_verification.json"
+    ],
+    [
+      "WitnessedDifference.PresentationCompletion",
+      "docs/wdp_presentation_completion_verification.json"
+    ],
+    [
+      "WitnessedDifference.PresentationDuality",
+      "docs/wdp_presentation_duality_verification.json"
+    ],
+    [
+      "WitnessedDifference.ProjectiveFrameRigidity",
+      "docs/wdp_projective_frame_rigidity_verification.json"
+    ],
+    [
+      "WitnessedDifference.ProposalAdmissionBridge",
+      "docs/wdp_proposal_admission_bridge_verification.json"
+    ],
+    [
+      "WitnessedDifference.ProtectedCharacterQuotient",
+      "docs/wdp_protected_character_quotient_verification.json"
+    ],
+    [
+      "WitnessedDifference.QuantumImports",
+      "docs/wdp_quantum_imports_verification.json"
+    ],
+    [
+      "WitnessedDifference.RationalPhaseBoundary",
+      "docs/wdp_rational_phase_boundary_verification.json"
+    ],
+    [
+      "WitnessedDifference.RationalUnitaryReachability",
+      "docs/wdp_rational_unitary_reachability_verification.json"
+    ],
+    [
+      "WitnessedDifference.RefinementFactorization",
+      "docs/wdp_refinement_factorization_verification.json"
+    ],
+    [
+      "WitnessedDifference.RejectionReuse",
+      "docs/wdp_rejection_reuse_verification.json"
+    ],
+    [
+      "WitnessedDifference.RelationLaws",
+      "docs/wdp_relation_laws_verification.json"
+    ],
+    [
+      "WitnessedDifference.Routing",
+      "docs/wdp_routing_verification.json"
+    ],
+    [
+      "WitnessedDifference.SemiringTransport",
+      "docs/wdp_semiring_transport_verification.json"
+    ],
+    [
+      "WitnessedDifference.ToleranceAdapter",
+      "docs/wdp_tolerance_adapter_verification.json"
+    ],
+    [
+      "WitnessedDifference.ToricSyndromeCorrespondence",
+      "docs/wdp_toric_syndrome_correspondence_verification.json"
+    ],
+    [
+      "WitnessedDifference.TransferLaws",
+      "docs/wdp_transfer_laws_verification.json"
+    ],
+    [
+      "WitnessedDifference.TrotterObservableFiltering",
+      "docs/wdp_trotter_observable_filtering_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch2",
+      "docs/wdp_batch2_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch3",
+      "docs/wdp_batch3_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch4",
+      "docs/wdp_batch4_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch5",
+      "docs/wdp_batch5_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch7",
+      "docs/wdp_batch7_verification.json"
+    ],
+    [
+      "WitnessedDifference.WdpBatch8",
+      "docs/wdp_batch8_verification.json"
+    ],
+    [
+      "WitnessedDifference.WitnessedReasoning",
+      "docs/wdp_witnessed_reasoning_verification.json"
+    ],
+    [
+      "OmegaCodex.Core",
+      "docs/omega_codex_core_verification.json"
+    ],
+    [
+      "OmegaCodex.Recovery",
+      "docs/omega_codex_recovery_verification.json"
+    ],
+    [
+      "OmegaCodex.Bridge",
+      "docs/omega_codex_bridge_verification.json"
+    ],
+    [
+      "WitnessedDifference.IdentificationObstruction",
+      "docs/wdp_identification_obstruction_verification.json"
+    ],
+    [
+      "WitnessedDifference.PairExcessCost",
+      "docs/wdp_pair_excess_cost_verification.json"
+    ],
+    [
+      "WitnessedDifference.LocalToGlobalConfluence",
+      "docs/wdp_local_to_global_confluence_verification.json"
+    ],
+    [
+      "WitnessedDifference.ApartnessSchemaPrices",
+      "docs/wdp_apartness_schema_prices_verification.json"
+    ],
+    [
+      "WitnessedDifference.GeneralBoundaryCancellation",
+      "docs/wdp_general_boundary_cancellation_verification.json"
+    ],
+    [
+      "RequirementChannel",
+      "docs/requirement_channel_verification.json"
+    ],
+    [
+      "AdmissionAcyclicity",
+      "docs/admission_acyclicity_verification.json"
+    ],
+    [
+      "WitnessedDifference.CabelloParity",
+      "docs/wdp_cabello_parity_verification.json"
+    ],
+    [
+      "WitnessedDifference.ObstructionReadings",
+      "docs/wdp_obstruction_readings_verification.json"
+    ],
+    [
+      "WitnessedDifference.ObstructionProtocolWitnesses",
+      "docs/wdp_obstruction_protocol_witnesses_verification.json"
+    ],
+    [
+      "WitnessedDifference.GaugeCostDistance",
+      "docs/wdp_gauge_cost_distance_verification.json"
+    ],
+    [
+      "WitnessedDifference.TriangleBlindness",
+      "docs/wdp_triangle_blindness_verification.json"
+    ],
+    [
+      "WitnessedDifference.TwoRelationChangeCost",
+      "docs/wdp_two_relation_change_cost_verification.json"
+    ],
+    [
+      "LocalStrategyCapacity",
+      "docs/local_strategy_capacity_verification.json"
+    ],
+    [
+      "WitnessedDifference.FamilyKnowledge",
+      "docs/wdp_family_knowledge_verification.json"
+    ],
+    [
+      "WitnessedDifference.PointedInitiality",
+      "docs/wdp_pointed_initiality_verification.json"
+    ],
+    [
+      "WitnessedDifference.NineReadings",
+      "docs/wdp_nine_readings_verification.json"
+    ],
+    [
+      "RuleCoverageBlindness",
+      "docs/rule_coverage_blindness_verification.json"
+    ],
+    [
+      "Regime4Renaming",
+      "docs/regime4_renaming_verification.json"
+    ],
+    [
+      "WitnessedDifference.RungIso",
+      "docs/wdp_rung_iso_verification.json"
+    ],
+    [
+      "WitnessedDifference.DiscreteNoetherLadder",
+      "docs/wdp_discrete_noether_ladder_verification.json"
+    ],
+    [
+      "WitnessedDifference.DiagonalFlip",
+      "docs/wdp_diagonal_flip_verification.json"
+    ],
+    [
+      "WitnessedDifference.ObserverRedundancy",
+      "docs/wdp_observer_redundancy_verification.json"
+    ],
+    [
+      "WitnessedDifference.ObserverVisibility",
+      "docs/wdp_observer_visibility_verification.json"
+    ],
+    [
+      "WitnessedDifference.PhaseMultiplicity",
+      "docs/wdp_phase_multiplicity_verification.json"
+    ],
+    [
+      "HornSoundnessTransfer",
+      "docs/horn_soundness_transfer_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiniteCommutatorTrace",
+      "docs/wdp_finite_commutator_trace_verification.json"
+    ],
+    [
+      "WitnessedDifference.CycleL1Minimum",
+      "docs/wdp_cycle_l1_minimum_verification.json"
+    ],
+    [
+      "ProjectionObstruction.DualWitness.GeneralCertificate",
+      "docs/po_dual_witness_general_certificate_verification.json"
+    ],
+    [
+      "WitnessedDifference.ContextParityCertificates",
+      "docs/wdp_context_parity_certificates_verification.json"
+    ],
+    [
+      "WitnessedDifference.ActionSufficiency",
+      "docs/wdp_action_sufficiency_verification.json"
+    ],
+    [
+      "WitnessedDifference.UniversalImageDescent",
+      "docs/wdp_universal_image_descent_verification.json"
+    ],
+    [
+      "WitnessedDifference.RepresentativeCalibration",
+      "docs/wdp_representative_calibration_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Curvature.CurvatureCochain",
+      "docs/po_curvature_curvature_cochain_verification.json"
+    ],
+    [
+      "WitnessedDifference.ToleranceHolonomyBound",
+      "docs/wdp_tolerance_holonomy_bound_verification.json"
+    ],
+    [
+      "PricedObservation",
+      "docs/priced_observation_verification.json"
+    ],
+    [
+      "WitnessedDifference.ProbeAcquisition",
+      "docs/wdp_probe_acquisition_verification.json"
+    ],
+    [
+      "WitnessedDifference.ScopedAuthorization",
+      "docs/wdp_scoped_authorization_verification.json"
+    ],
+    [
+      "WitnessedDifference.Regime4Uncollapse",
+      "docs/wdp_regime4_uncollapse_verification.json"
+    ],
+    [
+      "WitnessedDifference.PathDependentCost",
+      "docs/wdp_path_dependent_cost_verification.json"
+    ],
+    [
+      "WitnessedDifference.PrefixThreads",
+      "docs/wdp_prefix_threads_verification.json"
+    ],
+    [
+      "WitnessedDifference.SimulationCycleCollapse",
+      "docs/wdp_simulation_cycle_collapse_verification.json"
+    ],
+    [
+      "WitnessedDifference.FootprintCommutation",
+      "docs/wdp_footprint_commutation_verification.json"
+    ],
+    [
+      "WitnessedDifference.CancellationCertificate",
+      "docs/wdp_cancellation_certificate_verification.json"
+    ],
+    [
+      "WitnessedDifference.FamilyClosureNaturality",
+      "docs/wdp_family_closure_naturality_verification.json"
+    ],
+    [
+      "WitnessedDifference.FamilyEmbedding",
+      "docs/wdp_family_embedding_verification.json"
+    ],
+    [
+      "WitnessedDifference.NaturalSectionHolonomy",
+      "docs/wdp_natural_section_holonomy_verification.json"
+    ],
+    [
+      "WitnessedDifference.ChordSquareRepairPrice",
+      "docs/wdp_chord_square_repair_price_verification.json"
+    ],
+    [
+      "WitnessedDifference.RungRoundCounts",
+      "docs/wdp_rung_round_counts_verification.json"
+    ],
+    [
+      "WitnessedDifference.GenesisIsoTransport",
+      "docs/wdp_genesis_iso_transport_verification.json"
+    ],
+    [
+      "WitnessedDifference.StakeDemandInertia",
+      "docs/wdp_stake_demand_inertia_verification.json"
+    ],
+    [
+      "WitnessedDifference.TwoNessFloor",
+      "docs/wdp_two_ness_floor_verification.json"
+    ],
+    [
+      "WitnessedDifference.SeparationNeedsMention",
+      "docs/wdp_separation_needs_mention_verification.json"
+    ],
+    [
+      "WitnessedDifference.RungSuccessionCount",
+      "docs/wdp_rung_succession_count_verification.json"
+    ],
+    [
+      "WitnessedDifference.BinaryVisibility",
+      "docs/wdp_binary_visibility_verification.json"
+    ],
+    [
+      "WitnessedDifference.RungAutomorphismMeet",
+      "docs/wdp_rung_automorphism_meet_verification.json"
+    ],
+    [
+      "WitnessedDifference.LawfulDiagonal",
+      "docs/wdp_lawful_diagonal_verification.json"
+    ],
+    [
+      "InterpreterVerdict",
+      "docs/interpreter_verdict_verification.json"
+    ],
+    [
+      "WitnessedDifference.FeedbackRecordCost",
+      "docs/wdp_feedback_record_cost_verification.json"
+    ],
+    [
+      "WitnessedDifference.FeedbackRecordReach",
+      "docs/wdp_feedback_record_reach_verification.json"
+    ],
+    [
+      "WitnessedDifference.IdentificationUndo",
+      "docs/wdp_identification_undo_verification.json"
+    ],
+    [
+      "WitnessedDifference.CarryingMapObstruction",
+      "docs/wdp_carrying_map_obstruction_verification.json"
+    ],
+    [
+      "WitnessedDifference.FilledMarkCost",
+      "docs/wdp_filled_mark_cost_verification.json"
+    ],
+    [
+      "WitnessedDifference.AdditiveReachContainment",
+      "docs/wdp_additive_reach_containment_verification.json"
+    ],
+    [
+      "ProjectionObstruction.DualWitness.CertificateCountermodels",
+      "docs/po_dual_witness_certificate_countermodels_verification.json"
+    ],
+    [
+      "WitnessedDifference.ObserverCoverage",
+      "docs/wdp_observer_coverage_verification.json"
+    ],
+    [
+      "WitnessedDifference.AdaptiveQueryBudget",
+      "docs/wdp_adaptive_query_budget_verification.json"
+    ],
+    [
+      "WitnessedDifference.FiberMinimaxAcceptor",
+      "docs/wdp_fiber_minimax_acceptor_verification.json"
+    ],
+    [
+      "ReportGroundedImprovement",
+      "docs/report_grounded_improvement_verification.json"
+    ],
+    [
+      "WitnessedDifference.SignedGraphBalance",
+      "docs/wdp_signed_graph_balance_verification.json"
+    ],
+    [
+      "WitnessedDifference.InvolutionCancellation",
+      "docs/wdp_involution_cancellation_verification.json"
+    ],
+    [
+      "WitnessedDifference.DetectorAdmissionLemmas",
+      "docs/wdp_detector_admission_lemmas_verification.json"
+    ],
+    [
+      "WitnessedDifference.KernelJoin",
+      "docs/wdp_kernel_join_verification.json"
+    ],
+    [
+      "WitnessedDifference.AnnulusRepairMinimum",
+      "docs/wdp_annulus_repair_minimum_verification.json"
+    ],
+    [
+      "WitnessedDifference.RecordDetermination",
+      "docs/wdp_record_determination_verification.json"
+    ],
+    [
+      "WitnessedDifference.TseitinParity",
+      "docs/wdp_tseitin_parity_verification.json"
+    ],
+    [
+      "WitnessedDifference.EvaluatorGluingDefect",
+      "docs/wdp_evaluator_gluing_defect_verification.json"
+    ],
+    [
+      "WitnessedDifference.CompletionRelativeObstruction",
+      "docs/wdp_completion_relative_obstruction_verification.json"
+    ],
+    [
+      "WitnessedDifference.CfNegativeMassFixtures",
+      "docs/wdp_cf_negative_mass_fixtures_verification.json"
+    ],
+    [
+      "FiniteToContinuum.FiniteCyclicDuality",
+      "docs/ftc_finite_cyclic_duality_verification.json"
+    ],
+    [
+      "FiniteToContinuum.CharacterOrthogonality",
+      "docs/ftc_character_orthogonality_verification.json"
+    ],
+    [
+      "FiniteToContinuum.DyadicCharacterStabilization",
+      "docs/ftc_dyadic_character_stabilization_verification.json"
+    ],
+    [
+      "FiniteToContinuum.DyadicDualThreads",
+      "docs/ftc_dyadic_dual_threads_verification.json"
+    ],
+    [
+      "FiniteToContinuum.CochainSymmetry",
+      "docs/ftc_cochain_symmetry_verification.json"
+    ],
+    [
+      "FiniteToContinuum.EnclosureAlgebra",
+      "docs/ftc_enclosure_algebra_verification.json"
+    ],
+    [
+      "Computation.Rewriting",
+      "docs/computation_rewriting_verification.json"
+    ],
+    [
+      "Computation.BooleFromDifference",
+      "docs/computation_boole_from_difference_verification.json"
+    ],
+    [
+      "Computation.BinaryCoding",
+      "docs/computation_binary_coding_verification.json"
+    ],
+    [
+      "Computation.CircuitCounting",
+      "docs/computation_circuit_counting_verification.json"
+    ],
+    [
+      "Computation.WordRewriting",
+      "docs/computation_word_rewriting_verification.json"
+    ],
+    [
+      "Computation.TuringRewriting",
+      "docs/computation_turing_rewriting_verification.json"
+    ],
+    [
+      "Computation.DiagonalHalting",
+      "docs/computation_diagonal_halting_verification.json"
+    ],
+    [
+      "Computation.AuthorizationBoundary",
+      "docs/computation_authorization_boundary_verification.json"
+    ],
+    [
+      "Computation.AuthorizationMachines",
+      "docs/computation_authorization_machines_verification.json"
+    ],
+    [
+      "Computation.PolyTimeClasses",
+      "docs/computation_poly_time_classes_verification.json"
+    ],
+    [
+      "Computation.TagColouring",
+      "docs/computation_tag_colouring_verification.json"
+    ],
+    [
+      "Computation.SignedSumCount",
+      "docs/computation_signed_sum_count_verification.json"
+    ],
+    [
+      "Computation.FaultToleranceRecurrences",
+      "docs/computation_fault_tolerance_recurrences_verification.json"
+    ],
+    [
+      "WitnessedDifference.RelativePhaseWitness",
+      "docs/wdp_relative_phase_witness_verification.json"
+    ],
+    [
+      "WitnessedDifference.RelativeHolonomyBridge",
+      "docs/wdp_relative_holonomy_bridge_verification.json"
+    ],
+    [
+      "WitnessedDifference.LeibnizianGraph",
+      "docs/wdp_leibnizian_graph_verification.json"
+    ],
+    [
+      "WitnessedDifference.DiscreteFisher",
+      "docs/wdp_discrete_fisher_verification.json"
+    ],
+    [
+      "WitnessedDifference.ExchangeSignCharacter",
+      "docs/wdp_exchange_sign_character_verification.json"
+    ],
+    [
+      "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy",
+      "docs/po_curvature_group_plaquette_holonomy_verification.json"
+    ],
+    [
+      "WitnessedDifference.WalkTransportCovariance",
+      "docs/wdp_walk_transport_covariance_verification.json"
+    ],
+    [
+      "WitnessedDifference.DiscreteHodgeSplit",
+      "docs/wdp_discrete_hodge_split_verification.json"
+    ],
+    [
+      "WitnessedDifference.ChshRepairFloor",
+      "docs/wdp_chsh_repair_floor_verification.json"
+    ],
+    [
+      "WitnessedDifference.ContextualFractionCertificates",
+      "docs/wdp_contextual_fraction_certificates_verification.json"
+    ],
+    [
+      "ProjectionObstruction.DualWitness.LinearCertificates",
+      "docs/po_dual_witness_linear_certificates_verification.json"
+    ],
+    [
+      "ProjectionObstruction.DualWitness.CombinatorialCertificates",
+      "docs/po_dual_witness_combinatorial_certificates_verification.json"
+    ],
+    [
+      "WitnessedDifference.TorsionPairingCertificate",
+      "docs/wdp_torsion_pairing_certificate_verification.json"
+    ],
+    [
+      "WitnessedDifference.ToricCodeSmallSurfaces",
+      "docs/wdp_toric_code_small_surfaces_verification.json"
+    ],
+    [
+      "WitnessedDifference.Z2Associator",
+      "docs/wdp_z2_associator_verification.json"
+    ],
+    [
+      "WitnessedDifference.ForwardDifferenceCertificates",
+      "docs/wdp_forward_difference_certificates_verification.json"
+    ],
+    [
+      "WitnessedDifference.PrefixEndpointAdmissibility",
+      "docs/wdp_prefix_endpoint_admissibility_verification.json"
+    ],
+    [
+      "SideRecordMinimum",
+      "docs/side_record_minimum_verification.json"
+    ],
+    [
+      "Computation.SeparatedWordsStateBound",
+      "docs/computation_separated_words_state_bound_verification.json"
+    ],
+    [
+      "Computation.SortingNetworkObstructions",
+      "docs/computation_sorting_network_obstructions_verification.json"
+    ],
+    [
+      "WitnessedDifference.MinkowskiRepair",
+      "docs/wdp_minkowski_repair_verification.json"
+    ],
+    [
+      "WitnessedDifference.AdjointProbing",
+      "docs/wdp_adjoint_probing_verification.json"
+    ],
+    [
+      "WitnessedDifference.DetectorCarrierCollapse",
+      "docs/wdp_detector_carrier_collapse_verification.json"
+    ],
+    [
+      "WitnessedDifference.ZeroObstructionWithoutFidelity",
+      "docs/wdp_zero_obstruction_without_fidelity_verification.json"
+    ],
+    [
+      "WitnessedDifference.ForcedSignSlackness",
+      "docs/wdp_forced_sign_slackness_verification.json"
+    ],
+    [
+      "WitnessedDifference.HollowSphereDualities",
+      "docs/wdp_hollow_sphere_dualities_verification.json"
+    ],
+    [
+      "WitnessedDifference.RationalRepairMinima",
+      "docs/wdp_rational_repair_minima_verification.json"
+    ],
+    [
+      "WitnessedDifference.DecoderMinimax",
+      "docs/wdp_decoder_minimax_verification.json"
+    ],
+    [
+      "WitnessedDifference.PrimitivePassage",
+      "docs/wdp_primitive_passage_verification.json"
+    ],
+    [
+      "WitnessedDifference.SinkTotalisedDynamics",
+      "docs/wdp_sink_totalised_dynamics_verification.json"
+    ],
+    [
+      "WitnessedDifference.SignatureCensus",
+      "docs/wdp_signature_census_verification.json"
+    ],
+    [
+      "WitnessedDifference.SmithCertificate",
+      "docs/wdp_smith_certificate_verification.json"
+    ],
+    [
+      "WitnessedDifference.F2WitnessTrichotomy",
+      "docs/wdp_f2_witness_trichotomy_verification.json"
+    ],
+    [
+      "WitnessedDifference.GammaReconciliation",
+      "docs/wdp_gamma_reconciliation_verification.json"
+    ],
+    [
+      "WitnessedDifference.GroupoidCoordinates",
+      "docs/wdp_groupoid_coordinates_verification.json"
+    ],
+    [
+      "WitnessedDifference.PointingFloor",
+      "docs/wdp_pointing_floor_verification.json"
+    ],
+    [
+      "WitnessedDifference.MorphismClasses",
+      "docs/wdp_morphism_classes_verification.json"
+    ],
+    [
+      "WitnessedDifference.Beginning",
+      "docs/wdp_beginning_verification.json"
+    ],
+    [
+      "WitnessedDifference.TsirelsonOperatorSOS",
+      "docs/wdp_tsirelson_operator_sos_verification.json"
+    ],
+    [
+      "WitnessedDifference.NoCloningStorage",
+      "docs/wdp_no_cloning_storage_verification.json"
+    ],
+    [
+      "WitnessedDifference.LocalTomographyTensor",
+      "docs/wdp_local_tomography_tensor_verification.json"
+    ],
+    [
+      "WitnessedDifference.PauliStrings",
+      "docs/wdp_pauli_strings_verification.json"
+    ],
+    [
+      "WitnessedDifference.CarJordanWigner",
+      "docs/wdp_car_jordan_wigner_verification.json"
+    ],
+    [
+      "WitnessedDifference.DropOneImports",
+      "docs/wdp_drop_one_imports_verification.json"
+    ],
+    [
+      "WitnessedDifference.ShadowPhaseBlindDescent",
+      "docs/wdp_shadow_phase_blind_descent_verification.json"
+    ]
+  ],
+  "new_admissions_catalog": [
+    [
+      "reciprocity_admission",
+      "OWE-14"
+    ],
+    [
+      "capacity_conservation_admission",
+      "OWE-15"
+    ],
+    [
+      "sqrt2_scalar_action_admission",
+      "OWE-16"
+    ]
+  ],
+  "new_nodes": [
+    {
+      "id": "OWE-14",
+      "code": "WDP-RECIPROCITY-ADMISSION-BRIDGE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Presentation-Observation Reciprocity Admission Bridge (Move 1)",
+      "statement": "OWED: Under bare counting cost on two sectors (DER-76), probe independence is not symmetric (DER-78: independent_of_probe vs. independence_not_symmetric). Admitting presentation-observation reciprocity (Reciprocity in WitnessedDifference.TwoMoves) prices the symmetry of mutual probe independence across presentation and observation roles.",
+      "research_map_refs": [
+        "N20",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "reciprocity_admission"
+      ],
+      "defines_admissions": [
+        "reciprocity_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-15",
+      "code": "WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Witness Capacity Conservation Admission Bridge (Move 2)",
+      "statement": "OWED: Bare counting cost exhibits a +4 two-sector quadratic capacity defect (DER-77: counting_defect_two_sector) and allows a four-probe table reaching score 4 that violates quadratic capacity 8 > 4 (DER-79: ceiling_table_violates_capacity). Admitting witness capacity conservation under two-sector re-presentation (CapacityConservation and UpperCapacity in WitnessedDifference.TwoMoves) prices the quadratic conservation law.",
+      "research_map_refs": [
+        "N20",
+        "RT-11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "capacity_conservation_admission"
+      ],
+      "defines_admissions": [
+        "capacity_conservation_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-16",
+      "code": "WDP-SQRT2-SCALAR-ACTION-ADMISSION-BRIDGE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Quadratic-Surd Scalar Action and Fixed Real Embedding Admission Bridge",
+      "statement": "OWED: Because 2 * a^2 != b^2 over nonzero integers (DER-62: int_two_mul_sq_ne_sq), normalized two-sector comparison requires quadratic-surd scalars in Z[sqrt(2)], where Galois conjugation produces a distinct normalized nonnegative readout (DER-80: qs2_both_readouts_normalise, qs2_readouts_diverge, qs2_order_reversal) and integer homogeneity (DER-82: polar_int_homogeneous) does not automatically select an embedding. Admitting a fixed real-embedded sqrt(2) scalar action prices the passage from integer polarization to IMG-03.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "sqrt2_scalar_action_admission"
+      ],
+      "defines_admissions": [
+        "sqrt2_scalar_action_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-76",
+      "code": "WDP-COUNTING-COST-FORCED-DECLARED-WINDOW",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Bare Counting with Disjoint Additivity Forces an l1 Cost on a Declared Window",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 6 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
+      "research_map_refs": [
+        "N14",
+        "OQ-07",
+        "RT-11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CountingCost.lean",
+        "lean_module": "WitnessedDifference.CountingCost",
+        "receipt_json": "docs/wdp_counting_cost_verification.json",
+        "lean_theorems": [
+          "iabs_nonneg",
+          "iabs_of_nonneg",
+          "iabs_neg",
+          "cost_nonneg",
+          "counting_cost_forced",
+          "counting_cost_forced_weighted"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-77",
+      "code": "WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Two-Setting Counting Readout Reaches Algebraic Ceiling 4 with +4 Capacity Defect",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S2, 6 theorems, zero placeholders, zero Classical.choice): exhibits an explicit two-setting integer table over declared denominator 4 with nonnegative entries, normalised totals, and even marginals that reaches four-probe total 16/4 = 4, alongside the +4 two-sector counting capacity defect (tbl_nonneg, tbl_normalised, marginal_first, marginal_second, readout_reaches_four, counting_defect_two_sector).",
+      "research_map_refs": [
+        "N20",
+        "RT-11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
+        "lean_module": "WitnessedDifference.CountingFailure",
+        "receipt_json": "docs/wdp_counting_failure_verification.json",
+        "lean_theorems": [
+          "tbl_nonneg",
+          "tbl_normalised",
+          "marginal_first",
+          "marginal_second",
+          "readout_reaches_four",
+          "counting_defect_two_sector"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-78",
+      "code": "WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Asymmetry of Probe Independence Under Two-Sector Counting Cost",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S3, 2 theorems, zero placeholders, zero Classical.choice): shows that under the two-sector counting cost, presentation [1,0] is independent of probe [1,-1] across all rational scalings p/q with q > 0 (independent_of_probe), whereas [1,-1] fails reverse independence at t = -1 (independence_not_symmetric).",
+      "research_map_refs": [
+        "N20",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
+        "lean_module": "WitnessedDifference.CountingFailure",
+        "receipt_json": "docs/wdp_counting_failure_verification.json",
+        "lean_theorems": [
+          "independent_of_probe",
+          "independence_not_symmetric"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-79",
+      "code": "WDP-WITNESS-CAPACITY-VIOLATION-AND-BOUND",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Witness Capacity Violation by Ceiling-4 Table and Integer Capacity Bound",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S4, 6 theorems, zero placeholders, zero Classical.choice): establishes that the ceiling-4 table yields squared sector sum 8 > 4 whereas the all-agree table respects 4 <= 4, and derives the integer inequality (a+b)^2 <= 2*(a^2+b^2) bounding any capacity-respecting readout by s^2 <= 8 (ceiling_table_violates_capacity, all_agree_table_respects_capacity, int_sq_nonneg, two_point_sq_identity, sum_sq_le_two_mul, readout_sq_le_eight).",
+      "research_map_refs": [
+        "N20",
+        "RT-11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
+        "lean_module": "WitnessedDifference.CountingFailure",
+        "receipt_json": "docs/wdp_counting_failure_verification.json",
+        "lean_theorems": [
+          "ceiling_table_violates_capacity",
+          "all_agree_table_respects_capacity",
+          "int_sq_nonneg",
+          "two_point_sq_identity",
+          "sum_sq_le_two_mul",
+          "readout_sq_le_eight"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-80",
+      "code": "WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Readout Non-Uniqueness: Quartic Conservation Failure and Z[sqrt(2)] Galois Conjugate Plurality",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.ReadoutPlurality (Slice S5, 10 theorems, zero placeholders, zero Classical.choice): shows that two-sector comparison on [3,4,0] conserves the quadratic total (50 = 50) but breaks the quartic total (1348 != 2402), while over QS2 (Z[sqrt(2)]) both the standard quadratic readout and its Galois conjugate are nonnegative, conserve two-sector totals, and normalise to 289/289 = 1 on 17*c = (-(3+8*sqrt(2)), 12-2*sqrt(2)) yet diverge with reversed sector ordering, and the equal-weight average g_half(a+b*sqrt(2)) = a^2 + 2*b^2 fails multiplicativity (17 != 9).",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M1_carrier_multiplicity"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ReadoutPlurality.lean",
+        "lean_module": "WitnessedDifference.ReadoutPlurality",
+        "receipt_json": "docs/wdp_readout_plurality_verification.json",
+        "lean_theorems": [
+          "quadratic_conserved_two_sector",
+          "quartic_not_conserved_two_sector",
+          "qs2_weights",
+          "qs2_weights_nonneg",
+          "qs2_both_readouts_normalise",
+          "qs2_readouts_diverge",
+          "qs2_order_reversal",
+          "g_half_nonneg",
+          "g_half_two_sector_conserved",
+          "g_half_sq_ne"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-81",
+      "code": "WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Self-Dual Nonnegative Cone Reducibility and Order-8 Counting Symmetry Obstruction",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 3 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).",
+      "research_map_refs": [
+        "N20",
+        "RT-11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/BookkeepingObstruction.lean",
+        "lean_module": "WitnessedDifference.BookkeepingObstruction",
+        "receipt_json": "docs/wdp_bookkeeping_obstruction_verification.json",
+        "lean_theorems": [
+          "nonneg_pairs_self_dual",
+          "nonneg_splits_with_zero_pairing",
+          "cost_preserving_is_signed_permutation"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-82",
+      "code": "WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "title": "Conditional Closure Under the Two Moves: Polar Bi-Additivity, Integer Homogeneity, Capacity Bound, Reciprocity, and Readout Uniqueness",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 9 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 <= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).",
+      "research_map_refs": [
+        "N20",
+        "N29",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "reciprocity_admission",
+        "capacity_conservation_admission",
+        "sqrt2_scalar_action_admission"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TwoMoves.lean",
+        "lean_module": "WitnessedDifference.TwoMoves",
+        "receipt_json": "docs/wdp_two_moves_verification.json",
+        "lean_theorems": [
+          "upper_implies_law",
+          "polar_additive",
+          "polar_additive_right",
+          "polar_int_homogeneous",
+          "polar_int_homogeneous_right",
+          "four_N_linear_comb",
+          "law_implies_capacity_bound",
+          "law_implies_reciprocity",
+          "polar_is_the_readout"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_one_way_of_seeing.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/README.md"
+        ]
+      }
+    }
+  ],
+  "new_edges": [
+    {
+      "from": "OWE-01",
+      "to": "DER-76",
+      "kind": "requires_admission",
+      "note": "CountingCost requires the Lean 4.33.0 core host substrate (S0)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-76",
+      "kind": "requires_admission",
+      "note": "CountingCost requires the additive integer cost target (S5)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-77",
+      "kind": "requires_admission",
+      "note": "CountingFailure Slice S2 requires the Lean 4.33.0 core host substrate (S0)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-77",
+      "kind": "requires_admission",
+      "note": "CountingFailure Slice S2 requires the additive integer cost target (S5)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-78",
+      "kind": "requires_admission",
+      "note": "CountingFailure Slice S3 requires the Lean 4.33.0 core host substrate (S0)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-78",
+      "kind": "requires_admission",
+      "note": "CountingFailure Slice S3 requires the additive integer cost target (S5)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-79",
+      "kind": "requires_admission",
+      "note": "CountingFailure Slice S4 requires the Lean 4.33.0 core host substrate (S0)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-79",
+      "kind": "requires_admission",
+      "note": "CountingFailure Slice S4 requires the additive integer cost target (S5)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-80",
+      "kind": "requires_admission",
+      "note": "ReadoutPlurality Slice S5 requires the Lean 4.33.0 core host substrate (S0)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-80",
+      "kind": "requires_admission",
+      "note": "ReadoutPlurality Slice S5 requires the additive integer cost target (S5)."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-80",
+      "kind": "requires_admission",
+      "note": "ReadoutPlurality Slice S5 requires multi-sector carrier multiplicity (M1)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-81",
+      "kind": "requires_admission",
+      "note": "BookkeepingObstruction Slice S6 requires the Lean 4.33.0 core host substrate (S0)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-81",
+      "kind": "requires_admission",
+      "note": "BookkeepingObstruction Slice S6 requires the additive integer cost target (S5)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-82",
+      "kind": "requires_admission",
+      "note": "TwoMoves Slices S7-S8 require the Lean 4.33.0 core host substrate (S0)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-82",
+      "kind": "requires_admission",
+      "note": "TwoMoves Slices S7-S8 require the additive integer cost target (S5)."
+    },
+    {
+      "from": "OWE-14",
+      "to": "DER-82",
+      "kind": "requires_admission",
+      "note": "TwoMoves Slices S7-S8 price presentation-observation reciprocity via OWE-14."
+    },
+    {
+      "from": "OWE-15",
+      "to": "DER-82",
+      "kind": "requires_admission",
+      "note": "TwoMoves Slices S7-S8 price witness capacity conservation via OWE-15."
+    },
+    {
+      "from": "OWE-16",
+      "to": "DER-82",
+      "kind": "requires_admission",
+      "note": "TwoMoves Slices S7-S8 price the fixed real-embedded sqrt(2) scalar action via OWE-16."
+    },
+    {
+      "from": "DER-14",
+      "to": "DER-76",
+      "kind": "derives",
+      "note": "Sign-invariance and unit normalisation in DER-14 feed the declared-window counting cost in DER-76."
+    },
+    {
+      "from": "DER-27",
+      "to": "DER-76",
+      "kind": "derives",
+      "note": "Orbit-decomposed sector weights in DER-27 feed weighted counting cost in DER-76."
+    },
+    {
+      "from": "DER-76",
+      "to": "DER-77",
+      "kind": "derives",
+      "note": "Declared-window counting cost in DER-76 evaluates the +4 two-sector defect and ceiling-4 table in DER-77."
+    },
+    {
+      "from": "DER-48",
+      "to": "DER-77",
+      "kind": "derives",
+      "note": "Bounded dual probe evaluation in DER-48 supplies the four-probe correlator structure in DER-77."
+    },
+    {
+      "from": "DER-76",
+      "to": "DER-78",
+      "kind": "derives",
+      "note": "Two-sector counting cost in DER-76 witnesses one-way probe independence in DER-78."
+    },
+    {
+      "from": "DER-77",
+      "to": "DER-79",
+      "kind": "derives",
+      "note": "The ceiling-4 table from DER-77 violates the quadratic witness capacity bound in DER-79."
+    },
+    {
+      "from": "DER-76",
+      "to": "DER-80",
+      "kind": "derives",
+      "note": "Declared-window sector totals from DER-76 contrast with quartic and Z[sqrt(2)] readouts in DER-80."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-80",
+      "kind": "derives",
+      "note": "Two-point Parseval identity and 2-adic sqrt(2) obstruction in DER-62 motivate QS2 readout plurality in DER-80."
+    },
+    {
+      "from": "DER-76",
+      "to": "DER-81",
+      "kind": "derives",
+      "note": "Two-sector counting cost in DER-76 restricts cost-preserving integer maps to the order-8 group in DER-81."
+    },
+    {
+      "from": "DER-55",
+      "to": "DER-81",
+      "kind": "derives",
+      "note": "Higher cochain sector splitting in DER-55 parallels reducible nonnegative bookkeeping in DER-81."
+    },
+    {
+      "from": "DER-78",
+      "to": "DER-82",
+      "kind": "derives",
+      "note": "Failure of counting-cost independence symmetry in DER-78 motivates reciprocity in DER-82."
+    },
+    {
+      "from": "DER-79",
+      "to": "DER-82",
+      "kind": "derives",
+      "note": "Witness capacity bound in DER-79 motivates capacity conservation and the polar Cauchy-Schwarz bound in DER-82."
+    },
+    {
+      "from": "DER-80",
+      "to": "DER-82",
+      "kind": "derives",
+      "note": "Readout plurality in DER-80 scopes integer polar uniqueness in DER-82 to a declared scalar embedding."
+    },
+    {
+      "from": "DER-81",
+      "to": "DER-82",
+      "kind": "derives",
+      "note": "Reducible nonnegative bookkeeping in DER-81 motivates cross-sector polar pairing in DER-82."
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-82",
+      "kind": "derives",
+      "note": "Weak-strong duality pairing in DER-51 connects to the polarised pairing in DER-82."
+    },
+    {
+      "from": "DER-61",
+      "to": "DER-82",
+      "kind": "derives",
+      "note": "Dagger observer pairing in DER-61 aligns with symmetric polar readout uniqueness in DER-82."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-82",
+      "kind": "derives",
+      "note": "Two-point quadratic conservation in DER-62 instantiates capacity conservation in DER-82."
+    },
+    {
+      "from": "DER-79",
+      "to": "IMG-04",
+      "kind": "motivates_bridge",
+      "note": "Quadratic witness capacity bound s^2 <= 8 in DER-79 motivates the finite quantum frame additivity stage in IMG-04."
+    },
+    {
+      "from": "DER-82",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Conditional polar uniqueness over Int in DER-82 motivates IMG-03 while keeping IMG-03 IMAGINED pending OWE-14, OWE-15, and OWE-16."
+    }
+  ],
+  "wave2_ordered_node_ids": [
+    "TFQ-0537",
+    "TFQ-0538",
+    "TFQ-0539",
+    "TFQ-0540",
+    "TFQ-0541",
+    "TFQ-0542",
+    "TFQ-0545",
+    "TFQ-0546",
+    "TFQ-0548",
+    "TFQ-0550",
+    "TFQ-0551",
+    "TFQ-0552",
+    "TFQ-0553",
+    "TFQ-0588",
+    "TFQ-0589",
+    "TFQ-0590",
+    "TFQ-0591",
+    "TFQ-0592",
+    "TFQ-0593",
+    "TFQ-0594",
+    "TFQ-0595",
+    "TFQ-0596",
+    "TFQ-0597",
+    "TFQ-0554",
+    "TFQ-0557"
+  ],
+  "wave2_titles": {
+    "TFQ-0537": "Pointed Relation Independence and Local Apartness",
+    "TFQ-0538": "Root P Defect Parity and Minimal Separation",
+    "TFQ-0539": "Seven Witness Roles and Retention Refusal Hierarchy",
+    "TFQ-0540": "Asymmetry Injection and Equivariant Selection Obstruction",
+    "TFQ-0541": "Retention Packet and Greatest Invariant Relation",
+    "TFQ-0542": "Graph Cochain Host and Well-Defined Boundary Defect",
+    "TFQ-0545": "Closure Requires Degree and Bounded Boundary Ratio",
+    "TFQ-0546": "Exact Sequence H1 to Q1 and Defect Factorization",
+    "TFQ-0548": "Filled Triangle K3 Primal-Dual Circulation Signature",
+    "TFQ-0550": "Succession Strict Order and Finite Path Associativity",
+    "TFQ-0551": "Duration Potential Exactness and Path Independence",
+    "TFQ-0552": "Finite Valuations and Normalized Multiplicity Bounds",
+    "TFQ-0553": "Observer Quotient Preorder and Resolution Passivity",
+    "TFQ-0588": "Intersubjective Presentation Descent and Parity Frustration",
+    "TFQ-0589": "Observation Ladder Receipts and Non-Authority Evaluator",
+    "TFQ-0590": "Measurement Packet Calibration Chain Traceability",
+    "TFQ-0591": "Self-Reference Presentation Blind Spot Invariance",
+    "TFQ-0592": "Authority Isolation Layer and Receipt Independence",
+    "TFQ-0593": "Spatial Curved Complex Fiber Constancy and Descent",
+    "TFQ-0594": "Finite Weighted Histories and Semiring Lumpability",
+    "TFQ-0595": "Quantum Reconstruction Audit and Classical Corner",
+    "TFQ-0596": "Unpaid Quantum Interfaces and Missing Global Section",
+    "TFQ-0597": "Relative Completeness and Sound Transport Invariance",
+    "TFQ-0554": "Genesis Bridges Ledger and Zero Authority Receipts",
+    "TFQ-0557": "Synthesis Trunk Tiers and Master Replay Closure"
+  },
+  "wave2_statements": {
+    "TFQ-0537": "On a finite carrier, pointed relational distinction is logically independent of global reflexivity and symmetry, established by countermodels on Fin(1) and Fin(2).",
+    "TFQ-0538": "Difference parity separates distinct marks and bounds the root quotient defect on the minimal separation boundary.",
+    "TFQ-0539": "Seven distinct witness roles govern the retention and refusal hierarchy, ensuring nonreified data preservation under duplication.",
+    "TFQ-0540": "Action of Sym(n) on n distinct items contains no fully invariant point, obstructing equivariant selection without symmetry breaking.",
+    "TFQ-0541": "The behavioral quotient admits a unique greatest invariant equivalence relation compatible with all admitted observations.",
+    "TFQ-0542": "The 1-cochain quotient defect kappa is well-defined and independent of intermediate potential choices.",
+    "TFQ-0545": "Closure requires degree elevation, bounding the quotient charge by the operator norm times the 1-norm coboundary.",
+    "TFQ-0546": "The connecting homomorphism yields an exact sequence from H1 to Q1, characterizing exact cocycles as zero-charge quotients.",
+    "TFQ-0548": "The filled triangle K3 admits an exact two-phase LP dual circulation certificate with zero duality gap.",
+    "TFQ-0550": "Finite paths form a strictly ordered succession category with associative concatenation and additive step duration.",
+    "TFQ-0551": "Exact path duration is path-independent under a 0-cochain clock potential d0 t.",
+    "TFQ-0552": "Normalized multiplicities on finite state carriers are non-negative and sum to 1.",
+    "TFQ-0553": "Observer resolution kernels form a preorder, where finest resolution is equivalent to an injective presentation.",
+    "TFQ-0588": "Intersubjective presentation descent on a 3-window cover exhibits a frustrated parity obstruction when overlap cycles sum to odd parity.",
+    "TFQ-0589": "Observation receipts record evaluator status without conferring authority, ensuring acceptance does not entail authorization.",
+    "TFQ-0590": "Measurement packets require an unbroken calibration chain with non-negative uncertainties and documented procedures.",
+    "TFQ-0591": "Presentation blind spots force evaluator invariance on undistinguished state pairs.",
+    "TFQ-0592": "Receipt verification is logically independent of administrative jurisdiction or policy authority.",
+    "TFQ-0593": "A target function factors through a quotient map if and only if it is constant on presentation fibers.",
+    "TFQ-0594": "Transition matrix powers intertwine with quotient projections for all step counts if and only if they intertwine at step one.",
+    "TFQ-0595": "Column-stochastic matrices with column-stochastic inverses are permutation matrices; signed weights exit the non-negative probability cone.",
+    "TFQ-0596": "Popescu-Rohrlich boxes violate the Bell-CHSH deterministic bound of 2, certifying contextuality as a missing non-negative global table.",
+    "TFQ-0597": "Every history admitting a certificate transports soundly across faithful representations under observer indexing.",
+    "TFQ-0554": "Foundational genesis bridges zero out authority effects, verifying mathematical receipts without self-authorization.",
+    "TFQ-0557": "The tripartite architecture achieves synthesis closure under rooted accepted history replay across all 22 chapters."
+  },
+  "wave1_specs": [
+    {
+      "id": "TFQ-0536",
+      "filename": "tfq_0536_wdp_failed_sameness.md",
+      "lean_mod": "WitnessedDifference.WdpBatch2",
+      "py_mod": "code/python/src/wdp/sameness_and_refinement.py",
+      "title": "wdp-failed-sameness",
+      "ctx": "Distinguishing two presentations does not presuppose an ambient vector space or coordinate metric. Distinction originates at the level of declared comparison predicates.",
+      "narrowest": "$\\mathrm{Same}_K(p, q) = 0$ implies $p$ and $q$ are non-interchangeable under family $K$ and $p \ne q$.",
+      "code": "PGW-WDP-FAILED-SAMENESS",
+      "uuid": "61c77f02-bd23-5f87-afe7-7d7010ba31b3",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0547",
+      "filename": "tfq_0547_wdp_trichotomy_bounds.md",
+      "lean_mod": "WitnessedDifference.WdpBatch2",
+      "py_mod": "code/python/src/wdp/obstruction.py",
+      "title": "wdp-trichotomy-bounds",
+      "ctx": "On a degree-1 cochain window, cochain difference classes are evaluated through primal L1 quotient repair cost Phi1 and coboundary obstruction charge Gamma2.",
+      "narrowest": "Every cochain signature $(\\Phi_1, \\Gamma_2)$ falls into exactly one of three diagnostic categories.",
+      "code": "PGW-WDP-TRICHOTOMY-BOUNDS",
+      "uuid": "45decd49-4235-54ad-ad92-42e148b8f311",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0549",
+      "filename": "tfq_0549_wdp_degree_k_torsion_balance.md",
+      "lean_mod": "WitnessedDifference.WdpBatch2",
+      "py_mod": "code/python/src/wdp/cochains.py",
+      "title": "wdp-degree-k-torsion-balance",
+      "ctx": "Higher-degree difference operators enforce combinatorial conservation laws and expose non-orientable topological torsion obstructions.",
+      "narrowest": "Degree-2 nilpotence holds algebraically and $\\mathbb{R}P^2$ exhibits a strict half-integer vs integer repair gap.",
+      "code": "PGW-WDP-DEGREE-K-TORSION-BALANCE",
+      "uuid": "efae4646-2dbd-5c7a-8e23-071f2c56783b",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0571",
+      "filename": "tfq_0571_wdp_out_1_sharp_observer_completion.md",
+      "lean_mod": "WitnessedDifference.WdpBatch2",
+      "py_mod": "code/python/src/wdp/observer_completion.py",
+      "title": "wdp-out-1-sharp-observer-completion",
+      "ctx": "Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes.",
+      "narrowest": "Under its hypotheses, sharp_joint_completion_lower_bound gives dimK - dimKB + dimRKB <= m; under hAttained the observer formula gives m = dim(R cap B_1) - dim((R cap B_1) cap ker O_0). The earlier formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is unsupported (see the DAG discrepancy_record, 2026-11-13).",
+      "code": "PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION",
+      "uuid": "0442f530-cf75-5f3b-b45a-d96d89376edc",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0572",
+      "filename": "tfq_0572_wdp_out_2_guarded_swap_coherence.md",
+      "lean_mod": "WitnessedDifference.WdpBatch3",
+      "py_mod": "code/python/src/wdp/swap_coherence.py",
+      "title": "wdp-out-2-guarded-swap-coherence",
+      "ctx": "Concurrent execution schedules in finite discrete state spaces contract to canonical forms when governed by star-shaped guard conditions.",
+      "narrowest": "Star-shaped guarded swap complexes have trivial 1-holonomy; puncturing the center generates an obstruction.",
+      "code": "PGW-WDP-OUT-2-GUARDED-SWAP-COHERENCE",
+      "uuid": "404161a6-03a8-50bb-a482-e60548d572dc",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0573",
+      "filename": "tfq_0573_wdp_out_3_realizable_future_observation.md",
+      "lean_mod": "WitnessedDifference.WdpBatch3",
+      "py_mod": "code/python/src/wdp/observer_completion.py",
+      "title": "wdp-out-3-realizable-future-observation",
+      "ctx": "Evaluating future observations from finite histories requires optimizing cost across transition graphs with state restoration.",
+      "narrowest": "In the declared 8-state model, optimal observation costs satisfy $15/4 < 4 < 6$.",
+      "code": "PGW-WDP-OUT-3-REALIZABLE-FUTURE-OBSERVATION",
+      "uuid": "ef47fc84-c860-5afe-8129-c0e53414e010",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0574",
+      "filename": "tfq_0574_wdp_out_4_rejection_rule_reuse.md",
+      "lean_mod": "WitnessedDifference.WdpBatch3",
+      "py_mod": "code/python/src/wdp/rejection_and_compression.py",
+      "title": "wdp-out-4-rejection-rule-reuse",
+      "ctx": "Rejection rules learned under one computational task can be reused only when representation transport preserves acceptance boundaries.",
+      "narrowest": "Filter reuse is sound if and only if transport image is covered by target acceptance filter.",
+      "code": "PGW-WDP-OUT-4-REJECTION-RULE-REUSE",
+      "uuid": "73f577f7-8e45-5bc1-86f3-d97bb42aa7a2",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0575",
+      "filename": "tfq_0575_wdp_out_5_future_faithful_compression.md",
+      "lean_mod": "WitnessedDifference.WdpBatch3",
+      "py_mod": "code/python/src/wdp/rejection_and_compression.py",
+      "title": "wdp-out-5-future-faithful-compression",
+      "ctx": "Lossless history compression depth is bounded by horizon limits where clipped count statistics become non-injective.",
+      "narrowest": "Clipped signed counts are injective on event traces if and only if $T \\le 2h$.",
+      "code": "PGW-WDP-OUT-5-FUTURE-FAITHFUL-COMPRESSION",
+      "uuid": "73e9b748-1b3a-5df1-b9b8-cb8026d4f889",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0579",
+      "filename": "tfq_0579_wdp_born_rule_nonselection.md",
+      "lean_mod": "WitnessedDifference.WdpBatch3",
+      "py_mod": "code/python/src/wdp/quantum_foundations.py",
+      "title": "wdp-born-rule-nonselection",
+      "ctx": "The standard Born quadratic rule $\\mathrm{tr}(\rho E)$ is not uniquely selected by probability axioms alone without contextuality or Gleason constraints.",
+      "narrowest": "Probability axioms alone admit a 1-parameter family of valid readouts, leaving the standard Born rule unselected.",
+      "code": "PGW-WDP-BORN-RULE-NONSELECTION",
+      "uuid": "9f65d95a-13bb-573b-af27-6e985d56a639",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0580",
+      "filename": "tfq_0580_wdp_exact_scalar_hadamard_obstruction.md",
+      "lean_mod": "WitnessedDifference.WdpBatch4",
+      "py_mod": "code/python/src/wdp/quantum_foundations.py",
+      "title": "wdp-exact-scalar-hadamard-obstruction",
+      "ctx": "Standard unitary gates like Hadamard require quadratic scalar extensions that are obstructed over exact rational numbers.",
+      "narrowest": "Hadamard unitarity is obstructed over the base field $\\mathbb{Q}$ by the irrationality of $\\sqrt{2}$.",
+      "code": "PGW-WDP-EXACT-SCALAR-HADAMARD-OBSTRUCTION",
+      "uuid": "feaa8f14-5f20-5365-b9cf-aa00f6efd4eb",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-1026",
+      "filename": "tfq_1026_fq_impl_wdp_amplitude_bridge.md",
+      "lean_mod": "WitnessedDifference.WdpBatch4",
+      "py_mod": "code/python/src/wdp/quantum_foundations.py",
+      "title": "fq-impl-wdp-amplitude-bridge",
+      "ctx": "To circumvent the $\\sqrt{2}$ obstruction, an exact rational amplitude bridge is constructed using Pythagorean phase units.",
+      "narrowest": "The Pythagorean unit $u = (3+4i)/5$ generates an infinite non-torsion subgroup of exact unit norm in $\\mathbb{Q}(i)$.",
+      "code": "FQ-IMPL-WDP-AMPLITUDE-BRIDGE",
+      "uuid": "4d1a57cd-1d47-594f-9462-b64f8e6aedaa",
+      "status": "COMPUTATIONAL_CONTROL"
+    },
+    {
+      "id": "TFQ-0391",
+      "filename": "tfq_0391_sameness_refinement_ledgers.md",
+      "lean_mod": "WitnessedDifference.WdpBatch4",
+      "py_mod": "code/python/src/wdp/sameness_and_refinement.py",
+      "title": "sameness-refinement-ledgers",
+      "ctx": "Genesis equivalence relations admit hierarchical refinements that progressively control cohomological excess on cycles.",
+      "narrowest": "Relation $\\mathrm{Same23}$ preserves triangle circulations, while $\\mathrm{Same24}$ and $\\mathrm{Same25}$ enforce facial balance.",
+      "code": "PG-GEN-SAMENESS-REFINEMENTS",
+      "uuid": "0e1431f4-8386-5b19-bd8d-4ce1f323a574",
+      "status": "OPEN_OBLIGATION"
+    },
+    {
+      "id": "TFQ-0544",
+      "filename": "tfq_0544_wdp_phi_well_defined_l1_duality.md",
+      "lean_mod": "WitnessedDifference.WdpBatch4",
+      "py_mod": "code/python/src/wdp/obstruction.py",
+      "title": "wdp-phi-well-defined-l1-duality",
+      "ctx": "The quotient repair seminorm Phi1 is well-defined on equivalence classes and certified through exact linear programming duality.",
+      "narrowest": "The quotient L1 seminorm is well-defined on equivalence classes and equals the optimal circulation dual value.",
+      "code": "PGW-WDP-PHI-WELL-DEFINED-L1-DUALITY",
+      "uuid": "e9c07c57-ad2e-591b-9c5f-34c327144059",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "TFQ-0556",
+      "filename": "tfq_0556_wdp_bridge_report_fiber_observer.md",
+      "lean_mod": "WitnessedDifference.WdpBatch4",
+      "py_mod": "code/python/src/wdp/observer_completion.py",
+      "title": "wdp-bridge-report-fiber-observer",
+      "ctx": "Observation decoders descend to quotient report spaces if and only if they are constant on repair equivalence fibers.",
+      "narrowest": "Decoders descend to quotient reports iff constant on fibers; multisets and final states exhibit mutual information loss.",
+      "code": "PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER",
+      "uuid": "5bab811b-025d-5577-bf50-db44169260a1",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "TFQ-0293",
+      "filename": "tfq_0293_complex_field_as_a_declared_carrier.md",
+      "lean_mod": "WitnessedDifference.WdpBatch5",
+      "py_mod": "code/python/src/wdp/core.py",
+      "title": "complex-field-as-a-declared-carrier",
+      "ctx": "Admitting phase rotations requires passing from Gaussian integers to the Gaussian rational field $\\mathbb{Q}(i)$.",
+      "narrowest": "$\\mathbb{Z}[i]$ is not a field while $\\mathbb{Q}(i)$ is; orthogonal complex structures on $\\mathbb{Q}^2$ are classified by $\\pm J_0$.",
+      "code": "L1-IMP-COMPLEX-FIELD",
+      "uuid": "df25fd2a-a9a7-58b1-880a-f11321a15b8d",
+      "status": "GAP"
+    },
+    {
+      "id": "TFQ-0543",
+      "filename": "tfq_0543_wdp_incidence_orientation_transport.md",
+      "lean_mod": "WitnessedDifference.WdpBatch5",
+      "py_mod": "code/python/src/wdp/discrete_gauge_and_topology.py",
+      "title": "wdp-incidence-orientation-transport",
+      "ctx": "Discrete gauge transport reorients edges via sign transformations while preserving coboundary nilpotence and L1 quotient costs.",
+      "narrowest": "Edge-sign gauge transformations intertwine with coboundaries and preserve quotient L1 residuals identically.",
+      "code": "PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT",
+      "uuid": "f37c8c13-16b2-5692-94eb-e7cc41619357",
+      "status": "OPEN_OBLIGATION"
+    },
+    {
+      "id": "TFQ-0555",
+      "filename": "tfq_0555_wdp_bridge_ongoing_to_window.md",
+      "lean_mod": "WitnessedDifference.WdpBatch5",
+      "py_mod": "code/python/src/wdp/sameness_and_refinement.py",
+      "title": "wdp-bridge-ongoing-to-window",
+      "ctx": "Bridging Genesis potential raising to WDP coboundaries is achieved through antisymmetrized cohomological excess.",
+      "narrowest": "Antisymmetrization maps potential raising to $2 d_0 g$ coboundary shifts while filtering symmetric defects.",
+      "code": "PGW-WDP-BRIDGE-ONGOING-TO-WINDOW",
+      "uuid": "9bbf4493-1bac-5676-886a-9bd927e505f8",
+      "status": "OPEN_OBLIGATION"
+    },
+    {
+      "id": "TFQ-0558",
+      "filename": "tfq_0558_wdp_handoff_to_l1.md",
+      "lean_mod": "WitnessedDifference.WdpBatch5",
+      "py_mod": "code/python/src/wdp/discrete_gauge_and_topology.py",
+      "title": "wdp-handoff-to-l1",
+      "ctx": "The Local-Green/Global-Red (LGGR) quotient adapter provides a certified handoff from WDP obstruction signatures to downstream L1 theory.",
+      "narrowest": "LGGR accepts iff $\\Phi_1 = 0 \\wedge \\Gamma_2 = 0$; boundary leakage fails to detect non-trivial harmonic cycles.",
+      "code": "PGW-WDP-HANDOFF-TO-L1",
+      "uuid": "315f5352-fe40-5e3f-89d1-0633412de97d",
+      "status": "OPEN_OBLIGATION"
+    },
+    {
+      "id": "TFQ-0357",
+      "filename": "tfq_0357_record_replica_extensivity_as_a_reason_l1_appears.md",
+      "lean_mod": "WitnessedDifference.WdpBatch5",
+      "py_mod": "code/python/src/wdp/quantum_foundations.py",
+      "title": "record-replica-extensivity-as-a-reason-l1-appears",
+      "ctx": "Extensivity across disjoint replicas isolates L1 as the unique norm satisfying both disjoint additivity and degree-1 positive homogeneity.",
+      "narrowest": "L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
+      "code": "L1-WDP-CH08-C01-REPLICA-L1",
+      "uuid": "e539275b-9f8c-5840-8f4d-f4adab3eeb1b",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0581",
+      "filename": "tfq_0581_wdp_affine_thickening_conjecture.md",
+      "lean_mod": "WitnessedDifference.WdpBatch6",
+      "py_mod": "code/python/src/wdp/discrete_gauge_and_topology.py",
+      "title": "wdp-affine-thickening-conjecture",
+      "ctx": "Physical observers with bounded measurement precision operate via thickened affine intervals that abstain near decision boundaries.",
+      "narrowest": "Thickened affine classification avoids false verdicts by emitting abstention in the boundary zone.",
+      "code": "PGW-WDP-AFFINE-THICKENING-CONJECTURE",
+      "uuid": "4d4a1f20-9065-524e-90f2-80958dd90878",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0585",
+      "filename": "tfq_0585_wdp_meron_m4_native_adapters.md",
+      "lean_mod": "WitnessedDifference.WdpBatch6",
+      "py_mod": "code/python/src/wdp/discrete_gauge_and_topology.py",
+      "title": "wdp-meron-m4-native-adapters",
+      "ctx": "On discrete lattice models, localized Meron defects produce syndrome signatures that permit exact single-bond recovery.",
+      "narrowest": "Adjacent dual plaquette syndromes uniquely identify the intermediate flipped bond.",
+      "code": "PGW-WDP-MERON-M4-NATIVE-ADAPTERS",
+      "uuid": "4f9bf379-fbea-56f1-a498-21c5f93b75a3",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0586",
+      "filename": "tfq_0586_wdp_meron_m5_toric_noise_repair.md",
+      "lean_mod": "WitnessedDifference.WdpBatch6",
+      "py_mod": "code/python/src/wdp/discrete_gauge_and_topology.py",
+      "title": "wdp-meron-m5-toric-noise-repair",
+      "ctx": "Toric code noise repair exploits the homological separation between spanning tree errors and non-trivial cycle errors.",
+      "narrowest": "Toric star syndromes sum to zero mod 2; tree errors are correctable while cycle errors lie in the syndrome kernel.",
+      "code": "PGW-WDP-MERON-M5-TORIC-NOISE-REPAIR",
+      "uuid": "349b83a3-f150-52fd-8638-4d3ca39deced",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0566",
+      "filename": "tfq_0566_wdp_bridge_o01_carrier_cut_genesis.md",
+      "lean_mod": "WitnessedDifference.WdpBatch6",
+      "py_mod": "code/python/src/wdp/genesis_and_sn.py",
+      "title": "wdp-bridge-o01-carrier-cut-genesis",
+      "ctx": "Creating an admissible distinction from the inert collapsed base requires a minimal energetic or informational cost floor.",
+      "narrowest": "Irreflexive cuts require cost at least 2; inert seeds require external supply to generate distinctions.",
+      "code": "PGW-WDP-BRIDGE-O01-CARRIER-CUT-GENESIS",
+      "uuid": "57ed3eef-8c04-5a49-a5ad-ce6be15537be",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0568",
+      "filename": "tfq_0568_wdp_bridge_o03_guarded_history_coherence.md",
+      "lean_mod": "WitnessedDifference.WdpBatch6",
+      "py_mod": "code/python/src/wdp/swap_coherence.py",
+      "title": "wdp-bridge-o03-guarded-history-coherence",
+      "ctx": "Guarded commutation in 3D update hypercubes establishes schedule-independence when intermediate faces are contractible.",
+      "narrowest": "All six paths commute in the guarded 3-cube; puncturing a 2-face breaks coherence.",
+      "code": "PGW-WDP-BRIDGE-O03-GUARDED-HISTORY-COHERENCE",
+      "uuid": "f1fffab0-d543-5f87-8211-3535671833d7",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0567",
+      "filename": "tfq_0567_wdp_bridge_o02_observer_repair.md",
+      "lean_mod": "WitnessedDifference.WdpBatch6",
+      "py_mod": "code/python/src/wdp/witness.py",
+      "title": "wdp-bridge-o02-observer-repair",
+      "ctx": "Asymmetric transition step costs preclude spontaneous reflection of observation defects without physical compensation.",
+      "narrowest": "Asymmetric transition costs prevent defect reflection without physical compensation.",
+      "code": "PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR",
+      "uuid": "86399574-7c99-5918-8e92-01a5be5f2b7b",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0570",
+      "filename": "tfq_0570_wdp_bridge_o05_authorization_firewall.md",
+      "lean_mod": "WitnessedDifference.WdpBatch6",
+      "py_mod": "code/python/src/wdp/witness.py",
+      "title": "wdp-bridge-o05-authorization-firewall",
+      "ctx": "Mathematical verification of deterministic witnesses is invariant under external governance jurisdictions.",
+      "narrowest": "Mathematical receipt verification is invariant under institutional jurisdiction flags.",
+      "code": "PGW-WDP-BRIDGE-O05-AUTHORIZATION-FIREWALL",
+      "uuid": "4519df8d-2968-57be-b447-27b99fa07eae",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "TFQ-0451",
+      "filename": "tfq_0451_no_endogenous_demand_generator.md",
+      "lean_mod": "WitnessedDifference.WdpBatch7",
+      "py_mod": "code/python/src/wdp/genesis_and_sn.py",
+      "title": "no-endogenous-demand-generator",
+      "ctx": "Demand accounting on finite presentation sets terminates at a fixpoint with no endogenous demand generation.",
+      "narrowest": "All-pairs demand is bounded by $n(n-1)/2$ and terminates at a zero-demand fixpoint.",
+      "code": "PGW-NO-ENDOGENOUS-DEMAND-GENERATOR",
+      "uuid": "d2dfaec3-d3a3-59e1-ba78-27c8c6ba1ff4",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0452",
+      "filename": "tfq_0452_identity_is_index_not_profile.md",
+      "lean_mod": "WitnessedDifference.WdpBatch7",
+      "py_mod": "code/python/src/wdp/genesis_and_sn.py",
+      "title": "identity-is-index-not-profile",
+      "ctx": "Token identity in discrete substrates is maintained by an underlying index rather than behavioral observation profiles.",
+      "narrowest": "Token identity is an index; distinct tokens can share identical observation profiles.",
+      "code": "PGW-IDENTITY-IS-INDEX-NOT-PROFILE",
+      "uuid": "3faf6bec-8e88-51ff-a142-ac2a9644aba1",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0453",
+      "filename": "tfq_0453_minimal_or_initial_refused.md",
+      "lean_mod": "WitnessedDifference.WdpBatch7",
+      "py_mod": "code/python/src/wdp/rejection_and_compression.py",
+      "title": "minimal-or-initial-refused",
+      "ctx": "Observational adequacy does not imply state-minimality when processes admit stuttering or self-loops.",
+      "narrowest": "Self-loops do not map to strict clocks; adequate stuttered processes are not state-minimal.",
+      "code": "PGW-MINIMAL-OR-INITIAL-REFUSED",
+      "uuid": "677ff5ab-6652-5c00-bbf4-9c8d2c9479d7",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0454",
+      "filename": "tfq_0454_sealed_terminal_statement.md",
+      "lean_mod": "WitnessedDifference.WdpBatch7",
+      "py_mod": "code/python/src/wdp/genesis_and_sn.py",
+      "title": "sealed-terminal-statement",
+      "ctx": "Sealed terminal conditions bundle clauses governing inertia, non-spontaneous demand, and refusal boundaries.",
+      "narrowest": "The terminal state satisfies the unified bundle of clauses (a) through (f).",
+      "code": "PGW-SEALED-TERMINAL-STATEMENT",
+      "uuid": "1339dd05-26d5-5bf4-92d6-00047e85a2b6",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0516",
+      "filename": "tfq_0516_sn4_policy_closure_cycle_space.md",
+      "lean_mod": "WitnessedDifference.WdpBatch7",
+      "py_mod": "code/python/src/wdp/cochains.py",
+      "title": "sn4-policy-closure-cycle-space",
+      "ctx": "The cycle space rank of complete graphs governs the dimension of closed difference constraints in S(n) closure.",
+      "narrowest": "The cycle rank of complete graph $K_n$ is $(n-1)(n-2)/2$, equaling 3 for $K_4$.",
+      "code": "PGW-SN4-POLICY-CLOSURE-CYCLE-SPACE",
+      "uuid": "d59a360a-630d-51f0-984b-8cd671f1f702",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0520",
+      "filename": "tfq_0520_sn_postnikov_refusal.md",
+      "lean_mod": "WitnessedDifference.WdpBatch8",
+      "py_mod": "code/python/src/wdp/genesis_and_sn.py",
+      "title": "sn-postnikov-refusal",
+      "ctx": "The sequence S(n) cannot be interpreted as the Postnikov truncation tower of a single topological space.",
+      "narrowest": "Postnikov towers preserve $\\pi_0$; differing $\\pi_0$ between $S(0)$ and $S(1)$ refutes the Postnikov tower hypothesis.",
+      "code": "PGW-SN-POSTNIKOV-REFUSAL",
+      "uuid": "e3ff16d7-f5d8-5b58-983b-34d9b2631e2b",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0381",
+      "filename": "tfq_0381_cost_two_first_separation.md",
+      "lean_mod": "WitnessedDifference.WdpBatch8",
+      "py_mod": "code/python/src/wdp/genesis_and_sn.py",
+      "title": "cost-two-first-separation",
+      "ctx": "First separation of distinct presentations from the collapsed base exhibits an exact cost-two floor and combinatorial degeneracies.",
+      "narrowest": "First separation requires cost 2, with exactly 6 $\\mu_1$ ties and 2 $\\mu_2$ unary minima.",
+      "code": "PG-GEN-COLLAPSE-AND-FIRST-SEPARATION",
+      "uuid": "f39dea0e-e068-5840-846a-9de7b7c858cf",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-0353",
+      "filename": "tfq_0353_edgewise_weighted_l1.md",
+      "lean_mod": "WitnessedDifference.WdpBatch8",
+      "py_mod": "code/python/src/wdp/obstruction.py",
+      "title": "edgewise-weighted-l1",
+      "ctx": "Under admitted observer hypotheses H1 through H5, edgewise weighted L1 emerges as the unique admissible difference aggregator.",
+      "narrowest": "Under H1–H5, edgewise weighted L1 satisfies scaling and additivity, collapsing on orbit-constant weights.",
+      "code": "L1-GS000-EDGEWISE-L1",
+      "uuid": "6d27377a-8ee5-593d-9afa-a06eb0261ee6",
+      "status": "SOURCE_RECORD"
+    },
+    {
+      "id": "TFQ-1027",
+      "filename": "tfq_1027_fq_impl_realification_adapter.md",
+      "lean_mod": "WitnessedDifference.WdpBatch8",
+      "py_mod": "code/python/src/wdp/genesis_and_sn.py",
+      "title": "fq-impl-realification-adapter",
+      "ctx": "Complex matrix mechanics over $\\mathbb{Q}(i)$ are faithfully mapped to real 4x4 matrix mechanics via the realification adapter.",
+      "narrowest": "The adapter $R$ is an injective algebra homomorphism preserving multiplication, transpose, and Hermitian balance.",
+      "code": "FQ-IMPL-REALIFICATION-ADAPTER",
+      "uuid": "ede28733-9821-5833-8771-7cc0bfce6c1d",
+      "status": "COMPUTATIONAL_CONTROL"
+    },
+    {
+      "id": "TFQ-0449",
+      "filename": "tfq_0449_closed_baseline_terminates.md",
+      "lean_mod": "WitnessedDifference.WdpBatch8",
+      "py_mod": "code/python/src/wdp/genesis_and_sn.py",
+      "title": "closed-baseline-terminates",
+      "ctx": "Under closed baseline conditions, tree census of readings L and F confirms that all branches terminate in finite steps.",
+      "narrowest": "All branches terminate in the closed baseline reading tree census.",
+      "code": "PGW-CLOSED-BASELINE-TERMINATES",
+      "uuid": "7e838afc-09e9-550d-92f3-040a0cea91c5",
+      "status": "SOURCE_RECORD"
+    }
+  ],
+  "m4_papers": [
+    {
+      "id": "TFQ-0003",
+      "filename": "tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md",
+      "title": "finite-obstruction-calculus-on-a-declared-carrier",
+      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
+      "parents": [
+        "TFQ-0002"
+      ],
+      "children": [
+        "TFQ-0319",
+        "TFQ-0600"
+      ],
+      "uuid": "da17a26b-624d-5a88-9183-1ef5a3ddf622",
+      "status": "OPEN_OBLIGATION",
+      "statement": "On a declared finite complex X, the quotient obstruction distance Phi_1([H]) = min_T ||H - d_0 T||_{1,w} evaluates to 2 on the triangle with H=(1,1,0) and to 1 on the unfilled 4-cycle, with exact duality gap zero.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0319",
+      "filename": "tfq_0319_certified_term_map_from_sealed_derivation_into_carrier.md",
+      "title": "certified-term-map-from-sealed-derivation-into-carrier",
+      "lean_module": "ProjectionObstruction.Factorization.AuthorizationBoundary",
+      "parents": [
+        "TFQ-0003"
+      ],
+      "children": [
+        "TFQ-0320"
+      ],
+      "uuid": "c34f2334-02b2-58fa-a470-5ff473e457ac",
+      "status": "SOURCE_RECORD",
+      "statement": "If two states share a report projection but disagree on an independently declared validity bit, no report-level decider factors through the report projection alone.",
+      "python_oracle": "code/python/src/po/receipts.py"
+    },
+    {
+      "id": "TFQ-0320",
+      "filename": "tfq_0320_raw_distinction_without_treating_two_marks.md",
+      "title": "raw-distinction-without-treating-two-marks",
+      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
+      "parents": [
+        "TFQ-0319"
+      ],
+      "children": [
+        "TFQ-0321"
+      ],
+      "uuid": "bd081d24-638c-53a9-aa58-ee6d655cd23b",
+      "status": "SOURCE_RECORD",
+      "statement": "A distinction step on a discrete carrier partition establishes apartness without requiring an external metric space.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0321",
+      "filename": "tfq_0321_declared_zero_laws_independent_of_raw_mark.md",
+      "title": "declared-zero-laws-independent-of-raw-mark",
+      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
+      "parents": [
+        "TFQ-0320"
+      ],
+      "children": [
+        "TFQ-0322"
+      ],
+      "uuid": "27f1730f-a4dd-529f-92cb-16517b7dabca",
+      "status": "SOURCE_RECORD",
+      "statement": "The additive neutral identity 0 and zero duality gap relation primal = dual -> primal - dual = 0 hold independently of particular valuation baselines.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0322",
+      "filename": "tfq_0322_carrier_comparison_residual_and_observer_gauge_extra_data.md",
+      "title": "carrier-comparison-residual-and-observer-gauge-extra-data",
+      "lean_module": "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+      "parents": [
+        "TFQ-0321"
+      ],
+      "children": [
+        "TFQ-0323"
+      ],
+      "uuid": "1dc9e1df-ccc7-516e-9997-3c086b257006",
+      "status": "SOURCE_RECORD",
+      "statement": "A comparison residual cochain R is independent of the choice of gauge potential until an explicit observer gauge is chosen.",
+      "python_oracle": "code/python/src/gauge_selection/gs000_coord_additivity.py"
+    },
+    {
+      "id": "TFQ-0323",
+      "filename": "tfq_0323_declared_report_fibers_and_section_separate_data.md",
+      "title": "declared-report-fibers-and-section-separate-data",
+      "lean_module": "ProjectionObstruction.Factorization.AuthorizationBoundary",
+      "parents": [
+        "TFQ-0322"
+      ],
+      "children": [
+        "TFQ-0324"
+      ],
+      "uuid": "58c80ead-818e-5746-a839-d8a7e96f925d",
+      "status": "SOURCE_RECORD",
+      "statement": "A section s : M -> X of a surjective projection p : X -> M selects a single point per fiber, which does not equal the full fiber p^{-1}(m).",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0324",
+      "filename": "tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md",
+      "title": "fiber-preserving-descended-map-vs-selected-representative",
+      "lean_module": "ProjectionObstruction.Factorization.AuthorizationBoundary",
+      "parents": [
+        "TFQ-0323"
+      ],
+      "children": [
+        "TFQ-0325"
+      ],
+      "uuid": "b8232100-12ab-50bf-b4a3-d56f8b55e13f",
+      "status": "SOURCE_RECORD",
+      "statement": "A function f : X -> Y descends to the quotient X/~ if and only if f is constant on every equivalence class (FiberConstant).",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0325",
+      "filename": "tfq_0325_primitive_difference_walk_distinct_from_paper_0.md",
+      "title": "primitive-difference-walk-distinct-from-paper-0",
+      "lean_module": "ProjectionObstruction.Factorization.AuthorizationBoundary",
+      "parents": [
+        "TFQ-0324"
+      ],
+      "children": [
+        "TFQ-0326"
+      ],
+      "uuid": "254c02f6-a6c9-5ecc-acfb-53d7b4318187",
+      "status": "OPEN_OBLIGATION",
+      "statement": "The Primitive Difference walk tracks minimal carrier state transitions, whereas Paper PO-000 establishes the factorized state projection obstruction calculus.",
+      "python_oracle": "code/python/src/po/receipts.py"
+    },
+    {
+      "id": "TFQ-0326",
+      "filename": "tfq_0326_import_finite_obstruction_host_only_after_cochain_quotient.md",
+      "title": "import-finite-obstruction-host-only-after-cochain-quotient",
+      "lean_module": "ProjectionObstruction.DualWitness.WeakDuality",
+      "parents": [
+        "TFQ-0325"
+      ],
+      "children": [
+        "TFQ-0600",
+        "TFQ-0601"
+      ],
+      "uuid": "077a51cc-ff72-5531-b181-94dd41cde988",
+      "status": "SOURCE_RECORD",
+      "statement": "The quotient space Q^1 = C^1 / im(d_0) inherits an exact seminorm Phi_1([H]) = min_T ||H - d_0 T||_{1,w} satisfying weak duality.",
+      "python_oracle": "code/python/src/po/simplicial.py"
+    },
+    {
+      "id": "TFQ-0600",
+      "filename": "tfq_0600_po000_projection_obstruction_for_factorized_states.md",
+      "title": "po000-projection-obstruction-for-factorized-states",
+      "lean_module": "ProjectionObstruction.Factorization.ProjectionFactor",
+      "parents": [
+        "TFQ-0003",
+        "TFQ-0326"
+      ],
+      "children": [
+        "TFQ-0606",
+        "TFQ-0607",
+        "TFQ-0609",
+        "TFQ-0610",
+        "TFQ-0611",
+        "TFQ-0612",
+        "TFQ-0613"
+      ],
+      "uuid": "fe3dd9fd-544b-50d3-9ce9-1bb8703fc783",
+      "status": "PROVED_LEAN",
+      "statement": "The factorized retraction Pi satisfies Pi(Pi(rho)) = Pi(rho). Projected stillness and normal velocity residuals n_e = Q_e d/dt rho_e(0) are structurally distinct.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0601",
+      "filename": "tfq_0601_po001_covering_edge_descent_to_functorial_presheaves.md",
+      "title": "po001-covering-edge-descent-to-functorial-presheaves",
+      "lean_module": "ProjectionObstruction.Presheaf.StrictCompletion",
+      "parents": [
+        "TFQ-0326"
+      ],
+      "children": [
+        "TFQ-0602",
+        "TFQ-0614"
+      ],
+      "uuid": "08f21d1a-4b97-5593-bfbb-47282fea10c2",
+      "status": "PROVED_LEAN",
+      "statement": "Every covering-edge assignment extends to a unique strict functorial completion on saturated chains, with composition curvature cochain K satisfying delta_2 K = 0.",
+      "python_oracle": "code/python/src/po/covering_edge.py"
+    },
+    {
+      "id": "TFQ-0602",
+      "filename": "tfq_0602_gs000_coordinate_wise_additivity_and_local_l1_gauge.md",
+      "title": "gs000-coordinate-wise-additivity-and-local-l1-gauge",
+      "lean_module": "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+      "parents": [
+        "TFQ-0601"
+      ],
+      "children": [
+        "TFQ-0603"
+      ],
+      "uuid": "b9f5ba54-4a1d-52bf-a260-712d2c695240",
+      "status": "PROVED_LEAN",
+      "statement": "Axioms H1 through H5 uniquely force the local gauge norm to be the l1 norm; quadratic or p != 1 norms fail additivity or homogeneity.",
+      "python_oracle": "code/python/src/gauge_selection/gs000_coord_additivity.py"
+    },
+    {
+      "id": "TFQ-0603",
+      "filename": "tfq_0603_gs001_m_compatible_gauge_classification.md",
+      "title": "gs001-m-compatible-gauge-classification",
+      "lean_module": "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+      "parents": [
+        "TFQ-0602"
+      ],
+      "children": [
+        "TFQ-0604"
+      ],
+      "uuid": "50138024-010a-52be-9fb5-dcec5689dc2f",
+      "status": "PROVED_LEAN",
+      "statement": "Under maximal bounded-linear symmetry across transitive automorphism orbits, the M-compatible gauge norm collapses to uniform weighted l1.",
+      "python_oracle": "code/python/src/gauge_selection/gs001_m_compatible.py"
+    },
+    {
+      "id": "TFQ-0604",
+      "filename": "tfq_0604_gs002_so_k_invariant_gauge_rigidity.md",
+      "title": "gs002-so-k-invariant-gauge-rigidity",
+      "lean_module": "ProjectionObstruction.GaugeRigidity.CycleQuotient",
+      "parents": [
+        "TFQ-0603"
+      ],
+      "children": [
+        "TFQ-0605"
+      ],
+      "uuid": "5a5ff0ed-22ff-574f-bbd6-f8e941f9c350",
+      "status": "PROVED_LEAN",
+      "statement": "Local SO(k) invariance forces local l2 Euclidean norms on stalks, while cycle-wise additivity selects outer l1 aggregation.",
+      "python_oracle": "code/python/src/gauge_selection/gs002_so_k.py"
+    },
+    {
+      "id": "TFQ-0605",
+      "filename": "tfq_0605_gs003_vector_and_quantum_observer_geometries.md",
+      "title": "gs003-vector-and-quantum-observer-geometries",
+      "lean_module": "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
+      "parents": [
+        "TFQ-0604"
+      ],
+      "children": [
+        "TFQ-0608"
+      ],
+      "uuid": "6925731d-797e-5550-a82b-a5d736b64281",
+      "status": "PROVED_LEAN",
+      "statement": "The Schatten 1-norm (trace norm) is strictly additive on orthogonal operators, whereas Schatten 2 and infinity norms fail orthogonal additivity.",
+      "python_oracle": "code/python/src/gauge_selection/gs003_observer_geometries.py"
+    },
+    {
+      "id": "TFQ-0606",
+      "filename": "tfq_0606_po033_certified_adaptive_quantum_dynamics.md",
+      "title": "po033-certified-adaptive-quantum-dynamics",
+      "lean_module": "ProjectionObstruction.CAQD.Core",
+      "parents": [
+        "TFQ-0600"
+      ],
+      "children": [],
+      "uuid": "f8f7316f-0d52-5b34-a5a7-61e5a9b97d9e",
+      "status": "CONDITIONAL",
+      "statement": "Under operator space Holder duality and contractive dual propagators, the cumulative observable error is bounded by B_O(K) = ||O||_infinity * sum ||R_k||_1.",
+      "python_oracle": "code/python/src/po/caqd.py"
+    },
+    {
+      "id": "TFQ-0607",
+      "filename": "tfq_0607_po034_higher_cell_cochain_projection_and_retraction.md",
+      "title": "po034-higher-cell-cochain-projection-and-retraction",
+      "lean_module": "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+      "parents": [
+        "TFQ-0600"
+      ],
+      "children": [],
+      "uuid": "ec3ce5d6-b2ab-5745-8c5c-13418eee6aea",
+      "status": "PROVED_LEAN",
+      "statement": "The oblique tangent projector P_sigma preserves all single-site marginals exactly, is idempotent P_sigma(P_sigma(Z)) = P_sigma(Z), and annihilates 1-local variations Q_sigma(iota_v u) = 0.",
+      "python_oracle": "code/python/src/po/higher_cell.py"
+    },
+    {
+      "id": "TFQ-0608",
+      "filename": "tfq_0608_po035_zero_container_relational_spacetime_and_witness_holonomy.md",
+      "title": "po035-zero-container-relational-spacetime-and-witness-holonomy",
+      "lean_module": "ProjectionObstruction.Curvature.CurvedDerivation",
+      "parents": [
+        "TFQ-0605"
+      ],
+      "children": [],
+      "uuid": "23e24195-e018-5dbf-ace2-1a260a31091b",
+      "status": "CONDITIONAL",
+      "statement": "In a relational spacetime complex, curvature concentrates on codimension-2 bones, where holonomy deficit angles generate projection friction.",
+      "python_oracle": "code/python/src/po/relational_spacetime.py"
+    },
+    {
+      "id": "TFQ-0609",
+      "filename": "tfq_0609_po000_short_time_two_site_defect_lower_bound.md",
+      "title": "po000-short-time-two-site-defect-lower-bound",
+      "lean_module": "ProjectionObstruction.Factorization.ShortTimeJets",
+      "parents": [
+        "TFQ-0600"
+      ],
+      "children": [],
+      "uuid": "af52b6c1-5a2a-5ddf-93b5-c6a1300fd5b6",
+      "status": "PROVED_LEAN",
+      "statement": "Under an explicit Taylor remainder envelope bound E_2(t) <= 24 g^2 t^2 (discharged from a finite-dimensional operator trace-norm model HamiltonianTraceDefectModel via hamiltonian_model_discharges_remainder_envelope and hamiltonian_trace_defect_lower_bound, with inhabited 2x2 witness concrete_hamiltonian_defect_certified, 4x4 two-qubit Kronecker tensor products rho_a otimes rho_b with partial traces Tr_a, Tr_b via partialTrace_kron_unit_trace and concrete_4x4_hamiltonian_defect_certified, and N-site / 8x8 three-qubit lattice carriers with site-indexed partial traces Tr_{\\setminus \\{i,j\\}} via nSitePartialTraceExceptPair_unit_trace, multi-edge graph-degree factor 2 deg_G(e) = 2(d_a + d_b - 2) via graph_degree_factor_eq_two_mul_deg_sub_two, and inhabited witness concrete_8x8_multi_edge_defect_certified), any non-negative trace defect D_e(t) with initial slope nu_e satisfies the short-time two-site correlation defect lower bound D_e(t) >= nu_e t - 24 g^2 t^2 (short_time_two_site_defect_lower_bound), together with natural-number factorial and power identities remainderFactor 1 = 24.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0610",
+      "filename": "tfq_0610_po000_tdvp_duhamel_lieb_robinson_bound.md",
+      "title": "po000-tdvp-duhamel-lieb-robinson-bound",
+      "lean_module": "ProjectionObstruction.CAQD.Duhamel",
+      "parents": [
+        "TFQ-0600"
+      ],
+      "children": [],
+      "uuid": "c91cd301-ea92-5dcd-8a34-fd305688c8df",
+      "status": "PROVED_LEAN",
+      "statement": "Observable error under TDVP projection decomposes across cut edges with Pythagorean rate law nu_{global}^2 = sum nu_e^2.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0611",
+      "filename": "tfq_0611_po000_graph_state_minimax_visibility_gap.md",
+      "title": "po000-graph-state-minimax-visibility-gap",
+      "lean_module": "ProjectionObstruction.Presheaf.SheafContextuality",
+      "parents": [
+        "TFQ-0600"
+      ],
+      "children": [],
+      "uuid": "ba87bc4e-f2e3-5f5a-8b3c-953429f7b752",
+      "status": "PROVED_LEAN",
+      "statement": "At optimal cluster time t_*, all 2-site reduced states are unentangled (Local Green D_e=0), while the global state possesses a non-zero obstruction distance r_2 > 0.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0612",
+      "filename": "tfq_0612_po000_jordan_lie_algebra_and_trace_geometry.md",
+      "title": "po000-jordan-lie-algebra-and-trace-geometry",
+      "lean_module": "ProjectionObstruction.Factorization.ProjectionFactor",
+      "parents": [
+        "TFQ-0600"
+      ],
+      "children": [],
+      "uuid": "7bf275bd-6645-55e9-a6a6-86612b1d88d3",
+      "status": "PROVED_LEAN",
+      "statement": "The space A_1 carries a symmetric Jordan product A o B = (AB + BA)/2 and Lie bracket [A, B] = -i(AB - BA), with tangent space T_rho consisting of traceless operators.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0613",
+      "filename": "tfq_0613_po000_connected_cumulants_steiner_tree_onset.md",
+      "title": "po000-connected-cumulants-steiner-tree-onset",
+      "lean_module": "ProjectionObstruction.Factorization.ShortTimeJets",
+      "parents": [
+        "TFQ-0600"
+      ],
+      "children": [],
+      "uuid": "12072112-5bb6-5903-81d2-abf785af6696",
+      "status": "PROVED_LEAN",
+      "statement": "Full operator-valued Lie-Robinson / Duhamel norm derivation on arbitrary-dimension infinite/general lattice Hilbert spaces beyond the formalized 2x2, 4x4 two-qubit Kronecker tensor product / partial-trace (Tr_a, Tr_b), and N-site / 8x8 three-qubit site-indexed partial-trace (Tr_{\\setminus \\{i,j\\}}) and multi-edge graph-degree 2 deg_G(e) = 2(d_a + d_b - 2) models in ShortTimeJets.lean.",
+      "python_oracle": "code/python/src/po/core.py"
+    },
+    {
+      "id": "TFQ-0614",
+      "filename": "tfq_0614_po001_coboundary_curvature_duality_prime_triad.md",
+      "title": "po001-coboundary-curvature-duality-prime-triad",
+      "lean_module": "ProjectionObstruction.Presheaf.PrimeTriadRouter",
+      "parents": [
+        "TFQ-0601"
+      ],
+      "children": [],
+      "uuid": "304b3958-9bb0-5f99-98c8-f54609eada8e",
+      "status": "PROVED_LEAN",
+      "statement": "Curvature accumulation along chains is monotonic under extension; if a chain prefix breaches budget B, the full chain exceeds B (early halting soundness).",
+      "python_oracle": "code/python/src/po/dual_certifier.py"
+    }
+  ],
+  "m5_papers": [
+    {
+      "id": "TFQ-0615",
+      "filename": "tfq_0615_wdp_qs01_amplitude_bridge_and_phase_holonomy.md",
+      "code": "PGW-WDP-QS01-AMP-BRIDGE",
+      "title": "Wdp Qs01 Amplitude Bridge And Phase Holonomy",
+      "statement": "Discrete wdp qs01 amplitude bridge and phase holonomy formalizes exact relations verified by Lean theorems holonomy_gauge_invariant, phaseU_no_square_root, no_rational_exponentiation, exponentiation_obstruction over declared finite carriers.",
+      "lean_module": "WitnessedDifference.AmplitudeBridge",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/amplitude_bridge.py"
+    },
+    {
+      "id": "TFQ-0616",
+      "filename": "tfq_0616_wdp_qs02_car_response_witness_state_discrimination.md",
+      "code": "PGW-WDP-QS02-CAR-RESPONSE",
+      "title": "Wdp Qs02 Car Response Witness State Discrimination",
+      "statement": "Discrete wdp qs02 car response witness state discrimination formalizes exact relations verified by Lean theorems eigenvector_equations, full_orthogonal_basis over declared finite carriers.",
+      "lean_module": "WitnessedDifference.CARResponseWitness",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/car_response.py"
+    },
+    {
+      "id": "TFQ-0617",
+      "filename": "tfq_0617_wdp_qs03_finite_hermitianization_sesquilinear_pairing.md",
+      "code": "PGW-WDP-QS03-HERMITIANIZATION",
+      "title": "Wdp Qs03 Finite Hermitianization Sesquilinear Pairing",
+      "statement": "Discrete wdp qs03 finite hermitianization sesquilinear pairing formalizes exact relations verified by Lean theorems hermitian_conjugate_symmetry, hermitian_radical_iff_form_radical over declared finite carriers.",
+      "lean_module": "WitnessedDifference.FiniteHermitianization",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/hermitianization.py"
+    },
+    {
+      "id": "TFQ-0618",
+      "filename": "tfq_0618_wdp_qs04_projective_frame_rigidity_spectral_resolution.md",
+      "code": "PGW-WDP-QS04-FRAME-RIGIDITY",
+      "title": "Wdp Qs04 Projective Frame Rigidity Spectral Resolution",
+      "statement": "Discrete wdp qs04 projective frame rigidity spectral resolution formalizes exact relations verified by Lean theorems frame_scalars_equal, mixed_ray_branch_rigidity over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ProjectiveFrameRigidity",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/frame_rigidity.py"
+    },
+    {
+      "id": "TFQ-0619",
+      "filename": "tfq_0619_wdp_qs05_finite_state_effect_readout_trace_bounds.md",
+      "code": "PGW-WDP-QS05-EFFECT-READOUT",
+      "title": "Wdp Qs05 Finite State Effect Readout Trace Bounds",
+      "statement": "Discrete wdp qs05 finite state effect readout trace bounds formalizes exact relations verified by Lean theorems frobenius_nonnegative, probability_normalized over declared finite carriers.",
+      "lean_module": "WitnessedDifference.FiniteStateEffectReadout",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/state_effect.py"
+    },
+    {
+      "id": "TFQ-0620",
+      "filename": "tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md",
+      "code": "PGW-WDP-QS06-INTERFERENCE",
+      "title": "Wdp Qs06 Higher Order Interference Born Rule Difference",
+      "statement": "Discrete wdp qs06 higher order interference born rule difference formalizes exact relations verified by Lean theorems sorkin_I2_cross, sorkin_I3_biadditive over declared finite carriers.",
+      "lean_module": "WitnessedDifference.Interference",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/interference.py"
+    },
+    {
+      "id": "TFQ-0621",
+      "filename": "tfq_0621_wdp_qs07_rational_phase_boundary_measurement_bounds.md",
+      "code": "PGW-WDP-QS07-PHASE-BOUNDARY",
+      "title": "Wdp Qs07 Rational Phase Boundary Measurement Bounds",
+      "statement": "Discrete wdp qs07 rational phase boundary measurement bounds formalizes exact relations verified by Lean theorems path_coboundary_telescopes, triangular_holonomy_gauge_invariant over declared finite carriers.",
+      "lean_module": "WitnessedDifference.RationalPhaseBoundary",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/phase_boundary.py"
+    },
+    {
+      "id": "TFQ-0622",
+      "filename": "tfq_0622_wdp_qs08_toric_syndrome_uncertainty_correspondence.md",
+      "code": "PGW-WDP-QS08-TORIC-SYNDROME",
+      "title": "Wdp Qs08 Toric Syndrome Uncertainty Correspondence",
+      "statement": "Discrete wdp qs08 toric syndrome uncertainty correspondence formalizes exact relations verified by Lean theorems commutation_quotient_dimension, quotient_at_L3 over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ToricSyndromeCorrespondence",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/toric_syndrome.py"
+    },
+    {
+      "id": "TFQ-0623",
+      "filename": "tfq_0623_wdp_qs09_rational_unitary_reachability_two_squares.md",
+      "code": "PGW-WDP-QS09-UNITARY-REACH",
+      "title": "Wdp Qs09 Rational Unitary Reachability Two Squares",
+      "statement": "Discrete wdp qs09 rational unitary reachability two squares formalizes exact relations verified by Lean theorems equal_norm_unitary, ray_reachable_iff_gaussian_norm, reachability_from_two_squares, pythagorean_rotation_maps_5_0_to_3_4 over declared finite carriers.",
+      "lean_module": "WitnessedDifference.RationalUnitaryReachability",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/unitary_reach.py"
+    },
+    {
+      "id": "TFQ-0624",
+      "filename": "tfq_0624_wdp_qs10_trotter_observable_filtering_entanglement_witness.md",
+      "code": "PGW-WDP-QS10-TROTTER-FILTER",
+      "title": "Wdp Qs10 Trotter Observable Filtering Entanglement Witness",
+      "statement": "Discrete wdp qs10 trotter observable filtering entanglement witness formalizes exact relations verified by Lean theorems paired_bound, pair_normalization over declared finite carriers.",
+      "lean_module": "WitnessedDifference.TrotterObservableFiltering",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/trotter_filter.py"
+    },
+    {
+      "id": "TFQ-0625",
+      "filename": "tfq_0625_wdp_qs11_trotter_characteristic_polynomial_capacity_bounds.md",
+      "code": "PGW-WDP-QS11-TROTTER-POLY",
+      "title": "Wdp Qs11 Trotter Characteristic Polynomial Capacity Bounds",
+      "statement": "Discrete wdp qs11 trotter characteristic polynomial capacity bounds formalizes exact relations verified by Lean theorems m1_dim_eq_8m, m1_zero_mode_law over declared finite carriers.",
+      "lean_module": "WitnessedDifference.TrotterCharPoly",
+      "python_oracle": "code/python/src/wdp/quantum_supplements/trotter_poly.py"
+    },
+    {
+      "id": "TFQ-0626",
+      "filename": "tfq_0626_wdp_gb01_proposal_admission_fiber_constancy.md",
+      "code": "PGW-WDP-GB01-PROPOSAL-BRIDGE",
+      "title": "Wdp Gb01 Proposal Admission Fiber Constancy",
+      "statement": "Discrete wdp gb01 proposal admission fiber constancy formalizes exact relations verified by Lean theorems factorization_iff_fiber_constancy, equal_report_opposite_decision_no_decoder over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ProposalAdmissionBridge",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/proposal_admission.py"
+    },
+    {
+      "id": "TFQ-0627",
+      "filename": "tfq_0627_wdp_gb02_foundational_bridges_inscription_apartness.md",
+      "code": "PGW-WDP-GB02-FOUNDATIONAL-BRIDGE",
+      "title": "Wdp Gb02 Foundational Bridges Inscription Apartness",
+      "statement": "Discrete wdp gb02 foundational bridges inscription apartness formalizes exact relations verified by Lean theorems inscription_distinct_marks_apart, binary_triangle_coboundary_zero over declared finite carriers.",
+      "lean_module": "WitnessedDifference.FoundationalBridges",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/foundational_bridges.py"
+    },
+    {
+      "id": "TFQ-0628",
+      "filename": "tfq_0628_wdp_gb03_source25_pair_transport_and_partial_execution.md",
+      "code": "PGW-WDP-GB03-SOURCE25-TRANSPORT",
+      "title": "Wdp Gb03 Source25 Pair Transport And Partial Execution",
+      "statement": "Discrete wdp gb03 source25 pair transport and partial execution formalizes exact relations verified by Lean theorems sum_congr, sum_add over declared finite carriers.",
+      "lean_module": "WitnessedDifference.Source25PairTransport",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/source25_transport.py"
+    },
+    {
+      "id": "TFQ-0629",
+      "filename": "tfq_0629_wdp_gb04_admission_count_aggregate_monotonicity.md",
+      "code": "PGW-WDP-GB04-ADMISSION-COUNT",
+      "title": "Wdp Gb04 Admission Count Aggregate Monotonicity",
+      "statement": "Discrete wdp gb04 admission count aggregate monotonicity formalizes exact relations verified by Lean theorems every_step_potential_upper, every_step_mass_monotone over declared finite carriers.",
+      "lean_module": "WitnessedDifference.AdmissionCount",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/admission_count.py"
+    },
+    {
+      "id": "TFQ-0630",
+      "filename": "tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md",
+      "code": "PGW-WDP-GB05-PRIMITIVE-FLOOR",
+      "title": "Wdp Gb05 Primitive Admission Floor Subsingleton Refusal",
+      "statement": "Discrete wdp gb05 primitive admission floor subsingleton refusal formalizes exact relations verified by Lean theorems endpoints_apart, no_cut_on_subsingleton over declared finite carriers.",
+      "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/primitive_floor.py"
+    },
+    {
+      "id": "TFQ-0631",
+      "filename": "tfq_0631_wdp_gb06_primitive_context_floor_mask_plugging.md",
+      "code": "PGW-WDP-GB06-CONTEXT-FLOOR",
+      "title": "Wdp Gb06 Primitive Context Floor Mask Plugging",
+      "statement": "Discrete wdp gb06 primitive context floor mask plugging formalizes exact relations verified by Lean theorems mask_plugs_to_tuple, mask_has_hole_of_mentioned over declared finite carriers.",
+      "lean_module": "WitnessedDifference.PrimitiveContextFloor",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/context_floor.py"
+    },
+    {
+      "id": "TFQ-0632",
+      "filename": "tfq_0632_wdp_gb07_root_gauge_normalization_gradient_shift.md",
+      "code": "PGW-WDP-GB07-ROOT-GAUGE",
+      "title": "Wdp Gb07 Root Gauge Normalization Gradient Shift",
+      "statement": "Discrete wdp gb07 root gauge normalization gradient shift formalizes exact relations verified by Lean theorems potential_at_root, normal_after_shift over declared finite carriers.",
+      "lean_module": "WitnessedDifference.RootGaugeNormalization",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/root_gauge.py"
+    },
+    {
+      "id": "TFQ-0633",
+      "filename": "tfq_0633_wdp_gb08_marked_gauge_transport_cyclic_diagnostic.md",
+      "code": "PGW-WDP-GB08-MARKED-GAUGE",
+      "title": "Wdp Gb08 Marked Gauge Transport Cyclic Diagnostic",
+      "statement": "Discrete wdp gb08 marked gauge transport cyclic diagnostic formalizes exact relations verified by Lean theorems cyclic_diagnostic, diagnostic_after_normal over declared finite carriers.",
+      "lean_module": "WitnessedDifference.MarkedGaugeTransport",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/marked_gauge.py"
+    },
+    {
+      "id": "TFQ-0634",
+      "filename": "tfq_0634_wdp_gb09_genesis_construction_history_replay.md",
+      "code": "PGW-WDP-GB09-GENESIS-CONSTRUCTION",
+      "title": "Wdp Gb09 Genesis Construction History Replay",
+      "statement": "Discrete wdp gb09 genesis construction history replay formalizes exact relations verified by Lean theorems accepted_replay_has_typed_history, replay_commutes over declared finite carriers.",
+      "lean_module": "WitnessedDifference.GenesisConstruction",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/genesis_construction.py"
+    },
+    {
+      "id": "TFQ-0635",
+      "filename": "tfq_0635_wdp_gb10_original_genesis_observer_faithful_history_update.md",
+      "code": "PGW-WDP-GB10-ORIGINAL-OBSERVER",
+      "title": "Wdp Gb10 Original Genesis Observer Faithful History Update",
+      "statement": "Discrete wdp gb10 original genesis observer faithful history update formalizes exact relations verified by Lean theorems history_update_empty, history_update_append over declared finite carriers.",
+      "lean_module": "WitnessedDifference.OriginalGenesisObserver",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/original_observer.py"
+    },
+    {
+      "id": "TFQ-0636",
+      "filename": "tfq_0636_wdp_gb11_legacy_observer_adapters_repair_annihilation.md",
+      "code": "PGW-WDP-GB11-LEGACY-ADAPTERS",
+      "title": "Wdp Gb11 Legacy Observer Adapters Repair Annihilation",
+      "statement": "Discrete wdp gb11 legacy observer adapters repair annihilation formalizes exact relations verified by Lean theorems repair_invariance_iff_annihilates, erased_packets_identical over declared finite carriers.",
+      "lean_module": "WitnessedDifference.LegacyObserverAdapters",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/legacy_adapters.py"
+    },
+    {
+      "id": "TFQ-0637",
+      "filename": "tfq_0637_wdp_gb12_policy_observer_adapter_infimum_reindexing.md",
+      "code": "PGW-WDP-GB12-POLICY-ADAPTER",
+      "title": "Wdp Gb12 Policy Observer Adapter Infimum Reindexing",
+      "statement": "Discrete wdp gb12 policy observer adapter infimum reindexing formalizes exact relations verified by Lean theorems lowerBound_reindex_iff, infimum_reindex_iff over declared finite carriers.",
+      "lean_module": "WitnessedDifference.PolicyObserverAdapter",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/policy_adapter.py"
+    },
+    {
+      "id": "TFQ-0638",
+      "filename": "tfq_0638_wdp_gb13_observer_adapter_completeness_unique_factorization.md",
+      "code": "PGW-WDP-GB13-ADAPTER-COMPLETE",
+      "title": "Wdp Gb13 Observer Adapter Completeness Unique Factorization",
+      "statement": "Discrete wdp gb13 observer adapter completeness unique factorization formalizes exact relations verified by Lean theorems unique_factorization_iff, tuple_map_onto over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ObserverAdapterCompleteness",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/adapter_completeness.py"
+    },
+    {
+      "id": "TFQ-0639",
+      "filename": "tfq_0639_wdp_gb14_guarded_chain_transport_additive_vector_cancellation.md",
+      "code": "PGW-WDP-GB14-GUARDED-CHAIN",
+      "title": "Wdp Gb14 Guarded Chain Transport Additive Vector Cancellation",
+      "statement": "Discrete wdp gb14 guarded chain transport additive vector cancellation formalizes exact relations verified by Lean theorems addVec_subVec_cancel, empty_vector_eq_zero over declared finite carriers.",
+      "lean_module": "WitnessedDifference.GuardedChainTransport",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/guarded_chain.py"
+    },
+    {
+      "id": "TFQ-0640",
+      "filename": "tfq_0640_wdp_gb15_guarded_history_coherence_swap_invariance.md",
+      "code": "PGW-WDP-GB15-HISTORY-COHERENCE",
+      "title": "Wdp Gb15 Guarded History Coherence Swap Invariance",
+      "statement": "Discrete wdp gb15 guarded history coherence swap invariance formalizes exact relations verified by Lean theorems helper_swap_preserves_run, run_cons_some over declared finite carriers.",
+      "lean_module": "WitnessedDifference.GuardedHistoryCoherence",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/history_coherence.py"
+    },
+    {
+      "id": "TFQ-0641",
+      "filename": "tfq_0641_wdp_gb16_guarded_schedule_topology_prefix_safety.md",
+      "code": "PGW-WDP-GB16-SCHEDULE-TOPOLOGY",
+      "title": "Wdp Gb16 Guarded Schedule Topology Prefix Safety",
+      "statement": "Discrete wdp gb16 guarded schedule topology prefix safety formalizes exact relations verified by Lean theorems prefixSafe_start, prefixSafe_finish over declared finite carriers.",
+      "lean_module": "WitnessedDifference.GuardedScheduleTopology",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/schedule_topology.py"
+    },
+    {
+      "id": "TFQ-0642",
+      "filename": "tfq_0642_wdp_gb17_presentation_completion_relative_control.md",
+      "code": "PGW-WDP-GB17-PRESENTATION-COMPLETION",
+      "title": "Wdp Gb17 Presentation Completion Relative Control",
+      "statement": "Discrete wdp gb17 presentation completion relative control formalizes exact relations verified by Lean theorems relative_control_fiber_constant, imageQuery_agrees over declared finite carriers.",
+      "lean_module": "WitnessedDifference.PresentationCompletion",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/presentation_completion.py"
+    },
+    {
+      "id": "TFQ-0643",
+      "filename": "tfq_0643_wdp_gb18_presentation_duality_character_lipschitz_extension.md",
+      "code": "PGW-WDP-GB18-PRESENTATION-DUALITY",
+      "title": "Wdp Gb18 Presentation Duality Character Lipschitz Extension",
+      "statement": "Discrete wdp gb18 presentation duality character lipschitz extension formalizes exact relations verified by Lean theorems character_pc_of_lipschitz, unique_character_extension_to_completion over declared finite carriers.",
+      "lean_module": "WitnessedDifference.PresentationDuality",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/presentation_duality.py"
+    },
+    {
+      "id": "TFQ-0644",
+      "filename": "tfq_0644_wdp_gb19_protected_character_quotient_annihilator_closure.md",
+      "code": "PGW-WDP-GB19-CHARACTER-QUOTIENT",
+      "title": "Wdp Gb19 Protected Character Quotient Annihilator Closure",
+      "statement": "Discrete wdp gb19 protected character quotient annihilator closure formalizes exact relations verified by Lean theorems subgroup_le_doubleAnnihilator, character_vanishes_closure_iff over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ProtectedCharacterQuotient",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/character_quotient.py"
+    },
+    {
+      "id": "TFQ-0645",
+      "filename": "tfq_0645_wdp_gb20_refinement_factorization_kernel_condition.md",
+      "code": "PGW-WDP-GB20-REFINEMENT-FACTOR",
+      "title": "Wdp Gb20 Refinement Factorization Kernel Condition",
+      "statement": "Discrete wdp gb20 refinement factorization kernel condition formalizes exact relations verified by Lean theorems factorization_requires_kernel, section_factorization over declared finite carriers.",
+      "lean_module": "WitnessedDifference.RefinementFactorization",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/refinement_factorization.py"
+    },
+    {
+      "id": "TFQ-0646",
+      "filename": "tfq_0646_wdp_gb21_local_observation_completion_blind_collision.md",
+      "code": "PGW-WDP-GB21-LOCAL-OBSERVATION",
+      "title": "Wdp Gb21 Local Observation Completion Blind Collision",
+      "statement": "Discrete wdp gb21 local observation completion blind collision formalizes exact relations verified by Lean theorems decoder_iff, blind_observer_collision over declared finite carriers.",
+      "lean_module": "WitnessedDifference.LocalObservationCompletion",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/local_observation.py"
+    },
+    {
+      "id": "TFQ-0647",
+      "filename": "tfq_0647_wdp_gb22_self_reference_bridges_linked_report_availability.md",
+      "code": "PGW-WDP-GB22-SELF-REFERENCE",
+      "title": "Wdp Gb22 Self Reference Bridges Linked Report Availability",
+      "statement": "Discrete wdp gb22 self reference bridges linked report availability formalizes exact relations verified by Lean theorems linked_report_available, deterministic_link_fiber_constancy over declared finite carriers.",
+      "lean_module": "WitnessedDifference.SelfReferenceBridges",
+      "python_oracle": "code/python/src/wdp/genesis_bridges/self_reference.py"
+    },
+    {
+      "id": "TFQ-0648",
+      "filename": "tfq_0648_wdp_sc01_additive_tensor_completion_grothendieck.md",
+      "code": "PGW-WDP-SC01-ADDITIVE-TENSOR",
+      "title": "Wdp Sc01 Additive Tensor Completion Grothendieck",
+      "statement": "Discrete wdp sc01 additive tensor completion grothendieck formalizes exact relations verified by Lean theorems interchange, evalList_append over declared finite carriers.",
+      "lean_module": "WitnessedDifference.AdditiveTensorCompletion",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/additive_tensor.py"
+    },
+    {
+      "id": "TFQ-0649",
+      "filename": "tfq_0649_wdp_sc02_dagger_observer_pairing_gram_radical.md",
+      "code": "PGW-WDP-SC02-DAGGER-PAIRING",
+      "title": "Wdp Sc02 Dagger Observer Pairing Gram Radical",
+      "statement": "Discrete wdp sc02 dagger observer pairing gram radical formalizes exact relations verified by Lean theorems signedDagger_unit, signedDagger_add over declared finite carriers.",
+      "lean_module": "WitnessedDifference.DaggerObserverPairing",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/dagger_pairing.py"
+    },
+    {
+      "id": "TFQ-0650",
+      "filename": "tfq_0650_wdp_sc03_finite_process_composition_unitary_reversal.md",
+      "code": "PGW-WDP-SC03-PROCESS-COMP",
+      "title": "Wdp Sc03 Finite Process Composition Unitary Reversal",
+      "statement": "Discrete wdp sc03 finite process composition unitary reversal formalizes exact relations verified by Lean theorems mdagger_involutive, mmul_assoc over declared finite carriers.",
+      "lean_module": "WitnessedDifference.FiniteProcessComposition",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/process_comp.py"
+    },
+    {
+      "id": "TFQ-0651",
+      "filename": "tfq_0651_wdp_sc04_certified_preservers_unit_norm_phase.md",
+      "code": "PGW-WDP-SC04-CERTIFIED-PRESERVERS",
+      "title": "Wdp Sc04 Certified Preservers Unit Norm Phase",
+      "statement": "Discrete wdp sc04 certified preservers unit norm phase formalizes exact relations verified by Lean theorems form_positive, form_smul_self over declared finite carriers.",
+      "lean_module": "WitnessedDifference.CertifiedPreservers",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/certified_preservers.py"
+    },
+    {
+      "id": "TFQ-0652",
+      "filename": "tfq_0652_wdp_sc05_certified_progress_ranked_termination.md",
+      "code": "PGW-WDP-SC05-CERTIFIED-PROGRESS",
+      "title": "Wdp Sc05 Certified Progress Ranked Termination",
+      "statement": "Discrete wdp sc05 certified progress ranked termination formalizes exact relations verified by Lean theorems reach_target, reach_mono over declared finite carriers.",
+      "lean_module": "WitnessedDifference.CertifiedProgress",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/certified_progress.py"
+    },
+    {
+      "id": "TFQ-0653",
+      "filename": "tfq_0653_wdp_sc06_belief_game_quotient_budget_transport.md",
+      "code": "PGW-WDP-SC06-BELIEF-GAME",
+      "title": "Wdp Sc06 Belief Game Quotient Budget Transport",
+      "statement": "Discrete wdp sc06 belief game quotient budget transport formalizes exact relations verified by Lean theorems reach_transport, budget_transport over declared finite carriers.",
+      "lean_module": "WitnessedDifference.BeliefGameQuotient",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/belief_game.py"
+    },
+    {
+      "id": "TFQ-0654",
+      "filename": "tfq_0654_wdp_sc07_exact_progress_quotient_fiber_laws.md",
+      "code": "PGW-WDP-SC07-EXACT-PROGRESS",
+      "title": "Wdp Sc07 Exact Progress Quotient Fiber Laws",
+      "statement": "Discrete wdp sc07 exact progress quotient fiber laws formalizes exact relations verified by Lean theorems fiber_laws_construct_exact, exact_quotient_exists_iff over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ExactProgressQuotient",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/exact_progress.py"
+    },
+    {
+      "id": "TFQ-0655",
+      "filename": "tfq_0655_wdp_sc08_faithful_representation_sound_transport.md",
+      "code": "PGW-WDP-SC08-FAITHFUL-REP",
+      "title": "Wdp Sc08 Faithful Representation Sound Transport",
+      "statement": "Discrete wdp sc08 faithful representation sound transport formalizes exact relations verified by Lean theorems transported_sound, solution_iff_certificate over declared finite carriers.",
+      "lean_module": "WitnessedDifference.FaithfulRepresentation",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/faithful_rep.py"
+    },
+    {
+      "id": "TFQ-0656",
+      "filename": "tfq_0656_wdp_sc09_finite_constraint_representation_gluing.md",
+      "code": "PGW-WDP-SC09-FINITE-CONSTRAINT",
+      "title": "Wdp Sc09 Finite Constraint Representation Gluing",
+      "statement": "Discrete wdp sc09 finite constraint representation gluing formalizes exact relations verified by Lean theorems restrict_compatible, glue_restrict over declared finite carriers.",
+      "lean_module": "WitnessedDifference.FiniteConstraintRepresentation",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/finite_constraint.py"
+    },
+    {
+      "id": "TFQ-0657",
+      "filename": "tfq_0657_wdp_sc10_generative_history_compression_path_composition.md",
+      "code": "PGW-WDP-SC10-GENERATIVE-HISTORY",
+      "title": "Wdp Sc10 Generative History Compression Path Composition",
+      "statement": "Discrete wdp sc10 generative history compression path composition formalizes exact relations verified by Lean theorems nil_comp, comp_assoc over declared finite carriers.",
+      "lean_module": "WitnessedDifference.GenerativeHistoryCompression",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/generative_history.py"
+    },
+    {
+      "id": "TFQ-0658",
+      "filename": "tfq_0658_wdp_sc11_component_completion_rational_bisection.md",
+      "code": "PGW-WDP-SC11-COMP-COMPLETION",
+      "title": "Wdp Sc11 Component Completion Rational Bisection",
+      "statement": "Discrete wdp sc11 component completion rational bisection formalizes exact relations verified by Lean theorems inv_start, inv_step over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ComponentCompletion",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/component_completion.py"
+    },
+    {
+      "id": "TFQ-0659",
+      "filename": "tfq_0659_wdp_sc12_component_repair_raw_quotient_weak_duality.md",
+      "code": "PGW-WDP-SC12-COMP-REPAIR",
+      "title": "Wdp Sc12 Component Repair Raw Quotient Weak Duality",
+      "statement": "Discrete wdp sc12 component repair raw quotient weak duality formalizes exact relations verified by Lean theorems qabs_nonneg, le_qabs over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ComponentRepair",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/component_repair.py"
+    },
+    {
+      "id": "TFQ-0660",
+      "filename": "tfq_0660_wdp_sc13_component_reports_decoder_presheaf_gluing.md",
+      "code": "PGW-WDP-SC13-COMP-REPORTS",
+      "title": "Wdp Sc13 Component Reports Decoder Presheaf Gluing",
+      "statement": "Discrete wdp sc13 component reports decoder presheaf gluing formalizes exact relations verified by Lean theorems decoder_exists_iff_fiber_constant, decoder_unique over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ComponentReports",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/component_reports.py"
+    },
+    {
+      "id": "TFQ-0661",
+      "filename": "tfq_0661_wdp_sc14_component_quantum_pauli_sos_choi_transpose.md",
+      "code": "PGW-WDP-SC14-COMP-QUANTUM",
+      "title": "Wdp Sc14 Component Quantum Pauli Sos Choi Transpose",
+      "statement": "Discrete wdp sc14 component quantum pauli sos choi transpose formalizes exact relations verified by Lean theorems pauli_relations, single_qubit_minus_x over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ComponentQuantum",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/component_quantum.py"
+    },
+    {
+      "id": "TFQ-0662",
+      "filename": "tfq_0662_wdp_sc15_dyadic_presentation_inclusion_injectivity.md",
+      "code": "PGW-WDP-SC15-DYADIC-PRESENTATION",
+      "title": "Wdp Sc15 Dyadic Presentation Inclusion Injectivity",
+      "statement": "Discrete wdp sc15 dyadic presentation inclusion injectivity formalizes exact relations verified by Lean theorems order_positive, inclusion_injective over declared finite carriers.",
+      "lean_module": "WitnessedDifference.DyadicPresentation",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/dyadic_presentation.py"
+    },
+    {
+      "id": "TFQ-0663",
+      "filename": "tfq_0663_wdp_sc16_dyadic_compact_open_circle_tendsto.md",
+      "code": "PGW-WDP-SC16-DYADIC-COMPACT",
+      "title": "Wdp Sc16 Dyadic Compact Open Circle Tendsto",
+      "statement": "Discrete wdp sc16 dyadic compact open circle tendsto formalizes exact relations verified by Lean theorems mem_dyadicCircle_iff, dyadicPoint_tendsto over declared finite carriers.",
+      "lean_module": "WitnessedDifference.DyadicCompactOpen",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/dyadic_compact.py"
+    },
+    {
+      "id": "TFQ-0664",
+      "filename": "tfq_0664_wdp_sc17_native_future_compression_automata_quotient.md",
+      "code": "PGW-WDP-SC17-FUTURE-COMPRESS",
+      "title": "Wdp Sc17 Native Future Compression Automata Quotient",
+      "statement": "Discrete wdp sc17 native future compression automata quotient formalizes exact relations verified by Lean theorems sumOn_add, sumOn_sub over declared finite carriers.",
+      "lean_module": "WitnessedDifference.NativeFutureCompression",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/future_compression.py"
+    },
+    {
+      "id": "TFQ-0665",
+      "filename": "tfq_0665_wdp_sc18_sparse_chain_transport_geometric_balance.md",
+      "code": "PGW-WDP-SC18-SPARSE-CHAIN",
+      "title": "Wdp Sc18 Sparse Chain Transport Geometric Balance",
+      "statement": "Discrete wdp sc18 sparse chain transport geometric balance formalizes exact relations verified by Lean theorems geometricSum_balance, geometricSum_eq_powerSum over declared finite carriers.",
+      "lean_module": "WitnessedDifference.SparseChainTransportBounds",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/sparse_chain.py"
+    },
+    {
+      "id": "TFQ-0666",
+      "filename": "tfq_0666_wdp_sc19_distinct_image_completion_kernel_defect.md",
+      "code": "PGW-WDP-SC19-DISTINCT-IMAGE",
+      "title": "Wdp Sc19 Distinct Image Completion Kernel Defect",
+      "statement": "Discrete wdp sc19 distinct image completion kernel defect formalizes exact relations verified by Lean theorems both_rows_leave_only_zero, quotient_row_kernel_lies_in_repair over declared finite carriers.",
+      "lean_module": "WitnessedDifference.DistinctImageCompletion",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/distinct_image.py"
+    },
+    {
+      "id": "TFQ-0667",
+      "filename": "tfq_0667_wdp_sc20_empirical_repair_integer_primal_dual_duality.md",
+      "code": "PGW-WDP-SC20-EMPIRICAL-REPAIR",
+      "title": "Wdp Sc20 Empirical Repair Integer Primal Dual Duality",
+      "statement": "Discrete wdp sc20 empirical repair integer primal dual duality formalizes exact relations verified by Lean theorems sum_add, sum_mul over declared finite carriers.",
+      "lean_module": "WitnessedDifference.EmpiricalRepair",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/empirical_repair.py"
+    },
+    {
+      "id": "TFQ-0668",
+      "filename": "tfq_0668_wdp_sc21_relational_retention_strong_bisimulation.md",
+      "code": "PGW-WDP-SC21-RELATIONAL-RETENTION",
+      "title": "Wdp Sc21 Relational Retention Strong Bisimulation",
+      "statement": "Discrete wdp sc21 relational retention strong bisimulation formalizes exact relations verified by Lean theorems identity_bisimulation, composite_bisimulation over declared finite carriers.",
+      "lean_module": "WitnessedDifference.RelationalRetention",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/relational_retention.py"
+    },
+    {
+      "id": "TFQ-0669",
+      "filename": "tfq_0669_wdp_sc22_retention_choices_word_forward_compatibility.md",
+      "code": "PGW-WDP-SC22-RETENTION-CHOICES",
+      "title": "Wdp Sc22 Retention Choices Word Forward Compatibility",
+      "statement": "Discrete wdp sc22 retention choices word forward compatibility formalizes exact relations verified by Lean theorems every_packet_reassembles, word_compatible_is_forward_compatible over declared finite carriers.",
+      "lean_module": "WitnessedDifference.RetentionChoices",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/retention_choices.py"
+    },
+    {
+      "id": "TFQ-0670",
+      "filename": "tfq_0670_wdp_sc23_complex_tensor_balancing_integer_coefficient_laws.md",
+      "code": "PGW-WDP-SC23-COMPLEX-BALANCING",
+      "title": "Wdp Sc23 Complex Tensor Balancing Integer Coefficient Laws",
+      "statement": "Discrete wdp sc23 complex tensor balancing integer coefficient laws formalizes exact relations verified by Lean theorems balance_section, twice_project_square over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ComplexTensorBalancing",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/complex_balancing.py"
+    },
+    {
+      "id": "TFQ-0671",
+      "filename": "tfq_0671_wdp_sc24_complex_growth_subdivision_residual_invariance.md",
+      "code": "PGW-WDP-SC24-COMPLEX-GROWTH",
+      "title": "Wdp Sc24 Complex Growth Subdivision Residual Invariance",
+      "statement": "Discrete wdp sc24 complex growth subdivision residual invariance formalizes exact relations verified by Lean theorems sumOver_append, sumOver_nonneg over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ComplexGrowth",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/complex_growth.py"
+    },
+    {
+      "id": "TFQ-0672",
+      "filename": "tfq_0672_wdp_sc25_balance_preserving_edits_gradient_cycle_laws.md",
+      "code": "PGW-WDP-SC25-BALANCE-EDITS",
+      "title": "Wdp Sc25 Balance Preserving Edits Gradient Cycle Laws",
+      "statement": "Discrete wdp sc25 balance preserving edits gradient cycle laws formalizes exact relations verified by Lean theorems gradient_balanced, cycle_add over declared finite carriers.",
+      "lean_module": "WitnessedDifference.BalancePreservingEdits",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/balance_edits.py"
+    },
+    {
+      "id": "TFQ-0673",
+      "filename": "tfq_0673_wdp_sc26_cochain_transport_repair_retraction_square.md",
+      "code": "PGW-WDP-SC26-COCHAIN-TRANSPORT",
+      "title": "Wdp Sc26 Cochain Transport Repair Retraction Square",
+      "statement": "Discrete wdp sc26 cochain transport repair retraction square formalizes exact relations verified by Lean theorems repair_transport, composed_square over declared finite carriers.",
+      "lean_module": "WitnessedDifference.CochainTransport",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/cochain_transport.py"
+    },
+    {
+      "id": "TFQ-0674",
+      "filename": "tfq_0674_wdp_sc27_finite_routing_stationary_fixed_points.md",
+      "code": "PGW-WDP-SC27-FINITE-ROUTING",
+      "title": "Wdp Sc27 Finite Routing Stationary Fixed Points",
+      "statement": "Discrete wdp sc27 finite routing stationary fixed points formalizes exact relations verified by Lean theorems transports_closed, fixed_point_stationary over declared finite carriers.",
+      "lean_module": "WitnessedDifference.FiniteRouting",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/finite_routing.py"
+    },
+    {
+      "id": "TFQ-0675",
+      "filename": "tfq_0675_wdp_sc28_instrument_repeatability_matrix_numerator.md",
+      "code": "PGW-WDP-SC28-INSTRUMENT-REPEAT",
+      "title": "Wdp Sc28 Instrument Repeatability Matrix Numerator",
+      "statement": "Discrete wdp sc28 instrument repeatability matrix numerator formalizes exact relations verified by Lean theorems normNumerator_eq_zero_iff, finite_nonnegative_sum_zero_iff over declared finite carriers.",
+      "lean_module": "WitnessedDifference.InstrumentRepeatability",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/instrument_repeatability.py"
+    },
+    {
+      "id": "TFQ-0676",
+      "filename": "tfq_0676_wdp_sc29_meron_thermo_limit_kotecky_preiss_convergence.md",
+      "code": "PGW-WDP-SC29-MERON-LIMIT",
+      "title": "Wdp Sc29 Meron Thermo Limit Kotecky Preiss Convergence",
+      "statement": "Discrete wdp sc29 meron thermo limit kotecky preiss convergence formalizes exact relations verified by Lean theorems connected_series_converges, s1_denominator over declared finite carriers.",
+      "lean_module": "WitnessedDifference.MeronThermoLimitConstants",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/meron_thermo.py"
+    },
+    {
+      "id": "TFQ-0677",
+      "filename": "tfq_0677_wdp_sc30_context_reflection_coarsening_completion.md",
+      "code": "PGW-WDP-SC30-CONTEXT-REFLECTION",
+      "title": "Wdp Sc30 Context Reflection Coarsening Completion",
+      "statement": "Discrete wdp sc30 context reflection coarsening completion formalizes exact relations verified by Lean theorems identity_left, identity_right over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ContextReflection",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/context_reflection.py"
+    },
+    {
+      "id": "TFQ-0678",
+      "filename": "tfq_0678_wdp_sc31_observer_descent_sheaf_separated_gluing.md",
+      "code": "PGW-WDP-SC31-OBSERVER-DESCENT",
+      "title": "Wdp Sc31 Observer Descent Sheaf Separated Gluing",
+      "statement": "Discrete wdp sc31 observer descent sheaf separated gluing formalizes exact relations verified by Lean theorems sheaf_iff_existence_and_separated, glued_report_unique over declared finite carriers.",
+      "lean_module": "WitnessedDifference.ObserverDescent",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/observer_descent.py"
+    }
+  ],
+  "new_24_specs": [
+    {
+      "id": "TFQ-0679",
+      "code": "PO-CAQD-ERROR-BOUND",
+      "title_slug": "caqd-certified-tolerance-and-refinement-monotonicity",
+      "stage": "03_finite_obstruction",
+      "lean_module": "ProjectionObstruction.CAQD.ErrorBound",
+      "python_oracle": "code/python/src/po/caqd.py",
+      "description": "Certified Adaptive Quantum Dynamics (CAQD) step error accumulation bounds and monotonic refinement certificates over finite discrete time grids."
+    },
+    {
+      "id": "TFQ-0680",
+      "code": "PO-CAQD-LOCAL-DECOMPOSITION",
+      "title_slug": "caqd-trajectory-residual-edge-sum-decomposition",
+      "stage": "03_finite_obstruction",
+      "lean_module": "ProjectionObstruction.CAQD.LocalDecomposition",
+      "python_oracle": "code/python/src/po/caqd.py",
+      "description": "Local edge-sum decomposition of trajectory residuals and non-negative certificate margins in Certified Adaptive Quantum Dynamics."
+    },
+    {
+      "id": "TFQ-0681",
+      "code": "PO-CAQD-SHORT-TIME-RATE",
+      "title_slug": "caqd-single-step-and-leading-linear-short-time-rate",
+      "stage": "03_finite_obstruction",
+      "lean_module": "ProjectionObstruction.CAQD.ShortTimeRate",
+      "python_oracle": "code/python/src/po/caqd.py",
+      "description": "Short-time linear rate alignment between single-step trajectory residuals and summed local edge defect rates."
+    },
+    {
+      "id": "TFQ-0682",
+      "code": "PO-CURVATURE-REGGE-BIANCHI",
+      "title_slug": "discrete-regge-bianchi-identity-and-flat-system",
+      "stage": "03_finite_obstruction",
+      "lean_module": "ProjectionObstruction.Curvature.ReggeBianchi",
+      "python_oracle": "code/python/src/po/relational_spacetime.py",
+      "description": "Unconditional discrete Regge-Bianchi conservation identity and flat hinge system characterization on finite simplicial complexes."
+    },
+    {
+      "id": "TFQ-0683",
+      "code": "PO-CURVATURE-SU2-CURVATURE",
+      "title_slug": "discrete-su2-quaternion-holonomy-and-plaquette-curvature",
+      "stage": "03_finite_obstruction",
+      "lean_module": "ProjectionObstruction.Curvature.SU2Curvature",
+      "python_oracle": "code/python/src/po/relational_spacetime.py",
+      "description": "Discrete quaternion group algebra and gauge-invariant trace of oriented plaquette holonomy loops."
+    },
+    {
+      "id": "TFQ-0684",
+      "code": "PO-FACTORIZATION-EVAL-AUTH-FACTOR",
+      "title_slug": "evaluator-authorization-boundary-factorization-obstruction",
+      "stage": "03_finite_obstruction",
+      "lean_module": "ProjectionObstruction.Factorization.EvalAuthFactor",
+      "python_oracle": "code/python/src/po/covering_edge.py",
+      "description": "Separation and factorization obstruction between passive evaluator readout kernels and administrative authorization boundaries."
+    },
+    {
+      "id": "TFQ-0685",
+      "code": "PO-HIGHER-CELL-THEOREM42-ISOLATION",
+      "title_slug": "higher-cell-tangent-isolation-and-local-projector-support",
+      "stage": "03_finite_obstruction",
+      "lean_module": "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+      "python_oracle": "code/python/src/po/higher_cell.py",
+      "description": "Higher-cell tangent isolation and support locality of degree-k cochain projectors on finite cellular complexes."
+    },
+    {
+      "id": "TFQ-0686",
+      "code": "WDP-CH18-CLASSICAL-CORNER-KERNELS",
+      "title_slug": "classical-corner-stochastic-preservation-and-signed-witness",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.ClassicalCorner",
+      "python_oracle": "code/python/src/wdp/chapters/ch18_quantum_audit.py",
+      "description": "Equivalence between column-stochastic matrices and probability simplex preservation, contrasted with signed quasi-bistochastic kernels."
+    },
+    {
+      "id": "TFQ-0687",
+      "code": "WDP-CH18-CLASSICAL-PACKAGE-CLOSURE",
+      "title_slug": "classical-package-markov-composition-and-lumpability",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.ClassicalPackage",
+      "python_oracle": "code/python/src/wdp/chapters/ch18_quantum_audit.py",
+      "description": "Closure of classical Markov transition kernels under identity, composition, and intertwined coarse-graining."
+    },
+    {
+      "id": "TFQ-0688",
+      "code": "WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY",
+      "title_slug": "composition-local-recoverability-and-witness-non-transitivity",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.Composition",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Equivalence of local recoverability and injectivity on finite presentations, alongside explicit countermodels for composition preservation."
+    },
+    {
+      "id": "TFQ-0689",
+      "code": "WDP-CORE-FINITE-CARRIER-PRIMITIVES",
+      "title_slug": "wdp-core-finite-carrier-swap-and-summation-primitives",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.Core",
+      "python_oracle": "code/python/src/wdp/core.py",
+      "description": "Core finite-carrier involutions, distinctness witnesses, and integer summation primitives for Witnessed Difference modules."
+    },
+    {
+      "id": "TFQ-0690",
+      "code": "WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS",
+      "title_slug": "empirical-model-marginal-compatibility-and-chsh-separation",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.EmpiricalModel",
+      "python_oracle": "code/python/src/wdp/chapters/ch19_unpaid_interfaces.py",
+      "description": "Global table marginalization, no-signaling compatibility, and algebraic CHSH separation between deterministic local models and PR-box tables."
+    },
+    {
+      "id": "TFQ-0691",
+      "code": "WDP-STANDALONE-EXECUTABLE-REASONING",
+      "title_slug": "executable-reasoning-boolean-horn-derivations-and-soundness",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.ExecutableReasoning",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Decidable step checker and replay soundness for finite Horn-clause derivations with explicit premise references."
+    },
+    {
+      "id": "TFQ-0692",
+      "code": "WDP-STANDALONE-GENESIS-INCIDENCE",
+      "title_slug": "genesis-incidence-oriented-triangle-nilpotence-and-cycle-span",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.GenesisIncidence",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Oriented incidence boundary matrices on the elementary triangle, establishing d1 o d2 = 0 and rank-2 column span."
+    },
+    {
+      "id": "TFQ-0693",
+      "code": "WDP-CORE-HISTORY-DECOMPOSITION",
+      "title_slug": "history-prefix-suffix-decomposition-and-weight-additivity",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.History",
+      "python_oracle": "code/python/src/wdp/chapters/ch17_weighted_histories.py",
+      "description": "Exact list prefix-suffix reconstruction and additive step-weight homomorphism across finite event histories."
+    },
+    {
+      "id": "TFQ-0694",
+      "code": "WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION",
+      "title_slug": "instrument-adapter-quadratic-variation-and-calibration-bounds",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.InstrumentAdapter",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Non-negative quadratic variation norms and subadditive error propagation across composed instrument adapters."
+    },
+    {
+      "id": "TFQ-0695",
+      "code": "WDP-CORE-QUANTUM-IMPORTS-AUDIT",
+      "title_slug": "quantum-imports-unforced-structural-assumptions-and-isometries",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.QuantumImports",
+      "python_oracle": "code/python/src/wdp/chapters/ch18_quantum_audit.py",
+      "description": "Explicit separation between integer permutation isometries supported by discrete difference and unforced continuum quantum imports."
+    },
+    {
+      "id": "TFQ-0696",
+      "code": "WDP-STANDALONE-REJECTION-REUSE",
+      "title_slug": "rejection-reuse-retraction-chain-and-pullback-soundness",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.RejectionReuse",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Sound pullback reuse of rejection rules across sectioned coarse-to-fine carrier towers and non-retraction counterexamples."
+    },
+    {
+      "id": "TFQ-0697",
+      "code": "WDP-STANDALONE-RELATION-LAWS",
+      "title_slug": "relation-laws-coordinate-retention-and-destructive-overwrite",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.RelationLaws",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Retention of initial coordinates under product state extensions versus information loss under destructive state overwrite."
+    },
+    {
+      "id": "TFQ-0698",
+      "code": "WDP-CORE-ROUTING-PROFILE-REFUSAL",
+      "title_slug": "routing-profile-compatibility-and-refuted-route-separation",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.Routing",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/prime_triad_router.py",
+      "description": "Separation between unprofiled routes and refuted routes under declared routing profile predicates."
+    },
+    {
+      "id": "TFQ-0699",
+      "code": "WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY",
+      "title_slug": "semiring-transport-distributivity-and-telescoping-holonomy",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.SemiringTransport",
+      "python_oracle": "code/python/src/wdp/cochains.py",
+      "description": "Right-distributivity of finite sums and telescoping triviality of coboundary holonomies on closed loops."
+    },
+    {
+      "id": "TFQ-0700",
+      "code": "WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC",
+      "title_slug": "tolerance-adapter-pseudometric-laws-and-non-transitivity",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.ToleranceAdapter",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Reflexivity and symmetry of threshold tolerance relations, additive slack composition, and counterexamples to naive transitivity."
+    },
+    {
+      "id": "TFQ-0701",
+      "code": "WDP-STANDALONE-TRANSFER-LAWS",
+      "title_slug": "transfer-laws-observer-lift-compatibility-and-countermodels",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.TransferLaws",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Necessary and sufficient fiber-compatibility conditions for transferring observer answers across quotient maps."
+    },
+    {
+      "id": "TFQ-0702",
+      "code": "WDP-STANDALONE-WITNESSED-REASONING",
+      "title_slug": "witnessed-reasoning-horn-closure-completeness-and-soundness",
+      "stage": "06_wdp",
+      "lean_module": "WitnessedDifference.WitnessedReasoning",
+      "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+      "description": "Soundness and completeness of forward Horn-clause derivability relative to least fixed-point models on finite atom sets."
+    }
+  ],
+  "hygiene_forbidden_phrases": [
+    "proves",
+    "prove",
+    "proved",
+    "proving",
+    "guarantees",
+    "guarantee",
+    "guaranteed",
+    "guaranteeing",
+    "mathematically verifies",
+    "mathematically verify",
+    "mathematically verified",
+    "mathematical verification",
+    "fundamentally",
+    "true intelligence",
+    "impossible",
+    "universal",
+    "flawless",
+    "flawlessly",
+    "perfectly",
+    "clearly",
+    "obviously",
+    "simply",
+    "merely",
+    "weaponized",
+    "metaphysics",
+    "metaphysical",
+    "ontology",
+    "philosophy",
+    "philosophical"
+  ],
+  "hygiene_replacements": [
+    [
+      "proves",
+      "establishes"
+    ],
+    [
+      "prove",
+      "establish"
+    ],
+    [
+      "proved",
+      "established"
+    ],
+    [
+      "proving",
+      "establishing"
+    ],
+    [
+      "guarantees",
+      "ensures under declared assumptions"
+    ],
+    [
+      "guarantee",
+      "ensure under declared assumptions"
+    ],
+    [
+      "guaranteed",
+      "ensured under declared assumptions"
+    ],
+    [
+      "guaranteeing",
+      "ensuring under declared assumptions"
+    ],
+    [
+      "mathematically verifies",
+      "checks in this formal model"
+    ],
+    [
+      "mathematically verify",
+      "check in this formal model"
+    ],
+    [
+      "mathematically verified",
+      "checked in this formal model"
+    ],
+    [
+      "mathematical verification",
+      "formal model check"
+    ],
+    [
+      "fundamentally",
+      "structurally"
+    ],
+    [
+      "impossible",
+      "infeasible"
+    ],
+    [
+      "universal",
+      "general"
+    ],
+    [
+      "flawless",
+      "exact"
+    ],
+    [
+      "flawlessly",
+      "exact"
+    ],
+    [
+      "perfectly",
+      "exact"
+    ],
+    [
+      "clearly",
+      "explicitly"
+    ],
+    [
+      "obviously",
+      "explicitly"
+    ],
+    [
+      "simply",
+      "directly"
+    ],
+    [
+      "merely",
+      "solely"
+    ],
+    [
+      "weaponized",
+      "instrumented"
+    ],
+    [
+      "metaphysics",
+      "speculative framing"
+    ],
+    [
+      "metaphysical",
+      "speculative"
+    ],
+    [
+      "ontology",
+      "carrier typing"
+    ],
+    [
+      "philosophy",
+      "methodology"
+    ],
+    [
+      "philosophical",
+      "methodological"
+    ]
+  ],
+  "hygiene_default_replacement": "established"
+}

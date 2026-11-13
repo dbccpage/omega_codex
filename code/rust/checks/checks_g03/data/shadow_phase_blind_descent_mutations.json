@@ -1,0 +1,426 @@
+{
+ "description": "Statement mutations of lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean that must fail to compile, and refutations of the mutated statements. Read by code/rust/checks/checks_g03/tests/test_shadow_phase_blind_descent_mutations.rs. kind 'decide': the first error is a decide failure in the named declaration. kind 'refute': the refutation of the same label is an example deriving False from the mutated statement; all refutations are appended to the unmutated module and must compile.",
+ "source": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+ "mutations": [
+  {
+   "label": "M1_rotation_defect_entry_wrong",
+   "old": "if j = i then 337 else 288) := by",
+   "new": "if j = i then 336 else 288) := by",
+   "declaration": "rotation_population_composition_fails",
+   "kind": "decide"
+  },
+  {
+   "label": "M2_hadamard_kernel_idempotent_scale",
+   "old": "= 2 * popK hadamard j i) ∧",
+   "new": "= 3 * popK hadamard j i) ∧",
+   "declaration": "hadamard_population_composition_fails",
+   "kind": "decide"
+  },
+  {
+   "label": "M3_common_phase_dephases",
+   "old": "lsum mu4.elems (fun t => phasedNorm (fun _ => t) c) = 196 ∧",
+   "new": "lsum mu4.elems (fun t => phasedNorm (fun _ => t) c) = 100 ∧",
+   "declaration": "correlated_phase_keeps_cross_terms",
+   "kind": "decide"
+  },
+  {
+   "label": "M4_postselection_keeps_marginal",
+   "old": "fsum 2 (fun y => mmul (measureK 0) p y 1)) = (2, 1) := by",
+   "new": "fsum 2 (fun y => mmul (measureK 0) p y 1)) = (1, 1) := by",
+   "declaration": "postselection_changes_marginal",
+   "kind": "decide"
+  },
+  {
+   "label": "M5_adaptive_reset_is_swap",
+   "old": "(∀ z x, forgetAdaptive resetK idThenSwap z x = idm2 z x) ∧",
+   "new": "(∀ z x, forgetAdaptive resetK idThenSwap z x = swap2 z x) ∧",
+   "declaration": "adaptive_not_of_product_form",
+   "kind": "decide"
+  },
+  {
+   "label": "M6_averaging_kernel_no_strictness",
+   "old": "fsum 2 (fun i => iabs (mv onesMat (fun j => if j.val = 0 then 1 else -1) i)) <\n      2 *",
+   "new": "fsum 2 (fun i => iabs (mv onesMat (fun j => if j.val = 0 then 1 else -1) i)) <\n      0 *",
+   "declaration": "averaging_kernel_strict",
+   "kind": "decide"
+  },
+  {
+   "label": "M7_projective_descent_without_zero_point",
+   "old": "    DescendsRay M ↔ RowSparse M :=",
+   "new": "    DescendsCross M ↔ RowSparse M :=",
+   "declaration": "descendsRay_iff_rowSparse",
+   "kind": "refute"
+  },
+  {
+   "label": "M8_l1_contraction_drops_positivity",
+   "old": "    (hT : ∀ i j, 0 ≤ T i j) (hcol : ∀ j, fsum m (fun i => T i j) = d) (x : Fin n → Int) :",
+   "new": "    (hcol : ∀ j, fsum m (fun i => T i j) = d) (x : Fin n → Int) :",
+   "declaration": "stochastic_l1_contraction",
+   "kind": "refute"
+  },
+  {
+   "label": "M9_l1_locus_sum_not_product",
+   "old": "      ∀ i, 0 ≤ x i * y i := by",
+   "new": "      ∀ i, 0 ≤ x i + y i := by",
+   "declaration": "l1_additive_iff",
+   "kind": "refute"
+  },
+  {
+   "label": "M10_rays_drop_nonzero_total",
+   "old": "(hsx : fsum n x ≠ 0) (hsy : fsum n y ≠ 0) :",
+   "new": "(hsy : fsum n y ≠ 0) :",
+   "declaration": "normalisation_fibres_are_rays",
+   "kind": "refute"
+  },
+  {
+   "label": "M11_equal_totals_drop_nonzero",
+   "old": "(ht : fsum n x = fsum n y) (h0 : fsum n x ≠ 0) (j : Fin n) : x j = y j := by",
+   "new": "(ht : fsum n x = fsum n y) (j : Fin n) : x j = y j := by",
+   "declaration": "same_normalisation_same_total",
+   "kind": "refute"
+  },
+  {
+   "label": "M12_population_composition_drops_sparsity",
+   "old": "    (hA : ColSparse A) (j : Fin m) (i : Fin n) :",
+   "new": "    (j : Fin m) (i : Fin n) :",
+   "declaration": "popK_mul_of_colSparse",
+   "kind": "refute"
+  },
+  {
+   "label": "M13_phase_readout_extra_factor",
+   "old": "      (G.elems.length : Int) ^ n * fsum n (fun j => GaussInt.norm (a j)) := by",
+   "new": "      (G.elems.length : Int) ^ (n + 1) * fsum n (fun j => GaussInt.norm (a j)) := by",
+   "declaration": "phase_average_readout",
+   "kind": "refute"
+  },
+  {
+   "label": "M14_weak_decoherence_drops_condition",
+   "old": "    (hw : ∀ j k, j ≠ k → (D j k).re = 0) (c : Fin m → Int) :",
+   "new": "    (c : Fin m → Int) :",
+   "declaration": "weak_decoherence_additive",
+   "kind": "refute"
+  },
+  {
+   "label": "M15_rademacher_extra_factor",
+   "old": "      2 ^ n * fsum n (fun j => A j * A j) := by",
+   "new": "      2 ^ (n + 1) * fsum n (fun j => A j * A j) := by",
+   "declaration": "rademacher_sign_average",
+   "kind": "refute"
+  },
+  {
+   "label": "M16_mixture_drops_column_sums",
+   "old": "    (hcol : ∀ j, fsum m (fun i => T i j) = d) (i0 : Fin m) (j0 : Fin n) :",
+   "new": "    (i0 : Fin m) (j0 : Fin n) :",
+   "declaration": "mixture_of_functions_general",
+   "kind": "refute"
+  },
+  {
+   "label": "M17_residual_drops_hermitian",
+   "old": "    (hD : ∀ j k, D k j = GaussInt.conj (D j k)) (c : Fin m → Int) :",
+   "new": "    (c : Fin m → Int) :",
+   "declaration": "coarse_grain_residual",
+   "kind": "refute"
+  },
+  {
+   "label": "M18_tensor_instability_drops_nonzero",
+   "old": "(b b' : Int) (hb : b ≠ 0) (hb' : b' ≠ 0) :",
+   "new": "(b b' : Int) (hb' : b' ≠ 0) :",
+   "declaration": "weak_decoherence_not_tensor_stable",
+   "kind": "refute"
+  },
+  {
+   "label": "M19_squares_always_descend",
+   "old": "    DescendsSq M ↔ RowSparse M :=",
+   "new": "    DescendsSq M :=",
+   "declaration": "descendsSq_iff_rowSparse",
+   "kind": "refute"
+  },
+  {
+   "label": "M20_gaussian_always_descends",
+   "old": "    DescendsG M ↔ RowSparseG M :=",
+   "new": "    DescendsG M :=",
+   "declaration": "descendsG_iff_rowSparseG",
+   "kind": "refute"
+  },
+  {
+   "label": "M21_always_lumpable_descent",
+   "old": "    (∃ T, DescendsTo M r T) ↔ Lumpable M r := by",
+   "new": "    (∃ T, DescendsTo M r T) := by",
+   "declaration": "descends_iff_lumpable",
+   "kind": "refute"
+  },
+  {
+   "label": "M22_dephasing_keeps_off_diagonal",
+   "old": "      (if j = k then (G.elems.length : Int) ^ n * (rho j k).re else 0) ∧",
+   "new": "      (G.elems.length : Int) ^ n * (rho j k).re ∧",
+   "declaration": "phase_average_dephases",
+   "kind": "refute"
+  },
+  {
+   "label": "M23_forget_law_doubled",
+   "old": "    forgetCompose K L z x = mmul (forget L) (forget K) z x := by",
+   "new": "    forgetCompose K L z x = 2 * mmul (forget L) (forget K) z x := by",
+   "declaration": "forget_law",
+   "kind": "refute"
+  },
+  {
+   "label": "M24_signed_bound_one_negative_mass",
+   "old": "    iabs (fsum N (fun i => w i * f i)) ≤ B * (fsum N w + (negMass w + negMass w)) := by",
+   "new": "    iabs (fsum N (fun i => w i * f i)) ≤ B * (fsum N w + negMass w) := by",
+   "declaration": "signed_expectation_bound",
+   "kind": "refute"
+  },
+  {
+   "label": "M25_signed_bound_drops_sup_bound",
+   "old": "theorem signed_expectation_bound {N : Nat} (w f : Fin N → Int) (B : Int)\n    (hf : ∀ i, iabs (f i) ≤ B) :",
+   "new": "theorem signed_expectation_bound {N : Nat} (w f : Fin N → Int) (B : Int) :",
+   "declaration": "signed_expectation_bound",
+   "kind": "refute"
+  },
+  {
+   "label": "M26_unit_factor_drops_zero_clause",
+   "old": "      ((phi.re = 0 ∧ phi.im = 0) → (psi.re = 0 ∧ psi.im = 0)) ∧\n",
+   "new": "",
+   "declaration": "same_norm_iff_unit_factor",
+   "kind": "refute"
+  },
+  {
+   "label": "M27_weights_total_drops_column_sums",
+   "old": "    (hcol : ∀ j, fsum m (fun i => T i j) = d) :\n    fnSum (finList m) n (fun f => funWeight T f) = d ^ n := by",
+   "new": "    :\n    fnSum (finList m) n (fun f => funWeight T f) = d ^ n := by",
+   "declaration": "funWeight_total",
+   "kind": "refute"
+  },
+  {
+   "label": "M28_local_instrument_drops_mass",
+   "old": "    (d : Int) (hK : ∀ x, fsum A (fun a => fsum Y (fun y => K a y x)) = d)\n",
+   "new": "    (d : Int)\n",
+   "declaration": "local_instrument_keeps_marginal",
+   "kind": "refute"
+  },
+  {
+   "label": "M29_l1_contraction_drops_column_sums",
+   "old": "(hT : ∀ i j, 0 ≤ T i j) (hcol : ∀ j, fsum m (fun i => T i j) = d) (x",
+   "new": "(hT : ∀ i j, 0 ≤ T i j) (x",
+   "declaration": "stochastic_l1_contraction",
+   "kind": "refute"
+  },
+  {
+   "label": "M30_rays_drop_nonnegativity",
+   "old": "(x y : Fin n → Int) (hx : ∀ j, 0 ≤ x j)\n    (hy : ∀ j, 0 ≤ y j) (hsx",
+   "new": "(x y : Fin n → Int)\n    (hsx",
+   "declaration": "normalisation_fibres_are_rays",
+   "kind": "refute"
+  },
+  {
+   "label": "M31_forgetting_drops_positivity",
+   "old": "    (hpos : ∀ o x k, 0 ≤ blockRow (M o) r x k)\n",
+   "new": "",
+   "declaration": "quotient_forgetting_markov",
+   "kind": "refute"
+  },
+  {
+   "label": "M32_forgetting_drops_lumpability",
+   "old": "(d : Int) (hl : ∀ o, Lumpable (M o) r)\n    (hpos",
+   "new": "(d : Int)\n    (hpos",
+   "declaration": "quotient_forgetting_markov",
+   "kind": "refute"
+  },
+  {
+   "label": "M33_markov_descent_drops_positivity",
+   "old": "      Lumpable M r ∧ ∀ x k, 0 ≤ blockRow M r x k := by",
+   "new": "      Lumpable M r := by",
+   "declaration": "descends_markov_iff",
+   "kind": "refute"
+  },
+  {
+   "label": "M34_column_shear_stochastic",
+   "old": "    transposeM shear 1 0 < 0 ∧",
+   "new": "    0 ≤ transposeM shear 1 0 ∧",
+   "declaration": "column_shear_mass_not_stochastic",
+   "kind": "decide"
+  },
+  {
+   "label": "M35_fair_report_no_negative_mass",
+   "old": "negMass w = 1 := by",
+   "new": "negMass w = 0 := by",
+   "declaration": "signed_hidden_fair_report",
+   "kind": "decide"
+  },
+  {
+   "label": "M36_adaptive_fixture_transposed",
+   "old": "(∀ z x, forgetAdaptive measureK idThenSwap z x = if z.val = 0 then 1 else 0) ∧",
+   "new": "(∀ z x, forgetAdaptive measureK idThenSwap z x = if x.val = 0 then 1 else 0) ∧",
+   "declaration": "adaptive_differs_from_each_continuation",
+   "kind": "decide"
+  },
+  {
+   "label": "M37_population_action_without_squares",
+   "old": "    mmul (mmul A (diagM p)) (transposeM A) j j = mv (popK A) p j := by",
+   "new": "    mmul (mmul A (diagM p)) (transposeM A) j j = mv A p j := by",
+   "declaration": "population_action",
+   "kind": "refute"
+  },
+  {
+   "label": "M38_inner_product_drops_test_weight",
+   "old": "      (G.elems.length : Int) ^ n * fsum n (fun j => GaussInt.norm (u j) * GaussInt.norm (c j)) := by",
+   "new": "      (G.elems.length : Int) ^ n * fsum n (fun j => GaussInt.norm (c j)) := by",
+   "declaration": "phase_average_inner_product",
+   "kind": "refute"
+  },
+  {
+   "label": "M39_hadamard_square_entry_wrong",
+   "old": "mv hadamard (fun _ => 1) i = if i.val = 0 then 4 else 0) ∧",
+   "new": "mv hadamard (fun _ => 1) i = if i.val = 0 then 2 else 0) ∧",
+   "declaration": "hadamard_not_descends",
+   "kind": "decide"
+  },
+  {
+   "label": "M40_ones_map_not_cross_descent",
+   "old": "    DescendsCross onesMat ∧ ¬ RowSparse onesMat ∧ ¬ DescendsRay onesMat := by",
+   "new": "    ¬ DescendsCross onesMat ∧ ¬ RowSparse onesMat ∧ ¬ DescendsRay onesMat := by",
+   "declaration": "onesMat_descendsCross_not_rowSparse",
+   "kind": "refute"
+  },
+  {
+   "label": "M41_i_twist_not_separating",
+   "old": "    GaussInt.norm (mvG M (pairVecG 0 1 ⟨1, 0⟩ ⟨0, 1⟩) 0) ≠",
+   "new": "    GaussInt.norm (mvG M (pairVecG 0 1 ⟨1, 0⟩ ⟨0, 1⟩) 0) =",
+   "declaration": "i_twist_needed",
+   "kind": "decide"
+  },
+  {
+   "label": "M42_bad_lump_lumpable",
+   "old": "theorem badLump_not_lumpable : ¬ Lumpable badLump badReports := by",
+   "new": "theorem badLump_not_lumpable : Lumpable badLump badReports := by",
+   "declaration": "badLump_not_lumpable",
+   "kind": "refute"
+  }
+ ],
+ "refutations": [
+  {
+   "label": "M7_projective_descent_without_zero_point",
+   "lean": "\nexample (H : ∀ {m n : Nat} (M : Fin m → Fin n → Int), DescendsCross M ↔ RowSparse M) :\n    False :=\n  onesMat_descendsCross_not_rowSparse.2.1 ((H onesMat).1 onesMat_descendsCross_not_rowSparse.1)\n"
+  },
+  {
+   "label": "M8_l1_contraction_drops_positivity",
+   "lean": "\nexample (H : ∀ {m n : Nat} (T : Fin m → Fin n → Int) (d : Int)\n    (hcol : ∀ j, fsum m (fun i => T i j) = d) (x : Fin n → Int),\n    fsum m (fun i => iabs (mv T x i)) ≤ d * fsum n (fun j => iabs (x j))) : False :=\n  absurd (H (m := 1) (n := 1) (fun _ _ => -1) (-1) (by decide) (fun _ => 1)) (by decide)\n"
+  },
+  {
+   "label": "M9_l1_locus_sum_not_product",
+   "lean": "\nexample (H : ∀ (n : Nat) (x y : Fin n → Int),\n    fsum n (fun i => iabs (x i + y i)) = fsum n (fun i => iabs (x i)) + fsum n (fun i => iabs (y i)) ↔\n      ∀ i, 0 ≤ x i + y i) : False :=\n  absurd ((H 1 (fun _ => -1) (fun _ => -1)).1 (by decide) 0) (by decide)\n"
+  },
+  {
+   "label": "M10_rays_drop_nonzero_total",
+   "lean": "\nexample (H : ∀ {n : Nat} (x y : Fin n → Int) (hx : ∀ j, 0 ≤ x j)\n    (hy : ∀ j, 0 ≤ y j) (hsy : fsum n y ≠ 0),\n    CrossEq x y ↔ ∃ a b : Int, 0 < a ∧ 0 < b ∧ ∀ j, a * x j = b * y j) : False := by\n  obtain ⟨a, b, _, hb, h⟩ := (H (n := 1) (fun _ => 0) (fun _ => 1) (by decide) (by decide)\n    (by decide)).1 (by unfold CrossEq; decide)\n  have e := h 0\n  simp only [Int.mul_zero, Int.mul_one] at e\n  omega\n"
+  },
+  {
+   "label": "M11_equal_totals_drop_nonzero",
+   "lean": "\nexample (H : ∀ {n : Nat} (x y : Fin n → Int) (h : CrossEq x y)\n    (ht : fsum n x = fsum n y) (j : Fin n), x j = y j) : False :=\n  absurd (H (n := 2) (fun j => if j.val = 0 then 1 else -1) (fun j => if j.val = 0 then 2 else -2)\n    (by unfold CrossEq; decide) (by decide) 0) (by decide)\n"
+  },
+  {
+   "label": "M12_population_composition_drops_sparsity",
+   "lean": "\nexample (H : ∀ {m k n : Nat} (B : Fin m → Fin k → Int) (A : Fin k → Fin n → Int)\n    (j : Fin m) (i : Fin n), popK (mmul B A) j i = mmul (popK B) (popK A) j i) : False :=\n  hadamard_population_composition_fails.2.2.1 (H hadamard hadamard 0 1)\n"
+  },
+  {
+   "label": "M13_phase_readout_extra_factor",
+   "lean": "\nexample (H : ∀ (G : PhaseList) (n : Nat) (a : Fin n → GaussInt),\n    fnSum G.elems n (fun g => phasedNorm g a) =\n      (G.elems.length : Int) ^ (n + 1) * fsum n (fun j => GaussInt.norm (a j))) : False :=\n  absurd (H mu2 1 (fun _ => ⟨1, 0⟩)) (by decide)\n"
+  },
+  {
+   "label": "M14_weak_decoherence_drops_condition",
+   "lean": "\nexample (H : ∀ (m : Nat) (D : Fin m → Fin m → GaussInt) (c : Fin m → Int),\n    fsum m (fun j => fsum m (fun k => c j * c k * (D j k).re)) =\n      fsum m (fun j => c j * c j * (D j j).re)) : False :=\n  absurd (H 2 (fun _ _ => ⟨1, 0⟩) (fun _ => 1)) (by decide)\n"
+  },
+  {
+   "label": "M15_rademacher_extra_factor",
+   "lean": "\nexample (H : ∀ (n : Nat) (A : Fin n → Int),\n    fnSum signs n (fun s => fsum n (fun j => s j * A j) * fsum n (fun j => s j * A j)) =\n      2 ^ (n + 1) * fsum n (fun j => A j * A j)) : False :=\n  absurd (H 1 (fun _ => 1)) (by decide)\n"
+  },
+  {
+   "label": "M16_mixture_drops_column_sums",
+   "lean": "\nexample (H : ∀ {m n : Nat} (T : Fin m → Fin n → Int) (d : Int) (i0 : Fin m) (j0 : Fin n),\n    fnSum (finList m) n (fun f => funWeight T f * (if f j0 = i0 then 1 else 0)) * d =\n      T i0 j0 * d ^ n) : False :=\n  absurd (H (m := 1) (n := 2) (fun _ _ => 1) 2 0 0) (by decide)\n"
+  },
+  {
+   "label": "M17_residual_drops_hermitian",
+   "lean": "\nexample (H : ∀ (m : Nat) (D : Fin m → Fin m → GaussInt) (c : Fin m → Int),\n    fsum m (fun j => fsum m (fun k => c j * c k * (D j k).re)) -\n        fsum m (fun j => c j * c j * (D j j).re) =\n      upperSum m (fun j k => c j * c k * (D j k).re) +\n        upperSum m (fun j k => c j * c k * (D j k).re) ∧\n    fsum m (fun j => fsum m (fun k => c j * c k * (D j k).im)) = 0) : False :=\n  absurd (H 2 (fun j k => if j = k then ⟨0, 0⟩ else ⟨0, 1⟩) (fun _ => 1)).2 (by decide)\n"
+  },
+  {
+   "label": "M18_tensor_instability_drops_nonzero",
+   "lean": "\nexample (H : ∀ (b b' : Int) (hb' : b' ≠ 0),\n    (GaussInt.mul ⟨0, b⟩ ⟨0, b'⟩).re = - (b * b') ∧\n    (GaussInt.mul ⟨0, b⟩ ⟨0, b'⟩).re ≠ 0) : False :=\n  (H 0 1 (by decide)).2 (by decide)\n"
+  },
+  {
+   "label": "M19_squares_always_descend",
+   "lean": "\nexample (H : ∀ {m n : Nat} (M : Fin m → Fin n → Int), DescendsSq M) : False :=\n  hadamard_not_descends.2.2.2 (H hadamard)\n"
+  },
+  {
+   "label": "M20_gaussian_always_descends",
+   "lean": "\nexample (H : ∀ {m n : Nat} (M : Fin m → Fin n → GaussInt), DescendsG M) : False := by\n  have := (descendsG_iff_rowSparseG (fun (_ : Fin 1) (_ : Fin 2) => (⟨1, 0⟩ : GaussInt))).1 (H _)\n    0 0 1 (by decide) (by decide)\n  exact absurd this (by decide)\n"
+  },
+  {
+   "label": "M21_always_lumpable_descent",
+   "lean": "\nexample (H : ∀ {N R : Nat} (M : Fin N → Fin N → Int) (r : Fin N → Fin R), ∃ T, DescendsTo M r T) :\n    False :=\n  badLump_not_lumpable ((descends_iff_lumpable badLump badReports).1 (H badLump badReports))\n"
+  },
+  {
+   "label": "M22_dephasing_keeps_off_diagonal",
+   "lean": "\nexample (H : ∀ (G : PhaseList) (n : Nat) (rho : Fin n → Fin n → GaussInt) (j k : Fin n),\n    fnSum G.elems n (fun g => (dconj g rho j k).re) = (G.elems.length : Int) ^ n * (rho j k).re ∧\n    fnSum G.elems n (fun g => (dconj g rho j k).im) =\n      (if j = k then (G.elems.length : Int) ^ n * (rho j k).im else 0)) : False :=\n  absurd (H mu2 2 (fun _ _ => ⟨1, 0⟩) 0 1).1 (by decide)\n"
+  },
+  {
+   "label": "M23_forget_law_doubled",
+   "lean": "\nexample (H : ∀ {A B X Y Z : Nat} (K : Fin A → Fin Y → Fin X → Int)\n    (L : Fin B → Fin Z → Fin Y → Int) (z : Fin Z) (x : Fin X),\n    forgetCompose K L z x = 2 * mmul (forget L) (forget K) z x) : False :=\n  absurd (H (A := 1) (B := 1) (X := 1) (Y := 1) (Z := 1) (fun _ _ _ => 1) (fun _ _ _ => 1) 0 0)\n    (by decide)\n"
+  },
+  {
+   "label": "M24_signed_bound_one_negative_mass",
+   "lean": "\nexample (H : ∀ {N : Nat} (w f : Fin N → Int) (B : Int) (hf : ∀ i, iabs (f i) ≤ B),\n    iabs (fsum N (fun i => w i * f i)) ≤ B * (fsum N w + negMass w)) : False :=\n  absurd (H (N := 2) (fun i => if i.val = 0 then 1 else -1) (fun i => if i.val = 0 then 1 else -1) 1\n    (by decide)) (by decide)\n"
+  },
+  {
+   "label": "M25_signed_bound_drops_sup_bound",
+   "lean": "\nexample (H : ∀ {N : Nat} (w f : Fin N → Int) (B : Int),\n    iabs (fsum N (fun i => w i * f i)) ≤ B * (fsum N w + (negMass w + negMass w))) : False :=\n  absurd (H (N := 1) (fun _ => 1) (fun _ => 1) 0) (by decide)\n"
+  },
+  {
+   "label": "M26_unit_factor_drops_zero_clause",
+   "lean": "\nexample (H : ∀ (psi phi : GaussInt), GaussInt.norm psi = GaussInt.norm phi ↔\n      ∃ z : GaussInt, GaussInt.norm z = GaussInt.norm phi * GaussInt.norm phi ∧\n        psi.re * GaussInt.norm phi = (GaussInt.mul z phi).re ∧\n        psi.im * GaussInt.norm phi = (GaussInt.mul z phi).im) : False :=\n  absurd ((H ⟨1, 0⟩ ⟨0, 0⟩).2 ⟨⟨0, 0⟩, by decide, by decide, by decide⟩) (by decide)\n"
+  },
+  {
+   "label": "M27_weights_total_drops_column_sums",
+   "lean": "\nexample (H : ∀ {m n : Nat} (T : Fin m → Fin n → Int) (d : Int),\n    fnSum (finList m) n (fun f => funWeight T f) = d ^ n) : False :=\n  absurd (H (m := 1) (n := 1) (fun _ _ => 1) 0) (by decide)\n"
+  },
+  {
+   "label": "M28_local_instrument_drops_mass",
+   "lean": "\nexample (H : ∀ {A Y X W : Nat} (K : Fin A → Fin Y → Fin X → Int) (d : Int)\n    (p : Fin X → Fin W → Int) (w : Fin W),\n    fsum A (fun a => fsum Y (fun y => mmul (K a) p y w)) = d * fsum X (fun x => p x w)) : False :=\n  absurd (H (A := 1) (Y := 1) (X := 1) (W := 1) (fun _ _ _ => 1) 0 (fun _ _ => 1) 0) (by decide)\n"
+  },
+  {
+   "label": "M29_l1_contraction_drops_column_sums",
+   "lean": "\nexample (H : ∀ {m n : Nat} (T : Fin m → Fin n → Int) (d : Int)\n    (hT : ∀ i j, 0 ≤ T i j) (x : Fin n → Int),\n    fsum m (fun i => iabs (mv T x i)) ≤ d * fsum n (fun j => iabs (x j))) : False :=\n  absurd (H (m := 1) (n := 1) (fun _ _ => 1) 0 (by decide) (fun _ => 1)) (by decide)\n"
+  },
+  {
+   "label": "M30_rays_drop_nonnegativity",
+   "lean": "\nexample (H : ∀ {n : Nat} (x y : Fin n → Int) (hsx : fsum n x ≠ 0) (hsy : fsum n y ≠ 0),\n    CrossEq x y ↔ ∃ a b : Int, 0 < a ∧ 0 < b ∧ ∀ j, a * x j = b * y j) : False := by\n  obtain ⟨a, b, ha, hb, h⟩ := (H (n := 1) (fun _ => 1) (fun _ => -1) (by decide) (by decide)).1\n    (by unfold CrossEq; decide)\n  have e := h 0\n  simp only [Int.mul_one, Int.mul_neg] at e\n  omega\n"
+  },
+  {
+   "label": "M31_forgetting_drops_positivity",
+   "lean": "\nexample (H : ∀ {N R O : Nat} (M : Fin O → Fin N → Fin N → Int)\n    (r : Fin N → Fin R) (d : Int) (hl : ∀ o, Lumpable (M o) r)\n    (hmass : ∀ x, fsum O (fun o => fsum N (fun y => M o x y)) = d),\n    (∀ o, DescendsTo (M o) r (lumpT (M o) r)) ∧\n    (∀ l k, 0 ≤ fsum O (fun o => lumpT (M o) r l k)) ∧\n    ∀ x, fsum R (fun k => fsum O (fun o => lumpT (M o) r (r x) k)) = d) : False :=\n  absurd ((H (O := 1) (fun _ => shear) (fun x : Fin 2 => x) 1\n    (fun _ => by unfold Lumpable; decide) (by decide)).2.1 0 1) (by decide)\n"
+  },
+  {
+   "label": "M32_forgetting_drops_lumpability",
+   "lean": "\nexample (H : ∀ {N R O : Nat} (M : Fin O → Fin N → Fin N → Int)\n    (r : Fin N → Fin R) (d : Int) (hpos : ∀ o x k, 0 ≤ blockRow (M o) r x k)\n    (hmass : ∀ x, fsum O (fun o => fsum N (fun y => M o x y)) = d),\n    (∀ o, DescendsTo (M o) r (lumpT (M o) r)) ∧\n    (∀ l k, 0 ≤ fsum O (fun o => lumpT (M o) r l k)) ∧\n    ∀ x, fsum R (fun k => fsum O (fun o => lumpT (M o) r (r x) k)) = d) : False :=\n  badLump_not_lumpable ((descends_iff_lumpable badLump badReports).1\n    ⟨_, (H (O := 1) (fun _ => badLump) badReports 1 (by decide) (by decide)).1 0⟩)\n"
+  },
+  {
+   "label": "M33_markov_descent_drops_positivity",
+   "lean": "\nexample (H : ∀ {N R : Nat} (M : Fin N → Fin N → Int) (r : Fin N → Fin R),\n    (∃ T, DescendsTo M r T ∧ ∀ l k, 0 ≤ T l k) ↔ Lumpable M r) : False := by\n  obtain ⟨T, hT, hpos⟩ := (H shear (fun x : Fin 2 => x)).2 (by unfold Lumpable; decide)\n  have e : blockRow shear (fun x : Fin 2 => x) 0 1 = T 0 1 :=\n    blockRow_of_descends shear (fun x : Fin 2 => x) T hT 0 1\n  have h3 : blockRow shear (fun x : Fin 2 => x) 0 1 = -1 := by decide\n  have h2 := hpos 0 1\n  omega\n"
+  },
+  {
+   "label": "M37_population_action_without_squares",
+   "lean": "\nexample (H : ∀ {m n : Nat} (A : Fin m → Fin n → Int) (p : Fin n → Int) (j : Fin m),\n    mmul (mmul A (diagM p)) (transposeM A) j j = mv A p j) : False :=\n  absurd (H (m := 1) (n := 1) (fun _ _ => 2) (fun _ => 1) 0) (by decide)\n"
+  },
+  {
+   "label": "M38_inner_product_drops_test_weight",
+   "lean": "\nexample (H : ∀ (G : PhaseList) (n : Nat) (u c : Fin n → GaussInt),\n    fnSum G.elems n (fun g => phasedNorm g (fun j => GaussInt.mul (GaussInt.conj (u j)) (c j))) =\n      (G.elems.length : Int) ^ n * fsum n (fun j => GaussInt.norm (c j))) : False :=\n  absurd (H mu2 1 (fun _ => ⟨2, 0⟩) (fun _ => ⟨1, 0⟩)) (by decide)\n"
+  },
+  {
+   "label": "M40_ones_map_not_cross_descent",
+   "lean": "\nexample (H : ¬ DescendsCross onesMat ∧ ¬ RowSparse onesMat ∧ ¬ DescendsRay onesMat) : False :=\n  H.1 onesMat_descendsCross_not_rowSparse.1\n"
+  },
+  {
+   "label": "M42_bad_lump_lumpable",
+   "lean": "\nexample (H : Lumpable badLump badReports) : False := badLump_not_lumpable H\n"
+  }
+ ]
+}

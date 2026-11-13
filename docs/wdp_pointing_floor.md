@@ -5,12 +5,12 @@ Receipt: `docs/wdp_pointing_floor_verification.json` (41 theorems; 29 use no axi
 `propext` only, all of those through `decide` on `Fin 2` or `Fin 3` or through `D_iff_ne`).
 The checker's allowed set for this module is `propext` alone, so a later use of `Quot.sound`
 fails the receipt.
-Mutations: `tests/test_pointing_floor_mutations.py` (37 statement mutants that must fail to
+Mutations: `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs` (37 statement mutants that must fail to
 compile; each mutated statement is also refuted inside the mutant by a named counterexample,
 and a witness that uses a placeholder is rejected).
-Finite check: `scripts/check_pointing_floor.py`, label FINITE_COMPUTATION, with
-`tests/test_check_pointing_floor.py`. It enumerates relations, maps, quivers and partner maps
-on carriers of size at most 3 in Python, independently of Lean.
+Finite check: `code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs`, label FINITE_COMPUTATION, with
+`code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs`. It enumerates relations, maps, quivers and partner maps
+on carriers of size at most 3 in Rust, independently of Lean.
 
 Source: sections C, D and F of `research/involution_primitive/WirPrimitiveChecks.lean` and
 its statement `k5_padoa`, the check file of

@@ -16,12 +16,13 @@ lean_module: "WitnessedDifference.GuardedHistoryCoherence"
 lean_theorems:
   - "WitnessedDifference.GuardedHistoryCoherence.helper_swap_preserves_run"
   - "WitnessedDifference.GuardedHistoryCoherence.run_cons_some"
-python_oracle: "code/python/src/wdp/genesis_bridges/history_coherence.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/genesis_bridges/history_coherence.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
-  unit: "code/python/tests/unit/test_genesis_bridges_unit.py"
-  integration: "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  unit: "code/rust/tests/port/genesis_bridges.rs"
+  integration: "code/rust/tests/port/genesis_bridges.rs"
+  e2e: "code/rust/tests/port/genesis_bridges.rs"
+  mutation: "code/rust/tests/port/genesis_bridges.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

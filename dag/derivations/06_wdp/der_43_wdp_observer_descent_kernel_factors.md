@@ -28,12 +28,13 @@ lean_theorems:
   - "constrained_glue_iff_union_admissible"
   - "equality_constraint_countermodel_compatible"
   - "equality_constraint_countermodel_no_global"
-python_oracle: "code/python/src/wdp/standalone_calculi/observer_descent.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/observer_descent.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
-  unit: "code/python/tests/unit/test_standalone_calculi_unit.py"
-  integration: "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  unit: "code/rust/tests/port/standalone_calculi.rs"
+  integration: "code/rust/tests/port/standalone_calculi.rs"
+  e2e: "code/rust/tests/port/standalone_calculi.rs"
+  mutation: "code/rust/tests/port/standalone_calculi.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

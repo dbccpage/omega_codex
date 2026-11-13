@@ -1,0 +1,759 @@
+{
+ "der_lean_module_bindings": {
+  "PrimitiveDifference": {
+   "python_oracle": "code/python/src/wdp/genesis_and_sn.py",
+   "unit": "code/python/tests/unit/test_genesis_and_sn_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "TorsorAndOperations": {
+   "python_oracle": "code/python/src/wdp/genesis_and_sn.py",
+   "unit": "code/python/tests/unit/test_genesis_and_sn_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "MirrorNonIdentification": {
+   "python_oracle": "code/python/src/wdp/genesis_and_sn.py",
+   "unit": "code/python/tests/unit/test_genesis_and_sn_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "ZeroEquivalence": {
+   "python_oracle": "code/python/src/wdp/genesis_and_sn.py",
+   "unit": "code/python/tests/unit/test_genesis_and_sn_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "MinimalSeparation": {
+   "python_oracle": "code/python/src/wdp/genesis_and_sn.py",
+   "unit": "code/python/tests/unit/test_genesis_and_sn_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "InternalMetatheory": {
+   "python_oracle": "code/python/src/wdp/genesis_and_sn.py",
+   "unit": "code/python/tests/unit/test_genesis_and_sn_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "ProfilePreorderAndGenerator": {
+   "python_oracle": "code/python/src/wdp/genesis_and_sn.py",
+   "unit": "code/python/tests/unit/test_genesis_and_sn_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "OccurrenceLadder": {
+   "python_oracle": "code/python/src/wdp/genesis_and_sn.py",
+   "unit": "code/python/tests/unit/test_genesis_and_sn_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "RetentionAndRefusal": {
+   "python_oracle": "code/python/src/wdp/sameness_and_refinement.py",
+   "unit": "code/python/tests/unit/test_sameness_and_refinement_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.FiniteDistinction": {
+   "python_oracle": "code/python/src/wdp/sameness_and_refinement.py",
+   "unit": "code/python/tests/unit/test_sameness_and_refinement_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "LocalGlobalObstruction": {
+   "python_oracle": "code/python/src/wdp/obstruction.py",
+   "unit": "code/python/tests/unit/test_obstruction_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "AdmissionReplay": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.WdpBatch9": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.WdpBatch10": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.WdpBatch11": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.WdpBatch12": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.WdpBatch13": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "OmegaCodex.Core": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "OmegaCodex.Recovery": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "OmegaCodex.Bridge": {
+   "python_oracle": "code/python/src/wdp/chapters/ch22_synthesis_calculus.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.BehavioralQuotient": {
+   "python_oracle": "code/python/src/wdp/chapters/ch03_symmetry_retention.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_01_to_05_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.Obstruction": {
+   "python_oracle": "code/python/src/wdp/chapters/ch04_cochains_quotients.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_01_to_05_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.CountingCost": {
+   "python_oracle": "code/python/src/wdp/chapters/ch08_multiplicity_weight.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_06_to_11_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.CountingFailure": {
+   "python_oracle": "code/python/src/wdp/chapters/ch08_multiplicity_weight.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_06_to_11_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.ReadoutPlurality": {
+   "python_oracle": "code/python/src/wdp/chapters/ch08_multiplicity_weight.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_06_to_11_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.BookkeepingObstruction": {
+   "python_oracle": "code/python/src/wdp/chapters/ch08_multiplicity_weight.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_06_to_11_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.TwoMoves": {
+   "python_oracle": "code/python/src/wdp/chapters/ch08_multiplicity_weight.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_06_to_11_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.LocalCompatibility": {
+   "python_oracle": "code/python/src/wdp/chapters/ch11_intersubjective_descent.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_06_to_11_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.DiscreteGaussBonnet": {
+   "python_oracle": "code/python/src/wdp/discrete_gauge_and_topology.py",
+   "unit": "code/python/tests/unit/test_discrete_gauge_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.FiniteWindowObstruction": {
+   "python_oracle": "code/python/src/wdp/discrete_gauge_and_topology.py",
+   "unit": "code/python/tests/unit/test_discrete_gauge_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.HigherSimplicialCohomology": {
+   "python_oracle": "code/python/src/wdp/discrete_gauge_and_topology.py",
+   "unit": "code/python/tests/unit/test_discrete_gauge_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.BridgeObligationReductions": {
+   "python_oracle": "code/python/src/wdp/chapters/ch21_open_obligations.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.GaussianIntQuantumReadout": {
+   "python_oracle": "code/python/src/wdp/quantum_foundations.py",
+   "unit": "code/python/tests/unit/test_quantum_foundations_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.FunctionalClassification": {
+   "python_oracle": "code/python/src/wdp/witness.py",
+   "unit": "code/python/tests/unit/test_witness_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  },
+  "WitnessedDifference.TrotterCharPoly": {
+   "python_oracle": "code/python/src/wdp/quantum_supplements/trotter_poly.py",
+   "unit": "code/python/tests/unit/test_quantum_supplements_unit.py",
+   "integration": "code/python/tests/integration/test_m5_quantum_supplements_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_quantum_state_discrimination.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_float_firewall_mutations.py"
+  },
+  "WitnessedDifference.GenesisConstruction": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/genesis_construction.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.Source25PairTransport": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/source25_transport.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.GuardedHistoryCoherence": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/history_coherence.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.OriginalGenesisObserver": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/original_observer.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.PrimitiveAdmissionFloor": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/primitive_floor.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.PrimitiveContextFloor": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/context_floor.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.RootGaugeNormalization": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/root_gauge.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.GuardedScheduleTopology": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/schedule_topology.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.FoundationalBridges": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/foundational_bridges.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.ObserverAdapterCompleteness": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/adapter_completeness.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.MarkedGaugeTransport": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/marked_gauge.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.SelfReferenceBridges": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/self_reference.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.AdmissionCount": {
+   "python_oracle": "code/python/src/wdp/genesis_bridges/admission_count.py",
+   "unit": "code/python/tests/unit/test_genesis_bridges_unit.py",
+   "integration": "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.GenerativeHistoryCompression": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/generative_history.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.RelationalRetention": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/relational_retention.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.RetentionChoices": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/retention_choices.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.CochainTransport": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/cochain_transport.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.ContextReflection": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/context_reflection.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.FaithfulRepresentation": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/faithful_rep.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.ObserverDescent": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/observer_descent.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.SparseChainTransportBounds": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/sparse_chain.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.AdditiveTensorCompletion": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/additive_tensor.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.DaggerObserverPairing": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/dagger_pairing.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.ComplexTensorBalancing": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/complex_balancing.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.MeronThermoLimitConstants": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/meron_thermo.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.FiniteConstraintRepresentation": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/finite_constraint.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.DyadicPresentation": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/dyadic_presentation.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  },
+  "WitnessedDifference.BalancePreservingEdits": {
+   "python_oracle": "code/python/src/wdp/standalone_calculi/balance_edits.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  }
+ },
+ "new_24_specs": [
+  {
+   "id": "TFQ-0679",
+   "code": "PO-CAQD-ERROR-BOUND",
+   "title_slug": "caqd-certified-tolerance-and-refinement-monotonicity",
+   "stage": "03_finite_obstruction",
+   "lean_module": "ProjectionObstruction.CAQD.ErrorBound",
+   "python_oracle": "code/python/src/po/caqd.py",
+   "unit": "code/python/tests/unit/test_po_caqd_unit.py",
+   "integration": "code/python/tests/integration/test_cross_language_parity.py",
+   "e2e": "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Certified Adaptive Quantum Dynamics (CAQD) step error accumulation bounds and monotonic refinement certificates over finite discrete time grids."
+  },
+  {
+   "id": "TFQ-0680",
+   "code": "PO-CAQD-LOCAL-DECOMPOSITION",
+   "title_slug": "caqd-trajectory-residual-edge-sum-decomposition",
+   "stage": "03_finite_obstruction",
+   "lean_module": "ProjectionObstruction.CAQD.LocalDecomposition",
+   "python_oracle": "code/python/src/po/caqd.py",
+   "unit": "code/python/tests/unit/test_po_caqd_unit.py",
+   "integration": "code/python/tests/integration/test_cross_language_parity.py",
+   "e2e": "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Local edge-sum decomposition of trajectory residuals and non-negative certificate margins in Certified Adaptive Quantum Dynamics."
+  },
+  {
+   "id": "TFQ-0681",
+   "code": "PO-CAQD-SHORT-TIME-RATE",
+   "title_slug": "caqd-single-step-and-leading-linear-short-time-rate",
+   "stage": "03_finite_obstruction",
+   "lean_module": "ProjectionObstruction.CAQD.ShortTimeRate",
+   "python_oracle": "code/python/src/po/caqd.py",
+   "unit": "code/python/tests/unit/test_po_caqd_unit.py",
+   "integration": "code/python/tests/integration/test_cross_language_parity.py",
+   "e2e": "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Short-time linear rate alignment between single-step trajectory residuals and summed local edge defect rates."
+  },
+  {
+   "id": "TFQ-0682",
+   "code": "PO-CURVATURE-REGGE-BIANCHI",
+   "title_slug": "discrete-regge-bianchi-identity-and-flat-system",
+   "stage": "03_finite_obstruction",
+   "lean_module": "ProjectionObstruction.Curvature.ReggeBianchi",
+   "python_oracle": "code/python/src/po/relational_spacetime.py",
+   "unit": "code/python/tests/unit/test_po_relational_spacetime_unit.py",
+   "integration": "code/python/tests/integration/test_cross_language_parity.py",
+   "e2e": "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Unconditional discrete Regge-Bianchi conservation identity and flat hinge system characterization on finite simplicial complexes."
+  },
+  {
+   "id": "TFQ-0683",
+   "code": "PO-CURVATURE-SU2-CURVATURE",
+   "title_slug": "discrete-su2-quaternion-holonomy-and-plaquette-curvature",
+   "stage": "03_finite_obstruction",
+   "lean_module": "ProjectionObstruction.Curvature.SU2Curvature",
+   "python_oracle": "code/python/src/po/relational_spacetime.py",
+   "unit": "code/python/tests/unit/test_po_relational_spacetime_unit.py",
+   "integration": "code/python/tests/integration/test_cross_language_parity.py",
+   "e2e": "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Discrete quaternion group algebra and gauge-invariant trace of oriented plaquette holonomy loops."
+  },
+  {
+   "id": "TFQ-0684",
+   "code": "PO-FACTORIZATION-EVAL-AUTH-FACTOR",
+   "title_slug": "evaluator-authorization-boundary-factorization-obstruction",
+   "stage": "03_finite_obstruction",
+   "lean_module": "ProjectionObstruction.Factorization.EvalAuthFactor",
+   "python_oracle": "code/python/src/po/covering_edge.py",
+   "unit": "code/python/tests/unit/test_po_covering_edge_unit.py",
+   "integration": "code/python/tests/integration/test_cross_language_parity.py",
+   "e2e": "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Separation and factorization obstruction between passive evaluator readout kernels and administrative authorization boundaries."
+  },
+  {
+   "id": "TFQ-0685",
+   "code": "PO-HIGHER-CELL-THEOREM42-ISOLATION",
+   "title_slug": "higher-cell-tangent-isolation-and-local-projector-support",
+   "stage": "03_finite_obstruction",
+   "lean_module": "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+   "python_oracle": "code/python/src/po/higher_cell.py",
+   "unit": "code/python/tests/unit/test_po_higher_cell_unit.py",
+   "integration": "code/python/tests/integration/test_cross_language_parity.py",
+   "e2e": "code/python/tests/e2e/test_e2e_po000_full_lifecycle.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Higher-cell tangent isolation and support locality of degree-k cochain projectors on finite cellular complexes."
+  },
+  {
+   "id": "TFQ-0686",
+   "code": "WDP-CH18-CLASSICAL-CORNER-KERNELS",
+   "title_slug": "classical-corner-stochastic-preservation-and-signed-witness",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.ClassicalCorner",
+   "python_oracle": "code/python/src/wdp/chapters/ch18_quantum_audit.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Equivalence between column-stochastic matrices and probability simplex preservation, contrasted with signed quasi-bistochastic kernels."
+  },
+  {
+   "id": "TFQ-0687",
+   "code": "WDP-CH18-CLASSICAL-PACKAGE-CLOSURE",
+   "title_slug": "classical-package-markov-composition-and-lumpability",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.ClassicalPackage",
+   "python_oracle": "code/python/src/wdp/chapters/ch18_quantum_audit.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Closure of classical Markov transition kernels under identity, composition, and intertwined coarse-graining."
+  },
+  {
+   "id": "TFQ-0688",
+   "code": "WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY",
+   "title_slug": "composition-local-recoverability-and-witness-non-transitivity",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.Composition",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Equivalence of local recoverability and injectivity on finite presentations, alongside explicit countermodels for composition preservation."
+  },
+  {
+   "id": "TFQ-0689",
+   "code": "WDP-CORE-FINITE-CARRIER-PRIMITIVES",
+   "title_slug": "wdp-core-finite-carrier-swap-and-summation-primitives",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.Core",
+   "python_oracle": "code/python/src/wdp/core.py",
+   "unit": "code/python/tests/unit/test_core_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Core finite-carrier involutions, distinctness witnesses, and integer summation primitives for Witnessed Difference modules."
+  },
+  {
+   "id": "TFQ-0690",
+   "code": "WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS",
+   "title_slug": "empirical-model-marginal-compatibility-and-chsh-separation",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.EmpiricalModel",
+   "python_oracle": "code/python/src/wdp/chapters/ch19_unpaid_interfaces.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Global table marginalization, no-signaling compatibility, and algebraic CHSH separation between deterministic local models and PR-box tables."
+  },
+  {
+   "id": "TFQ-0691",
+   "code": "WDP-STANDALONE-EXECUTABLE-REASONING",
+   "title_slug": "executable-reasoning-boolean-horn-derivations-and-soundness",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.ExecutableReasoning",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py",
+   "description": "Decidable step checker and replay soundness for finite Horn-clause derivations with explicit premise references."
+  },
+  {
+   "id": "TFQ-0692",
+   "code": "WDP-STANDALONE-GENESIS-INCIDENCE",
+   "title_slug": "genesis-incidence-oriented-triangle-nilpotence-and-cycle-span",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.GenesisIncidence",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py",
+   "description": "Oriented incidence boundary matrices on the elementary triangle, establishing d1 o d2 = 0 and rank-2 column span."
+  },
+  {
+   "id": "TFQ-0693",
+   "code": "WDP-CORE-HISTORY-DECOMPOSITION",
+   "title_slug": "history-prefix-suffix-decomposition-and-weight-additivity",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.History",
+   "python_oracle": "code/python/src/wdp/chapters/ch17_weighted_histories.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_12_to_17_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Exact list prefix-suffix reconstruction and additive step-weight homomorphism across finite event histories."
+  },
+  {
+   "id": "TFQ-0694",
+   "code": "WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION",
+   "title_slug": "instrument-adapter-quadratic-variation-and-calibration-bounds",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.InstrumentAdapter",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Non-negative quadratic variation norms and subadditive error propagation across composed instrument adapters."
+  },
+  {
+   "id": "TFQ-0695",
+   "code": "WDP-CORE-QUANTUM-IMPORTS-AUDIT",
+   "title_slug": "quantum-imports-unforced-structural-assumptions-and-isometries",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.QuantumImports",
+   "python_oracle": "code/python/src/wdp/chapters/ch18_quantum_audit.py",
+   "unit": "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Explicit separation between integer permutation isometries supported by discrete difference and unforced continuum quantum imports."
+  },
+  {
+   "id": "TFQ-0696",
+   "code": "WDP-STANDALONE-REJECTION-REUSE",
+   "title_slug": "rejection-reuse-retraction-chain-and-pullback-soundness",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.RejectionReuse",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py",
+   "description": "Sound pullback reuse of rejection rules across sectioned coarse-to-fine carrier towers and non-retraction counterexamples."
+  },
+  {
+   "id": "TFQ-0697",
+   "code": "WDP-STANDALONE-RELATION-LAWS",
+   "title_slug": "relation-laws-coordinate-retention-and-destructive-overwrite",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.RelationLaws",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py",
+   "description": "Retention of initial coordinates under product state extensions versus information loss under destructive state overwrite."
+  },
+  {
+   "id": "TFQ-0698",
+   "code": "WDP-CORE-ROUTING-PROFILE-REFUSAL",
+   "title_slug": "routing-profile-compatibility-and-refuted-route-separation",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.Routing",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/prime_triad_router.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py",
+   "description": "Separation between unprofiled routes and refuted routes under declared routing profile predicates."
+  },
+  {
+   "id": "TFQ-0699",
+   "code": "WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY",
+   "title_slug": "semiring-transport-distributivity-and-telescoping-holonomy",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.SemiringTransport",
+   "python_oracle": "code/python/src/wdp/cochains.py",
+   "unit": "code/python/tests/unit/test_cochains_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Right-distributivity of finite sums and telescoping triviality of coboundary holonomies on closed loops."
+  },
+  {
+   "id": "TFQ-0700",
+   "code": "WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC",
+   "title_slug": "tolerance-adapter-pseudometric-laws-and-non-transitivity",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.ToleranceAdapter",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_lean_receipt_replay.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
+   "description": "Reflexivity and symmetry of threshold tolerance relations, additive slack composition, and counterexamples to naive transitivity."
+  },
+  {
+   "id": "TFQ-0701",
+   "code": "WDP-STANDALONE-TRANSFER-LAWS",
+   "title_slug": "transfer-laws-observer-lift-compatibility-and-countermodels",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.TransferLaws",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py",
+   "description": "Necessary and sufficient fiber-compatibility conditions for transferring observer answers across quotient maps."
+  },
+  {
+   "id": "TFQ-0702",
+   "code": "WDP-STANDALONE-WITNESSED-REASONING",
+   "title_slug": "witnessed-reasoning-horn-closure-completeness-and-soundness",
+   "stage": "06_wdp",
+   "lean_module": "WitnessedDifference.WitnessedReasoning",
+   "python_oracle": "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+   "unit": "code/python/tests/unit/test_standalone_calculi_unit.py",
+   "integration": "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py",
+   "e2e": "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
+   "mutation": "code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py",
+   "description": "Soundness and completeness of forward Horn-clause derivability relative to least fixed-point models on finite atom sets."
+  }
+ ]
+}

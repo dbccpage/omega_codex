@@ -1,0 +1,12 @@
+//! Repository checks, group 02.
+//!
+//! * [`lean_checker`]: build one scoped Lean module and census the axiom dependencies of
+//!   each of its theorems; compare the result with a reviewed receipt.
+//! * [`trotter`]: exact rational response matrices of the L=4 staggered Trotter cochain.
+//! * [`pyjson`]: a JSON writer with insertion-ordered keys, for receipts.
+//! * [`tempdir`]: a temporary directory removed on drop.
+
+pub mod lean_checker;
+pub mod pyjson;
+pub mod tempdir;
+pub mod trotter;

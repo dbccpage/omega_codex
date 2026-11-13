@@ -1,0 +1,163 @@
+//! Regression tests for dag/tripartite_correspondence_audit.json and .md.
+//!
+//! These compare the stored audit with fixed expected figures and with the node
+//! set of the DAG. They read what the audit records about each node (for
+//! example `receipt_verified`); they do not recompute those fields.
+
+use codex_check_common::{dag, dag_nodes, read_json, repo_path};
+use checks_g09::textscan::first_whole_word_phrase;
+use serde_json::{json, Value};
+use std::collections::BTreeSet;
+
+const JSON_PATH: &str = "dag/tripartite_correspondence_audit.json";
+const MD_PATH: &str = "dag/tripartite_correspondence_audit.md";
+
+const FORBIDDEN_PHRASES: [&str; 21] = [
+    "proves",
+    "prove",
+    "proved",
+    "proving",
+    "guarantees",
+    "mathematically verifies",
+    "fundamentally",
+    "true intelligence",
+    "impossible",
+    "universal",
+    "flawless",
+    "perfectly",
+    "clearly",
+    "obviously",
+    "simply",
+    "merely",
+    "weaponized",
+    "metaphysics",
+    "ontology",
+    "philosophy",
+    "philosophical",
+];
+
+fn audit() -> Value {
+    assert!(repo_path(JSON_PATH).is_file(), "Missing JSON audit artifact at {JSON_PATH}");
+    assert!(repo_path(MD_PATH).is_file(), "Missing Markdown audit artifact at {MD_PATH}");
+    read_json(JSON_PATH).unwrap()
+}
+
+fn id_set(list: &Value) -> BTreeSet<String> {
+    list.as_array().expect("a list").iter().map(|v| v.as_str().expect("an id").to_string()).collect()
+}
+
+#[test]
+fn schema_and_summary_totals() {
+    let audit = audit();
+    assert_eq!(audit["schema_version"], "1.0.0");
+    let summary = &audit["summary"];
+    assert_eq!(summary["total_nodes"], 509);
+    assert_eq!(summary["perfected_count"], 409);
+    assert_eq!(summary["conditionally_perfected_count"], 6);
+    assert_eq!(summary["non_perfected_count"], 94);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 424, "OWED": 75, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 9174);
+    assert_eq!(summary["lean_formalized_total_modules"], 308);
+    assert_eq!(summary["unique_rust_checks"], 250);
+    assert_eq!(summary["facet_counts"]["gated_nodes"], 150);
+    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
+    assert_eq!(summary["rust_verified"], true);
+    // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
+    assert_eq!(summary["rust_files_present"], 653);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 214);
+}
+
+#[test]
+fn node_set_parity_with_dag() {
+    let audit = audit();
+    let dag = dag().unwrap();
+    let dag_ids: BTreeSet<String> = dag_nodes(&dag).iter().map(|n| n["id"].as_str().unwrap().to_string()).collect();
+    let audit_ids: BTreeSet<String> =
+        audit["nodes"].as_array().unwrap().iter().map(|n| n["id"].as_str().unwrap().to_string()).collect();
+    assert_eq!(audit_ids, dag_ids);
+
+    let perfected = id_set(&audit["perfected_nodes"]);
+    let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
+    let non_perfected = id_set(&audit["non_perfected_nodes"]);
+
+    assert_eq!(perfected.len(), 409);
+    assert_eq!(cond_perfected.len(), 6);
+    assert_eq!(non_perfected.len(), 94);
+    let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
+    assert_eq!(union, dag_ids);
+    assert!(perfected.is_disjoint(&cond_perfected));
+    assert!(perfected.is_disjoint(&non_perfected));
+    assert!(cond_perfected.is_disjoint(&non_perfected));
+}
+
+#[test]
+fn conditional_nodes_exact_enumeration() {
+    let expected: BTreeSet<String> =
+        ["DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191"].iter().map(|s| s.to_string()).collect();
+    assert_eq!(id_set(&audit()["conditionally_perfected_nodes"]), expected);
+}
+
+#[test]
+fn non_perfected_derived_baseline() {
+    let audit = audit();
+    let derived_non_perfected: Vec<&str> = audit["nodes"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter(|n| n["bucket"] == "DERIVED" && n["classification"] == "NON_PERFECTED")
+        .map(|n| n["id"].as_str().unwrap())
+        .collect();
+    // DER-20, and the remaining nodes whose only checks are the historical audit/ Python scripts
+    // (legacy_audit_scripts, not run), which have no Rust check yet
+    assert_eq!(
+        derived_non_perfected,
+        ["DER-07","DER-08","DER-10","DER-11","DER-13","DER-14","DER-19","DER-20","DER-24"]
+    );
+}
+
+#[test]
+fn perfected_nodes_have_all_facets_and_zero_bridge_dependencies() {
+    let audit = audit();
+    let perfected = id_set(&audit["perfected_nodes"]);
+    let positive = |v: &Value| v.as_i64().is_some_and(|n| n > 0);
+    let mut seen = 0;
+    for node in audit["nodes"].as_array().unwrap() {
+        let id = node["id"].as_str().unwrap();
+        if !perfected.contains(id) {
+            continue;
+        }
+        seen += 1;
+        assert_eq!(node["classification"], "PERFECTED", "{id}");
+        assert_eq!(node["is_perfected"], true, "{id}");
+        assert_eq!(node["is_conditionally_perfected"], false, "{id}");
+        assert_eq!(node["non_perfection_reasons"], json!([]), "{id}");
+
+        let facets = &node["facets"];
+        assert_eq!(facets["lean_4"]["status"], "VERIFIED", "{id}");
+        assert!(positive(&facets["lean_4"]["theorems_count"]), "{id}");
+        assert_eq!(facets["lean_4"]["receipt_verified"], true, "{id}");
+        assert_eq!(facets["lean_4"]["zero_sorry"], true, "{id}");
+        assert_eq!(facets["lean_4"]["zero_classical_choice"], true, "{id}");
+
+        assert_eq!(facets["mechanization"]["status"], "PRESENT", "{id}");
+        assert!(positive(&facets["mechanization"]["scripts_count"]), "{id}");
+        assert_eq!(facets["mechanization"]["all_scripts_exist"], true, "{id}");
+
+        assert_eq!(facets["prose"]["status"], "DOCUMENTED", "{id}");
+        assert!(positive(&facets["prose"]["doc_files_count"]), "{id}");
+        assert_eq!(facets["prose"]["all_docs_exist"], true, "{id}");
+
+        assert_eq!(node["admissions_and_bridges"]["open_bridge_dependencies"], json!([]), "{id}");
+    }
+    // Every listed id was found among the nodes, so the loop was not empty.
+    assert_eq!(seen, perfected.len());
+}
+
+#[test]
+fn claim_hygiene_zero_forbidden_words() {
+    for path in [JSON_PATH, MD_PATH] {
+        let text = std::fs::read_to_string(repo_path(path)).unwrap();
+        let hit = first_whole_word_phrase(&text, &FORBIDDEN_PHRASES);
+        assert_eq!(hit, None, "Forbidden term found in {path}");
+    }
+}

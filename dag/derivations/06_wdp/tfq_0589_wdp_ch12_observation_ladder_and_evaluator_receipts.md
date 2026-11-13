@@ -15,12 +15,12 @@ lean_module: "WitnessedDifference.Observer"
 lean_theorems:
   - "WitnessedDifference.AcceptedObservation.status_ne_refuse"
   - "WitnessedDifference.acceptance_does_not_entail_authority"
-python_oracle: "code/python/src/wdp/chapters/ch12_observation_ladder.py"
+rust_oracle: "code/rust/src/wdp/chapters/ch12_observation_ladder.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_canonical_chapters_12_to_17_unit.py"
-  integration: "code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_chapter_mutations.py"
+  unit: "code/rust/tests/port/wdp/chapters.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

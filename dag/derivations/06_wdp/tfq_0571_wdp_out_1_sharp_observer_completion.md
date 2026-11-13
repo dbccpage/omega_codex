@@ -20,12 +20,12 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch2.sharp_joint_completion_lower_bound"
   - "WitnessedDifference.WdpBatch2.sharp_joint_gap_identity"
   - "WitnessedDifference.WdpBatch2.sharp_observer_completion_formula_gen_wdp_70"
-python_oracle: "code/python/src/wdp/observer_completion.py"
+rust_oracle: "code/rust/src/wdp/observer_completion.rs"
 test_tiers:
-  unit: "code/python/tests/unit/test_observer_completion_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  unit: "code/rust/tests/port/wdp/modules.rs"
+  integration: "code/rust/tests/port/wdp.rs"
+  e2e: "code/rust/tests/port/wdp.rs"
+  mutation: "code/rust/tests/port/wdp/mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -45,18 +45,27 @@ claim_hygiene: "STRICT_COMPLIANT"
 Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes.
 
 ### 1.2 Formal Mathematical Statement
-Let $R \subseteq C^1$ be the image of realized transitions and let $B_1 = \mathrm{im}(d_0) \subseteq C^1$ be the space of coboundaries. Let $O_0 : R \to W$ be a base observation operator. The joint completion dimension satisfies the sharp formula: $\mathrm{rank}(O_{\mathrm{joint}}) = \dim(R + B_1) - \dim((R \cap B_1) \cap \ker O_0)$. The exact completion gap is given by $\dim(R \cap B_1) - \dim((R \cap B_1) \cap \ker O_0)$.
+In `lean4/WitnessedDifference/WdpBatch2.lean` the results are stated over a supplied package of natural-number dimensions, `CompletionDimensionPackage` (`dimK`, `dimKB`, `dimRK`, `dimRKB`, `dimKL`, `dimRKL` and the row count `m`). It carries inclusion hypotheses and the rank bounds `dimRK - dimRKL ≤ m` and `dimK - dimKL ≤ m`. Here $K = \ker O_0$, $B$ is the repair subspace and $L$ is the kernel of a candidate completion. No subspace is constructed.
+
+- `raw_completion_lower_bound`: if `dimRKL = 0`, then `dimRK ≤ m`.
+- `quotient_completion_lower_bound`: if `dimKL ≤ dimKB`, then `dimK - dimKB ≤ m`.
+- `sharp_joint_completion_lower_bound`: if `dimKL + dimRKB ≤ dimKB`, then `dimK - dimKB + dimRKB ≤ m`.
+- `sharp_joint_gap_identity`: the separate bounds exceed the joint bound by `dimRK - dimRKB`.
+- `sharp_observer_completion_formula_gen_wdp_70`: for $O_0$ on $R \cap B_1$, from `dimRB1K ≤ dimRB1`, the rank bound `dimRB1 - dimRB1K ≤ m` and the attainment hypothesis `hAttained : m = dimRB1 - dimRB1K`, it returns $m = \dim(R \cap B_1) - \dim((R \cap B_1) \cap \ker O_0)$ and `m + dimRB1K = dimRB1`. It assumes attainment. It does not establish that an optimal completion exists.
+
+### 1.2a Discrepancy record (2026-11-13)
+The previous version of this section and of the DAG statement read: "The joint completion dimension satisfies the sharp formula: $\mathrm{rank}(O_{\mathrm{joint}}) = \dim(R + B_1) - \dim((R \cap B_1) \cap \ker O_0)$. The exact completion gap is given by $\dim(R \cap B_1) - \dim((R \cap B_1) \cap \ker O_0)$." The $\dim(R + B_1)$ formula is not the conclusion of any cited theorem. It is kept here as an unsupported claim. The second formula matches `sharp_observer_completion_formula_gen_wdp_70` only under its attainment hypothesis. The historical dimension theory is not repaired here. The Rust in `code/rust/src/presentation/observers/histories.rs` mirrors the Lean statements above, not the previous formula.
 
 ### 1.3 Admitted Structural Imports
 - **Admitted**: Finite-dimensional vector spaces and linear observation maps over $\mathbb{Q}$.
 
 ### 1.4 Governing Obligation
-Establish exact dimensional formula for joint observer completion without rank approximations.
+Lower bounds on the rows of a completion, and an attained formula, over a supplied dimension package.
 
 ### 1.5 Claim Hygiene Scope
-1. **What it supports**: The exact rational dimension formula for joint observer completion across linear subspace intersections.
+1. **What it supports**: Natural-number inequalities and one attained identity over a supplied dimension package with stated hypotheses.
 2. **What it does not support**: Nonlinear manifold completion or asymptotic infinite-dimensional observer algebras.
-3. **The narrowest defensible claim**: Joint completion dimension equals $\dim(R + B_1) - \dim((R \cap B_1) \cap \ker O_0)$.
+3. **The narrowest defensible claim**: Under its hypotheses, `sharp_joint_completion_lower_bound` gives `dimK - dimKB + dimRKB ≤ m`, and under `hAttained` the observer formula gives $m = \dim(R \cap B_1) - \dim((R \cap B_1) \cap \ker O_0)$. No existence of an optimal completion is shown.
 4. **The next test needed**: Evaluate completion dimension across degenerate subspace overlaps and orthogonal kernels.
 
 ---

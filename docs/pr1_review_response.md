@@ -23,8 +23,8 @@ The GitHub Actions workflow runs the offline verifier and standard-library unit 
 Run locally:
 
 ```text
-python scripts/verify_genesis_record.py
-python -m unittest discover -s tests -v
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin verify_genesis_record --
+cargo test --offline --manifest-path code/rust/Cargo.toml --workspace
 ```
 
 The archived experiment files and original manifests remain unchanged. No new model calls or Lean build are part of these repairs.

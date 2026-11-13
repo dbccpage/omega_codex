@@ -1,0 +1,41 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs",
+  "nodes": [
+    "DER-503"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_owe41_counterexample_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "dde65cbf713107757969ebb45918a2ed72714106",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-13T04:22:18+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs": "5944607734a7396419a01decd9d0a7a995298bdc9473c2eb95eac0cf03dd522a",
+    "docs/wdp_owe41_counterexample_verification.json": "81833048f1c4a4806492f14094c7fa43aee2fb8474386369a009a5a4f7af0519",
+    "lean4/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13",
+    "lean4/WitnessedDifference/ObstructionReadings.lean": "38f1b37b11be948736e9204ca43793f08713a7feb332eef1fa0c0b2491a0716d",
+    "lean4/WitnessedDifference/Owe41Counterexample.lean": "e4aa1beed1fbad2a1e36cb0285a68cef635f384954b142d627e8f4bd7ca0638b"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
