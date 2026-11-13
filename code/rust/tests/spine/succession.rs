@@ -45,6 +45,12 @@ pub mod quadratic_path_sum;
 mod path_sum_extensions {
     use super::succession::path_sum::{amp, Kernel};
 
+    // These valid, bounded fixtures fit in i128. Refusal is a failed check,
+    // not agreement between two amplitudes (None == None).
+    fn fixture_amplitude(k: &Kernel, cfg: &[usize], n: usize, a: usize, b: usize) -> i128 {
+        amp(k, cfg, n, a, b).expect("bounded path-sum fixture must evaluate successfully")
+    }
+
     fn kernel_from_mask(mask: usize) -> Kernel {
         (0..2)
             .map(|a| (0..2).map(|b| ((mask >> (a * 2 + b)) & 1) as i128 * 2 - 1).collect())
@@ -63,10 +69,10 @@ mod path_sum_extensions {
             for n in 0..=5 {
                 for a in 0..2 {
                     for b in 0..2 {
-                        let expected = amp(&k, &[0, 0, 1], n, a, b);
-                        assert_eq!(amp(&k, &[1, 0, 0], n, a, b), expected);
-                        assert_eq!(amp(&swapped, &[1, 1, 0], n, 1-a, 1-b), expected);
-                        assert_eq!(amp(&gauged, &[0, 0, 1], n, a, b), expected.map(|x| gauge[a]*x*gauge[b]));
+                        let expected = fixture_amplitude(&k, &[0, 0, 1], n, a, b);
+                        assert_eq!(fixture_amplitude(&k, &[1, 0, 0], n, a, b), expected);
+                        assert_eq!(fixture_amplitude(&swapped, &[1, 1, 0], n, 1-a, 1-b), expected);
+                        assert_eq!(fixture_amplitude(&gauged, &[0, 0, 1], n, a, b), gauge[a]*expected*gauge[b]);
                     }
                 }
             }
@@ -75,7 +81,7 @@ mod path_sum_extensions {
         let flat = vec![vec![2; 2]; 2];
         let collapsed = vec![vec![2]];
         for n in 0..=5 {
-            assert_eq!(amp(&flat, &[0, 0, 1], n, 0, 1), amp(&collapsed, &[0, 0, 0], n, 0, 0));
+            assert_eq!(fixture_amplitude(&flat, &[0, 0, 1], n, 0, 1), fixture_amplitude(&collapsed, &[0, 0, 0], n, 0, 0));
         }
     }
 
@@ -85,8 +91,8 @@ mod path_sum_extensions {
         for n in 0..=5 {
             for a in 0..2 {
                 for b in 0..2 {
-                    assert_eq!(amp(&k, &[1, 0, 1], n, a, b), amp(&k, &[0], n, a, b));
-                    assert_eq!(amp(&k, &[1, 1], n, a, b), amp(&k, &[], n, a, b));
+                    assert_eq!(fixture_amplitude(&k, &[1, 0, 1], n, a, b), fixture_amplitude(&k, &[0], n, a, b));
+                    assert_eq!(fixture_amplitude(&k, &[1, 1], n, a, b), fixture_amplitude(&k, &[], n, a, b));
                 }
             }
         }

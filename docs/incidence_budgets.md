@@ -32,5 +32,7 @@ Lean checks three public theorems in [IncidenceBudgets.lean](../lean4/IncidenceB
 The [receipt](incidence_budgets_verification.json) records the axiom dependencies.
 The [Rust spine tests](../code/rust/tests/spine/distinction.rs) compare quotient colourings
 and parity reachability against direct enumeration of locally distinct partitions on
-all 4,096 three-incidence link sets, and check the surjective construction up through
+all 4,096 subsets of the 12 unordered cross-incidence links on three incidences.
+This census excludes within-incidence links and does not enumerate directed link
+relations separately. The tests also check the surjective construction up through
 40 incidences.
