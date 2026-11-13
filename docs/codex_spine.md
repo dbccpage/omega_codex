@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 509 nodes: 326 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
+The DAG has 511 nodes: 326 on the seven rungs, 185 in bands off the ladder, 0 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@ The DAG has 509 nodes: 326 on the seven rungs, 183 in bands off the ladder, 0 un
 | Authority and receipts | Authorization boundaries, evaluators, policies. | 10 | 0 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
 | Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 7 | 1 | 0 |
+| Roads tried and not needed | Side branches off the main line: an admission tested against a rung and shown unnecessary for it, kept with its price. | 1 | 1 | 0 |
 
 ## Rung 1. Floor
 
@@ -142,6 +143,12 @@ DER-56, DER-19, DER-20, DER-33, OWE-12, DER-58, DER-72, DER-73, DER-74, DER-75, 
 Interval enclosures, extrapolation, routing and recurrence results. Tools that assume a host with rationals or reals.
 
 TFQ-0674, TFQ-0698, DER-179, DER-180, DER-181, OWE-50, DER-194, DER-207
+
+### Roads tried and not needed (2)
+
+Side branches off the main line: an admission tested against a rung and shown unnecessary for it, kept with its price. Evidence that an alternative was tried. These nodes are not on the one line through the ladder. DER-337 and OWE-117 test the external witness (a mandatory third place) against Rung 1.
+
+DER-337, OWE-117
 
 ## Unsorted
 

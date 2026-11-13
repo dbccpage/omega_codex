@@ -3878,6 +3878,24 @@
       "missing_integration": "Integration: (1) Line-by-line comparison of the Agda and Lean records.",
       "missing_e2e": "End-to-End: (1) The two automorphisms of xor on Bool as two distinct paths.",
       "missing_mutation": "Mutation: (1) None until the track exists."
+    },
+    "DER-337": {
+      "soundness": "Verified across 32 Lean theorems in WitnessedDifference.ExternalWitness (26 with no axiom, 3 with propext, 3 with Quot.sound; no Classical.choice). The three-place result (three_distinct_of) is stated over bare relations with each assumption as a separate hypothesis, and four Bool fixtures show that dropping the asserted licence, SelD, irreflexivity, or both the no-both-orientations law and licence-implies-distinction gives a two-place model. Vulnerability: the licensed classes (Lic, P2, P3) are classes chosen for this node; initiality inside them says nothing about the class of DER-102, and exclusion_not_loss records that d2 keeps its initiality there.",
+      "prose_vs_code": "Node statement follows the module docstring and docs/wdp_external_witness.md. The source (Omnisyndetics Vol I v2.1 and its Glossary) was read from PDF text extractions; the axioms LC, CD, C1, C2, the parallel law and SelD are transcribed into the structure Lic by hand, and the two source definitions of NoRev and of Nons are pinned in the page and not merged. The word witness has three uses (the source's closure witness, the licensor, the Codex's provisional use); the Lean statements are about the licensor only.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host. SelD is the admission under test and is recorded as OWE-117; it is not made on the main line. Not carried: any minimum across a common class of objects; the source's closure layer (Inv, Ret, Pres); any statement that a later step forces or excludes an external witness; anything about witness before distinction. The two readings in the page (identity readout, retention in place of a third simultaneous place) are readings and have no Lean statement.",
+      "missing_unit": "Unit: (1) A Lean statement of the source's axiom C0 and of its Model A failing it; (2) a fixture separating licence-implies-distinction from the no-both-orientations law at the ends, each alone.",
+      "missing_integration": "Integration: (1) No Rust mirror (no rust_modules entry): the finite parts, such as the absence of a licence on every irreflexive licensed relation on two places, are not enumerated outside Lean; (2) no statement relating the triad to the three-place law of DER-90 beyond the two independence fixtures.",
+      "missing_e2e": "End-to-End: (1) No standalone finite-check binary; (2) no comparison of the two floors inside one common class of objects with a stated task and cost measure.",
+      "missing_mutation": "Mutation: (1) The 19 statement mutants do not mutate the definitions of Hom2 and Hom3; (2) no mutant weakens the irreflexivity hypothesis of no_initial_two_pointed or of triad_initial."
+    },
+    "OWE-117": {
+      "soundness": "Open obligation, no Lean statement of its own. DER-337 decides the price of SelD given an asserted licence, irreflexivity and the no-both-orientations law; it does not decide whether witness depends on contrast or only its articulation does, which is recorded here as an open question and not as a result.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_external_witness.md. The source's argument (sections 1.5 to 1.8) is paraphrased from a PDF text extraction; no quotation is bound to a hash. The source's witness (certification of closure) and the Codex's provisional use of the word are kept apart in the text and neither is formalised.",
+      "boundaries_assumptions": "Admission: external_witness_selD, used by the side branch only. Admitting SelD on the main line, citing the source's prose, or naming an observer does not discharge the node.",
+      "missing_unit": "Unit: (1) A formal statement of what would count as witness before the ability to distinguish; (2) Lean statements of the source's closure layer (Inv, Ret, Pres with a unique external unit).",
+      "missing_integration": "Integration: (1) A statement, either way, on whether the observer, readout or retention steps of the Codex force an external witness; (2) the relation to the identity readout of DER-86.",
+      "missing_e2e": "End-to-End: (1) Exact source quotations beside each reading; (2) a comparison of the two floors' bills inside one common class of objects.",
+      "missing_mutation": "Mutation: (1) None applies before a statement exists."
     }
   },
   "ADV2_WDP_NODES": {
@@ -19600,6 +19618,69 @@
       ],
       "missing_mutation_tests": [
         "None until the track exists."
+      ]
+    },
+    "DER-337": {
+      "id": "DER-337",
+      "code": "EXT-WITNESS-SELD-THREE-POINT-FLOOR-BRANCH",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "The External Witness as a Side Branch: Given an Asserted Licence, SelD, Irreflexivity and the No-Both-Orientations Law Need Three Places; Two-Point Carriers Are Excluded from That Licensed Class While d2 Stays Initial in Its Own; Inside the Licensed Class the Triad Is Initial Once the Licensor Is Pointed",
+      "current_coverage": {
+        "lean_theorems_count": 32,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement of the source's axiom C0 and of its Model A failing it.",
+        "A fixture separating licence-implies-distinction from the no-both-orientations law at the ends, each alone."
+      ],
+      "missing_integration_tests": [
+        "A Rust enumeration of the licensed relations on two and three places.",
+        "A statement relating the triad to the three-place law of DER-90 beyond the two independence fixtures."
+      ],
+      "missing_end_to_end_tests": [
+        "A standalone finite-check binary for the module.",
+        "A comparison of the two floors inside one common class of objects with a stated task and cost measure."
+      ],
+      "missing_mutation_tests": [
+        "Mutants of the definitions of Hom2 and Hom3.",
+        "A mutant weakening the irreflexivity hypothesis of no_initial_two_pointed or of triad_initial."
+      ]
+    },
+    "OWE-117": {
+      "id": "OWE-117",
+      "code": "EXT-WITNESS-SELD-ADMISSION",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "The External Witness (SelD) as an Admission of the Side Branch Only, and the Open Question It Raises: Whether Witness Depends on Contrast or Only Its Articulation Does",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "A formal statement of what would count as witness before the ability to distinguish.",
+        "Lean statements of the source's closure layer (Inv, Ret, Pres with a unique external unit)."
+      ],
+      "missing_integration_tests": [
+        "A statement, either way, on whether the observer, readout or retention steps of the Codex force an external witness.",
+        "The relation to the identity readout of DER-86."
+      ],
+      "missing_end_to_end_tests": [
+        "Exact source quotations beside each reading.",
+        "A comparison of the two floors' bills inside one common class of objects."
+      ],
+      "missing_mutation_tests": [
+        "None applies before a statement exists."
       ]
     }
   }

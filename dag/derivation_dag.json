@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 424 derived results (checked by 9174 constructive Lean 4.33.0 theorems across 308 modules with 100% theorem coverage and Rust check programs), 75 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 509-node derivation DAG is explicitly typed as DERIVED (424), OWED (75), or IMAGINED (10), all 9174 theorems across 308 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 425 derived results (checked by 9206 constructive Lean 4.33.0 theorems across 309 modules with 100% theorem coverage and Rust check programs), 76 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 71 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 511-node derivation DAG is explicitly typed as DERIVED (425), OWED (76), or IMAGINED (10), all 9206 theorems across 309 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 424,
+      "count": 425,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 75,
+      "count": 76,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -3134,6 +3134,16 @@
       "source": "lean4/Computation/ReachCertificate.lean",
       "receipt": "docs/computation_reach_certificate_verification.json",
       "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ExternalWitness",
+      "source": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "receipt": "docs/wdp_external_witness_verification.json",
+      "theorems_checked": 32,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -35502,6 +35512,70 @@
       }
     },
     {
+      "id": "DER-337",
+      "code": "EXT-WITNESS-SELD-THREE-POINT-FLOOR-BRANCH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "The External Witness as a Side Branch: Given an Asserted Licence, SelD, Irreflexivity and the No-Both-Orientations Law Need Three Places; Two-Point Carriers Are Excluded from That Licensed Class While d2 Stays Initial in Its Own; Inside the Licensed Class the Triad Is Initial Once the Licensor Is Pointed",
+      "statement": "In lean4/WitnessedDifference/ExternalWitness.lean (new statements; source of the admission: Omnisyndetics, Volume I v2.1, T. G. Anderson, 2 March 2026, sections 0.3 and 1.9, read from a text extraction and recorded in docs/wdp_external_witness.md; only import DER-102 PointedInitiality; formal distinctions only, none an operational specification or a performed witnessing). Off the spine: a side branch recording a road tried and shown unnecessary for the floor. The licensor of this node is the source's external witness component of a licence; it is neither the source's closure witness (Inv, not formalised) nor the Codex's use of witness for what might precede the ability to distinguish, about which nothing is stated. A licensed relation Lic X has a symmetric distinction D and a licence L c x y (c licenses x to y) with licence implies distinction, no licensor licensing both orientations (L-par), and SelD: L c x y implies D c x and D c y; irreflexivity C1 is kept apart. Licence existence is separate from SelD: the symmetric two-point relation S2 of DER-102 with the empty licence is an irreflexive licensed relation on Bool, so SelD holds on two places when no licence is asserted (selD_without_licence). The three-place result with every assumption named, over bare relations: from an asserted licence, SelD, C1 and L-par, the licensor and both ends are pairwise distinct (three_distinct_of; licence_three_distinct for Lic); licence-implies-distinction with C1 can replace L-par at the ends (ends_ne_of_ld; licence_ends_ne uses L-par alone); symmetry is not used. Each assumption is needed, by fixtures on Bool: no licence (selD_without_licence), no SelD (needs_selD), no C1 (selD_needs_irrefl), neither L-par nor licence-implies-distinction (needs_par_or_ld). Exclusion, not loss of initiality: an irreflexive licensed relation with an asserted licence has no injection of its carrier into Bool (two_points_excluded, from no_licence_of_inj_bool, no_three_in_bool, no_licence_on_bool, unc_empty_on_bool); d2 remains initial in the class of DER-102, a different class (exclusion_not_loss). The directed comparison: the edge D2 is irreflexive and one way on two places while no irreflexive licensed relation on Bool has a directed site (orientation_without_third; compare DER-333 third_not_forced); D2 is not itself a licensed relation, being neither symmetric nor licensed. Inside the licensed classes only: pointed at the two ends of a licence, no irreflexive object is initial among irreflexive ones (no_initial_two_pointed: two maps into the doubling P.X x Prop differ at the licensor; no choice; with hom2_ext, double_irrefl), though the triad is weakly initial (triad2_weakly_initial); pointed at the licensor too, the triad (three places, distinction off the diagonal, c licensing a to b only; triad_irrefl) has exactly one map into every irreflexive object (triad_initial, hom3_ext), each of its distinction edges is forced by its one licence (triad_D_forced), and every irreflexive initial object has a carrier in bijection with three places (initial_carrier_tri, initial3_unique_endo). The triad's directed site is the one-way edge a to b (triad_unc_iff), equal to D2 on the ends (triad_site_iso_d2), and not initial as a DER-102 pointed relation (triad_site_not_initial). Pinned source definitions: Unc uses NoRev of Vol I section 1.9; under L-par the Glossary's NoRev gives the same directed site (unc_glossary_iff); the two versions of Nons (Vol I: opposition; Glossary: opposition or no licence) differ on a pair with no licence (nons_definitions_differ) and Nons is used nowhere else. SelD and cotransitivity, the three-place law priced in DER-90, are independent (cotrans_without_licence, licence_without_cotrans). Carried: SelD is an admission (OWE-117); given an asserted licence, SelD, C1 and L-par it costs one more place than the two-point floor, and one more pointing where a unique map out is wanted. Statement mutations: the 19 mutants of code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs each fail to compile. Not claimed: any minimum across a common class of objects, any statement of the source's closure layer, that a later step forces or excludes an external witness, or anything about witness before distinction.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ExternalWitness.lean",
+        "lean_module": "WitnessedDifference.ExternalWitness",
+        "receipt_json": "docs/wdp_external_witness_verification.json",
+        "lean_theorems": [
+          "unc_glossary_iff",
+          "licence_ends_ne",
+          "licence_three_distinct",
+          "no_three_in_bool",
+          "no_licence_of_inj_bool",
+          "no_licence_on_bool",
+          "unc_empty_on_bool",
+          "selD_needs_irrefl",
+          "orientation_without_third",
+          "selD_without_licence",
+          "nons_definitions_differ",
+          "three_distinct_of",
+          "ends_ne_of_ld",
+          "needs_selD",
+          "needs_par_or_ld",
+          "two_points_excluded",
+          "exclusion_not_loss",
+          "triad_irrefl",
+          "triad_D_forced",
+          "triad_unc_iff",
+          "triad_site_iso_d2",
+          "triad_site_not_initial",
+          "hom2_ext",
+          "double_irrefl",
+          "no_initial_two_pointed",
+          "triad2_weakly_initial",
+          "hom3_ext",
+          "triad_initial",
+          "initial3_unique_endo",
+          "initial_carrier_tri",
+          "cotrans_without_licence",
+          "licence_without_cotrans"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_external_witness.md"
+        ]
+      }
+    },
+    {
       "id": "OWE-116",
       "code": "TAW-DISCRETE-FISHER-OPEN-ITEMS",
       "title": "Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form of the variety, the choice among the three ways of writing a term, and every limit",
@@ -35528,6 +35602,35 @@
         "doc_refs": [
           "docs/wdp_discrete_fisher.md",
           "dag/derivations/09_information/owe_116_discrete_fisher_open_items.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-117",
+      "code": "EXT-WITNESS-SELD-ADMISSION",
+      "title": "The External Witness (SelD) as an Admission of the Side Branch Only, and the Open Question It Raises: Whether Witness Depends on Contrast or Only Its Articulation Does",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "statement": "OWED: SelD (a licence of x to y needs a licensor distinct from both, Omnisyndetics Vol I v2.1 section 1.9) is an admission of the side branch DER-337 only; the main line does not make it. What DER-337 decides is its price given an asserted licence, irreflexivity and the no-both-orientations law: one more place than the two-point floor of DER-102, and one more pointing where a unique map out is wanted. Not established: (1) the question the source raises before SelD, recorded as open and not as a result: does the inability to articulate witness without contrast show that witness depends on contrast, or only that articulation does? The source (sections 1.5 to 1.8) argues that when equality and inequality are not distinguished the situation is unresolved, with both alternatives still available in potential, and concludes that contrast is irreducible. That treats 'neither answer has been settled'. It does not treat 'what would make these answers, this question, or settlement available has not been admitted', and it does not show the second must contain the first. In the source, distinction comes first and witness enters later as certification of closure (section 2.2); in the Codex, witness is the provisional name for what might precede the ability to distinguish. These are two roles for one word and DER-337 is about neither. Also open on the Codex side: what gives witness any content before it can identify, distinguish, register a difference or support an attribution; (2) whether any later step of the Codex (observer, readout, retention) forces an external witness; DER-86 reduces possible witnessing to irreflexivity through the identity readout, which SelD forbids, and one reading holds that an off-diagonal witness need not be a third simultaneous place because retention could supply it; both are readings, not statements; (3) the source's closure layer (Inv, Ret, Pres with a unique external unit, truth tokens) as Lean statements; (4) fidelity to the source, read from a PDF text extraction; the source defines NoRev and Nons twice (pinned in DER-337) and its Model A (section 0.3) fails its axiom C0 of section 1.9; (5) a comparison of the two floors' bills inside one common class of objects, stated as a minimum with a task, a comparison class and a cost measure. Admitting SelD on the main line, citing the source's prose, or naming an observer does not discharge this node.",
+      "unpriced_inputs_or_admissions": [
+        "external_witness_selD"
+      ],
+      "defines_admissions": [
+        "external_witness_selD"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "docs/wdp_external_witness.md"
         ]
       }
     },
@@ -46125,6 +46228,24 @@
       "to": "IMG-10",
       "kind": "extends_to",
       "note": "a first syntax and checker of the Codex's own, for the reach judgement only; the self-hosting checker stays planned."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-337",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-102",
+      "to": "DER-337",
+      "kind": "derives",
+      "note": "the comparison category, d2 and initial_unique of DER-102 are imported; the triad's directed site is d2 on its ends."
+    },
+    {
+      "from": "DER-337",
+      "to": "OWE-117",
+      "kind": "motivates_bridge",
+      "note": "SelD is priced on the branch; whether a later step forces it, the source's closure layer, source fidelity and a common-class comparison stay open."
     }
   ],
   "admissions_catalog": {
@@ -46213,6 +46334,7 @@
     "marked_neighbourhood_graph_large_n_variety": "OWE-115",
     "marked_neighbourhood_graph_open_items": "OWE-111",
     "discrete_fisher_form_open_items": "OWE-116",
-    "univalent_identity_host_admission": "OWE-350"
+    "univalent_identity_host_admission": "OWE-350",
+    "external_witness_selD": "OWE-117"
   }
 }

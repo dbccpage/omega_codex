@@ -358,7 +358,10 @@ roots = [
   "WitnessedDifference.LocatedCellPrices",
   "WitnessedDifference.TwonessSupply",
   "WitnessedDifference.PointingExtraction",
-  "WitnessedDifference.HornAbovePointConverse"
+  "WitnessedDifference.HornAbovePointConverse",
+  # Side branch off Rung 1 (DER-337, OWE-117): the external witness (SelD) tried against the
+  # two-point floor and shown unnecessary for it; core only, imports PointedInitiality only.
+  "WitnessedDifference.ExternalWitness"
 ]
 
 [[lean_lib]]
