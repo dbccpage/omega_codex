@@ -4,7 +4,7 @@
 //! generated paper and a migrated one agree. Only frontmatter lines are touched:
 //!
 //! * `python_oracle: "code/python/src/X.py"` -> `rust_oracle: "<kernel source>"`
-//!   ([`crate::python_port::map_kernel_source`]); an oracle with no port keeps its line;
+//!   ([`crate::python_port::map_kernel_source`]); a missing port produces an explicit oracle gap;
 //! * `unit:` -> the port test file under `code/rust/tests/port/` that names the oracle's
 //!   module path (`a::b`, or its parent for a nested module), else the port test target of
 //!   the oracle's package;
@@ -12,7 +12,7 @@
 //!   and `gauge_selection` packages, `code/rust/tests/port/wdp/mutations.rs` for a `wdp`
 //!   mutation tier, else the port test target of the oracle's package.
 
-use crate::python_port::{kernel_package, map_kernel_source};
+use crate::python_port::{UNPORTED_PYTHON, kernel_package, map_kernel_source};
 use std::path::{Path, PathBuf};
 
 /// The Markdown files under `dir`, recursively.
@@ -36,8 +36,8 @@ pub fn port_test_files(root: &Path) -> Vec<(String, String)> {
     port.into_iter().map(|rel| (rel.clone(), std::fs::read_to_string(root.join(&rel)).unwrap_or_default())).collect()
 }
 
-/// The paper text with its frontmatter migrated, and the Python oracle when it has no Rust
-/// port. `None` when the paper has no frontmatter naming a `code/python` oracle.
+/// The paper text with migrated frontmatter, plus the original oracle path if its
+/// Rust port is missing. `None` means there is no legacy oracle to migrate.
 pub fn migrate_paper(root: &Path, port_files: &[(String, String)], text: &str) -> Option<(String, Option<String>)> {
     let nl = if text.contains("\r\n") { "\r\n" } else { "\n" };
     let lines: Vec<&str> = text.split(nl).collect();
@@ -50,6 +50,11 @@ pub fn migrate_paper(root: &Path, port_files: &[(String, String)], text: &str) -
         return None;
     }
     let mapped = map_kernel_source(root, &py);
+    let mapped_unit = mapped.is_some();
+    let declared_unported = py == "code/python/src/wdp/genesis_bridges/history_coherence.py"
+        || py.strip_prefix("code/python/src/wdp/standalone_calculi/")
+            .and_then(|name| name.strip_suffix(".py"))
+            .is_some_and(|name| UNPORTED_PYTHON.contains(&name));
     let rs = mapped.clone().unwrap_or_else(|| {
         let rest = py.trim_start_matches("code/python/src/").trim_end_matches(".py");
         let (pkg, tail) = kernel_package(rest);
@@ -61,8 +66,20 @@ pub fn migrate_paper(root: &Path, port_files: &[(String, String)], text: &str) -
             out.push(line.to_string());
             continue;
         }
-        if let (Some((ind, _)), true) = (quoted(line, "python_oracle:"), mapped.is_some()) {
-            out.push(format!("{ind}rust_oracle: \"{rs}\""));
+        if let Some((ind, _)) = quoted(line, "python_oracle:") {
+            if mapped_unit {
+                out.push(format!("{ind}rust_oracle: \"{rs}\""));
+            } else {
+                let reason = if declared_unported {
+                    "was not ported because its function computed nothing (it returned its argument, a constant or a row count)"
+                } else {
+                    "has no Rust port in this checkout"
+                };
+                out.push(format!("{ind}rust_oracle: \"NONE_YET\""));
+                out.push(format!(
+                    "{ind}rust_oracle_gap: \"no Rust check yet: the Python oracle {py} {reason}; this paper has no executable oracle\""
+                ));
+            }
             continue;
         }
         let mut done = false;

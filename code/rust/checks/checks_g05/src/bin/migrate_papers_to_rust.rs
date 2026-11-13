@@ -2,8 +2,8 @@
 //! they name the Rust port of their oracle and Rust test files in place of the removed
 //! code/python files (`codex_check_common::papers_port::migrate_paper` says how).
 //! Deterministic and idempotent; `--check` writes nothing and exits 1 when a run would change
-//! a file. A paper whose oracle has no Rust port keeps its `python_oracle` line (the paper
-//! audit then reports the missing oracle) and is listed.
+//! a file. A paper whose oracle has no Rust port records an explicit oracle gap (the paper
+//! audit lists the missing oracle separately).
 
 use codex_check_common::papers_port::{md_files, migrate_paper, port_test_files};
 use codex_check_common::repo_root;
@@ -31,7 +31,7 @@ fn main() -> ExitCode {
         }
     }
     println!("papers rewritten: {changed}");
-    println!("papers whose Python oracle has no Rust port (python_oracle kept): {}", unmapped.len());
+    println!("papers whose Python oracle has no Rust port (oracle gap recorded): {}", unmapped.len());
     for u in &unmapped {
         println!("  {u}");
     }

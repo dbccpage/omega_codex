@@ -365,7 +365,13 @@ roots = [
   "WitnessedDifference.HornAbovePointConverse",
   # Side branch off Rung 1 (DER-337, OWE-117): the external witness (SelD) tried against the
   # two-point floor and shown unnecessary for it; core only, imports PointedInitiality only.
-  "WitnessedDifference.ExternalWitness"
+  "WitnessedDifference.ExternalWitness",
+  # Where action first appears, slices 1 to 3 (DER-343): pairing, additive action and phase on the
+  # finite paths of Succession; core only, imports Succession only.
+  "WitnessedDifference.PathAction",
+  # Where action first appears, slice 4 (DER-344): the path sum over the finite paths of
+  # Succession and its composition law; core only, imports PathAction only.
+  "WitnessedDifference.PathSum"
 ]
 
 [[lean_lib]]

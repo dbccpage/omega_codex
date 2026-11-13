@@ -414,6 +414,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
 
         let cov2 = adv2_c.g("current_coverage");
         let adv2_meta_only = cov2.g("meta_validation_only").truthy() && !rust;
+        let supplied_admission = node.g("status_detail").text() == "SUPPLIED_HOST_ADMISSION";
         let adv2_standalone = cov2.g("standalone_python_mechanization").truthy()
             || cov2.g("rust_checks").str_items().iter().any(|check| !is_meta_check(check))
             || rust;
@@ -430,7 +431,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                 "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; \
                  no standalone Rust numerical check or executable calculation.",
             ));
-        } else if !adv2_standalone {
+        } else if !adv2_standalone && !supplied_admission {
             vulns.push(J::s("Mechanization vulnerability: Missing dedicated executable Rust property tests."));
         }
         let no_admissions = J::Arr(vec![]);
@@ -481,6 +482,8 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                         "mechanization_assessment",
                         J::s(if adv2_meta_only {
                             "The checks validate Lean artifacts. Independent executable verification of the result remains open."
+                        } else if supplied_admission && node_checks.is_empty() && !rust {
+                            "The node records a supplied admission. Executable checks apply to the results that consume it."
                         } else {
                             "Has dedicated Rust checks, but requires assertion hardening and boundary testing."
                         }),
