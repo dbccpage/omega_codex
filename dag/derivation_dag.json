@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 437 derived results (checked by 9399 constructive Lean 4.33.0 theorems across 321 modules with 100% theorem coverage and Rust check programs), 77 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 438 derived results (checked by 9417 constructive Lean 4.33.0 theorems across 322 modules with 100% theorem coverage and Rust check programs), 77 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 66 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 524-node derivation DAG is explicitly typed as DERIVED (437), OWED (77), or IMAGINED (10), all 9399 theorems across 321 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 525-node derivation DAG is explicitly typed as DERIVED (438), OWED (77), or IMAGINED (10), all 9417 theorems across 322 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 437,
+      "count": 438,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3213,6 +3213,16 @@
       "source": "lean4/WitnessedDifference/PathSum.lean",
       "receipt": "docs/wdp_path_sum_verification.json",
       "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.QuadraticPathSum",
+      "source": "lean4/WitnessedDifference/QuadraticPathSum.lean",
+      "receipt": "docs/wdp_quadratic_path_sum_verification.json",
+      "theorems_checked": 18,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -19266,7 +19276,7 @@
     {
       "id": "TFQ-0657",
       "code": "PGW-WDP-SC10-GENERATIVE-HISTORY",
-      "uuid": "4fafa60a-1c5d-5783-9709-939987751399",
+      "uuid": "4fafa60a-1c5d-5783-9709-938787751399",
       "parents": [
         "TFQ-0656"
       ],
@@ -29133,7 +29143,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced)",
-      "statement": "OPEN: Does every HFamily with loop-fixed values at all objects have a natural section without supplied component representatives and routes? DER-348 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. This is a necessary logical condition. Sufficiency of weak excluded middle and a host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.",
+      "statement": "OPEN: Does every HFamily with loop-fixed values at all objects have a natural section without supplied component representatives and routes? DER-349 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. This is a necessary logical condition. Sufficiency of weak excluded middle and a host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29152,7 +29162,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_348_component_holonomy_and_weak_excluded_middle.md",
+          "dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29164,7 +29174,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Natural Sections Across Arrows Between Objects of Different Carrier Types (Heterogeneous Crossing)",
-      "statement": "Discharged by DER-347. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied. Source obligation: 19L57G1 at 217130a, research/family_embedding/STATUS.md and the legacy Wave 4 ledger.",
+      "statement": "Discharged by DER-348. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied. Source obligation: 19L57G1 at 217130a, research/family_embedding/STATUS.md and the legacy Wave 4 ledger.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29183,7 +29193,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
+          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29195,7 +29205,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Record-level laws on presentation isomorphisms: equality of PresIso records for refl, symm and trans",
-      "statement": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-347 uses the record laws for the interpretation of parallel words. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-348 uses the record laws for the interpretation of parallel words. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29226,7 +29236,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure and naturality for a declared family with relations among its arrows",
-      "statement": "Discharged by DER-347 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-348 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29245,7 +29255,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
+          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29257,7 +29267,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure of a heterogeneous family and its naturality equivalence",
-      "statement": "Discharged by DER-347. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-348. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29276,7 +29286,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
+          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -29288,7 +29298,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Invariance of the fixed-point obstruction witness data under closing a family",
-      "statement": "Discharged by DER-347. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-348. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -29307,7 +29317,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
+          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
@@ -37211,6 +37221,64 @@
       }
     },
     {
+      "id": "DER-347",
+      "code": "ACT-QUADRATIC-MIDDLE-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four",
+      "statement": "In lean4/WitnessedDifference/QuadraticPathSum.lean (new statements for the fifth slice of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.PathSum (DER-344), whose AmpCarrier, sum and its list laws, sq and intAmps are used, and through it PhaseCarrier and pow of DER-343; formal statements on declared finite lists; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a limit or an equation of motion). Supplied and not derived: the quadratic cost a ((x - x0)^2 + (x2 - x)^2) with integers a, x0, x2; the carrier AmpCarrier in which amplitudes add (path_amplitude_carrier, OWE-118), whose product is not assumed commutative; in the general statements an element z with pow z n = one. No statement says z is primitive. (1) Integer phase. iph z n k is pow z of the residue of the integer k modulo n. Adding a multiple of n to k does not change it (iph_add_turns), and with n > 0 and pow z n = one it sends sums to products (iph_add). (2) Shift. A sum over a list respects equality on the members of the list (sum_congr_mem). The sum of f ((x + 1) mod (n + 1)) over x < n + 1 is the sum of f (sum_shift_one). For g : Int -> A with g (y + n) = g y for all y, the sum over x < n of g (x + c) is the sum of g x, for a natural number c (sum_shift) and for an integer c with n > 0 (sum_shift_int). (3) The law. Two integer identities (quad_algebra, square_period, odd_constant) carry the algebra. General form (quadratic_middle_sum_general): if n > 0, pow z n = one and integers v, t satisfy a ((v + v - 1) + (v + v - 1)) = n t, then the sum over x < n of iph (a ((x - x0)^2 + (x2 - x)^2)) equals iph (a (v v + v v - (v + v) + 1) (x2 - x0)^2) times the sum over y < n of iph (a (y y + y y)). The second factor does not contain x0 or x2. Odd case (quadratic_middle_sum): for n = h + h + 1 the first factor is iph (a (h + 1) (x2 - x0)^2), and h + 1 is the inverse of 2 modulo n. Two units (two_units_middle_sum): for n = 2 the first factor is iph (a (x2 - x0)^2). (4) Fixtures. The Gaussian integers are built as pairs of integers with gi = (0, 1) and pow gi 4 = one (gauss, gi_turn). With n = 4 and a = 1 no integers v, t satisfy the hypothesis (four_units_no_shift), and the middle sum with ends 0 and x2 is (0, 0) for x2 in [0, 2] and (0, 4) for x2 in [1, 3] (four_units_middle_sum), so its size depends on the ends. The Eisenstein integers are built as pairs with ew = (0, 1) and pow ew 3 = one (eisenstein, ew_turn); at n = 3 and a = 1 the second factor is (-1, -2) (three_units_factor), and the law holds for all integer ends with that factor (three_units_middle_sum). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the quadratic cost is an input); path_amplitude_carrier (OWE-118). Witnessed in the Rust mirror only, not Lean statements: for n up to 24 and |a| at most n the hypothesis has a solution v exactly when n / gcd(n, 2a) is odd; the general law on the integer group ring of the cyclic group for n up to 12. Compared and not imported: DER-175 nontrivial_sum_zero; DER-107 stationary_iff_variation (stationarity on integer polynomial weights; no theorem joins it to the factor in front). OPEN/OWED, not carried: a carrier with a primitive root for general n (OWE-49); the converse of the hypothesis and the vanishing of the middle sum for ends of one parity when n / gcd(n, 2a) is even, beyond the fixture at four units; the size of the second factor; any statement that the path through the midpoint is stationary; a conserved count and every limit.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "path_amplitude_carrier"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/QuadraticPathSum.lean",
+        "lean_module": "WitnessedDifference.QuadraticPathSum",
+        "receipt_json": "docs/wdp_quadratic_path_sum_verification.json",
+        "lean_theorems": [
+          "iph_add_turns",
+          "iph_add",
+          "sum_congr_mem",
+          "sum_shift_one",
+          "sum_shift",
+          "sum_shift_int",
+          "quad_algebra",
+          "square_period",
+          "quadratic_middle_sum_general",
+          "odd_constant",
+          "quadratic_middle_sum",
+          "two_units_middle_sum",
+          "gi_turn",
+          "four_units_no_shift",
+          "four_units_middle_sum",
+          "ew_turn",
+          "three_units_factor",
+          "three_units_middle_sum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_quadratic_path_sum.md",
+          "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
+          "atlas/claims/08_succession/quadratic_path_sum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/quadratic_path_sum.rs"
+        ]
+      }
+    },
+    {
       "id": "DER-345",
       "code": "ACT-PATH-SUM-REINDEX-QUADRATIC",
       "bucket": "DERIVED",
@@ -37283,7 +37351,7 @@
       }
     },
     {
-      "id": "DER-347",
+      "id": "DER-348",
       "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
@@ -37316,12 +37384,12 @@
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md"
+          "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md"
         ]
       }
     },
     {
-      "id": "DER-348",
+      "id": "DER-349",
       "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
@@ -37350,12 +37418,12 @@
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_348_component_holonomy_and_weak_excluded_middle.md"
+          "dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md"
         ]
       }
     },
     {
-      "id": "DER-349",
+      "id": "DER-350",
       "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
@@ -37382,7 +37450,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_349_graph_colouring_and_incidence_budgets.md"
+          "dag/derivations/08_spine/der_350_graph_colouring_and_incidence_budgets.md"
         ]
       }
     }
@@ -47152,6 +47220,36 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-347",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-347",
+      "kind": "requires_admission",
+      "note": "the quadratic per-step cost is an input (S5_additive_cost_target)."
+    },
+    {
+      "from": "OWE-118",
+      "to": "DER-347",
+      "kind": "requires_admission",
+      "note": "the sums are taken in an AmpCarrier (path_amplitude_carrier)."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-347",
+      "kind": "derives",
+      "note": "AmpCarrier, sum and its list laws, sq and intAmps are imported; the middle sum is the one-middle-configuration amplitude for the quadratic cost."
+    },
+    {
+      "from": "DER-347",
+      "to": "OWE-49",
+      "kind": "motivates_bridge",
+      "note": "the law is stated for any element with a full turn; carriers are built only for three and four units, and a primitive root for general n is owed."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-345",
       "kind": "requires_admission",
       "note": "Lean core supplies host arithmetic, lists and equality."
@@ -47182,12 +47280,6 @@
     },
     {
       "from": "OWE-01",
-      "to": "DER-347",
-      "kind": "requires_admission",
-      "note": "Uses Lean core as the host for the stated constructive arguments."
-    },
-    {
-      "from": "OWE-01",
       "to": "DER-348",
       "kind": "requires_admission",
       "note": "Uses Lean core as the host for the stated constructive arguments."
@@ -47195,53 +47287,59 @@
     {
       "from": "OWE-01",
       "to": "DER-349",
+      "kind": "requires_admission",
+      "note": "Uses Lean core as the host for the stated constructive arguments."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-350",
       "kind": "requires_admission",
       "note": "Uses Lean core as the host for the stated constructive arguments."
     },
     {
       "from": "DER-130",
-      "to": "DER-347",
+      "to": "DER-348",
       "kind": "derives",
       "note": "Uses declared families and presentation isomorphisms."
     },
     {
       "from": "DER-132",
-      "to": "DER-347",
+      "to": "DER-348",
       "kind": "derives",
       "note": "Uses typed walks and their transport."
     },
     {
       "from": "DER-700",
-      "to": "DER-347",
+      "to": "DER-348",
       "kind": "derives",
       "note": "Uses presentation isomorphism record laws to interpret the quotient of walks."
     },
     {
       "from": "DER-132",
-      "to": "DER-348",
+      "to": "DER-349",
       "kind": "derives",
       "note": "Uses the existing forest, transport and closed-walk definitions."
     },
     {
       "from": "DER-346",
-      "to": "DER-349",
+      "to": "DER-350",
       "kind": "extends_to",
       "note": "Supplies a family of graph instances for the occupant budget problem."
     },
     {
       "from": "TFQ-0553",
-      "to": "DER-349",
+      "to": "DER-350",
       "kind": "derives",
       "note": "Uses the constructive finite pigeonhole theorem for the clique lower bound."
     },
     {
-      "from": "DER-348",
+      "from": "DER-349",
       "to": "OWE-28",
       "kind": "motivates_bridge",
       "note": "Gives a conditional construction and a lower bound on unrestricted gluing."
     },
     {
-      "from": "DER-347",
+      "from": "DER-348",
       "to": "OWE-29",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."
@@ -47253,19 +47351,19 @@
       "note": "The receipt on the derived result discharges this historical obligation."
     },
     {
-      "from": "DER-347",
+      "from": "DER-348",
       "to": "OWE-31",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."
     },
     {
-      "from": "DER-347",
+      "from": "DER-348",
       "to": "OWE-32",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."
     },
     {
-      "from": "DER-347",
+      "from": "DER-348",
       "to": "OWE-33",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."

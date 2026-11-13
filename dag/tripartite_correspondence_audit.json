@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 524 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 421 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 97 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 525 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 422 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 97 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 421 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 217 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 422 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 218 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 66 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 524,
-    "perfected_count": 421,
+    "total_nodes": 525,
+    "perfected_count": 422,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 97,
     "bucket_counts": {
-      "DERIVED": 437,
+      "DERIVED": 438,
       "OWED": 77,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 436,
+      "lean_verified": 437,
       "lean_partial": 3,
       "lean_missing": 85,
-      "checks_present": 438,
+      "checks_present": 439,
       "checks_missing": 86,
-      "gated_nodes": 155,
-      "gated_execution_verified": 9,
+      "gated_nodes": 156,
+      "gated_execution_verified": 10,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 217,
-      "prose_documented": 524,
+      "rust_mechanized": 218,
+      "prose_documented": 525,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 437
+      "nodes_with_ungated_checks": 438
     },
-    "lean_formalized_total_theorems": 9399,
-    "lean_formalized_total_modules": 321,
-    "unique_rust_checks": 258,
-    "nodes_with_rust_checks_count": 438,
+    "lean_formalized_total_theorems": 9417,
+    "lean_formalized_total_modules": 322,
+    "unique_rust_checks": 259,
+    "nodes_with_rust_checks_count": 439,
     "rust_verified": true,
-    "rust_files_present": 659,
-    "rust_mechanized_nodes_count": 217
+    "rust_files_present": 661,
+    "rust_mechanized_nodes_count": 218
   },
   "perfected_nodes": [
     "DER-52",
@@ -469,11 +469,12 @@
     "DER-342",
     "DER-343",
     "DER-344",
+    "DER-347",
     "DER-345",
     "DER-346",
-    "DER-347",
     "DER-348",
-    "DER-349"
+    "DER-349",
+    "DER-350"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -39069,7 +39070,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_348_component_holonomy_and_weak_excluded_middle.md",
+            "dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39101,7 +39102,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-347."
+        "Historical proof obligation. Checked discharge: DER-348."
       ],
       "facets": {
         "lean_4": {
@@ -39137,7 +39138,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
+            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39237,7 +39238,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-347."
+        "Historical proof obligation. Checked discharge: DER-348."
       ],
       "facets": {
         "lean_4": {
@@ -39273,7 +39274,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
+            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39305,7 +39306,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-347."
+        "Historical proof obligation. Checked discharge: DER-348."
       ],
       "facets": {
         "lean_4": {
@@ -39341,7 +39342,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
+            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -39373,7 +39374,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-347."
+        "Historical proof obligation. Checked discharge: DER-348."
       ],
       "facets": {
         "lean_4": {
@@ -39409,7 +39410,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md",
+            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md",
             "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
           ],
           "research_map_refs": [
@@ -54325,6 +54326,122 @@
       }
     },
     {
+      "id": "DER-347",
+      "code": "ACT-QUADRATIC-MIDDLE-SUM",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.QuadraticPathSum",
+          "source_file": "lean4/WitnessedDifference/QuadraticPathSum.lean",
+          "receipt_file": "docs/wdp_quadratic_path_sum_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 18,
+          "theorems": [
+            "iph_add_turns",
+            "iph_add",
+            "sum_congr_mem",
+            "sum_shift_one",
+            "sum_shift",
+            "sum_shift_int",
+            "quad_algebra",
+            "square_period",
+            "quadratic_middle_sum_general",
+            "odd_constant",
+            "quadratic_middle_sum",
+            "two_units_middle_sum",
+            "gi_turn",
+            "four_units_no_shift",
+            "four_units_middle_sum",
+            "ew_turn",
+            "three_units_factor",
+            "three_units_middle_sum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs",
+            "code/rust/tests/spine/succession.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs",
+              "commit": "7de74dd2b83c67e1921b836fff94bcd6d5a1a955",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_quadratic_path_sum_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/tests/spine/succession.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/succession/quadratic_path_sum.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_quadratic_path_sum.md",
+            "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
+            "atlas/claims/08_succession/quadratic_path_sum.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target",
+          "path_amplitude_carrier"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
       "id": "DER-345",
       "code": "ACT-PATH-SUM-REINDEX-QUADRATIC",
       "bucket": "DERIVED",
@@ -54477,7 +54594,7 @@
       }
     },
     {
-      "id": "DER-347",
+      "id": "DER-348",
       "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
       "bucket": "DERIVED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
@@ -54536,7 +54653,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/08_spine/der_347_heterogeneous_family_closure_and_relations.md"
+            "dag/derivations/08_spine/der_348_heterogeneous_family_closure_and_relations.md"
           ],
           "research_map_refs": [
             "N11",
@@ -54555,7 +54672,7 @@
       }
     },
     {
-      "id": "DER-348",
+      "id": "DER-349",
       "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
       "bucket": "DERIVED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
@@ -54610,7 +54727,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/08_spine/der_348_component_holonomy_and_weak_excluded_middle.md"
+            "dag/derivations/08_spine/der_349_component_holonomy_and_weak_excluded_middle.md"
           ],
           "research_map_refs": [
             "N11",
@@ -54629,7 +54746,7 @@
       }
     },
     {
-      "id": "DER-349",
+      "id": "DER-350",
       "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
       "bucket": "DERIVED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
@@ -54683,7 +54800,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/08_spine/der_349_graph_colouring_and_incidence_budgets.md"
+            "dag/derivations/08_spine/der_350_graph_colouring_and_incidence_budgets.md"
           ],
           "research_map_refs": [
             "N03",

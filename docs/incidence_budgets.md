@@ -24,7 +24,7 @@ index order, then use the local pole label as the value for each remaining
 pole. The one incidence that may straddle the cutoff still has distinct
 values because the retained pole has an even index.
 
-The [graph encoding](../dag/derivations/08_spine/der_349_graph_colouring_and_incidence_budgets.md)
+The [graph encoding](../dag/derivations/08_spine/der_350_graph_colouring_and_incidence_budgets.md)
 gives the converse reduction and forces arbitrarily large budgets on cliques.
 
 The model begins after local distinction and uses externally supplied links.
@@ -35,5 +35,7 @@ Lean checks three public theorems in [IncidenceBudgets.lean](../lean4/IncidenceB
 The [receipt](incidence_budgets_verification.json) records the axiom dependencies.
 The [Rust spine tests](../code/rust/tests/spine/distinction.rs) compare quotient colourings
 and parity reachability against direct enumeration of locally distinct partitions on
-all 4,096 three-incidence link sets, and check the surjective construction up through
+all 4,096 subsets of the 12 unordered cross-incidence links on three incidences.
+This census excludes within-incidence links and does not enumerate directed link
+relations separately. The tests also check the surjective construction up through
 40 incidences.

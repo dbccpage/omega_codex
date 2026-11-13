@@ -25,6 +25,8 @@ Lean checks seven public theorems in [PathSumExtensions.lean](../lean4/Witnessed
 The [receipt](wdp_path_sum_extensions_verification.json) records the axiom dependencies.
 The [Rust spine tests](../code/rust/tests/spine/succession.rs) use all 16 two-state sign
 kernels for permutation, relabelling, and sign gauges. They check pruning with repeated
-list entries and an empty filtered list. For every odd period through 37 they compare
-exact counts of phase exponents over all pairs of signed endpoints in `[-N,N)`.
+list entries and an empty filtered list. Every bounded amplitude fixture must evaluate
+successfully; matching refusals do not count as agreement. For every odd period
+through 37 they compare exact counts of phase exponents over all pairs of signed
+endpoints in `[-N,N)`.
 They also evaluate the fourth-period Gaussian amplitudes.

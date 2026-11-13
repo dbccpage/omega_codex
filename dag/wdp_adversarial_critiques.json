@@ -2728,7 +2728,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-27 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-28": {
-      "soundness": "DER-348 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.",
+      "soundness": "DER-349 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.",
       "prose_vs_code": "The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication.",
       "boundaries_assumptions": "The positive construction supplies component representatives and routes. Sufficiency of weak excluded middle remains open.",
       "missing_unit": "Unit: (1) Build a model that separates unrestricted gluing from weak excluded middle, or establish sufficiency.",
@@ -2737,9 +2737,9 @@
       "missing_mutation": "Mutation: (1) Test that omitting the component routes is not covered by the constructive section extension."
     },
     "OWE-29": {
-      "soundness": "The historical obligation links to DER-347 and the corresponding Lean receipt.",
-      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-347 to OWE-29.",
-      "boundaries_assumptions": "Discharged by DER-347. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied.",
+      "soundness": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-29.",
+      "boundaries_assumptions": "Discharged by DER-348. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -2748,34 +2748,34 @@
     "OWE-30": {
       "soundness": "The historical obligation links to DER-700 and the corresponding Lean receipt.",
       "prose_vs_code": "A checked result supplies the evidence on the edge from DER-700 to OWE-30.",
-      "boundaries_assumptions": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-347 uses the record laws for the interpretation of parallel words.",
+      "boundaries_assumptions": "Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-348 uses the record laws for the interpretation of parallel words.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-31": {
-      "soundness": "The historical obligation links to DER-347 and the corresponding Lean receipt.",
-      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-347 to OWE-31.",
-      "boundaries_assumptions": "Discharged by DER-347 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality.",
+      "soundness": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-31.",
+      "boundaries_assumptions": "Discharged by DER-348 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-32": {
-      "soundness": "The historical obligation links to DER-347 and the corresponding Lean receipt.",
-      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-347 to OWE-32.",
-      "boundaries_assumptions": "Discharged by DER-347. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure.",
+      "soundness": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-32.",
+      "boundaries_assumptions": "Discharged by DER-348. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-33": {
-      "soundness": "The historical obligation links to DER-347 and the corresponding Lean receipt.",
-      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-347 to OWE-33.",
-      "boundaries_assumptions": "Discharged by DER-347. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism.",
+      "soundness": "The historical obligation links to DER-348 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the edge from DER-348 to OWE-33.",
+      "boundaries_assumptions": "Discharged by DER-348. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -3969,6 +3969,15 @@
       "missing_e2e": "End-to-End: (1) A worked evaluation in a noncommutative carrier would cover list enumeration and composition in the same example.",
       "missing_mutation": "Mutation: (1) To claim a minimal list of carrier laws, test necessity against a stated comparison class that drops individual laws."
     },
+    "DER-347": {
+      "soundness": "Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_general holds for every carrier with the stated laws and every element with a full turn at n; the product is not assumed commutative and z is not assumed primitive. The proof is a shift of the summation variable by v (x2 - x0) plus three integer identities checked by normalising products and linear arithmetic. Vulnerability: when z is not primitive, or the carrier has zero divisors, the second factor may be zero and the law then says only that both sides vanish; the fixture at three units shows it is not zero there.",
+      "prose_vs_code": "Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target, path_amplitude_carrier. The cost is quadratic with integer coefficient a and integer ends; the sum runs over the residues 0 to n - 1. Not carried: a primitive root for general n (OWE-49), the converse of the hypothesis, the vanishing by parity when the hypothesis fails, the size of the second factor, stationarity, conservation, every limit.",
+      "missing_unit": "Unit: (1) A Lean statement that the hypothesis has a solution exactly when n / gcd(n, 2a) is odd; (2) a Lean statement that the second factor times its conjugate is a stated integer, for a carrier with a conjugation.",
+      "missing_integration": "Integration: (1) No theorem writes the middle sum as amp 1 of DER-344 with the kernel iph (a (y - x)^2); (2) no theorem joins the factor in front to stationary_iff_variation of DER-107.",
+      "missing_e2e": "End-to-End: (1) No standalone finite-check binary; the finite checks are the seven unit tests of the Rust mirror; (2) the Rust mirror uses the group ring of the cyclic group, not the cyclotomic integers, except at three and four units.",
+      "missing_mutation": "Mutation: (1) The 15 statement mutants do not mutate the definition of iph; (2) no mutant weakens the period hypothesis of sum_shift, since removing a hypothesis by name is excluded."
+    },
     "DER-345": {
       "soundness": "The seven results use the amplitude carrier of DER-344. The odd-period formula extracts a phase factor but leaves the remaining quadratic sum unevaluated.",
       "prose_vs_code": "The written statement matches the complete residue list in odd_quadratic_path_sum and the explicit Gaussian-integer kernel at period four.",
@@ -3987,7 +3996,7 @@
       "missing_e2e": "End-to-End: (1) A certificate linking a particular filling, its colouring, and the inferred budget could carry the result through a full example.",
       "missing_mutation": "Mutation: (1) Dropping connectedness while retaining a single root should be checked against a disconnected graph with an odd cycle in another component."
     },
-    "DER-347": {
+    "DER-348": {
       "soundness": "The quotient uses typed walk equations and the record-level isomorphism laws. A pair map can leave readout values unconstrained. The loop-action transfer uses free closure.",
       "prose_vs_code": "The family closure prose and Lean both distinguish the set of loop transports from the set of declared endomorphisms.",
       "boundaries_assumptions": "Isomorphisms and compatible equations are supplied. The crossing fixture has two explicit equal-size but differently typed carriers.",
@@ -3996,7 +4005,7 @@
       "missing_e2e": "End-to-End: (1) Evaluate a finite presentation whose arrow equations identify several different walks of length greater than two.",
       "missing_mutation": "Mutation: (1) Try identifying parallel arrows that agree on all pairs but disagree on unused readouts in a Lean fixture."
     },
-    "DER-348": {
+    "DER-349": {
       "soundness": "The constructive implication takes component routes as data. The logical lower bound uses two observers and a sign indexed by proofs of a proposition or its negation.",
       "prose_vs_code": "The document states a necessary weak excluded middle principle. It leaves open sufficiency and the status of unrestricted gluing in the host.",
       "boundaries_assumptions": "The component map is constant on arrows, its representatives have the prescribed indices, and every object comes with a route.",
@@ -4005,7 +4014,7 @@
       "missing_e2e": "End-to-End: (1) Carry a finite example through component selection, loop testing, and the resulting unique section.",
       "missing_mutation": "Mutation: (1) Check a malformed route certificate whose declared source does not match its representative."
     },
-    "DER-349": {
+    "DER-350": {
       "soundness": "The graph encoding adds a private neighbour per vertex. At least two colours allow every original colouring to extend. The clique lower bound uses injectivity of the original vertex colours.",
       "prose_vs_code": "The Rust census covers bounded graphs including loops and isolates. The Lean statement gives both directions for general vertex and edge types.",
       "boundaries_assumptions": "The graph and shared tags are supplied. Exact clique cost measures palette size among link-respecting locally distinct fillings.",
@@ -15167,7 +15176,7 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Finite checks are attached to DER-347."
+        "Finite checks are attached to DER-348."
       ],
       "missing_integration_tests": [
         "Follow the discharge edge to the result and its receipts."
@@ -15223,7 +15232,7 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Finite checks are attached to DER-347."
+        "Finite checks are attached to DER-348."
       ],
       "missing_integration_tests": [
         "Follow the discharge edge to the result and its receipts."
@@ -15251,7 +15260,7 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Finite checks are attached to DER-347."
+        "Finite checks are attached to DER-348."
       ],
       "missing_integration_tests": [
         "Follow the discharge edge to the result and its receipts."
@@ -15279,7 +15288,7 @@
         "outgoing_edge_count": 0
       },
       "missing_unit_tests": [
-        "Finite checks are attached to DER-347."
+        "Finite checks are attached to DER-348."
       ],
       "missing_integration_tests": [
         "Follow the discharge edge to the result and its receipts."
@@ -19997,6 +20006,38 @@
         "The edge removal regression checks the consumer's dependency. Changing the carrier parameter to a structure with only one distributive law would test the proof's use of the opposite law."
       ]
     },
+    "DER-347": {
+      "id": "DER-347",
+      "code": "ACT-QUADRATIC-MIDDLE-SUM",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four",
+      "current_coverage": {
+        "lean_theorems_count": 18,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement that the hypothesis is solvable exactly when n / gcd(n, 2a) is odd.",
+        "A Lean statement of the size of the second factor in a carrier with a conjugation."
+      ],
+      "missing_integration_tests": [
+        "A theorem writing the middle sum as amp 1 of DER-344.",
+        "A theorem joining the factor in front to stationary_iff_variation of DER-107."
+      ],
+      "missing_end_to_end_tests": [
+        "A standalone finite-check binary for the module.",
+        "A mirror in the cyclotomic integers for units other than three and four."
+      ],
+      "missing_mutation_tests": [
+        "A mutant of the definition of iph.",
+        "A mutant weakening the period hypothesis of sum_shift."
+      ]
+    },
     "DER-345": {
       "id": "DER-345",
       "code": "ACT-PATH-SUM-REINDEX-QUADRATIC",
@@ -20057,8 +20098,8 @@
         "Corrupt a claimed closed-walk parity certificate and check rejection."
       ]
     },
-    "DER-347": {
-      "id": "DER-347",
+    "DER-348": {
+      "id": "DER-348",
       "code": "HETEROGENEOUS-FAMILY-CLOSURE-AND-RELATIONS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
@@ -20087,8 +20128,8 @@
         "Check that a relation ignoring the unused readout transposition is refused by record descent."
       ]
     },
-    "DER-348": {
-      "id": "DER-348",
+    "DER-349": {
+      "id": "DER-349",
       "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
@@ -20117,8 +20158,8 @@
         "Change one route endpoint in a component certificate and check rejection."
       ]
     },
-    "DER-349": {
-      "id": "DER-349",
+    "DER-350": {
+      "id": "DER-350",
       "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
