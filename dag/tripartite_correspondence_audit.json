@@ -37,8 +37,8 @@
       "checks_present": 416,
       "checks_missing": 81,
       "gated_nodes": 149,
-      "gated_execution_verified": 0,
-      "gated_recorded_under_python": 149,
+      "gated_execution_verified": 4,
+      "gated_recorded_under_python": 145,
       "rust_mechanized": 80,
       "prose_documented": 497,
       "prose_missing": 0,
@@ -50753,27 +50753,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
-              "commit": "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+              "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_located_cell_prices_mutations.json",
-              "receipt_schema": "omega_codex.gated_execution_receipt/1",
-              "recorded_check": "tests/test_located_cell_prices_mutations.py",
               "skipped": 0,
-              "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-              "tests_run": 2
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -50885,27 +50881,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
-              "commit": "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+              "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_twoness_supply_mutations.json",
-              "receipt_schema": "omega_codex.gated_execution_receipt/1",
-              "recorded_check": "tests/test_twoness_supply_mutations.py",
               "skipped": 0,
-              "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-              "tests_run": 2
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -50998,27 +50990,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
-              "commit": "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+              "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_pointing_extraction_mutations.json",
-              "receipt_schema": "omega_codex.gated_execution_receipt/1",
-              "recorded_check": "tests/test_pointing_extraction_mutations.py",
               "skipped": 0,
-              "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-              "tests_run": 2
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -51110,27 +51098,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
-              "commit": "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+              "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "REMOVED",
               "receipt": "docs/gated_execution_receipts/test_horn_above_point_converse_mutations.json",
-              "receipt_schema": "omega_codex.gated_execution_receipt/1",
-              "recorded_check": "tests/test_horn_above_point_converse_mutations.py",
               "skipped": 0,
-              "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-              "tests_run": 2
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [

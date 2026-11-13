@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 497 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T03:56:00.247653+00:00",
+  "generated_at": "2026-11-13T04:11:09.959209+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1753,
     "total_missing_mutation_tests": 1868,
     "total_missing_test_items": 7661,
-    "existing_tests_with_sufficient_execution_evidence": 0,
-    "existing_tests_with_insufficient_execution_evidence": 149
+    "existing_tests_with_sufficient_execution_evidence": 4,
+    "existing_tests_with_insufficient_execution_evidence": 145
   },
   "nodes": {
     "DER-52": {
@@ -31400,8 +31400,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -31469,8 +31469,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -31537,8 +31537,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -31605,8 +31605,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
