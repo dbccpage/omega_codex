@@ -19,11 +19,11 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 89 | 18.2% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 10 | 2.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2238 | N/A |
+| Total Missing Unit Test Prescriptions | 2237 | N/A |
 | Total Missing Integration Test Prescriptions | 1758 | N/A |
 | Total Missing End-to-End Test Prescriptions | 1738 | N/A |
 | Total Missing Mutation Test Prescriptions | 1847 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7581** | **100.0%** |
+| **Grand Total Cataloged Test Prescriptions** | **7580** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 0 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 145 | not missing |
 
@@ -8871,13 +8871,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open obligation, no Lean statement. It lists six items DER-336 does not establish: the source equations word for word, the step identity on a closed ring in Lea...
-- Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts ...
+- Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check checks_g07::check_discrete_fisher (formerly scri...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['discrete_fisher_form_open_items'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open obligation, no Lean statement. It lists six items DER-336 does not establish: the source equations word for word, the step identity on a closed ring in Lean, the quotient by the square root as a Lean statement, the particle form of the variety and its error term, the choice among the three ways of writing a term, and every limit.
-- *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py) reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.
 - *Boundaries & Assumptions*: Admission: discrete_fisher_form_open_items, defined here. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge it.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -22019,16 +22019,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-336` — TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS: A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs', 'code/rust/checks/checks_g07/tests/test_check_discrete_fisher.rs', 'code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs']`
+- **Current Coverage**: 32 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs', 'code/rust/checks/checks_g07/tests/test_check_discrete_fisher.rs', 'code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). T...
-- Prose vs code gap: Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed ...
+- Formal limitation: Verified across 32 Lean theorems in WitnessedDifference.DiscreteFisher (3 with no axiom, 4 with propext, 25 with propext and Quot.sound; no Classical.choice). T...
+- Prose vs code gap: Node statement follows the module docstring. The two first-order coefficients and their cross-multiplied link are Lean statements (density_coeff_cross and the f...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers. Eqs. (31) and (52) of the source are Supplied from a text extraction.
-- *Prose vs Code*: Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed in the finite check; Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.
+- *Soundness*: Verified across 32 Lean theorems in WitnessedDifference.DiscreteFisher (3 with no axiom, 4 with propext, 25 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers; the six density-coefficient theorems (density_coeff_cross, density_coeff_all_moves, density_coeff_unique, density_coeff_zero_iff, density_coeff_unique_needs_nonzero, density_coeff_not_integral) quantify over all integers p, c, q, d, with c nonzero where stated, and are cross-multiplied, with no division. Their coefficient d is for the pair sum G itself; the finite check reports slopes of 4 G, so its slope is 4 d. Eqs. (31) and (52) of the source are Supplied from a text extraction.
+- *Prose vs Code*: Node statement follows the module docstring. The two first-order coefficients and their cross-multiplied link are Lean statements (density_coeff_cross and the five theorems after it); the quotient -4 * (second difference) / a_j as a fraction is written in the node and in docs/wdp_discrete_fisher.md and computed by the Rust finite check checks_g07::check_discrete_fisher, which also checks slope * a_j = -4 * (second difference) as exact integers at all 5994 sites. Before PR 76 this entry read: Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.
 - *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-116).
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -22037,10 +22037,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] The step identity for a closed ring of a fixed small size as a core Lean statement
-- [Adversary 1 - Formal Soundness] a cross-multiplied Lean form of the first-order change per unit of rho.
+- [Adversary 1 - Formal Soundness] The step identity for a closed ring of a fixed small size as a core Lean statement. (The earlier item
+- [Adversary 1 - Formal Soundness] , a cross-multiplied Lean form of the first-order change per unit of rho, is supplied by density_coeff_cross and density_coeff_all_moves.)
 - [Adversary 2 - Mechanization] The step identity on a closed ring of a fixed small size as a core Lean statement.
-- [Adversary 2 - Mechanization] A cross-multiplied Lean form of the first-order change per unit of rho.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice
@@ -22054,7 +22053,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Mutants of bump and of rho_step
-- [Adversary 1 - Formal Soundness] enumeration mutants of scripts/check_discrete_fisher.py.
+- [Adversary 1 - Formal Soundness] enumeration mutants of the finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py). The density-coefficient theorems have statement mutants M10 to M15 in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs.
 - [Adversary 2 - Mechanization] Mutants of bump and of rho_step.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_discrete_fisher.py.
 
@@ -23503,7 +23502,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 66 | NO | 4 | 3 | 2 | 2 | **11** |
 | `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 52 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
-| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 4 | 4 | 2 | 4 | **14** |
+| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 32 | NO | 3 | 4 | 2 | 4 | **13** |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
