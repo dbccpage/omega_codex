@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 490 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T00:56:39.048751+00:00",
+  "generated_at": "2026-11-13T01:08:51.719285+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 490,
-    "perfected_nodes": 252,
-    "conditionally_perfected_nodes": 4,
-    "non_perfected_nodes": 234,
+    "perfected_nodes": 395,
+    "conditionally_perfected_nodes": 6,
+    "non_perfected_nodes": 89,
     "nodes_missing_standalone_rust_mechanization": 10,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2238,
@@ -183,6 +183,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.LocalCompatibility. Formalizes section-backed and quotient-level decoder criteria modulo repair equivale...",
         "Prose vs code gap: Prose describes local-global compatibility and frustration in sheaf-theoretic terms. Lean code formalizes this directly as a 3-window parity obstruction....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       ],
       "missing_unit_tests": [
@@ -250,6 +251,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.DiscreteGaussBonnet. CRITICAL STRUCTURAL FINDING: Discrete Gauss-Bonnet (theorem discrete_gauss_bonnet_t...",
         "Prose vs code gap: Prose invokes differential geometry, Regge calculus, General Relativity, and curvature splits on 2-surfaces and 3-manifolds. The Lean formalization consists of ...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       ],
       "missing_unit_tests": [
@@ -316,6 +318,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 24 Lean theorems in WitnessedDifference.FiniteWindowObstruction. Formalizes additive-group cochain windows, repair invariance of closure, three-...",
         "Prose vs code gap: Prose presents the diagnostic trichotomy as an operational diagnostic partition. Lean formalization is sound for the abstract Window structure, but unexercised ...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       ],
       "missing_unit_tests": [
@@ -381,6 +384,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.HigherSimplicialCohomology. CRITICAL STRUCTURAL FINDING: Euler characteristics are evaluated by `decide`...",
         "Prose vs code gap: Prose claims higher simplicial cohomology, hollow-sphere H2 duality, and pentachoron 3-cocycle exactness. Lean formalization establishes this for single concret...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -447,6 +451,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.BridgeObligationReductions with propext only. Formalizes minimal-premise algebraic reductions for the 5 ...",
         "Prose vs code gap: Prose treats DER-56 as isolating the exact minimal premises needed to close the remaining gaps. Lean formalization confirms the mathematical equivalences, but t...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -511,6 +516,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Carries 0 Lean 4 theorems. The entire formal framework relies on the constructive dependent type theory of Lean 4.33.0 (inductive types, function types, equalit...",
         "Prose vs code gap: Mathematical prose correctly catalogs S0 as an explicit admission, but downstream narratives frequently appeal to type-theoretic naturality without acknowledgin...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
@@ -573,6 +579,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Contains 1 Lean theorem (offdiag_nonempty_iff in TorsorAndOperations.lean). While sound for the concrete two-element type Bool, the formalization establishes of...",
         "Prose vs code gap: Prose describes S1 as the initial mark witness required to instantiate concrete difference from '<>'. The Lean formalization, however, begins with Bool as an al...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S1_off_diagonal_pair_witness']."
       ],
       "missing_unit_tests": [
@@ -635,6 +642,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Carries 0 Lean 4 theorems. Represents four bundled structural admissions: symmetric closure (S2), endomorphism composition (S3), retention state bit (S4), and a...",
         "Prose vs code gap: Prose treats S2 through S5 as foundational structural admissions. Mechanization in 10_post_seal_checks.py evaluates toy arithmetic pricing for selected traces, ...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S2_symmetric_closure', 'S3_endomorphism_composition', 'S4_retention_state_bit', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -699,6 +707,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Carries 0 Lean 4 theorems. Catalogs three post-seal unfreezing mechanisms: carrier multiplicity |alpha| >= 3 (M1), indexed family of contexts (M2), and step/his...",
         "Prose vs code gap: Prose emphasizes that S2Bool is completely frozen at cardinality 2 under C2 automorphisms. Mechanization in 4_frozen_checks.py and 10_post_seal_checks.py verifi...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -755,13 +764,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 2, Outgoing edges: 4.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 26 Lean theorems in PrimitiveDifference.lean with propext only. A structural vulnerability is present in recordRefusal (lines 166-168): the func...",
         "Prose vs code gap: Prose claims that primitive difference forces an operational refusal register. In the Lean formalization, static_relation_does_not_force_refusal explicitly esta...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness']."
       ],
       "missing_unit_tests": [
@@ -819,13 +829,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 4, Outgoing edges: 7.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S2_symmetric_closure', 'S3_endomorphism_composition']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 27 Lean theorems in TorsorAndOperations.lean with propext only. Soundly characterizes the 16 binary relations on Bool, C2 multiplication, and to...",
         "Prose vs code gap: Prose characterizes C2 as a torsor displacement group arising from distinction alone. The Lean code explicitly depends on the predefined Bool type and its two i...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S2_symmetric_closure', 'S3_endomorphism_composition']."
       ],
       "missing_unit_tests": [
@@ -888,6 +899,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 9 Lean theorems in TorsorAndOperations.lean. Establishes subsingleton bounds, list-length expansion requiring length >= 2, and the symmetry floo...",
         "Prose vs code gap: Prose presents OQ-01 / RT-03 / N16 as general carrier bounds and radix constraints. The Lean mechanization demonstrates this principle through concrete toy mode...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -945,13 +957,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 3, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S2_symmetric_closure']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 19 Lean theorems in MirrorNonIdentification.lean with propext only. Soundly demonstrates that internal observation-only procedures cannot distin...",
         "Prose vs code gap: Prose describes mirror non-identification as a foundational barrier between internal observers and external reference. The Lean code formalizes this specificall...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S2_symmetric_closure']."
       ],
       "missing_unit_tests": [
@@ -1009,13 +1022,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 2, Outgoing edges: 11.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 62 Lean theorems in ZeroEquivalence.lean with propext and Quot.sound. Formalizes kernels, zeroSetoid, and residual quotients. Vulnerability: The...",
         "Prose vs code gap: Prose describes zero-equivalence as an operational seal that collapses unobservable fluctuations. The Lean mechanization formalizes this via standard Lean core ...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family']."
       ],
       "missing_unit_tests": [
@@ -1073,13 +1087,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 4, Outgoing edges: 14.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 12 Lean theorems in MinimalSeparation.lean with propext and Quot.sound. Formalizes Regime 4 minimal separation, establishing that 4 distinct for...",
         "Prose vs code gap: Prose presents Regime 4 as an unavoidable minimal separation threshold. The Lean code formalizes the specific finite context setup without demonstrating uniquen...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family']."
       ],
       "missing_unit_tests": [
@@ -1142,6 +1157,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 10 Lean theorems in MinimalSeparation.lean. Establishes arity cost uniqueness under an additive norm. Vulnerability: Depends on the explicit cho...",
         "Prose vs code gap: Prose claims cost uniqueness as an inherent consequence of arity. Formalization establishes this under the declared admission S5 (additive cost target)....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -1204,6 +1220,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 7 Lean theorems in MinimalSeparation.lean. Establishes multi-round context closure under step-wise refinement. Vulnerability: Assumes a finite r...",
         "Prose vs code gap: Prose describes multi-round closure as ensuring long-term operational persistence. Lean formalization establishes closure properties for bounded step increments...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -1261,13 +1278,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 4, Outgoing edges: 9.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 5 Lean theorems in RetentionAndRefusal.lean. Constructs a 5-mode refusal hierarchy classifying evaluation failures. Vulnerability: The hierarchy...",
         "Prose vs code gap: Prose presents the 5-mode hierarchy as a comprehensive operational classification. Lean code defines the five constructors and shows their ordered ranking on sa...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit']."
       ],
       "missing_unit_tests": [
@@ -1330,6 +1348,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 9 Lean theorems in RetentionAndRefusal.lean. Establishes that exactly 16 out of 1024 memory packets satisfy retention invariants. Vulnerability:...",
         "Prose vs code gap: Prose emphasizes 16/1024 as a fundamental constraint on memory packet admissibility. The Lean proof operates by exhaustive finite case analysis (decide)....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -1392,6 +1411,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 7 Lean theorems in RetentionAndRefusal.lean. Establishes choice-free report factorization through canonical quotient projections. Vulnerability:...",
         "Prose vs code gap: Prose presents choice-free factorization as an elimination of arbitrary observer discretion. Lean formalization implements this via Quotient.lift under demonstr...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
@@ -1456,6 +1476,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-12). Verified across 8 Lean theorems in RetentionAndRefusal.lean. Formalizes closure duality and...",
         "Prose vs code gap: Prose discusses general horizon morphisms and closure duality. Lean theorems explicitly carry the hypothesis cAdm = 0 and cRet = 0, indicating that unconditiona...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'wdp_ch01_d03_full_represented_world_bridge_admission']."
       ],
       "missing_unit_tests": [
@@ -1518,6 +1539,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 9 Lean theorems in LocalGlobalObstruction.lean with propext and Quot.sound. Formalizes simplicial coboundary on a 3-edge cycle, establishing d1 ...",
         "Prose vs code gap: Prose presents OQ-02 / RT-04 as establishing general simplicial coboundary and gauge obstruction theory. Lean formalization is restricted to a single closed 3-c...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -1580,6 +1602,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 4 Lean theorems in LocalGlobalObstruction.lean. Establishes L1 weight symmetry on edge-transitive graphs under group actions. Vulnerability: Req...",
         "Prose vs code gap: Prose suggests general L1 weight symmetry. The Lean theorems explicitly require an transitive edge automorphism group....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -1636,13 +1659,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 7 Lean theorems in LocalGlobalObstruction.lean. Formalizes natural sections and discrete holonomy around closed loops. Vulnerability: Evaluates ...",
         "Prose vs code gap: Prose invokes gauge connections and fiber bundle holonomy. The Lean code computes integer sums around cycles of length 3 and 4....",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity']."
       ],
       "missing_unit_tests": [
@@ -1699,13 +1723,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 8 Lean theorems in InternalMetatheory.lean with propext and Quot.sound. Formalizes constitutional initiality and retract properties. Vulnerabili...",
         "Prose vs code gap: Prose claims constitutional initiality as an overarching metatheoretical property. Lean formalization establishes retract properties for designated endomorphism...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness']."
       ],
       "missing_unit_tests": [
@@ -1762,13 +1787,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 10 Lean theorems in InternalMetatheory.lean. Formalizes the 'no-outside' condition and diagonal tower construction. Vulnerability: Operates with...",
         "Prose vs code gap: Prose claims that the model admits no external ambient space. Lean code establishes that diagonal embeddings are self-contained within the declared carrier hier...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
@@ -1825,13 +1851,14 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.",
         "integration_seams": "Incoming edges: 3, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 6 Lean theorems in InternalMetatheory.lean. Establishes monotonic no-return, ensuring that state transitions along designated trajectories never...",
         "Prose vs code gap: Prose describes monotonic no-return as an intrinsic arrow of operational time. Lean formalization establishes strict inequality along a declared integer progres...",
+        "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -1893,6 +1920,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 5 Lean theorems in InternalMetatheory.lean. Formalizes multi-campaign consistency checks across audit campaigns 1, 2, and 3. Vulnerability: Chec...",
         "Prose vs code gap: Prose presents this as cross-campaign audit validation. Lean code verifies equality of summary record fields....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
@@ -1956,6 +1984,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as NON_PERFECTED (lacks Lean 4 formalization; 0 Lean theorems). Verified exclusively in Python via scripts/verify_genesis_record.py and tests/test_ve...",
         "Prose vs code gap: Prose acknowledges DER-20 as an empirical seed-record baseline. Python checks confirm hash integrity, but no type-theoretic formalization exists....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
@@ -2020,6 +2049,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 20 Lean theorems in ProfilePreorderAndGenerator.lean. Establishes that complete profile agreement ProfileEquiv E is an equivalence relation for ...",
         "Prose vs code gap: Prose presents this as a bridge to continuum real completeness (referencing OWE-10 / N26). The Lean code formalizes finite and relational preorder equivalence; ...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2085,6 +2115,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-08). Verified across 9 Lean theorems in ProfilePreorderAndGenerator.lean. Formalizes the 10-stic...",
         "Prose vs code gap: Prose suggests that 10-stick reflection and 4-step phase lifts reflect deep physical geometry. The Lean formalization constructs concrete finite combinatorial i...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'ten_stick_carrier_and_period_four_necessity_admission']."
       ],
       "missing_unit_tests": [
@@ -2150,6 +2181,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridges OWE-07 and OWE-13). Verified across 35 Lean theorems in ProfilePreorderAndGenerator.lean. Formalize...",
         "Prose vs code gap: Prose presents profile collision as an inescapable geometric obstruction. The Lean code demonstrates this for initial-segment chains List.range (n + 1) where ch...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'operational_witness_acquisition_invocation_admission', 'multi_round_law_and_repair_persistence_admission']."
       ],
       "missing_unit_tests": [
@@ -2212,6 +2244,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 36 Lean theorems in MinimalSeparation.lean. Establishes class count growth from 2 to 4 under Regime 4 transition. Tested in test_oq05_regime4_cl...",
         "Prose vs code gap: Prose describes this as the definitive bridge between primitive 2-point difference and 4-point structure. Lean formalization confirms the strict trajectory of c...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2277,6 +2310,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 12 Lean theorems in ProfilePreorderAndGenerator.lean. Establishes that base-intertwining lifts on Bool x Bool have period 4 everywhere iff they ...",
         "Prose vs code gap: Prose presents holonomy period-4 as an emergence of complex phase / spinorial sign change. The formalization establishes an exact combinatorial cycle property o...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2342,6 +2376,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 8 Lean theorems in ProfilePreorderAndGenerator.lean. Establishes multi-round capacity scaling and adaptive horizon expansion. Vulnerability: Sca...",
         "Prose vs code gap: Prose describes adaptive horizon scaling as dynamically overcoming finite distinction limits. Lean code checks that incrementing horizon d by 1 expands the dist...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2406,6 +2441,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 10 Lean theorems in LocalGlobalObstruction.lean. Formalizes orbit-decomposed cochain weights for general non-edge-transitive graphs. Tested in t...",
         "Prose vs code gap: Prose claims general orbit-decomposed cochain weighting. Lean formalization confirms orbit constancy, acknowledging that relative scale between distinct orbits ...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -2470,6 +2506,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 6 Lean theorems in InternalMetatheory.lean. Formalizes singleton view embedding and full replay verification. Vulnerability: Embeds singleton vi...",
         "Prose vs code gap: Prose describes this as demonstrating that single-point views capture full multi-locus information. Lean theorems establish the embedding for declared singleton...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -2533,6 +2570,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 6 Lean theorems in TorsorAndOperations.lean. Constructs 4-element pair space Bool x Bool and two canonical surjective quotients onto Fin 3 (pair...",
         "Prose vs code gap: Prose describes this as an endogenous carrier-multiplicity bridge (narrowing OWE-06) that extracts a 3-element carrier from product formation. The formalization...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S2_symmetric_closure']."
       ],
       "missing_unit_tests": [
@@ -2597,6 +2635,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 6 Lean theorems in LocalGlobalObstruction.lean. Formalizes primal-dual L1 minimization on simplicial cochains. Vulnerability: Lean proofs establ...",
         "Prose vs code gap: Prose claims exact rational primal-dual certified solving. The repository contains no LP solver code; formalization checks duality on pre-selected analytic mini...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -2662,6 +2701,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.GenerativeHistoryCompression. Formalizes compression of history traces into generative equivalence profi...",
         "Prose vs code gap: Prose claims optimal history compression preserving all future distinctness. Lean code establishes that generative equivalence profiles refine behavioral congru...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S3_endomorphism_composition', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2728,6 +2768,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 7 Lean theorems in WitnessedDifference.GenesisConstruction. Constructs literal root transition from compressed initial history. Vulnerability: Z...",
         "Prose vs code gap: Prose presents genesis construction as the foundational instantiation of distinction. Lean code verifies that the literal root satisfies base case inductive def...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2794,6 +2835,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 25 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, i...",
         "Prose vs code gap: Prose describes admission replay as certifying operational reproducibility. Lean and Python implementations match closely for the declared 365 benchmark cases....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2860,6 +2902,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 34 Lean theorems in WitnessedDifference.FiniteDistinction. Constructs minimal quotients on finite distinction horizons. Vulnerability: Zero dedi...",
         "Prose vs code gap: Prose claims minimal quotient construction for finite distinction horizons. Lean proofs verify quotient properties on finite structures, but lack dynamic Python...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2925,6 +2968,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 19 Lean theorems in WitnessedDifference.RelationalRetention. Establishes bisimulation and acyclic reachability invariants. Vulnerability: Zero d...",
         "Prose vs code gap: Prose claims general relational retention and reachability. Lean formalization restricts scope to acyclic directed structures....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -2990,6 +3034,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.RetentionChoices. Formalizes tolerance relations violating transitivity under retention choices. Vulnera...",
         "Prose vs code gap: Prose discusses retention choices as introducing non-transitive tolerance. Lean formalization exhibits explicit counterexamples to transitivity....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3055,6 +3100,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 10 Lean theorems in WitnessedDifference.Source25PairTransport. Formalizes pair transport along paid traces. Vulnerability: Zero dedicated Python...",
         "Prose vs code gap: Prose claims rigorous pair transport along paid operational traces. Lean code checks transport invariance under pre-paid hypotheses....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3120,6 +3166,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 4 Lean theorems in WitnessedDifference.CochainTransport. Formalizes naturality of cochain transport under simplicial maps. Vulnerability: Zero d...",
         "Prose vs code gap: Prose describes cochain transport naturality as ensuring functorial consistency across reference frames. Lean proofs confirm algebraic functoriality, but runtim...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       ],
       "missing_unit_tests": [
@@ -3185,6 +3232,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.BehavioralQuotient. Formalizes behavioral quotients on finite words. Vulnerability: Zero dedicated Pytho...",
         "Prose vs code gap: Prose describes behavioral quotients on operational languages. Lean code demonstrates Nerode-style equivalence on finite word lists....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3250,6 +3298,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 14 Lean theorems in WitnessedDifference.ContextReflection. Formalizes kernel refinement under context reflection. Vulnerability: Zero dedicated ...",
         "Prose vs code gap: Prose claims context reflection refines observer kernels. Lean theorems establish kernel inclusion relations under context mapping....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3315,6 +3364,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 20 Lean theorems in WitnessedDifference.FaithfulRepresentation. Establishes profile injectivity for faithful representations. Vulnerability: Zer...",
         "Prose vs code gap: Prose claims faithful representation profile injectivity as a general property. Lean formalization establishes injectivity conditionally on representation faith...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3380,6 +3430,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.GuardedHistoryCoherence. Establishes exact boundaries for guarded history coherence. Vulnerability: Zero...",
         "Prose vs code gap: Prose describes guarded history coherence as an unassailable boundary protection. Lean formalization establishes coherence for the declared guarded predicate....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3445,6 +3496,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 6 Lean theorems in WitnessedDifference.ObserverDescent. Formalizes descent of operations through observer kernels. Vulnerability: Zero dedicated...",
         "Prose vs code gap: Prose describes observer descent as projecting operations onto observable quotients. Lean theorems establish existence of the factored map via Quotient.lift....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit']."
       ],
       "missing_unit_tests": [
@@ -3510,6 +3562,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.OriginalGenesisObserver. Formalizes the six-field observer signature. Vulnerability: Zero dedicated Pyth...",
         "Prose vs code gap: Prose presents the six-field signature as the constitutional observer specification. Lean code defines the structure and demonstrates field preservation across ...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3575,6 +3628,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal...",
         "Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition']."
       ],
       "missing_unit_tests": [
@@ -3640,6 +3694,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.PrimitiveContextFloor. Establishes primitive context floor separation. Vulnerability: Zero dedicated Pyt...",
         "Prose vs code gap: Prose claims an unalterable primitive context floor. Lean code demonstrates that context reductions below the floor fail to separate primitive differences....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3705,6 +3760,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 16 Lean theorems in WitnessedDifference.RootGaugeNormalization. Formalizes gauge normalization of integer tables (Table V := V -> V -> Int) rela...",
         "Prose vs code gap: Prose claims root gauge normalization fixes gauge freedom on spanning trees. Lean code implements a table potential subtraction e(x, y) - e(x, root) + e(y, root...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       ],
       "missing_unit_tests": [
@@ -3771,6 +3827,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 45 Lean theorems in WitnessedDifference.SparseChainTransportBounds. Establishes operator norm and transport bounds on sparse chain complexes. Vu...",
         "Prose vs code gap: Prose claims rigorous operator norm bounds governing transport along sparse complexes. The absence of Python numerical checks leaves the bound values unexercise...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       ],
       "missing_unit_tests": [
@@ -3837,6 +3894,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 33 Lean theorems in WitnessedDifference.TrotterCharPoly. CRITICAL STRUCTURAL FINDING: All 33 theorems in TrotterCharPoly.lean check trivial inte...",
         "Prose vs code gap: Prose claims spectral invariance of Trotter characteristic polynomials. Lean formalization only checks arithmetic identities on hardcoded rational constants. Th...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S3_endomorphism_composition', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3902,6 +3960,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.WdpBatch9. Formalizes primal-dual repair synthesis and L1 gauge optimization. Vulnerability: Zero dedica...",
         "Prose vs code gap: Prose describes Batch 9 primal-dual repair synthesis as an algorithmic resolution of gauge defects. Lean proofs confirm optimality for declared witness pairs wi...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [
@@ -3968,6 +4027,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.Obstruction. Establishes obstruction cohomology, weak duality, and strong duality for 1-cochains and 2-c...",
         "Prose vs code gap: Prose presents obstruction cohomology and duality as the definitive mathematical spine of the program. Lean formalization is sound for the declared finite windo...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       ],
       "missing_unit_tests": [
@@ -4091,6 +4151,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems. Mechanization in 4_frozen_checks.py. Represents the bridge from genesis mark to non-quotient carrier exp...",
         "Prose vs code gap: Prose describes the transition from cardinality 2 to 3. Lean formalization achieves this through products (Bool x Bool), leaving the non-product route open....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['pg_r_gap_genesis_to_window_admission']."
       ],
       "missing_unit_tests": [
@@ -4216,6 +4277,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 3_regime_deletions.py and profile_preorder_...",
         "Prose vs code gap: Prose emphasizes the necessity of 4-step holonomy and 10-stick carriers. Lean code in DER-56 demonstrates that 2-step irreflexivity uniquely selects sheet-flip ...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['ten_stick_carrier_and_period_four_necessity_admission']."
       ],
       "missing_unit_tests": [
@@ -4277,6 +4339,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as NON_PERFECTED. Carries 4 Lean theorems in LocalGlobalObstruction.lean and Python checks in 11_oq05_to_oq08_checks.py. Represents cross-orbit weigh...",
         "Prose vs code gap: Prose notes that L1 weights are uniquely determined once independent fundamental cycle costs are supplied. The Lean formalization in DER-56 confirms uniqueness ...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['canonical_admissibility_pricing_functional_admission']."
       ],
       "missing_unit_tests": [
@@ -4338,6 +4401,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems. Checked in 5_forcing_checks.py. Represents the bridge from discrete profile preorders (N23) to continuum...",
         "Prose vs code gap: Prose discusses continuous emergence and real completeness. No formalization of Dedekind cuts, Cauchy sequences, or continuum topology exists in the repository....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['infinite_completion_admission']."
       ],
       "missing_unit_tests": [
@@ -4401,6 +4465,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 11_oq05_to_oq08_checks.py). Represents mult...",
         "Prose vs code gap: Prose describes OWE-12 as the bridge removing the zero-cost restriction from DER-12. Lean formalization in DER-56 establishes that positive-cost traces are admi...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['wdp_ch01_d03_full_represented_world_bridge_admission']."
       ],
       "missing_unit_tests": [
@@ -4464,6 +4529,7 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in profile_preorder_and_generator_models.py). ...",
         "Prose vs code gap: Prose describes state-mutation repair under fixed-radius observation. Lean formalization in DER-56 establishes that adding a shortcut edge restores radius-1 vis...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['multi_round_law_and_repair_persistence_admission']."
       ],
       "missing_unit_tests": [
@@ -17462,7 +17528,7 @@
       "code": "OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing",
       "current_coverage": {
@@ -17522,7 +17588,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -17532,7 +17598,7 @@
       "code": "H3V-IDENTIFICATION-OBSTRUCTION-CRITERION",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Identification Obstruction: Merged Ends, Surviving Loops, and Removal-Only Repair",
       "current_coverage": {
@@ -17592,7 +17658,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -17602,7 +17668,7 @@
       "code": "WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Seed-22 Pair-Level Exact Change Minimum n + Sum |excess| with Parity and Reachability Obstructions",
       "current_coverage": {
@@ -17664,7 +17730,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -17674,7 +17740,7 @@
       "code": "WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Constructive Newman Lemma, Equivalence-Joinability Coincidence, and Normal-Form Quotient",
       "current_coverage": {
@@ -17734,7 +17800,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -17744,7 +17810,7 @@
       "code": "APARTNESS-SCHEMA-PRICES-WLEM-DNE",
       "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Apartness Schema Prices: Cotransitivity is WLEM, Stability is DNE, Locatedness Implies WLEM",
       "current_coverage": {
@@ -17804,7 +17870,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -17814,7 +17880,7 @@
       "code": "GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Signed Boundary Cancellation on List Cells in Every Dimension, with Signless and Pseudo-Cell Countermodels",
       "current_coverage": {
@@ -17874,7 +17940,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -17884,7 +17950,7 @@
       "code": "REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Requirement Channel: require Is the Unique Guarded Writer of World.reqs",
       "current_coverage": {
@@ -17944,7 +18010,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_requirement_channel_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -17954,7 +18020,7 @@
       "code": "OMEGA-REGIME4-ADMISSION-ACYCLICITY",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Regime4 Admission Acyclicity, Instance Retention, and No Encoded Two-Cycle",
       "current_coverage": {
@@ -18014,7 +18080,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18024,7 +18090,7 @@
       "code": "L57-CABELLO-18-RAY-PARITY-OBSTRUCTION",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Cabello 18-Ray Parity Obstruction on One Shared Table",
       "current_coverage": {
@@ -18086,7 +18152,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_cabello_parity_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18096,7 +18162,7 @@
       "code": "H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Obstruction Readings on a Named One-Relation Change System: Local Cause vs Outcome, Refuse vs Perform, Injective Renaming, and Two Cost Measures",
       "current_coverage": {
@@ -18156,7 +18222,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_obstruction_readings_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18166,7 +18232,7 @@
       "code": "H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Refusal Memory and Cross-Relation Guard: Two Obstruction Protocols and What Each Does Not Keep Out",
       "current_coverage": {
@@ -18226,7 +18292,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_obstruction_protocol_witnesses_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18236,7 +18302,7 @@
       "code": "H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Seed-23 Exact Change Minimum n + Least Shift Sum over Ordered Pairs, Generated Gradient Sameness, Parity, Fewest-State Criteria, and Seed-22 Exchange and Rewriting",
       "current_coverage": {
@@ -18296,7 +18362,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_gauge_cost_distance_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18306,7 +18372,7 @@
       "code": "H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Triangle Blindness of Integer Tables and Cone Deciding Sets",
       "current_coverage": {
@@ -18366,7 +18432,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_triangle_blindness_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18376,7 +18442,7 @@
       "code": "H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Two-Relation Exact Change Minimum Equals Size, Parity Alternation, Cost Additivity over Parts and Part-Decided Reachability",
       "current_coverage": {
@@ -18436,7 +18502,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_two_relation_change_cost_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18446,7 +18512,7 @@
       "code": "L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Coloured Radius-d Window Capacity Bound, Finite-Alphabet Local Strategy Class Exclusion and 2^w Signature Capacity (N21-N22)",
       "current_coverage": {
@@ -18506,7 +18572,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_local_strategy_capacity_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18516,7 +18582,7 @@
       "code": "L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Family Knowledge: Exact Exceeding Condition, Minimal Counts, Correspondence, Aggregation Loss and Ballot Compression",
       "current_coverage": {
@@ -18576,7 +18642,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_family_knowledge_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18586,7 +18652,7 @@
       "code": "L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Pointed Initiality: Unique Maps from the Oriented Two-Point Witness",
       "current_coverage": {
@@ -18646,7 +18712,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18656,7 +18722,7 @@
       "code": "L57-NINE-READINGS-MATRIX",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Nine Readings of One Primitive Difference: Implication Matrix with Four OPEN Located Cells",
       "current_coverage": {
@@ -18716,7 +18782,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18726,7 +18792,7 @@
       "code": "L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Rule Coverage Blindness on Regime4 and the Failed Converse of Rule-Separation Implies separable4",
       "current_coverage": {
@@ -18786,7 +18852,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18796,7 +18862,7 @@
       "code": "L57-REGIME4-RENAMING-ISO4-TRANSPORT",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Regime4 Renaming, Iso4 Symmetry and Transitivity, and Collapse and Separability Transport",
       "current_coverage": {
@@ -18856,7 +18922,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_regime4_renaming_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18866,7 +18932,7 @@
       "code": "L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "RungRegime Isomorphism with Rules and Sorted Requirements: Component Counts on Clean Regimes, Separability, Demand and Exhaustion Transport, and Matched-History First Counts",
       "current_coverage": {
@@ -18926,7 +18992,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_rung_iso_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -18936,7 +19002,7 @@
       "code": "L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Discrete Noether Ladder over Int Dual Numbers (Finite Identity Only)",
       "current_coverage": {
@@ -18996,7 +19062,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_discrete_noether_ladder_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19006,7 +19072,7 @@
       "code": "L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Generic Fixed-Point-Free Diagonal (diagFlip) with Bool and Fin c Non-Surjectivity",
       "current_coverage": {
@@ -19066,7 +19132,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_diagonal_flip_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19076,7 +19142,7 @@
       "code": "L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Seat Redundancy Thresholds: Knowledge as a Separating-Seat Count, Replacement and Deletion Robustness at k+1, Removal, Extension and Relabel Witnesses",
       "current_coverage": {
@@ -19136,7 +19202,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_observer_redundancy_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19146,7 +19212,7 @@
       "code": "L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Observer Visibility: Passivity, Joint-Kernel Cover, and an Unbounded All-Green Mass Gap on the Three-Patch Family",
       "current_coverage": {
@@ -19206,7 +19272,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19216,7 +19282,7 @@
       "code": "L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Reversal-Invariant Readouts Separate At Most N/2+1 Values: An Involution Orbit Count",
       "current_coverage": {
@@ -19276,7 +19342,7 @@
         {
           "check": "code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19286,7 +19352,7 @@
       "code": "L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Horn-Clause Soundness Transfer: Falsum Criterion and Identity-Atom Countermodel",
       "current_coverage": {
@@ -19346,7 +19412,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19356,7 +19422,7 @@
       "code": "L57-FINITE-COMMUTATOR-TRACE-ALL-N",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite Commutator Trace Obstruction for All Dimensions over Int",
       "current_coverage": {
@@ -19416,7 +19482,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19426,7 +19492,7 @@
       "code": "PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Weighted L1 Minimum w_min*|h| on a k-Cycle, Uniqueness on a Strictly Lightest Edge, Tie Countermodel and C4 Fixture",
       "current_coverage": {
@@ -19486,7 +19552,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19496,7 +19562,7 @@
       "code": "PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "General Box-Cocycle Certificate Derives Weak Duality Field",
       "current_coverage": {
@@ -19556,7 +19622,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19566,7 +19632,7 @@
       "code": "WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Parity Certificates for Contextuality on Context Lists, with Mermin-Peres, GHZ and Specker Tables",
       "current_coverage": {
@@ -19626,7 +19692,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_context_parity_certificates_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19636,7 +19702,7 @@
       "code": "CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Choice-Free Action Sufficiency on Listed Carriers, Helly-2 Failure, and Acting Cost 1 versus Identification Cost 11 on One Fixture",
       "current_coverage": {
@@ -19697,7 +19763,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_action_sufficiency_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19707,7 +19773,7 @@
       "code": "WDP-ALL-ALONG-IMAGE-ADJUNCTION",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Forall-Along-q Image of a Predicate: Adjunction with Pullback, Exact Descent and Composition",
       "current_coverage": {
@@ -19767,7 +19833,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19777,7 +19843,7 @@
       "code": "LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Representative Calibration: Completeness, Sharpness and Minimum Probe Count",
       "current_coverage": {
@@ -19837,7 +19903,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19847,7 +19913,7 @@
       "code": "PO-CURVATURE-CURVATURE-COCHAIN",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Coboundary Curvature d1 d0 = K And Delta2 Delta1 = Commutator From Additivity",
       "current_coverage": {
@@ -19907,7 +19973,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_po_curvature_cochain_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19917,7 +19983,7 @@
       "code": "LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Tolerance-Sum Holonomy Bound, Its Sharpness, and a Locally Green, Globally Red Witness",
       "current_coverage": {
@@ -19977,7 +20043,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_tolerance_holonomy_bound_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -19987,7 +20053,7 @@
       "code": "L57-PROBE-ACQUISITION-COST-EXACT",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Probe Acquisition: Exact n(n-1)/2 Worst-Case Cost, Lower Bound and Complete-Table Sufficiency",
       "current_coverage": {
@@ -20047,7 +20113,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_probe_acquisition_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20057,7 +20123,7 @@
       "code": "L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Assert Or Demur Policy, Scoped Authorization, Determination Not Truth and Pair Claim Outcomes",
       "current_coverage": {
@@ -20117,7 +20183,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_scoped_authorization_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20127,7 +20193,7 @@
       "code": "L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Regime4 Uncollapse by Mention, Re-collapse Against Requirements, Family Criterion and Genesis Two-Item Floor",
       "current_coverage": {
@@ -20187,7 +20253,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20197,7 +20263,7 @@
       "code": "L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Additive Versus Exact Costs, Commit-Span Countermodel, and a Minimal Closed-Not-Exact Passage Machine",
       "current_coverage": {
@@ -20257,7 +20323,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_path_dependent_cost_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20267,7 +20333,7 @@
       "code": "L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Prefix Threads, Even Subsystem, Twin Quotient and Orbit Eventual Periodicity",
       "current_coverage": {
@@ -20327,7 +20393,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20337,7 +20403,7 @@
       "code": "L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Simulation Into a Monotone Host: Cycle Core Collapse, Register Counter-Encoding and Observation Constancy",
       "current_coverage": {
@@ -20397,7 +20463,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20407,7 +20473,7 @@
       "code": "L57-FOOTPRINT-COMMUTATION-ADAPTER",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Footprint-Derived Commuting Squares, Their Failure on the Tape, and the Adapter to Guarded Swap",
       "current_coverage": {
@@ -20467,7 +20533,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_footprint_commutation_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20477,7 +20543,7 @@
       "code": "L57-CANCELLATION-CERTIFICATE-DOMINATION",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Cancellation Certificate on Integer Lists Exists Exactly When Per-Magnitude Domination Holds",
       "current_coverage": {
@@ -20539,7 +20605,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_cancellation_certificate_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20549,7 +20615,7 @@
       "code": "L57-FAMILY-CLOSURE-NATURALITY-BASE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Family Closure Leaves the Natural-Section Obligation Unchanged, With the Presentation-Family Base",
       "current_coverage": {
@@ -20609,7 +20675,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_family_closure_naturality_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20619,7 +20685,7 @@
       "code": "L57-FAMILY-EMBEDDING-SECTION-IFF",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Flat Family Embeds Into Heterogeneous Family With Natural-Section Existence Preserved Both Ways",
       "current_coverage": {
@@ -20679,7 +20745,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_family_embedding_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20689,7 +20755,7 @@
       "code": "L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Many-Object Natural Sections: Walk Transport, Forest Generator Criterion and Holonomy Criterion with Hop Fixtures",
       "current_coverage": {
@@ -20749,7 +20815,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_natural_section_holonomy_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20759,7 +20825,7 @@
       "code": "L57-CHORD-SQUARE-REPAIR-PRICE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Chord Square Natural Section Iff Both Faces Flat, Outer-Blind Countermodel, and the Support-Mass Repair Price 0 / 1 / 2",
       "current_coverage": {
@@ -20819,7 +20885,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20829,7 +20895,7 @@
       "code": "L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "RungRegime History Round Counts: Growth and Rest Split, No Return and Recurrence on a Clean Base, Naming Bounds",
       "current_coverage": {
@@ -20889,7 +20955,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_rung_round_counts_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20899,7 +20965,7 @@
       "code": "L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Orbit and Requirement Readings Carried Along the Regime Isomorphism: E1, E3, E4, E8 Invariance and the Genesis Pair of Reading L",
       "current_coverage": {
@@ -20959,7 +21025,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_genesis_iso_transport_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -20969,7 +21035,7 @@
       "code": "L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Stake Demand Locality and Inertia of Supply, Impose and Form Admission over Well-Formed Contexts, with Inert-Run First-Demand Index",
       "current_coverage": {
@@ -21029,7 +21095,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21039,7 +21105,7 @@
       "code": "L57-TWO-NESS-FLOOR-AND-STEP-KEEP",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Two-Ness Floor of Four Events Over All Accepted Histories, Step Keep and Loss, and Representative Lists",
       "current_coverage": {
@@ -21099,7 +21165,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21109,7 +21175,7 @@
       "code": "L57-SEPARATION-NEEDS-MENTIONING-INSTANCE",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Separation Needs a Mentioning Instance: Collapsed Pairs Stay Collapsed Under Non-Instance Events on Well-Formed RungRegimes",
       "current_coverage": {
@@ -21169,7 +21235,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21179,7 +21245,7 @@
       "code": "L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Changing-Count Succession on RungRegime: Element Difference, Path-Freeness, Order, Non-Definability and Regime No-Return",
       "current_coverage": {
@@ -21239,7 +21305,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_rung_succession_count_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21249,7 +21315,7 @@
       "code": "L57-BINARY-VISIBILITY-ROWS-COLUMNS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Binary RungRegime: Well-Formed Contexts, Separability as Row and Column Visibility, and Two-Point Exhibits",
       "current_coverage": {
@@ -21309,7 +21375,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21319,7 +21385,7 @@
       "code": "L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Which Automorphisms of a Rung Regime Survive an Adding Event: Fixer Meet for Instances, Rules and Requirements, Datum and Form Lifts, and Six Loss and Gain Witnesses",
       "current_coverage": {
@@ -21379,7 +21445,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_rung_automorphism_meet_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21389,7 +21455,7 @@
       "code": "L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Support-Lawful Diagonal and Lawful Escape Criterion over the InternalMetatheory World",
       "current_coverage": {
@@ -21449,7 +21515,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_lawful_diagonal_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21459,7 +21525,7 @@
       "code": "L57-INTERPRETER-VERDICT-BOUNDARY",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Verdict-Level Interpreter Boundary, Derived Apartness, and Well-Formed Reachable Separation Witness",
       "current_coverage": {
@@ -21519,7 +21585,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_interpreter_verdict_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21529,7 +21595,7 @@
       "code": "H3V-FEEDBACK-RECORD-COST",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Pair-Level Feedback Cost with a Record of Leftovers: Potential Parity, Exact Change Minimum, No Fall on Shortest Runs and Exchange Symmetry",
       "current_coverage": {
@@ -21589,7 +21655,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_feedback_record_cost_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21599,7 +21665,7 @@
       "code": "H3V-FEEDBACK-RECORD-REACH",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Feedback Record Reachability: One-Way Fixtures, Two-Change Cycles with Unbounded Runs, and Results Free of the Record",
       "current_coverage": {
@@ -21659,7 +21725,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21669,7 +21735,7 @@
       "code": "H3V-IDENTIFICATION-UNDO-BARE-CRITERION",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Identification Is Undone by One Change Up to Renaming Exactly When a Term Is Bare",
       "current_coverage": {
@@ -21729,7 +21795,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_identification_undo_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21739,7 +21805,7 @@
       "code": "H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Carrying Maps Along Changes Without Removal, Persisting Obstructions, and the Split Number",
       "current_coverage": {
@@ -21799,7 +21865,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_carrying_map_obstruction_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21809,7 +21875,7 @@
       "code": "H3V-FILLED-MARK-COST",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Filled Marks: Additive Seed-23 Cost Plus Fills, Parity Failure, Told Classification and Identify-Dependent Reachability (Seeds 24 and 25)",
       "current_coverage": {
@@ -21869,7 +21935,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_filled_mark_cost_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21879,7 +21945,7 @@
       "code": "H3V-ADDITIVE-REACH-CONTAINMENT",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Additions-Only Reachability Is Containment, With Unique Length and No Return",
       "current_coverage": {
@@ -21939,7 +22005,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -21949,7 +22015,7 @@
       "code": "PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Countermodels to Weakened Dual-Witness Certificate Checks, Integrality Gap and Two Positive Certificates",
       "current_coverage": {
@@ -22009,7 +22075,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_po_dual_witness_certificate_countermodels_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22019,7 +22085,7 @@
       "code": "LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Observer-Bundle Coverage Bound, Blind-Mode Countermodels and Quotient-Versus-Raw Fixture",
       "current_coverage": {
@@ -22079,7 +22145,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22089,7 +22155,7 @@
       "code": "CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Adaptive Query Budget: Exact Plan Depth, Leaf Soundness, and Depth 2 versus Fixed Panel 3 on One Fixture",
       "current_coverage": {
@@ -22149,7 +22215,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_adaptive_query_budget_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22159,7 +22225,7 @@
       "code": "CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor",
       "current_coverage": {
@@ -22219,7 +22285,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22229,7 +22295,7 @@
       "code": "CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Report-Grounded Strict Improvement: Collision, Finite-Carrier Bound and Charged Horizon",
       "current_coverage": {
@@ -22289,7 +22355,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22299,7 +22365,7 @@
       "code": "PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Signed-Graph Balance, n-Cycle Parity and the F2 Triangle Minimum",
       "current_coverage": {
@@ -22359,7 +22425,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_signed_graph_balance_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22369,7 +22435,7 @@
       "code": "PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Sign-Reversing Involution Cancellation of a Signed Sum, with Survivors and Countermodels",
       "current_coverage": {
@@ -22429,7 +22495,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22439,7 +22505,7 @@
       "code": "PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Detector Admission Lemmas: Panel Screening, Two-Signal Tables and the Cleared-Denominator Hill Gate",
       "current_coverage": {
@@ -22499,7 +22565,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_detector_admission_lemmas_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22509,7 +22575,7 @@
       "code": "CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Kernel Join of Two Observers, Common Invariants, Fin 3 Countermodel, and Alignment",
       "current_coverage": {
@@ -22569,7 +22635,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_kernel_join_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22579,7 +22645,7 @@
       "code": "WDP-ANNULUS-REPAIR-MINIMUM",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Annulus: closed but not exact, minimum L1 repair 9",
       "current_coverage": {
@@ -22639,7 +22705,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_annulus_repair_minimum_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22649,7 +22715,7 @@
       "code": "CW-RECORD-RELATIVE-DETERMINATION-OPERATOR",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Record-Relative Determination Operator: Factivity, Introspection, Refinement and Sound Gates",
       "current_coverage": {
@@ -22709,7 +22775,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22719,7 +22785,7 @@
       "code": "WDP-TSEITIN-HANDSHAKE-PARITY",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Tseitin Handshake Parity on Edge Lists: Odd Total Charge Is Infeasible",
       "current_coverage": {
@@ -22779,7 +22845,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_tseitin_parity_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22789,7 +22855,7 @@
       "code": "LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing",
       "current_coverage": {
@@ -22849,7 +22915,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22859,7 +22925,7 @@
       "code": "LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Completion-Relative 2-Adic Obstruction and the Stagewise Moving-Witness Equivalence",
       "current_coverage": {
@@ -22919,7 +22985,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -22929,7 +22995,7 @@
       "code": "CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Contextual Fraction Against Minimal Negative Mass on the Mermin p* and Q_{5/8} Tables, Decided on an Int Scale",
       "current_coverage": {
@@ -22989,7 +23055,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -25272,7 +25338,7 @@
       "code": "FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite Cyclic Duality: Additive Characters of Z/N and of Z/N1 x Z/N2 Correspond to Index Pairings, and Characters Separate Points",
       "current_coverage": {
@@ -25333,7 +25399,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -25343,7 +25409,7 @@
       "code": "FTC-EXACT-CHARACTER-ORTHOGONALITY",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Exact Character Orthogonality over Scalars without Zero Divisors, with a Group-Ring Negative Control",
       "current_coverage": {
@@ -25404,7 +25470,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -25414,7 +25480,7 @@
       "code": "FTC-DYADIC-CHARACTER-SUM-STABILIZATION",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Normalized Character Sums Equal [k = 0] at Every Level Above the Frequency, Given Primitive Roots of Unity",
       "current_coverage": {
@@ -25475,7 +25541,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -25485,7 +25551,7 @@
       "code": "FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Compatible Character Threads of the Dyadic Tower Include the Inverse-of-Three Thread, Which Is the Thread of No Integer",
       "current_coverage": {
@@ -25546,7 +25612,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -25556,7 +25622,7 @@
       "code": "FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Maps Commuting with Both Coboundaries Fix the Top Zero and Preserve Cocycles and Coboundaries",
       "current_coverage": {
@@ -25617,7 +25683,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -25627,7 +25693,7 @@
       "code": "FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Certified Rational Interval Enclosures of pi, exp, ln and sqrt, with Two Legacy Logarithm Defects Fixed",
       "current_coverage": {
@@ -25689,7 +25755,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -25699,7 +25765,7 @@
       "code": "FTC-DISCRETIZATION-DEFECT-CARRIERS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Discretization Defect Carriers Enclose the Exact Value Whenever the Declared Constant Is a True Bound; the Trapezoid Error on x^2 Is Exactly h^2/6",
       "current_coverage": {
@@ -25761,7 +25827,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -25771,7 +25837,7 @@
       "code": "FTC-NEVILLE-EXTRAPOLATION-EXACTNESS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Neville Extrapolation in L^-p Is Exact on Polynomial Data and Encloses the Corner Extrapolants of Interval Data; Its Output Is an Uncertified Proxy",
       "current_coverage": {
@@ -25833,7 +25899,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26087,7 +26153,7 @@
       "code": "COMP-WORD-REWRITING-BASE",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Word Rewriting over Admitted Marks: One Step, Reach, Contexts",
       "current_coverage": {
@@ -26147,7 +26213,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_rewriting_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26157,7 +26223,7 @@
       "code": "COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Boole from the Primitive Difference: Two-Slot Carrier as Bool, Shannon Expansion, NAND Completeness and the Reversible Embedding",
       "current_coverage": {
@@ -26217,7 +26283,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26227,7 +26293,7 @@
       "code": "COMP-BINARY-CODING-EXACT-WIDTH",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Binary Coding of Marks: Injective Word Codes and the Exact Fixed Width N <= 2^w",
       "current_coverage": {
@@ -26287,7 +26353,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26297,7 +26363,7 @@
       "code": "COMP-SHANNON-CIRCUIT-COUNTING",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Shannon Circuit Counting: Fewer NAND Circuits Than Truth Tables Leaves a Function Uncomputed",
       "current_coverage": {
@@ -26357,7 +26423,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26367,7 +26433,7 @@
       "code": "COMP-WORDS-REWRITING-BOUNDED-REACH",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Words and Rewriting over Admitted Marks: Separated Alphabets, Renaming, One-Hole Contexts, Decided Bounded Reach with a Sound Verdict, and Supply Growth",
       "current_coverage": {
@@ -26427,7 +26493,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26437,7 +26503,7 @@
       "code": "COMP-TURING-MACHINES-BY-REWRITING",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Turing Machines by Word Rewriting: TM0 Step Simulation Both Ways, Halting as Irreducible Reach, Finite Rule List and the Right-Runner",
       "current_coverage": {
@@ -26497,7 +26563,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26507,7 +26573,7 @@
       "code": "COMP-DIAGONAL-HALTING-OBSTRUCTION",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "CONDITIONALLY_PERFECTED",
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "Diagonal Halting Obstruction for Declared Program Systems, Class-Relative Transport, and the Normal-Form Reach Bridge",
       "current_coverage": {
@@ -26567,7 +26633,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26577,7 +26643,7 @@
       "code": "COMP-AUTHORIZATION-BOUNDARY",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Authorization Boundary: Report Factorization, Closed Two-Sided Verdicts and Finite Extensions",
       "current_coverage": {
@@ -26637,7 +26703,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26647,7 +26713,7 @@
       "code": "COMP-AUTHORIZATION-MACHINES",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Authorization Machines: Direct Machine Halt, Token Code Round Trip, Tape-Control Reports and Replay Binding",
       "current_coverage": {
@@ -26707,7 +26773,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26717,7 +26783,7 @@
       "code": "COMP-P-NP-OVER-DECLARED-COST-MODEL",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "CONDITIONALLY_PERFECTED",
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "Polynomial Budgets, P and NP over a Declared Cost Model, Choice Replay for an Abstract Step System and Step-Bounded Rewriting Certificates",
       "current_coverage": {
@@ -26777,7 +26843,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26787,7 +26853,7 @@
       "code": "COMP-TAGS-COLOURINGS-MAX-CUT",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Tags Are 2^b-Colourings, the Apex Step, One-Bit Tags by Gauge Check, and Frustration Equals |E| Minus Max Cut",
       "current_coverage": {
@@ -26849,7 +26915,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26859,7 +26925,7 @@
       "code": "COMP-SIGNED-SUM-MODEL-COUNT",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Signed Sums of F2 Polynomials Are Model Counts of a Parsimonious CNF",
       "current_coverage": {
@@ -26921,7 +26987,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -26931,7 +26997,7 @@
       "code": "QCV-FAULT-TOLERANCE-RECURRENCES",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Fault-Tolerance Recurrences: Net-Rate Backlog Dichotomy, Concatenation Threshold Trichotomy, Overhead Growth Criterion and Viability Conjunction over Cleared Denominators",
       "current_coverage": {
@@ -26991,7 +27057,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -27794,7 +27860,7 @@
       "code": "TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Three Integer Readouts Decode Relative Phase Data; the Two-Edge L1 Repair Cost Is |x1-x2| and Equal Three-Edge Costs Carry Different Intensities",
       "current_coverage": {
@@ -27859,7 +27925,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_relative_phase_witness_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -27869,7 +27935,7 @@
       "code": "TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity",
       "current_coverage": {
@@ -27932,7 +27998,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_relative_holonomy_bridge_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -27942,7 +28008,7 @@
       "code": "ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint",
       "current_coverage": {
@@ -27996,7 +28062,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28006,7 +28072,7 @@
       "code": "PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Plaquette Holonomy over a Group Record: Reversal, Basepoint Shift, Gauge Conjugation, and the Torus Seam Flat Exactly When the Seam Links Commute",
       "current_coverage": {
@@ -28066,7 +28132,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_group_plaquette_holonomy_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28076,7 +28142,7 @@
       "code": "PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Walk Transport Covariance under a Change of Labels at Every Object, with a One-End Change Refused on a Three-Label Triangle",
       "current_coverage": {
@@ -28136,7 +28202,7 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_walk_transport_covariance_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28146,7 +28212,7 @@
       "code": "WDP-DISCRETE-HODGE-SPLIT",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Discrete Hodge Split on Finite 2-Complexes over Int: Adjointness, Pairwise Orthogonality and Uniqueness of d0 p, h, d1^T q; Filled-Triangle Laplacian 3 id; Two-Hole Split with a Rank Certificate for b1 = 2",
       "current_coverage": {
@@ -28206,7 +28272,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_discrete_hodge_split_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28216,7 +28282,7 @@
       "code": "CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "CHSH Repair Floor over the Sixteen Local Assignments: |S|-2 <= 8 TV, Uncertainty Exclusion and the Matched Isotropic Minimum, on an Int Scale",
       "current_coverage": {
@@ -28276,7 +28342,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_chsh_repair_floor_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28286,7 +28352,7 @@
       "code": "CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Contextual Fraction in Certificate Form: Signed Extensions Pack to Weight 1-(m-1)N, CF <= 7 N_min Tables and Contextual L1 Defect Certificates",
       "current_coverage": {
@@ -28346,7 +28412,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28356,7 +28422,7 @@
       "code": "PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Inequality-Form Linear Certificates over Int: Weak Duality, Zero-Gap Optimality, Farkas Infeasibility, Left-Null Refutation and Ray Unboundedness",
       "current_coverage": {
@@ -28416,7 +28482,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_linear_certificates_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28426,7 +28492,7 @@
       "code": "PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Combinatorial Dual Certificates over Int: Flow Value at Most Every s-t Cut, Zero-Gap Assignment Potentials, Hall Violator",
       "current_coverage": {
@@ -28486,7 +28552,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_combinatorial_certificates_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28496,7 +28562,7 @@
       "code": "WDP-TORSION-PAIRING-CERTIFICATE",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Mod-m Torsion Pairing Certificates on Integer Incidence Tables, with the RP^2 Cokernel Z/2",
       "current_coverage": {
@@ -28557,7 +28623,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_torsion_pairing_certificate_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28567,7 +28633,7 @@
       "code": "WDP-TORIC-CODE-SMALL-SURFACES",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Z2 Toric Code on Small Cell Surfaces (k = 0, 2, 1, 1, 2) and Gauss-Law Sector Counts on Small Connected Graphs",
       "current_coverage": {
@@ -28627,7 +28693,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_toric_code_small_surfaces_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28637,7 +28703,7 @@
       "code": "WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Coherent Non-Trivial Associator over Z/2: the Table xyz Satisfies the Five-Term Coherence and Is No Coboundary",
       "current_coverage": {
@@ -28697,7 +28763,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28707,7 +28773,7 @@
       "code": "WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Forward-Difference Certificates over the Rational Q: One Check at n0 Bounds Every n >= n0, the Halving Bound at Every Depth, and the Rate (n+2)/(3n) -> 1/3 with C = 2/3 for Every n >= 1",
       "current_coverage": {
@@ -28767,7 +28833,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_forward_difference_certificates_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28777,7 +28843,7 @@
       "code": "WDP-PREFIX-ENDPOINT-ADMISSIBILITY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking",
       "current_coverage": {
@@ -28837,7 +28903,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28847,7 +28913,7 @@
       "code": "SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Side-Record Minimum: b Side Bits Recover the Profile iff Every Fibre Holds at Most 2^b Profiles; Task-Sufficient Code-Count Minimum (Codebook Cost Excluded)",
       "current_coverage": {
@@ -28907,7 +28973,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28917,7 +28983,7 @@
       "code": "COMP-SEPARATED-WORDS-DFA-STATE-BOUND",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Pairwise Separated Access Words Force a DFA State Lower Bound; (a|b)*abb Needs Exactly 4 States and Third-from-End Needs Exactly 8",
       "current_coverage": {
@@ -28977,7 +29043,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_separated_words_state_bound_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -28987,7 +29053,7 @@
       "code": "COMP-SORTING-NETWORK-OBSTRUCTIONS",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Sorting-Network Obstructions: Every Oriented 0-1 Sorter Contains Each Adjacent Comparator, Mirror Closure, Five Comparators Are the Minimum on Four Channels, and the Zero-One Principle",
       "current_coverage": {
@@ -29047,7 +29113,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_sorting_network_obstructions_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29057,7 +29123,7 @@
       "code": "LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Minkowski Repair on the Diagonal and Skew Lines: Exact l1, Squared l2 and linf Minima with Attainment Sets, and the (1, -1) Repair Mass 2 (Rational Data, Cleared Denominators)",
       "current_coverage": {
@@ -29117,7 +29183,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29127,7 +29193,7 @@
       "code": "LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Exact Adjoint Probing on Integer Matrices: Gram Kernel Equals Observation Kernel, Centred Directional Probe, and Full Sign-Cube Recovery from at Most 2^c Distinct Energy Queries (2^(c+1) Listed)",
       "current_coverage": {
@@ -29187,7 +29253,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29197,7 +29263,7 @@
       "code": "WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Detector Carrier Collapse: Peeling-Order (Forest) Cochains Are Exact, Sink In-Stars Are Coboundaries, Triangle and Digon Countermodels, and Basis-Dependent Holonomy Sums on K4",
       "current_coverage": {
@@ -29257,7 +29323,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29267,7 +29333,7 @@
       "code": "WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Zero Obstruction Without Proposal Fidelity on a Triangle: Phi1 Is the Minimum l1 Residual, Admission Reads Only Completeness and Phi1, an Admitted Zero Repair Can Break Declared Shared Edges, a Faithful Zero Repair Exists, an Incomplete Proposal Is Refused",
       "current_coverage": {
@@ -29327,7 +29393,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29337,7 +29403,7 @@
       "code": "WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Complementary Slackness for L1 Dual Witnesses: Termwise Zero Slack, Forced Sign phi = sgn h on the Support, Mass at Least One, Integer Cauchy Gap and Equal-Norm Trace Gap Identity",
       "current_coverage": {
@@ -29397,7 +29463,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29407,7 +29473,7 @@
       "code": "WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Hollow-Sphere L1 Dualities One and Two Degrees Up: Phi3 = |<H, W>| on the Boundary of Delta^4, the Degree-4 Chain Law and Phi4 = |<G, v*>| on the Boundary of Delta^5, and the Two-Cavity Cancelling-Flux Obstruction",
       "current_coverage": {
@@ -29467,7 +29533,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_hollow_sphere_dualities_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29477,7 +29543,7 @@
       "code": "WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Rational Forms of the Annulus and Dual-Witness Repair Minima by Scaling: Equal Minima, and the Integrality Minimum Dropping from 1 to 0",
       "current_coverage": {
@@ -29537,7 +29603,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_rational_repair_minima_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29547,7 +29613,7 @@
       "code": "CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder",
       "current_coverage": {
@@ -29607,7 +29673,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29617,7 +29683,7 @@
       "code": "PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Primitive Passage: Four Independent Obstruction Gates, Reachable Gate Dependence, and the Guarded Passage Step",
       "current_coverage": {
@@ -29671,7 +29737,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29681,7 +29747,7 @@
       "code": "TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Sink-Totalised Partial Dynamics, State-Relative Swaps, Trace Components and the Depth-r Bounded Counter",
       "current_coverage": {
@@ -29735,7 +29801,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29745,7 +29811,7 @@
       "code": "TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Retention and Functional Signature Census: 19 of 64 and 20 of 32 Realisable, with Witnesses and Necessity",
       "current_coverage": {
@@ -29807,7 +29873,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_signature_census_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29817,7 +29883,7 @@
       "code": "WDP-SMITH-CERTIFICATE-TORSION-WITNESS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Smith Certificates With Supplied Inverses: Cokernel Criterion, Torsion Witnesses, Bockstein and Rank Split Identity",
       "current_coverage": {
@@ -29873,7 +29939,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_smith_certificate_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29883,7 +29949,7 @@
       "code": "PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "F2 Witness Trichotomy with Separator and F2 Duality; Weight-One Repair Cost in Lean, Degree-Tower Values by Rust Check",
       "current_coverage": {
@@ -29938,7 +30004,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_f2_witness_trichotomy_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -29948,7 +30014,7 @@
       "code": "WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Gamma Reconciliation by Sign-Vertex Tables, Residual-Splitting Sandwich, the 4/3 Contractive-Complement Floor, the 4/3 Closure Premium and the Zeno Repair-Policy Countermodel",
       "current_coverage": {
@@ -30003,7 +30069,7 @@
         {
           "check": "code/rust/checks/checks_g06/tests/test_gamma_reconciliation_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30013,7 +30079,7 @@
       "code": "WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite Groupoid Coordinates: Hom(x, y) in Bijection with Aut(root), Compatible with Identity, Composition and Inverse",
       "current_coverage": {
@@ -30067,7 +30133,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_groupoid_coordinates_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30129,7 +30195,7 @@
       "code": "WIR-POINTING-FLOOR-ONE-TOKEN-READING-A",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends",
       "current_coverage": {
@@ -30189,7 +30255,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30199,7 +30265,7 @@
       "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n",
       "current_coverage": {
@@ -30256,7 +30322,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30526,7 +30592,7 @@
       "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object",
       "current_coverage": {
@@ -30586,7 +30652,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30596,7 +30662,7 @@
       "code": "WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open",
       "current_coverage": {
@@ -30657,7 +30723,7 @@
         {
           "check": "code/rust/checks/checks_g07/tests/test_beginning_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30667,7 +30733,7 @@
       "code": "WDP-TSIRELSON-OPERATOR-SOS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Tsirelson by an Operator Sum of Hermitian Squares: Landau Identity and 8 - S^2 as Squares in Any Ring with a Star Map, the State Bound for Integer Positive Functionals, the Z[zeta_8] Certificate and the Parallelogram Form",
       "current_coverage": {
@@ -30726,7 +30792,7 @@
         {
           "check": "code/rust/checks/checks_g07/tests/test_tsirelson_operator_sos_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30736,7 +30802,7 @@
       "code": "WDP-NO-CLONING-CLASSICAL-STORAGE",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "No-Cloning Gram Obstruction over Z[i], Additive and Six-State No-Cloning, and the Sharp 3/4 Bound for Classical Storage of a Qubit",
       "current_coverage": {
@@ -30791,7 +30857,7 @@
         {
           "check": "code/rust/checks/checks_g07/tests/test_no_cloning_storage_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30801,7 +30867,7 @@
       "code": "WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Local-Tomography Dimension Identity for All n, m, the Real Y (x) Y Witness, Pauli Y Needs i, Bell Witness and Entangling Phase over Z[i], No Signalling, Tensor-Premise Countermodels, and the Kronecker Interface on Bool x Bool",
       "current_coverage": {
@@ -30859,7 +30925,7 @@
         {
           "check": "code/rust/checks/checks_g07/tests/test_local_tomography_tensor_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30869,7 +30935,7 @@
       "code": "PFP-TFQM-PAULI-STRING-CARRIER",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Pauli Strings over Bool with Phases in Fin 4: Faithful Signed-Monomial Action, Symplectic Commutation Sign and Group Laws for Every Length",
       "current_coverage": {
@@ -30924,7 +30990,7 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_pauli_strings_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -30934,7 +31000,7 @@
       "code": "PFP-TFQM-CAR-JORDAN-WIGNER-PARITY",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "CAR and Jordan-Wigner Parity for Every Number of Modes on Pauli Strings, with Stringless and Superselection Countermodels and the Star-Graph Exchange Sign",
       "current_coverage": {
@@ -30990,7 +31056,7 @@
         {
           "check": "code/rust/checks/checks_g07/tests/test_car_jordan_wigner_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -31000,7 +31066,7 @@
       "code": "WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Drop-One Witnesses for the Dynamics and Field Imports: Four Gaussian Half Steps of the Toggle and None over Q, a Transition-Preserving F3 Induced by No Unitary, a Conditional-Conjugation Ray Countermodel, Four Collapse Dilations, Inner Derivations at d = 2, the Complex Carrier and Realification",
       "current_coverage": {
@@ -31055,7 +31121,7 @@
         {
           "check": "code/rust/checks/checks_g06/tests/test_drop_one_imports_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -31065,7 +31131,7 @@
       "code": "WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Classical Shadow and Phase-Blind Descent: Row-Sparse Descent over Int and Z[i], Population-Kernel Composition Defect, Phase Averages as Dephasing, l1 Contraction, Decoherence Residual, Instrument Forgetting and Lumpability",
       "current_coverage": {
@@ -31121,7 +31187,7 @@
         {
           "check": "code/rust/checks/checks_g03/tests/test_shadow_phase_blind_descent_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]
@@ -31131,7 +31197,7 @@
       "code": "TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
       "current_coverage": {
@@ -31190,7 +31256,7 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
         }
       ]

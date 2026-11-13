@@ -207,3 +207,8 @@ required-features = ["grp_e"]
 name = "test_test_gap_catalog"
 path = "tests/test_test_gap_catalog.rs"
 required-features = ["grp_e"]
+
+[[test]]
+name = "test_gated_receipts_v1"
+path = "tests/test_gated_receipts_v1.rs"
+required-features = ["grp_e"]

@@ -45,7 +45,7 @@ pub const RUST_RECEIPT_REL: &str = "docs/rust_kernels_verification.json";
 pub const PERFECTED_CERTIFIES: [&str; 5] = [
     "a Lean receipt for the node's module that matches the current source, its direct imports and its transitive import closure, with zero sorry and no Classical.choice",
     "every registered Rust check of the node is present on disk",
-    "every environment-gated check of the node (real-Lean mutation suite) has a receipt that passes strict validation and is bound to the current bytes of the suite, the node's Lean source and receipt, and the module's import closure",
+    "every environment-gated check of the node (real-Lean mutation suite) has a receipt that passes strict validation and is bound to the current bytes of the suite, the node's Lean source and receipt, and the module's import closure; a receipt of schema /1 records a run of the Python suite the Rust check replaced, is bound to the current Lean bytes and to the Python suite's bytes at its recorded commit, and is reported as RECORDED_UNDER_PYTHON (not yet re-recorded in Rust)",
     "the node's prose documents are present",
     "PERFECTED only: no open bridge obligation upstream",
 ];
@@ -96,7 +96,7 @@ pub trait AuditDeps {
     /// The full DAG validator on the same root (`validate_dag_data`): a stale Lean receipt,
     /// a broken edge or an unwitnessed evidence class refuses the audit.
     fn validate_dag(&self, dag: &J, root: &Path) -> Result<(), String>;
-    /// `node_gated_execution`: ("NONE" | "VERIFIED" | "UNVERIFIED", one record per gated
+    /// `node_gated_execution`: ("NONE" | "VERIFIED" | "RECORDED_UNDER_PYTHON" | "UNVERIFIED", one record per gated
     /// check, each with at least `check` and `status`).
     fn node_gated_execution(&self, node: &J, nodes: &[J], root: &Path) -> Result<(String, Vec<J>), String>;
     /// `validated_evidence_class`: the node's evidence class if witnessed, `None` if absent,
@@ -241,6 +241,7 @@ struct FacetCounts {
     checks_missing: usize,
     gated_nodes: usize,
     gated_execution_verified: usize,
+    gated_recorded_under_python: usize,
     rust_mechanized: usize,
     prose_documented: usize,
     prose_missing: usize,
@@ -257,6 +258,7 @@ impl FacetCounts {
             ("checks_missing", J::from(self.checks_missing)),
             ("gated_nodes", J::from(self.gated_nodes)),
             ("gated_execution_verified", J::from(self.gated_execution_verified)),
+            ("gated_recorded_under_python", J::from(self.gated_recorded_under_python)),
             ("rust_mechanized", J::from(self.rust_mechanized)),
             ("prose_documented", J::from(self.prose_documented)),
             ("prose_missing", J::from(self.prose_missing)),
@@ -396,6 +398,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             let (summary, records) = deps.node_gated_execution(n, nodes, root)?;
             fc.gated_nodes += (summary != "NONE") as usize;
             fc.gated_execution_verified += (summary == "VERIFIED") as usize;
+            fc.gated_recorded_under_python += (summary == "RECORDED_UNDER_PYTHON") as usize;
             // Three evidence states, kept apart: presence (files on disk), execution (did
             // this audit run them: no, except Lean-anchored computational checks below) and
             // verification (a validated receipt: only gated checks have one, and it is a
@@ -415,6 +418,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                     s(match summary.as_str() {
                         "NONE" => "NO_GATED_CHECKS",
                         "VERIFIED" => "GATED_RECEIPTS_VALIDATED",
+                        "RECORDED_UNDER_PYTHON" => "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
                         _ => "GATED_RECEIPTS_NOT_VALIDATED",
                     }),
                 ),
@@ -776,6 +780,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     v.insert("fc_checks_missing", fc.checks_missing.to_string());
     v.insert("fc_gated_nodes", fc.gated_nodes.to_string());
     v.insert("fc_gated_execution_verified", fc.gated_execution_verified.to_string());
+    v.insert("fc_gated_recorded_under_python", fc.gated_recorded_under_python.to_string());
     v.insert("fc_rust_mechanized", fc.rust_mechanized.to_string());
     v.insert("fc_nodes_with_ungated_checks", fc.nodes_with_ungated_checks.to_string());
 

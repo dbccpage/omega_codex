@@ -592,8 +592,7 @@ mod repository_audit {
         let audit = audit();
         let not_certified: Vec<&str> =
             audit["perfected_scope"]["does_not_certify"].as_array().unwrap().iter().filter_map(Value::as_str).collect();
-        // the committed audit was written when the checks were Python scripts
-        assert!(not_certified.iter().any(|s| s.contains("ungated Python checks were executed")));
+        assert!(not_certified.iter().any(|s| s.contains("ungated Rust checks were executed")));
         assert!(not_certified.iter().any(|s| s.contains("self-reported")));
         let md = std::fs::read_to_string(repo_path("dag/tripartite_correspondence_audit.md")).unwrap();
         assert!(md.contains("PERFECTED does not certify:"));
@@ -617,7 +616,8 @@ mod repository_audit {
     fn test_der330_mutation_run_is_bound_to_a_receipt() {
         let audit = audit();
         let node = audit["nodes"].as_array().unwrap().iter().find(|n| n["id"] == json!("DER-330")).unwrap();
-        assert_eq!(node["facets"]["mechanization"]["gated_execution_status"], json!("VERIFIED"));
+        // the receipt records the run of the Python suite this Rust check replaced (schema /1)
+        assert_eq!(node["facets"]["mechanization"]["gated_execution_status"], json!("RECORDED_UNDER_PYTHON"));
         let rec = read_json("docs/gated_execution_receipts/test_exchange_sign_character_mutations.json").unwrap();
         assert_eq!(rec["environment"], json!({"OMEGA_TEST_LEAN_MUTATIONS": "1"}));
         assert!(rec["tests_run"].as_i64().unwrap() > 0);

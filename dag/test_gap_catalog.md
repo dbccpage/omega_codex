@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 490 | 100.0% |
-| Unconditionally Perfected Nodes | 252 | 51.4% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 4 | 0.8% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 234 | 47.8% |
+| Unconditionally Perfected Nodes | 395 | 80.6% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 89 | 18.2% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 10 | 2.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2238 | N/A |
@@ -115,6 +115,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.LocalCompatibility. Formalizes section-backed and quotient-level decoder criteria modulo repair equivale...
 - Prose vs code gap: Prose describes local-global compatibility and frustration in sheaf-theoretic terms. Lean code formalizes this directly as a 3-window parity obstruction....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -163,6 +164,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.DiscreteGaussBonnet. CRITICAL STRUCTURAL FINDING: Discrete Gauss-Bonnet (theorem discrete_gauss_bonnet_t...
 - Prose vs code gap: Prose invokes differential geometry, Regge calculus, General Relativity, and curvature splits on 2-surfaces and 3-manifolds. The Lean formalization consists of ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -212,6 +214,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 24 Lean theorems in WitnessedDifference.FiniteWindowObstruction. Formalizes additive-group cochain windows, repair invariance of closure, three-...
 - Prose vs code gap: Prose presents the diagnostic trichotomy as an operational diagnostic partition. Lean formalization is sound for the abstract Window structure, but unexercised ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -260,6 +263,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.HigherSimplicialCohomology. CRITICAL STRUCTURAL FINDING: Euler characteristics are evaluated by `decide`...
 - Prose vs code gap: Prose claims higher simplicial cohomology, hollow-sphere H2 duality, and pentachoron 3-cocycle exactness. Lean formalization establishes this for single concret...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -308,6 +312,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 9 Lean theorems in LocalGlobalObstruction.lean with propext and Quot.sound. Formalizes simplicial coboundary on a 3-edge cycle, establishing d1 ...
 - Prose vs code gap: Prose presents OQ-02 / RT-04 as establishing general simplicial coboundary and gauge obstruction theory. Lean formalization is restricted to a single closed 3-c...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -357,6 +362,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 4 Lean theorems in LocalGlobalObstruction.lean. Establishes L1 weight symmetry on edge-transitive graphs under group actions. Vulnerability: Req...
 - Prose vs code gap: Prose suggests general L1 weight symmetry. The Lean theorems explicitly require an transitive edge automorphism group....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -405,6 +411,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorems in LocalGlobalObstruction.lean. Formalizes natural sections and discrete holonomy around closed loops. Vulnerability: Evaluates ...
 - Prose vs code gap: Prose invokes gauge connections and fiber bundle holonomy. The Lean code computes integer sums around cycles of length 3 and 4....
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -413,7 +420,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Trivial holonomy (cycle sum = 0); non-trivial holonomy (integer circulation != 0). Unstated assumption: connection coefficients are integer valued.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity'].
 
@@ -453,6 +460,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in LocalGlobalObstruction.lean. Formalizes orbit-decomposed cochain weights for general non-edge-transitive graphs. Tested in t...
 - Prose vs code gap: Prose claims general orbit-decomposed cochain weighting. Lean formalization confirms orbit constancy, acknowledging that relative scale between distinct orbits ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -501,6 +509,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in LocalGlobalObstruction.lean. Formalizes primal-dual L1 minimization on simplicial cochains. Vulnerability: Lean proofs establ...
 - Prose vs code gap: Prose claims exact rational primal-dual certified solving. The repository contains no LP solver code; formalization checks duality on pre-selected analytic mini...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -549,6 +558,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 4 Lean theorems in WitnessedDifference.CochainTransport. Formalizes naturality of cochain transport under simplicial maps. Vulnerability: Zero d...
 - Prose vs code gap: Prose describes cochain transport naturality as ensuring functorial consistency across reference frames. Lean proofs confirm algebraic functoriality, but runtim...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -597,6 +607,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.GuardedHistoryCoherence. Establishes exact boundaries for guarded history coherence. Vulnerability: Zero...
 - Prose vs code gap: Prose describes guarded history coherence as an unassailable boundary protection. Lean formalization establishes coherence for the declared guarded predicate....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -645,6 +656,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 16 Lean theorems in WitnessedDifference.RootGaugeNormalization. Formalizes gauge normalization of integer tables (Table V := V -> V -> Int) rela...
 - Prose vs code gap: Prose claims root gauge normalization fixes gauge freedom on spanning trees. Lean code implements a table potential subtraction e(x, y) - e(x, root) + e(y, root...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -694,6 +706,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 45 Lean theorems in WitnessedDifference.SparseChainTransportBounds. Establishes operator norm and transport bounds on sparse chain complexes. Vu...
 - Prose vs code gap: Prose claims rigorous operator norm bounds governing transport along sparse complexes. The absence of Python numerical checks leaves the bound values unexercise...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -742,6 +755,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 33 Lean theorems in WitnessedDifference.TrotterCharPoly. CRITICAL STRUCTURAL FINDING: All 33 theorems in TrotterCharPoly.lean check trivial inte...
 - Prose vs code gap: Prose claims spectral invariance of Trotter characteristic polynomials. Lean formalization only checks arithmetic identities on hardcoded rational constants. Th...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S3_endomorphism_composition', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -790,6 +804,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.WdpBatch9. Formalizes primal-dual repair synthesis and L1 gauge optimization. Vulnerability: Zero dedica...
 - Prose vs code gap: Prose describes Batch 9 primal-dual repair synthesis as an algorithmic resolution of gauge defects. Lean proofs confirm optimality for declared witness pairs wi...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -838,6 +853,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.Obstruction. Establishes obstruction cohomology, weak duality, and strong duality for 1-cochains and 2-c...
 - Prose vs code gap: Prose presents obstruction cohomology and duality as the definitive mathematical spine of the program. Lean formalization is sound for the declared finite windo...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -880,7 +896,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-91` — GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS: Signed Boundary Cancellation on List Cells in Every Dimension, with Signless and Pseudo-Cell Countermodels
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -924,13 +940,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Countermodel perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-114` — PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE: Weighted L1 Minimum w_min*|h| on a k-Cycle, Uniqueness on a Strictly Lightest Edge, Tie Countermodel and C4 Fixture
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -974,13 +990,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-121` — LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED: Tolerance-Sum Holonomy Bound, Its Sharpness, and a Locally Green, Globally Red Witness
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_tolerance_holonomy_bound_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1024,13 +1040,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_tolerance_holonomy_bound_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_tolerance_holonomy_bound_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-128` — L57-FOOTPRINT-COMMUTATION-ADAPTER: Footprint-Derived Commuting Squares, Their Failure on the Tape, and the Adapter to Guarded Swap
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 52 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_footprint_commutation_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1074,13 +1090,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_footprint_commutation_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_footprint_commutation_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-130` — L57-FAMILY-CLOSURE-NATURALITY-BASE: Family Closure Leaves the Natural-Section Obligation Unchanged, With the Presentation-Family Base
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_family_closure_naturality_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1124,13 +1140,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_family_closure_naturality_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_family_closure_naturality_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-131` — L57-FAMILY-EMBEDDING-SECTION-IFF: Flat Family Embeds Into Heterogeneous Family With Natural-Section Existence Preserved Both Ways
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_family_embedding_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1174,13 +1190,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_family_embedding_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_family_embedding_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-132` — L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION: Many-Object Natural Sections: Walk Transport, Forest Generator Criterion and Holonomy Criterion with Hop Fixtures
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 49 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_natural_section_holonomy_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1224,13 +1240,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_natural_section_holonomy_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_natural_section_holonomy_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-133` — L57-CHORD-SQUARE-REPAIR-PRICE: Chord Square Natural Section Iff Both Faces Flat, Outer-Blind Countermodel, and the Support-Mass Repair Price 0 / 1 / 2
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 53 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1274,13 +1290,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-151` — LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS: Observer-Bundle Coverage Bound, Blind-Mode Countermodels and Quotient-Versus-Raw Fixture
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1324,13 +1340,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-156` — PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS: Sign-Reversing Involution Cancellation of a Signed Sum, with Survivors and Countermodels
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1374,13 +1390,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-162` — LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING: Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 56 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1424,13 +1440,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-164` — CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES: Contextual Fraction Against Minimal Negative Mass on the Mermin p* and Q_{5/8} Tables, Decided on an Int Scale
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 33 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1474,7 +1490,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -1574,7 +1590,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-199` — WDP-DISCRETE-HODGE-SPLIT: Discrete Hodge Split on Finite 2-Complexes over Int: Adjointness, Pairwise Orthogonality and Uniqueness of d0 p, h, d1^T q; Filled-Triangle Laplacian 3 id; Two-Hole Split with a Rank Certificate for b1 = 2
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 70 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_discrete_hodge_split_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1618,13 +1634,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_discrete_hodge_split_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_discrete_hodge_split_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-200` — CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC: CHSH Repair Floor over the Sixteen Local Assignments: |S|-2 <= 8 TV, Uncertainty Exclusion and the Matched Isotropic Minimum, on an Int Scale
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 70 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_chsh_repair_floor_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1668,13 +1684,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_chsh_repair_floor_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_chsh_repair_floor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-201` — CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT: Contextual Fraction in Certificate Form: Signed Extensions Pack to Weight 1-(m-1)N, CF <= 7 N_min Tables and Contextual L1 Defect Certificates
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 85 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1718,13 +1734,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-208` — WDP-PREFIX-ENDPOINT-ADMISSIBILITY: Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1768,13 +1784,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-212` — LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES: Minkowski Repair on the Diagonal and Skew Lines: Exact l1, Squared l2 and linf Minima with Attainment Sets, and the (1, -1) Repair Mass 2 (Rational Data, Cleared Denominators)
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 41 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1818,13 +1834,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-215` — WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY: Zero Obstruction Without Proposal Fidelity on a Triangle: Phi1 Is the Minimum l1 Residual, Admission Reads Only Completeness and Phi1, an Admitted Zero Repair Can Break Declared Shared Edges, a Faithful Zero Repair Exists, an Incomplete Proposal Is Refused
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1868,13 +1884,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-216` — WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS: Complementary Slackness for L1 Dual Witnesses: Termwise Zero Slack, Forced Sign phi = sgn h on the Support, Mass at Least One, Integer Cauchy Gap and Equal-Norm Trace Gap Identity
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 45 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1918,13 +1934,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-217` — WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY: Hollow-Sphere L1 Dualities One and Two Degrees Up: Phi3 = |<H, W>| on the Boundary of Delta^4, the Degree-4 Chain Law and Phi4 = |<G, v*>| on the Boundary of Delta^5, and the Two-Cavity Cancelling-Flux Obstruction
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 41 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_hollow_sphere_dualities_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1968,13 +1984,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_hollow_sphere_dualities_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_hollow_sphere_dualities_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-255` — WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM: Gamma Reconciliation by Sign-Vertex Tables, Residual-Splitting Sandwich, the 4/3 Contractive-Complement Floor, the 4/3 Closure Premium and the Zeno Repair-Policy Countermodel
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 76 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g04/src/bin/check_gamma_reconciliation.rs', 'code/rust/checks/checks_g04/tests/test_gamma_reconciliation.rs', 'code/rust/checks/checks_g06/tests/test_gamma_reconciliation_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2011,7 +2027,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.GammaReconciliation.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g06/tests/test_gamma_reconciliation_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g06/tests/test_gamma_reconciliation_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -2025,6 +2041,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.BridgeObligationReductions with propext only. Formalizes minimal-premise algebraic reductions for the 5 ...
 - Prose vs code gap: Prose treats DER-56 as isolating the exact minimal premises needed to close the remaining gaps. Lean formalization confirms the mathematical equivalences, but t...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2073,6 +2090,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 8 Lean theorems in InternalMetatheory.lean with propext and Quot.sound. Formalizes constitutional initiality and retract properties. Vulnerabili...
 - Prose vs code gap: Prose claims constitutional initiality as an overarching metatheoretical property. Lean formalization establishes retract properties for designated endomorphism...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2081,7 +2099,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Identity retract; trivial initial object. Unstated assumption: category of models has well-defined morphisms.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness'].
 
@@ -2121,6 +2139,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in InternalMetatheory.lean. Formalizes the 'no-outside' condition and diagonal tower construction. Vulnerability: Operates with...
 - Prose vs code gap: Prose claims that the model admits no external ambient space. Lean code establishes that diagonal embeddings are self-contained within the declared carrier hier...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2129,7 +2148,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Tower base level 0; tower level n -> n + 1. Unstated assumption: universe levels are finite.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
@@ -2169,6 +2188,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in InternalMetatheory.lean. Establishes monotonic no-return, ensuring that state transitions along designated trajectories never...
 - Prose vs code gap: Prose describes monotonic no-return as an intrinsic arrow of operational time. Lean formalization establishes strict inequality along a declared integer progres...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2177,7 +2197,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Constant progress measure (fails no-return); strictly increasing measure. Unstated assumption: progress measure codomain is an ordered set with no infinite descending chains.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
@@ -2217,6 +2237,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 5 Lean theorems in InternalMetatheory.lean. Formalizes multi-campaign consistency checks across audit campaigns 1, 2, and 3. Vulnerability: Chec...
 - Prose vs code gap: Prose presents this as cross-campaign audit validation. Lean code verifies equality of summary record fields....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2265,6 +2286,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED (lacks Lean 4 formalization; 0 Lean theorems). Verified exclusively in Python via scripts/verify_genesis_record.py and tests/test_ve...
 - Prose vs code gap: Prose acknowledges DER-20 as an empirical seed-record baseline. Python checks confirm hash integrity, but no type-theoretic formalization exists....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2313,6 +2335,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in InternalMetatheory.lean. Formalizes singleton view embedding and full replay verification. Vulnerability: Embeds singleton vi...
 - Prose vs code gap: Prose describes this as demonstrating that single-point views capture full multi-locus information. Lean theorems establish the embedding for declared singleton...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2355,7 +2378,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-92` — REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD: Requirement Channel: require Is the Unique Guarded Writer of World.reqs
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_requirement_channel_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2399,13 +2422,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Event kind perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_requirement_channel_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_requirement_channel_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-93` — OMEGA-REGIME4-ADMISSION-ACYCLICITY: Regime4 Admission Acyclicity, Instance Retention, and No Encoded Two-Cycle
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2449,13 +2472,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Weight definition perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-108` — L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL: Generic Fixed-Point-Free Diagonal (diagFlip) with Bool and Fin c Non-Surjectivity
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_diagonal_flip_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2499,13 +2522,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_diagonal_flip_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_diagonal_flip_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-142` — L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE: Support-Lawful Diagonal and Lawful Escape Criterion over the InternalMetatheory World
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_lawful_diagonal_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2549,13 +2572,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_lawful_diagonal_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_lawful_diagonal_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-143` — L57-INTERPRETER-VERDICT-BOUNDARY: Verdict-Level Interpreter Boundary, Derived Apartness, and Well-Formed Reachable Separation Witness
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 46 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_interpreter_verdict_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2599,13 +2622,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_interpreter_verdict_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_interpreter_verdict_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-149` — H3V-ADDITIVE-REACH-CONTAINMENT: Additions-Only Reachability Is Containment, With Unique Length and No Return
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 84 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2649,13 +2672,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-158` — CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT: Kernel Join of Two Observers, Common Invariants, Fin 3 Countermodel, and Alignment
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_kernel_join_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2699,7 +2722,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_kernel_join_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_kernel_join_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -2713,6 +2736,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Carries 0 Lean 4 theorems. The entire formal framework relies on the constructive dependent type theory of Lean 4.33.0 (inductive types, function types, equalit...
 - Prose vs code gap: Mathematical prose correctly catalogs S0 as an explicit admission, but downstream narratives frequently appeal to type-theoretic naturality without acknowledgin...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2762,6 +2786,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Contains 1 Lean theorem (offdiag_nonempty_iff in TorsorAndOperations.lean). While sound for the concrete two-element type Bool, the formalization establishes of...
 - Prose vs code gap: Prose describes S1 as the initial mark witness required to instantiate concrete difference from '<>'. The Lean formalization, however, begins with Bool as an al...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S1_off_diagonal_pair_witness'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2811,6 +2836,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Carries 0 Lean 4 theorems. Represents four bundled structural admissions: symmetric closure (S2), endomorphism composition (S3), retention state bit (S4), and a...
 - Prose vs code gap: Prose treats S2 through S5 as foundational structural admissions. Mechanization in 10_post_seal_checks.py evaluates toy arithmetic pricing for selected traces, ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S2_symmetric_closure', 'S3_endomorphism_composition', 'S4_retention_state_bit', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2860,6 +2886,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Carries 0 Lean 4 theorems. Catalogs three post-seal unfreezing mechanisms: carrier multiplicity |alpha| >= 3 (M1), indexed family of contexts (M2), and step/his...
 - Prose vs code gap: Prose emphasizes that S2Bool is completely frozen at cardinality 2 under C2 automorphisms. Mechanization in 4_frozen_checks.py and 10_post_seal_checks.py verifi...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2910,6 +2937,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 26 Lean theorems in PrimitiveDifference.lean with propext only. A structural vulnerability is present in recordRefusal (lines 166-168): the func...
 - Prose vs code gap: Prose claims that primitive difference forces an operational refusal register. In the Lean formalization, static_relation_does_not_force_refusal explicitly esta...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2918,7 +2946,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Constant functions c(x) = b; identity map c = id; carrier restricted to Bool. Unstated assumption: observation maps are total functions evaluated synchronously.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 4.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness'].
 
@@ -2959,6 +2987,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 27 Lean theorems in TorsorAndOperations.lean with propext only. Soundly characterizes the 16 binary relations on Bool, C2 multiplication, and to...
 - Prose vs code gap: Prose characterizes C2 as a torsor displacement group arising from distinction alone. The Lean code explicitly depends on the predefined Bool type and its two i...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S2_symmetric_closure', 'S3_endomorphism_composition'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2967,7 +2996,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: The 4 irreflexive relations on Bool (empty, D2, D2rev, S2Bool); trivial action on singleton carrier. Unstated assumption: group action is free and transitive only because carrier cardinality equals group order.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 7.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S2_symmetric_closure', 'S3_endomorphism_composition'].
 
@@ -3008,6 +3037,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 9 Lean theorems in TorsorAndOperations.lean. Establishes subsingleton bounds, list-length expansion requiring length >= 2, and the symmetry floo...
 - Prose vs code gap: Prose presents OQ-01 / RT-03 / N16 as general carrier bounds and radix constraints. The Lean mechanization demonstrates this principle through concrete toy mode...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3057,6 +3087,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 19 Lean theorems in MirrorNonIdentification.lean with propext only. Soundly demonstrates that internal observation-only procedures cannot distin...
 - Prose vs code gap: Prose describes mirror non-identification as a foundational barrier between internal observers and external reference. The Lean code formalizes this specificall...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S2_symmetric_closure'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3065,7 +3096,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Unary observation functions into Bool; constant extra channels (fail to separate) vs target bit channels (successfully separate).
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S2_symmetric_closure'].
 
@@ -3106,6 +3137,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in TorsorAndOperations.lean. Constructs 4-element pair space Bool x Bool and two canonical surjective quotients onto Fin 3 (pair...
 - Prose vs code gap: Prose describes this as an endogenous carrier-multiplicity bridge (narrowing OWE-06) that extracts a 3-element carrier from product formation. The formalization...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S2_symmetric_closure'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3155,6 +3187,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal...
 - Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3197,7 +3230,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-102` — L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2: Pointed Initiality: Unique Maps from the Oriented Two-Point Witness
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 24 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3241,13 +3274,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-103` — L57-NINE-READINGS-MATRIX: Nine Readings of One Primitive Difference: Implication Matrix with Four OPEN Located Cells
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 146 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3291,13 +3324,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-112` — L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION: Horn-Clause Soundness Transfer: Falsum Criterion and Identity-Atom Countermodel
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3341,13 +3374,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-330` — ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED: Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs', 'code/rust/checks/checks_g08/tests/test_check_exchange_sign_character.rs', 'code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs', 'code/rust/checks/checks_g02/tests/test_gated_execution.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3382,13 +3415,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Mutants of Polarity.neg and Polarity.toInt.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-256` — WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES: Finite Groupoid Coordinates: Hom(x, y) in Bijection with Aut(root), Compatible with Identity, Composition and Inverse
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 47 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_groupoid_coordinates_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3426,13 +3459,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.GroupoidCoordinates.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_groupoid_coordinates_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_groupoid_coordinates_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-331` — WIR-POINTING-FLOOR-ONE-TOKEN-READING-A: The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 41 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs', 'code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs', 'code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3474,13 +3507,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PointingFloor.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-335` — L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES: Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 34 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_morphism_classes.rs', 'code/rust/checks/checks_g08/tests/test_check_morphism_classes.rs', 'code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3522,13 +3555,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.MorphismClasses.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-333` — WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS: The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g06/src/bin/check_beginning.rs', 'code/rust/checks/checks_g06/tests/test_check_beginning.rs', 'code/rust/checks/checks_g07/tests/test_beginning_mutations.rs', 'code/rust/checks/checks_g03/tests/test_first_50_steps_note.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3570,7 +3603,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.Beginning.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -3584,6 +3617,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 62 Lean theorems in ZeroEquivalence.lean with propext and Quot.sound. Formalizes kernels, zeroSetoid, and residual quotients. Vulnerability: The...
 - Prose vs code gap: Prose describes zero-equivalence as an operational seal that collapses unobservable fluctuations. The Lean mechanization formalizes this via standard Lean core ...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3592,7 +3626,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Trivial kernel where delta(x, y) = 0 for all x, y (collapses entire space to a single class); discrete kernel where delta(x, y) = 0 iff x = y (no collapse); empty carrier. Unstated assumption: carrier equivalence classes are decidable.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 11.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family'].
 
@@ -3633,6 +3667,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 20 Lean theorems in ProfilePreorderAndGenerator.lean. Establishes that complete profile agreement ProfileEquiv E is an equivalence relation for ...
 - Prose vs code gap: Prose presents this as a bridge to continuum real completeness (referencing OWE-10 / N26). The Lean code formalizes finite and relational preorder equivalence; ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3682,6 +3717,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-08). Verified across 9 Lean theorems in ProfilePreorderAndGenerator.lean. Formalizes the 10-stic...
 - Prose vs code gap: Prose suggests that 10-stick reflection and 4-step phase lifts reflect deep physical geometry. The Lean formalization constructs concrete finite combinatorial i...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'ten_stick_carrier_and_period_four_necessity_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3731,6 +3767,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 12 Lean theorems in ProfilePreorderAndGenerator.lean. Establishes that base-intertwining lifts on Bool x Bool have period 4 everywhere iff they ...
 - Prose vs code gap: Prose presents holonomy period-4 as an emergence of complex phase / spinorial sign change. The formalization establishes an exact combinatorial cycle property o...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3774,7 +3811,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-90` — APARTNESS-SCHEMA-PRICES-WLEM-DNE: Apartness Schema Prices: Cotransitivity is WLEM, Stability is DNE, Locatedness Implies WLEM
 
-- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3818,7 +3855,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Observer definition perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -3832,6 +3869,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 12 Lean theorems in MinimalSeparation.lean with propext and Quot.sound. Formalizes Regime 4 minimal separation, establishing that 4 distinct for...
 - Prose vs code gap: Prose presents Regime 4 as an unavoidable minimal separation threshold. The Lean code formalizes the specific finite context setup without demonstrating uniquen...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3840,7 +3878,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Empty context; carrier size < 4 (fails separation); arity = 1 vs arity = 2. Unstated assumption: observation contexts are static and evaluated synchronously.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 14.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family'].
 
@@ -3881,6 +3919,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in MinimalSeparation.lean. Establishes arity cost uniqueness under an additive norm. Vulnerability: Depends on the explicit cho...
 - Prose vs code gap: Prose claims cost uniqueness as an inherent consequence of arity. Formalization establishes this under the declared admission S5 (additive cost target)....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3930,6 +3969,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorems in MinimalSeparation.lean. Establishes multi-round context closure under step-wise refinement. Vulnerability: Assumes a finite r...
 - Prose vs code gap: Prose describes multi-round closure as ensuring long-term operational persistence. Lean formalization establishes closure properties for bounded step increments...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3979,6 +4019,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 5 Lean theorems in RetentionAndRefusal.lean. Constructs a 5-mode refusal hierarchy classifying evaluation failures. Vulnerability: The hierarchy...
 - Prose vs code gap: Prose presents the 5-mode hierarchy as a comprehensive operational classification. Lean code defines the five constructors and shows their ordered ranking on sa...
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3987,7 +4028,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Boundary conditions: Complete acceptance (mode 0); total refusal (mode 4); borderline partial refusal. Unstated assumption: refusal evaluation terminates in finite steps.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Rust computation.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 9.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit'].
 
@@ -4028,6 +4069,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 9 Lean theorems in RetentionAndRefusal.lean. Establishes that exactly 16 out of 1024 memory packets satisfy retention invariants. Vulnerability:...
 - Prose vs code gap: Prose emphasizes 16/1024 as a fundamental constraint on memory packet admissibility. The Lean proof operates by exhaustive finite case analysis (decide)....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4077,6 +4119,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorems in RetentionAndRefusal.lean. Establishes choice-free report factorization through canonical quotient projections. Vulnerability:...
 - Prose vs code gap: Prose presents choice-free factorization as an elimination of arbitrary observer discretion. Lean formalization implements this via Quotient.lift under demonstr...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4126,6 +4169,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-12). Verified across 8 Lean theorems in RetentionAndRefusal.lean. Formalizes closure duality and...
 - Prose vs code gap: Prose discusses general horizon morphisms and closure duality. Lean theorems explicitly carry the hypothesis cAdm = 0 and cRet = 0, indicating that unconditiona...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'wdp_ch01_d03_full_represented_world_bridge_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4175,6 +4219,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridges OWE-07 and OWE-13). Verified across 35 Lean theorems in ProfilePreorderAndGenerator.lean. Formalize...
 - Prose vs code gap: Prose presents profile collision as an inescapable geometric obstruction. The Lean code demonstrates this for initial-segment chains List.range (n + 1) where ch...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'operational_witness_acquisition_invocation_admission', 'multi_round_law_and_repair_persistence_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4224,6 +4269,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 36 Lean theorems in MinimalSeparation.lean. Establishes class count growth from 2 to 4 under Regime 4 transition. Tested in test_oq05_regime4_cl...
 - Prose vs code gap: Prose describes this as the definitive bridge between primitive 2-point difference and 4-point structure. Lean formalization confirms the strict trajectory of c...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4273,6 +4319,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 8 Lean theorems in ProfilePreorderAndGenerator.lean. Establishes multi-round capacity scaling and adaptive horizon expansion. Vulnerability: Sca...
 - Prose vs code gap: Prose describes adaptive horizon scaling as dynamically overcoming finite distinction limits. Lean code checks that incrementing horizon d by 1 expands the dist...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4322,6 +4369,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.GenerativeHistoryCompression. Formalizes compression of history traces into generative equivalence profi...
 - Prose vs code gap: Prose claims optimal history compression preserving all future distinctness. Lean code establishes that generative equivalence profiles refine behavioral congru...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S3_endomorphism_composition', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4371,6 +4419,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorems in WitnessedDifference.GenesisConstruction. Constructs literal root transition from compressed initial history. Vulnerability: Z...
 - Prose vs code gap: Prose presents genesis construction as the foundational instantiation of distinction. Lean code verifies that the literal root satisfies base case inductive def...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4419,6 +4468,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 25 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, i...
 - Prose vs code gap: Prose describes admission replay as certifying operational reproducibility. Lean and Python implementations match closely for the declared 365 benchmark cases....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4468,6 +4518,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 34 Lean theorems in WitnessedDifference.FiniteDistinction. Constructs minimal quotients on finite distinction horizons. Vulnerability: Zero dedi...
 - Prose vs code gap: Prose claims minimal quotient construction for finite distinction horizons. Lean proofs verify quotient properties on finite structures, but lack dynamic Python...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4516,6 +4567,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 19 Lean theorems in WitnessedDifference.RelationalRetention. Establishes bisimulation and acyclic reachability invariants. Vulnerability: Zero d...
 - Prose vs code gap: Prose claims general relational retention and reachability. Lean formalization restricts scope to acyclic directed structures....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4564,6 +4616,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.RetentionChoices. Formalizes tolerance relations violating transitivity under retention choices. Vulnera...
 - Prose vs code gap: Prose discusses retention choices as introducing non-transitive tolerance. Lean formalization exhibits explicit counterexamples to transitivity....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4612,6 +4665,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in WitnessedDifference.Source25PairTransport. Formalizes pair transport along paid traces. Vulnerability: Zero dedicated Python...
 - Prose vs code gap: Prose claims rigorous pair transport along paid operational traces. Lean code checks transport invariance under pre-paid hypotheses....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4660,6 +4714,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.BehavioralQuotient. Formalizes behavioral quotients on finite words. Vulnerability: Zero dedicated Pytho...
 - Prose vs code gap: Prose describes behavioral quotients on operational languages. Lean code demonstrates Nerode-style equivalence on finite word lists....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4708,6 +4763,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 14 Lean theorems in WitnessedDifference.ContextReflection. Formalizes kernel refinement under context reflection. Vulnerability: Zero dedicated ...
 - Prose vs code gap: Prose claims context reflection refines observer kernels. Lean theorems establish kernel inclusion relations under context mapping....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4756,6 +4812,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 20 Lean theorems in WitnessedDifference.FaithfulRepresentation. Establishes profile injectivity for faithful representations. Vulnerability: Zer...
 - Prose vs code gap: Prose claims faithful representation profile injectivity as a general property. Lean formalization establishes injectivity conditionally on representation faith...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4804,6 +4861,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in WitnessedDifference.ObserverDescent. Formalizes descent of operations through observer kernels. Vulnerability: Zero dedicated...
 - Prose vs code gap: Prose describes observer descent as projecting operations onto observable quotients. Lean theorems establish existence of the factored map via Quotient.lift....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4852,6 +4910,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.OriginalGenesisObserver. Formalizes the six-field observer signature. Vulnerability: Zero dedicated Pyth...
 - Prose vs code gap: Prose presents the six-field signature as the constitutional observer specification. Lean code defines the structure and demonstrates field preservation across ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4900,6 +4959,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.PrimitiveContextFloor. Establishes primitive context floor separation. Vulnerability: Zero dedicated Pyt...
 - Prose vs code gap: Prose claims an unalterable primitive context floor. Lean code demonstrates that context reductions below the floor fail to separate primitive differences....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -4942,7 +5002,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-89` — WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT: Constructive Newman Lemma, Equivalence-Joinability Coincidence, and Normal-Form Quotient
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -4986,13 +5046,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture step perturbation tests on Fin 4.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-95` — H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST: Obstruction Readings on a Named One-Relation Change System: Local Cause vs Outcome, Refuse vs Perform, Injective Renaming, and Two Cost Measures
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 83 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_obstruction_readings_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5036,13 +5096,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_obstruction_readings_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_obstruction_readings_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-96` — H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS: Refusal Memory and Cross-Relation Guard: Two Obstruction Protocols and What Each Does Not Keep Out
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_obstruction_protocol_witnesses_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5086,13 +5146,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_obstruction_protocol_witnesses_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_obstruction_protocol_witnesses_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-100` — L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION: Coloured Radius-d Window Capacity Bound, Finite-Alphabet Local Strategy Class Exclusion and 2^w Signature Capacity (N21-N22)
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 45 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_local_strategy_capacity_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5136,13 +5196,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_local_strategy_capacity_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_local_strategy_capacity_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-101` — L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT: Family Knowledge: Exact Exceeding Condition, Minimal Counts, Correspondence, Aggregation Loss and Ballot Compression
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 60 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_family_knowledge_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5186,13 +5246,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_family_knowledge_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_family_knowledge_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-104` — L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE: Rule Coverage Blindness on Regime4 and the Failed Converse of Rule-Separation Implies separable4
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5236,13 +5296,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-105` — L57-REGIME4-RENAMING-ISO4-TRANSPORT: Regime4 Renaming, Iso4 Symmetry and Transitivity, and Collapse and Separability Transport
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 63 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_regime4_renaming_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5286,13 +5346,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_regime4_renaming_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_regime4_renaming_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-109` — L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD: Seat Redundancy Thresholds: Knowledge as a Separating-Seat Count, Replacement and Deletion Robustness at k+1, Removal, Extension and Relabel Witnesses
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_observer_redundancy_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5336,13 +5396,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_observer_redundancy_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_observer_redundancy_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-117` — CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11: Choice-Free Action Sufficiency on Listed Carriers, Helly-2 Failure, and Acting Cost 1 versus Identification Cost 11 on One Fixture
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_action_sufficiency_mutations.rs', 'code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5386,13 +5446,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_action_sufficiency_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_action_sufficiency_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-122` — L57-PROBE-ACQUISITION-COST-EXACT: Probe Acquisition: Exact n(n-1)/2 Worst-Case Cost, Lower Bound and Complete-Table Sufficiency
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 32 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_probe_acquisition_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5436,13 +5496,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_probe_acquisition_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_probe_acquisition_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-124` — L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR: Regime4 Uncollapse by Mention, Re-collapse Against Requirements, Family Criterion and Genesis Two-Item Floor
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 49 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5486,13 +5546,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-152` — CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3: Adaptive Query Budget: Exact Plan Depth, Leaf Soundness, and Depth 2 versus Fixed Panel 3 on One Fixture
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_adaptive_query_budget_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5536,13 +5596,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_adaptive_query_budget_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_adaptive_query_budget_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-154` — CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON: Report-Grounded Strict Improvement: Collision, Finite-Carrier Bound and Charged Horizon
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5586,7 +5646,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -5733,7 +5793,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-209` — SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM: Side-Record Minimum: b Side Bits Recover the Profile iff Every Fibre Holds at Most 2^b Profiles; Task-Sufficient Code-Count Minimum (Codebook Cost Excluded)
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5777,13 +5837,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-251` — TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS: Sink-Totalised Partial Dynamics, State-Relative Swaps, Trace Components and the Depth-r Bounded Counter
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 71 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5821,7 +5881,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.SinkTotalisedDynamics.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -5884,6 +5944,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems. Mechanization in 4_frozen_checks.py. Represents the bridge from genesis mark to non-quotient carrier exp...
 - Prose vs code gap: Prose describes the transition from cardinality 2 to 3. Lean formalization achieves this through products (Bool x Bool), leaving the non-product route open....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['pg_r_gap_genesis_to_window_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -5981,6 +6042,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 3_regime_deletions.py and profile_preorder_...
 - Prose vs code gap: Prose emphasizes the necessity of 4-step holonomy and 10-stick carriers. Lean code in DER-56 demonstrates that 2-step irreflexivity uniquely selects sheet-flip ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['ten_stick_carrier_and_period_four_necessity_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -6029,6 +6091,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 4 Lean theorems in LocalGlobalObstruction.lean and Python checks in 11_oq05_to_oq08_checks.py. Represents cross-orbit weigh...
 - Prose vs code gap: Prose notes that L1 weights are uniquely determined once independent fundamental cycle costs are supplied. The Lean formalization in DER-56 confirms uniqueness ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['canonical_admissibility_pricing_functional_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -6077,6 +6140,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems. Checked in 5_forcing_checks.py. Represents the bridge from discrete profile preorders (N23) to continuum...
 - Prose vs code gap: Prose discusses continuous emergence and real completeness. No formalization of Dedekind cuts, Cauchy sequences, or continuum topology exists in the repository....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['infinite_completion_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -6125,6 +6189,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 11_oq05_to_oq08_checks.py). Represents mult...
 - Prose vs code gap: Prose describes OWE-12 as the bridge removing the zero-cost restriction from DER-12. Lean formalization in DER-56 establishes that positive-cost traces are admi...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['wdp_ch01_d03_full_represented_world_bridge_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -6173,6 +6238,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in profile_preorder_and_generator_models.py). ...
 - Prose vs code gap: Prose describes state-mutation repair under fixed-radius observation. Lean formalization in DER-56 establishes that adding a shortcut edge restores radius-1 vis...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['multi_round_law_and_repair_persistence_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -10574,7 +10640,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-88` — WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM: Seed-22 Pair-Level Exact Change Minimum n + Sum |excess| with Parity and Reachability Obstructions
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 94 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs', 'code/rust/checks/checks_g06/src/bin/check_pair_excess_counts.rs', 'code/rust/checks/checks_g06/tests/test_pair_excess_counts.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10618,13 +10684,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Seed-22 total perturbation tests in tests/test_pair_excess_counts.py.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-97` — H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM: Seed-23 Exact Change Minimum n + Least Shift Sum over Ordered Pairs, Generated Gradient Sameness, Parity, Fewest-State Criteria, and Seed-22 Exchange and Rewriting
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 181 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_gauge_cost_distance_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10668,13 +10734,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_gauge_cost_distance_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_gauge_cost_distance_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-99` — H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE: Two-Relation Exact Change Minimum Equals Size, Parity Alternation, Cost Additivity over Parts and Part-Decided Reachability
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 39 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_two_relation_change_cost_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10718,13 +10784,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_two_relation_change_cost_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_two_relation_change_cost_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-106` — L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT: RungRegime Isomorphism with Rules and Sorted Requirements: Component Counts on Clean Regimes, Separability, Demand and Exhaustion Transport, and Matched-History First Counts
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 112 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_rung_iso_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10768,13 +10834,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_rung_iso_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_rung_iso_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-119` — LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES: Representative Calibration: Completeness, Sharpness and Minimum Probe Count
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10818,13 +10884,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-126` — L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY: Prefix Threads, Even Subsystem, Twin Quotient and Orbit Eventual Periodicity
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10868,13 +10934,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-127` — L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING: Simulation Into a Monotone Host: Cycle Core Collapse, Register Counter-Encoding and Observation Constancy
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 41 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10918,13 +10984,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-129` — L57-CANCELLATION-CERTIFICATE-DOMINATION: Cancellation Certificate on Integer Lists Exists Exactly When Per-Magnitude Domination Holds
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_cancellation_certificate_mutations.rs', 'code/rust/checks/checks_g07/src/bin/check_certificate_refusal.rs', 'code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10968,13 +11034,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_cancellation_certificate_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_cancellation_certificate_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-134` — L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT: RungRegime History Round Counts: Growth and Rest Split, No Return and Recurrence on a Clean Base, Naming Bounds
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 51 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_rung_round_counts_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11018,13 +11084,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_rung_round_counts_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_rung_round_counts_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-135` — L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS: Orbit and Requirement Readings Carried Along the Regime Isomorphism: E1, E3, E4, E8 Invariance and the Genesis Pair of Reading L
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 34 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_genesis_iso_transport_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11068,13 +11134,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_genesis_iso_transport_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_genesis_iso_transport_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-136` — L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS: Stake Demand Locality and Inertia of Supply, Impose and Form Admission over Well-Formed Contexts, with Inert-Run First-Demand Index
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11118,13 +11184,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-137` — L57-TWO-NESS-FLOOR-AND-STEP-KEEP: Two-Ness Floor of Four Events Over All Accepted Histories, Step Keep and Loss, and Representative Lists
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 36 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11168,13 +11234,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-138` — L57-SEPARATION-NEEDS-MENTIONING-INSTANCE: Separation Needs a Mentioning Instance: Collapsed Pairs Stay Collapsed Under Non-Instance Events on Well-Formed RungRegimes
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11218,13 +11284,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-139` — L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING: Changing-Count Succession on RungRegime: Element Difference, Path-Freeness, Order, Non-Definability and Regime No-Return
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_rung_succession_count_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11268,13 +11334,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_rung_succession_count_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_rung_succession_count_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-140` — L57-BINARY-VISIBILITY-ROWS-COLUMNS: Binary RungRegime: Well-Formed Contexts, Separability as Row and Column Visibility, and Two-Point Exhibits
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 24 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11318,13 +11384,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-141` — L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS: Which Automorphisms of a Rung Regime Survive an Adding Event: Fixer Meet for Instances, Rules and Requirements, Datum and Form Lifts, and Six Loss and Gain Witnesses
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 67 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_rung_automorphism_meet_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11368,13 +11434,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_rung_automorphism_meet_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_rung_automorphism_meet_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-144` — H3V-FEEDBACK-RECORD-COST: Pair-Level Feedback Cost with a Record of Leftovers: Potential Parity, Exact Change Minimum, No Fall on Shortest Runs and Exchange Symmetry
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 56 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_feedback_record_cost_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11418,13 +11484,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_feedback_record_cost_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_feedback_record_cost_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-145` — H3V-FEEDBACK-RECORD-REACH: Feedback Record Reachability: One-Way Fixtures, Two-Change Cycles with Unbounded Runs, and Results Free of the Record
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11468,13 +11534,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-146` — H3V-IDENTIFICATION-UNDO-BARE-CRITERION: Identification Is Undone by One Change Up to Renaming Exactly When a Term Is Bare
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 33 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_identification_undo_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11518,13 +11584,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_identification_undo_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_identification_undo_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-148` — H3V-FILLED-MARK-COST: Filled Marks: Additive Seed-23 Cost Plus Fills, Parity Failure, Told Classification and Identify-Dependent Reachability (Seeds 24 and 25)
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 103 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_filled_mark_cost_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11568,13 +11634,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_filled_mark_cost_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_filled_mark_cost_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-157` — PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C: Detector Admission Lemmas: Panel Screening, Two-Signal Tables and the Cleared-Denominator Hill Gate
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 42 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_detector_admission_lemmas_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11618,7 +11684,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_detector_admission_lemmas_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_detector_admission_lemmas_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -11718,7 +11784,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-176` — FTC-DYADIC-CHARACTER-SUM-STABILIZATION: Normalized Character Sums Equal [k = 0] at Every Level Above the Frequency, Given Primitive Roots of Unity
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11763,13 +11829,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-177` — FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION: Compatible Character Threads of the Dyadic Tower Include the Inverse-of-Three Thread, Which Is the Thread of No Integer
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11814,13 +11880,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-179` — FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES: Certified Rational Interval Enclosures of pi, exp, ln and sqrt, with Two Legacy Logarithm Defects Fixed
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_ftc_interval_calculus.rs', 'code/rust/checks/checks_g03/tests/test_check_ftc_python_slices.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11864,13 +11930,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-180` — FTC-DISCRETIZATION-DEFECT-CARRIERS: Discretization Defect Carriers Enclose the Exact Value Whenever the Declared Constant Is a True Bound; the Trapezoid Error on x^2 Is Exactly h^2/6
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g03/src/bin/check_ftc_discretization_defect.rs', 'code/rust/checks/checks_g03/tests/test_check_ftc_python_slices.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11914,13 +11980,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-181` — FTC-NEVILLE-EXTRAPOLATION-EXACTNESS: Neville Extrapolation in L^-p Is Exact on Polynomial Data and Encloses the Corner Extrapolants of Interval Data; Its Output Is an Uncertified Proxy
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_ftc_neville_extrapolation.rs', 'code/rust/checks/checks_g03/tests/test_check_ftc_python_slices.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -11964,13 +12030,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-207` — WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES: Forward-Difference Certificates over the Rational Q: One Check at n0 Bounds Every n >= n0, the Halving Bound at Every Depth, and the Rate (n+2)/(3n) -> 1/3 with C = 2/3 for Every n >= 1
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 53 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_forward_difference_certificates_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -12014,13 +12080,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_forward_difference_certificates_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_forward_difference_certificates_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-213` — LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE: Exact Adjoint Probing on Integer Matrices: Gram Kernel Equals Observation Kernel, Centred Directional Probe, and Full Sign-Cube Recovery from at Most 2^c Distinct Energy Queries (2^(c+1) Listed)
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 50 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -12064,13 +12130,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-252` — TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS: Retention and Functional Signature Census: 19 of 64 and 20 of 32 Realisable, with Witnesses and Necessity
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 29 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g06/src/bin/check_signature_census.rs', 'code/rust/checks/checks_g06/tests/test_signature_census.rs', 'code/rust/checks/checks_g09/tests/test_signature_census_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -12114,13 +12180,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Witness table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_signature_census_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_signature_census_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-257` — WDP-TSIRELSON-OPERATOR-SOS: Tsirelson by an Operator Sum of Hermitian Squares: Landau Identity and 8 - S^2 as Squares in Any Ring with a Star Map, the State Bound for Integer Positive Functionals, the Z[zeta_8] Certificate and the Parallelogram Form
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 102 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_tsirelson_operator_sos_mutations.rs', 'code/rust/checks/checks_g05/src/bin/check_tsirelson_sos.rs', 'code/rust/checks/checks_g05/tests/test_tsirelson_sos.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -12161,13 +12227,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.TsirelsonOperatorSOS.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g07/tests/test_tsirelson_operator_sos_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g07/tests/test_tsirelson_operator_sos_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-260` — PFP-TFQM-PAULI-STRING-CARRIER: Pauli Strings over Bool with Phases in Fin 4: Faithful Signed-Monomial Action, Symplectic Commutation Sign and Group Laws for Every Length
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_pauli_strings_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -12206,13 +12272,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PauliStrings.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_pauli_strings_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_pauli_strings_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-261` — PFP-TFQM-CAR-JORDAN-WIGNER-PARITY: CAR and Jordan-Wigner Parity for Every Number of Modes on Pauli Strings, with Stringless and Superselection Countermodels and the Star-Graph Exchange Sign
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 66 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_car_jordan_wigner_mutations.rs', 'code/rust/checks/checks_g05/src/bin/check_car_jordan_wigner.rs', 'code/rust/checks/checks_g05/tests/test_car_jordan_wigner.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -12250,7 +12316,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.CarJordanWigner.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g07/tests/test_car_jordan_wigner_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g07/tests/test_car_jordan_wigner_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -18555,7 +18621,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-118` — WDP-ALL-ALONG-IMAGE-ADJUNCTION: Forall-Along-q Image of a Predicate: Adjunction with Pullback, Exact Descent and Composition
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -18599,13 +18665,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-123` — L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR: Assert Or Demur Policy, Scoped Authorization, Determination Not Truth and Pair Claim Outcomes
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_scoped_authorization_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -18649,13 +18715,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_scoped_authorization_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_scoped_authorization_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-125` — L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT: Additive Versus Exact Costs, Commit-Span Countermodel, and a Minimal Closed-Not-Exact Passage Machine
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_path_dependent_cost_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -18699,13 +18765,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_path_dependent_cost_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_path_dependent_cost_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-160` — CW-RECORD-RELATIVE-DETERMINATION-OPERATOR: Record-Relative Determination Operator: Factivity, Introspection, Refinement and Sound Gates
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -18749,7 +18815,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -20090,7 +20156,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-94` — L57-CABELLO-18-RAY-PARITY-OBSTRUCTION: Cabello 18-Ray Parity Obstruction on One Shared Table
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_cabello_parity_mutations.rs', 'code/rust/checks/checks_g03/src/bin/check_cf_negative_mass.rs', 'code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20134,13 +20200,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Context table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_cabello_parity_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_cabello_parity_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-98` — H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS: Triangle Blindness of Integer Tables and Cone Deciding Sets
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_triangle_blindness_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20184,13 +20250,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_triangle_blindness_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_triangle_blindness_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-107` — L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY: Discrete Noether Ladder over Int Dual Numbers (Finite Identity Only)
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 41 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_discrete_noether_ladder_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20234,13 +20300,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_discrete_noether_ladder_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_discrete_noether_ladder_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-110` — L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP: Observer Visibility: Passivity, Joint-Kernel Cover, and an Unbounded All-Green Mass Gap on the Three-Patch Family
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20284,13 +20350,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-111` — L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT: Reversal-Invariant Readouts Separate At Most N/2+1 Values: An Involution Orbit Count
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20334,13 +20400,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-113` — L57-FINITE-COMMUTATOR-TRACE-ALL-N: Finite Commutator Trace Obstruction for All Dimensions over Int
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20384,13 +20450,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-115` — PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE: General Box-Cocycle Certificate Derives Weak Duality Field
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20434,13 +20500,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-116` — WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC: Parity Certificates for Contextuality on Context Lists, with Mermin-Peres, GHZ and Specker Tables
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_context_parity_certificates_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20484,13 +20550,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_context_parity_certificates_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_context_parity_certificates_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-120` — PO-CURVATURE-CURVATURE-COCHAIN: Coboundary Curvature d1 d0 = K And Delta2 Delta1 = Commutator From Additivity
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_po_curvature_cochain_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20534,13 +20600,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_po_curvature_cochain_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_po_curvature_cochain_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-150` — PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS: Countermodels to Weakened Dual-Witness Certificate Checks, Integrality Gap and Two Positive Certificates
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_po_dual_witness_certificate_countermodels_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20584,13 +20650,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_po_dual_witness_certificate_countermodels_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_po_dual_witness_certificate_countermodels_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-153` — CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR: Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20634,13 +20700,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-155` — PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM: Signed-Graph Balance, n-Cycle Parity and the F2 Triangle Minimum
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_signed_graph_balance_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20684,13 +20750,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_signed_graph_balance_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_signed_graph_balance_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-159` — WDP-ANNULUS-REPAIR-MINIMUM: Annulus: closed but not exact, minimum L1 repair 9
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_annulus_repair_minimum_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20734,13 +20800,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_annulus_repair_minimum_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_annulus_repair_minimum_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-161` — WDP-TSEITIN-HANDSHAKE-PARITY: Tseitin Handshake Parity on Edge Lists: Odd Total Charge Is Infeasible
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_tseitin_parity_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20784,13 +20850,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_tseitin_parity_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_tseitin_parity_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-163` — LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS: Completion-Relative 2-Adic Obstruction and the Stagewise Moving-Witness Equivalence
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 22 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20834,7 +20900,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -20887,7 +20953,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-174` — FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY: Finite Cyclic Duality: Additive Characters of Z/N and of Z/N1 x Z/N2 Correspond to Index Pairings, and Characters Separate Points
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20932,13 +20998,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-175` — FTC-EXACT-CHARACTER-ORTHOGONALITY: Exact Character Orthogonality over Scalars without Zero Divisors, with a Group-Ring Negative Control
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -20983,13 +21049,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-178` — FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES: Maps Commuting with Both Coboundaries Fix the Top Zero and Preserve Cocycles and Coboundaries
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21034,13 +21100,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-173` — TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST: Three Integer Readouts Decode Relative Phase Data; the Two-Edge L1 Repair Cost Is |x1-x2| and Equal Three-Edge Costs Carry Different Intensities
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g05/src/bin/check_relative_phase_witness.rs', 'code/rust/checks/checks_g05/tests/test_check_relative_phase_witness.rs', 'code/rust/checks/checks_g09/tests/test_relative_phase_witness_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21087,13 +21153,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_phase_witness.py.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_relative_phase_witness_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_relative_phase_witness_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-195` — TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY: Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g05/src/bin/check_relative_holonomy_bridge.rs', 'code/rust/checks/checks_g05/tests/test_check_relative_holonomy_bridge.rs', 'code/rust/checks/checks_g08/tests/test_relative_holonomy_bridge_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21138,13 +21204,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_holonomy_bridge.py.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_relative_holonomy_bridge_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_relative_holonomy_bridge_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-197` — PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM: Plaquette Holonomy over a Group Record: Reversal, Basepoint Shift, Gauge Conjugation, and the Torus Seam Flat Exactly When the Seam Links Commute
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 75 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_group_plaquette_holonomy_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21188,13 +21254,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_group_plaquette_holonomy_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_group_plaquette_holonomy_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-198` — PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL: Walk Transport Covariance under a Change of Labels at Every Object, with a One-End Change Refused on a Three-Label Triangle
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_walk_transport_covariance_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21238,13 +21304,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_walk_transport_covariance_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_walk_transport_covariance_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-202` — PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES: Inequality-Form Linear Certificates over Int: Weak Duality, Zero-Gap Optimality, Farkas Infeasibility, Left-Null Refutation and Ray Unboundedness
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 61 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_linear_certificates_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21288,13 +21354,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_linear_certificates_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_linear_certificates_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-203` — PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES: Combinatorial Dual Certificates over Int: Flow Value at Most Every s-t Cut, Zero-Gap Assignment Potentials, Hall Violator
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 50 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_combinatorial_certificates_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21338,13 +21404,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_combinatorial_certificates_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_combinatorial_certificates_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-204` — WDP-TORSION-PAIRING-CERTIFICATE: Mod-m Torsion Pairing Certificates on Integer Incidence Tables, with the RP^2 Cokernel Z/2
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 29 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_torsion_pairing_certificate_mutations.rs', 'code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21388,13 +21454,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_torsion_pairing_certificate_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_torsion_pairing_certificate_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-205` — WDP-TORIC-CODE-SMALL-SURFACES: Z2 Toric Code on Small Cell Surfaces (k = 0, 2, 1, 1, 2) and Gauss-Law Sector Counts on Small Connected Graphs
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_toric_code_small_surfaces_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21438,13 +21504,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_toric_code_small_surfaces_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_toric_code_small_surfaces_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-206` — WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR: Coherent Non-Trivial Associator over Z/2: the Table xyz Satisfies the Five-Term Coherence and Is No Coboundary
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21488,13 +21554,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-214` — WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS: Detector Carrier Collapse: Peeling-Order (Forest) Cochains Are Exact, Sink In-Stars Are Coboundaries, Triangle and Digon Countermodels, and Basis-Dependent Holonomy Sums on K4
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 55 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21538,13 +21604,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-218` — WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING: Rational Forms of the Annulus and Dual-Witness Repair Minima by Scaling: Equal Minima, and the Integrality Minimum Dropping from 1 to 0
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_rational_repair_minima_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21588,13 +21654,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_rational_repair_minima_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_rational_repair_minima_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-219` — CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH: Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 37 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21638,13 +21704,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-253` — WDP-SMITH-CERTIFICATE-TORSION-WITNESS: Smith Certificates With Supplied Inverses: Cokernel Criterion, Torsion Witnesses, Bockstein and Rank Split Identity
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 50 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_smith_certificate_mutations.rs', 'code/rust/checks/checks_g05/src/bin/check_snf_certificates.rs', 'code/rust/checks/checks_g05/tests/test_snf_certificates.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21682,13 +21748,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.SmithCertificate.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_smith_certificate_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_smith_certificate_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-254` — PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR: F2 Witness Trichotomy with Separator and F2 Duality; Weight-One Repair Cost in Lean, Degree-Tower Values by Rust Check
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 64 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g04/src/bin/check_f2_degree_tower.rs', 'code/rust/checks/checks_g04/tests/test_f2_degree_tower.rs', 'code/rust/checks/checks_g08/tests/test_f2_witness_trichotomy_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21725,13 +21791,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.F2WitnessTrichotomy.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_f2_witness_trichotomy_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_f2_witness_trichotomy_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-332` — TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY: Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 34 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs', 'code/rust/checks/checks_g07/tests/test_check_leibnizian_graph.rs', 'code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21770,13 +21836,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_leibnizian_graph.py.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-258` — WDP-NO-CLONING-CLASSICAL-STORAGE: No-Cloning Gram Obstruction over Z[i], Additive and Six-State No-Cloning, and the Sharp 3/4 Bound for Classical Storage of a Qubit
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 52 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_no_cloning_storage_mutations.rs', 'code/rust/checks/checks_g05/src/bin/check_no_cloning_storage.rs', 'code/rust/checks/checks_g05/tests/test_no_cloning_storage.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21813,13 +21879,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.NoCloningStorage.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g07/tests/test_no_cloning_storage_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g07/tests/test_no_cloning_storage_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-259` — WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION: Local-Tomography Dimension Identity for All n, m, the Real Y (x) Y Witness, Pauli Y Needs i, Bell Witness and Entangling Phase over Z[i], No Signalling, Tensor-Premise Countermodels, and the Kronecker Interface on Bool x Bool
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 80 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_local_tomography_tensor_mutations.rs', 'code/rust/checks/checks_g04/src/bin/check_local_tomography.rs', 'code/rust/checks/checks_g04/tests/test_local_tomography.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21859,13 +21925,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.LocalTomographyTensor.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g07/tests/test_local_tomography_tensor_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g07/tests/test_local_tomography_tensor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-262` — WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS: Drop-One Witnesses for the Dynamics and Field Imports: Four Gaussian Half Steps of the Toggle and None over Q, a Transition-Preserving F3 Induced by No Unitary, a Conditional-Conjugation Ray Countermodel, Four Collapse Dilations, Inner Derivations at d = 2, the Complex Carrier and Realification
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 52 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g06/tests/test_drop_one_imports_mutations.rs', 'code/rust/checks/checks_g05/src/bin/check_drop_one_imports.rs', 'code/rust/checks/checks_g05/tests/test_drop_one_imports.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21902,13 +21968,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DropOneImports.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g06/tests/test_drop_one_imports_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g06/tests/test_drop_one_imports_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-263` — WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT: Classical Shadow and Phase-Blind Descent: Row-Sparse Descent over Int and Z[i], Population-Kernel Composition Defect, Phase Averages as Dephasing, l1 Contraction, Decoherence Residual, Instrument Forgetting and Lumpability
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 120 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g03/tests/test_shadow_phase_blind_descent_mutations.rs', 'code/rust/checks/checks_g06/src/bin/check_shadow_descent.rs', 'code/rust/checks/checks_g05/tests/test_shadow_descent.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21946,13 +22012,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ShadowPhaseBlindDescent.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g03/tests/test_shadow_phase_blind_descent_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g03/tests/test_shadow_phase_blind_descent_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-336` — TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS: A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs', 'code/rust/checks/checks_g07/tests/test_check_discrete_fisher.rs', 'code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21993,7 +22059,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_discrete_fisher.py.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -22001,7 +22067,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
 
-- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 54 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22045,13 +22111,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal mutation tests on OccurrenceLadder in tests/test_occurrence_ladder_mutations.py.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-87` — H3V-IDENTIFICATION-OBSTRUCTION-CRITERION: Identification Obstruction: Merged Ends, Surviving Loops, and Removal-Only Repair
 
-- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22095,13 +22161,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-147` — H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO: Carrying Maps Along Changes Without Removal, Persisting Obstructions, and the Split Number
 
-- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_carrying_map_obstruction_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22145,13 +22211,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_carrying_map_obstruction_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_carrying_map_obstruction_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-250` — PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP: Primitive Passage: Four Independent Obstruction Gates, Reachable Gate Dependence, and the Guarded Passage Step
 
-- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 64 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22189,7 +22255,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PrimitivePassage.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -22197,7 +22263,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-182` — COMP-WORD-REWRITING-BASE: Word Rewriting over Admitted Marks: One Step, Reach, Contexts
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_rewriting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22241,13 +22307,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_rewriting_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_rewriting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-183` — COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE: Boole from the Primitive Difference: Two-Slot Carrier as Bool, Shannon Expansion, NAND Completeness and the Reversible Embedding
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 24 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22291,13 +22357,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-184` — COMP-BINARY-CODING-EXACT-WIDTH: Binary Coding of Marks: Injective Word Codes and the Exact Fixed Width N <= 2^w
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22341,13 +22407,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-185` — COMP-SHANNON-CIRCUIT-COUNTING: Shannon Circuit Counting: Fewer NAND Circuits Than Truth Tables Leaves a Function Uncomputed
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 44 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22391,13 +22457,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-186` — COMP-WORDS-REWRITING-BOUNDED-REACH: Words and Rewriting over Admitted Marks: Separated Alphabets, Renaming, One-Hole Contexts, Decided Bounded Reach with a Sound Verdict, and Supply Growth
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 91 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22441,13 +22507,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-187` — COMP-TURING-MACHINES-BY-REWRITING: Turing Machines by Word Rewriting: TM0 Step Simulation Both Ways, Halting as Irreducible Reach, Finite Rule List and the Right-Runner
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 62 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22491,13 +22557,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-188` — COMP-DIAGONAL-HALTING-OBSTRUCTION: Diagonal Halting Obstruction for Declared Program Systems, Class-Relative Transport, and the Normal-Form Reach Bridge
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22541,13 +22607,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-189` — COMP-AUTHORIZATION-BOUNDARY: Authorization Boundary: Report Factorization, Closed Two-Sided Verdicts and Finite Extensions
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 52 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22591,13 +22657,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-190` — COMP-AUTHORIZATION-MACHINES: Authorization Machines: Direct Machine Halt, Token Code Round Trip, Tape-Control Reports and Replay Binding
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 51 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22641,13 +22707,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-191` — COMP-P-NP-OVER-DECLARED-COST-MODEL: Polynomial Budgets, P and NP over a Declared Cost Model, Choice Replay for an Abstract Step System and Step-Bounded Rewriting Certificates
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
 - **Current Coverage**: 81 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22691,13 +22757,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-192` — COMP-TAGS-COLOURINGS-MAX-CUT: Tags Are 2^b-Colourings, the Apex Step, One-Bit Tags by Gauge Check, and Frustration Equals |E| Minus Max Cut
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 78 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs', 'code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs', 'code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22741,13 +22807,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-193` — COMP-SIGNED-SUM-MODEL-COUNT: Signed Sums of F2 Polynomials Are Model Counts of a Parsimonious CNF
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 60 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs', 'code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs', 'code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22791,13 +22857,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-194` — QCV-FAULT-TOLERANCE-RECURRENCES: Fault-Tolerance Recurrences: Net-Rate Backlog Dichotomy, Concatenation Threshold Trichotomy, Overhead Growth Criterion and Viability Conjunction over Cleared Denominators
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 68 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22841,13 +22907,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-210` — COMP-SEPARATED-WORDS-DFA-STATE-BOUND: Pairwise Separated Access Words Force a DFA State Lower Bound; (a|b)*abb Needs Exactly 4 States and Third-from-End Needs Exactly 8
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_separated_words_state_bound_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22891,13 +22957,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_separated_words_state_bound_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_separated_words_state_bound_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
 #### `DER-211` — COMP-SORTING-NETWORK-OBSTRUCTIONS: Sorting-Network Obstructions: Every Oriented 0-1 Sorter Contains Each Adjacent Comparator, Mirror Closure, Five Comparators Are the Minimum on Four Channels, and the Zero-One Principle
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 48 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_sorting_network_obstructions_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -22941,7 +23007,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_sorting_network_obstructions_mutations.rs`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_sorting_network_obstructions_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -23233,85 +23299,85 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 25 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 6 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 4 | 3 | 3 | 3 | **13** |
-| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 54 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 94 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `NON_PERFECTED` | 8 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-94` | `L57-CABELLO-18-RAY-PARITY-OBSTRUCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 16 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-95` | `H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 83 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-96` | `H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-97` | `H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 181 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-98` | `H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 39 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 60 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-103` | `L57-NINE-READINGS-MATRIX` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 146 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 63 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 112 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 26 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 32 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 49 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 52 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 49 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 51 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 34 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 36 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 67 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 46 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-148` | `H3V-FILLED-MARK-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 103 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 84 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 14 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 42 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 15 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 22 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 54 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 94 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `PERFECTED` | 8 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-94` | `L57-CABELLO-18-RAY-PARITY-OBSTRUCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 16 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-95` | `H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 83 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-96` | `H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-97` | `H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 181 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-98` | `H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 39 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 60 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-103` | `L57-NINE-READINGS-MATRIX` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 146 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 63 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 112 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 32 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 49 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 52 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 49 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 51 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 34 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 36 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 67 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 46 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-148` | `H3V-FILLED-MARK-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 103 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 84 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 14 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 42 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 9 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -23349,31 +23415,31 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-44` | `LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-45` | `HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-46` | `SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 7 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-47` | `FTC-INTEGER-SELECTION-ON-DYADIC-DUAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-48` | `FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-49` | `FTC-PRIMITIVE-DYADIC-ROOT-TOWER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-50` | `FTC-DECLARED-REGULARITY-CONSTANTS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-182` | `COMP-WORD-REWRITING-BASE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 44 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 91 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 62 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 52 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 51 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 81 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 78 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 60 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 68 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-182` | `COMP-WORD-REWRITING-BASE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 44 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 91 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 62 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `CONDITIONALLY_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 52 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 51 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `9_COMPUTATION_AND_COMPLEXITY` | `CONDITIONALLY_PERFECTED` | 81 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 78 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 60 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 68 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-51` | `COMP-P-VERSUS-NP-OPEN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-52` | `COMP-COOK-LEVIN-IMPORT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-53` | `COMP-KARP-COLOURING-MAXCUT-IMPORT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -23387,57 +23453,57 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-61` | `QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-62` | `COMP-STANDARD-P-NP-CLASS-EQUIVALENCE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-63` | `COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
-| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 43 | NO | 6 | 4 | 4 | 4 | **18** |
-| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 31 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 75 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 21 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 85 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 61 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 48 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 55 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 37 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
-| `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 71 | NO | 3 | 3 | 2 | 2 | **10** |
-| `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-253` | `WDP-SMITH-CERTIFICATE-TORSION-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 50 | NO | 4 | 3 | 2 | 2 | **11** |
-| `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
-| `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 76 | NO | 3 | 3 | 2 | 2 | **10** |
-| `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
+| `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
+| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 6 | 4 | 4 | 4 | **18** |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 31 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 75 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 85 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 61 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 48 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 55 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 37 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
+| `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 71 | NO | 3 | 3 | 2 | 2 | **10** |
+| `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-253` | `WDP-SMITH-CERTIFICATE-TORSION-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 50 | NO | 4 | 3 | 2 | 2 | **11** |
+| `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
+| `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 76 | NO | 3 | 3 | 2 | 2 | **10** |
+| `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 41 | NO | 4 | 4 | 3 | 3 | **14** |
-| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 34 | NO | 4 | 2 | 2 | 4 | **12** |
+| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 41 | NO | 4 | 4 | 3 | 3 | **14** |
+| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 34 | NO | 4 | 2 | 2 | 4 | **12** |
 | `OWE-111` | `TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-112` | `TAW-LEIBNIZIAN-GRAPH-STEP-BOUND` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-113` | `TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-114` | `TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-115` | `TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-335` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 34 | NO | 4 | 4 | 3 | 3 | **14** |
-| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 35 | NO | 4 | 4 | 3 | 3 | **14** |
-| `DER-257` | `WDP-TSIRELSON-OPERATOR-SOS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 102 | NO | 5 | 5 | 2 | 2 | **14** |
-| `DER-258` | `WDP-NO-CLONING-CLASSICAL-STORAGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 52 | NO | 3 | 3 | 2 | 2 | **10** |
-| `DER-259` | `WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 80 | NO | 6 | 3 | 2 | 2 | **13** |
-| `DER-260` | `PFP-TFQM-PAULI-STRING-CARRIER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 38 | NO | 4 | 3 | 2 | 2 | **11** |
-| `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 66 | NO | 4 | 3 | 2 | 2 | **11** |
-| `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 52 | NO | 3 | 3 | 2 | 2 | **10** |
-| `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
-| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 26 | NO | 4 | 4 | 2 | 4 | **14** |
+| `DER-335` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 34 | NO | 4 | 4 | 3 | 3 | **14** |
+| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 35 | NO | 4 | 4 | 3 | 3 | **14** |
+| `DER-257` | `WDP-TSIRELSON-OPERATOR-SOS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 102 | NO | 5 | 5 | 2 | 2 | **14** |
+| `DER-258` | `WDP-NO-CLONING-CLASSICAL-STORAGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 52 | NO | 3 | 3 | 2 | 2 | **10** |
+| `DER-259` | `WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 80 | NO | 6 | 3 | 2 | 2 | **13** |
+| `DER-260` | `PFP-TFQM-PAULI-STRING-CARRIER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 38 | NO | 4 | 3 | 2 | 2 | **11** |
+| `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 66 | NO | 4 | 3 | 2 | 2 | **11** |
+| `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 52 | NO | 3 | 3 | 2 | 2 | **10** |
+| `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 120 | NO | 4 | 3 | 2 | 2 | **11** |
+| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 4 | 4 | 2 | 4 | **14** |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap

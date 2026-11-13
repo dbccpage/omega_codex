@@ -31,8 +31,13 @@
 //! a check is a `.rs` integration test, not a `unittest` module; the gate is read from the
 //! `OMEGA_TEST_...` names its code and harness read; the command is `cargo test --test <stem>`; counts come
 //! from libtest's `test result:` line plus printed lines that begin with `skip`; the schema is `/2`
-//! with `rustc_version` in place of `python_version`. Receipts of schema `/1` (Python runs)
-//! are therefore reported as malformed, which is accurate: they attest runs of other files.
+//! with `rustc_version` in place of `python_version`. Receipts of schema `/1` attest runs of the
+//! Python suites the Rust checks replaced. They are still read, with the `/1` rules (fields,
+//! `python3 -m unittest` command, Python version), against the Python suite the port mapping
+//! names; one that is valid, clean and bound to current Lean bytes is reported as
+//! `GATED_RECEIPT_RECORDED_UNDER_PYTHON` ("recorded under Python, not yet re-recorded in
+//! Rust"), never as a run of the Rust check. Once the Python suite is no longer in the
+//! repository its recorded bytes are read at the recorded commit. New receipts are `/2`.
 //!
 //! Usage (needs `lean` on PATH and `lake build` done for the record and replay commands):
 //!   gated_execution record <check.rs>
@@ -713,6 +718,176 @@ pub fn commit_binding(data: &Value, root: &Path) -> String {
     "MATCH".into()
 }
 
+
+/// Schema of the receipts written by the Python recorder this module replaces. They attest
+/// runs of the Python suites (`tests/<stem>.py`) that the Rust checks replaced; they are read,
+/// never written.
+pub const RECEIPT_SCHEMA_V1: &str = "omega_codex.gated_execution_receipt/1";
+
+/// A schema `/1` receipt that passes strict validation, is clean, and whose bound Lean bytes
+/// are current: valid evidence of the Python run it records, "recorded under Python, not yet
+/// re-recorded in Rust". It is not a run of the Rust check.
+pub const PYTHON_RUN: &str = "GATED_RECEIPT_RECORDED_UNDER_PYTHON";
+
+/// The fields of a schema `/1` receipt: those of [`RECEIPT_FIELDS`] with `python_version` in
+/// place of `rustc_version`.
+pub fn receipt_fields_v1() -> Vec<(&'static str, FieldType)> {
+    RECEIPT_FIELDS.iter().map(|&(k, t)| if k == "rustc_version" { ("python_version", FieldType::Str) } else { (k, t) }).collect()
+}
+
+/// The Python suite a Rust check replaced (`tests/<stem>.py`), when the port mapping confirms
+/// that this Rust file is its replacement.
+pub fn python_suite_of(check: &str, root: &Path) -> Option<String> {
+    let py = format!("tests/{}.py", stem(check));
+    match codex_check_common::python_port::map_repo_python(root, &py) {
+        Ok(Some(rs)) if rs == check => Some(py),
+        _ => None,
+    }
+}
+
+/// The command the Python recorder ran: `python3 -m unittest -v tests.<stem>`.
+pub fn expected_command_v1(py_check: &str) -> Vec<String> {
+    ["python3", "-m", "unittest", "-v", &format!("tests.{}", stem(py_check))].iter().map(|s| s.to_string()).collect()
+}
+
+/// Why a decoded schema `/1` receipt is not a complete attestation of a gated Python run of
+/// `py_check`: the same shape and content rules as [`receipt_problems`], with the `/1` fields,
+/// the `/1` command and a Python version.
+pub fn receipt_problems_v1(data: &Value, py_check: &str, owner_nodes: &[Value], root: &Path) -> Vec<String> {
+    let Some(map) = data.as_object() else {
+        return vec![format!("receipt is a JSON {}, not an object", json_type_name(data))];
+    };
+    let fields = receipt_fields_v1();
+    let mut problems = Vec::new();
+    for (field, typ) in &fields {
+        match map.get(*field) {
+            None => problems.push(format!("missing field {field}")),
+            Some(v) if typ.holds(v) => {}
+            Some(_) if *typ == FieldType::Int => problems.push(format!("{field} is not an integer")),
+            Some(_) => problems.push(format!("{field} is not a {}", typ.name())),
+        }
+    }
+    let mut extra: Vec<&String> = map.keys().filter(|k| !fields.iter().any(|(f, _)| f == k)).collect();
+    extra.sort();
+    problems.extend(extra.into_iter().map(|k| format!("unexpected field {k}")));
+    if !problems.is_empty() {
+        return problems;
+    }
+    let s = |k: &str| data[k].as_str().unwrap_or("");
+    if s("schema") != RECEIPT_SCHEMA_V1 {
+        problems.push("schema".into());
+    }
+    if s("check") != py_check {
+        problems.push("check name".into());
+    }
+    let nodes = data["nodes"].as_array().cloned().unwrap_or_default();
+    let mut named: Vec<&str> = nodes.iter().filter_map(Value::as_str).collect();
+    named.sort();
+    let mut owner_ids: Vec<&str> = owner_nodes.iter().filter_map(|n| n["id"].as_str()).collect();
+    owner_ids.sort();
+    let distinct = named.windows(2).all(|w| w[0] != w[1]);
+    if named.len() != nodes.len() || !distinct || named != owner_ids {
+        problems.push("nodes do not match the nodes that list the check".into());
+    }
+    if data["command"] != json!(expected_command_v1(py_check)) {
+        problems.push("command".into());
+    }
+    if !data["environment"].as_object().map_or(false, |m| m.values().all(Value::is_string)) {
+        problems.push("environment values are not strings".into());
+    }
+    let pinned = pinned_lean_version(root);
+    if pinned.is_empty() || !names_pinned(s("lean_version"), &pinned) {
+        let shown = if pinned.is_empty() { "(none)" } else { &pinned };
+        problems.push(format!("lean_version does not name the pinned toolchain {shown}"));
+    }
+    if !version_at(s("python_version")) {
+        problems.push("python_version".into());
+    }
+    if s("platform").trim().is_empty() || s("recorded_at").trim().is_empty() {
+        problems.push("platform or recorded_at is empty".into());
+    } else if !is_iso_time(s("recorded_at")) {
+        problems.push("recorded_at is not an ISO time".into());
+    }
+    if !is_hex(s("commit"), 40) {
+        problems.push("commit is not a 40-hex revision".into());
+    }
+    if data["worktree_clean_for_bound_files"] != json!(true) {
+        problems.push("bound files were not clean in the worktree when recorded".into());
+    }
+    if !["PASS", "FAIL"].contains(&s("result")) {
+        problems.push("result".into());
+    }
+    let digests_ok = data["bound_sha256"].as_object().map_or(false, |m| m.values().all(|v| v.as_str().map_or(false, |d| is_hex(d, 64))));
+    if !digests_ok {
+        problems.push("bound_sha256 entries are not 64-hex digests".into());
+    }
+    problems
+}
+
+/// The state of a Rust check whose receipt is a schema `/1` receipt of the Python suite it
+/// replaced. The bound set must be the Python suite plus the Lean files the Rust check binds
+/// now, and every bound Lean file must be current. The Python suite is current when it is on
+/// disk with the recorded bytes; once it is no longer in the repository its recorded bytes
+/// are read at the recorded commit instead (`commit_binding` MATCH), and `python_suite` says
+/// `REMOVED`.
+fn classify_v1(check: &str, data: &Value, owner_nodes: &[Value], root: &Path, env_vars: &[String], mut rec: Map<String, Value>) -> Value {
+    let done = |mut rec: Map<String, Value>, status: &str, problems: Option<Vec<String>>| {
+        rec.insert("status".into(), json!(status));
+        if let Some(p) = problems {
+            rec.insert("problems".into(), json!(p));
+        }
+        Value::Object(rec)
+    };
+    let Some(py) = python_suite_of(check, root) else {
+        let why = format!("a schema /1 receipt, but {check} replaced no Python suite tests/{}.py", stem(check));
+        return done(rec, MALFORMED, Some(vec![why]));
+    };
+    rec.insert("receipt_schema".into(), json!(RECEIPT_SCHEMA_V1));
+    rec.insert("recorded_check".into(), json!(py));
+    let problems = receipt_problems_v1(data, &py, owner_nodes, root);
+    if !problems.is_empty() {
+        return done(rec, MALFORMED, Some(problems));
+    }
+    let gate: Map<String, Value> = env_vars.iter().map(|v| (v.clone(), json!("1"))).collect();
+    if data["environment"] != Value::Object(gate) {
+        return done(rec, SKIPPED, None);
+    }
+    let mut expected: BTreeSet<String> = bound_files(check, owner_nodes, root).into_iter().collect();
+    expected.remove(check);
+    expected.insert(py.clone());
+    let recorded = data["bound_sha256"].as_object().cloned().unwrap_or_default();
+    let same_set = recorded.keys().cloned().collect::<BTreeSet<_>>() == expected;
+    let current = |f: &String| root.join(f).is_file() && sha256_path(&root.join(f)).as_deref() == recorded[f].as_str();
+    let py_present = root.join(&py).is_file();
+    let lean_current = expected.iter().filter(|f| **f != py).all(current);
+    if !same_set || !lean_current || (py_present && !current(&py)) {
+        return done(rec, STALE, None);
+    }
+    let binding = commit_binding(data, root);
+    if binding == "MISMATCH" {
+        return done(rec, MALFORMED, Some(vec!["bound bytes differ at the recorded commit".into()]));
+    }
+    if !py_present && binding != "MATCH" {
+        let why = format!("{py} is not in the repository and the recorded commit is not available to read it");
+        return done(rec, STALE, Some(vec![why]));
+    }
+    for k in ["commit", "tests_run", "skipped", "failures", "errors"] {
+        rec.insert(k.into(), data[k].clone());
+    }
+    rec.insert("commit_binding".into(), json!(binding));
+    rec.insert("python_suite".into(), json!(if py_present { "PRESENT" } else { "REMOVED" }));
+    let n = |k: &str| data[k].as_i64().unwrap_or(i64::MAX);
+    if n("tests_run") <= 0 || n("skipped") != 0 {
+        done(rec, SKIPPED, None)
+    } else if n("failures") != 0 || n("errors") != 0 || n("exit_code") != 0 || data["result"] != json!("PASS") {
+        done(rec, FAILED, None)
+    } else {
+        rec.insert("attestation".into(), json!(SELF_REPORTED));
+        rec.insert("note".into(), json!("recorded under Python, not yet re-recorded in Rust"));
+        done(rec, PYTHON_RUN, None)
+    }
+}
+
 /// Execution state of one check of a node, read from disk only (nothing is executed).
 pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
     let env_vars = gate_env(check, root);
@@ -738,6 +913,9 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
     let Some(data) = parsed else {
         return done(rec, MALFORMED, Some(vec!["not valid JSON".into()]));
     };
+    if data["schema"] == json!(RECEIPT_SCHEMA_V1) {
+        return classify_v1(check, &data, owner_nodes, root, &env_vars, rec);
+    }
     let problems = receipt_problems(&data, check, owner_nodes, root);
     if !problems.is_empty() {
         return done(rec, MALFORMED, Some(problems));
@@ -800,7 +978,10 @@ pub fn replay(check: &str, root: &Path) -> Result<Value, String> {
     }))
 }
 
-/// (summary, records) for the gated checks of a node: NONE, VERIFIED or UNVERIFIED.
+/// (summary, records) for the gated checks of a node: NONE; VERIFIED when every gated check has
+/// a current, clean receipt of its own run; RECORDED_UNDER_PYTHON when every one has such a
+/// receipt or a valid schema `/1` receipt of the Python suite it replaced, and at least one
+/// has only the latter; UNVERIFIED otherwise.
 pub fn node_gated_execution(node: &Value, nodes: &[Value], root: &Path) -> (String, Vec<Value>) {
     let gated: Vec<Value> = node_checks(node)
         .into_iter()
@@ -811,7 +992,15 @@ pub fn node_gated_execution(node: &Value, nodes: &[Value], root: &Path) -> (Stri
         return ("NONE".into(), gated);
     }
     let all = gated.iter().all(|r| r["status"] == json!(VERIFIED));
-    ((if all { "VERIFIED" } else { "UNVERIFIED" }).into(), gated)
+    let all_or_python = gated.iter().all(|r| r["status"] == json!(VERIFIED) || r["status"] == json!(PYTHON_RUN));
+    let summary = if all {
+        "VERIFIED"
+    } else if all_or_python {
+        "RECORDED_UNDER_PYTHON"
+    } else {
+        "UNVERIFIED"
+    };
+    (summary.into(), gated)
 }
 
 fn ordered(v: &Value, keys: &[&str]) -> J {
@@ -907,15 +1096,22 @@ pub fn main(args: &[String]) -> i32 {
                 Err(e) => return fail(e),
             };
             let mut bad: BTreeMap<String, String> = BTreeMap::new();
+            let mut under_python: Vec<String> = Vec::new();
             for c in all_gated_checks(&nodes, &root) {
                 let status = classify(&c, &owners(&c, &nodes), &root)["status"].as_str().unwrap_or("").to_string();
-                if status != VERIFIED {
+                if status == PYTHON_RUN {
+                    under_python.push(c);
+                } else if status != VERIFIED {
                     bad.insert(c, status);
                 }
+            }
+            for check in &under_python {
+                println!("{PYTHON_RUN}\t{check}");
             }
             for (check, status) in &bad {
                 println!("{status}\t{check}");
             }
+            println!("{} gated check(s) recorded under Python, not yet re-recorded in Rust", under_python.len());
             println!("{} gated check(s) without a current, clean receipt", bad.len());
             i32::from(!bad.is_empty())
         }
