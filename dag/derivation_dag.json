@@ -3,9 +3,9 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 439 derived results (checked by 9427 constructive Lean 4.33.0 theorems across 323 modules with 100% theorem coverage and Rust check programs), 77 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 439 derived results (checked by 9427 constructive Lean 4.33.0 theorems across 323 modules with 100% theorem coverage and Rust check programs), 78 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 66 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 526-node derivation DAG is explicitly typed as DERIVED (439), OWED (77), or IMAGINED (10), all 9427 theorems across 323 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 527-node derivation DAG is explicitly typed as DERIVED (439), OWED (78), or IMAGINED (10), all 9427 theorems across 323 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
@@ -14,7 +14,7 @@
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 77,
+      "count": 78,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -37512,6 +37512,35 @@
           "code/rust/src/spine/succession/relabel_noether.rs"
         ]
       }
+    },
+    {
+      "id": "OWE-120",
+      "code": "ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation",
+      "statement": "OWED: the passage from the finite action chain to e^(iS/hbar) over real paths. Five items, each named with the finite statement it would be the limit of. None is claimed, and this node is the one place where the chain of DER-343, DER-344, DER-347 and DER-348 names the continuum. (1) A phase for a real action. Carried: phase z S = pow z S for a natural-number action S and a supplied z, and the integer form iph z n k with pow z n = one (DER-343, DER-347). Owed: a carrier holding a primitive n-th root for every n together (OWE-49 owes the dyadic tower), its completion to the circle (OWE-48), and a real-valued action. Reading, not a statement: with n units to the turn, S/hbar is 2 pi S / n, so hbar names the choice of how many units of cost make one turn; no node fixes that number. (2) The path sum as an integral. Carried: amp over a finite list of middle configurations and its composition law amp_compose (DER-344), over a supplied carrier (OWE-118). Owed: a limit of the number of middle configurations and of the list of configurations, with a normalisation for which the limit exists. Reading: the end-free factor of DER-347, the sum over y of iph (a (y y + y y)), is the finite quantity such a normalisation would divide by; DER-347 gives it as -1 - 2w at three units and does not evaluate it for other n. (3) Stationary phase beyond the quadratic cost. Carried: for the quadratic cost the middle sum is one phase of the ends times an end-free factor when n divides 2a(2v - 1) for some integer v, and the fixture at four units fails (DER-347, DER-345). Owed: for a cost that is not quadratic, any statement that the contributions away from a stationary configuration cancel in a limit. No finite statement of this kind is carried. (4) Stationarity under every variation. Carried: stationarity for one relabelling, one place forward and one place back (DER-348); the first-order variation of an integer polynomial weight (DER-107, stationary_iff_variation). Owed: a derivative over real configurations and the equation of motion as the vanishing of every first-order variation. (5) The conserved charge over real configurations with a one-parameter group. Already owed as OWE-46; cited here and not restated. Host: items (1) to (4) need real numbers and limits, which core Lean does not supply (real_analysis_host_admission, defined by OWE-46). This is a mathematical obligation over a different carrier: nothing here says that a cost is a physical action or that an amplitude is a probability amplitude, and physics readings stay NONCLAIM. Discharge: a declared analysis host and, for each item, a statement whose finite instances are the cited theorems. The list is not claimed to be complete. Admission: action_continuum_bridge_admission.",
+      "research_map_refs": [
+        "N23",
+        "OQ-05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "action_continuum_bridge_admission"
+      ],
+      "defines_admissions": [
+        "action_continuum_bridge_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "docs/wdp_action_continuum_owed.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -47456,6 +47485,36 @@
       "to": "OWE-46",
       "kind": "motivates_bridge",
       "note": "the statement is for one relabelling with an inverse and a finite difference; the statement over real configurations with a one-parameter group and a derivative stays owed."
+    },
+    {
+      "from": "DER-343",
+      "to": "OWE-120",
+      "kind": "motivates_bridge",
+      "note": "the phase is a power of a supplied element for a natural-number action; a phase for a real action is owed."
+    },
+    {
+      "from": "DER-344",
+      "to": "OWE-120",
+      "kind": "motivates_bridge",
+      "note": "the path sum and its composition law are over finite lists; a limit with a normalisation is owed."
+    },
+    {
+      "from": "DER-347",
+      "to": "OWE-120",
+      "kind": "motivates_bridge",
+      "note": "the exact law holds for the quadratic cost only; cancellation away from a stationary configuration for other costs is owed."
+    },
+    {
+      "from": "DER-348",
+      "to": "OWE-120",
+      "kind": "motivates_bridge",
+      "note": "stationarity is for one relabelling and a finite difference; stationarity under every variation with a derivative is owed."
+    },
+    {
+      "from": "OWE-120",
+      "to": "OWE-48",
+      "kind": "motivates_bridge",
+      "note": "the circle and the integral of its characters are the target of the phase for a real action."
     }
   ],
   "admissions_catalog": {
@@ -47546,6 +47605,7 @@
     "discrete_fisher_form_open_items": "OWE-116",
     "univalent_identity_host_admission": "OWE-350",
     "external_witness_selD": "OWE-117",
-    "path_amplitude_carrier": "OWE-118"
+    "path_amplitude_carrier": "OWE-118",
+    "action_continuum_bridge_admission": "OWE-120"
   }
 }

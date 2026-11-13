@@ -4031,6 +4031,15 @@
       "missing_integration": "Integration: (1) No theorem joins the charge to charge_const of DER-107 for a cost given by an integer polynomial; (2) no theorem joins the relabelling to amp_relabel of DER-345 or to a phase of DER-343.",
       "missing_e2e": "End-to-End: (1) No standalone finite-check binary; the finite checks are the eight unit tests of the Rust mirror; (2) the Rust mirror uses rotations of three and four residues and the shift of the integers; other permutations are not searched.",
       "missing_mutation": "Mutation: (1) The 14 statement mutants do not mutate the three fields of Symmetry; (2) no mutant drops the hypothesis a not zero or the symmetry hypothesis, since removing a hypothesis by name is excluded; needs_symmetry is the countermodel for the second."
+    },
+    "OWE-120": {
+      "soundness": "No theorem is attached. The node lists five obligations and, for each, the finite theorem on main that a continuum statement would have as its finite instances. Vulnerability: the pairing of each owed item with a finite theorem is a judgement about what the limit should be, and no check in the repository tests that pairing.",
+      "prose_vs_code": "The carried statements named in the node (phase, iph, amp, amp_compose, the quadratic middle sum, StationaryAt, stationary_iff_variation) are declared in the cited Lean modules. The readings of hbar as a count of units to the turn and of the end-free factor as a normalisation are marked as readings and have no Lean statement.",
+      "boundaries_assumptions": "Nothing is discharged. Items (1) to (4) need a host with real numbers and limits (real_analysis_host_admission of OWE-46). OWE-46, OWE-48 and OWE-49 keep their own statements; this node cites them. The list of five items is not claimed to be complete.",
+      "missing_unit": "Unit: (1) A core-only finite statement toward item (3), for one cost that is not quadratic, would show whether any exact finite form of stationary phase exists beyond DER-347.",
+      "missing_integration": "Integration: (1) A statement joining the dyadic tower of OWE-49 to the integer phase iph of DER-347 at every level would connect item (1) to the existing bridge nodes.",
+      "missing_e2e": "End-to-End: (1) No worked evaluation is attached; a table of the end-free factor of DER-347 for small n in the cyclotomic integers would give item (2) a finite quantity to compare a normalisation with.",
+      "missing_mutation": "Mutation: (1) The DAG validator checks the node and its edges; no mutation removes one of the four incoming edges to test that each cited finite theorem is bound to its item."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20227,6 +20236,34 @@
       "missing_mutation_tests": [
         "A mutant of each field of Symmetry.",
         "A mutant dropping the hypothesis a not zero of quad_stationary_has_equal_steps."
+      ]
+    },
+    "OWE-120": {
+      "id": "OWE-120",
+      "code": "ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A finite statement toward stationary phase for one cost that is not quadratic."
+      ],
+      "missing_integration_tests": [
+        "A statement joining the dyadic root tower of OWE-49 to the integer phase of DER-347 at every level."
+      ],
+      "missing_end_to_end_tests": [
+        "A table of the end-free factor of DER-347 for small n in the cyclotomic integers."
+      ],
+      "missing_mutation_tests": [
+        "An edge-removal case for each of the four incoming edges."
       ]
     }
   }

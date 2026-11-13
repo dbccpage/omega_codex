@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 526 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 423 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 97 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 527 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 423 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 98 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 423 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 219 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 66 remaining open bridge obligations."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 67 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,26 +21,26 @@
     ]
   },
   "summary": {
-    "total_nodes": 526,
+    "total_nodes": 527,
     "perfected_count": 423,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 97,
+    "non_perfected_count": 98,
     "bucket_counts": {
       "DERIVED": 439,
-      "OWED": 77,
+      "OWED": 78,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 438,
       "lean_partial": 3,
-      "lean_missing": 85,
+      "lean_missing": 86,
       "checks_present": 440,
-      "checks_missing": 86,
+      "checks_missing": 87,
       "gated_nodes": 157,
       "gated_execution_verified": 11,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 219,
-      "prose_documented": 526,
+      "prose_documented": 527,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 439
     },
@@ -582,7 +582,8 @@
     "OWE-202",
     "OWE-350",
     "DER-340",
-    "OWE-118"
+    "OWE-118",
+    "OWE-120"
   ],
   "nodes": [
     {
@@ -54922,6 +54923,74 @@
           "S5_additive_cost_target"
         ],
         "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-120",
+      "code": "ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-120). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/wdp_action_continuum_owed.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "OQ-05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "action_continuum_bridge_admission"
+        ],
+        "defines_admissions": [
+          "action_continuum_bridge_admission"
+        ],
         "open_bridge_dependencies": []
       }
     }

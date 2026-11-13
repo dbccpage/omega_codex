@@ -130,6 +130,8 @@ For the quadratic cost a ((x - x0)^2 + (x2 - x)^2), a sufficient condition for f
 
 A finite Noether statement needs no phase. Take an integer cost on steps and a relabelling s with inverse t that keeps every step cost; it then keeps the action of every path. The charge of a step is its cost with the far end moved forward by s minus its cost with the far end moved back by t. A middle configuration is stationary for the relabelling, meaning that moving it forward and moving it back give the same two-step cost, exactly when the charge of the step into it equals the charge of the step out of it. Along a path whose interior configurations are all stationary, every step carries the charge of the first step. For the quadratic cost a (y - x)^2 and the shift of the integers the charge is 4a times the step, so for a not zero such a path has equal steps. The cost x y, which the shift does not keep, has a stationary configuration across which the charge changes [DER-348]. The statement over real configurations with a derivative stays owed [OWE-46].
 
+The chain stops here. Everything above is finite: a natural-number or integer action, a phase that is a power of a supplied element, a sum over a finite list, an exact law for the quadratic cost, a relabelling and a finite difference. Reaching e^(iS/hbar) over real paths needs four further things and none is claimed: a phase for a real action, which needs a root at every level and the circle [OWE-49, OWE-48]; a limit of the path sum with a normalisation for which it exists; cancellation away from a stationary configuration for a cost that is not quadratic; and a derivative, with the equation of motion as the vanishing of every first-order variation. These are owed together in one node, which also cites the owed conserved charge over real configurations [OWE-120, OWE-46]. As a reading only: with n units to the turn, S/hbar is 2 pi S / n, so hbar names the choice of how many units of cost make one turn, and no node fixes that number.
+
 ## What is forced, what is admitted, what is missing
 
 The exit test asks for counting and the naturals recovered from the succession of occurrences, with the composition law priced. The spine's verdict is partly met.
@@ -227,7 +229,9 @@ Every node cited on this page, as `dag/derivation_dag.json` records it. Place is
 | OWE-41 | OWED | Succession | Attainment of the unobstructed change-count bound for every loop-free well-formed target |  |  |  |
 | OWE-42 | OWED | Succession | Additivity of change cost per relation on states with two given names, and reachability by the r part |  |  |  |
 | OWE-46 | OWED | Physics and quantum comparisons | Smooth tier of the Noether ladder: invariance and stationarity over real configurations |  |  |  |
+| OWE-48 | OWED | Presentation | Circle Dual U(1) and the Haar Integral of Characters, Integral of e_k Equal to [k = 0] |  |  |  |
 | OWE-49 | OWED | Presentation | A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n |  |  |  |
 | OWE-118 | OWED | Succession | Amplitude addition for finite path sums over a supplied carrier |  |  |  |
+| OWE-120 | OWED | Succession | The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation |  |  |  |
 | OWE-250 | OWED | Succession | Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories |  |  |  |
 | OWE-251 | OWED | Succession | Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations |  |  |  |
