@@ -1935,7 +1935,7 @@
       "py_mod": "code/python/src/wdp/observer_completion.py",
       "title": "wdp-out-1-sharp-observer-completion",
       "ctx": "Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes.",
-      "narrowest": "Joint completion dimension equals $\\dim(R + B_1) - \\dim((R \\cap B_1) \\cap \\ker O_0)$.",
+      "narrowest": "Under its hypotheses, sharp_joint_completion_lower_bound gives dimK - dimKB + dimRKB <= m; under hAttained the observer formula gives m = dim(R cap B_1) - dim((R cap B_1) cap ker O_0). The earlier formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is unsupported (see the DAG discrepancy_record, 2026-11-13).",
       "code": "PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION",
       "uuid": "0442f530-cf75-5f3b-b45a-d96d89376edc",
       "status": "PROVED_LEAN"

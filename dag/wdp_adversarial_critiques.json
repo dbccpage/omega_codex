@@ -515,7 +515,7 @@
     },
     "TFQ-0571": {
       "soundness": "Verified across 27 Lean theorem(s) in WitnessedDifference.WdpBatch2 with zero sorry and zero Classical.choice. Formalizes Wdp Out 1 Sharp Observer Completion over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
-      "prose_vs_code": "Mathematical derivation paper for TFQ-0571 (PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION) aligns with constructive declarations in WitnessedDifference.WdpBatch2 and executable Python checks in code/python/src/wdp/observer_completion.py.",
+      "prose_vs_code": "Corrected 2026-11-13. The earlier node statement and paper gave a joint completion dimension dim(R + B_1) - dim((R cap B_1) cap ker O_0); no cited theorem has that conclusion, and it is kept as an unsupported claim in the DAG discrepancy_record and the paper's section 1.2a. The Lean results are over a supplied dimension package: sharp_joint_completion_lower_bound (dimK - dimKB + dimRKB <= m under its hypotheses) and sharp_observer_completion_formula_gen_wdp_70, which assumes attainment (hAttained) and does not establish that an optimal completion exists. The Rust in code/rust/src/presentation/observers/histories.rs mirrors those Lean statements.",
       "boundaries_assumptions": "Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.",
       "missing_unit": "Unit: (1) Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.WdpBatch2; (2) Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/observer_completion.py.",
       "missing_integration": "Integration: Seam test verifying composition between TFQ-0571 (PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION) and adjacent stage derivations.",
@@ -3610,17 +3610,17 @@
       "missing_mutation": "Mutation: (1) V' <= n - 1 must be refuted by a named graph."
     },
     "DER-336": {
-      "soundness": "Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
-      "prose_vs_code": "Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed in the finite check; Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
+      "soundness": "Verified across 32 Lean theorems in WitnessedDifference.DiscreteFisher (3 with no axiom, 4 with propext, 25 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers; the six density-coefficient theorems (density_coeff_cross, density_coeff_all_moves, density_coeff_unique, density_coeff_zero_iff, density_coeff_unique_needs_nonzero, density_coeff_not_integral) quantify over all integers p, c, q, d, with c nonzero where stated, and are cross-multiplied, with no division. Their coefficient d is for the pair sum G itself; the finite check reports slopes of 4 G, so its slope is 4 d. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
+      "prose_vs_code": "Node statement follows the module docstring. The two first-order coefficients and their cross-multiplied link are Lean statements (density_coeff_cross and the five theorems after it); the quotient -4 * (second difference) / a_j as a fraction is written in the node and in docs/wdp_discrete_fisher.md and computed by the Rust finite check checks_g07::check_discrete_fisher, which also checks slope * a_j = -4 * (second difference) as exact integers at all 5994 sites. Before PR 76 this entry read: Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
       "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-116).",
-      "missing_unit": "Unit: (1) The step identity for a closed ring of a fixed small size as a core Lean statement; (2) a cross-multiplied Lean form of the first-order change per unit of rho.",
+      "missing_unit": "Unit: (1) The step identity for a closed ring of a fixed small size as a core Lean statement. (The earlier item (2), a cross-multiplied Lean form of the first-order change per unit of rho, is supplied by density_coeff_cross and density_coeff_all_moves.)",
       "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice; (2) a seam to DER-195 on whether the remainders factor through the relative holonomy.",
       "missing_e2e": "End-to-End: (1) Cross-check of one ring count of the Python check against a Lean statement.",
-      "missing_mutation": "Mutation: (1) Mutants of bump and of rho_step; (2) enumeration mutants of scripts/check_discrete_fisher.py."
+      "missing_mutation": "Mutation: (1) Mutants of bump and of rho_step; (2) enumeration mutants of the finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py). The density-coefficient theorems have statement mutants M10 to M15 in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs."
     },
     "OWE-116": {
       "soundness": "Open obligation, no Lean statement. It lists six items DER-336 does not establish: the source equations word for word, the step identity on a closed ring in Lean, the quotient by the square root as a Lean statement, the particle form of the variety and its error term, the choice among the three ways of writing a term, and every limit.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py) reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.",
       "boundaries_assumptions": "Admission: discrete_fisher_form_open_items, defined here. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge it.",
       "missing_unit": "Unit: (1) The ring step as a core Lean statement for one fixed ring size.",
       "missing_integration": "Integration: (1) The particle form of the source's variety on a finite set of positions, with its relation to the finite form of DER-336 stated or refused.",
@@ -3707,6 +3707,177 @@
       "missing_integration": "Integration: seam between descends_iff_lumpable and ClassicalPackage lumpability fixtures (TFQ-0687) by instantiating the general statement on those tables; seam between population_action and the PFP population_shadow.rs fixtures replayed from Lean values.",
       "missing_e2e": "End-to-End: receipt regeneration for docs/wdp_shadow_phase_blind_descent_verification.json and a single exporter that feeds the Lean fixture values (337/288, 196, D = [[2,1],[1,3]]) to the Python check instead of two independent recomputations.",
       "missing_mutation": "Mutation: 42 statement mutations fail to compile (tests/test_shadow_phase_blind_descent_mutations.py), each with the declaration where the first error must land: 11 decide mutants on finite fixtures and 31 refute mutants, each refute mutant with an example (H : mutated statement) : False compiled against the unmutated module. Every key theorem has at least one mutant (38 of 38 key theorems named as the first-error declaration). Covered forms: 'always descends' for the Int, Z[i] and lumpability criteria; dropped hypotheses of every main theorem with hypotheses (contraction, rays, equal totals, sparsity, weak decoherence, Hermitian residual, mixtures, weight totals, local instruments, signed bound, Markov descent and forgetting); wrong factors (Rademacher, phase readout, inner product, forget law, signed bound N for 2N); off-diagonals kept in dephasing; the zero clause dropped in the unit-factor statement; flipped fixtures. Not yet covered: mutations of the infrastructure lemmas (fsum, fprod, fnSum algebra) and of the bookkeeping lemmas report_state_iff, blockRow_row_mass and lumpT_descends except through the theorems that use them; the mutation of the sum convention inside forget_law (the order swap is ill-typed at unequal sizes)."
+    },
+    "DER-500": {
+      "soundness": "Verified across 79 Lean theorems in WitnessedDifference.SuccessionNaturals (67 with no axiom, 9 with propext, 3 with propext and Quot.sound; no Classical.choice). iter_bijective_iff quantifies over every pointed step structure. The module characterises the naturals and does not construct them: iteration is indexed by the host Nat and histories are host Lists, so natSucc_isSuccession and unitHistory_isSuccession restate properties of host types. Plus and Corr are relations shown total and single-valued under stated clauses; no function on an abstract carrier is defined and no inverse of the iterate map is built. Each price is one named countermodel: it shows the clause does not follow from the other two, not that it is the weakest clause that would do. The step is a hypothesis of every theorem.",
+      "prose_vs_code": "Node statement follows the module docstring. 'Bijection' is injective plus surjective on iter. 'The law is forced by the step' is plus_unique_law: an operation with the two laws agrees with Plus where Plus holds; where Plus has no value (twoChain) it says nothing. The node's one minimum (carrier size 2 for O and M without I, among carriers of 1 to 4 elements, cost the number of elements) is a Rust finite check and a Python count, not a Lean statement. The Python check reads the clauses on finite tables whose step may be undefined; that reading is the check's own and is not a Lean statement.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host (Nat as index, List as histories, the host's induction behind natSucc_minimal and unitHistory_minimal). OWE-07 stays open: nothing derives that a step exists or that anything happens next. Not carried: an index or histories built without the host (OWE-250), recursion and the sum as functions (OWE-251), multiplication, order, a reason why occurrences are of one kind (unitHistory chooses Unit), any physical reading of an occurrence. The edges to DER-139 and DER-149 are readings; no theorem links the modules.",
+      "missing_unit": "Unit: (1) plus_assoc and plus_cancel_right instantiated on twoChain, which is Coherent and not Minimal; (2) a countermodel with O alone, to read off which laws O alone leaves standing; (3) corr_bijective instantiated between unitHistory and natSucc as a named statement.",
+      "missing_integration": "Integration: (1) A seam from history and steps to DER-333's beginning, which OWE-250 names; (2) a theorem, or a recorded refusal, linking the count of DER-139 or the unique length of DER-149 to iter; (3) the commutative cancellative structure that the edge to DER-60 describes, as an instance.",
+      "missing_e2e": "End-to-End: (1) Cross-check of one count of the Python check (k! tables with the three clauses on k elements) against a Lean statement; (2) receipt regeneration, the Python check and the Rust check in one run.",
+      "missing_mutation": "Mutation: (1) Lean mutants that drop one clause from iter_bijective_iff, plus_total, plus_cancel_left and plus_conical; (2) mutants of the countermodel tables in the Rust check."
+    },
+    "DER-501": {
+      "soundness": "Verified across 24 Lean theorems in Computation.SourceCoding (1 with no axiom, 6 with propext, 17 with propext and Quot.sound; no Classical.choice). kraft quantifies over every list of Bool words with lengths at most L; kraft_converse builds kraftCode and shows it prefix-free with the given labelled lengths up to the order of the list. The comparison class is prefix-free codes over two marks. McMillan's inequality is not derived, so the Kraft sum is not shown to bound uniquely decodable codes that are not prefix-free. prefix_decode_unique says a concatenation determines the sequence of codewords; no decoder is defined or run.",
+      "prose_vs_code": "Node statement follows the module. The Kraft sum is the natural number sum of 2^(L - l) at a chosen level L that bounds the lengths, not the rational sum of 2^(-l); that the condition does not depend on L is not a Lean theorem (the Python check compares the two forms at its bounds). PrefixFree is by position, so a word listed twice is refused. kraft_iff is on length vectors up to permutation. The receipt covers the whole module and is shared with DER-502.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; toBits and ofBits of Computation.BinaryCoding (DER-184). Chosen: the alphabet Bool, finite lists of words, a level L. Not carried: alphabets of other sizes, infinite codes, uniquely decodable codes that are not prefix-free, the case of equality in Kraft, any cost of building or running a code. No physical reading.",
+      "missing_unit": "Unit: (1) kraftL (L + 1) ls = 2 * kraftL L ls for lengths at most L, so feasibility does not depend on the level; (2) equality in kraft exactly when no word can be added; (3) kraft_converse on a source with repeated labels and with the empty list.",
+      "missing_integration": "Integration: (1) The fixed-width code of DER-184 as kraftCode on equal lengths; (2) a list of the items of OWE-59 that this node narrows and those it leaves.",
+      "missing_e2e": "End-to-End: (1) A decoder function with a round-trip theorem, run on the fixture code 0, 10, 11; (2) cross-check of the number of prefix-free codes at level 2 in the Python check (26) against a decided Lean statement.",
+      "missing_mutation": "Mutation: (1) Lean mutants: PrefixFree that lets a word occur twice, kraft without the bound on lengths, canon without the sort; (2) mutants of the canonical code in the Rust check."
+    },
+    "DER-502": {
+      "soundness": "Verified across 38 Lean theorems in Computation.SourceCoding (12 with no axiom, 5 with propext, 21 with propext and Quot.sound; no Classical.choice). The floor is single-shot and over integer counts: one list of positive counts, one codeword per letter, cost sum n_i l_i. Lean holds the natural-number inequality n^n <= 2^cost * prod n_i^n_i and no entropy, logarithm or real number; the passage to H <= average length is prose. The comparison class is prefix-free codes (source_coding_bound) and length vectors with Kraft sum at most 2^L (shannon_bound); without McMillan it is not a floor for every uniquely decodable code. Shannon lengths meet the floor within the factor 2^n and are not the least cost (fixture_three_one); no minimum is derived (no Huffman).",
+      "prose_vs_code": "Node statement follows the module. 'H <= average length' and 'average length < H + 1' are readings of n^n <= 2^cost * prod n_i^n_i and 2^cost * prod n_i^n_i < 2^n * n^n. A source is a list of counts; no probability measure, no sequence of symbols and no encoder acting on a message appear. shannon_code_exists gives the code up to a permutation of the counts. The cases of equality are two fixtures and not a characterisation; the Python check reports equality exactly when n_i * 2^l_i = n at its bounds, and that is not a Lean statement.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; DER-501 for Kraft and its converse. Chosen: positive counts (fixture_zero_count shows the length search has no answer at a zero count), two marks, cost in bits of the coded letters. Not counted in the cost: the codebook, the counts, encoder and decoder running cost. Not carried: block coding, typical sets, any limit, real-valued entropy, irrational probabilities, channel coding, the exact minimum; these stay with OWE-59.",
+      "missing_unit": "Unit: (1) Equality in shannon_bound exactly when n_i * 2^l_i = n for every i; (2) the bound for counts c * n_i compared with the bound for n_i; (3) shLen compared with a closed form on a decided table.",
+      "missing_integration": "Integration: (1) The same inequality for the product of two count vectors, as a first block statement; (2) a Lean object for H on rational weights from the finite-probability modules, so the reading has a statement to refer to; (3) the uniform case of DER-184 for every 2^k and not only 8.",
+      "missing_e2e": "End-to-End: (1) A concrete message coded with kraftCode on its own counts, decoded, and its length compared with both bounds; (2) cross-check of one count of the Python check against a decided Lean statement.",
+      "missing_mutation": "Mutation: (1) Lean mutants: shannon_bound without the Kraft hypothesis, without positive counts, and shannon_lengths_cost with <= in place of <; (2) mutants of the constants in gibbs_two and amgm_step."
+    },
+    "OWE-250": {
+      "soundness": "Open obligation, no Lean statement. DER-500 indexes iteration by the host Nat and carries histories as host Lists. This node asks for an index and histories built from Codex data and shown to satisfy the three clauses, with the host Nat as a comparison target only. Nothing discharges it. The finite checks of DER-500 do not bear on it: they also count steps with host integers.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. The partial results it names (iter_bijective_iff, unitHistory_isSuccession, count_unique) are theorems of DER-500 about host types.",
+      "boundaries_assumptions": "Admission: S0_lean_core_host. Every carrier defined in Lean is a type of the host, so a discharge needs a stated criterion for what counts as built from Codex data; the node does not give one. It also needs the step, which stays supplied (OWE-07). Nat or List under another name does not discharge it.",
+      "missing_unit": "Unit: (1) A criterion, checkable on a definition, for a carrier built from Codex data and not from the host.",
+      "missing_integration": "Integration: (1) Histories built from DER-333's beginning and supplied occurrences, with the three clauses shown or refused.",
+      "missing_e2e": "End-to-End: (1) The recovered structure used in place of Nat in one later node, with the host Nat only in a comparison theorem.",
+      "missing_mutation": "Mutation: (1) A check that refuses a candidate carrier that is Nat or List renamed."
+    },
+    "OWE-251": {
+      "soundness": "Open obligation, no Lean statement. DER-500 shows Corr and Plus total and single-valued as relations and defines no function on an abstract carrier. The reason given, that core Lean without Classical.choice has no unique choice from Prop to Type, is prose: no Lean statement records that the Prop-valued minimality clause cannot yield the function.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. On the concrete carriers of DER-500 (Nat, Fin, List Unit) the functions exist by the host's recursion; the obligation concerns the abstract structure only.",
+      "boundaries_assumptions": "Admission: S0_lean_core_host. Two routes are named and neither is taken: a Type-valued eliminator as a further clause with its price, or a recorded proof that the Prop-valued clause cannot do it. Classical.choice or an added axiom of unique choice does not discharge it under the repository's axiom rule.",
+      "missing_unit": "Unit: (1) A Type-valued recursion clause as a structure field, with Nat and List Unit as instances.",
+      "missing_integration": "Integration: (1) The sum as a function under that clause, shown to agree with the relation Plus of DER-500.",
+      "missing_e2e": "End-to-End: (1) Multiplication defined by the recursion and compared with Nat multiplication through Corr.",
+      "missing_mutation": "Mutation: (1) A model, or a recorded argument, that separates the Prop-valued clause from the Type-valued one."
+    },
+    "DER-503": {
+      "soundness": "Verified across 6 Lean theorems in WitnessedDifference.Owe41Counterexample (2 with no axiom, 4 with propext and Quot.sound; no Classical.choice). owe41_as_worded_false quantifies the OWE-41 hypotheses over every St and shows one state, clearedRev, where the conclusion fails; it uses fewest_depends_on_listing and Reach17.toReachAll of DER-95.",
+      "prose_vs_code": "Node statement follows the module docstring and the review text of item 77-C. Only the givenA half of OWE-41 is refuted; the givenB half with costB is not addressed. The counterexample text is the reviewer's, reconstructed unchanged apart from naming.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host. The refutation is on St listings as defined in WitnessedDifference.ObstructionReadings. Not carried: any replacement statement for OWE-41 (a listing hypothesis or a conclusion up to permutation of listings), and the givenB half.",
+      "missing_unit": "Unit: (1) the givenB half of OWE-41 at clearedRev or another fixture, stated or refuted.",
+      "missing_integration": "Integration: (1) a replacement OWE-41 statement, once agreed, checked against cleared and clearedRev.",
+      "missing_e2e": "End-to-End: (1) receipt regeneration and verification for WitnessedDifference.Owe41Counterexample.",
+      "missing_mutation": "Mutation: (1) weakening mutants that keep the statement true, to show which OWE-41 hypotheses the refutation needs; the five falsifying mutants of code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs exist."
+    },
+    "DER-600": {
+      "soundness": "66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt docs/omega_codex_presentation_verification.json).",
+      "prose_vs_code": "code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a declared enumeration (37380 cases); behavioral.rs and rewriting.rs are adapters for DER-39 and DER-89 only. Rust operation counts are counts of that code, not Lean theorems.",
+      "boundaries_assumptions": "Finite carriers Fin n and Fin m, a finite context list cs, decidable readout equality; Same needs cs to list every context. lookupBudget is a supplied accounting expression and price_total an inequality about it, not a measured count. The coarsest-compression theorem takes a section as data. No lower bound on the n*m price.",
+      "missing_unit": "Unit: Rust sameness tests on carriers above 3 states with 2 or more contexts.",
+      "missing_integration": "Integration: a seam test instantiating Presentation for the DER-40 and DER-41 systems.",
+      "missing_e2e": "End-to-End: a gated real-Lean mutation suite for OmegaCodex.Presentation with a schema/2 receipt.",
+      "missing_mutation": "Mutation: real-Lean statement mutants of decideSame_correct, price_rounds and distinguishing_word_lt that elaborate and are rejected."
+    },
+    "DER-400": {
+      "soundness": "Verified across 37 Lean theorems in WitnessedDifference.LocatedCellPrices (27 with no axiom, 10 with propext; no Classical.choice). Each of the four cells into Bl, quantified over every Setting, is stated as equivalent to BoolComp, and BoolComp as EM together with UniqueChoiceBool. These are prices. No cell is derived free, none is refuted, and priced is not independent: no statement that the principles lack a derivation in the host is carried (OWE-200).",
+      "prose_vs_code": "Node statement follows the module docstring. Section A of research/involution_primitive/WirPrimitiveChecks.lean is taken over with its proofs; the joint statement, the decided-proposition readout and the block on the schema of DER-90 are added. The phrase 'closed as priced' in prose means reduced to a named principle and nothing more.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host with Bool. EM, BoolComp, UniqueChoiceBool and NegBoolComp are definitions that occur as one side of an equivalence, as a conclusion, or as a named hypothesis. Not carried: the host status of any of them (OWE-200); a price for one fixed non-decidable setting beyond bl_iff_located_of_a.",
+      "missing_unit": "Unit: (1) A Lean statement separating EM from UniqueChoiceBool or relating them; (2) the converse of boolComp_of_decision in a stated form.",
+      "missing_integration": "Integration: (1) The Rust mirror (spine::supply::der_400) runs on carriers of at most 4 points, where every relation is decidable and the four cells hold by computation; it tests the encodings and the read-back and says nothing about the equivalence with BoolComp. (2) No update of the DER-103 status table kind, which still lists the four cells as OPEN.",
+      "missing_e2e": "End-to-End: (1) No standalone finite-check binary and no docs/wdp page for this module; the receipt and the derivation paper are the only records.",
+      "missing_mutation": "Mutation: (1) The 7 statement mutants change statements and definitions; none removes a hypothesis from the encoding lemmas (lvlR_cotrans without EM), and none mutates the Setting fields of encO, encS, encTwo."
+    },
+    "DER-401": {
+      "soundness": "Verified across 34 Lean theorems in WitnessedDifference.TwonessSupply (29 with no axiom, 1 with propext, 4 with Quot.sound through funext; no Classical.choice). The statements that two distinct points are not obtained are each relative to one of three stated comparison classes: maps, properties kept forward along the morphisms of DER-102, and the formers Unit, Empty, product, function space, subtype, quotient, dependent pair and dependent function. Two-ness is not derived from less.",
+      "prose_vs_code": "Node statement follows the module docstring. 'No-go' in prose is the conjunction of the three class statements; it is not a statement about every construction of the host (OWE-201). propSetting_a is a swap of supply (False and True in Prop for false and true in Bool), not a derivation.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host, S1_off_diagonal_pair_witness. The comparison classes are chosen. The host facts sum_two, prop_two, bool_two, option_two are where two distinct points enter. Not carried: the converse of boolSeparation_wlem; properties reflected along morphisms; any syntactic universe of all host formers.",
+      "missing_unit": "Unit: (1) A Code with a dependent former and its interpretation lemma, in place of the four separate closure lemmas; (2) the converse of boolSeparation_wlem or a stated price for it.",
+      "missing_integration": "Integration: (1) The Rust mirror (spine::supply::der_401) checks the five forms on carriers of at most 3 points and the closure by cardinality to code depth 2; class 2 as a statement over all properties has no finite mirror. (2) No comparison with WitnessedDifference.TwoNessFloor, whose name is close and whose subject (event counts of replay histories) is different.",
+      "missing_e2e": "End-to-End: (1) No standalone finite-check binary and no docs/wdp page; (2) the spine entry of rung 1 is the only place the result is used.",
+      "missing_mutation": "Mutation: (1) The 7 statement mutants do not include one that adds a sum constructor to Code, the change the closure is stated to exclude; (2) no mutant of collapse or of the hypothesis of forward_property_holds_of_loop."
+    },
+    "DER-402": {
+      "soundness": "Verified across 14 Lean theorems in WitnessedDifference.PointingExtraction (11 with no axiom, 3 with propext and Quot.sound from core list lemmas; no Classical.choice). Extraction of the pointing of a single-edge relation as a function, over every carrier, is stated as equivalent to UniqueChoice. This is a price and priced is not independent: nothing says UniqueChoice lacks a derivation in the host (OWE-200).",
+      "prose_vs_code": "Node statement follows the module docstring. 'Costs nothing' refers to two cases where the data are supplied: the end maps of a one-occurrence quiver, or a Boolean table with an enumeration of the carrier. The equivalence is for the schema over every carrier; no price is stated for one fixed carrier.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host. UniqueChoice and PointingExtraction are definitions. SingleEdge requires distinct points. Not carried: the unordered case (OWE-202); extraction for a located relation on a carrier with no enumeration.",
+      "missing_unit": "Unit: (1) A statement of the price on one fixed carrier such as Bool; (2) extraction for a located relation with a supplied enumeration stated through Located of DER-90.",
+      "missing_integration": "Integration: (1) The Rust mirror (spine::supply::der_402) runs the search on relations of at most 3 points and the optR construction on rows of at most 4 values; there both sides of the equivalence hold by search, so the equivalence itself is not tested. (2) No seam to direction_not_recovered of DER-331.",
+      "missing_e2e": "End-to-End: (1) No standalone finite-check binary and no docs/wdp page for this module.",
+      "missing_mutation": "Mutation: (1) The 6 statement mutants do not mutate getSome or pairs; (2) no mutant drops the totality or the single-valuedness hypothesis of UniqueChoice."
+    },
+    "DER-403": {
+      "soundness": "Verified across 14 Lean theorems in WitnessedDifference.HornAbovePointConverse (6 with no axiom, 2 with propext, 6 with propext and Quot.sound through simp; no Classical.choice). The converse of the above-point identification is stated for every carrier in Type with no DecidableEq argument. The result is about the two-variable Horn grammar of DER-112 and nothing wider.",
+      "prose_vs_code": "Node statement follows the module docstring. The case split on x = y is replaced by a search over Boolean tables on Bool; the bound of four entries is a feature of that two-point test carrier and is not stated as a minimum.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; the grammar of DER-112 (two variables, five atoms, falsum, bodies as lists, carriers in Type). Not carried: grammars with more variables or other atoms; carriers in other universes.",
+      "missing_unit": "Unit: (1) A Lean fixture with a clause set that needs all three added entries; (2) the statement for carriers in Sort or in a higher universe.",
+      "missing_integration": "Integration: (1) The Rust mirror (spine::supply::der_403) enumerates single clauses and unordered pairs of the 192-clause grammar with bodies as sets (18,528 sets) on carriers of at most 3 points; sets of three or more clauses and bodies with repeated atoms are not enumerated. (2) The docstring of HornSoundnessTransfer still says the converse without the instance is not carried.",
+      "missing_e2e": "End-to-End: (1) No standalone finite-check binary and no docs/wdp page for this module.",
+      "missing_mutation": "Mutation: (1) The 7 statement mutants do not mutate the decidability instances atomDec and headDec; (2) no mutant weakens TransfersAbovePoint in the hypothesis."
+    },
+    "OWE-200": {
+      "soundness": "Open obligation, no Lean statement. DER-400 and DER-402 reduce their cells and the extraction to EM, WLEM, BoolComp, UniqueChoice and UniqueChoiceBool. Whether any of these is derivable, refutable or independent in Lean core without choice is a statement about the host and is not carried.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. Until it is met, 'priced' must not be read as 'independent' or as 'not derivable'.",
+      "boundaries_assumptions": "Admission: none beyond S0_lean_core_host. A citation of a metatheorem about a different system does not discharge it unless the system is shown to be the host used here.",
+      "missing_unit": "Unit: (1) A stated model or interpretation, with its source, in which one of the principles fails for the host's rules.",
+      "missing_integration": "Integration: (1) A record of which principles follow from Classical.choice in the host, kept apart from the modules that avoid it.",
+      "missing_e2e": "End-to-End: (1) A status line per principle in docs/codex_spine.md once a source is recorded.",
+      "missing_mutation": "Mutation: (1) None applies before a statement exists."
+    },
+    "OWE-201": {
+      "soundness": "Open obligation, no Lean statement. DER-401 covers three comparison classes. A statement covering every construction of the host from a supply with at most one point is not carried, so two distinct points stay borrowed from the host on rung 1.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. DER-401 lists sum, Prop and two-constructor inductives as places where two points enter and does not say there are no others.",
+      "boundaries_assumptions": "Admission: none beyond S0_lean_core_host and S1_off_diagonal_pair_witness. Adding formers to the closure list one by one does not discharge it; a stated universe of formers with an interpretation lemma, or a recorded obstruction, does.",
+      "missing_unit": "Unit: (1) A coded universe with dependent formers and an interpretation lemma for at-most-one-point supplies.",
+      "missing_integration": "Integration: (1) A list of every host former not covered by DER-401 with, for each, whether it yields two points from a one-point supply.",
+      "missing_e2e": "End-to-End: (1) The rung 1 entry of docs/codex_spine.md naming this node as what keeps the status at borrowed.",
+      "missing_mutation": "Mutation: (1) None applies before a statement exists."
+    },
+    "OWE-202": {
+      "soundness": "Open obligation, no Lean statement. DER-402 prices the ordered case only. For a relation holding exactly at (a, b) and (b, a) the pair is fixed up to exchange, and producing an ordered pair is a selection and not a unique choice.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. direction_not_recovered of DER-331 bears on it and does not price it.",
+      "boundaries_assumptions": "Admission: none beyond S0_lean_core_host. Supplying an order on the carrier, or a chosen end, as an input does not discharge it.",
+      "missing_unit": "Unit: (1) A definition of the unordered single-pair relation and of extraction into the two-element quotient.",
+      "missing_integration": "Integration: (1) The relation of the unordered price to UniqueChoice of DER-402 and to the exchange of DER-330.",
+      "missing_e2e": "End-to-End: (1) A finite mirror on carriers of at most 3 points once a statement exists.",
+      "missing_mutation": "Mutation: (1) None applies before a statement exists."
+    },
+    "DER-700": {
+      "soundness": "Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (9 with Quot.sound only, through funext; 3 with no axiom; no Classical.choice). Record equalities of PresIso: ext from the two forward maps, associativity, units, inverses, involution; a pair of records with equal pair maps that differ.",
+      "prose_vs_code": "Node statement follows the module docstring. It meets the discharge criterion written in OWE-30, but OWE-30 itself is left as it was; the bucket change is for review.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; carriers in Type; funext (Quot.sound). The off-image witness needs a readout outside the image of delta. The Rust kernel predicate is_iso refuses maps that are not permutations and malformed presentations.",
+      "missing_unit": "Unit: (1) A Lean statement that a PresIso is fixed by its carrier map alone when delta is onto the readouts.",
+      "missing_integration": "Integration: (1) Seam to DER-131 (family embedding) restated on record equality.",
+      "missing_e2e": "End-to-End: (1) A Lean-side fixture matched with one Rust census automorphism group.",
+      "missing_mutation": "Mutation: (1) Real-Lean statement mutants of PresIso.ext and offImage_records_differ."
+    },
+    "DER-701": {
+      "soundness": "Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (10 with no axiom, reading_factor_unique with Quot.sound, identify_iff_iso with propext and Quot.sound). Truncated univalence: equality in the quotient iff isomorphism; readings factor uniquely. With Lean's equality, every automorphism comes from an equality exactly at rigid presentations.",
+      "prose_vs_code": "Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350. The xor-on-Bool fact is a limit of the host's identity type, recorded as such and not as an obstruction for the Codex. Deciding isomorphism is a Rust search only.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; propext and Quot.sound for the quotient; bundled presentations in Type 1. Finite census bounds: (n, m) in (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2), exhaustive there only.",
+      "missing_unit": "Unit: (1) A Lean decision procedure for isomorphism of finite presentations with its correctness statement.",
+      "missing_integration": "Integration: (1) The structure identity principle in a univalent host (OWE-350, planned Cubical Agda track).",
+      "missing_e2e": "End-to-End: (1) One census count re-derived from a Lean enumeration.",
+      "missing_mutation": "Mutation: (1) Real-Lean statement mutants of univalent_at_iff_rigid and identify_iff_iso; (2) count mutants of the census beyond the one in test_check_presentation_identity."
+    },
+    "DER-702": {
+      "soundness": "Verified across 13 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most; no Classical.choice). The Boolean checker of move certificates is sound and complete for Reach of DER-182 over Nat marks and a declared rule list.",
+      "prose_vs_code": "Node statement follows the module docstring. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. The Rust census covers all one-rule systems at its bounds and a sample of two-rule systems.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; marks Nat; declared rule list. An offset past the end behaves as List.drop and List.take do. Rust marks are u32.",
+      "missing_unit": "Unit: (1) A Lean bound on certificate length in terms of the reach length.",
+      "missing_integration": "Integration: (1) Seam to DER-187 (Turing machines by rewriting): certificates for TM0 runs.",
+      "missing_e2e": "End-to-End: (1) A certificate produced by the Rust search checked by a Lean decide on a fixed small input.",
+      "missing_mutation": "Mutation: (1) Real-Lean statement mutants of check_sound and check_complete."
+    },
+    "DER-703": {
+      "soundness": "Verified across 14 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most). Words, rule systems, certificates and whole inputs encode with one separator and decode back; the one-word checker agrees with check on encoded inputs.",
+      "prose_vs_code": "Lean marks are Nat and unbounded; the Rust encoders use u32 and are checked: a mark above u32::MAX - 1 in a word, or above u32::MAX - 2 in a rule or move (two shifts), is refused rather than wrapped.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; marks Nat. checkWord is sound and complete on encoded inputs only; a malformed word is refused.",
+      "missing_unit": "Unit: (1) A Lean statement that checkWord refuses every word that is not an encoded input of four fields.",
+      "missing_integration": "Integration: (1) The checker itself written as a rule system of the Codex (rung 7, IMG-10).",
+      "missing_e2e": "End-to-End: (1) Rust and Lean agreement on a family of encoded inputs, not only the swap fixture.",
+      "missing_mutation": "Mutation: (1) Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput."
+    },
+    "OWE-350": {
+      "soundness": "Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types.",
+      "prose_vs_code": "Plan only (docs/cubical_agda_track.md); nothing installed or built.",
+      "boundaries_assumptions": "Admission univalent_identity_host_admission, named and used by no derived node.",
+      "missing_unit": "Unit: (1) The structure identity principle for presentations in Cubical Agda.",
+      "missing_integration": "Integration: (1) Line-by-line comparison of the Agda and Lean records.",
+      "missing_e2e": "End-to-End: (1) The two automorphisms of xor on Bool as two distinct paths.",
+      "missing_mutation": "Mutation: (1) None until the track exists."
     }
   },
   "ADV2_WDP_NODES": {
@@ -18443,7 +18614,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
       "current_coverage": {
-        "lean_theorems_count": 26,
+        "lean_theorems_count": 32,
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_discrete_fisher.py",
@@ -18456,8 +18627,7 @@
         "outgoing_edge_count": 1
       },
       "missing_unit_tests": [
-        "The step identity on a closed ring of a fixed small size as a core Lean statement.",
-        "A cross-multiplied Lean form of the first-order change per unit of rho."
+        "The step identity on a closed ring of a fixed small size as a core Lean statement."
       ],
       "missing_integration_tests": [
         "Comparison with the statement of the related claim in theory_of_finite_quantum_mechanics.",
@@ -18811,6 +18981,626 @@
         "Lean theorem removal tests on WitnessedDifference.ShadowPhaseBlindDescent."
       ],
       "id": "DER-263"
+    },
+    "DER-500": {
+      "id": "DER-500",
+      "code": "SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences",
+      "current_coverage": {
+        "lean_theorems_count": 79,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/src/bin/check_succession_naturals.rs",
+          "code/rust/checks/checks_g07/tests/test_check_succession_naturals.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 6
+      },
+      "missing_unit_tests": [
+        "plus_assoc and plus_cancel_right instantiated on twoChain (Coherent, not Minimal).",
+        "A countermodel with O alone.",
+        "corr_bijective between unitHistory and natSucc as a named statement."
+      ],
+      "missing_integration_tests": [
+        "Seam from history and steps to DER-333's beginning.",
+        "A theorem or recorded refusal linking DER-139 or DER-149 to iter.",
+        "The commutative cancellative instance that the edge to DER-60 describes."
+      ],
+      "missing_end_to_end_tests": [
+        "Cross-check of one count of the Python check against a Lean statement.",
+        "Receipt regeneration, the Python check and the Rust check in one run."
+      ],
+      "missing_mutation_tests": [
+        "Lean mutants dropping one clause from iter_bijective_iff, plus_total, plus_cancel_left, plus_conical.",
+        "Mutants of the countermodel tables in the Rust check."
+      ]
+    },
+    "DER-501": {
+      "id": "DER-501",
+      "code": "INFO-KRAFT-PREFIX-CODES",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Kraft's Inequality for Prefix-Free Binary Codes, Its Converse by the Canonical Code, and Unique Decoding",
+      "current_coverage": {
+        "lean_theorems_count": 24,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/src/bin/check_source_coding.rs",
+          "code/rust/checks/checks_g07/tests/test_check_source_coding.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 2
+      },
+      "missing_unit_tests": [
+        "kraftL (L + 1) ls = 2 * kraftL L ls for lengths at most L.",
+        "Equality in kraft exactly when no word can be added.",
+        "kraft_converse with repeated labels and with the empty list."
+      ],
+      "missing_integration_tests": [
+        "The fixed-width code of DER-184 as kraftCode on equal lengths.",
+        "The items of OWE-59 this node narrows and those it leaves."
+      ],
+      "missing_end_to_end_tests": [
+        "A decoder function with a round-trip theorem on the fixture code.",
+        "Cross-check of the number of prefix-free codes at level 2 against a decided Lean statement."
+      ],
+      "missing_mutation_tests": [
+        "Lean mutants: PrefixFree letting a word occur twice, kraft without the length bound, canon without the sort.",
+        "Mutants of the canonical code in the Rust check."
+      ]
+    },
+    "DER-502": {
+      "id": "DER-502",
+      "code": "INFO-INTEGER-SOURCE-CODING-BOUND",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Single-Shot Source Coding over Integer Counts: n^n <= 2^(sum n_i l_i) * prod n_i^n_i for Prefix Codes, Met within One Bit per Symbol by Shannon Lengths",
+      "current_coverage": {
+        "lean_theorems_count": 38,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/src/bin/check_source_coding.rs",
+          "code/rust/checks/checks_g07/tests/test_check_source_coding.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Equality in shannon_bound exactly when n_i * 2^l_i = n for every i.",
+        "The bound for counts c * n_i compared with the bound for n_i.",
+        "shLen compared with a closed form on a decided table."
+      ],
+      "missing_integration_tests": [
+        "The inequality for the product of two count vectors.",
+        "A Lean object for H on rational weights from the finite-probability modules.",
+        "The uniform case of DER-184 for every 2^k."
+      ],
+      "missing_end_to_end_tests": [
+        "A concrete message coded with kraftCode, decoded, and its length compared with both bounds.",
+        "Cross-check of one count of the Python check against a decided Lean statement."
+      ],
+      "missing_mutation_tests": [
+        "Lean mutants: shannon_bound without the Kraft hypothesis or positive counts; shannon_lengths_cost with <= in place of <.",
+        "Mutants of the constants in gibbs_two and amgm_step."
+      ]
+    },
+    "OWE-250": {
+      "id": "OWE-250",
+      "code": "SPINE-R3-HOST-FREE-NATURALS",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "A checkable criterion for a carrier built from Codex data and not from the host."
+      ],
+      "missing_integration_tests": [
+        "Histories built from DER-333's beginning and supplied occurrences, with the three clauses."
+      ],
+      "missing_end_to_end_tests": [
+        "The recovered structure in place of Nat in one later node."
+      ],
+      "missing_mutation_tests": [
+        "A check that refuses Nat or List renamed."
+      ]
+    },
+    "OWE-251": {
+      "id": "OWE-251",
+      "code": "SPINE-R3-RECURSION-AND-SUM-AS-FUNCTIONS",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "A Type-valued recursion clause as a structure field, with Nat and List Unit as instances."
+      ],
+      "missing_integration_tests": [
+        "The sum as a function under that clause, agreeing with the relation Plus of DER-500."
+      ],
+      "missing_end_to_end_tests": [
+        "Multiplication by the recursion compared with Nat multiplication through Corr."
+      ],
+      "missing_mutation_tests": [
+        "A model or recorded argument separating the Prop-valued clause from the Type-valued one."
+      ]
+    },
+    "DER-503": {
+      "id": "DER-503",
+      "code": "SPINE-R3-OWE41-AS-WORDED-REFUTED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "OWE-41 as Worded on Listings Is Refuted: the Fixture clearedRev Meets Every Hypothesis and Misses the Cost Bound",
+      "current_coverage": {
+        "lean_theorems_count": 6,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Boundary unit tests at clearedRev and cleared for both halves of OWE-41."
+      ],
+      "missing_integration_tests": [
+        "Upstream integration tests from OWE-01 and DER-95.",
+        "Receipt integration tests on docs/wdp_owe41_counterexample_verification.json."
+      ],
+      "missing_end_to_end_tests": [
+        "End-to-end receipt regeneration and verification."
+      ],
+      "missing_mutation_tests": [
+        "Weakening mutants that keep the statement true (for example dropping the LoopFree hypothesis) to show which hypotheses the refutation uses."
+      ]
+    },
+    "DER-600": {
+      "id": "DER-600",
+      "code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
+      "current_coverage": {
+        "lean_theorems_count": 66,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/sameness.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Rust sameness tests on larger carriers with several contexts."
+      ],
+      "missing_integration_tests": [
+        "Seam tests instantiating Presentation for DER-40 and DER-41.",
+        "Receipt integration on docs/omega_codex_presentation_verification.json through the gated recorder."
+      ],
+      "missing_end_to_end_tests": [
+        "A gated real-Lean mutation suite for OmegaCodex.Presentation, recorded with schema/2 and replayed."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of decideSame_correct, price_rounds and distinguishing_word_lt."
+      ]
+    },
+    "DER-400": {
+      "id": "DER-400",
+      "code": "LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool",
+      "current_coverage": {
+        "lean_theorems_count": 37,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 4,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
+          "code/rust/tests/spine/supply.rs"
+        ]
+      },
+      "missing_unit_tests": [
+        "A Lean statement separating or relating EM and UniqueChoiceBool.",
+        "The converse of boolComp_of_decision in a stated form."
+      ],
+      "missing_integration_tests": [
+        "A check of the equivalence with BoolComp beyond decidable carriers; the Rust mirror cannot give one.",
+        "Update of the DER-103 status table for the four cells."
+      ],
+      "missing_end_to_end_tests": [
+        "A Python finite check and a docs/wdp page for the module."
+      ],
+      "missing_mutation_tests": [
+        "Hypothesis-removal mutants of the encoding lemmas.",
+        "Mutants of the Setting fields of encO, encS, encTwo."
+      ]
+    },
+    "DER-401": {
+      "id": "DER-401",
+      "code": "TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers",
+      "current_coverage": {
+        "lean_theorems_count": 34,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 9,
+        "outgoing_edge_count": 1,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
+          "code/rust/tests/spine/supply.rs"
+        ]
+      },
+      "missing_unit_tests": [
+        "A Code with a dependent former and its interpretation lemma.",
+        "The converse of boolSeparation_wlem or a stated price for it."
+      ],
+      "missing_integration_tests": [
+        "A finite mirror of class 2 over a stated finite family of properties.",
+        "Comparison note with WitnessedDifference.TwoNessFloor."
+      ],
+      "missing_end_to_end_tests": [
+        "A Python finite check and a docs/wdp page for the module."
+      ],
+      "missing_mutation_tests": [
+        "A mutant adding a sum constructor to Code.",
+        "Mutants of collapse and of the hypothesis of forward_property_holds_of_loop."
+      ]
+    },
+    "DER-402": {
+      "id": "DER-402",
+      "code": "POINTING-EXTRACTION-UNIQUE-CHOICE",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table",
+      "current_coverage": {
+        "lean_theorems_count": 14,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 2,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
+          "code/rust/tests/spine/supply.rs"
+        ]
+      },
+      "missing_unit_tests": [
+        "The price on one fixed carrier.",
+        "Extraction for a located relation with a supplied enumeration, stated through Located of DER-90."
+      ],
+      "missing_integration_tests": [
+        "A check of the equivalence with UniqueChoice beyond finite tables; the Rust mirror cannot give one.",
+        "Seam to direction_not_recovered of DER-331."
+      ],
+      "missing_end_to_end_tests": [
+        "A Python finite check and a docs/wdp page for the module."
+      ],
+      "missing_mutation_tests": [
+        "Mutants of getSome and pairs.",
+        "Mutants dropping totality or single-valuedness from UniqueChoice."
+      ]
+    },
+    "DER-403": {
+      "id": "DER-403",
+      "code": "HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality",
+      "current_coverage": {
+        "lean_theorems_count": 14,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
+          "code/rust/tests/spine/supply.rs"
+        ]
+      },
+      "missing_unit_tests": [
+        "A Lean fixture with a clause set that needs all three added entries.",
+        "The statement for carriers in another universe."
+      ],
+      "missing_integration_tests": [
+        "Rust enumeration of clause sets with three or more clauses and of list bodies with repeats.",
+        "Update of the HornSoundnessTransfer docstring, which still records the converse as not carried."
+      ],
+      "missing_end_to_end_tests": [
+        "A Python finite check and a docs/wdp page for the module."
+      ],
+      "missing_mutation_tests": [
+        "Mutants of the decidability instances atomDec and headDec.",
+        "A mutant weakening TransfersAbovePoint in the hypothesis."
+      ]
+    },
+    "OWE-200": {
+      "id": "OWE-200",
+      "code": "SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0,
+        "rust_checks": []
+      },
+      "missing_unit_tests": [
+        "A stated model or interpretation, with its source, in which one of the principles fails for the host's rules."
+      ],
+      "missing_integration_tests": [
+        "A record of which principles follow from Classical.choice in the host."
+      ],
+      "missing_end_to_end_tests": [
+        "A status line per principle in docs/codex_spine.md."
+      ],
+      "missing_mutation_tests": [
+        "None applies before a statement exists."
+      ]
+    },
+    "OWE-201": {
+      "id": "OWE-201",
+      "code": "SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0,
+        "rust_checks": []
+      },
+      "missing_unit_tests": [
+        "A coded universe with dependent formers and an interpretation lemma."
+      ],
+      "missing_integration_tests": [
+        "A list of every host former not covered by DER-401 with its outcome on a one-point supply."
+      ],
+      "missing_end_to_end_tests": [
+        "The rung 1 entry of docs/codex_spine.md naming this node."
+      ],
+      "missing_mutation_tests": [
+        "None applies before a statement exists."
+      ]
+    },
+    "OWE-202": {
+      "id": "OWE-202",
+      "code": "SPINE-R1-UNORDERED-POINTING-EXTRACTION",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0,
+        "rust_checks": []
+      },
+      "missing_unit_tests": [
+        "A definition of the unordered single-pair relation and of extraction into the two-element quotient."
+      ],
+      "missing_integration_tests": [
+        "The relation of the unordered price to UniqueChoice of DER-402 and to the exchange of DER-330."
+      ],
+      "missing_end_to_end_tests": [
+        "A finite mirror on carriers of at most 3 points once a statement exists."
+      ],
+      "missing_mutation_tests": [
+        "None applies before a statement exists."
+      ]
+    },
+    "DER-700": {
+      "id": "DER-700",
+      "code": "SPINE-R6-PRESENTATION-ISO-RECORD-LAWS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record",
+      "current_coverage": {
+        "lean_theorems_count": 12,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement that a PresIso is fixed by its carrier map alone when delta is onto the readouts."
+      ],
+      "missing_integration_tests": [
+        "Seam to DER-131 (family embedding) restated on record equality."
+      ],
+      "missing_end_to_end_tests": [
+        "A Lean-side fixture matched with one Rust census automorphism group."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of PresIso.ext and offImage_records_differ."
+      ]
+    },
+    "DER-701": {
+      "id": "DER-701",
+      "code": "SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity",
+      "current_coverage": {
+        "lean_theorems_count": 12,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean decision procedure for isomorphism of finite presentations with its correctness statement."
+      ],
+      "missing_integration_tests": [
+        "The structure identity principle in a univalent host (OWE-350, planned Cubical Agda track)."
+      ],
+      "missing_end_to_end_tests": [
+        "One census count re-derived from a Lean enumeration."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of univalent_at_iff_rigid and identify_iff_iso",
+        "count mutants of the census beyond the one in test_check_presentation_identity."
+      ]
+    },
+    "DER-702": {
+      "id": "DER-702",
+      "code": "SPINE-R7-REACH-CERTIFICATE-CHECKER",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "A Checker of the Codex's Own for Reach: Certificates of Moves, a Boolean Checker, Sound and Complete for Word Rewriting over Admitted Marks",
+      "current_coverage": {
+        "lean_theorems_count": 13,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean bound on certificate length in terms of the reach length."
+      ],
+      "missing_integration_tests": [
+        "Seam to DER-187 (Turing machines by rewriting): certificates for TM0 runs."
+      ],
+      "missing_end_to_end_tests": [
+        "A certificate produced by the Rust search checked by a Lean decide on a fixed small input."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of check_sound and check_complete."
+      ]
+    },
+    "DER-703": {
+      "id": "DER-703",
+      "code": "SPINE-R7-CHECKER-INPUTS-ARE-WORDS",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "The Checker's Inputs Are Words over Marks: Rule Systems, Certificates and Whole Inputs Encoded with One Separator, Decoded Back, and Checked from One Word",
+      "current_coverage": {
+        "lean_theorems_count": 14,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement that checkWord refuses every word that is not an encoded input of four fields."
+      ],
+      "missing_integration_tests": [
+        "The checker itself written as a rule system of the Codex (rung 7, IMG-10)."
+      ],
+      "missing_end_to_end_tests": [
+        "Rust and Lean agreement on a family of encoded inputs, not only the swap fixture."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput."
+      ]
+    },
+    "OWE-350": {
+      "id": "OWE-350",
+      "code": "SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises from the Codex Itself",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "The structure identity principle for presentations in Cubical Agda."
+      ],
+      "missing_integration_tests": [
+        "Line-by-line comparison of the Agda and Lean records."
+      ],
+      "missing_end_to_end_tests": [
+        "The two automorphisms of xor on Bool as two distinct paths."
+      ],
+      "missing_mutation_tests": [
+        "None until the track exists."
+      ]
     }
   }
 }

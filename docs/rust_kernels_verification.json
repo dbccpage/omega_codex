@@ -5,8 +5,8 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "3796360147a09c13ef04ef5c885c6e9527b89c34bb37079e393ce813812a2c19",
-    "code/rust/src/lib.rs": "917b98e606c6c821c785b8a98e1c953611f4d20c2d71fd0a813fb927f2809756",
+    "code/rust/Cargo.toml": "ca320bc9e4300f479ce974cea5e1ca68f5ef6432e53f9ecaf4d3c6547e886e27",
+    "code/rust/src/lib.rs": "6ebe582c4ee1263cb864816e94ea1557bce298d83eac4685cb78280a4569a262",
     "code/rust/tests/unit/test_kernels_unit.rs": "4dbfc6490f632ee847b456f139616931adacc9696c2f9f2547db9b45b67f3d2b",
     "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
     "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e",
@@ -20,5 +20,25 @@
     "PrimeTriadResidue",
     "replay_admission_ledger"
   ],
-  "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles."
+  "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
+  "recorded": {
+    "date": "2026-11-13",
+    "on_top_of_commit": "a25ea4fb6c37290ae767d6b251a42587fa740342",
+    "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "commands": [
+      "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
+      "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
+    ],
+    "environment": "Windows; CARGO_INCREMENTAL=0; CARGO_PROFILE_DEV_DEBUG=0; CARGO_PROFILE_TEST_DEBUG=0; committed-byte checkout",
+    "exit_status": {
+      "debug": 0,
+      "release": 0
+    },
+    "note": "Integration review of exactly the four test targets whose files are bound here. The six hashes bind only their named files, not every Rust module or test suite. Original PR slice suites were checked separately on their reviewed heads. This source receipt is not a commit-bound gated-execution receipt."
+  },
+  "supersedes": {
+    "path": "docs/rust_kernels_verification_history/at_a25ea4fb6c37.json",
+    "sha256": "475947856241bb38dba0d4247531f3618bae5f8e92f22ada5a57c625c1bb0057",
+    "why": "Combined sibling module exports / test registration; prior receipt preserved unchanged."
+  }
 }

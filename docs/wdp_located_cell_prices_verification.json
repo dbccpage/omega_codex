@@ -1,0 +1,76 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+  "source_sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 37,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "boolComp_em": [],
+    "boolComp_uniqueChoice": [],
+    "boolComp_of_em_uniqueChoice": [],
+    "boolComp_iff": [],
+    "boolComp_of_decision": [],
+    "uniqueChoiceBool_iff_decided_readout": [
+      "propext"
+    ],
+    "located_of_boolComp": [],
+    "lvlR_edge": [],
+    "lvlR_irrefl": [],
+    "lvlR_read": [],
+    "lvlS_read": [],
+    "lvlR_cotrans": [],
+    "encO_a": [],
+    "encO_f": [],
+    "encS_bs": [],
+    "twoR_irrefl": [
+      "propext"
+    ],
+    "encTwo_bc": [
+      "propext"
+    ],
+    "cell_bc_bl_em": [
+      "propext"
+    ],
+    "char_of_located_lvlR": [],
+    "char_of_located_lvlS": [],
+    "cell_a_bl_iff": [],
+    "cell_bs_bl_iff": [],
+    "cell_bc_bl_iff": [
+      "propext"
+    ],
+    "cell_f_bl_iff": [],
+    "open_cells_priced": [
+      "propext"
+    ],
+    "open_cells_give_em": [
+      "propext"
+    ],
+    "bl_iff_located_of_a": [],
+    "edge_located_iff": [],
+    "edge_located_schema_em": [
+      "propext"
+    ],
+    "sumView_apart": [],
+    "located_schema_iff_negBoolComp": [],
+    "negBoolComp_wlem": [],
+    "negBoolComp_uniqueChoice": [],
+    "negBoolComp_of_wlem_uniqueChoice": [],
+    "negBoolComp_iff": [],
+    "located_schema_iff": [],
+    "negBoolComp_of_boolComp": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
