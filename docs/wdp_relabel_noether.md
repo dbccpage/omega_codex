@@ -57,23 +57,30 @@ Not used: a phase, an amplitude carrier, a root, a derivative.
 ## Finite check
 
 `cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test spine_succession relabel_noether`
-runs seven tests in checked `i128` arithmetic. The finite carriers are the residues `0..m`
+runs eight tests in checked `i128` arithmetic. The finite carriers are the residues `0..m`
 with a cost table of `m * m` integers and a rotation as the relabelling. Every table with
 entries in `{-1, 0, 2}` on three residues (19683 tables) and in `{0, 1}` on four residues
-(65536 tables) is tested against rotations by 1 and 2, and by 1, 2 and 3; 342 are kept.
+(65536 tables) is tested against rotations by 1 and 2, and by 1, 2 and 3. A rotation keeps the table in
+342 pairs of table and rotation; a table kept by more than one rotation is counted once
+for each.
 
 | Test | Range |
 |---|---|
-| `stationary_exactly_when_the_charge_is_kept` | the 342 kept tables, all `x0, x, x2` |
-| `charge_is_conserved_along_stationary_paths` | the 342 kept tables, all paths of five configurations, both directions |
-| `a_symmetry_keeps_the_action_of_every_path` | the 342 kept tables, all paths of four configurations, forward and back |
+| `stationary_exactly_when_the_charge_is_kept` | the 342 kept pairs, all `x0, x, x2` |
+| `charge_is_conserved_along_stationary_paths` | the 342 kept pairs, all paths of five configurations, both directions |
+| `a_symmetry_keeps_the_action_of_every_path` | the 342 kept pairs, all paths of four configurations, forward and back |
 | `an_involution_carries_no_charge` | rotation of four residues by two, every 97th table of the 65536 |
 | `without_the_symmetry_the_charge_can_change` | tables on three residues the rotation does not keep; the cost `x y` at `1, 5, -1` |
 | `quadratic_cost_and_the_shift` | integers `-3..=3`, `a` in `-3..=3`, all paths of four configurations |
+| `short_paths_are_refused_outside_the_carrier` | one configuration and two configurations, inside and outside the carrier |
 | `invalid_inputs_are_refused` | zero modulus, table of the wrong length, configuration outside the carrier, overflow |
 
 A mirror on finite instances, not a proof. A refused computation fails the test; two
-refusals do not count as agreement.
+refusals do not count as agreement. The functions on a path admit every configuration of
+the path before anything else, so a path with no step (one configuration) or no interior
+(two configurations) is refused when a configuration is outside the carrier. For admitted
+configurations the action of one configuration is zero and two configurations have a
+stationary interior.
 
 ## Mutations
 

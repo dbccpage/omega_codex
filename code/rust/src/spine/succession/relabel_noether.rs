@@ -10,8 +10,11 @@
 //! cost table of `m * m` integers and the rotation by `r` as the relabelling; on the
 //! integers the cost is the quadratic one and the relabelling is the shift by one. Checked
 //! `i128` arithmetic; a configuration outside the carrier, a table of the wrong length and
-//! overflow return `None`. A mirror on finite instances, not a proof; no phase, no
-//! amplitude, nothing about a limit or a physical system.
+//! overflow return `None`. The functions on a path first admit every configuration of the
+//! path (`admit_for_cost`, `admit_for_maps`), so a path with no step or no interior
+//! configuration is refused as well when one of its configurations is outside the carrier.
+//! A mirror on finite instances, not a proof; no phase, no amplitude, nothing about a limit
+//! or a physical system.
 
 /// A per-step cost. `None` when the step is outside the carrier or the value overflows.
 pub type Cost<'a> = &'a dyn Fn(i128, i128) -> Option<i128>;
@@ -36,11 +39,33 @@ pub fn stationary_at(l: Cost, s: Map, t: Map, x0: i128, x: i128, x2: i128) -> Op
     Some(two_step_cost(l, x0, s(x)?, x2)? == two_step_cost(l, x0, t(x)?, x2)?)
 }
 
-/// The action of a path: the sum of the costs of its steps. `None` for the empty list.
+/// Admits the configurations for a cost: the cost must evaluate the step from each one to
+/// itself. `None` when one is outside the carrier of the cost, or when that value overflows.
+pub fn admit_for_cost(l: Cost, configs: &[i128]) -> Option<()> {
+    for &x in configs {
+        l(x, x)?;
+    }
+    Some(())
+}
+
+/// Admits the configurations for a cost and a relabelling with its inverse: `admit_for_cost`,
+/// and both maps must evaluate at each one.
+pub fn admit_for_maps(l: Cost, s: Map, t: Map, configs: &[i128]) -> Option<()> {
+    admit_for_cost(l, configs)?;
+    for &x in configs {
+        s(x)?;
+        t(x)?;
+    }
+    Some(())
+}
+
+/// The action of a path: the sum of the costs of its steps, zero for a single admitted
+/// configuration. `None` for the empty list and when a configuration is not admitted.
 pub fn action(l: Cost, path: &[i128]) -> Option<i128> {
     if path.is_empty() {
         return None;
     }
+    admit_for_cost(l, path)?;
     let mut total = 0i128;
     for w in path.windows(2) {
         total = total.checked_add(l(w[0], w[1])?)?;
@@ -92,11 +117,12 @@ pub fn quad(a: i128, x: i128, y: i128) -> Option<i128> {
 }
 
 /// Whether every step of the path carries the charge of the first step. `None` for a path
-/// with fewer than two configurations.
+/// with fewer than two configurations and when a configuration is not admitted.
 pub fn charge_is_constant(l: Cost, s: Map, t: Map, path: &[i128]) -> Option<bool> {
     if path.len() < 2 {
         return None;
     }
+    admit_for_maps(l, s, t, path)?;
     let first = charge(l, s, t, path[0], path[1])?;
     for w in path.windows(2) {
         if charge(l, s, t, w[0], w[1])? != first {
@@ -106,12 +132,14 @@ pub fn charge_is_constant(l: Cost, s: Map, t: Map, path: &[i128]) -> Option<bool
     Some(true)
 }
 
-/// Whether every interior configuration of the path is stationary. `None` for a path with
-/// fewer than two configurations.
+/// Whether every interior configuration of the path is stationary; true for two admitted
+/// configurations, which have no interior. `None` for a path with fewer than two
+/// configurations and when a configuration is not admitted.
 pub fn interior_is_stationary(l: Cost, s: Map, t: Map, path: &[i128]) -> Option<bool> {
     if path.len() < 2 {
         return None;
     }
+    admit_for_maps(l, s, t, path)?;
     for w in path.windows(3) {
         if !stationary_at(l, s, t, w[0], w[1], w[2])? {
             return Some(false);
@@ -164,8 +192,9 @@ mod tests {
         (4, &[0, 1], 3),
     ];
 
-    /// Runs `check` on every table of every search that the rotation keeps, and returns how
-    /// many tables that was.
+    /// Runs `check` on every pair of a table and a rotation of the searches in which the
+    /// rotation keeps the table, and returns how many pairs that was. A table kept by more
+    /// than one rotation is counted once for each.
     fn for_each_symmetric_table(mut check: impl FnMut(usize, &[i128], i128)) -> usize {
         let mut kept = 0usize;
         for &(m, values, r) in SEARCHES {
@@ -204,7 +233,7 @@ mod tests {
                 cases += 1;
             }
         });
-        // 27 + 27 tables on three residues; 16 + 256 + 16 on four.
+        // Pairs of table and rotation: 27 + 27 on three residues; 16 + 256 + 16 on four.
         assert_eq!(kept, 342);
         assert!(cases > 19_000);
     }
@@ -324,6 +353,40 @@ mod tests {
                 }
             }
         }
+    }
+
+    /// Paths with no step or no interior configuration: an admitted single configuration has
+    /// action zero and two admitted configurations have a stationary interior and a constant
+    /// charge; the same paths with a configuration outside the carrier are refused.
+    #[test]
+    fn short_paths_are_refused_outside_the_carrier() {
+        let table = vec![0i128, 1, 2, 2, 0, 1, 1, 2, 0];
+        let l = |x: i128, y: i128| table_cost(3, &table, x, y);
+        let s = |x: i128| rotate(3, 1, x);
+        let t = |x: i128| rotate(3, -1, x);
+        assert_eq!(is_symmetry_on(&l, &s, &t, &[0, 1, 2]), Some(true));
+
+        assert_eq!(action(&l, &[2]), Some(0));
+        assert_eq!(action(&l, &[0, 1]), Some(1));
+        assert_eq!(interior_is_stationary(&l, &s, &t, &[0, 2]), Some(true));
+        assert_eq!(charge_is_constant(&l, &s, &t, &[0, 2]), Some(true));
+
+        assert_eq!(action(&l, &[99]), None);
+        assert_eq!(action(&l, &[-1]), None);
+        assert_eq!(interior_is_stationary(&l, &s, &t, &[99, 100]), None);
+        assert_eq!(interior_is_stationary(&l, &s, &t, &[0, 99]), None);
+        assert_eq!(interior_is_stationary(&l, &s, &t, &[99, 0]), None);
+        assert_eq!(charge_is_constant(&l, &s, &t, &[99, 0]), None);
+        assert_eq!(charge_is_constant(&l, &s, &t, &[0, 99]), None);
+        assert_eq!(admit_for_cost(&l, &[0, 1, 2]), Some(()));
+        assert_eq!(admit_for_cost(&l, &[0, 3]), None);
+        assert_eq!(admit_for_maps(&l, &s, &t, &[0, 1, 2]), Some(()));
+        assert_eq!(admit_for_maps(&l, &s, &t, &[3]), None);
+
+        // On the integers every configuration in range is admitted; a single one has action 0.
+        let q = |x: i128, y: i128| quad(2, x, y);
+        assert_eq!(action(&q, &[7]), Some(0));
+        assert_eq!(action(&q, &[i128::MIN]), Some(0));
     }
 
     /// Invalid inputs and overflow return `None`.
