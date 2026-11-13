@@ -1,17 +1,17 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 497 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 495 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (302 modules, 8904 theorems).
-2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 416 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 563 Rust source files covering 80 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 149 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (4 nodes with every gated check verified by a receipt of its own run; 145 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (300 modules, 8862 theorems).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 415 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 559 Rust source files covering 46 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 145 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (1 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 497 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 400 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 91 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 495 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 399 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 90 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
-- **Narrowest defensible claim**: All 400 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 80 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
-- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 67 open bridge obligations (OWE-05 through OWE-17).
+- **Narrowest defensible claim**: All 399 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 46 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
+- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 65 open bridge obligations (OWE-05 through OWE-17).
 
 ---
 
@@ -19,22 +19,22 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **497** | 100.0% | Complete node population in `derivation_dag.json` |
-| **Perfected Nodes** | **400** | 80.5% | All three facets verified, unconditionally derived, zero open bridge dependencies |
+| **Total DAG Nodes** | **495** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Perfected Nodes** | **399** | 80.6% | All three facets verified, unconditionally derived, zero open bridge dependencies |
 | **Conditionally Perfected** | **6** | 1.2% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **91** | 18.3% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
+| **Non-Perfected Nodes** | **90** | 18.2% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
 | — *DERIVED (Non-Perfected)* | 1 | 0.2% | `DER-20` (empirical genesis record baseline, Rust check only) |
 | — *OWED (Substrate Admissions)* | 4 | 0.8% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |
-| — *OWED (Open Bridge Obligations)* | 67 | 13.5% | `OWE-05`–`OWE-10`, `OWE-12`–`OWE-17` |
+| — *OWED (Open Bridge Obligations)* | 65 | 13.1% | `OWE-05`–`OWE-10`, `OWE-12`–`OWE-17` |
 | — *IMAGINED (Planned Stages)* | 10 | 2.0% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 414 derived + 3 partial | 80 missing | 8904 theorems across 302 modules |
-| **Facet 2: Rust Mechanization** | 415 derived + 9 owed (80 Rust-mechanized) | 81 missing | 239 Rust checks + 563 Rust kernel files (presence; 4/149 gated nodes with verified Rust execution receipts, 145 recorded under Python) |
-| **Facet 3: Mathematical Prose** | 497 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 414 derived + 3 partial | 78 missing | 8862 theorems across 300 modules |
+| **Facet 2: Rust Mechanization** | 415 derived + 9 owed (46 Rust-mechanized) | 80 missing | 235 Rust checks + 559 Rust kernel files (presence; 1/145 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
+| **Facet 3: Mathematical Prose** | 495 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -46,9 +46,9 @@ Each node in the derivation DAG is evaluated under three criteria:
 2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Are the Rust checks present, and does every environment-gated check (which an ungated run skips with exit code 0) have a current execution receipt with zero skipped, failed or errored tests?
 3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`requires_admission` edge from an `OWED` bridge node)?
 
-- **`PERFECTED` (400 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
+- **`PERFECTED` (399 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (6 nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
-- **`NON_PERFECTED` (91 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
+- **`NON_PERFECTED` (90 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Rust check relies on; the Rust implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
 
@@ -56,9 +56,9 @@ For these nodes the generator executed every computational check on its current 
 
 ---
 
-## Section 1: Perfected Nodes (400 Nodes)
+## Section 1: Perfected Nodes (399 Nodes)
 
-The following 400 nodes have a verified Lean 4 receipt, registered Rust checks present on disk, a validated receipt for every environment-gated check, and dedicated mathematical prose documentation, with zero open bridge dependencies.
+The following 399 nodes have a verified Lean 4 receipt, registered Rust checks present on disk, a validated receipt for every environment-gated check, and dedicated mathematical prose documentation, with zero open bridge dependencies.
 
 PERFECTED certifies:
 
@@ -84,7 +84,6 @@ The nodes:
 | `DER-56` | `WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.BridgeObligationReductions` | 38 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-01` | `N03-N09-PRIMITIVE-DIFFERENCE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PrimitiveDifference` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/symmetric_primitive_difference.md` |
 | `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `TorsorAndOperations` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/2_mark_alone.md` |
-| `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `1_PRE_SEAL_MARK_AND_TORSOR` | `TorsorAndOperations` | 9 | `code/rust/tests/spine/floor.rs` | `audit/2026-11-05_minimal_chain/8_open.md` |
 | `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `MirrorNonIdentification` | 19 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/mirror_non_identification.md` |
 | `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `ZeroEquivalence` | 62 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/zero_equivalence.md` |
 | `DER-06` | `WDP-CH01-MINIMAL-SEPARATION-REGIME4` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `MinimalSeparation` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `audit/2026-11-05_minimal_chain/10_post_seal_inventory.md` |
@@ -472,11 +471,11 @@ The nodes:
 | `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CarJordanWigner` | 66 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DropOneImports` | 52 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.ShadowPhaseBlindDescent` | 120 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
-| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DiscreteFisher` | 26 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
-| `DER-400` | `LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.LocatedCellPrices` | 37 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/codex_spine.md` |
-| `DER-401` | `TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.TwonessSupply` | 34 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/codex_spine.md` |
-| `DER-402` | `POINTING-EXTRACTION-UNIQUE-CHOICE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PointingExtraction` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/codex_spine.md` |
-| `DER-403` | `HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.HornAbovePointConverse` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/codex_spine.md` |
+| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.DiscreteFisher` | 32 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
+| `DER-700` | `SPINE-R6-PRESENTATION-ISO-RECORD-LAWS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.PresentationIdentity` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md` |
+| `DER-701` | `SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.PresentationIdentity` | 12 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_701_univalence_for_finite_presentations.md` |
+| `DER-702` | `SPINE-R7-REACH-CERTIFICATE-CHECKER` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.ReachCertificate` | 13 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_702_reach_certificate_checker.md` |
+| `DER-703` | `SPINE-R7-CHECKER-INPUTS-ARE-WORDS` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.ReachCertificate` | 14 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_703_checker_inputs_are_words.md` |
 
 ---
 
@@ -517,14 +516,15 @@ These 6 nodes have complete Lean 4 formalizations, executable Rust checks, and m
 
 ---
 
-## Section 3: Non-Perfected Nodes (91 Nodes)
+## Section 3: Non-Perfected Nodes (90 Nodes)
 
-The 91 non-perfected nodes are categorized into four distinct groups:
+The 90 non-perfected nodes are categorized into four distinct groups:
 
 ### Group 3.1: DERIVED Node Lacking Lean 4 Formalization (1 Node)
 
 | Node ID | Code | Mechanization | Prose Ref | Non-Perfection Rationale |
 |---|---|---|---|---|
+| `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
 | `DER-07` | `OQ-04-RT-01-ARITY-COST-UNIQUENESS` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
 | `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
 | `DER-10` | `OQ-03-RT-02-MEMORY-PACKET-16-OF-1024` |  | `audit/2026-11-05_minimal_chain/8_open.md`, `audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/01_pregenesis/der_10_oq_03_rt_02_memory_packet_16_of_1024.md` | Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
@@ -545,7 +545,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `UNFREEZING_CHOICE` | None (0 thms) | `code/rust/checks/checks_g07/src/bin/check_record_reading_lift.rs` | Post-seal unfreezing mechanism choice (OWE-04). Represents an extrinsic operational selection rather than a derived theorem. |
 | `OWE-56` | `COMP-C4-UNBOUNDED-SUPPLY-IMPORT` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | None | Supplied host substrate admission (OWE-56). Functions as an admitted foundation rather than a derived theorem. |
 
-### Group 3.3: OWED Open Bridge Obligations (67 Nodes)
+### Group 3.3: OWED Open Bridge Obligations (65 Nodes)
 
 | Node ID | Code | Layer | Lean Status | Rust Checks | Primary Open Bridge Problem |
 |---|---|---|---|---|---|
@@ -613,9 +613,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `OWE-114` | `TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-114). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-115` | `TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-115). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-116). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-200` | `SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-200). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-201` | `SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-201). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-202` | `SPINE-R1-UNORDERED-POINTING-EXTRACTION` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-202). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-350` | `SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-350). Awaiting constructive discharge or minimal-premise reduction. |
 
 ### Group 3.4: IMAGINED Planned Downstream Cosmos Extensions (10 Nodes)
 
@@ -634,7 +632,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 
 ---
 
-## Section 4: Comprehensive Master Table of All 497 DAG Nodes
+## Section 4: Comprehensive Master Table of All 495 DAG Nodes
 
 | ID | Code | Bucket | Status Detail | Lean Module | Thms | Rust Checks | Classification |
 |---|---|---|---|---|---:|---|---|
@@ -648,10 +646,10 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `OWE-03` | `S2-S5-SYMMETRY-COMPOSITION-RETENTION-COST` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `OWED` | `UNFREEZING_CHOICE` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `DER-01` | `N03-N09-PRIMITIVE-DIFFERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `PrimitiveDifference` | 26 | 1 scripts | `PERFECTED` |
-| `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `TorsorAndOperations` | 27 | 2 scripts | `PERFECTED` |
-| `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `TorsorAndOperations` | 9 | 1 scripts | `PERFECTED` |
-| `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MirrorNonIdentification` | 19 | 2 scripts | `PERFECTED` |
-| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ZeroEquivalence` | 62 | 2 scripts | `PERFECTED` |
+| `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `TorsorAndOperations` | 27 | 1 scripts | `PERFECTED` |
+| `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `TorsorAndOperations` | 9 | 0 scripts | `NON_PERFECTED` |
+| `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MirrorNonIdentification` | 19 | 1 scripts | `PERFECTED` |
+| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ZeroEquivalence` | 62 | 1 scripts | `PERFECTED` |
 | `DER-06` | `WDP-CH01-MINIMAL-SEPARATION-REGIME4` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MinimalSeparation` | 12 | 1 scripts | `PERFECTED` |
 | `DER-07` | `OQ-04-RT-01-ARITY-COST-UNIQUENESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MinimalSeparation` | 10 | 0 scripts | `NON_PERFECTED` |
 | `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MinimalSeparation` | 7 | 0 scripts | `NON_PERFECTED` |
@@ -667,7 +665,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-18` | `WDP-CH06-MONOTONIC-NO-RETURN` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InternalMetatheory` | 6 | 1 scripts | `PERFECTED` |
 | `DER-19` | `AUDIT-MINIMAL-CHAIN-CAMPAIGNS-1-TO-3` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InternalMetatheory` | 5 | 0 scripts | `NON_PERFECTED` |
 | `DER-20` | `EVIDENCE-SEED-AUDIT-BASELINE` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `DER-21` | `SLICE-IX-PROFILE-PREORDER-EQUIVALENCE-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProfilePreorderAndGenerator` | 20 | 3 scripts | `PERFECTED` |
+| `DER-21` | `SLICE-IX-PROFILE-PREORDER-EQUIVALENCE-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProfilePreorderAndGenerator` | 20 | 2 scripts | `PERFECTED` |
 | `DER-22` | `SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS` | `DERIVED` | `DERIVED_CONDITIONALLY` | `ProfilePreorderAndGenerator` | 9 | 2 scripts | `CONDITIONALLY_PERFECTED` |
 | `DER-23` | `SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION` | `DERIVED` | `DERIVED_CONDITIONALLY` | `ProfilePreorderAndGenerator` | 35 | 2 scripts | `CONDITIONALLY_PERFECTED` |
 | `DER-24` | `OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `MinimalSeparation` | 36 | 0 scripts | `NON_PERFECTED` |
@@ -691,8 +689,8 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GuardedHistoryCoherence` | 11 | 3 scripts | `PERFECTED` |
 | `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverDescent` | 6 | 3 scripts | `PERFECTED` |
 | `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.OriginalGenesisObserver` | 18 | 3 scripts | `PERFECTED` |
-| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | 4 scripts | `PERFECTED` |
-| `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveContextFloor` | 11 | 4 scripts | `PERFECTED` |
+| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | 3 scripts | `PERFECTED` |
+| `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveContextFloor` | 11 | 3 scripts | `PERFECTED` |
 | `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RootGaugeNormalization` | 16 | 3 scripts | `PERFECTED` |
 | `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SparseChainTransportBounds` | 45 | 3 scripts | `PERFECTED` |
 | `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TrotterCharPoly` | 33 | 4 scripts | `PERFECTED` |
@@ -749,8 +747,8 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-80` | `WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ReadoutPlurality` | 10 | 2 scripts | `PERFECTED` |
 | `DER-81` | `WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BookkeepingObstruction` | 3 | 2 scripts | `PERFECTED` |
 | `DER-82` | `WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS` | `DERIVED` | `DERIVED_CONDITIONALLY` | `WitnessedDifference.TwoMoves` | 9 | 2 scripts | `CONDITIONALLY_PERFECTED` |
-| `TFQ-0537` | `PGW-WDP-POINTED-APARTNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointedRelation` | 7 | 3 scripts | `PERFECTED` |
-| `TFQ-0538` | `PGW-WDP-QUOTIENT-DEFECT-ROOT-P` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Difference` | 4 | 3 scripts | `PERFECTED` |
+| `TFQ-0537` | `PGW-WDP-POINTED-APARTNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointedRelation` | 7 | 2 scripts | `PERFECTED` |
+| `TFQ-0538` | `PGW-WDP-QUOTIENT-DEFECT-ROOT-P` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Difference` | 4 | 2 scripts | `PERFECTED` |
 | `TFQ-0539` | `PGW-WDP-SEVEN-WITNESS-ROLES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RetentionAndRefusal` | 29 | 2 scripts | `PERFECTED` |
 | `TFQ-0540` | `PGW-WDP-ASYMMETRY-INJECTION-LEDGER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Symmetry` | 4 | 2 scripts | `PERFECTED` |
 | `TFQ-0541` | `PGW-WDP-RETENTION-PACKET` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BehavioralQuotient` | 17 | 2 scripts | `PERFECTED` |
@@ -774,7 +772,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0597` | `PGW-WDP-RELATIVE-COMPLETENESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FaithfulRepresentation` | 20 | 2 scripts | `PERFECTED` |
 | `TFQ-0554` | `PGW-WDP-GENESIS-BRIDGES-LEDGER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 2 scripts | `PERFECTED` |
 | `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `AdmissionReplay` | 41 | 2 scripts | `PERFECTED` |
-| `TFQ-0536` | `PGW-WDP-FAILED-SAMENESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 3 scripts | `PERFECTED` |
+| `TFQ-0536` | `PGW-WDP-FAILED-SAMENESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
 | `TFQ-0547` | `PGW-WDP-TRICHOTOMY-BOUNDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
 | `TFQ-0549` | `PGW-WDP-DEGREE-K-TORSION-BALANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 27 | 5 scripts | `PERFECTED` |
 | `TFQ-0571` | `PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
@@ -801,8 +799,8 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0567` | `PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
 | `TFQ-0570` | `PGW-WDP-BRIDGE-O05-AUTHORIZATION-FIREWALL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch6` | 22 | 2 scripts | `PERFECTED` |
 | `TFQ-0451` | `PGW-NO-ENDOGENOUS-DEMAND-GENERATOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
-| `TFQ-0452` | `PGW-IDENTITY-IS-INDEX-NOT-PROFILE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 3 scripts | `PERFECTED` |
-| `TFQ-0453` | `PGW-MINIMAL-OR-INITIAL-REFUSED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 3 scripts | `PERFECTED` |
+| `TFQ-0452` | `PGW-IDENTITY-IS-INDEX-NOT-PROFILE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0453` | `PGW-MINIMAL-OR-INITIAL-REFUSED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
 | `TFQ-0454` | `PGW-SEALED-TERMINAL-STATEMENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
 | `TFQ-0516` | `PGW-SN4-POLICY-CLOSURE-CYCLE-SPACE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch7` | 10 | 2 scripts | `PERFECTED` |
 | `TFQ-0520` | `PGW-SN-POSTNIKOV-REFUSAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WdpBatch8` | 11 | 2 scripts | `PERFECTED` |
@@ -846,11 +844,11 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0624` | `PGW-WDP-QS10-TROTTER-FILTER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TrotterObservableFiltering` | 15 | 2 scripts | `PERFECTED` |
 | `TFQ-0625` | `PGW-WDP-QS11-TROTTER-POLY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TrotterCharPoly` | 33 | 2 scripts | `PERFECTED` |
 | `TFQ-0626` | `PGW-WDP-GB01-PROPOSAL-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ProposalAdmissionBridge` | 16 | 2 scripts | `PERFECTED` |
-| `TFQ-0627` | `PGW-WDP-GB02-FOUNDATIONAL-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 3 scripts | `PERFECTED` |
+| `TFQ-0627` | `PGW-WDP-GB02-FOUNDATIONAL-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 2 scripts | `PERFECTED` |
 | `TFQ-0628` | `PGW-WDP-GB03-SOURCE25-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Source25PairTransport` | 10 | 2 scripts | `PERFECTED` |
 | `TFQ-0629` | `PGW-WDP-GB04-ADMISSION-COUNT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AdmissionCount` | 12 | 2 scripts | `PERFECTED` |
-| `TFQ-0630` | `PGW-WDP-GB05-PRIMITIVE-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | 3 scripts | `PERFECTED` |
-| `TFQ-0631` | `PGW-WDP-GB06-CONTEXT-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveContextFloor` | 11 | 3 scripts | `PERFECTED` |
+| `TFQ-0630` | `PGW-WDP-GB05-PRIMITIVE-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveAdmissionFloor` | 8 | 2 scripts | `PERFECTED` |
+| `TFQ-0631` | `PGW-WDP-GB06-CONTEXT-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrimitiveContextFloor` | 11 | 2 scripts | `PERFECTED` |
 | `TFQ-0632` | `PGW-WDP-GB07-ROOT-GAUGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RootGaugeNormalization` | 16 | 2 scripts | `PERFECTED` |
 | `TFQ-0633` | `PGW-WDP-GB08-MARKED-GAUGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MarkedGaugeTransport` | 19 | 2 scripts | `PERFECTED` |
 | `TFQ-0634` | `PGW-WDP-GB09-GENESIS-CONSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenesisConstruction` | 7 | 2 scripts | `PERFECTED` |
@@ -910,7 +908,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0688` | `WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Composition` | 15 | 3 scripts | `PERFECTED` |
 | `TFQ-0689` | `WDP-CORE-FINITE-CARRIER-PRIMITIVES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Core` | 6 | 2 scripts | `PERFECTED` |
 | `TFQ-0690` | `WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.EmpiricalModel` | 23 | 2 scripts | `PERFECTED` |
-| `TFQ-0691` | `WDP-STANDALONE-EXECUTABLE-REASONING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ExecutableReasoning` | 17 | 4 scripts | `PERFECTED` |
+| `TFQ-0691` | `WDP-STANDALONE-EXECUTABLE-REASONING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ExecutableReasoning` | 17 | 3 scripts | `PERFECTED` |
 | `TFQ-0692` | `WDP-STANDALONE-GENESIS-INCIDENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenesisIncidence` | 24 | 3 scripts | `PERFECTED` |
 | `TFQ-0693` | `WDP-CORE-HISTORY-DECOMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.History` | 2 | 2 scripts | `PERFECTED` |
 | `TFQ-0694` | `WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.InstrumentAdapter` | 16 | 3 scripts | `PERFECTED` |
@@ -919,14 +917,14 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0697` | `WDP-STANDALONE-RELATION-LAWS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelationLaws` | 5 | 3 scripts | `PERFECTED` |
 | `TFQ-0698` | `WDP-CORE-ROUTING-PROFILE-REFUSAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Routing` | 2 | 2 scripts | `PERFECTED` |
 | `TFQ-0699` | `WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SemiringTransport` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ToleranceAdapter` | 25 | 4 scripts | `PERFECTED` |
+| `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ToleranceAdapter` | 25 | 3 scripts | `PERFECTED` |
 | `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TransferLaws` | 6 | 3 scripts | `PERFECTED` |
-| `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WitnessedReasoning` | 15 | 4 scripts | `PERFECTED` |
-| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `OccurrenceLadder` | 54 | 3 scripts | `PERFECTED` |
-| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.IdentificationObstruction` | 13 | 3 scripts | `PERFECTED` |
+| `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WitnessedReasoning` | 15 | 3 scripts | `PERFECTED` |
+| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `OccurrenceLadder` | 54 | 2 scripts | `PERFECTED` |
+| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.IdentificationObstruction` | 13 | 2 scripts | `PERFECTED` |
 | `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PairExcessCost` | 94 | 4 scripts | `PERFECTED` |
 | `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocalToGlobalConfluence` | 17 | 2 scripts | `PERFECTED` |
-| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ApartnessSchemaPrices` | 8 | 3 scripts | `PERFECTED` |
+| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ApartnessSchemaPrices` | 8 | 2 scripts | `PERFECTED` |
 | `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GeneralBoundaryCancellation` | 27 | 2 scripts | `PERFECTED` |
 | `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RequirementChannel` | 10 | 2 scripts | `PERFECTED` |
 | `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `AdmissionAcyclicity` | 12 | 2 scripts | `PERFECTED` |
@@ -938,9 +936,9 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TwoRelationChangeCost` | 39 | 2 scripts | `PERFECTED` |
 | `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `LocalStrategyCapacity` | 45 | 2 scripts | `PERFECTED` |
 | `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FamilyKnowledge` | 60 | 2 scripts | `PERFECTED` |
-| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointedInitiality` | 24 | 3 scripts | `PERFECTED` |
-| `DER-103` | `L57-NINE-READINGS-MATRIX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NineReadings` | 146 | 3 scripts | `PERFECTED` |
-| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RuleCoverageBlindness` | 19 | 3 scripts | `PERFECTED` |
+| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointedInitiality` | 24 | 2 scripts | `PERFECTED` |
+| `DER-103` | `L57-NINE-READINGS-MATRIX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NineReadings` | 146 | 2 scripts | `PERFECTED` |
+| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `RuleCoverageBlindness` | 19 | 2 scripts | `PERFECTED` |
 | `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Regime4Renaming` | 63 | 2 scripts | `PERFECTED` |
 | `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RungIso` | 112 | 2 scripts | `PERFECTED` |
 | `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteNoetherLadder` | 41 | 2 scripts | `PERFECTED` |
@@ -948,7 +946,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverRedundancy` | 35 | 2 scripts | `PERFECTED` |
 | `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverVisibility` | 26 | 2 scripts | `PERFECTED` |
 | `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PhaseMultiplicity` | 28 | 2 scripts | `PERFECTED` |
-| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `HornSoundnessTransfer` | 25 | 3 scripts | `PERFECTED` |
+| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `HornSoundnessTransfer` | 25 | 2 scripts | `PERFECTED` |
 | `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FiniteCommutatorTrace` | 17 | 2 scripts | `PERFECTED` |
 | `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CycleL1Minimum` | 43 | 2 scripts | `PERFECTED` |
 | `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.DualWitness.GeneralCertificate` | 18 | 2 scripts | `PERFECTED` |
@@ -960,7 +958,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ToleranceHolonomyBound` | 18 | 2 scripts | `PERFECTED` |
 | `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ProbeAcquisition` | 32 | 2 scripts | `PERFECTED` |
 | `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ScopedAuthorization` | 35 | 2 scripts | `PERFECTED` |
-| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Regime4Uncollapse` | 49 | 3 scripts | `PERFECTED` |
+| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Regime4Uncollapse` | 49 | 2 scripts | `PERFECTED` |
 | `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PathDependentCost` | 35 | 2 scripts | `PERFECTED` |
 | `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrefixThreads` | 43 | 2 scripts | `PERFECTED` |
 | `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SimulationCycleCollapse` | 41 | 2 scripts | `PERFECTED` |
@@ -974,9 +972,9 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GenesisIsoTransport` | 34 | 2 scripts | `PERFECTED` |
 | `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.StakeDemandInertia` | 27 | 2 scripts | `PERFECTED` |
 | `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TwoNessFloor` | 36 | 2 scripts | `PERFECTED` |
-| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SeparationNeedsMention` | 17 | 3 scripts | `PERFECTED` |
+| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SeparationNeedsMention` | 17 | 2 scripts | `PERFECTED` |
 | `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RungSuccessionCount` | 17 | 2 scripts | `PERFECTED` |
-| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BinaryVisibility` | 24 | 3 scripts | `PERFECTED` |
+| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BinaryVisibility` | 24 | 2 scripts | `PERFECTED` |
 | `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RungAutomorphismMeet` | 67 | 2 scripts | `PERFECTED` |
 | `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LawfulDiagonal` | 13 | 2 scripts | `PERFECTED` |
 | `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `InterpreterVerdict` | 46 | 2 scripts | `PERFECTED` |
@@ -1002,7 +1000,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | 2 scripts | `PERFECTED` |
 | `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | 2 scripts | `PERFECTED` |
 | `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObstructionReadings` | 9 | 2 scripts | `PERFECTED` |
-| `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SignedGraphBalance` | 2 | 3 scripts | `PERFECTED` |
+| `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.SignedGraphBalance` | 2 | 2 scripts | `PERFECTED` |
 | `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.FamilyKnowledge` | 10 | 2 scripts | `PERFECTED` |
 | `DER-168` | `FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PrefixThreads` | 4 | 2 scripts | `PERFECTED` |
 | `DER-169` | `FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NaturalSectionHolonomy` | 8 | 2 scripts | `PERFECTED` |
@@ -1051,7 +1049,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `OWE-49` | `FTC-PRIMITIVE-DYADIC-ROOT-TOWER` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-50` | `FTC-DECLARED-REGULARITY-CONSTANTS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-182` | `COMP-WORD-REWRITING-BASE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.Rewriting` | 5 | 2 scripts | `PERFECTED` |
-| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.BooleFromDifference` | 24 | 3 scripts | `PERFECTED` |
+| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.BooleFromDifference` | 24 | 2 scripts | `PERFECTED` |
 | `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.BinaryCoding` | 19 | 2 scripts | `PERFECTED` |
 | `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.CircuitCounting` | 44 | 2 scripts | `PERFECTED` |
 | `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.WordRewriting` | 91 | 2 scripts | `PERFECTED` |
@@ -1078,7 +1076,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `OWE-63` | `COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelativePhaseWitness` | 12 | 4 scripts | `PERFECTED` |
 | `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelativeHolonomyBridge` | 43 | 4 scripts | `PERFECTED` |
-| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ExchangeSignCharacter` | 31 | 6 scripts | `PERFECTED` |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ExchangeSignCharacter` | 31 | 5 scripts | `PERFECTED` |
 | `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `ProjectionObstruction.Curvature.GroupPlaquetteHolonomy` | 75 | 2 scripts | `PERFECTED` |
 | `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WalkTransportCovariance` | 21 | 2 scripts | `PERFECTED` |
 | `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteHodgeSplit` | 70 | 2 scripts | `PERFECTED` |
@@ -1110,15 +1108,15 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GammaReconciliation` | 76 | 4 scripts | `PERFECTED` |
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GroupoidCoordinates` | 47 | 2 scripts | `PERFECTED` |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointingFloor` | 41 | 5 scripts | `PERFECTED` |
+| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointingFloor` | 41 | 4 scripts | `PERFECTED` |
 | `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LeibnizianGraph` | 34 | 4 scripts | `PERFECTED` |
 | `OWE-111` | `TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-112` | `TAW-LEIBNIZIAN-GRAPH-STEP-BOUND` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-113` | `TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-114` | `TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-115` | `TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-335` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MorphismClasses` | 34 | 5 scripts | `PERFECTED` |
-| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Beginning` | 35 | 6 scripts | `PERFECTED` |
+| `DER-335` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MorphismClasses` | 34 | 4 scripts | `PERFECTED` |
+| `DER-333` | `WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.Beginning` | 35 | 5 scripts | `PERFECTED` |
 | `DER-257` | `WDP-TSIRELSON-OPERATOR-SOS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TsirelsonOperatorSOS` | 102 | 4 scripts | `PERFECTED` |
 | `DER-258` | `WDP-NO-CLONING-CLASSICAL-STORAGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.NoCloningStorage` | 52 | 4 scripts | `PERFECTED` |
 | `DER-259` | `WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocalTomographyTensor` | 80 | 4 scripts | `PERFECTED` |
@@ -1126,35 +1124,33 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 | `DER-261` | `PFP-TFQM-CAR-JORDAN-WIGNER-PARITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.CarJordanWigner` | 66 | 4 scripts | `PERFECTED` |
 | `DER-262` | `WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DropOneImports` | 52 | 4 scripts | `PERFECTED` |
 | `DER-263` | `WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ShadowPhaseBlindDescent` | 120 | 4 scripts | `PERFECTED` |
-| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteFisher` | 26 | 4 scripts | `PERFECTED` |
+| `DER-336` | `TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DiscreteFisher` | 32 | 4 scripts | `PERFECTED` |
 | `OWE-116` | `TAW-DISCRETE-FISHER-OPEN-ITEMS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-400` | `LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocatedCellPrices` | 37 | 3 scripts | `PERFECTED` |
-| `DER-401` | `TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TwonessSupply` | 34 | 3 scripts | `PERFECTED` |
-| `DER-402` | `POINTING-EXTRACTION-UNIQUE-CHOICE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PointingExtraction` | 14 | 3 scripts | `PERFECTED` |
-| `DER-403` | `HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.HornAbovePointConverse` | 14 | 3 scripts | `PERFECTED` |
-| `OWE-200` | `SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-201` | `SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-202` | `SPINE-R1-UNORDERED-POINTING-EXTRACTION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `DER-700` | `SPINE-R6-PRESENTATION-ISO-RECORD-LAWS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PresentationIdentity` | 12 | 3 scripts | `PERFECTED` |
+| `DER-701` | `SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.PresentationIdentity` | 12 | 3 scripts | `PERFECTED` |
+| `OWE-350` | `SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `DER-702` | `SPINE-R7-REACH-CERTIFICATE-CHECKER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.ReachCertificate` | 13 | 2 scripts | `PERFECTED` |
+| `DER-703` | `SPINE-R7-CHECKER-INPUTS-ARE-WORDS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Computation.ReachCertificate` | 14 | 2 scripts | `PERFECTED` |
 
 ---
 
 ## Section 5: Facet-by-Facet Deep Audit Findings
 
 ### 5.1 Lean 4.33.0 Formalization Facet
-- **Total Modules Bound**: 302 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 8904 theorems checked in constructive core Lean 4.33.0.
-- **Axiom Audit**: Verified `#print axioms` across all 302 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
+- **Total Modules Bound**: 300 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
+- **Total Theorems Audited**: 8862 theorems checked in constructive core Lean 4.33.0.
+- **Axiom Audit**: Verified `#print axioms` across all 300 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
 - **Coverage**: 414 of 415 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
 
 ### 5.2 Rust Mechanization Facet
-- **Rust Checks**: 239 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 416 nodes. The audit does not execute them; 416 nodes have ungated checks with no execution evidence recorded here.
-- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (563 Rust files total, covering 80 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
+- **Rust Checks**: 235 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 415 nodes. The audit does not execute them; 415 nodes have ungated checks with no execution evidence recorded here.
+- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (559 Rust files total, covering 46 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
-- **Coverage**: 407 of 415 DERIVED nodes list Rust checks (80 nodes also carry Rust kernel suites or `rust_modules`). 9 of 72 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
+- **Coverage**: 406 of 415 DERIVED nodes list Rust checks (46 nodes also carry Rust kernel suites or `rust_modules`). 9 of 70 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
-- **Documentation Coverage**: 497 of 497 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.
+- **Documentation Coverage**: 495 of 495 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.
 - **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.
 
 ---
@@ -1169,7 +1165,7 @@ The 91 non-perfected nodes are categorized into four distinct groups:
 2. **Formalization of Empirical Baseline**:
    - Formalize the JSON schema and cryptographic hash-chain verification of `DER-20` in Lean 4 to achieve 415/415 Lean coverage on DERIVED nodes.
 3. **Input to Adversarial Attack (Milestone 4)**:
-   - Provide this catalog of 400 perfected, 6 conditional, and 91 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
+   - Provide this catalog of 399 perfected, 6 conditional, and 90 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
 
 ---
 

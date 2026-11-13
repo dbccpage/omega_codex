@@ -34,7 +34,8 @@ lean_theorems:
   - "no_reflecting_completion"
   - "countermodel_noncongruent"
   - "countermodel_has_no_reflecting_initial_object"
-python_oracle: "code/python/src/wdp/standalone_calculi/context_reflection.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/context_reflection.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"

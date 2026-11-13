@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 497 nodes: 314 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
+The DAG has 502 nodes: 319 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -15,8 +15,8 @@ The DAG has 497 nodes: 314 on the seven rungs, 183 in bands off the ladder, 0 un
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 53 | 12 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 51 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | partly met | 43 | 4 |
-| 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | not met | 42 | 14 |
-| 7 | Own language | The Omega engine builds from the Codex alone. | not met | 18 | 14 |
+| 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 44 | 15 |
+| 7 | Own language | The Omega engine builds from the Codex alone. | not met | 20 | 14 |
 
 | Band off the ladder | What it holds | Derived | Owed | Imagined |
 | --- | --- | --- | --- | --- |
@@ -91,12 +91,12 @@ Presentations, compressed presentations, emission, quotients and normal forms.
 Isomorphism, transport, natural sections, holonomy and gluing.
 
 - Exit test: A univalence statement for finite presentations, or a recorded obstruction to one.
-- Status: not met.
-- Forced, given the admissions: Natural section exists iff holonomy is trivial on declared families (DER-15, DER-132), isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256).
-- Admitted: Record-level laws on presentation isomorphisms (OWE-30), family closure (OWE-31, OWE-32), heterogeneous crossing (OWE-29).
-- Missing: No node states that equivalent presentations may be identified, in any form. OWE-30 shows the record-level laws are not yet in hand.
-- Derived nodes (42): DER-12, DER-15, DER-22, DER-25, DER-28, DER-42, DER-43, DER-57, DER-64, TFQ-0540, TFQ-0588, TFQ-0593, TFQ-0572, TFQ-0568, TFQ-0601, TFQ-0633, TFQ-0639, TFQ-0640, TFQ-0641, TFQ-0660, TFQ-0678, TFQ-0699, DER-105, DER-106, DER-121, DER-128, DER-130, DER-131, DER-132, DER-133, DER-135, DER-141, DER-162, DER-169, DER-170, DER-173, DER-195, DER-197, DER-198, DER-206, DER-256, DER-332
-- Owed nodes (14): OWE-08, OWE-23, OWE-28, OWE-29, OWE-30, OWE-31, OWE-32, OWE-33, OWE-39, OWE-111, OWE-112, OWE-113, OWE-114, OWE-115
+- Status: partly met.
+- Forced, given the admissions: A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701).
+- Admitted: Family closure (OWE-31, OWE-32), heterogeneous crossing (OWE-29). The identity type is Lean's, where an equality has at most one proof.
+- Missing: The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Deciding isomorphism of finite presentations is checked by search in two independent Rust censuses, not in Lean.
+- Derived nodes (44): DER-12, DER-15, DER-22, DER-25, DER-28, DER-42, DER-43, DER-57, DER-64, TFQ-0540, TFQ-0588, TFQ-0593, TFQ-0572, TFQ-0568, TFQ-0601, TFQ-0633, TFQ-0639, TFQ-0640, TFQ-0641, TFQ-0660, TFQ-0678, TFQ-0699, DER-105, DER-106, DER-121, DER-128, DER-130, DER-131, DER-132, DER-133, DER-135, DER-141, DER-162, DER-169, DER-170, DER-173, DER-195, DER-197, DER-198, DER-206, DER-256, DER-332, DER-700, DER-701
+- Owed nodes (15): OWE-08, OWE-23, OWE-28, OWE-29, OWE-30, OWE-31, OWE-32, OWE-33, OWE-39, OWE-111, OWE-112, OWE-113, OWE-114, OWE-115, OWE-350
 
 ## Rung 7. Own language
 
@@ -104,10 +104,10 @@ Syntax, rewriting, computation, self-description, a checker and a compiler.
 
 - Exit test: The Omega engine builds from the Codex alone.
 - Status: not met.
-- Forced, given the admissions: Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16).
-- Admitted: A fixed interpreter (OWE-55), unbounded fresh marks (OWE-56), the cost model (OWE-54). Everything is checked by Lean, an outside host.
-- Missing: Any syntax or checker of the Codex's own. IMG-10 names it and nothing implements it.
-- Derived nodes (18): DER-16, DER-17, DER-68, TFQ-0591, TFQ-0647, DER-92, DER-108, DER-142, DER-143, DER-182, DER-186, DER-187, DER-188, DER-191, DER-192, DER-193, DER-210, DER-211
+- Forced, given the admissions: Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16), and a checker of the Codex's own for the reach judgement, sound and complete, reading its whole input as one word over marks (DER-702, DER-703).
+- Admitted: A fixed interpreter (OWE-55), unbounded fresh marks (OWE-56), the cost model (OWE-54). Everything is checked by Lean, an outside host; the reach checker also runs outside Lean, in Rust.
+- Missing: The checker written as a rule system of the Codex, so that checking is itself a reach; checkers for judgements other than reach; a checker of its own encoding; and the Omega engine built from these. IMG-10 names the self-hosting stage.
+- Derived nodes (20): DER-16, DER-17, DER-68, TFQ-0591, TFQ-0647, DER-92, DER-108, DER-142, DER-143, DER-182, DER-186, DER-187, DER-188, DER-191, DER-192, DER-193, DER-210, DER-211, DER-702, DER-703
 - Owed nodes (14): OWE-21, OWE-22, OWE-24, OWE-25, OWE-27, OWE-51, OWE-52, OWE-53, OWE-54, OWE-55, OWE-56, OWE-57, OWE-62, OWE-63
 - Imagined nodes: IMG-10
 

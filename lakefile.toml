@@ -265,6 +265,8 @@ roots = [
   "WitnessedDifference.FootprintCommutation",
   "WitnessedDifference.CancellationCertificate",
   "WitnessedDifference.FamilyClosureNaturality",
+  # Spine rung 6 (DER-700, DER-701): presentation identity; core only.
+  "WitnessedDifference.PresentationIdentity",
   "WitnessedDifference.FamilyEmbedding",
   "WitnessedDifference.NaturalSectionHolonomy",
   "WitnessedDifference.ChordSquareRepairPrice",
@@ -481,6 +483,8 @@ roots = [
   "Computation.TagColouring",
   "Computation.SignedSumCount",
   "Computation.FaultToleranceRecurrences",
+  # Spine rung 7 (DER-702, DER-703): reach certificates and their checker; core only.
+  "Computation.ReachCertificate",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "Computation.SeparatedWordsStateBound",
   "Computation.SortingNetworkObstructions"

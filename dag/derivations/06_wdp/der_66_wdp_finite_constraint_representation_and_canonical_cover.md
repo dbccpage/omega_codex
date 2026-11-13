@@ -44,7 +44,8 @@ lean_theorems:
   - "auxiliary_roundtrip"
   - "empty_domain_refutes"
   - "empty_relation_refutes"
-python_oracle: "code/python/src/wdp/standalone_calculi/finite_constraint.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/finite_constraint.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"

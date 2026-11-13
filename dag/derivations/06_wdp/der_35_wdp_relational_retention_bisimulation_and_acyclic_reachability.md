@@ -42,7 +42,8 @@ lean_theorems:
   - "reachability_strict_iff_acyclic"
   - "cycle_refutes_any_strict_extension"
   - "swapping_symmetry_forbids_asymmetric_pair"
-python_oracle: "code/python/src/wdp/standalone_calculi/relational_retention.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/relational_retention.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"

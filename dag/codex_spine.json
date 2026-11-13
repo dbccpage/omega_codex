@@ -57,10 +57,10 @@
       "name": "Identity of presentations",
       "about": "Isomorphism, transport, natural sections, holonomy and gluing.",
       "exit_test": "A univalence statement for finite presentations, or a recorded obstruction to one.",
-      "status": "NOT_MET",
-      "forced": "Natural section exists iff holonomy is trivial on declared families (DER-15, DER-132), isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256).",
-      "admitted": "Record-level laws on presentation isomorphisms (OWE-30), family closure (OWE-31, OWE-32), heterogeneous crossing (OWE-29).",
-      "missing": "No node states that equivalent presentations may be identified, in any form. OWE-30 shows the record-level laws are not yet in hand."
+      "status": "PARTLY_MET",
+      "forced": "A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701).",
+      "admitted": "Family closure (OWE-31, OWE-32), heterogeneous crossing (OWE-29). The identity type is Lean's, where an equality has at most one proof.",
+      "missing": "The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Deciding isomorphism of finite presentations is checked by search in two independent Rust censuses, not in Lean."
     },
     {
       "key": "R7",
@@ -68,9 +68,9 @@
       "about": "Syntax, rewriting, computation, self-description, a checker and a compiler.",
       "exit_test": "The Omega engine builds from the Codex alone.",
       "status": "NOT_MET",
-      "forced": "Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16).",
-      "admitted": "A fixed interpreter (OWE-55), unbounded fresh marks (OWE-56), the cost model (OWE-54). Everything is checked by Lean, an outside host.",
-      "missing": "Any syntax or checker of the Codex's own. IMG-10 names it and nothing implements it."
+      "forced": "Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16), and a checker of the Codex's own for the reach judgement, sound and complete, reading its whole input as one word over marks (DER-702, DER-703).",
+      "admitted": "A fixed interpreter (OWE-55), unbounded fresh marks (OWE-56), the cost model (OWE-54). Everything is checked by Lean, an outside host; the reach checker also runs outside Lean, in Rust.",
+      "missing": "The checker written as a rule system of the Codex, so that checking is itself a reach; checkers for judgements other than reach; a checker of its own encoding; and the Omega engine built from these. IMG-10 names the self-hosting stage."
     }
   ],
   "bands": [
@@ -602,6 +602,11 @@
     "DER-403": "R2",
     "OWE-200": "R2",
     "OWE-201": "R1",
-    "OWE-202": "R1"
+    "OWE-202": "R1",
+    "DER-700": "R6",
+    "DER-701": "R6",
+    "OWE-350": "R6",
+    "DER-702": "R7",
+    "DER-703": "R7"
   }
 }

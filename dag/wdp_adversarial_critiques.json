@@ -3610,17 +3610,17 @@
       "missing_mutation": "Mutation: (1) V' <= n - 1 must be refuted by a named graph."
     },
     "DER-336": {
-      "soundness": "Verified across 26 Lean theorems in WitnessedDifference.DiscreteFisher (2 with no axiom, 4 with propext, 20 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
-      "prose_vs_code": "Node statement follows the module docstring. The quotient -4 * (second difference) / a_j is written in the node and in docs/wdp_discrete_fisher.md and computed in the finite check; Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
+      "soundness": "Verified across 32 Lean theorems in WitnessedDifference.DiscreteFisher (3 with no axiom, 4 with propext, 25 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers; the six density-coefficient theorems (density_coeff_cross, density_coeff_all_moves, density_coeff_unique, density_coeff_zero_iff, density_coeff_unique_needs_nonzero, density_coeff_not_integral) quantify over all integers p, c, q, d, with c nonzero where stated, and are cross-multiplied, with no division. Their coefficient d is for the pair sum G itself; the finite check reports slopes of 4 G, so its slope is 4 d. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
+      "prose_vs_code": "Node statement follows the module docstring. The two first-order coefficients and their cross-multiplied link are Lean statements (density_coeff_cross and the five theorems after it); the quotient -4 * (second difference) / a_j as a fraction is written in the node and in docs/wdp_discrete_fisher.md and computed by the Rust finite check checks_g07::check_discrete_fisher, which also checks slope * a_j = -4 * (second difference) as exact integers at all 5994 sites. Before PR 76 this entry read: Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
       "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-116).",
-      "missing_unit": "Unit: (1) The step identity for a closed ring of a fixed small size as a core Lean statement; (2) a cross-multiplied Lean form of the first-order change per unit of rho.",
+      "missing_unit": "Unit: (1) The step identity for a closed ring of a fixed small size as a core Lean statement. (The earlier item (2), a cross-multiplied Lean form of the first-order change per unit of rho, is supplied by density_coeff_cross and density_coeff_all_moves.)",
       "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice; (2) a seam to DER-195 on whether the remainders factor through the relative holonomy.",
       "missing_e2e": "End-to-End: (1) Cross-check of one ring count of the Python check against a Lean statement.",
-      "missing_mutation": "Mutation: (1) Mutants of bump and of rho_step; (2) enumeration mutants of scripts/check_discrete_fisher.py."
+      "missing_mutation": "Mutation: (1) Mutants of bump and of rho_step; (2) enumeration mutants of the finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py). The density-coefficient theorems have statement mutants M10 to M15 in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs."
     },
     "OWE-116": {
       "soundness": "Open obligation, no Lean statement. It lists six items DER-336 does not establish: the source equations word for word, the step identity on a closed ring in Lean, the quotient by the square root as a Lean statement, the particle form of the variety and its error term, the choice among the three ways of writing a term, and every limit.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check scripts/check_discrete_fisher.py reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_discrete_fisher.md; no module exists for it. The finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py) reports counts bearing on items 2, 3 and 5 for rings of 3 to 6 points; those counts do not discharge the items.",
       "boundaries_assumptions": "Admission: discrete_fisher_form_open_items, defined here. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge it.",
       "missing_unit": "Unit: (1) The ring step as a core Lean statement for one fixed ring size.",
       "missing_integration": "Integration: (1) The particle form of the source's variety on a finite set of positions, with its relation to the finite form of DER-336 stated or refused.",
@@ -3770,6 +3770,51 @@
       "missing_integration": "Integration: (1) The relation of the unordered price to UniqueChoice of DER-402 and to the exchange of DER-330.",
       "missing_e2e": "End-to-End: (1) A finite mirror on carriers of at most 3 points once a statement exists.",
       "missing_mutation": "Mutation: (1) None applies before a statement exists."
+    },
+    "DER-700": {
+      "soundness": "Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (9 with Quot.sound only, through funext; 3 with no axiom; no Classical.choice). Record equalities of PresIso: ext from the two forward maps, associativity, units, inverses, involution; a pair of records with equal pair maps that differ.",
+      "prose_vs_code": "Node statement follows the module docstring. It meets the discharge criterion written in OWE-30, but OWE-30 itself is left as it was; the bucket change is for review.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; carriers in Type; funext (Quot.sound). The off-image witness needs a readout outside the image of delta. The Rust kernel predicate is_iso refuses maps that are not permutations and malformed presentations.",
+      "missing_unit": "Unit: (1) A Lean statement that a PresIso is fixed by its carrier map alone when delta is onto the readouts.",
+      "missing_integration": "Integration: (1) Seam to DER-131 (family embedding) restated on record equality.",
+      "missing_e2e": "End-to-End: (1) A Lean-side fixture matched with one Rust census automorphism group.",
+      "missing_mutation": "Mutation: (1) Real-Lean statement mutants of PresIso.ext and offImage_records_differ."
+    },
+    "DER-701": {
+      "soundness": "Verified across 12 Lean theorems of WitnessedDifference.PresentationIdentity (10 with no axiom, reading_factor_unique with Quot.sound, identify_iff_iso with propext and Quot.sound). Truncated univalence: equality in the quotient iff isomorphism; readings factor uniquely. With Lean's equality, every automorphism comes from an equality exactly at rigid presentations.",
+      "prose_vs_code": "Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350. The xor-on-Bool fact is a limit of the host's identity type, recorded as such and not as an obstruction for the Codex. Deciding isomorphism is a Rust search only.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; propext and Quot.sound for the quotient; bundled presentations in Type 1. Finite census bounds: (n, m) in (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2), exhaustive there only.",
+      "missing_unit": "Unit: (1) A Lean decision procedure for isomorphism of finite presentations with its correctness statement.",
+      "missing_integration": "Integration: (1) The structure identity principle in a univalent host (OWE-350, planned Cubical Agda track).",
+      "missing_e2e": "End-to-End: (1) One census count re-derived from a Lean enumeration.",
+      "missing_mutation": "Mutation: (1) Real-Lean statement mutants of univalent_at_iff_rigid and identify_iff_iso; (2) count mutants of the census beyond the one in test_check_presentation_identity."
+    },
+    "DER-702": {
+      "soundness": "Verified across 13 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most; no Classical.choice). The Boolean checker of move certificates is sound and complete for Reach of DER-182 over Nat marks and a declared rule list.",
+      "prose_vs_code": "Node statement follows the module docstring. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. The Rust census covers all one-rule systems at its bounds and a sample of two-rule systems.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; marks Nat; declared rule list. An offset past the end behaves as List.drop and List.take do. Rust marks are u32.",
+      "missing_unit": "Unit: (1) A Lean bound on certificate length in terms of the reach length.",
+      "missing_integration": "Integration: (1) Seam to DER-187 (Turing machines by rewriting): certificates for TM0 runs.",
+      "missing_e2e": "End-to-End: (1) A certificate produced by the Rust search checked by a Lean decide on a fixed small input.",
+      "missing_mutation": "Mutation: (1) Real-Lean statement mutants of check_sound and check_complete."
+    },
+    "DER-703": {
+      "soundness": "Verified across 14 Lean theorems of Computation.ReachCertificate (propext and Quot.sound at most). Words, rule systems, certificates and whole inputs encode with one separator and decode back; the one-word checker agrees with check on encoded inputs.",
+      "prose_vs_code": "Lean marks are Nat and unbounded; the Rust encoders use u32 and are checked: a mark above u32::MAX - 1 in a word, or above u32::MAX - 2 in a rule or move (two shifts), is refused rather than wrapped.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host; marks Nat. checkWord is sound and complete on encoded inputs only; a malformed word is refused.",
+      "missing_unit": "Unit: (1) A Lean statement that checkWord refuses every word that is not an encoded input of four fields.",
+      "missing_integration": "Integration: (1) The checker itself written as a rule system of the Codex (rung 7, IMG-10).",
+      "missing_e2e": "End-to-End: (1) Rust and Lean agreement on a family of encoded inputs, not only the swap fixture.",
+      "missing_mutation": "Mutation: (1) Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput."
+    },
+    "OWE-350": {
+      "soundness": "Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types.",
+      "prose_vs_code": "Plan only (docs/cubical_agda_track.md); nothing installed or built.",
+      "boundaries_assumptions": "Admission univalent_identity_host_admission, named and used by no derived node.",
+      "missing_unit": "Unit: (1) The structure identity principle for presentations in Cubical Agda.",
+      "missing_integration": "Integration: (1) Line-by-line comparison of the Agda and Lean records.",
+      "missing_e2e": "End-to-End: (1) The two automorphisms of xor on Bool as two distinct paths.",
+      "missing_mutation": "Mutation: (1) None until the track exists."
     }
   },
   "ADV2_WDP_NODES": {
@@ -18506,7 +18551,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
       "current_coverage": {
-        "lean_theorems_count": 26,
+        "lean_theorems_count": 32,
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_discrete_fisher.py",
@@ -18519,8 +18564,7 @@
         "outgoing_edge_count": 1
       },
       "missing_unit_tests": [
-        "The step identity on a closed ring of a fixed small size as a core Lean statement.",
-        "A cross-multiplied Lean form of the first-order change per unit of rho."
+        "The step identity on a closed ring of a fixed small size as a core Lean statement."
       ],
       "missing_integration_tests": [
         "Comparison with the statement of the related claim in theory_of_finite_quantum_mechanics.",
@@ -19104,6 +19148,161 @@
       ],
       "missing_mutation_tests": [
         "None applies before a statement exists."
+      ]
+    },
+    "DER-700": {
+      "id": "DER-700",
+      "code": "SPINE-R6-PRESENTATION-ISO-RECORD-LAWS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record",
+      "current_coverage": {
+        "lean_theorems_count": 12,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement that a PresIso is fixed by its carrier map alone when delta is onto the readouts."
+      ],
+      "missing_integration_tests": [
+        "Seam to DER-131 (family embedding) restated on record equality."
+      ],
+      "missing_end_to_end_tests": [
+        "A Lean-side fixture matched with one Rust census automorphism group."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of PresIso.ext and offImage_records_differ."
+      ]
+    },
+    "DER-701": {
+      "id": "DER-701",
+      "code": "SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity",
+      "current_coverage": {
+        "lean_theorems_count": 12,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean decision procedure for isomorphism of finite presentations with its correctness statement."
+      ],
+      "missing_integration_tests": [
+        "The structure identity principle in a univalent host (OWE-350, planned Cubical Agda track)."
+      ],
+      "missing_end_to_end_tests": [
+        "One census count re-derived from a Lean enumeration."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of univalent_at_iff_rigid and identify_iff_iso",
+        "count mutants of the census beyond the one in test_check_presentation_identity."
+      ]
+    },
+    "DER-702": {
+      "id": "DER-702",
+      "code": "SPINE-R7-REACH-CERTIFICATE-CHECKER",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "A Checker of the Codex's Own for Reach: Certificates of Moves, a Boolean Checker, Sound and Complete for Word Rewriting over Admitted Marks",
+      "current_coverage": {
+        "lean_theorems_count": 13,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean bound on certificate length in terms of the reach length."
+      ],
+      "missing_integration_tests": [
+        "Seam to DER-187 (Turing machines by rewriting): certificates for TM0 runs."
+      ],
+      "missing_end_to_end_tests": [
+        "A certificate produced by the Rust search checked by a Lean decide on a fixed small input."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of check_sound and check_complete."
+      ]
+    },
+    "DER-703": {
+      "id": "DER-703",
+      "code": "SPINE-R7-CHECKER-INPUTS-ARE-WORDS",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "The Checker's Inputs Are Words over Marks: Rule Systems, Certificates and Whole Inputs Encoded with One Separator, Decoded Back, and Checked from One Word",
+      "current_coverage": {
+        "lean_theorems_count": 14,
+        "python_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement that checkWord refuses every word that is not an encoded input of four fields."
+      ],
+      "missing_integration_tests": [
+        "The checker itself written as a rule system of the Codex (rung 7, IMG-10)."
+      ],
+      "missing_end_to_end_tests": [
+        "Rust and Lean agreement on a family of encoded inputs, not only the swap fixture."
+      ],
+      "missing_mutation_tests": [
+        "Real-Lean statement mutants of decode_encodeWords and checkWord_encodeInput."
+      ]
+    },
+    "OWE-350": {
+      "id": "OWE-350",
+      "code": "SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises from the Codex Itself",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "The structure identity principle for presentations in Cubical Agda."
+      ],
+      "missing_integration_tests": [
+        "Line-by-line comparison of the Agda and Lean records."
+      ],
+      "missing_end_to_end_tests": [
+        "The two automorphisms of xor on Bool as two distinct paths."
+      ],
+      "missing_mutation_tests": [
+        "None until the track exists."
       ]
     }
   }
