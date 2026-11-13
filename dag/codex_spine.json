@@ -103,6 +103,12 @@
       "name": "Outside models and analysis",
       "about": "Interval enclosures, extrapolation, routing and recurrence results.",
       "note": "Tools that assume a host with rationals or reals."
+    },
+    {
+      "key": "B-BRANCH",
+      "name": "Roads tried and not needed",
+      "about": "Side branches off the main line: an admission tested against a rung and shown unnecessary for it, kept with its price.",
+      "note": "Evidence that an alternative was tried. These nodes are not on the one line through the ladder. DER-337 and OWE-117 test the external witness (a mandatory third place) against Rung 1."
     }
   ],
   "assignments": {
@@ -614,6 +620,8 @@
     "DER-701": "R6",
     "OWE-350": "R6",
     "DER-702": "R7",
-    "DER-703": "R7"
+    "DER-703": "R7",
+    "DER-337": "B-BRANCH",
+    "OWE-117": "B-BRANCH"
   }
 }
