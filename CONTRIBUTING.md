@@ -19,9 +19,10 @@ under `.lake/` before invoking the checker. See
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
 - Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
-- Python: 3.9 or newer; verification uses the standard library only.
-- Local environment: `.venv`, ignored by Git. No project dependency on PFP's environment.
-- CI: archive verification, archive/mirror/finite-quotient/receipt regressions, the Lean build, and receipt-enforced 26-, 19-, and 62-theorem dependency censuses. The Lean job also checks actual compilable theorem mutations.
+- Languages: the repository is Rust and Lean only; it holds no Python. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/checks/` for the repository checks). The historical scripts under `audit/` are kept unchanged as records and are not run.
+- Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
+- Local environment: no project dependency on PFP's environment.
+- CI: per-PR gates run through local-gate (`ci/gates.toml`); hosted Actions are not used.
 
 The source-bound receipt in `docs/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
 
@@ -37,13 +38,7 @@ lean --version
 lake build
 ```
 
-Create a Python environment with a working Python 3.9+ interpreter if one does not already exist:
-
-```text
-python -m venv --without-pip .venv
-```
-
-On Windows, run the checks using that environment directly; activation is optional:
+The Rust checks, from the repository root (or from `code/rust` without `--manifest-path`):
 
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --verify-receipt
@@ -51,9 +46,19 @@ cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin che
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module ZeroEquivalence --verify-receipt
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin verify_genesis_record --
 cargo test --offline --manifest-path code/rust/Cargo.toml --workspace
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g04 --bin generate_tripartite_correspondence_audit
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g05 --bin generate_test_gap_catalog
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin gated_execution -- check
 ```
 
-On Linux or macOS, the corresponding interpreter is `.venv/bin/python`. CI uses its runner Python. Archive verification requires the first-publication commit in Git history; a shallow checkout must obtain that history first.
+The real-Lean mutation suites run only with `OMEGA_TEST_LEAN_MUTATIONS=1` (after `lake build`);
+`gated_execution record <check.rs>` writes a receipt of such a run (schema /2). The existing
+receipts are schema /1: runs of the Python suites the Rust tests replaced, reported as
+"recorded under Python, not yet re-recorded in Rust". Do not run `build_dag` bare: it is
+stale against the current DAG; use `build_dag --check`. `migrate_dag_to_rust_checks --check`
+confirms the DAG names only Rust checks. Archive verification requires the first-publication
+commit in Git history; a shallow checkout must obtain that history first.
 
 ## The discussion loop
 
