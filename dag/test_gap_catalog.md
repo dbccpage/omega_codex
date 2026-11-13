@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 496 | 100.0% |
-| Unconditionally Perfected Nodes | 398 | 80.2% |
+| Unconditionally Perfected Nodes | 399 | 80.4% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 92 | 18.5% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 91 | 18.3% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 9 | 1.8% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2262 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1757 | N/A |
 | Total Missing Mutation Test Prescriptions | 1865 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **7665** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 0 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 146 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 1 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 145 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
@@ -5877,7 +5877,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-503` — SPINE-R3-OWE41-AS-WORDED-REFUTED: OWE-41 as Worded on Listings Is Refuted: the Fixture clearedRev Meets Every Hypothesis and Misses the Cost Bound
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5913,7 +5913,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Weakening mutants that keep the statement true (for example dropping the LoopFree hypothesis) to show which hypotheses the refutation uses.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs`: `GATED_NO_RECEIPT` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -23766,7 +23766,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-502` | `INFO-INTEGER-SOURCE-CODING-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 6 | 6 | 4 | 4 | **20** |
 | `OWE-250` | `SPINE-R3-HOST-FREE-NATURALS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-251` | `SPINE-R3-RECURSION-AND-SUM-AS-FUNCTIONS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-503` | `SPINE-R3-OWE41-AS-WORDED-REFUTED` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 6 | NO | 2 | 3 | 2 | 2 | **9** |
+| `DER-503` | `SPINE-R3-OWE41-AS-WORDED-REFUTED` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | NO | 2 | 3 | 2 | 2 | **9** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

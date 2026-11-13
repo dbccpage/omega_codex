@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 496 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 398 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 92 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 496 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 399 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 91 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 398 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 129 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 399 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 129 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 66 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
@@ -22,9 +22,9 @@
   },
   "summary": {
     "total_nodes": 496,
-    "perfected_count": 398,
+    "perfected_count": 399,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 92,
+    "non_perfected_count": 91,
     "bucket_counts": {
       "DERIVED": 415,
       "OWED": 71,
@@ -37,7 +37,7 @@
       "checks_present": 415,
       "checks_missing": 81,
       "gated_nodes": 146,
-      "gated_execution_verified": 0,
+      "gated_execution_verified": 1,
       "gated_recorded_under_python": 145,
       "rust_mechanized": 129,
       "prose_documented": 496,
@@ -450,7 +450,8 @@
     "DER-336",
     "DER-500",
     "DER-501",
-    "DER-502"
+    "DER-502",
+    "DER-503"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -551,8 +552,7 @@
     "OWE-115",
     "OWE-116",
     "OWE-250",
-    "OWE-251",
-    "DER-503"
+    "OWE-251"
   ],
   "nodes": [
     {
@@ -51557,12 +51557,10 @@
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "OWE-41 as Worded on Listings Is Refuted: the Fixture clearedRev Meets Every Hypothesis and Misses the Cost Bound",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -51599,15 +51597,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs",
+              "commit": "dde65cbf713107757969ebb45918a2ed72714106",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "docs/gated_execution_receipts/test_owe41_counterexample_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [

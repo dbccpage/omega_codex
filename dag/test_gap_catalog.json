@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 496 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T04:11:43.128971+00:00",
+  "generated_at": "2026-11-13T04:28:55.736007+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 496,
-    "perfected_nodes": 398,
+    "perfected_nodes": 399,
     "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 92,
+    "non_perfected_nodes": 91,
     "nodes_missing_standalone_rust_mechanization": 9,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2262,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1757,
     "total_missing_mutation_tests": 1865,
     "total_missing_test_items": 7665,
-    "existing_tests_with_sufficient_execution_evidence": 0,
-    "existing_tests_with_insufficient_execution_evidence": 146
+    "existing_tests_with_sufficient_execution_evidence": 1,
+    "existing_tests_with_insufficient_execution_evidence": 145
   },
   "nodes": {
     "DER-52": {
@@ -31697,7 +31697,7 @@
       "code": "SPINE-R3-OWE41-AS-WORDED-REFUTED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "OWE-41 as Worded on Listings Is Refuted: the Fixture clearedRev Meets Every Hypothesis and Misses the Cost Bound",
       "current_coverage": {
@@ -31749,8 +31749,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     }
