@@ -1,9 +1,13 @@
-//! The Codex spine, rung by rung (docs/codex_spine.md).
+//! Finite kernels and diagnostics for the Codex spine (docs/codex_spine.md).
 //!
-//! Rungs 1 and 2 (`floor`, `distinction`) are added by their own branch; this
-//! file lists the rung modules present on this branch.
+//! Each item states its correspondence to Lean and its limits. Finite checks
+//! provide evidence for the cases tested; diagnostic countermodels need not
+//! instantiate the hypotheses of the Lean statement they examine.
 
-/// Rung 3. Succession: composition, cancellation, histories, retention and counting.
+pub mod floor;
+pub mod distinction;
+pub mod supply;
 pub mod succession;
-/// Rung 4. Information: what it costs to tell things apart.
 pub mod information;
+pub mod identity;
+pub mod own_language;

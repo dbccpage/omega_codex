@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "authority_effect": "None",
+  "crate_name": "omega_codex_kernels",
+  "debug_tests_passed": true,
+  "release_tests_passed": true,
+  "file_sha256": {
+    "code/rust/Cargo.toml": "1a9b53fba24a499090523933e06d19e98458bcc99787ac44f35227e57d78c06e",
+    "code/rust/src/lib.rs": "65e3cfc747457efb14983b92c44b0b7de4f9197ba177d1da2c9075c7542032c7",
+    "code/rust/tests/unit/test_kernels_unit.rs": "4dbfc6490f632ee847b456f139616931adacc9696c2f9f2547db9b45b67f3d2b",
+    "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
+    "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e",
+    "code/rust/tests/mutation/test_adversarial_mutations.rs": "e04aa65b929ef3fa9931b73a9839ad13bff040163d6848c129e276748c9e83fb"
+  },
+  "kernels": [
+    "ExactRat",
+    "FiniteComplex2D",
+    "DualCirculationWitness",
+    "FourStateTable",
+    "PrimeTriadResidue",
+    "replay_admission_ledger"
+  ],
+  "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles."
+}

@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 415 derived results (checked by 8952 constructive Lean 4.33.0 theorems across 301 modules with 100% theorem coverage and Rust check programs), 71 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 66 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 496-node derivation DAG is explicitly typed as DERIVED (415), OWED (71), or IMAGINED (10), all 8952 theorems across 301 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 424 derived results (checked by 9174 constructive Lean 4.33.0 theorems across 308 modules with 100% theorem coverage and Rust check programs), 75 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 509-node derivation DAG is explicitly typed as DERIVED (424), OWED (75), or IMAGINED (10), all 9174 theorems across 308 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 415,
+      "count": 424,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 71,
+      "count": 75,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -3034,7 +3034,7 @@
       "module": "WitnessedDifference.DiscreteFisher",
       "source": "lean4/WitnessedDifference/DiscreteFisher.lean",
       "receipt": "docs/wdp_discrete_fisher_verification.json",
-      "theorems_checked": 26,
+      "theorems_checked": 32,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3065,6 +3065,75 @@
       "source": "lean4/WitnessedDifference/Owe41Counterexample.lean",
       "receipt": "docs/wdp_owe41_counterexample_verification.json",
       "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OmegaCodex.Presentation",
+      "source": "lean4/OmegaCodex/Presentation.lean",
+      "receipt": "docs/omega_codex_presentation_verification.json",
+      "theorems_checked": 66,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LocatedCellPrices",
+      "source": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+      "receipt": "docs/wdp_located_cell_prices_verification.json",
+      "theorems_checked": 37,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TwonessSupply",
+      "source": "lean4/WitnessedDifference/TwonessSupply.lean",
+      "receipt": "docs/wdp_twoness_supply_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PointingExtraction",
+      "source": "lean4/WitnessedDifference/PointingExtraction.lean",
+      "receipt": "docs/wdp_pointing_extraction_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.HornAbovePointConverse",
+      "source": "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+      "receipt": "docs/wdp_horn_above_point_converse_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PresentationIdentity",
+      "source": "lean4/WitnessedDifference/PresentationIdentity.lean",
+      "receipt": "docs/wdp_presentation_identity_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ReachCertificate",
+      "source": "lean4/Computation/ReachCertificate.lean",
+      "receipt": "docs/computation_reach_certificate_verification.json",
+      "theorems_checked": 27,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3662,7 +3731,8 @@
         ],
         "receipt_json": "docs/torsor_and_operations_verification.json",
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "legacy_audit_scripts": [
           "audit/2026-11-05_minimal_chain/2_mark_checks.py"
@@ -3672,7 +3742,10 @@
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md"
         ],
-        "lean_module": "TorsorAndOperations"
+        "lean_module": "TorsorAndOperations",
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -3711,7 +3784,9 @@
           "swap3_deterministic_vs_multi_offer"
         ],
         "receipt_json": "docs/torsor_and_operations_verification.json",
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/floor.rs"
+        ],
         "legacy_audit_scripts": [
           "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py"
         ],
@@ -3720,7 +3795,10 @@
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md"
         ],
-        "lean_module": "TorsorAndOperations"
+        "lean_module": "TorsorAndOperations",
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -3768,7 +3846,8 @@
         ],
         "receipt_json": "docs/mirror_non_identification_verification.json",
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "legacy_audit_scripts": [
           "audit/2026-11-05_minimal_chain/4_frozen_checks.py"
@@ -3778,7 +3857,10 @@
           "audit/2026-11-05_minimal_chain/4_priced_containers.md",
           "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md"
         ],
-        "lean_module": "MirrorNonIdentification"
+        "lean_module": "MirrorNonIdentification",
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -3871,7 +3953,8 @@
         ],
         "receipt_json": "docs/zero_equivalence_verification.json",
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "legacy_audit_scripts": [
           "audit/2026-11-05_minimal_chain/5_forcing_checks.py"
@@ -3881,7 +3964,10 @@
           "audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md",
           "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md"
         ],
-        "lean_module": "ZeroEquivalence"
+        "lean_module": "ZeroEquivalence",
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
+        ]
       },
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
@@ -4621,12 +4707,16 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
-          "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs"
+          "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_21_slice_ix_profile_preorder_equivalence_bridge.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       },
       "defines_admissions": []
@@ -4683,7 +4773,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Conditional Supplied-Rule Generator Growth, Lower Bound, and Radius-d Profile Collision (N21-N22)",
-      "statement": "DERIVED_CONDITIONALLY: Under the externally supplied two-constructor item type MItem (tok vs. receipt in MState), supplied transition rules stepM and stepRefl on PState, and external Nat-indexed iteration reflState, shows in Lean: (1) a 2-step closure witness min_witnessed_route_closes paired with the lower-bound theorem stepM_lower_bound_two_steps over all stepM traces from empty state \u27e8[], []\u27e9 measured by step count; and (2) linear growth of reflState n (n + 1 elements List.range (n + 1), n successor edges (k, k + 1), and n tags at round n in reflective_chain_growth, reflective_chain_is_initial_segment, reflective_chain_successor_relation), depth-1 and radius-d profile collisions for interior vertices when 1 + d <= i < j <= n - 1 - d (depth1_obstructions_are_exactly_middle_pairs, depth_d_obstruction, profileD_deep), and outrunning of any finite valued mark set (finite_marks_outrun, depth_d_outrun). Together with the exact radius-d separation threshold (n <= 2 * d + 2), endogenous tag-count adaptive horizon (adaptiveRadius), and 2^k binary memory capacity lower bound in DER-26, endogenous acquisition/invocation of the witnessing rule remains open in OWE-07 and endogenous non-supplied rule acquisition/repair without external PState structure remains open in OWE-13.",
+      "statement": "DERIVED_CONDITIONALLY: Under the externally supplied two-constructor item type MItem (tok vs. receipt in MState), supplied transition rules stepM and stepRefl on PState, and external Nat-indexed iteration reflState, shows in Lean: (1) a 2-step closure witness min_witnessed_route_closes paired with the lower-bound theorem stepM_lower_bound_two_steps over all stepM traces from empty state ⟨[], []⟩ measured by step count; and (2) linear growth of reflState n (n + 1 elements List.range (n + 1), n successor edges (k, k + 1), and n tags at round n in reflective_chain_growth, reflective_chain_is_initial_segment, reflective_chain_successor_relation), depth-1 and radius-d profile collisions for interior vertices when 1 + d <= i < j <= n - 1 - d (depth1_obstructions_are_exactly_middle_pairs, depth_d_obstruction, profileD_deep), and outrunning of any finite valued mark set (finite_marks_outrun, depth_d_outrun). Together with the exact radius-d separation threshold (n <= 2 * d + 2), endogenous tag-count adaptive horizon (adaptiveRadius), and 2^k binary memory capacity lower bound in DER-26, endogenous acquisition/invocation of the witnessing rule remains open in OWE-07 and endogenous non-supplied rule acquisition/repair without external PState structure remains open in OWE-13.",
       "research_map_refs": [
         "N21",
         "N22",
@@ -5022,7 +5112,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
-      "title": "Endogenous Pair-Quotient Multiplicity Bridge (Bool \u00d7 Bool \u2192 Fin 3) and S2Bool \u00d7 S2Bool Symmetry-Floor Intertwiners",
+      "title": "Endogenous Pair-Quotient Multiplicity Bridge (Bool × Bool → Fin 3) and S2Bool × S2Bool Symmetry-Floor Intertwiners",
       "statement": "Constructs the 4-element pair space Bool x Bool with diagonal S2Bool action diagSwap and coordinate exchange transposePair (diagSwap_involutive_and_free, transposePair_fixed_iff_diagonal) and exhibits two canonical surjective 3-class quotients pairToFin3 and pairToFin3Dual onto Fin 3 (pairToFin3_surjective, pairToFin3_kernel_iff) that collapse the diagonal or off-diagonal orbit to the fixed point 0 of swap3 and intertwine diagSwap / transposePair with swap3 and offer12 (pairToFin3_intertwines_swap3_and_offer12, pairToFin3Dual_intertwines_swap3), narrowing OWE-06 to non-quotient single-copy carrier extension beyond 2 elements without product formation.",
       "research_map_refs": [
         "N10",
@@ -5069,7 +5159,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
-      "title": "Triangle and Tetrahedron Simplicial Cochain Exactness (ker d1 = im d0 on \u0394\u00b2, ker d2 = im d1 on \u0394\u00b3) and Primal-Dual L1 Minimum Defect Theorem",
+      "title": "Triangle and Tetrahedron Simplicial Cochain Exactness (ker d1 = im d0 on Δ², ker d2 = im d1 on Δ³) and Primal-Dual L1 Minimum Defect Theorem",
       "statement": "Establishes exactness of the simplicial cochain complexes on the 2-simplex Delta^2 over F2 and Z (ker d1 = im d0 via explicit rooted primitives primTriangleF2 and primTriangleInt in triangle_f2_exact_iff and triangle_int_exact_iff) and on the 3-simplex tetrahedron Delta^3 over Z (ker d2 = im d1 via primTet1Int in tet_int_exact_iff), and establishes the primal-dual L1 minimum defect theorem on Delta^2 showing that d1SignedCycInt is gauge-invariant across all 0-cochain shifts (d1SignedCycInt_residual_invariant), |d1 h| lower-bounds ||h - d0 c||_1 for every c in C^0 (triangle_l1_weak_duality_bound), and c* = primTriangleInt h attains ||h - d0 c*||_1 = |d1 h| with zero duality gap (triangle_l1_strong_duality_attained), narrowing OWE-10 and grounding IMG-01.",
       "research_map_refs": [
         "N26",
@@ -5543,6 +5633,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_37_wdp_source25_pair_transport_and_paid_trace_preservation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/pair_transport.rs"
         ]
       },
       "defines_admissions": []
@@ -5638,6 +5731,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/behavioral.rs"
         ]
       },
       "defines_admissions": []
@@ -5689,6 +5785,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_40_wdp_context_reflection_kernel_refinement.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/reflection.rs"
         ]
       },
       "defines_admissions": []
@@ -5747,6 +5846,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/faithful.rs"
         ]
       },
       "defines_admissions": []
@@ -5894,6 +5996,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_44_wdp_original_genesis_observer_six_field_signature.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/genesis.rs"
         ]
       },
       "defines_admissions": []
@@ -5934,12 +6039,16 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       },
       "defines_admissions": []
@@ -5982,12 +6091,16 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_46_wdp_primitive_context_floor_separation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       },
       "defines_admissions": []
@@ -7016,6 +7129,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_59_wdp_observer_adapter_completeness_and_readout_factorization.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/adapters.rs"
         ]
       },
       "defines_admissions": []
@@ -7453,6 +7569,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_66_wdp_finite_constraint_representation_and_canonical_cover.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/constraints.rs"
         ]
       },
       "defines_admissions": []
@@ -7506,6 +7625,9 @@
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_67_wdp_dyadic_presentation_and_refinement_tower_projective_limits.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/dyadic.rs"
         ]
       },
       "defines_admissions": []
@@ -8689,11 +8811,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -8742,11 +8868,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -10356,6 +10486,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/faithful.rs"
         ]
       }
     },
@@ -10656,11 +10789,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -10879,7 +11016,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Out 1 Sharp Observer Completion",
-      "statement": "Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes. Joint completion dimension equals $\\dim(R + B_1) - \\dim((R \\cap B_1) \\cap \\ker O_0)$.",
+      "statement": "In lean4/WitnessedDifference/WdpBatch2.lean, observer completion is stated over a supplied package of natural-number dimensions (CompletionDimensionPackage: dimK, dimKB, dimRK, dimRKB, dimKL, dimRKL and row count m, with inclusion hypotheses and the rank bounds dimRK - dimRKL <= m and dimK - dimKL <= m); no subspace is constructed. Under those hypotheses: raw soundness dimRKL = 0 gives dimRK <= m (raw_completion_lower_bound); quotient soundness dimKL <= dimKB gives dimK - dimKB <= m (quotient_completion_lower_bound); dimKL + dimRKB <= dimKB gives the joint lower bound dimK - dimKB + dimRKB <= m (sharp_joint_completion_lower_bound); and sharp_joint_gap_identity computes the gap between the separate and joint bounds. For an observer O_0 on R cap B_1, sharp_observer_completion_formula_gen_wdp_70 takes dimRB1K <= dimRB1, the rank bound dimRB1 - dimRB1K <= m and the attainment hypothesis m = dimRB1 - dimRB1K, and returns m = dim(R cap B_1) - dim((R cap B_1) cap ker O_0); it assumes attainment and does not establish that an optimal completion exists. The earlier formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is unsupported (discrepancy_record).",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -10957,7 +11094,15 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0571_wdp_out_1_sharp_observer_completion.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/histories.rs"
         ]
+      },
+      "discrepancy_record": {
+        "recorded": "2026-11-13",
+        "previous_statement": "Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes. Joint completion dimension equals $\\dim(R + B_1) - \\dim((R \\cap B_1) \\cap \\ker O_0)$.",
+        "finding": "The previous statement's formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is not the conclusion of any cited theorem. sharp_observer_completion_formula_gen_wdp_70 is about dim(R cap B_1) - dim((R cap B_1) cap ker O_0) and assumes attainment (hAttained). The joint lower bound is sharp_joint_completion_lower_bound. The previous formula is kept here as an unsupported claim."
       }
     },
     {
@@ -11179,6 +11324,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0573_wdp_out_3_realizable_future_observation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/histories.rs"
         ]
       }
     },
@@ -11405,6 +11553,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0575_wdp_out_5_future_faithful_compression.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/histories.rs"
         ]
       }
     },
@@ -12073,6 +12224,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
         ]
       }
     },
@@ -13240,11 +13394,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0452_identity_is_index_not_profile.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -13305,11 +13463,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0453_minimal_or_initial_refused.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -13597,7 +13759,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Edgewise Weighted L1",
-      "statement": "Under admitted observer hypotheses H1 through H5, edgewise weighted L1 emerges as the unique admissible difference aggregator. Under H1\u2013H5, edgewise weighted L1 satisfies scaling and additivity, collapsing on orbit-constant weights.",
+      "statement": "Under admitted observer hypotheses H1 through H5, edgewise weighted L1 emerges as the unique admissible difference aggregator. Under H1–H5, edgewise weighted L1 satisfies scaling and additivity, collapsing on orbit-constant weights.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -14063,6 +14225,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0322_carrier_comparison_residual_and_observer_gauge_extra_data.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
         ]
       }
     },
@@ -14122,6 +14287,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0323_declared_report_fibers_and_section_separate_data.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
         ]
       }
     },
@@ -14181,6 +14349,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
         ]
       }
     },
@@ -16633,11 +16804,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0627_wdp_gb02_foundational_bridges_inscription_apartness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -16703,6 +16878,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0628_wdp_gb03_source25_pair_transport_and_partial_execution.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/pair_transport.rs"
         ]
       }
     },
@@ -16828,11 +17006,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -16895,11 +17077,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0631_wdp_gb06_primitive_context_floor_mask_plugging.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -17200,6 +17386,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0635_wdp_gb10_original_genesis_observer_faithful_history_update.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/genesis.rs"
         ]
       }
     },
@@ -17255,6 +17444,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0636_wdp_gb11_legacy_observer_adapters_repair_annihilation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/adapters.rs"
         ]
       }
     },
@@ -17316,6 +17508,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0637_wdp_gb12_policy_observer_adapter_infimum_reindexing.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/adapters.rs"
         ]
       }
     },
@@ -17415,6 +17610,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0638_wdp_gb13_observer_adapter_completeness_unique_factorization.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/adapters.rs"
         ]
       }
     },
@@ -17758,6 +17956,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0642_wdp_gb17_presentation_completion_relative_control.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/protected.rs"
         ]
       }
     },
@@ -17807,6 +18008,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0643_wdp_gb18_presentation_duality_character_lipschitz_extension.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/protected.rs"
         ]
       }
     },
@@ -17856,6 +18060,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0644_wdp_gb19_protected_character_quotient_annihilator_closure.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/protected.rs"
         ]
       }
     },
@@ -17915,6 +18122,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0645_wdp_gb20_refinement_factorization_kernel_condition.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/protected.rs"
         ]
       }
     },
@@ -18806,6 +19016,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0655_wdp_sc08_faithful_representation_sound_transport.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/faithful.rs"
         ]
       }
     },
@@ -18902,6 +19115,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0656_wdp_sc09_finite_constraint_representation_gluing.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/constraints.rs"
         ]
       }
     },
@@ -18988,6 +19204,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/histories.rs"
         ]
       }
     },
@@ -19079,6 +19298,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0658_wdp_sc11_component_completion_rational_bisection.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/component.rs"
         ]
       }
     },
@@ -19449,6 +19671,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0662_wdp_sc15_dyadic_presentation_inclusion_injectivity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/dyadic.rs"
         ]
       }
     },
@@ -19500,6 +19725,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0663_wdp_sc16_dyadic_compact_open_circle_tendsto.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/dyadic.rs"
         ]
       }
     },
@@ -19617,6 +19845,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0664_wdp_sc17_native_future_compression_automata_quotient.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/histories.rs"
         ]
       }
     },
@@ -19820,6 +20051,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0666_wdp_sc19_distinct_image_completion_kernel_defect.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/component.rs"
         ]
       }
     },
@@ -20571,6 +20805,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0677_wdp_sc30_context_reflection_coarsening_completion.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/reflection.rs"
         ]
       }
     },
@@ -21525,11 +21762,15 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/port/standalone_calculi.rs"
+          "code/rust/tests/port/standalone_calculi.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0691_executable_reasoning_boolean_horn_derivations_and_soundness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -22191,11 +22432,15 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/port/standalone_calculi.rs"
+          "code/rust/tests/port/standalone_calculi.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0700_tolerance_adapter_pseudometric_laws_and_non_transitivity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -22254,6 +22499,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0701_transfer_laws_observer_lift_compatibility_and_countermodels.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
         ]
       }
     },
@@ -22323,11 +22571,15 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-          "code/rust/tests/port/standalone_calculi.rs"
+          "code/rust/tests/port/standalone_calculi.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0702_witnessed_reasoning_horn_closure_completeness_and_soundness.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -22416,12 +22668,16 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/occurrence_ladder.md",
           "docs/research_map.md",
           "dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -22462,10 +22718,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -22651,6 +22911,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/rewriting.rs"
         ]
       },
       "defines_admissions": []
@@ -22687,10 +22950,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -23654,10 +23921,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -23831,10 +24102,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -23881,10 +24156,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -24487,10 +24766,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -24828,6 +25111,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
         ]
       }
     },
@@ -25211,10 +25497,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -26210,10 +26500,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -26322,10 +26616,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -27661,6 +27959,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
         ]
       }
     },
@@ -27968,6 +28269,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/component.rs"
         ]
       }
     },
@@ -28108,10 +28412,14 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
-          "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs"
+          "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -29164,7 +29472,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The four implications into the located reading Bl of the nine readings, in core logic",
-      "statement": "OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -> Bl S, Bs S -> Bl S, Bc S -> Bl S and F S -> Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; research/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell.",
+      "statement": "OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -> Bl S, Bs S -> Bl S, Bc S -> Bl S and F S -> Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; research/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell. Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.",
       "research_map_refs": [
         "N03",
         "N04"
@@ -29193,7 +29501,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Converse of the above-point identification for Horn clause sets without decidable equality",
-      "statement": "OWED: For every ClauseSet phi of HornSoundnessTransfer with TransfersAbovePoint phi, every carrier alpha : Type (no DecidableEq argument), and every relation r on alpha with Holds r phi, show ClauseHolds r forcesSingleton (the clause r x x -> x = y). Carried today in HornSoundnessTransfer (DER-112): transfers_above_point_of_entails_forces_singleton (the forward direction, on every type), transfers_above_point_iff, forcesSingleton_holds_iff_of_decidableEq and transfers_above_point_imp_entails_forces_singleton (the converse, with an explicit DecidableEq alpha), and the Bool instance bool_converse_fixture. Without the instance the module states the converse is neither carried nor refuted. Source: 19L57G1@217130a research/s9_obligations/lean/S9Obligations/AxiomLattice.lean (the converse with DecidableEq; carriers without decidable identity are named there as an unclosed residual); the HornSoundnessTransfer docstring. Admission: decidable equality on the carrier (a case split on x = y without a classical principle), as an explicit instance argument. Discharge: a core-only Lean theorem of the stated shape with no instance, or a carried reduction of the statement to a named principle about equality (for example stability of equality, not not (x = y) implies x = y, on every type) with that principle's status carried.",
+      "statement": "OWED: For every ClauseSet phi of HornSoundnessTransfer with TransfersAbovePoint phi, every carrier alpha : Type (no DecidableEq argument), and every relation r on alpha with Holds r phi, show ClauseHolds r forcesSingleton (the clause r x x -> x = y). Carried today in HornSoundnessTransfer (DER-112): transfers_above_point_of_entails_forces_singleton (the forward direction, on every type), transfers_above_point_iff, forcesSingleton_holds_iff_of_decidableEq and transfers_above_point_imp_entails_forces_singleton (the converse, with an explicit DecidableEq alpha), and the Bool instance bool_converse_fixture. Without the instance the module states the converse is neither carried nor refuted. Source: 19L57G1@217130a research/s9_obligations/lean/S9Obligations/AxiomLattice.lean (the converse with DecidableEq; carriers without decidable identity are named there as an unclosed residual); the HornSoundnessTransfer docstring. Admission: decidable equality on the carrier (a case split on x = y without a classical principle), as an explicit instance argument. Discharge: a core-only Lean theorem of the stated shape with no instance, or a carried reduction of the statement to a named principle about equality (for example stability of equality, not not (x = y) implies x = y, on every type) with that principle's status carried. Discharge recorded 2026-11-12 (DER-403, WitnessedDifference.HornAbovePointConverse): transfers_above_point_imp_entails_forces_singleton holds for every carrier alpha : Type with no DecidableEq argument, with axioms propext and Quot.sound. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a discharged obligation.",
       "research_map_refs": [
         "N03"
       ],
@@ -29300,6 +29608,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/ftc_finite_to_continuum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/characters.rs"
         ]
       }
     },
@@ -29351,6 +29662,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/ftc_finite_to_continuum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/characters.rs"
         ]
       }
     },
@@ -29411,6 +29725,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/ftc_finite_to_continuum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/characters.rs"
         ]
       }
     },
@@ -29458,6 +29775,9 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/ftc_finite_to_continuum.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/completions/characters.rs"
         ]
       }
     },
@@ -29825,11 +30145,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_183_boole_from_difference.md",
           "research/integration/computation_2026-11-11/REPORT.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -31400,11 +31724,15 @@
           "code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs",
           "code/rust/checks/checks_g08/tests/test_check_exchange_sign_character.rs",
           "code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs",
-          "code/rust/checks/checks_g02/tests/test_gated_execution.rs"
+          "code/rust/checks/checks_g02/tests/test_gated_execution.rs",
+          "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_exchange_sign_character.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/distinction.rs"
         ]
       }
     },
@@ -33982,11 +34310,15 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs",
           "code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs",
-          "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_pointing_floor.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -34264,11 +34596,15 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/src/bin/check_morphism_classes.rs",
           "code/rust/checks/checks_g08/tests/test_check_morphism_classes.rs",
-          "code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs"
+          "code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_morphism_classes.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -34334,11 +34670,15 @@
           "code/rust/checks/checks_g06/src/bin/check_beginning.rs",
           "code/rust/checks/checks_g06/tests/test_check_beginning.rs",
           "code/rust/checks/checks_g07/tests/test_beginning_mutations.rs",
-          "code/rust/checks/checks_g03/tests/test_first_50_steps_note.rs"
+          "code/rust/checks/checks_g03/tests/test_first_50_steps_note.rs",
+          "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_beginning.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor.rs"
         ]
       }
     },
@@ -34425,7 +34765,7 @@
           "classical_values",
           "pauli_settings",
           "pauli_commutators_nonzero",
-          "bell\u03c6_pos",
+          "bellφ_pos",
           "pauli_square_tight",
           "pauli_sos",
           "perm_settings",
@@ -35092,7 +35432,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
-      "statement": "In lean4/WitnessedDifference/DiscreteFisher.lean (new statements for the fourth slice of the study 'Three action principles, one witness?' of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: L. Smolin, arXiv:1506.02938 v1, eq. (31) and eq. (52), Supplied as read from a text extraction and recorded in docs/wdp_discrete_fisher.md; the statements are formal identities on finite integer tables; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a derivative, a limit or an equation of motion). Declared presentation: a table a of integers stands for the square roots of a positive table rho, rho_k = a_k * a_k; pair x y is the square of y - x; energy a n is the sum of pair (a k) (a (k+1)) for k < n; bump a j e moves entry j by e. Four times energy is one finite form of the integrand of the source's eq. (31). Moving the middle of three entries p, c, q by e changes the two terms that contain it by exactly e * (2 * (2c - p - q)) + 2 * e^2 (amp_step), and on a chain the whole sum changes by the same amount when an interior entry is moved (energy_bump, from energy_bump_before, energy_bump_at, energy_bump_after, bump_at, bump_off); the coefficient of e is minus twice the second difference and nothing remains beyond 2 * e^2. That coefficient is zero exactly when p + q = 2c (first_order_zero_iff); then no move lowers the two terms (amp_step_min) and every nonzero move raises them (amp_step_min_strict, using sq_nonneg and sq_pos); when p + q is not 2c the moves by +1 and by -1 give different values (amp_step_not_flat). Task, comparison class and cost measure of this one minimum: task: choose the middle entry given its two neighbours; comparison class: all integer moves of that entry; cost measure: the sum of the two squared differences that contain it. Moving a square root c by e moves its square by e * (2c) + e^2 (rho_step). Three ways to write one term of the sum from the squares alone, compared with 4 * pair a b: (b^2 - a^2)^2 = pair a b * (a + b)^2, so dividing by the square of the mean of the two square roots gives 4 * pair a b with no remainder (mid_exact); (b^2 - a^2)^2 = 4 * pair a b * a^2 + (b - a)^3 * (b + 3a), so dividing by the left square leaves a remainder of third order in the difference (forward_split), positive on the table 1, 2 and negative on the table 2, 1 (forward_defect_positive, forward_defect_negative); 2 * (b^2 - a^2)^2 = 4 * pair a b * (a^2 + b^2) - 2 * (pair a b)^2, so dividing by the mean of the two squares leaves a remainder of fourth order (mean_split) that is never positive (mean_le). Six supporting lemmas write 2x, 3x, 4x as sums for the term-by-term comparison used in the proofs. Not established: the sum around a closed ring in Lean, any statement with the division carried out, the quotient -4 * (second difference) / a_j as a Lean statement, the particle form of the source's variety (its eqs. 6 to 9), its error term, which way of writing the term the source intends, any limit, and any equation of motion (OWE-116). Finite computation with exact fractions in code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs over the 1080 rings of 3 to 6 points with entries 1, 2, 3: the ring form of the step holds in 29970 of 29970 cases; the mid form equals four times the sum on every ring; the forward remainder is positive on 925 rings, negative on 143 and zero on the 12 constant rings; the mean remainder is positive on none; the rings with zero second difference at every site are the 12 constant rings; the exact first-order change per unit of rho_j equals -4 * (second difference) / a_j at 5994 of 5994 sites for the mid form and at 666 of 5994 sites for each of the other two; on the three rings (M, M+1, M, M-1) with M = 10, 100, 1000 the relative difference for the forward form is 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000. Mutations in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs: 9 mutants fail to compile, 8 of them refuted in the mutant file by concrete integers.",
+      "statement": "In lean4/WitnessedDifference/DiscreteFisher.lean (new statements for the fourth slice of the study 'Three action principles, one witness?' of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: L. Smolin, arXiv:1506.02938 v1, eq. (31) and eq. (52), Supplied as read from a text extraction and recorded in docs/wdp_discrete_fisher.md; the statements are formal identities on finite integer tables; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a derivative, a limit or an equation of motion). Declared presentation: a table a of integers stands for the square roots of a positive table rho, rho_k = a_k * a_k; pair x y is the square of y - x; energy a n is the sum of pair (a k) (a (k+1)) for k < n; bump a j e moves entry j by e. Four times energy is one finite form of the integrand of the source's eq. (31). Moving the middle of three entries p, c, q by e changes the two terms that contain it by exactly e * (2 * (2c - p - q)) + 2 * e^2 (amp_step), and on a chain the whole sum changes by the same amount when an interior entry is moved (energy_bump, from energy_bump_before, energy_bump_at, energy_bump_after, bump_at, bump_off); the coefficient of e is minus twice the second difference and nothing remains beyond 2 * e^2. That coefficient is zero exactly when p + q = 2c (first_order_zero_iff); then no move lowers the two terms (amp_step_min) and every nonzero move raises them (amp_step_min_strict, using sq_nonneg and sq_pos); when p + q is not 2c the moves by +1 and by -1 give different values (amp_step_not_flat). Task, comparison class and cost measure of this one minimum: task: choose the middle entry given its two neighbours; comparison class: all integer moves of that entry; cost measure: the sum of the two squared differences that contain it. Moving a square root c by e moves its square by e * (2c) + e^2 (rho_step). The two first-order coefficients are linked cross-multiplied, over the integers with no division (these coefficients are for the sum itself, G = energy; the finite check reports slopes of 4 G): d * (2c) = 2 * (2c - p - q) iff d * c + (p + q - 2c) = 0 (density_coeff_cross), equivalently e * (2 * (2c - p - q)) = d * (e * (2c)) for every integer move e (density_coeff_all_moves); for c nonzero there is at most one such d (density_coeff_unique) and, given the equation, it is zero exactly when p + q = 2c (density_coeff_zero_iff); without c nonzero uniqueness fails, with c = p = q = 0, d = 0 and d = 1 (density_coeff_unique_needs_nonzero); and for p = 0, c = 2, q = 1 no integer d exists, since it would need d * 2 = 3 (density_coeff_not_integral), so the coefficient is a fraction in general and the integer statement is the cross-multiplied one. Three ways to write one term of the sum from the squares alone, compared with 4 * pair a b: (b^2 - a^2)^2 = pair a b * (a + b)^2, so dividing by the square of the mean of the two square roots gives 4 * pair a b with no remainder (mid_exact); (b^2 - a^2)^2 = 4 * pair a b * a^2 + (b - a)^3 * (b + 3a), so dividing by the left square leaves a remainder of third order in the difference (forward_split), positive on the table 1, 2 and negative on the table 2, 1 (forward_defect_positive, forward_defect_negative); 2 * (b^2 - a^2)^2 = 4 * pair a b * (a^2 + b^2) - 2 * (pair a b)^2, so dividing by the mean of the two squares leaves a remainder of fourth order (mean_split) that is never positive (mean_le). Six supporting lemmas write 2x, 3x, 4x as sums for the term-by-term comparison used in the proofs. Not established: the sum around a closed ring in Lean, any statement with the division carried out, the quotient -4 * (second difference) / a_j as a fraction in Lean (only its cross-multiplied form is stated), the particle form of the source's variety (its eqs. 6 to 9), its error term, which way of writing the term the source intends, any limit, and any equation of motion (OWE-116). Finite computation with exact fractions in code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs over the 1080 rings of 3 to 6 points with entries 1, 2, 3: the ring form of the step holds in 29970 of 29970 cases; the mid form equals four times the sum on every ring; the forward remainder is positive on 925 rings, negative on 143 and zero on the 12 constant rings; the mean remainder is positive on none; the rings with zero second difference at every site are the 12 constant rings; the exact first-order change per unit of rho_j equals -4 * (second difference) / a_j at 5994 of 5994 sites for the mid form and at 666 of 5994 sites for each of the other two; on the three rings (M, M+1, M, M-1) with M = 10, 100, 1000 the relative difference for the forward form is 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000. Mutations in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs: 15 mutants fail to compile; 14 of them are refuted in the mutant file by concrete integers (8 of the 9 older mutants and all 6 mutants M10 to M15 of the density-coefficient theorems). The finite check in code/rust/checks/checks_g07 also checks, as exact integers at all 5994 sites, that the coefficient of 4 G in a_j is -8 times the second difference, that of rho_j is 2 a_j, and slope * a_j = -4 * (second difference) for the first form, with 0 failures; the slope (of 4 G per unit of rho_j) is not an integer at 1332 sites.",
       "research_map_refs": [
         "N30",
         "N31"
@@ -35120,6 +35460,12 @@
           "amp_step_min_strict",
           "amp_step_not_flat",
           "rho_step",
+          "density_coeff_cross",
+          "density_coeff_all_moves",
+          "density_coeff_unique",
+          "density_coeff_zero_iff",
+          "density_coeff_unique_needs_nonzero",
+          "density_coeff_not_integral",
           "bump_at",
           "bump_off",
           "energy_bump_before",
@@ -35517,6 +35863,659 @@
         ],
         "doc_refs": [
           "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-600",
+      "code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
+      "statement": "In lean4/OmegaCodex/Presentation.lean, gives rung 5 one shared vocabulary: a Presentation over declared contexts and readouts is a carrier with an action and an observer; emission emit P x sends a finite context word to the readout after running it; two pointed presentations are Same when their emissions are equal (same_iff), which on one carrier is DER-39's behavioural equivalence (same_iff_behavioralEq). A Compression is a surjective carrier map commuting with action and observer; it preserves emission and sameness (Compression.emit_eq, Compression.preserves_same), compressions compose, and DER-39's behavioural quotient is a compression whose points are Same only when equal (quotient_same_iff_eq). Given a section of a compression's map as data, the compression factors the quotient map uniquely (quotient_coarsest_of_section, Compression.factor_unique); kernelComparison_unique is the kernel form. The current construction assumes the section; an attempted sectionless proof used Classical.choice and is not in the module, and no theorem states that a section or choice is necessary. A terminating, locally confluent rewrite system with a supplied normaliser presents its equivalence classes: two terms are Same iff their normal forms agree iff they are equivalent (rewrite_same_iff_nf_eq, rewrite_same_iff_eqv, via DER-89). Exit test, for presentations on Fin n and Fin m, a finite context list cs and decidable readout equality: Moore refinement on the n*m product table decides SameOn cs (decideSame_correct), and decides Same when cs lists every context (decideSame_iff_same). Three kinds of result are kept apart. On the refinement relation: it is stable after n*m - 1 rounds (price_rounds, rounds_lt), so any difference shows on a word over cs of length < n*m (distinguishing_word_lt, not_sameOn_iff_short_word). On the tables: the round-0 table has n*m entries, one readout comparison each (readoutComparisons_eq). On a supplied accounting model: lookupBudget is a stated expression and price_total is an inequality about it; it is not an instrumented count of an execution and not a runtime or optimality result. The comparison class is this one procedure; no lower bound is stated. Parity on 2 and 4 states is decided Same; parity against is-three on 4 states is decided not Same with the one-letter word exhibited.",
+      "research_map_refs": [
+        "N14",
+        "N15",
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/OmegaCodex/Presentation.lean",
+        "lean_module": "OmegaCodex.Presentation",
+        "receipt_json": "docs/omega_codex_presentation_verification.json",
+        "lean_theorems": [
+          "emit_nil",
+          "emit_cons",
+          "same_iff",
+          "Same.refl",
+          "Same.symm",
+          "Same.trans",
+          "same_iff_behavioralEq",
+          "map_run",
+          "emit_eq",
+          "same",
+          "preserves_same",
+          "ext",
+          "kernel_le_behavioral",
+          "quotient_same_iff_eq",
+          "factor_spec",
+          "factor_unique",
+          "quotient_coarsest_of_section",
+          "kernelComparison_unique",
+          "rewrite_emit",
+          "rewrite_same_iff_nf_eq",
+          "rewrite_same_iff_eqv",
+          "sameOn_iff_same",
+          "countTrue_le_length",
+          "countTrue_mono",
+          "eq_of_countTrue_eq",
+          "all_false_of_countTrue_zero",
+          "length_flatMap_const",
+          "mem_allPairs",
+          "allPairs_length",
+          "bool_not_inj",
+          "rel_true_iff",
+          "exists_word_of_rel_false",
+          "rel_succ_eq_of_stable",
+          "stable_succ",
+          "stable_add",
+          "rel_add_eq_of_stable",
+          "rel_true_iff_of_stable",
+          "falseCount_le",
+          "rel_succ_imp",
+          "falseCount_step_imp",
+          "falseCount_mono",
+          "stable_of_falseCount_eq",
+          "stable_zero_of_falseCount_zero",
+          "stable_or_count",
+          "price_rounds",
+          "rounds_lt",
+          "strict_run_length_le",
+          "lookup_tabulate",
+          "entries_map_const",
+          "entries_tabulate",
+          "lookup_tables",
+          "decideSame_eq_rel",
+          "decideSame_correct",
+          "decideSame_iff_same",
+          "distinguishing_word_lt",
+          "not_sameOn_iff_short_word",
+          "readoutComparisons_eq",
+          "entries_tables",
+          "price_arith",
+          "price_total",
+          "unit_mem_singleton",
+          "parity2_parity4_decided",
+          "parity2_same_parity4",
+          "parity2_isThree4_decided",
+          "parity2_isThree4_word",
+          "parity2_not_same_isThree4"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/sameness.rs"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/tests/presentation/observers.rs"
+        ],
+        "rust_adapters": [
+          "code/rust/src/presentation/observers/behavioral.rs",
+          "code/rust/src/presentation/observers/rewriting.rs"
+        ],
+        "rust_correspondence": "sameness.rs mirrors the new two-presentation procedure (rel, refineRel, rounds, decideSame, readoutComparisons, lookupBudget) and is tested on finite instances in code/rust/tests/presentation/observers.rs (der_600_*): parity on 2 and 4 states, parity against is-three on 4 states, carriers of sizes 3 and 6, and every presentation and start pair for (n, m) = (1, 1), (1, 2), (2, 2) over 2 contexts and with n = 3, m = 2 over 1 context (Bool readouts, every start pair, 37380 cases) against literal comparison of all words up to length n*m. Its operation counts are counts of this Rust code, not Lean theorems. behavioral.rs and rewriting.rs are the DER-39 and DER-89 routes that the Lean adapters reuse; they do not implement the new procedure."
+      },
+      "defines_admissions": []
+    },
+    {
+      "id": "DER-400",
+      "code": "LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool",
+      "statement": "In lean4/WitnessedDifference/LocatedCellPrices.lean (formal distinction only): with EM (excluded middle over Prop), BoolComp (every predicate on every type has a Boolean characteristic function) and UniqueChoiceBool (a total single-valued relation into Bool is the graph of a function) as definitions, BoolComp is EM together with UniqueChoiceBool (boolComp_iff); each of the four implications into reading Bl that DER-103 leaves OPEN, quantified over every Setting, is equivalent to BoolComp (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, jointly open_cells_priced); UniqueChoiceBool is a Boolean readout of the decided propositions (uniqueChoiceBool_iff_decided_readout); the least relation on a pair is located exactly when identity with each endpoint has a Boolean characteristic function (edge_located_iff) and that, asked of every carrier with two distinct points, gives EM (edge_located_schema_em); locatedness of every observer apartness of DER-90 is equivalent to the weak law together with UniqueChoiceBool (located_schema_iff). PRICED, not derived free, not refuted; no statement that the principles lack a derivation in the host.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+        "lean_module": "WitnessedDifference.LocatedCellPrices",
+        "receipt_json": "docs/wdp_located_cell_prices_verification.json",
+        "lean_theorems": [
+          "boolComp_em",
+          "boolComp_uniqueChoice",
+          "boolComp_of_em_uniqueChoice",
+          "boolComp_iff",
+          "boolComp_of_decision",
+          "uniqueChoiceBool_iff_decided_readout",
+          "located_of_boolComp",
+          "lvlR_edge",
+          "lvlR_irrefl",
+          "lvlR_read",
+          "lvlS_read",
+          "lvlR_cotrans",
+          "encO_a",
+          "encO_f",
+          "encS_bs",
+          "twoR_irrefl",
+          "encTwo_bc",
+          "cell_bc_bl_em",
+          "char_of_located_lvlR",
+          "char_of_located_lvlS",
+          "cell_a_bl_iff",
+          "cell_bs_bl_iff",
+          "cell_bc_bl_iff",
+          "cell_f_bl_iff",
+          "open_cells_priced",
+          "open_cells_give_em",
+          "bl_iff_located_of_a",
+          "edge_located_iff",
+          "edge_located_schema_em",
+          "sumView_apart",
+          "located_schema_iff_negBoolComp",
+          "negBoolComp_wlem",
+          "negBoolComp_uniqueChoice",
+          "negBoolComp_of_wlem_uniqueChoice",
+          "negBoolComp_iff",
+          "located_schema_iff",
+          "negBoolComp_of_boolComp"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/supply.rs"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/06_wdp/der_400_located_cell_prices_boolean_comprehension.md"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
+          "code/rust/tests/spine/supply.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-401",
+      "code": "TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers",
+      "statement": "In lean4/WitnessedDifference/TwonessSupply.lean (formal distinction only; every statement that something is not obtained is relative to a stated comparison class): for a pair a, b of one carrier, a != b is one proposition with: a predicate holds of a and not of b; an irreflexive relation relates a to b; a map into some type separates them; an injective map from Bool sends false to a and true to b (ne_iff_pred_separates, ne_iff_irrefl_related, ne_iff_readout, ne_iff_bool_embeds); a carrier has an irreflexive relation with a related pair exactly when Bool embeds in it (floor_supply_iff_bool_embeds). Class 1, maps: inequality is reflected by every map and a carrier with at most one point maps onto carriers with at most one point only (ne_reflected, atMostOne_image, atMostOne_of_onto, two_of_onto). Class 2, properties kept along the morphisms of DER-102: every pointed witnessed relation has exactly one morphism to the one-point reflexive object, onto (loop_terminal, one_point_quotient), so no such property holding of some object implies that the designated points differ (two_not_from_forward_property). Class 3, type formers: over a sort with at most one point, carriers coded by Unit, Empty, product and function space have at most one point (interp_atMostOne, no_floor_on_code), likewise subtypes, quotients, dependent pairs and dependent functions; the closure stops at sum, Prop and two-constructor inductives (sum_two, prop_two, bool_two, option_two). Reading A holds on Prop pointed at False, True with no inductive two-point type (propSetting_a): a supply swap. Unshared ends over a label sort are irreflexive exactly when the labels differ (label_ends_irrefl_iff). A Boolean map separating every distinct pair of every carrier gives WLEM and follows from BoolComp (boolSeparation_wlem, boolSeparation_of_boolComp). NO-GO in the three classes; two-ness is not derived from less; no statement about constructions outside the classes.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S1_off_diagonal_pair_witness"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TwonessSupply.lean",
+        "lean_module": "WitnessedDifference.TwonessSupply",
+        "receipt_json": "docs/wdp_twoness_supply_verification.json",
+        "lean_theorems": [
+          "not_two_of_atMostOne",
+          "ne_iff_pred_separates",
+          "ne_iff_irrefl_related",
+          "ne_iff_readout",
+          "ne_iff_bool_embeds",
+          "floor_supply_iff_bool_embeds",
+          "two_iff_bool_embeds",
+          "ne_reflected",
+          "atMostOne_image",
+          "atMostOne_of_onto",
+          "two_of_onto",
+          "no_irrefl_related_of_atMostOne",
+          "loop_terminal",
+          "one_point_quotient",
+          "two_reflected_by_hom",
+          "forward_property_holds_of_loop",
+          "two_not_from_forward_property",
+          "interp_atMostOne",
+          "no_floor_on_code",
+          "atMostOne_subtype",
+          "atMostOne_quot",
+          "atMostOne_sigma",
+          "atMostOne_pi",
+          "sum_two",
+          "option_two",
+          "bool_two",
+          "prop_two",
+          "unit_ne_empty",
+          "propSetting_a",
+          "label_ends_irrefl_iff",
+          "label_ends_need_two",
+          "boolSeparation_wlem",
+          "boolSeparation_of_boolComp",
+          "bool_separates_of_decidableEq"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/supply.rs"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
+          "code/rust/tests/spine/supply.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-402",
+      "code": "POINTING-EXTRACTION-UNIQUE-CHOICE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table",
+      "statement": "In lean4/WitnessedDifference/PointingExtraction.lean (formal distinction only): a relation is single-edge when it relates exactly one ordered pair of distinct points (SingleEdge, a proposition); such a relation is irreflexive and its pair is unique (singleEdge_irrefl, singleEdge_pair_unique). PointingExtraction (on every carrier, a function from single-edge relations to a related ordered pair) is equivalent to UniqueChoice (a total single-valued relation between two types is the graph of a function) (pointingExtraction_iff_uniqueChoice), and UniqueChoice gives UniqueChoiceBool (uniqueChoice_bool). Nothing is paid when the relation comes from a quiver with one occurrence, whose relation relates exactly the pair of its two end values (one_occurrence_pointing, one_occurrence_singleEdge_iff), or from a Boolean table on a carrier with a supplied enumeration, where a search returns the pair (firstEdge_finds, firstEdge_is_pointing). PRICED; the pointing is not produced as data from a proposition-valued single-edge relation; no statement that unique choice lacks a derivation in the host.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PointingExtraction.lean",
+        "lean_module": "WitnessedDifference.PointingExtraction",
+        "receipt_json": "docs/wdp_pointing_extraction_verification.json",
+        "lean_theorems": [
+          "singleEdge_irrefl",
+          "singleEdge_pair_unique",
+          "singleEdge_edge",
+          "pointingExtraction_of_uniqueChoice",
+          "optR_singleEdge",
+          "getSome_spec",
+          "uniqueChoice_of_pointingExtraction",
+          "pointingExtraction_iff_uniqueChoice",
+          "uniqueChoice_bool",
+          "one_occurrence_pointing",
+          "one_occurrence_singleEdge_iff",
+          "mem_pairs",
+          "firstEdge_finds",
+          "firstEdge_is_pointing"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/supply.rs"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/06_wdp/der_402_pointing_extraction_unique_choice.md"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
+          "code/rust/tests/spine/supply.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-403",
+      "code": "HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality",
+      "statement": "In lean4/WitnessedDifference/HornAbovePointConverse.lean (formal distinction only, about the two-variable Horn grammar of DER-112): for every clause set phi with TransfersAbovePoint phi, every carrier alpha : Type with no DecidableEq argument, and every relation r on alpha with Holds r phi, the clause r x x -> x = y holds on r (transfers_above_point_imp_entails_forces_singleton); hence TransfersAbovePoint phi is equivalent to: on every type every model satisfies that clause (transfers_above_point_iff_entails_forces_singleton). The case split on x = y is replaced by a decidable search in the grammar: a Boolean table on Bool kept below the pullback of r along false to x, true to y is not a model, so some clause is violated at some pair (exists_violation); the head is falsum (absurd), the identity atom off the diagonal (x = y), or a relation atom that adds one entry (one_round); four entries bound the search (falseCount_upd_lt, search_ends). DERIVED; nothing about grammars with more variables, other atoms or carriers in other universes.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+        "lean_module": "WitnessedDifference.HornAbovePointConverse",
+        "receipt_json": "docs/wdp_horn_above_point_converse_verification.json",
+        "lean_theorems": [
+          "bool_pair_search",
+          "clause_search",
+          "set_search",
+          "exists_violation",
+          "atom_transfer",
+          "upd_keeps",
+          "falseCount_upd_lt",
+          "below_upd",
+          "one_round",
+          "search_ends",
+          "seed_below",
+          "transfers_above_point_imp_entails_forces_singleton",
+          "transfers_above_point_iff_entails_forces_singleton",
+          "predicate_carrier_instance"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/supply.rs"
+        ],
+        "doc_refs": [
+          "docs/codex_spine.md",
+          "dag/derivations/06_wdp/der_403_horn_above_point_converse_every_carrier.md"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
+          "code/rust/tests/spine/supply.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-200",
+      "code": "SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS",
+      "title": "Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "statement": "OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "docs/codex_spine.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-201",
+      "code": "SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES",
+      "title": "Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "statement": "OWED: DER-401 shows, in Lean core, that two-ness (a pair a != b, equivalently an embedded Bool) is not created by maps, by any property kept along the morphisms of DER-102 that holds of some object, or by the formers Unit, Empty, product, function space, subtype, quotient, dependent pair and dependent function over a sort with at most one point; and that it enters at sum, Prop and two-constructor inductives. Not carried: a statement covering every host construction, for example a syntactic universe closed under all formers of the host with an interpretation lemma, or a parametricity argument. Two-ness therefore stays borrowed from the host (OWE-01, OWE-02) on rung 1 of the spine, and DER-401 records where it can and cannot enter within the three stated classes.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "docs/codex_spine.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-202",
+      "code": "SPINE-R1-UNORDERED-POINTING-EXTRACTION",
+      "title": "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "statement": "OWED: DER-402 prices the ordered case: producing the pointing (a, b) of a Prop-valued relation that holds exactly at (a, b) with a != b is equivalent to UniqueChoice, and costs nothing from a one-occurrence quiver or a Boolean table on an enumerated carrier. Not carried: the unordered case, where the relation holds exactly at (a, b) and (b, a); there the pair is determined only up to the exchange, and producing an ordered pair is a selection, not a unique choice. Discharge: a Lean statement of the price of the unordered extraction (for example as unique choice into the two-element quotient together with a selection principle), or a recorded obstruction.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "docs/codex_spine.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-700",
+      "code": "SPINE-R6-PRESENTATION-ISO-RECORD-LAWS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "statement": "In lean4/WitnessedDifference/PresentationIdentity.lean (new statements for spine rung 6, Identity of presentations; objects DiffObs, Bij, PresIso from DER-130; layer formal distinction; nothing copied from a legacy repository): a bijection with explicit inverse is fixed by its forward map (Bij.bwd_eq_of_fwd_eq, Bij.ext); a presentation isomorphism is fixed by its carrier and readout forward maps (PresIso.ext); as equalities of records, trans is associative (PresIso.trans_assoc), refl is a unit on both sides (PresIso.refl_trans, PresIso.trans_refl), symm is an inverse on both sides (PresIso.trans_symm, PresIso.symm_trans) and an involution (PresIso.symm_symm). The pair map does not fix the record: on offImageObs (one carrier point, readouts Bool x Bool, delta constantly (false, false), zero meaning first component false) the automorphism offImageSwap, which swaps the two readouts off the image of delta, has the pair map of refl (offImage_pair_maps_equal) and is a different record (offImage_records_differ; helper swapHigh_swapHigh). This meets the discharge criterion written in OWE-30 (legacy 19L57G1@217130a CLAIM_LEDGER row CF-18, first part); OWE-30 itself is left as it was. Rust census code/rust/src/spine/identity.rs and the independent Rust census code/rust/checks/checks_g08 (check_presentation_identity) find the off-image automorphism and check that automorphisms close under composition and inverse at the stated bounds. The kernel's public isomorphism predicate refuses maps that are not permutations and malformed presentations.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PresentationIdentity.lean",
+        "lean_module": "WitnessedDifference.PresentationIdentity",
+        "receipt_json": "docs/wdp_presentation_identity_verification.json",
+        "lean_theorems": [
+          "Bij.bwd_eq_of_fwd_eq",
+          "Bij.ext",
+          "PresIso.ext",
+          "PresIso.trans_assoc",
+          "PresIso.refl_trans",
+          "PresIso.trans_refl",
+          "PresIso.trans_symm",
+          "PresIso.symm_trans",
+          "PresIso.symm_symm",
+          "swapHigh_swapHigh",
+          "offImage_pair_maps_equal",
+          "offImage_records_differ"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/identity.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-701",
+      "code": "SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "statement": "In lean4/WitnessedDifference/PresentationIdentity.lean (spine rung 6 exit test: a univalence statement for finite presentations, or a recorded obstruction to one; layer formal distinction): PresIso.ofEq turns P = Q into an isomorphism, sends rfl to refl (PresIso.ofEq_rfl) and is one-to-one since a Lean equality has at most one proof (ofEq_injective). Untruncated univalence at P (every automorphism is ofEq h for some h : P = P) holds exactly when refl is the only automorphism (univalent_at_iff_rigid). xorObs (carrier Bool, readout xor, zero meaning false) has the automorphism negIso (negate the carrier, keep the readout), negIso is not refl (negIso_ne_refl), so not every automorphism there comes from a Lean equality (xorObs_aut_not_from_host_eq). This is a limit of the host's identity type (at most one proof of an equality), not a statement about the Codex; the untruncated form is owed to a host with univalent identity types (OWE-350, the planned Cubical Agda track). Truncated form: bundled presentations Pres (types vary, in Type 1) under 'some PresIso exists' form a setoid (iso_refl, iso_symm, iso_trans); in the quotient PresClass equal is the same as isomorphic (identify_iff_iso); a reading constant on isomorphic presentations factors through the quotient (reading_factors), uniquely (reading_factor_unique); the quotient keeps whether an isomorphism exists and forgets which, and at xorObs there are two (truncation_forgets_choice). Executable census, Rust code/rust/src/spine/identity.rs and the independent Rust census code/rust/checks/checks_g08 (check_presentation_identity), every lawful presentation with carrier size n and readout size m for (n, m) in (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2): presentations 1, 4, 12, 1, 20, 156, 1, 522; rigid 1, 4, 6, 0, 8, 72, 0, 420; classes 1, 2, 3, 1, 8, 21, 1, 55; a canonical form is constant on classes and isomorphic to its presentation, so isomorphism is decided by comparing canonical forms at these bounds (task: decide isomorphism; comparison class: carrier and readout permutations; cost: at most n! m! images per presentation; no lower bound stated). The decision procedure is not stated in Lean. Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PresentationIdentity.lean",
+        "lean_module": "WitnessedDifference.PresentationIdentity",
+        "receipt_json": "docs/wdp_presentation_identity_verification.json",
+        "lean_theorems": [
+          "PresIso.ofEq_rfl",
+          "ofEq_injective",
+          "univalent_at_iff_rigid",
+          "negIso_ne_refl",
+          "xorObs_aut_not_from_host_eq",
+          "iso_refl",
+          "iso_symm",
+          "iso_trans",
+          "identify_iff_iso",
+          "reading_factors",
+          "reading_factor_unique",
+          "truncation_forgets_choice"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_701_univalence_for_finite_presentations.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/identity.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-350",
+      "code": "SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises from the Codex Itself",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "statement": "OWED: for finite presentations (DiffObs with PresIso, DER-700), the map from identifications of two presentations to their isomorphisms is an equivalence, every isomorphism kept, not only their existence. DER-701 states the truncated form in Lean and shows that with Lean's equality the untruncated form holds only at presentations whose sole automorphism is refl (xorObs_aut_not_from_host_eq): a limit of the host, since a Lean equality has at most one proof. Planned track (docs/cubical_agda_track.md): restate DiffObs, Bij and PresIso in Cubical Agda, where univalence is a theorem of the host, and state the structure identity principle for presentations there; separately, ask whether the Codex's own notion of identification (rung 7) yields it without a univalent host. Nothing is installed or built for this track yet. Admission: the univalent host, named here and not used by any derived node. Discharge: a checked Cubical Agda statement of the equivalence for finite presentations, with xorObs as the worked case, or a Codex-native derivation.",
+      "unpriced_inputs_or_admissions": [
+        "univalent_identity_host_admission"
+      ],
+      "defines_admissions": [
+        "univalent_identity_host_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "docs/cubical_agda_track.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-702",
+      "code": "SPINE-R7-REACH-CERTIFICATE-CHECKER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "A Checker of the Codex's Own for Reach: Certificates of Moves, a Boolean Checker, Sound and Complete for Word Rewriting over Admitted Marks",
+      "research_map_refs": [
+        "N02",
+        "N12"
+      ],
+      "statement": "In lean4/Computation/ReachCertificate.lean (new statements for spine rung 7, Own language; model Step, Reach, inRules of DER-182 over marks Nat; layer operational specification; nothing copied from a legacy repository): a certificate for 's reaches t under the rule list RL' is a list of moves (rule index, offset). stripPrefix l w = some v exactly when w = l ++ v (stripPrefix_eq_some_iff); applyMove looks up the rule, matches its left side at the offset and replaces it, and is sound and complete for one Step (applyMove_sound, applyMove_complete); run makes a list of moves, splits over concatenation (run_append) and its result is a Reach (run_sound); the Boolean checker check RL s t c (check_true_iff) is sound, an accepted certificate gives Reach (check_sound), and complete, every Reach has an accepted certificate (check_complete). Fixtures: under 1 2 -> 2 1 the certificate (0,0), (0,1) takes 1 2 2 to 2 2 1 (swap_certificate_accepted, swap_reach); refused: a rule index past the end (move_past_rules_refused), an offset where the left side does not occur (move_wrong_offset_refused), a certificate ending at another word (wrong_target_refused). The same checker runs outside Lean in code/rust/src/spine/own_language.rs; its bounded census (119 rule systems with one or two rules, sides of length at most 2 over marks {0, 1}; 15 start words of length at most 3; search depth 3) finds an accepted certificate for every word reached (10893 pairs) and no accepted one-move certificate outside the reached set, at those bounds only; the 49 one-rule systems are exhaustive at those bounds, the 70 two-rule systems are a sample (every fifth single rule paired with every seventh), not all two-rule systems. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. Not here: a checker for any other judgement, a checker of the checker, the Omega engine's build.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ReachCertificate.lean",
+        "lean_module": "Computation.ReachCertificate",
+        "receipt_json": "docs/computation_reach_certificate_verification.json",
+        "lean_theorems": [
+          "stripPrefix_eq_some_iff",
+          "applyMove_sound",
+          "applyMove_complete",
+          "run_append",
+          "run_sound",
+          "check_true_iff",
+          "check_sound",
+          "check_complete",
+          "swap_certificate_accepted",
+          "swap_reach",
+          "move_past_rules_refused",
+          "move_wrong_offset_refused",
+          "wrong_target_refused"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_702_reach_certificate_checker.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/own_language.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-703",
+      "code": "SPINE-R7-CHECKER-INPUTS-ARE-WORDS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "The Checker's Inputs Are Words over Marks: Rule Systems, Certificates and Whole Inputs Encoded with One Separator, Decoded Back, and Checked from One Word",
+      "research_map_refs": [
+        "N02",
+        "N12"
+      ],
+      "statement": "In lean4/Computation/ReachCertificate.lean (spine rung 7; layer operational specification): every mark is shifted up by one so that 0 is the one separator (shift); a list of words is each shifted word followed by 0 (encodeWords), read back word by word (readWord_shift) and decoded to the same list (decode_encodeWords, through decodeWordsFuel_encode and length_encodeWords_cons). A rule system is the word list l1, r1, l2, r2, ... (wordsToRules_rulesToWords, decode_encodeRules); a certificate is the word list of its moves [i, k] (wordsToCert_certToWords, decode_encodeCert). The whole input (RL, s, t, c) is one word, the encoded list of four words (encodeInput); the checker checkWord reads one word and on encoded inputs agrees with check (checkWord_encodeInput), so it is sound (checkWord_sound) and complete (checkWord_complete) there. Fixtures: the swap input of DER-702 is the word 3 4 1 4 3 1 0 2 3 3 0 3 3 2 0 2 2 1 2 3 1 0 (swap_input_word), accepted (swap_input_word_accepted); the word 5 0 is refused (malformed_input_refused). The Rust checker of code/rust/src/spine/own_language.rs uses u32 marks, so its encoders are checked: a mark is refused above u32::MAX - 1 in a word and above u32::MAX - 2 in a rule or move (two shifts), and every value within those bounds round-trips; it produces the same word as Lean and accepts every censused certificate through its encoded input. Not here: the checker written as a rule system of the Codex, or a checker of its own encoding.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ReachCertificate.lean",
+        "lean_module": "Computation.ReachCertificate",
+        "receipt_json": "docs/computation_reach_certificate_verification.json",
+        "lean_theorems": [
+          "readWord_shift",
+          "length_encodeWords_cons",
+          "decodeWordsFuel_encode",
+          "decode_encodeWords",
+          "wordsToRules_rulesToWords",
+          "decode_encodeRules",
+          "wordsToCert_certToWords",
+          "decode_encodeCert",
+          "checkWord_encodeInput",
+          "checkWord_sound",
+          "checkWord_complete",
+          "swap_input_word",
+          "swap_input_word_accepted",
+          "malformed_input_refused"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_703_checker_inputs_are_words.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/own_language.rs"
         ]
       }
     }
@@ -44857,6 +45856,270 @@
       "to": "OWE-41",
       "kind": "motivates_bridge",
       "note": "refutes the givenA half of OWE-41 as worded on listings; OWE-41 stays open for an explicitly stated replacement."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-600",
+      "kind": "requires_admission",
+      "note": "Uses the Lean 4 core host: structures, quotients (Quot.sound) and propext."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-600",
+      "kind": "requires_admission",
+      "note": "Uses M3 step dynamics: a declared action of contexts on a carrier and its word closure."
+    },
+    {
+      "from": "DER-39",
+      "to": "DER-600",
+      "kind": "derives",
+      "note": "Sameness on one carrier is DER-39's behavioural equivalence; the coarsest compression is DER-39's behavioural quotient."
+    },
+    {
+      "from": "DER-89",
+      "to": "DER-600",
+      "kind": "derives",
+      "note": "Newman's lemma and normal-form quotient give the rewrite-system presentation and its sameness test."
+    },
+    {
+      "from": "DER-34",
+      "to": "DER-600",
+      "kind": "derives",
+      "note": "The partition-cardinality stabilisation bound prices the refinement rounds."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-400",
+      "kind": "requires_admission",
+      "note": "DER-400 uses OWE-01; see der_400_located_cell_prices_boolean_comprehension.md section 1.3."
+    },
+    {
+      "from": "DER-103",
+      "to": "DER-400",
+      "kind": "derives",
+      "note": "DER-400 uses DER-103; see der_400_located_cell_prices_boolean_comprehension.md section 1.3."
+    },
+    {
+      "from": "DER-90",
+      "to": "DER-400",
+      "kind": "derives",
+      "note": "DER-400 uses DER-90; see der_400_located_cell_prices_boolean_comprehension.md section 1.3."
+    },
+    {
+      "from": "DER-331",
+      "to": "DER-400",
+      "kind": "derives",
+      "note": "DER-400 uses DER-331; see der_400_located_cell_prices_boolean_comprehension.md section 1.3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-401",
+      "kind": "requires_admission",
+      "note": "DER-401 uses OWE-01; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "OWE-02",
+      "to": "DER-401",
+      "kind": "requires_admission",
+      "note": "DER-401 uses OWE-02; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-102",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-102; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-103",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-103; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-331",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-331; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-333",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-333; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-45",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-45; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-90",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-90; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "DER-400",
+      "to": "DER-401",
+      "kind": "derives",
+      "note": "DER-401 uses DER-400; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-402",
+      "kind": "requires_admission",
+      "note": "DER-402 uses OWE-01; see der_402_pointing_extraction_unique_choice.md section 1.3."
+    },
+    {
+      "from": "DER-331",
+      "to": "DER-402",
+      "kind": "derives",
+      "note": "DER-402 uses DER-331; see der_402_pointing_extraction_unique_choice.md section 1.3."
+    },
+    {
+      "from": "DER-103",
+      "to": "DER-402",
+      "kind": "derives",
+      "note": "DER-402 uses DER-103; see der_402_pointing_extraction_unique_choice.md section 1.3."
+    },
+    {
+      "from": "DER-400",
+      "to": "DER-402",
+      "kind": "derives",
+      "note": "DER-402 uses DER-400; see der_402_pointing_extraction_unique_choice.md section 1.3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-403",
+      "kind": "requires_admission",
+      "note": "DER-403 uses OWE-01; see der_403_horn_above_point_converse_every_carrier.md section 1.3."
+    },
+    {
+      "from": "DER-112",
+      "to": "DER-403",
+      "kind": "derives",
+      "note": "DER-403 uses DER-112; see der_403_horn_above_point_converse_every_carrier.md section 1.3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-200",
+      "kind": "requires_admission",
+      "note": "stated in Lean 4.33 core (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-400",
+      "to": "OWE-200",
+      "kind": "motivates_bridge",
+      "note": "DER-400 leaves this open; see the statement of OWE-200."
+    },
+    {
+      "from": "DER-402",
+      "to": "OWE-200",
+      "kind": "motivates_bridge",
+      "note": "DER-402 leaves this open; see the statement of OWE-200."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-201",
+      "kind": "requires_admission",
+      "note": "stated in Lean 4.33 core (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-401",
+      "to": "OWE-201",
+      "kind": "motivates_bridge",
+      "note": "DER-401 leaves this open; see the statement of OWE-201."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-202",
+      "kind": "requires_admission",
+      "note": "stated in Lean 4.33 core (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-402",
+      "to": "OWE-202",
+      "kind": "motivates_bridge",
+      "note": "DER-402 leaves this open; see the statement of OWE-202."
+    },
+    {
+      "from": "DER-331",
+      "to": "OWE-202",
+      "kind": "motivates_bridge",
+      "note": "DER-331 leaves this open; see the statement of OWE-202."
+    },
+    {
+      "from": "DER-400",
+      "to": "OWE-44",
+      "kind": "motivates_bridge",
+      "note": "Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation."
+    },
+    {
+      "from": "DER-403",
+      "to": "OWE-45",
+      "kind": "motivates_bridge",
+      "note": "Discharge recorded 2026-11-12 (DER-403, WitnessedDifference.HornAbovePointConverse): transfers_above_point_imp_entails_forces_singleton holds for every carrier alpha : Type with no DecidableEq argument, with axioms propext and Quot.sound. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a discharged obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-700",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-130",
+      "to": "DER-700",
+      "kind": "extends_to",
+      "note": "parent: DiffObs, Bij, PresIso and the mapPair laws; the laws are restated as equalities of records."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-701",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-701",
+      "to": "OWE-350",
+      "kind": "motivates_bridge",
+      "note": "the truncated form is stated in Lean; the untruncated form needs univalent identity types, which Lean does not have."
+    },
+    {
+      "from": "DER-700",
+      "to": "DER-701",
+      "kind": "derives",
+      "note": "PresIso.ext and the record laws give the setoid and the rigidity criterion."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-702",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-182",
+      "to": "DER-702",
+      "kind": "extends_to",
+      "note": "parent: Step, Reach and inRules; the reach judgement gets a certificate syntax and a Boolean checker."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-703",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-702",
+      "to": "DER-703",
+      "kind": "derives",
+      "note": "check_sound and check_complete carry over to the one-word checker on encoded inputs."
+    },
+    {
+      "from": "DER-703",
+      "to": "IMG-10",
+      "kind": "extends_to",
+      "note": "a first syntax and checker of the Codex's own, for the reach judgement only; the self-hosting checker stays planned."
     }
   ],
   "admissions_catalog": {
@@ -44944,6 +46207,7 @@
     "marked_neighbourhood_graph_behavioural_quotient": "OWE-114",
     "marked_neighbourhood_graph_large_n_variety": "OWE-115",
     "marked_neighbourhood_graph_open_items": "OWE-111",
-    "discrete_fisher_form_open_items": "OWE-116"
+    "discrete_fisher_form_open_items": "OWE-116",
+    "univalent_identity_host_admission": "OWE-350"
   }
 }

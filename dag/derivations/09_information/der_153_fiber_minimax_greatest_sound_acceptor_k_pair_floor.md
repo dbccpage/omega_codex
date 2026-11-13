@@ -5,7 +5,7 @@ title: "Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Fl
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FiberMinimaxAcceptor"
 lean_file: "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean"
 receipt: "docs/wdp_fiber_minimax_acceptor_verification.json"
@@ -17,9 +17,9 @@ parents:
 children:
   - "DER-208"
   - "DER-219"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_fiber_minimax_acceptor_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

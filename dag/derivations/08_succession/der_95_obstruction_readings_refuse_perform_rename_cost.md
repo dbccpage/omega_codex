@@ -5,7 +5,7 @@ title: "Obstruction Readings on a Named One-Relation Change System: Local Cause 
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "3_POST_SEAL_SEPARATION_AND_RETENTION"
 lean_module: "WitnessedDifference.ObstructionReadings"
 lean_file: "lean4/WitnessedDifference/ObstructionReadings.lean"
@@ -24,9 +24,9 @@ children:
   - "DER-96"
   - "DER-165"
   - "OWE-41"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_obstruction_readings_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_obstruction_readings_mutations.rs"
 ledger_rows:
   - "N04"
   - "N12"

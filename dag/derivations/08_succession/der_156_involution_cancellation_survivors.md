@@ -5,7 +5,7 @@ title: "Sign-Reversing Involution Cancellation of a Signed Sum, with Survivors a
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "4_LOCAL_GLOBAL_AND_L1_GEOMETRY"
 lean_module: "WitnessedDifference.InvolutionCancellation"
 lean_file: "lean4/WitnessedDifference/InvolutionCancellation.lean"
@@ -14,9 +14,9 @@ parents:
   - "OWE-01"
   - "DER-91"
 children: []
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_involution_cancellation_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs"
 ledger_rows:
   - "N27"
   - "N28"

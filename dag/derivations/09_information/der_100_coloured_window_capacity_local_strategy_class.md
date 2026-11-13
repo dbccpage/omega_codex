@@ -5,7 +5,7 @@ title: "Coloured Radius-d Window Capacity Bound, Finite-Alphabet Local Strategy 
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "LocalStrategyCapacity"
 lean_file: "lean4/LocalStrategyCapacity.lean"
 receipt: "docs/local_strategy_capacity_verification.json"
@@ -17,9 +17,9 @@ parents:
 children:
   - "DER-167"
   - "OWE-43"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_local_strategy_capacity_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/tests/test_local_strategy_capacity_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

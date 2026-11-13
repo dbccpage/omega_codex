@@ -5,7 +5,7 @@ title: "Retention and Functional Signature Census: 19 of 64 and 20 of 32 Realisa
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.SignatureCensus"
 lean_file: "lean4/WitnessedDifference/SignatureCensus.lean"
 receipt: "docs/wdp_signature_census_verification.json"
@@ -14,11 +14,11 @@ parents:
   - "DER-69"
   - "DER-39"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "scripts/check_signature_census.py"
-  - "tests/test_signature_census.py"
-  - "tests/test_signature_census_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g06/src/bin/check_signature_census.rs"
+  - "code/rust/checks/checks_g06/tests/test_signature_census.rs"
+  - "code/rust/checks/checks_g09/tests/test_signature_census_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

@@ -5,7 +5,7 @@ title: "Probe Acquisition: Exact n(n-1)/2 Worst-Case Cost, Lower Bound and Compl
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ProbeAcquisition"
 lean_file: "lean4/WitnessedDifference/ProbeAcquisition.lean"
 receipt: "docs/wdp_probe_acquisition_verification.json"
@@ -18,9 +18,9 @@ children:
   - "DER-171"
   - "OWE-18"
   - "OWE-19"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_probe_acquisition_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_probe_acquisition_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

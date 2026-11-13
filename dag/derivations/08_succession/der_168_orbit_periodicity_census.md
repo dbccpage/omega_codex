@@ -5,7 +5,7 @@ title: "Bounded census: orbit preperiod and period on a 3-datum setting (192 run
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.PrefixThreads"
 lean_file: "lean4/WitnessedDifference/PrefixThreads.lean"
@@ -15,9 +15,9 @@ parents:
   - "OWE-01"
   - "OWE-03"
 children: []
-python_checks:
-  - "scripts/check_orbit_periodicity_census.py"
-  - "tests/test_check_orbit_periodicity_census.py"
+rust_checks:
+  - "code/rust/checks/checks_g07/src/bin/check_orbit_periodicity_census.rs"
+  - "code/rust/checks/checks_g07/tests/test_check_orbit_periodicity_census.rs"
 ledger_rows:
   - "N23"
   - "N25"

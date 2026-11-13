@@ -5,7 +5,7 @@ title: "Bounded census: sharp observers, family knowledge on 3-4 points, window-
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FamilyKnowledge"
 lean_file: "lean4/WitnessedDifference/FamilyKnowledge.lean"
 receipt: "docs/wdp_family_knowledge_verification.json"
@@ -14,9 +14,9 @@ parents:
   - "DER-100"
   - "OWE-01"
 children:
-python_checks:
-  - "scripts/check_sharp_observer_census.py"
-  - "tests/test_check_sharp_observer_census.py"
+rust_checks:
+  - "code/rust/checks/checks_g05/src/bin/check_sharp_observer_census.rs"
+  - "code/rust/checks/checks_g05/tests/test_check_sharp_observer_census.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

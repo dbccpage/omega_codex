@@ -5,7 +5,7 @@ title: "Refusal Memory and Cross-Relation Guard: Two Obstruction Protocols and W
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "3_POST_SEAL_SEPARATION_AND_RETENTION"
 lean_module: "WitnessedDifference.ObstructionProtocolWitnesses"
 lean_file: "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean"
@@ -18,9 +18,9 @@ parents:
   - "DER-09"
   - "DER-95"
 children: []
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_obstruction_protocol_witnesses_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_obstruction_protocol_witnesses_mutations.rs"
 ledger_rows:
   - "N04"
   - "N12"

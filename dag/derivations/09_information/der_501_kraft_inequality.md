@@ -4,7 +4,7 @@ code: "INFO-KRAFT-PREFIX-CODES"
 title: "Kraft's Inequality for Prefix-Free Binary Codes, Its Converse by the Canonical Code, and Unique Decoding"
 stage: "09_information"
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.SourceCoding"
 lean_file: "lean4/Computation/SourceCoding.lean"
 receipt: "docs/computation_source_coding_verification.json"
@@ -16,8 +16,8 @@ children:
   - "OWE-59"
 rust_checks:
   - "code/rust/src/spine/information/source_coding.rs"
-python_checks:
-  - "scripts/check_primitive_difference.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

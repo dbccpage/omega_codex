@@ -5,7 +5,7 @@ title: "Seed-23 Exact Change Minimum n + Least Shift Sum over Ordered Pairs, Gen
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.GaugeCostDistance"
 lean_file: "lean4/WitnessedDifference/GaugeCostDistance.lean"
 receipt: "docs/wdp_gauge_cost_distance_verification.json"
@@ -21,9 +21,9 @@ children:
   - "TFQ-0003"
   - "DER-148"
   - "OWE-37"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_gauge_cost_distance_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_gauge_cost_distance_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

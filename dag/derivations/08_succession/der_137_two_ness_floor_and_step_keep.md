@@ -5,7 +5,7 @@ title: "Two-Ness Floor of Four Events Over All Accepted Histories, Step Keep and
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.TwoNessFloor"
 lean_file: "lean4/WitnessedDifference/TwoNessFloor.lean"
@@ -18,9 +18,9 @@ parents:
   - "OWE-03"
 children:
   - "OWE-27"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_two_ness_floor_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs"
 ledger_rows:
   - "N26"
   - "N29"

@@ -5,7 +5,7 @@ title: "Prefix versus Endpoint Admissibility of Int Histories: Breach Persistenc
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "4_LOCAL_GLOBAL_AND_L1_GEOMETRY"
 lean_module: "WitnessedDifference.PrefixEndpointAdmissibility"
 lean_file: "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean"
@@ -18,9 +18,9 @@ parents:
   - "DER-153"
   - "DER-38"
 children: []
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_prefix_endpoint_admissibility_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs"
 ledger_rows:
   - "RT-07"
 claim_hygiene: "STRICT_COMPLIANT"

@@ -5,7 +5,7 @@ title: "Observer-Bundle Coverage Bound, Blind-Mode Countermodels and Quotient-Ve
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ObserverCoverage"
 lean_file: "lean4/WitnessedDifference/ObserverCoverage.lean"
 receipt: "docs/wdp_observer_coverage_verification.json"
@@ -14,9 +14,9 @@ parents:
   - "DER-69"
   - "TFQ-0666"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_observer_coverage_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

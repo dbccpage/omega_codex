@@ -5,7 +5,7 @@ title: "Cancellation Certificate on Integer Lists Exists Exactly When Per-Magnit
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.CancellationCertificate"
 lean_file: "lean4/WitnessedDifference/CancellationCertificate.lean"
@@ -15,11 +15,11 @@ parents:
   - "DER-76"
   - "OWE-01"
 children: []
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_cancellation_certificate_mutations.py"
-  - "scripts/check_certificate_refusal.py"
-  - "tests/test_check_certificate_refusal.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_cancellation_certificate_mutations.rs"
+  - "code/rust/checks/checks_g07/src/bin/check_certificate_refusal.rs"
+  - "code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs"
 ledger_rows:
   - "N26"
   - "N29"

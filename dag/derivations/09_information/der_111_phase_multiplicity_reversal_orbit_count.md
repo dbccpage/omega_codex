@@ -5,7 +5,7 @@ title: "Reversal-Invariant Readouts Separate At Most N/2+1 Values: An Involution
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PhaseMultiplicity"
 lean_file: "lean4/WitnessedDifference/PhaseMultiplicity.lean"
 receipt: "docs/wdp_phase_multiplicity_verification.json"
@@ -15,9 +15,9 @@ parents:
 children:
   - "DER-173"
   - "DER-195"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_phase_multiplicity_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

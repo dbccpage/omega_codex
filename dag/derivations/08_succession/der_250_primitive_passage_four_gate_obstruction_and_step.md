@@ -5,7 +5,7 @@ title: "Primitive Passage: Four Independent Obstruction Gates, Reachable Gate De
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "1_MINIMAL_CHAIN_CORE"
 lean_module: "WitnessedDifference.PrimitivePassage"
 lean_file: "lean4/WitnessedDifference/PrimitivePassage.lean"
@@ -17,9 +17,9 @@ parents:
   - "DER-01"
 children:
   - "DER-86"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_primitive_passage_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs"
 ledger_rows:
   - "N03"
   - "N04"

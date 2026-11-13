@@ -5,7 +5,7 @@ title: "Bounded census: identification undone by one change vs bare criterion, s
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.IdentificationUndo"
 lean_file: "lean4/WitnessedDifference/IdentificationUndo.lean"
@@ -15,9 +15,9 @@ parents:
   - "OWE-01"
   - "OWE-04"
 children: []
-python_checks:
-  - "scripts/check_identification_undo_census.py"
-  - "tests/test_check_identification_undo_census.py"
+rust_checks:
+  - "code/rust/checks/checks_g07/src/bin/check_identification_undo_census.rs"
+  - "code/rust/checks/checks_g07/tests/test_check_identification_undo_census.rs"
 ledger_rows:
   - "N27"
   - "N28"

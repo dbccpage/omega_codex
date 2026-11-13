@@ -5,7 +5,7 @@ title: "Detector Admission Lemmas: Panel Screening, Two-Signal Tables and the Cl
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.DetectorAdmissionLemmas"
 lean_file: "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean"
 receipt: "docs/wdp_detector_admission_lemmas_verification.json"
@@ -14,9 +14,9 @@ parents:
   - "DER-41"
   - "DER-01"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_detector_admission_lemmas_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/tests/test_detector_admission_lemmas_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

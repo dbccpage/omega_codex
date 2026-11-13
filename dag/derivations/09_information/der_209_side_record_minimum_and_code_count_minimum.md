@@ -5,7 +5,7 @@ title: "Side-Record Minimum: b Side Bits Recover the Profile iff Every Fibre Hol
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "SideRecordMinimum"
 lean_file: "lean4/SideRecordMinimum.lean"
 receipt: "docs/side_record_minimum_verification.json"
@@ -17,9 +17,9 @@ parents:
   - "TFQ-0626"
   - "DER-24"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_side_record_minimum_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

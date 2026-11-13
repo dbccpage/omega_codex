@@ -5,7 +5,7 @@ title: "Record-Relative Determination Operator: Factivity, Introspection, Refine
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.RecordDetermination"
 lean_file: "lean4/WitnessedDifference/RecordDetermination.lean"
 receipt: "docs/wdp_record_determination_verification.json"
@@ -15,9 +15,9 @@ parents:
   - "DER-52"
   - "DER-05"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_record_determination_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

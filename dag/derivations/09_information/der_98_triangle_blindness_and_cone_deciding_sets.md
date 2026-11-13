@@ -5,7 +5,7 @@ title: "Triangle Blindness of Integer Tables and Cone Deciding Sets"
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.TriangleBlindness"
 lean_file: "lean4/WitnessedDifference/TriangleBlindness.lean"
 receipt: "docs/wdp_triangle_blindness_verification.json"
@@ -14,9 +14,9 @@ parents:
   - "DER-47"
   - "DER-71"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_triangle_blindness_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_triangle_blindness_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

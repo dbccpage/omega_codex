@@ -1,0 +1,68 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PresentationIdentity.lean",
+  "source_sha256": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 24,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "Bij.bwd_eq_of_fwd_eq": [
+      "Quot.sound"
+    ],
+    "Bij.ext": [
+      "Quot.sound"
+    ],
+    "PresIso.ext": [
+      "Quot.sound"
+    ],
+    "PresIso.trans_assoc": [
+      "Quot.sound"
+    ],
+    "PresIso.refl_trans": [
+      "Quot.sound"
+    ],
+    "PresIso.trans_refl": [
+      "Quot.sound"
+    ],
+    "PresIso.trans_symm": [
+      "Quot.sound"
+    ],
+    "PresIso.symm_trans": [
+      "Quot.sound"
+    ],
+    "PresIso.symm_symm": [
+      "Quot.sound"
+    ],
+    "swapHigh_swapHigh": [],
+    "offImage_pair_maps_equal": [],
+    "offImage_records_differ": [],
+    "PresIso.ofEq_rfl": [],
+    "ofEq_injective": [],
+    "univalent_at_iff_rigid": [],
+    "negIso_ne_refl": [],
+    "xorObs_aut_not_from_host_eq": [],
+    "iso_refl": [],
+    "iso_symm": [],
+    "iso_trans": [],
+    "identify_iff_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reading_factors": [],
+    "reading_factor_unique": [
+      "Quot.sound"
+    ],
+    "truncation_forgets_choice": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

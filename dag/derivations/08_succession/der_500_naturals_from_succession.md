@@ -18,8 +18,8 @@ children:
   - "DER-60"
   - "OWE-250"
   - "OWE-251"
-python_checks:
-  - "scripts/check_primitive_difference.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

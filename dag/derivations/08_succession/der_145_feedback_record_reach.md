@@ -5,7 +5,7 @@ title: "Feedback Record Reachability: One-Way Fixtures, Two-Change Cycles with U
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.FeedbackRecordReach"
 lean_file: "lean4/WitnessedDifference/FeedbackRecordReach.lean"
@@ -18,9 +18,9 @@ parents:
 children:
   - "OWE-26"
   - "OWE-35"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_feedback_record_reach_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs"
 ledger_rows:
   - "N27"
   - "N28"

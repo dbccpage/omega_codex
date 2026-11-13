@@ -5,7 +5,7 @@ title: "Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, A
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.DecoderMinimax"
 lean_file: "lean4/WitnessedDifference/DecoderMinimax.lean"
 receipt: "docs/wdp_decoder_minimax_verification.json"
@@ -14,9 +14,9 @@ parents:
   - "DER-153"
   - "TFQ-0660"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_decoder_minimax_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

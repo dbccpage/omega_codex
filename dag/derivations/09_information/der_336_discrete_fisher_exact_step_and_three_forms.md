@@ -5,7 +5,7 @@ title: "A Finite Fisher Form on a Chain of Integers: the Exact Change When One E
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.DiscreteFisher"
 lean_file: "lean4/WitnessedDifference/DiscreteFisher.lean"
 receipt: "docs/wdp_discrete_fisher_verification.json"
@@ -13,11 +13,11 @@ parents:
   - "OWE-01"
 children:
   - "OWE-116"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "scripts/check_discrete_fisher.py"
-  - "tests/test_check_discrete_fisher.py"
-  - "tests/test_discrete_fisher_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs"
+  - "code/rust/checks/checks_g07/tests/test_check_discrete_fisher.rs"
+  - "code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -71,13 +71,13 @@ Step 5 (three forms). `mid_exact`: `(b * b - a * a) * (b * b - a * a) = pair a b
 
 Six supporting lemmas write `2x`, `3x`, `4x` as sums for the term-by-term comparisons.
 
-**Finite computation, run for this paper.** `scripts/check_discrete_fisher.py` (exact fractions) was run once from the clone with the repository's Python environment and ended with `"verdict": "PASS"`. Over the 1080 rings of 3 to 6 points with entries 1, 2, 3 it reported: ring form of the step, 29970 cases, 0 failures; mid form differs from four times the sum on 0 rings; forward remainder positive on 925 rings, negative on 143, zero on 12; mean remainder positive on 0; 12 flat rings, all constant; first-order change per unit of `rho_j` equal to the target at 666 of 5994 sites for the forward form and at 666 for the mean form; relative differences 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000 on the three rings `(M, M+1, M, M−1)` with `M = 10, 100, 1000`; five negative cases refused. The DAG statement also gives 5994 of 5994 for the mid form; that line was outside the part of the output read for this paper. The Lean module was not rebuilt and the test files were not run.
+**Current Rust verification (integration review, 2026-11-13).** `cargo run --offline --release --manifest-path code/rust/Cargo.toml -p checks_g07 --bin check_discrete_fisher` reports PASS on 1080 rings: 29970 ring-step cases and 5994 coefficient sites, zero failures; the mid-form slope matches at every site, while forward and mean each match at 666 sites. There are 1332 nonintegral slopes and six refused negative claims. The required workspace build, full pinned Lake build, 32-theorem receipt verification, ordinary Rust tests, and the gated Rust replay (15 mutants, 14 concrete refutations) pass. These are finite execution results, not continuum theorems. The earlier Python run is retained below as historical evidence.
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.DiscreteFisher` in `lean4/WitnessedDifference/DiscreteFisher.lean`, receipt `docs/wdp_discrete_fisher_verification.json`: the receipt records 26 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 20; none: 2; propext: 4. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.DiscreteFisher` in `lean4/WitnessedDifference/DiscreteFisher.lean`, receipt `docs/wdp_discrete_fisher_verification.json`: the current receipt records 32 theorems on `leanprover/lean4:v4.33.0`, with dependencies within `propext` and `Quot.sound`. The integration review builds and verifies this source-bound receipt. No `Classical.choice`, `sorry`, or Mathlib is used.
 
-All 26 theorems of the receipt are bound to this node.
+All 32 theorems of the current receipt are bound to this node. The six density-coefficient declarations added by PR #76 are included below.
 
 Main statements (names checked against the Lean source):
 
@@ -103,6 +103,9 @@ Main statements (names checked against the Lean source):
 - `sq_pos`
 
 Supporting statements bound to the node: `two_mul_sum`, `three_mul_sum`, `four_mul_sum`, `mul_two_sum`, `mul_three_sum`, `mul_four_sum`.
+
+
+**Density coefficient (PR #76).** The added statements are `density_coeff_cross`, `density_coeff_all_moves`, `density_coeff_unique`, `density_coeff_zero_iff`, `density_coeff_unique_needs_nonzero`, and `density_coeff_not_integral`. Over integers, `d * (2*c) = 2*(2*c-p-q)` is equivalent to `d*c + (p+q-2*c) = 0`, and to equality of the first-order terms for every integer move. At nonzero `c`, such an integer `d`, if it exists, is unique and is zero exactly when `p+q=2*c`. At `c=0`, `p+q=0`, uniqueness fails. For `(p,c,q)=(0,2,1)` no integer `d` exists. These are cross-multiplied statements; they do not assert integer existence at every site. The coefficient is for `G = energy`; the Rust finite checker reports the slope of `4*G`, hence `4*d` (at this witness, `d=3/2`, reported slope 6). The quotient itself, any limit, and a physical potential remain outside the Lean claim.
 
 ## §4. Admissions and Neighbours
 
@@ -133,3 +136,11 @@ Named modelling inputs (not Lean axioms): the declared presentation (an integer 
 ## §7. Discrepancies between the DAG Text and the Lean
 
 None found: every theorem name in the DAG statement is declared in the Lean file, and the Lean statements read for this paper agree with the DAG wording.
+
+## Historical pre-integration verification record
+
+The following paragraphs describe the earlier 26-theorem/Python-only paper state. They are preserved as history and are superseded for the current tree by the Rust and Lean checks above.
+
+**Finite computation, run for this paper.** `scripts/check_discrete_fisher.py` (exact fractions) was run once from the clone with the repository's Python environment and ended with `"verdict": "PASS"`. Over the 1080 rings of 3 to 6 points with entries 1, 2, 3 it reported: ring form of the step, 29970 cases, 0 failures; mid form differs from four times the sum on 0 rings; forward remainder positive on 925 rings, negative on 143, zero on 12; mean remainder positive on 0; 12 flat rings, all constant; first-order change per unit of `rho_j` equal to the target at 666 of 5994 sites for the forward form and at 666 for the mean form; relative differences 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000 on the three rings `(M, M+1, M, M−1)` with `M = 10, 100, 1000`; five negative cases refused. The DAG statement also gives 5994 of 5994 for the mid form; that line was outside the part of the output read for this paper. The Lean module was not rebuilt and the test files were not run.
+
+Module `WitnessedDifference.DiscreteFisher` in `lean4/WitnessedDifference/DiscreteFisher.lean`, receipt `docs/wdp_discrete_fisher_verification.json`: the receipt records 26 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 20; none: 2; propext: 4. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.

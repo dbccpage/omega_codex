@@ -5,7 +5,7 @@ title: "Adaptive Query Budget: Exact Plan Depth, Leaf Soundness, and Depth 2 ver
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.AdaptiveQueryBudget"
 lean_file: "lean4/WitnessedDifference/AdaptiveQueryBudget.lean"
 receipt: "docs/wdp_adaptive_query_budget_verification.json"
@@ -14,9 +14,9 @@ parents:
   - "DER-117"
   - "DER-26"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_adaptive_query_budget_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g09/tests/test_adaptive_query_budget_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

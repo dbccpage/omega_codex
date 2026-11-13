@@ -32,14 +32,16 @@ Both sides are naturals, so no real-number host is used. The same clearing turns
 
 ## Minimum: task, comparison class, cost measure
 
-* Task: lossless coding of the letters of the declared source by a prefix-free binary code
-  (words over the code decode uniquely, `prefix_decode_unique`).
+* Task: single-shot coding of the letters of the declared source, or coding with an externally
+  known symbol count, by a prefix-free binary code. Arbitrary-length streams decode uniquely
+  only when the empty codeword is absent (`prefix_decode_unique`). The singleton empty code
+  remains allowed for the single-shot / known-count bound.
 * Comparison class: every prefix-free list of `Bool` codewords (`source_coding_bound`); more
   widely every length vector whose Kraft sum at some level `L` is at most `2 ^ L`
   (`shannon_bound`).
 * Cost measure: the total length `Σ nᵢ lᵢ` in bits over the `n` occurrences counted by the source.
 * Excluded costs: the codebook (the table from letters to codewords), the counts themselves, and
-  any cost of running the encoder or decoder.
+  any cost of running the encoder or decoder, and framing or supplying the symbol count.
 * Value: the floor is `n ^ n ≤ 2 ^ cost * Π nᵢ ^ nᵢ`; Shannon lengths meet it within the factor
   `2 ^ n` (strictly), and a prefix-free code with those lengths exists (`shannon_code_exists`).
   The exact minimum (Huffman) is not computed here.

@@ -53,13 +53,13 @@ fn refused(mutate: impl FnOnce(&mut J), expect: &str) {
 fn canonical_dag_validates() {
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 490);
-    assert_eq!(summary.total_edges, 1536);
-    assert_eq!(summary.requires_admission_edges, 604);
+    assert_eq!(summary.total_nodes, 503);
+    assert_eq!(summary.total_edges, 1580);
+    assert_eq!(summary.requires_admission_edges, 618);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 411), ("IMAGINED", 10), ("OWED", 69)]);
-    assert_eq!(summary.lean_modules_verified, 298);
-    assert_eq!(summary.total_lean_theorems, 8805);
+    assert_eq!(counts, vec![("DERIVED", 420), ("IMAGINED", 10), ("OWED", 73)]);
+    assert_eq!(summary.lean_modules_verified, 305);
+    assert_eq!(summary.total_lean_theorems, 9027);
 }
 
 #[test]

@@ -5,7 +5,7 @@ title: "Choice-Free Action Sufficiency on Listed Carriers, Helly-2 Failure, and 
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ActionSufficiency"
 lean_file: "lean4/WitnessedDifference/ActionSufficiency.lean"
 receipt: "docs/wdp_action_sufficiency_verification.json"
@@ -16,10 +16,10 @@ parents:
   - "DER-52"
 children:
   - "DER-152"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_action_sufficiency_mutations.py"
-  - "scripts/check_acquisition_minimax.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_action_sufficiency_mutations.rs"
+  - "code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

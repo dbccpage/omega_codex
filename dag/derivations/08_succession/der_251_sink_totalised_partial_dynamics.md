@@ -5,7 +5,7 @@ title: "Sink-Totalised Partial Dynamics, State-Relative Swaps, Trace Components 
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "3_POST_SEAL_SEPARATION_AND_RETENTION"
 lean_module: "WitnessedDifference.SinkTotalisedDynamics"
 lean_file: "lean4/WitnessedDifference/SinkTotalisedDynamics.lean"
@@ -17,9 +17,9 @@ parents:
   - "DER-42"
   - "TFQ-0664"
 children: []
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_sink_totalised_dynamics_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs"
 ledger_rows:
   - "N14"
   - "N15"

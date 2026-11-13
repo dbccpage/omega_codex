@@ -5,7 +5,7 @@ title: "Additions-Only Reachability Is Containment, With Unique Length and No Re
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "5_INTERNAL_METATHEORY"
 lean_module: "WitnessedDifference.AdditiveReachContainment"
 lean_file: "lean4/WitnessedDifference/AdditiveReachContainment.lean"
@@ -16,9 +16,9 @@ parents:
   - "OWE-04"
   - "OWE-03"
 children: []
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_additive_reach_containment_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs"
 ledger_rows:
   - "N12"
   - "N18"

@@ -33,7 +33,8 @@ lean_theorems:
   - "balance_left_action"
   - "balance_right_action"
   - "balance_associativity"
-python_oracle: "code/python/src/wdp/standalone_calculi/complex_balancing.py"
+rust_oracle: "NONE_YET"
+rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/complex_balancing.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"

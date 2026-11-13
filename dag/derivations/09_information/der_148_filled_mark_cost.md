@@ -5,7 +5,7 @@ title: "Filled Marks: Additive Seed-23 Cost Plus Fills, Parity Failure, Told Cla
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FilledMarkCost"
 lean_file: "lean4/WitnessedDifference/FilledMarkCost.lean"
 receipt: "docs/wdp_filled_mark_cost_verification.json"
@@ -18,9 +18,9 @@ parents:
   - "OWE-04"
 children:
   - "OWE-37"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_filled_mark_cost_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/tests/test_filled_mark_cost_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

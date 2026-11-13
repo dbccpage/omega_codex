@@ -5,7 +5,7 @@ title: "Regime4 Admission Acyclicity, Instance Retention, and No Encoded Two-Cyc
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "5_INTERNAL_METATHEORY"
 lean_module: "AdmissionAcyclicity"
 lean_file: "lean4/AdmissionAcyclicity.lean"
@@ -17,9 +17,9 @@ parents:
   - "DER-18"
 children:
   - "DER-33"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_admission_acyclicity_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs"
 ledger_rows:
   - "N18"
 claim_hygiene: "STRICT_COMPLIANT"

@@ -4,7 +4,7 @@ code: "INFO-INTEGER-SOURCE-CODING-BOUND"
 title: "Single-Shot Source Coding over Integer Counts: n^n <= 2^(sum n_i l_i) * prod n_i^n_i for Prefix Codes, Met within One Bit per Symbol by Shannon Lengths"
 stage: "09_information"
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.SourceCoding"
 lean_file: "lean4/Computation/SourceCoding.lean"
 receipt: "docs/computation_source_coding_verification.json"
@@ -15,8 +15,8 @@ children:
   - "OWE-59"
 rust_checks:
   - "code/rust/src/spine/information/source_coding.rs"
-python_checks:
-  - "scripts/check_primitive_difference.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

@@ -82,6 +82,28 @@ fn wdp_derivation_papers_audit_and_negative_controls() {
     let bad = der20_text.replace(from, "lean_module: \"WitnessedDifference.Core\"\nlean_theorems:\n  - \"WitnessedDifference.Carrier\"");
     let errs = run(der20, &bad);
     assert!(errs.iter().any(|e| e.contains("lean_module=null")), "expected lean_module=null error, got {errs:?}");
+
+    // Oracle gaps: the 28 papers whose Python oracle computed nothing declare "NONE_YET" with a
+    // reason. They are listed and counted as gaps, not verified and not hidden.
+    assert!(report.contains("Oracle gaps (no Rust check yet): 28\n"), "{report}");
+    assert_eq!(report.matches("  [GAP] ").count(), 28, "{report}");
+    let gap = "der_31_wdp_generative_history_compression.md";
+    let gap_text = audit::read_text(&root.join("dag/derivations/06_wdp").join(gap)).unwrap();
+    assert!(audit::oracle_gap_reason(&gap_text).is_some());
+    assert!(run(gap, &gap_text).is_empty());
+
+    // Negative control 4: a gap without a reason must be rejected.
+    let no_reason = replace_line(&gap_text, "rust_oracle_gap:", "rust_oracle_gap: \"\"");
+    let errs = run(gap, &no_reason);
+    assert!(errs.iter().any(|e| e.contains("needs a non-empty rust_oracle_gap reason")), "got {errs:?}");
+    let missing_reason = replace_line(&gap_text, "rust_oracle_gap:", "");
+    let errs = run(gap, &missing_reason);
+    assert!(errs.iter().any(|e| e.contains("needs a non-empty rust_oracle_gap reason")), "got {errs:?}");
+
+    // Negative control 5: an oracle that is not on disk is still an error (no silent gap).
+    let vanished = replace_line(&gap_text, "rust_oracle:", "rust_oracle: \"code/rust/src/wdp/no_such_module.rs\"");
+    let errs = run(gap, &vanished);
+    assert!(errs.iter().any(|e| e.contains("file not found on disk")), "got {errs:?}");
 }
 
 #[test]

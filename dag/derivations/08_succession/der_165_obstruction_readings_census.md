@@ -5,7 +5,7 @@ title: "Bounded census (at most 3 terms): M1/M2 obstruction readings, refuse/per
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "3_POST_SEAL_SEPARATION_AND_RETENTION"
 lean_module: "WitnessedDifference.ObstructionReadings"
 lean_file: "lean4/WitnessedDifference/ObstructionReadings.lean"
@@ -16,9 +16,9 @@ parents:
   - "OWE-03"
   - "OWE-04"
 children: []
-python_checks:
-  - "scripts/check_obstruction_readings_census.py"
-  - "tests/test_check_obstruction_readings_census.py"
+rust_checks:
+  - "code/rust/checks/checks_g04/src/bin/check_obstruction_readings_census.rs"
+  - "code/rust/checks/checks_g04/tests/test_check_obstruction_readings_census.rs"
 ledger_rows:
   - "N04"
   - "N12"

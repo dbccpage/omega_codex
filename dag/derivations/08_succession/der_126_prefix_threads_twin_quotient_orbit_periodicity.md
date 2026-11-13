@@ -5,7 +5,7 @@ title: "Prefix Threads, Even Subsystem, Twin Quotient and Orbit Eventual Periodi
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.PrefixThreads"
 lean_file: "lean4/WitnessedDifference/PrefixThreads.lean"
@@ -18,9 +18,9 @@ parents:
   - "OWE-03"
 children:
   - "DER-168"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_prefix_threads_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs"
 ledger_rows:
   - "N23"
   - "N25"

@@ -5,7 +5,7 @@ title: "Changing-Count Succession on RungRegime: Element Difference, Path-Freene
 stage: "08_succession"
 spine_rung: 3
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.RungSuccessionCount"
 lean_file: "lean4/WitnessedDifference/RungSuccessionCount.lean"
@@ -18,9 +18,9 @@ parents:
   - "OWE-04"
   - "OWE-03"
 children: []
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_rung_succession_count_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_rung_succession_count_mutations.rs"
 ledger_rows:
   - "N12"
   - "N30"

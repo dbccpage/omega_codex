@@ -9,7 +9,7 @@ status_detail: "OPEN_PROOF_OBLIGATION"
 parents:
   - "DER-336"
 children:
-python_checks:
+rust_checks:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

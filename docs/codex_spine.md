@@ -6,17 +6,17 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 496 nodes: 313 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
+The DAG has 509 nodes: 326 on the seven rungs, 183 in bands off the ladder, 0 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Floor | The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known. | met, with two-ness borrowed from the host | 13 | 3 |
-| 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | partly met | 25 | 5 |
+| 1 | Floor | The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known. | met, with two-ness borrowed from the host | 15 | 5 |
+| 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 27 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 55 | 14 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 53 | 9 |
-| 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | partly met | 43 | 4 |
-| 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | not met | 42 | 14 |
-| 7 | Own language | The Omega engine builds from the Codex alone. | not met | 18 | 14 |
+| 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 44 | 4 |
+| 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 44 | 15 |
+| 7 | Own language | The Omega engine builds from the Codex alone. | not met | 20 | 14 |
 
 | Band off the ladder | What it holds | Derived | Owed | Imagined |
 | --- | --- | --- | --- | --- |
@@ -32,23 +32,23 @@ One occurrence with unglued ends; the host, the pointing and the asserted pair.
 
 - Exit test: The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known.
 - Status: met, with two-ness borrowed from the host.
-- Forced, given the admissions: Given the supplied pair: the least relation on it, a != b, initiality of the oriented two-point object, and which of 32 classes of maps keep it initial (DER-102, DER-331, DER-333, DER-335).
+- Forced, given the admissions: Given the supplied pair: the least relation on it, a != b, initiality of the oriented two-point object, and which of 32 classes of maps keep it initial (DER-102, DER-331, DER-333, DER-335). The floor supply is one proposition in five forms (an irreflexive related pair is an embedded Bool), and it is not created by maps, by properties kept along the DER-102 morphisms, or by Unit, Empty, product, function, subtype, quotient and dependent formers (DER-401). The pointing of a single-edge relation is free from a one-occurrence quiver or an enumerated table (DER-402).
 - Admitted: The host logic (OWE-01) and the off-diagonal mark (OWE-02). Two-ness comes from the host's false != true and is not derived.
-- Missing: A derivation of two-ness or a recorded proof that none exists in this setting; the pointing as data extracted from a single edge.
-- Derived nodes (13): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333
-- Owed nodes (3): OWE-01, OWE-02, OWE-05
+- Missing: Two-ness outside the three comparison classes of DER-401 (OWE-201); it stays borrowed from the host. Extracting the pointing as data from a Prop-valued single edge is priced as unique choice (DER-402); the unordered case is open (OWE-202).
+- Derived nodes (15): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333, DER-401, DER-402
+- Owed nodes (5): OWE-01, OWE-02, OWE-05, OWE-201, OWE-202
 
 ## Rung 2. Distinction
 
 Apartness, sameness, the both-ways pair, the bit, and the logic that follows.
 
 - Exit test: Boolean logic recovered from the difference, with the price of excluded middle stated.
-- Status: partly met.
-- Forced, given the admissions: The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330).
-- Admitted: The symmetry extension S2 inside OWE-03; excluded middle wherever a located reading is used.
-- Missing: The four OPEN cells into the located reading (OWE-44); they are priced (Boolean comprehension) on a research page but not on the DAG.
-- Derived nodes (25): DER-02, DER-04, DER-05, DER-06, DER-21, DER-46, TFQ-0538, TFQ-0536, TFQ-0452, TFQ-0321, TFQ-0627, TFQ-0631, TFQ-0691, TFQ-0700, TFQ-0702, DER-90, DER-103, DER-104, DER-112, DER-124, DER-138, DER-140, DER-166, DER-183, DER-330
-- Owed nodes (5): OWE-03, OWE-20, OWE-44, OWE-45, OWE-110
+- Status: met, with the price of excluded middle stated.
+- Forced, given the admissions: The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330). Each of the four cells into the located reading is Boolean comprehension, that is excluded middle plus unique choice into Bool, and the locatedness schema is the weak law plus unique choice into Bool (DER-400). The Horn above-point converse holds on every carrier without decidable equality (DER-403).
+- Admitted: The symmetry extension S2 inside OWE-03; excluded middle with unique choice into Bool wherever a located reading is used (the price, DER-400).
+- Missing: Whether the pricing principles are provable in the host is not carried (OWE-200). The exchange-sign items OWE-20 and OWE-110 stay open; OWE-110 needs an agreed observation type.
+- Derived nodes (27): DER-02, DER-04, DER-05, DER-06, DER-21, DER-46, TFQ-0538, TFQ-0536, TFQ-0452, TFQ-0321, TFQ-0627, TFQ-0631, TFQ-0691, TFQ-0700, TFQ-0702, DER-90, DER-103, DER-104, DER-112, DER-124, DER-138, DER-140, DER-166, DER-183, DER-330, DER-400, DER-403
+- Owed nodes (6): OWE-03, OWE-20, OWE-44, OWE-45, OWE-110, OWE-200
 
 ## Rung 3. Succession
 
@@ -79,11 +79,11 @@ What it costs to tell things apart: probes, capacity, coding, readouts.
 Presentations, compressed presentations, emission, quotients and normal forms.
 
 - Exit test: For two presentations of one thing, sameness is decided or the price of deciding it is stated.
-- Status: partly met.
-- Forced, given the admissions: Coarsest behavioural quotient (DER-39), congruence completion as initial (DER-40), Newman's lemma and normal-form quotient (DER-89), faithful representation transport (DER-41).
+- Status: met for finite presentations over a finite context list with decidable readout equality.
+- Forced, given the admissions: Coarsest behavioural quotient (DER-39), congruence completion as initial (DER-40), Newman's lemma and normal-form quotient (DER-89), faithful representation transport (DER-41); for finite presentations, a finite context list and decidable readout equality, sameness decided by refinement, stable within n*m - 1 rounds with any difference on a word shorter than n*m (DER-600).
 - Admitted: The carrier of each presentation and its observer; completions and limits (OWE-10, OWE-47, OWE-48, OWE-49).
-- Missing: A single definition of presentation, compressed presentation and emission that these nodes share. Each node carries its own.
-- Derived nodes (43): DER-37, DER-39, DER-40, DER-41, DER-44, DER-59, DER-66, DER-67, TFQ-0597, TFQ-0571, TFQ-0573, TFQ-0575, TFQ-0556, TFQ-0322, TFQ-0323, TFQ-0324, TFQ-0628, TFQ-0635, TFQ-0636, TFQ-0637, TFQ-0638, TFQ-0642, TFQ-0643, TFQ-0644, TFQ-0645, TFQ-0655, TFQ-0656, TFQ-0657, TFQ-0658, TFQ-0662, TFQ-0663, TFQ-0664, TFQ-0666, TFQ-0677, TFQ-0701, DER-89, DER-118, DER-158, DER-163, DER-174, DER-175, DER-176, DER-177
+- Missing: For the exit test on finite presentations, nothing. Qualifications: the lookup figure is a supplied accounting expression (lookupBudget, price_total), not a measured count or runtime result; no lower bound on the n*m price; the coarsest-compression theorem takes a section as data. Infinite presentations are not decided. Completions and limits stay admitted (OWE-10, OWE-47, OWE-48, OWE-49).
+- Derived nodes (44): DER-37, DER-39, DER-40, DER-41, DER-44, DER-59, DER-66, DER-67, TFQ-0597, TFQ-0571, TFQ-0573, TFQ-0575, TFQ-0556, TFQ-0322, TFQ-0323, TFQ-0324, TFQ-0628, TFQ-0635, TFQ-0636, TFQ-0637, TFQ-0638, TFQ-0642, TFQ-0643, TFQ-0644, TFQ-0645, TFQ-0655, TFQ-0656, TFQ-0657, TFQ-0658, TFQ-0662, TFQ-0663, TFQ-0664, TFQ-0666, TFQ-0677, TFQ-0701, DER-89, DER-118, DER-158, DER-163, DER-174, DER-175, DER-176, DER-177, DER-600
 - Owed nodes (4): OWE-10, OWE-47, OWE-48, OWE-49
 
 ## Rung 6. Identity of presentations
@@ -91,12 +91,12 @@ Presentations, compressed presentations, emission, quotients and normal forms.
 Isomorphism, transport, natural sections, holonomy and gluing.
 
 - Exit test: A univalence statement for finite presentations, or a recorded obstruction to one.
-- Status: not met.
-- Forced, given the admissions: Natural section exists iff holonomy is trivial on declared families (DER-15, DER-132), isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256).
-- Admitted: Record-level laws on presentation isomorphisms (OWE-30), family closure (OWE-31, OWE-32), heterogeneous crossing (OWE-29).
-- Missing: No node states that equivalent presentations may be identified, in any form. OWE-30 shows the record-level laws are not yet in hand.
-- Derived nodes (42): DER-12, DER-15, DER-22, DER-25, DER-28, DER-42, DER-43, DER-57, DER-64, TFQ-0540, TFQ-0588, TFQ-0593, TFQ-0572, TFQ-0568, TFQ-0601, TFQ-0633, TFQ-0639, TFQ-0640, TFQ-0641, TFQ-0660, TFQ-0678, TFQ-0699, DER-105, DER-106, DER-121, DER-128, DER-130, DER-131, DER-132, DER-133, DER-135, DER-141, DER-162, DER-169, DER-170, DER-173, DER-195, DER-197, DER-198, DER-206, DER-256, DER-332
-- Owed nodes (14): OWE-08, OWE-23, OWE-28, OWE-29, OWE-30, OWE-31, OWE-32, OWE-33, OWE-39, OWE-111, OWE-112, OWE-113, OWE-114, OWE-115
+- Status: partly met.
+- Forced, given the admissions: A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701).
+- Admitted: Family closure (OWE-31, OWE-32), heterogeneous crossing (OWE-29). The identity type is Lean's, where an equality has at most one proof.
+- Missing: The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Deciding isomorphism of finite presentations is checked by search in two independent Rust censuses, not in Lean.
+- Derived nodes (44): DER-12, DER-15, DER-22, DER-25, DER-28, DER-42, DER-43, DER-57, DER-64, TFQ-0540, TFQ-0588, TFQ-0593, TFQ-0572, TFQ-0568, TFQ-0601, TFQ-0633, TFQ-0639, TFQ-0640, TFQ-0641, TFQ-0660, TFQ-0678, TFQ-0699, DER-105, DER-106, DER-121, DER-128, DER-130, DER-131, DER-132, DER-133, DER-135, DER-141, DER-162, DER-169, DER-170, DER-173, DER-195, DER-197, DER-198, DER-206, DER-256, DER-332, DER-700, DER-701
+- Owed nodes (15): OWE-08, OWE-23, OWE-28, OWE-29, OWE-30, OWE-31, OWE-32, OWE-33, OWE-39, OWE-111, OWE-112, OWE-113, OWE-114, OWE-115, OWE-350
 
 ## Rung 7. Own language
 
@@ -104,10 +104,10 @@ Syntax, rewriting, computation, self-description, a checker and a compiler.
 
 - Exit test: The Omega engine builds from the Codex alone.
 - Status: not met.
-- Forced, given the admissions: Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16).
-- Admitted: A fixed interpreter (OWE-55), unbounded fresh marks (OWE-56), the cost model (OWE-54). Everything is checked by Lean, an outside host.
-- Missing: Any syntax or checker of the Codex's own. IMG-10 names it and nothing implements it.
-- Derived nodes (18): DER-16, DER-17, DER-68, TFQ-0591, TFQ-0647, DER-92, DER-108, DER-142, DER-143, DER-182, DER-186, DER-187, DER-188, DER-191, DER-192, DER-193, DER-210, DER-211
+- Forced, given the admissions: Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16), and a checker of the Codex's own for the reach judgement, sound and complete, reading its whole input as one word over marks (DER-702, DER-703).
+- Admitted: A fixed interpreter (OWE-55), unbounded fresh marks (OWE-56), the cost model (OWE-54). Everything is checked by Lean, an outside host; the reach checker also runs outside Lean, in Rust.
+- Missing: The checker written as a rule system of the Codex, so that checking is itself a reach; checkers for judgements other than reach; a checker of its own encoding; and the Omega engine built from these. IMG-10 names the self-hosting stage.
+- Derived nodes (20): DER-16, DER-17, DER-68, TFQ-0591, TFQ-0647, DER-92, DER-108, DER-142, DER-143, DER-182, DER-186, DER-187, DER-188, DER-191, DER-192, DER-193, DER-210, DER-211, DER-702, DER-703
 - Owed nodes (14): OWE-21, OWE-22, OWE-24, OWE-25, OWE-27, OWE-51, OWE-52, OWE-53, OWE-54, OWE-55, OWE-56, OWE-57, OWE-62, OWE-63
 - Imagined nodes: IMG-10
 

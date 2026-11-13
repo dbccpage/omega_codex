@@ -5,7 +5,7 @@ title: "Seed-22 Pair-Level Exact Change Minimum n + Sum |excess| with Parity and
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PairExcessCost"
 lean_file: "lean4/WitnessedDifference/PairExcessCost.lean"
 receipt: "docs/wdp_pair_excess_cost_verification.json"
@@ -20,11 +20,11 @@ children:
   - "DER-96"
   - "DER-97"
   - "DER-99"
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_pair_excess_cost_mutations.py"
-  - "scripts/check_pair_excess_counts.py"
-  - "tests/test_pair_excess_counts.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs"
+  - "code/rust/checks/checks_g06/src/bin/check_pair_excess_counts.rs"
+  - "code/rust/checks/checks_g06/tests/test_pair_excess_counts.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

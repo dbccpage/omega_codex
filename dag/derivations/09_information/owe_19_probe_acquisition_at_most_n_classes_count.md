@@ -10,7 +10,7 @@ parents:
   - "DER-122"
   - "DER-101"
 children:
-python_checks:
+rust_checks:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

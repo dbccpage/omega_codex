@@ -5,7 +5,7 @@ title: "Bounded census (n <= 6): exact equality-probe game values for all, exact
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ProbeAcquisition"
 lean_file: "lean4/WitnessedDifference/ProbeAcquisition.lean"
 receipt: "docs/wdp_probe_acquisition_verification.json"
@@ -14,9 +14,9 @@ parents:
   - "OWE-01"
   - "OWE-03"
 children:
-python_checks:
-  - "scripts/check_probe_acquisition_census.py"
-  - "tests/test_check_probe_acquisition_census.py"
+rust_checks:
+  - "code/rust/checks/checks_g07/src/bin/check_probe_acquisition_census.rs"
+  - "code/rust/checks/checks_g07/tests/test_check_probe_acquisition_census.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

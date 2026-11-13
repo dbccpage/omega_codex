@@ -5,7 +5,7 @@ title: "Seat Redundancy Thresholds: Knowledge as a Separating-Seat Count, Replac
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ObserverRedundancy"
 lean_file: "lean4/WitnessedDifference/ObserverRedundancy.lean"
 receipt: "docs/wdp_observer_redundancy_verification.json"
@@ -15,9 +15,9 @@ parents:
   - "DER-59"
   - "TFQ-0553"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_observer_redundancy_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g10/tests/test_observer_redundancy_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

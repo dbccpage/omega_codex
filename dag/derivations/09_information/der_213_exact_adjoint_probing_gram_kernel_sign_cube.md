@@ -5,7 +5,7 @@ title: "Exact Adjoint Probing on Integer Matrices: Gram Kernel Equals Observatio
 stage: "09_information"
 spine_rung: 4
 status: "DERIVED"
-status_detail: "LEAN4_AND_PYTHON_VERIFIED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.AdjointProbing"
 lean_file: "lean4/WitnessedDifference/AdjointProbing.lean"
 receipt: "docs/wdp_adjoint_probing_verification.json"
@@ -15,9 +15,9 @@ parents:
   - "DER-69"
   - "TFQ-0694"
 children:
-python_checks:
-  - "scripts/check_primitive_difference.py"
-  - "tests/test_adjoint_probing_mutations.py"
+rust_checks:
+  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
