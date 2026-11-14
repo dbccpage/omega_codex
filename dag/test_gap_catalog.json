@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 540 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T10:16:28.377712+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 541 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T10:44:51.470447+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 540 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 541 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 540,
-    "perfected_nodes": 433,
+    "total_nodes_audited": 541,
+    "perfected_nodes": 434,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 101,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2346,
-    "total_missing_integration_tests": 1877,
-    "total_missing_end_to_end_tests": 1847,
+    "total_missing_integration_tests": 1879,
+    "total_missing_end_to_end_tests": 1849,
     "total_missing_mutation_tests": 1953,
-    "total_missing_test_items": 8023,
-    "existing_tests_with_sufficient_execution_evidence": 47,
+    "total_missing_test_items": 8027,
+    "existing_tests_with_sufficient_execution_evidence": 51,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
@@ -34369,6 +34369,80 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
+    "DER-9104": {
+      "id": "DER-9104",
+      "code": "LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I D4: cancellation retains nonzero pointwise defects",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Author review; no independent second review is asserted. The exact source conclusion is projected from the current remote Omega cancellation_countermodel. Both the arithmetic and ordered source fixture have explicit correspondence theorems.",
+        "prose_vs_code": "The signed residual is zero but the two pointwise defects are -1 and +1, with EGD two. All four adapter axiom sets are empty. Nonnegative weighted Rust cases are supplementary finite execution, not a theorem for arbitrary weights.",
+        "boundaries_and_assumptions": "Supplied Boolean verdicts, finite observations and exact arithmetic. Unit positive weights already refute the implication. Zero weights are additionally tested without dropping observations. No semantic adequacy, empirical prevalence or complete migration is asserted."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Author review; no independent second review is asserted. The exact source conclusion is projected from the current remote Omega cancellation_countermodel. Both ...",
+        "Prose vs code gap: The signed residual is zero but the two pointwise defects are -1 and +1, with EGD two. All four adapter axiom sets are empty. Nonnegative weighted Rust cases ar...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Complete publication migration is a separate obligation; the two root source editions are retained separately.",
+        "[Adversary 2 - Mechanization] No statement about operational evaluator adequacy follows from this formal counterexample."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Remote-main integration remains pending while this and earlier PRs remain unmerged.",
+        "[Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }

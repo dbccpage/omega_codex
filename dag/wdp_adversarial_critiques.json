@@ -4160,7 +4160,7 @@
     },
     "DER-9104": {
       "soundness": "Author review; no independent second review is asserted. The exact source conclusion is projected from the current remote Omega cancellation_countermodel. Both the arithmetic and ordered source fixture have explicit correspondence theorems.",
-      "prose_vs_code": "The signed residual is zero but the two pointwise defects are -1 and +1, with EGD two. All four adapter axiom sets are empty. Nonnegative weighted Rust cases are supplementary finite execution, not a universal weighted theorem.",
+      "prose_vs_code": "The signed residual is zero but the two pointwise defects are -1 and +1, with EGD two. All four adapter axiom sets are empty. Nonnegative weighted Rust cases are supplementary finite execution, not a theorem for arbitrary weights.",
       "boundaries_assumptions": "Supplied Boolean verdicts, finite observations and exact arithmetic. Unit positive weights already refute the implication. Zero weights are additionally tested without dropping observations. No semantic adequacy, empirical prevalence or complete migration is asserted.",
       "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
       "missing_integration": "Integration: Complete publication migration is a separate obligation; the two root source editions are retained separately.",
