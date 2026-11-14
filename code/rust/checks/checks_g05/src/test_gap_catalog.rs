@@ -483,7 +483,11 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                     (
                         "mechanization_assessment",
                         J::s(if adv2_meta_only {
-                            "The checks validate Lean artifacts. Independent executable verification of the result remains open."
+                            if artifacts.g("rust_correspondence").as_str().is_some_and(|note| !note.is_empty()) {
+                                "The checks registered in Codex validate Lean artifacts. The DAG records the separate correspondence evidence and its scope."
+                            } else {
+                                "The checks validate Lean artifacts. Independent executable verification of the result remains open."
+                            }
                         } else if discharged_obligation {
                             "The checked discharge carries the relevant mechanization."
                         } else if supplied_admission && node_checks.is_empty() && !rust {

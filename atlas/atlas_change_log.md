@@ -45,6 +45,10 @@ PR #94 adds DER-363 (two exact rational Rust fixtures, no Lean) and the open pre
 
 DER-349 registers the accountability instances of the fibre criterion. OWE-121 records the outstanding operational and institutional obligations. The Atlas and ledger cover 534 nodes.
 
+## Finite priced-observation correspondence
+
+[DER-340](atlas_claim_ledger.md#der-340) now records OBL-04 as closed for Anomalon's declared finite families and witnesses. The comparison reported 376,306 agreements and zero disagreements, including the fixed-suite Fano witness. All three required Rust mutation classes were detected. [Execution record archived in PR #97](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) · [Pinned Anomalon mutation report](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md#mutations-each-inside-f-each-failed-by-name-and-passed-when-reverted)
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.

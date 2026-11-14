@@ -2179,35 +2179,35 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality....
-- Prose vs code gap: The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search....
+- Prose vs code gap: The local Rust targets check Lean artifacts. The archived Anomalon run compares the Rust solver against Lean on the declared finite families....
 - Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality.
-- *Prose vs Code*: The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search.
-- *Boundaries & Assumptions*: OBL-04 is the remaining independent comparison over the declared finite family. The chord specialization has separate bounded computational evidence.
+- *Prose vs Code*: The local Rust targets check Lean artifacts. The archived Anomalon run compares the Rust solver against Lean on the declared finite families.
+- *Boundaries & Assumptions*: OBL-04 is closed for the declared finite families and witnesses. The Fano witness covers fixed suites only.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: The checks validate Lean artifacts. Independent executable verification of the result remains open.
+- *Mechanization*: The checks registered in Codex validate Lean artifacts. The DAG records the separate correspondence evidence and its scope.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] (1) The independent Rust family oracle remains open under OBL-04.
+- [Adversary 1 - Formal Soundness] (1) Exercise the solver at its state and instrument caps for evidence beyond OBL-04.
 - [Adversary 2 - Mechanization] The current Rust targets bind statement digests and reject selected Lean mutations.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] (1) Compare an independently computed family of fixed and adaptive minima with the Lean outputs.
-- [Adversary 2 - Mechanization] No independent family execution receipt is registered for this node.
+- [Adversary 1 - Formal Soundness] (1) Extend the Fano comparison to adaptive Bellman rows if that scope is added.
+- [Adversary 2 - Mechanization] The archived comparison covers the pinned solver. Later solver revisions would need their own correspondence run.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] (1) Reproduce the declared finite family with explicit state, measurement and price limits.
+- [Adversary 1 - Formal Soundness] (1) A future correspondence run can cover larger instances beyond the declared families.
 - [Adversary 2 - Mechanization] The two-state chord replay is recorded under the specialization.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] (1) The existing Lean mutation suite checks selected changes; any new Rust oracle will need its own controls.
-- [Adversary 2 - Mechanization] An independent generic oracle should exercise infeasibility as well as finite optima.
+- [Adversary 1 - Formal Soundness] (1) Exercise malformed and incorrect certificate rejection separately from solver correspondence.
+- [Adversary 2 - Mechanization] Certificate rejection requires separate negative controls beyond the published solver mutations.
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/priced_observation_digests.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)

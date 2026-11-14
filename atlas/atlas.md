@@ -1191,7 +1191,7 @@ Hide the chord and keep the visible bits and mask fixed. When both hidden comple
 
 For a general finite state set with free reports, required answers, and deterministic measurements that leave the state unchanged, a fixed suite must separate every pair with equal reports and different answers. An adaptive strategy can choose its next read from the results so far. The Bellman recursion gives the minimum worst-case sum of prices among decision trees on each report fiber, with the same feasibility condition as for fixed suites [DER-340].
 
-Anomalon's [archived execution record](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) reports agreement between the Lean evaluator and Rust solver on 376,306 declared instances. Its Fano case covers fixed suites. Acceptance of this external comparison for OBL-04 remains open [DER-340].
+OBL-04 is closed for the declared finite scope. Anomalon's Lean evaluator and Rust solver agreed on all 376,306 declared instances, including all 368,464 in family F. The Fano witness covers fixed suites only. The tie-break, max-to-min, and off-by-one mutations each failed the comparison, and the restored solver passed [DER-340]. [Execution record archived in PR #97](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) · [Pinned Anomalon mutation report](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md#mutations-each-inside-f-each-failed-by-name-and-passed-when-reverted)
 
 ### Certificates: how a minimum is witnessed
 

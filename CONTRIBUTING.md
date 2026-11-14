@@ -156,5 +156,7 @@ receipt, a statement-digest table and a statement-mutation test. Run
 `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --bin priced_observation_digests -- --check` and, with
 `OMEGA_TEST_LEAN_MUTATIONS=1`,
 `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_priced_observation_mutations`.
-It does not authorize OBL-04 (the Rust comparison over the declared family) or the
-report-monotonicity, LP-bound and approximate-decoding parts it lists as not attempted.
+The Lean slice records the OBL-03 work. The
+[DER-340 correspondence record](dag/derivations/03_finite_obstruction/der_340_priced_observation.md#external-obl-04-execution-record)
+records the separate OBL-04 closure for the declared finite scope.
+Report monotonicity, the LP bound and approximate decoding are outside both closures.
