@@ -99,6 +99,8 @@ The checkpoint now classifies 2,405 of 3,360 candidate blob pairs across 2,697 p
 
 The checkpoint now classifies 2,437 of 3,360 candidate blob pairs across 2,729 path pairs. The remaining 923 await adjudication. The [latest batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#event-chain-replay-and-paper-rule-ownership) covers event-chain replay and paper-rule ownership.
 
+The checkpoint now classifies 2,470 of 3,360 candidate blob pairs across 2,762 path pairs. The remaining 890 await adjudication. The [latest batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#symbol-game-action-registry-and-native-dispatch) covers Symbol Game action declarations and native dispatch.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
