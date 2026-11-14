@@ -9336,3 +9336,15 @@ Fix a final candidate, its host-custodied manifest, an effective acceptance, and
 - [Written derivation](../dag/derivations/06_wdp/woland_selected_recheck_verdict/README.md)
 - [Lean source](../lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json)
 - [Rust check](../code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json)
+
+<a id="der-9123"></a>
+
+## DER-9123 · Constructive ordered-field support: explicit comparison and exact product differences
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Under a supplied Lean core linearly ordered field with explicit decidable comparison, 22 theorems establish constructive order conversions, signs of products and inverses, multiplication monotonicity, subtraction identities and exact product-difference quotient decompositions. Six named instances derive equality and strict-order decisions plus associative and commutative operations from those same assumptions. All 28 declarations exclude Classical.choice and sorryAx; actual logical axioms are at most propext and Quot.sound. Independent exact Rust checks cover 49 pairs, 343 triples, 2401 quadruples and 16807 quotient cases over seven rational inputs, including zero and negative boundary controls. Twenty-two altered theorem statements are checked for Lean rejection with a compiling original. This is generic host support motivated by LGGR Volume I F2, not yet a derivative, an interior-optimum theorem, an inhabited rational field adapter, or a construction of the real numbers. The field and its order laws are quantified supplied data, not derived from the initial mark. Quotient identities include zero denominators under the field inverse-zero convention and do not cancel division by zero. F2 remains incomplete; no LGGR deletion is enabled.
+
+- Admission: S0_lean_core_host; explicitly quantified field and lawful decidable order.
+- [Derivation](../dag/derivations/09_information/der_9123_constructive_ordered_field.md), [DAG](../dag/derivation_dag.json), [Lean](../lean4/WitnessedDifference/ConstructiveOrderedField.lean), [receipt](../dag/derivations/09_information/der_9123/evidence/lean.json), [full types](../dag/derivations/09_information/der_9123/evidence/theorem_types.txt).
+- [Rust checks](../code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs), [custody](../dag/derivations/09_information/der_9123/evidence/source_custody.json), [validation](../dag/derivations/09_information/der_9123/evidence/validation.json). F2 is still incomplete.

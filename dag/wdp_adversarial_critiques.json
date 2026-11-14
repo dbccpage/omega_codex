@@ -4346,6 +4346,15 @@
       "missing_integration": "Integration: The model takes live admission and replay as inputs.",
       "missing_e2e": "End-to-End: Live Woland execution remains outside this slice.",
       "missing_mutation": "Mutation: No separate mutation run is recorded."
+    },
+    "DER-9123": {
+      "soundness": "Author review; no independent reviewer asserted. Quantified theorem hypotheses include every field and order law plus decidable comparison. The full theorem and instance dependency audit excludes classical choice.",
+      "prose_vs_code": "Generic algebraic prerequisite only; neither epsilon-delta differentiability nor the published F2 optimum is established by this node. The zero inverse convention is explicit.",
+      "boundaries_assumptions": "The structure is supplied, not generated from the primitive mark. Seven rational inputs give bounded executable checks, not a proof for arbitrary fields.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
+      "missing_integration": "Integration: Construct the rational adapter and connect the later calculus and activation-score derivations.",
+      "missing_e2e": "End-to-End: Complete F2 claim import and remote-main integration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21721,6 +21730,38 @@
       ],
       "missing_mutation_tests": [
         "No separate mutation run is recorded."
+      ]
+    },
+    "DER-9123": {
+      "id": "DER-9123",
+      "code": "CONSTRUCTIVE-ORDERED-FIELD-SUPPORT",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Constructive ordered-field support: explicit comparison and exact product differences",
+      "review_provenance": "Implementation author; no independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 22,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs."
+      ],
+      "missing_integration_tests": [
+        "The inhabited rational host and genuine derivative and interior-optimum proofs are later separate derivations."
+      ],
+      "missing_end_to_end_tests": [
+        "The complete F2 import and remote-main integration remain pending."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs."
       ]
     }
   }

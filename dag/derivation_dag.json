@@ -73,14 +73,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 471 derived results (checked by 9861 constructive Lean 4.33.0 theorems across 354 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 472 derived results (checked by 9883 constructive Lean 4.33.0 theorems across 355 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 561-node derivation DAG is explicitly typed as DERIVED (471), OWED (80), or IMAGINED (10), all 9861 theorems across 354 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 562-node derivation DAG is explicitly typed as DERIVED (472), OWED (80), or IMAGINED (10), all 9883 theorems across 355 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 471,
+      "count": 472,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3640,6 +3640,16 @@
       "theorems_checked": 7,
       "allowed_axioms": [
         "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ConstructiveOrderedField",
+      "source": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "receipt": "dag/derivations/09_information/der_9123/evidence/lean.json",
+      "theorems_checked": 22,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
       ]
     }
   ],
@@ -39555,6 +39565,60 @@
           "dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json"
         ]
       }
+    },
+    {
+      "id": "DER-9123",
+      "code": "CONSTRUCTIVE-ORDERED-FIELD-SUPPORT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Constructive ordered-field support: explicit comparison and exact product differences",
+      "statement": "Under a supplied Lean core linearly ordered field with explicit decidable comparison, 22 theorems establish constructive order conversions, signs of products and inverses, multiplication monotonicity, subtraction identities and exact product-difference quotient decompositions. Six named instances derive equality and strict-order decisions plus associative and commutative operations from those same assumptions. All 28 declarations exclude Classical.choice and sorryAx; actual logical axioms are at most propext and Quot.sound. Independent exact Rust checks cover 49 pairs, 343 triples, 2401 quadruples and 16807 quotient cases over seven rational inputs, including zero and negative boundary controls. Twenty-two altered theorem statements are checked for Lean rejection with a compiling original. This is generic host support motivated by LGGR Volume I F2, not yet a derivative, an interior-optimum theorem, an inhabited rational field adapter, or a construction of the real numbers. The field and its order laws are quantified supplied data, not derived from the initial mark. Quotient identities include zero denominators under the field inverse-zero convention and do not cancel division by zero. F2 remains incomplete; no LGGR deletion is enabled.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+        "lean_module": "WitnessedDifference.ConstructiveOrderedField",
+        "receipt_json": "dag/derivations/09_information/der_9123/evidence/lean.json",
+        "lean_theorems": [
+          "le_of_not_le",
+          "lt_of_not_le",
+          "le_of_not_lt",
+          "lt_of_le_of_ne",
+          "not_lt_of_le",
+          "mul_nonneg",
+          "sub_mul",
+          "mul_sub",
+          "mul_le_right",
+          "mul_le_left",
+          "mul_nonpos_of_nonneg_of_nonpos",
+          "mul_nonpos_of_nonpos_of_nonneg",
+          "mul_nonneg_of_nonpos_of_nonpos",
+          "inv_pos",
+          "sub_add_sub_cancel",
+          "add_sub_add",
+          "product_sub",
+          "product_error",
+          "quotient_add",
+          "quotient_product_sub",
+          "sub_nonpos",
+          "neg_lt_neg"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9123_constructive_ordered_field.md",
+          "dag/derivations/09_information/der_9123/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9123/evidence/validation.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -50327,6 +50391,12 @@
       "to": "DER-371",
       "kind": "derives",
       "note": "Use historical prefix replay and newest eligible pair selection."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9123",
+      "kind": "requires_admission",
+      "note": "Supplied core host and quantified Field/OrderedRing/lawful linear order with explicit DecidableLE; this conditional support does not construct the host or derive it from the initial mark."
     }
   ],
   "admissions_catalog": {

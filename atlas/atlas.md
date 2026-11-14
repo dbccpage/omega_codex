@@ -2216,6 +2216,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9122 · LGGR I E18: global-failure partition and exact source count transport](atlas_claim_ledger.md#der-9122) | DERIVED | Information | Yes |
 | [DER-370 · Woland newest replay pair across successors](atlas_claim_ledger.md#der-370) | DERIVED | Authority and receipts | Yes |
 | [DER-371 · Woland verdict from the selected recheck](atlas_claim_ledger.md#der-371) | DERIVED | Authority and receipts | Yes |
+| [DER-9123 · Constructive ordered-field support: explicit comparison and exact product differences](atlas_claim_ledger.md#der-9123) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2307,3 +2308,5 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I F1: open empirical assessment
 
 F1 remains **EMPIRICAL_OPEN**. Its published prospective protocol includes no benchmark run, and the assessed current remote Omega results do not establish held-out predictive improvement. The [source assessment](../dag/derivations/archive_review/lggr_volume_i_f1/assessment.md) preserves all eight protocol requirements, related finite results, missing evidence and the same-trace target-leakage boundary. The [DAG review checkpoint](../dag/derivation_dag.json) records this assessment without adding a DERIVED node. No Lean proof or Rust experiment result is claimed; LGGR deletion remains disabled.
+
+The ordered-field support for LGGR Volume I F2 is a generic analysis prerequisite [DER-9123]. Its 22 lemmas and six instances use explicitly supplied field/order laws and decidable comparison, without classical choice. Exact rational Rust checks and source-bound proof receipts accompany it. It belongs to Outside models and analysis; the derivative and interior-optimum claim remain pending separate derivations. See [the derivation](../dag/derivations/09_information/der_9123_constructive_ordered_field.md).

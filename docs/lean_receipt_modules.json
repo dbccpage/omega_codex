@@ -4043,6 +4043,18 @@
         "WitnessedDifference.WolandSuccessorRecheck"
       ],
       "receipt": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ConstructiveOrderedField",
+      "namespace": "WitnessedDifference.ConstructiveOrderedField.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Grind"
+      ],
+      "receipt": "dag/derivations/09_information/der_9123/evidence/lean.json"
     }
   ]
 }
