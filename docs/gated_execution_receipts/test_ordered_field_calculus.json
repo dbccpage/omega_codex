@@ -1,0 +1,44 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+  "nodes": [
+    "DER-9125"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_ordered_field_calculus",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "db449e0f6f9a3fc724e8dc599bc2ce8e6df723db",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-14T21:59:13+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs": "ed03fa0cbb1a0765b62c5cebd08158323ce66c2b79d41fd77529de96c3f48652",
+    "dag/derivations/09_information/der_9125/evidence/lean.json": "47dd3ed8e8ded2173e7ed0a2788cbc42d8da323ed3d5befd966d1dd9db6ca1d5",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/OrderedFieldCalculus.lean": "ad0576a77cd0e304862f27a21023ae9257c1f5d670868fa8b6001b44e47001ff"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

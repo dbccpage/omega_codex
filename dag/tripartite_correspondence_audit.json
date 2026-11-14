@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 563 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 456 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 564 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 457 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 456 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 243 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 457 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 244 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 563,
-    "perfected_count": 456,
+    "total_nodes": 564,
+    "perfected_count": 457,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 101,
     "bucket_counts": {
-      "DERIVED": 473,
+      "DERIVED": 474,
       "OWED": 80,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 471,
+      "lean_verified": 472,
       "lean_partial": 3,
       "lean_missing": 89,
-      "checks_present": 474,
+      "checks_present": 475,
       "checks_missing": 89,
-      "gated_nodes": 184,
-      "gated_execution_verified": 40,
+      "gated_nodes": 185,
+      "gated_execution_verified": 41,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 243,
-      "prose_documented": 563,
+      "rust_mechanized": 244,
+      "prose_documented": 564,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 473
+      "nodes_with_ungated_checks": 474
     },
-    "lean_formalized_total_theorems": 9894,
-    "lean_formalized_total_modules": 356,
-    "unique_rust_checks": 295,
-    "nodes_with_rust_checks_count": 474,
+    "lean_formalized_total_theorems": 9939,
+    "lean_formalized_total_modules": 357,
+    "unique_rust_checks": 296,
+    "nodes_with_rust_checks_count": 475,
     "rust_verified": true,
-    "rust_files_present": 766,
-    "rust_mechanized_nodes_count": 243
+    "rust_files_present": 768,
+    "rust_mechanized_nodes_count": 244
   },
   "perfected_nodes": [
     "DER-52",
@@ -508,7 +508,8 @@
     "DER-370",
     "DER-371",
     "DER-9123",
-    "DER-9124"
+    "DER-9124",
+    "DER-9125"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -58687,6 +58688,146 @@
             "dag/derivations/09_information/der_9124/evidence/source_custody.json",
             "dag/derivations/09_information/der_9124/evidence/validation.json",
             "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9125",
+      "code": "CONSTRUCTIVE-ORDERED-FIELD-CALCULUS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Constructive ordered-field calculus: product derivatives and necessary interior stationarity",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.OrderedFieldCalculus",
+          "source_file": "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+          "receipt_file": "dag/derivations/09_information/der_9125/evidence/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 45,
+          "theorems": [
+            "abs_nonneg",
+            "abs_zero",
+            "abs_eq_self",
+            "le_abs",
+            "neg_abs_le",
+            "abs_neg",
+            "abs_pos",
+            "ne_zero_of_abs_pos",
+            "abs_add",
+            "abs_eq_neg",
+            "abs_mul",
+            "common_radius",
+            "half_positive",
+            "scale_positive",
+            "tends_const",
+            "tends_id",
+            "tends_congr",
+            "tends_zero_add",
+            "tends_zero_mul_const",
+            "tends_zero_mul",
+            "sub_zero",
+            "tends_iff_zero",
+            "tends_add",
+            "tends_mul",
+            "tends_neg",
+            "tends_sub",
+            "quotient_cancel",
+            "deriv_const",
+            "deriv_id",
+            "deriv_add",
+            "deriv_neg",
+            "deriv_sub",
+            "deriv_continuous",
+            "deriv_mul",
+            "abs_lt_bounds",
+            "fermat_max",
+            "fermat_min",
+            "interior_radius",
+            "deriv_within_unit",
+            "interior_deriv",
+            "interior_max",
+            "interior_min",
+            "endpoint_max_nonstationary",
+            "rational_host_example",
+            "polynomial_derivative"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+              "commit": "db449e0f6f9a3fc724e8dc599bc2ce8e6df723db",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_ordered_field_calculus.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 4
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/ordered_field_calculus.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/09_information/der_9125_ordered_field_calculus.md",
+            "dag/derivations/09_information/der_9125/evidence/source_custody.json",
+            "dag/derivations/09_information/der_9125/evidence/validation.json",
+            "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean"
           ],
           "research_map_refs": [
             "N29"

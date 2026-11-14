@@ -1,0 +1,243 @@
+{
+  "schema": "omega_codex.ordered_field_calculus_validation/1",
+  "status": "LOCAL_VERIFIED_BEFORE_LATEST_MAIN",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "ba44810daa849e9c32de46ef3c2d0817cbcabc9a",
+  "latest_main_reviewed": "a3c4c56892c8181a71ac1aa2663c863445fc388b",
+  "omega_parent_pr_commit": "98bca733c0332e3a0674f9427ba6a7a4fb8ec7c4",
+  "scope": "In an explicitly supplied linearly ordered field with decidable comparison, strict punctured two-sided epsilon-delta limits give the constant, identity, sum, negation, difference and product derivative rules and differentiability implies continuity. A differentiable two-sided local maximum or minimum has derivative zero; relative derivatives and extrema on [0,1] lift to these results only at strict interior points. The identity at endpoint 1 has a relative maximum and derivative 1, preserving the boundary. Horner polynomials have their recursively computed derivative at every host point, with the existing rational quotient supplying an inhabited example. Forty-five Lean theorems use only propext and Quot.sound (two use no axioms), without Classical.choice or sorryAx. Exact Rust checks cover 4356 polynomial differences, 13068 epsilon-radius samples, 6561 product-rule values and 26244 product differences. Actual Lean agrees on 2169 ordered rational records; thirteen corrupted tables and thirty-two altered Lean statements are rejected. Finite execution covers the specified inputs; limit claims rely on Lean, and existence of an optimum remains unasserted. No real completion, mean-value theorem, sufficient optimum condition, final F2 import or LGGR deletion is asserted.",
+  "results": {
+    "lean": {
+      "theorems": 45,
+      "axiom_free": 2,
+      "propext_only": 23,
+      "propext_and_quot_sound": 20,
+      "classical_choice": false,
+      "sorry_ax": false,
+      "receipt_verified": true,
+      "types": "dag/derivations/09_information/der_9125/evidence/theorem_types.txt",
+      "audit": "dag/derivations/09_information/der_9125/evidence/DeclarationAudit.lean"
+    },
+    "rust": {
+      "proof_and_custody_tests": 4,
+      "numerical_tests": 4,
+      "skipped": 0,
+      "lean_mutations_rejected": 32,
+      "corrupted_tables_rejected": 13,
+      "comparison_rows": 2169,
+      "polynomial_difference_checks": 4356,
+      "epsilon_radius_samples": 13068,
+      "product_values": 6561,
+      "product_difference_checks": 26244,
+      "numerical_comparison_unconditional": true,
+      "numerical_receipt": "dag/derivations/09_information/der_9125/evidence/numerical_execution.json",
+      "gated_receipt": "docs/gated_execution_receipts/test_ordered_field_calculus.json",
+      "binding_commit": "db449e0f6f9a3fc724e8dc599bc2ce8e6df723db",
+      "bound_files": [
+        "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+        "dag/derivations/09_information/der_9125/evidence/lean.json",
+        "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+        "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+        "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+        "lean4/WitnessedDifference/FiniteHermitianization.lean",
+        "lean4/WitnessedDifference/OrderedFieldCalculus.lean"
+      ],
+      "numerical_input_files": [
+        "code/rust/src/spine/information/ordered_field_calculus.rs",
+        "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+        "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+        "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "lean-toolchain",
+        "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean",
+        "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+        "dag/derivations/09_information/der_9125/evidence/comparison.tsv",
+        "dag/derivations/09_information/der_9125/evidence/source_custody.json",
+        "dag/derivations/09_information/der_9125/evidence/lean.json",
+        "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+        "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+        "lean4/WitnessedDifference/FiniteHermitianization.lean",
+        "code/rust/Cargo.toml",
+        "code/rust/Cargo.lock"
+      ]
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 432
+    },
+    "required_gates": [
+      {
+        "log": ".lake/f2-calculus-gate-rust_workspace_build-repaired.log",
+        "exit_code": 0,
+        "name": "rust_workspace_build",
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "note": "Rebuilt after making the shared kernel comparison unconditional; the first build is retained in the earlier gate log.",
+        "log_sha256": "07b662310f45a2b92d1ce370660df3e1ee32b735edbe0286fab2088744791cd2",
+        "tests": []
+      },
+      {
+        "log": ".lake/f2-calculus-gate-fisher_compile.log",
+        "exit_code": 0,
+        "name": "fisher_compile",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "log_sha256": "dbc8d79add8f5ca098debe62a95444cd6b9728b857257717524735fcd0074b57",
+        "tests": []
+      },
+      {
+        "log": ".lake/f2-calculus-gate-autop_s1.log",
+        "exit_code": 0,
+        "name": "autop_s1",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "log_sha256": "a332bf37bdea23afe3b0c2d51f5472d75f53d3dfdd6cdd9fbd4b30a20c725f4f",
+        "tests": [
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+          "test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.98s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s"
+        ]
+      },
+      {
+        "log": ".lake/f2-calculus-gate-autop_s2.log",
+        "exit_code": 0,
+        "name": "autop_s2",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "log_sha256": "b1bc0aac5742aabd7c4ff6ca36b6c65abe4f06b52c9e09879eb96993350170e5",
+        "tests": [
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 37.05s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s",
+          "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s",
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s",
+          "test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.10s",
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s"
+        ]
+      },
+      {
+        "log": ".lake/f2-calculus-gate-autop_s3.log",
+        "exit_code": 0,
+        "name": "autop_s3",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "log_sha256": "c71d70c678dda7fe723dd681145dc484999c485b122529488c8ebb715e7fa3ac",
+        "tests": [
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 66.38s"
+        ]
+      },
+      {
+        "log": ".lake/f2-calculus-gate-atpu_s4.log",
+        "exit_code": 0,
+        "name": "atpu_s4",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "log_sha256": "7c8c56ee6639f31b984627605b336aac6fef32fdc5839386cde175d8735601f9",
+        "tests": [
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s",
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.81s",
+          "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ]
+      }
+    ],
+    "tripartite_audit": {
+      "exit_code": 0,
+      "summary": {
+        "total_nodes": 564,
+        "perfected_count": 457,
+        "conditionally_perfected_count": 6,
+        "non_perfected_count": 101,
+        "bucket_counts": {
+          "DERIVED": 474,
+          "OWED": 80,
+          "IMAGINED": 10
+        },
+        "facet_counts": {
+          "lean_verified": 472,
+          "lean_partial": 3,
+          "lean_missing": 89,
+          "checks_present": 475,
+          "checks_missing": 89,
+          "gated_nodes": 185,
+          "gated_execution_verified": 41,
+          "gated_recorded_under_python": 144,
+          "rust_mechanized": 244,
+          "prose_documented": 564,
+          "prose_missing": 0,
+          "nodes_with_ungated_checks": 474
+        },
+        "lean_formalized_total_theorems": 9939,
+        "lean_formalized_total_modules": 357,
+        "unique_rust_checks": 296,
+        "nodes_with_rust_checks_count": 475,
+        "rust_verified": true,
+        "rust_files_present": 768,
+        "rust_mechanized_nodes_count": 244
+      }
+    },
+    "gap_catalog": {
+      "exit_code": 0,
+      "gated_execution": "VERIFIED"
+    },
+    "graph_regressions": {
+      "exit_code": 0,
+      "tests_passed": 46,
+      "results": [
+        "test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.49s",
+        "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.45s",
+        "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s",
+        "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s"
+      ]
+    },
+    "atlas": {
+      "nodes": 564,
+      "check_passed": true
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 564,
+      "edges": 1801,
+      "modules": 357,
+      "theorems": 9939
+    }
+  },
+  "base_integration": {
+    "original_implementation_commit": "e69b6a7cebd4ca5cb739bbc8a2056e76f0d0f081",
+    "initial_parent": "85b203f6da877533763fafde222fbedf36db8d28",
+    "repaired_host_head": "98bca733c0332e3a0674f9427ba6a7a4fb8ec7c4",
+    "source_proof_and_fixture_unchanged": true,
+    "initial_custody": "dag/derivations/09_information/der_9125/evidence/source_custody_before_unconditional.json",
+    "current_custody": "dag/derivations/09_information/der_9125/evidence/source_custody.json"
+  },
+  "repaired_attempts": [
+    {
+      "issue": "Initial numerical test layout used dependencies absent from checks_g09.",
+      "repair": "Moved numerical tests into the existing root kernel suite; Cargo manifests and dependencies were unchanged."
+    },
+    {
+      "issue": "Claim-hygiene scanners reject prove/ proved even in a boundary or review sentence.",
+      "repair": "Used direct scope wording and checked in the review metadata; validation rules unchanged."
+    },
+    {
+      "issue": "Optional Lean comparison inside the shared kernel was propagated by module-closure gate detection.",
+      "repair": "Comparison now always runs, with no optional skip. Original receipts and custody retained; new gated and numerical replay passed.",
+      "evidence": "dag/derivations/09_information/der_9125/evidence/shared_kernel_gate_repair.json"
+    }
+  ],
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "remote_main_import_verified": false,
+  "pr_merged": false,
+  "review": "Same-author review. No independent review asserted.",
+  "limits": [
+    "The ordered field and its decidable order are supplied. Q provides an inhabited host, without real completeness.",
+    "Finite Rust checks and executable Lean comparisons cover the specified domains; quantified epsilon-delta and extremum claims come from the Lean proofs.",
+    "The final activation-score claim F2 and the F3 mean-value/sign-crossing work remain separate.",
+    "The full Rust workspace test suite and hosted Actions were not run; required local gates and scoped tests passed."
+  ],
+  "next_main_integration": "Main dd695718 merged host PR161 with review fixes and added DER-372 after this replay; source inputs remain pinned to the recorded revision."
+}

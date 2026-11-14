@@ -1,0 +1,1 @@
+ORDERED CALCULUS VERIFIED: 1440 polynomial quotient rows and 729 product rows

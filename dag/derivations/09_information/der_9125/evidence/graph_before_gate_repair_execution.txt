@@ -1,0 +1,125 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g07)
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g03)
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g05)
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 1m 34s
+     Running tests\test_derivation_dag.rs (code\rust\target\debug\deps\test_derivation_dag-4c1232841d7393fa.exe)
+
+running 22 tests
+test derived_node_without_executable_artifacts_fails_closed ... ok
+test missing_lean_module_fails_closed ... ok
+test derived_without_s0_host_admission_fails_closed ... ok
+test missing_theorem_in_receipt_fails_closed ... ok
+test tfq_0609_conditional_short_time_bound_binding ... ok
+test three_digit_node_references_are_validated ... ok
+test missing_research_map_ref_fails_closed ... ok
+test dangling_node_id_reference_in_statement_fails_closed ... ok
+test bucket_count_mismatch_fails_closed ... ok
+test derived_conditionally_without_bridge_provider_fails_closed ... ok
+test removing_single_requires_admission_edge_with_compensating_edge_fails_closed ... ok
+test removing_all_requires_admission_edges_fails_closed ... ok
+test missing_artifact_files_fail_closed ... ok
+test cycle_detection_fails_closed ... ok
+test wrong_existing_lean_file_fails_closed ... ok
+test canonical_dag_validates ... ok
+test wrong_lean_module_fails_closed ... ok
+test unresolved_admission_identifier_fails_closed ... ok
+test unreferenced_theorem_in_module_fails_closed ... ok
+test self_loop_and_duplicate_edge_fail_closed ... ok
+test epistemic_ordering_violations_fail_closed ... ok
+test claim_hygiene_violations_fail_closed ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.20s
+
+     Running tests\test_test_gap_catalog.rs (code\rust\target\debug\deps\test_test_gap_catalog-7e23e65727374d07.exe)
+
+running 13 tests
+test artifacts_exist_and_non_empty ... ok
+test forbidden_term_scanner_matches_whole_words_only ... ok
+test key_vulnerabilities_populated ... ok
+test top_level_metadata ... ok
+test systemic_vulnerabilities_coverage ... ok
+test all_gap_categories_contain_valid_items_or_execution_evidence ... ok
+test node_schema_completeness ... ok
+test both_adversaries_represented_in_test_categories ... ok
+test adversary_critique_text_non_empty ... ok
+test covers_all_derivation_dag_nodes ... ok
+test census_summary_arithmetic_consistency ... ok
+test claim_hygiene_across_markdown_catalog ... ok
+test claim_hygiene_across_json_catalog ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.18s
+
+     Running tests\test_dag_scope_counts.rs (code\rust\target\debug\deps\test_dag_scope_counts-fbbbfaa242032f4a.exe)
+
+running 5 tests
+test readme_conditional_list ... ok
+test buckets_block ... ok
+test claim_hygiene_scope ... ok
+test readme_conditional_bridges ... ok
+test readme_summary ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests\test_tripartite_correspondence_audit.rs (code\rust\target\debug\deps\test_tripartite_correspondence_audit-b8bff4f92ab9f549.exe)
+
+running 6 tests
+test non_perfected_derived_baseline ... FAILED
+test conditional_nodes_exact_enumeration ... FAILED
+test schema_and_summary_totals ... FAILED
+test perfected_nodes_have_all_facets_and_zero_bridge_dependencies ... ok
+test node_set_parity_with_dag ... FAILED
+test claim_hygiene_zero_forbidden_words ... ok
+
+failures:
+
+---- non_perfected_derived_baseline stdout ----
+
+thread 'non_perfected_derived_baseline' (33196) panicked at checks\checks_g09\tests\test_tripartite_correspondence_audit.rs:113:5:
+assertion `left == right` failed
+  left: ["DER-52", "DER-02", "DER-03", "DER-04", "DER-05", "DER-07", "DER-08", "DER-10", "DER-11", "DER-13", "DER-14", "DER-19", "DER-20", "DER-21", "DER-24", "DER-26", "DER-45", "DER-46", "DER-69", "DER-83", "DER-84", "DER-85", "DER-77", "DER-78", "DER-79", "DER-80", "DER-81", "DER-82", "TFQ-0537", "TFQ-0538", "TFQ-0552", "TFQ-0553", "TFQ-0536", "TFQ-0452", "TFQ-0453", "TFQ-0381", "TFQ-0627", "TFQ-0630", "TFQ-0631", "TFQ-0646", "TFQ-0691", "TFQ-0700", "TFQ-0702", "DER-86", "DER-87", "DER-88", "DER-90", "DER-97", "DER-98", "DER-99", "DER-100", "DER-101", "DER-102", "DER-103", "DER-104", "DER-109", "DER-110", "DER-111", "DER-112", "DER-117", "DER-119", "DER-122", "DER-124", "DER-125", "DER-138", "DER-140", "DER-144", "DER-148", "DER-151", "DER-152", "DER-153", "DER-154", "DER-157", "DER-160", "DER-166", "DER-167", "DER-171", "DER-183", "DER-184", "DER-185", "DER-330", "DER-209", "DER-213", "DER-219", "DER-252", "DER-331", "DER-335", "DER-333", "DER-336", "DER-501", "DER-502", "DER-400", "DER-401", "DER-402", "DER-403", "DER-340", "DER-346", "DER-362", "DER-363", "DER-364", "DER-349", "DER-9101", "DER-9102", "DER-9103", "DER-9104", "DER-9105", "DER-9106", "DER-9107", "DER-9108", "DER-9109", "DER-9110", "DER-9111", "DER-9112", "DER-9113", "DER-9114", "DER-9115", "DER-9116", "DER-9117", "DER-9118", "DER-9119", "DER-9120", "DER-9121", "DER-9122", "DER-9125"]
+ right: ["DER-07", "DER-08", "DER-10", "DER-11", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24", "DER-340", "DER-363"]
+
+---- conditional_nodes_exact_enumeration stdout ----
+
+thread 'conditional_nodes_exact_enumeration' (2464) panicked at checks\checks_g09\tests\test_tripartite_correspondence_audit.rs:98:5:
+assertion `left == right` failed
+  left: {"DER-12", "DER-188", "DER-191", "DER-22", "DER-23"}
+ right: {"DER-12", "DER-188", "DER-191", "DER-22", "DER-23", "DER-82"}
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- schema_and_summary_totals stdout ----
+
+thread 'schema_and_summary_totals' (7844) panicked at checks\checks_g09\tests\test_tripartite_correspondence_audit.rs:55:5:
+assertion `left == right` failed
+  left: Number(345)
+ right: 457
+
+---- node_set_parity_with_dag stdout ----
+
+thread 'node_set_parity_with_dag' (2028) panicked at checks\checks_g09\tests\test_tripartite_correspondence_audit.rs:84:5:
+assertion `left == right` failed
+  left: 345
+ right: 457
+
+
+failures:
+    conditional_nodes_exact_enumeration
+    node_set_parity_with_dag
+    non_perfected_derived_baseline
+    schema_and_summary_totals
+
+test result: FAILED. 2 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+error: test failed, to rerun pass `-p checks_g09 --test test_tripartite_correspondence_audit`

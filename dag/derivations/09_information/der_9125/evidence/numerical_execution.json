@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.ordered_field_calculus_comparison/1",
-  "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information ordered_field_calculus::tests:: -- --nocapture --test-threads=1",
+  "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information ordered_field_calculus::tests:: -- --nocapture --test-threads=1",
   "exit_code": 0,
   "tests_passed": 4,
   "skipped": 0,
@@ -16,7 +16,7 @@
   "product_difference_checks": 26244,
   "rejected_corrupted_tables": 13,
   "source_hashes": {
-    "code/rust/src/spine/information/ordered_field_calculus.rs": "205c942143f95416bc6d706db7fb72c4ee8182eca7f3f8a09d4a785a1c05bdff",
+    "code/rust/src/spine/information/ordered_field_calculus.rs": "5e4c5033b47e516bc451072a4d2a920010d9230834c6a185c6af7c1c8105594d",
     "lean4/WitnessedDifference/OrderedFieldCalculus.lean": "ad0576a77cd0e304862f27a21023ae9257c1f5d670868fa8b6001b44e47001ff",
     "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
     "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
@@ -24,9 +24,31 @@
     "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean": "9303e9f3073e0d87f4bcc04e522e3a85cae4766e05a4ba9a6ec8699bf188aab8",
     "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
     "dag/derivations/09_information/der_9125/evidence/comparison.tsv": "6e9456bae73e45f29176506ac5ae07e126152c960ee531604a54ac86134d84e7",
-    "dag/derivations/09_information/der_9125/evidence/source_custody.json": "f0fde982801bce528c6d7fedff72fb4a96c8801c9d0a48a543d94e2df25e0bc9"
+    "dag/derivations/09_information/der_9125/evidence/source_custody.json": "c422dad55aa283fb970da50460f802e3cb22aefb3fbec9e6e6e6420ec299db98",
+    "dag/derivations/09_information/der_9125/evidence/lean.json": "47dd3ed8e8ded2173e7ed0a2788cbc42d8da323ed3d5befd966d1dd9db6ca1d5",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "code/rust/Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4"
   },
-  "log": "dag/derivations/09_information/der_9125/evidence/numerical_initial_execution.txt",
-  "log_sha256": "c6ae7349084ae75b3587165e55d5dbba3dc26a785627cb5b2227db393e298231",
-  "scope": "Finite exact execution with actual Lean comparison. Quantified limits and Fermat are proved in Lean; real completeness, final F2 import and LGGR deletion remain unasserted."
+  "log": "dag/derivations/09_information/der_9125/evidence/numerical_final_execution.txt",
+  "log_sha256": "a14f673e72c34e138c38c25be0c340a835af09e920875a97542a41a7bcbd1fe9",
+  "scope": "Finite exact execution with actual Lean comparison. Quantified limits and Fermat are proved in Lean; real completeness, final F2 import and LGGR deletion remain unasserted.",
+  "initial_record": "dag/derivations/09_information/der_9125/evidence/initial_numerical_execution.json",
+  "binding_commit": "db449e0f6f9a3fc724e8dc599bc2ce8e6df723db",
+  "rustc_version": "1.99.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "boundary": "The receipt binds the named mathematical sources, oracle, exact table, custody, Rust kernel and dependency pins. It does not certify every workspace file or turn a bounded numerical check into a quantified limit proof.",
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "unset; numerical Lean comparison is unconditional"
+  },
+  "prior_optional_record": "dag/derivations/09_information/der_9125/evidence/numerical_before_unconditional_execution.json",
+  "direct_lean_replay": {
+    "command": "lake env lean --run dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean dag/derivations/09_information/der_9125/evidence/comparison.tsv",
+    "exit_code": 0,
+    "output": "dag/derivations/09_information/der_9125/evidence/oracle_execution.txt",
+    "output_sha256": "82cea092ff9df4f0dd66e5cd5c2344e7b79dbf3dff89ab5b6248931745eae4df",
+    "scope": "Oracle and fixture bytes unchanged by the optional-gate repair; the fresh unconditional numerical suite also executed this oracle."
+  }
 }

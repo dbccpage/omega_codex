@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 563 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T21:24:12.288376+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 564 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T22:06:35.582638+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 563 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 564 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 563,
-    "perfected_nodes": 456,
+    "total_nodes_audited": 564,
+    "perfected_nodes": 457,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 101,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2350,
-    "total_missing_integration_tests": 1923,
-    "total_missing_end_to_end_tests": 1893,
-    "total_missing_mutation_tests": 1957,
-    "total_missing_test_items": 8123,
-    "existing_tests_with_sufficient_execution_evidence": 131,
+    "total_missing_unit_tests": 2352,
+    "total_missing_integration_tests": 1925,
+    "total_missing_end_to_end_tests": 1895,
+    "total_missing_mutation_tests": 1959,
+    "total_missing_test_items": 8131,
+    "existing_tests_with_sufficient_execution_evidence": 135,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
@@ -35905,7 +35905,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -35916,7 +35916,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -35978,7 +35978,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -35989,7 +35989,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -36029,6 +36029,86 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
+    "DER-9125": {
+      "id": "DER-9125",
+      "code": "CONSTRUCTIVE-ORDERED-FIELD-CALCULUS",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Constructive ordered-field calculus: product derivatives and necessary interior stationarity",
+      "current_coverage": {
+        "lean_theorems_count": 45,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Author review only; no independent reviewer asserted. Strict punctured epsilon-delta definitions support product derivatives and the two-sided Fermat sign contradiction. Supplied field/order laws and decidable comparison are explicit.",
+        "prose_vs_code": "The proof is quantified over the declared host. Rational execution is bounded evidence and is not a real completion or the final activation-score claim.",
+        "boundaries_and_assumptions": "Strict interior hypotheses are needed to turn relative interval extrema into two-sided extrema. Endpoint identity, cubic stationarity and absolute-value one-sided slopes are controls; stationarity alone is not optimality."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Author review only; no independent reviewer asserted. Strict punctured epsilon-delta definitions support product derivatives and the two-sided Fermat sign contr...",
+        "Prose vs code gap: The proof is quantified over the declared host. Rational execution is bounded evidence and is not a real completion or the final activation-score claim....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Run code/rust/tests/spine/information.rs with ordered_field_calculus::tests:: filter.",
+        "[Adversary 2 - Mechanization] Run code/rust/tests/spine/information.rs with ordered_field_calculus::tests:: filter."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Apply the checked product and interior-extremum rules to the published F2 score in the next derivation.",
+        "[Adversary 2 - Mechanization] Connect the generic calculus to the source activation score in DER-9126."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Complete F2 import and remote-main integration remain pending.",
+        "[Adversary 2 - Mechanization] Complete F2 import and remote-main integration remain pending."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Run the executable Lean comparison and corrupted tables.",
+        "[Adversary 2 - Mechanization] Run the actual Lean comparison with its thirteen corrupted tables."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }

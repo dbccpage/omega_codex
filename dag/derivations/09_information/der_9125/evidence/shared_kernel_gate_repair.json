@@ -59,5 +59,60 @@
   },
   "repair": "The calculus numerical comparison is now unconditional, so a normal numerical test run executes Lean. No scanner or validation rule changed. Original custody and numerical records are preserved with the prior binding commit.",
   "current_node_status_probe": "gated_execution status --node DER-9125 reports VERIFIED with only its real-Lean mutation check gated.",
-  "post_repair_audit_pending": true
+  "post_repair_audit_pending": false,
+  "repair_commit": "db449e0f6f9a3fc724e8dc599bc2ce8e6df723db",
+  "expected_post_repair_summary": {
+    "total_nodes": 564,
+    "perfected_count": 457,
+    "conditionally_perfected_count": 6,
+    "non_perfected_count": 101,
+    "gated_nodes": 185,
+    "gated_execution_verified": 41
+  },
+  "failed_graph_log": {
+    "path": "dag/derivations/09_information/der_9125/evidence/graph_before_gate_repair_execution.txt",
+    "sha256": "9b705247b0c3276968a28bab38836fa5fd74d26ee77eb6b2582ac06b76c55dc0"
+  },
+  "post_repair_audit": {
+    "total_nodes": 564,
+    "perfected_count": 457,
+    "conditionally_perfected_count": 6,
+    "non_perfected_count": 101,
+    "bucket_counts": {
+      "DERIVED": 474,
+      "OWED": 80,
+      "IMAGINED": 10
+    },
+    "facet_counts": {
+      "lean_verified": 472,
+      "lean_partial": 3,
+      "lean_missing": 89,
+      "checks_present": 475,
+      "checks_missing": 89,
+      "gated_nodes": 185,
+      "gated_execution_verified": 41,
+      "gated_recorded_under_python": 144,
+      "rust_mechanized": 244,
+      "prose_documented": 564,
+      "prose_missing": 0,
+      "nodes_with_ungated_checks": 474
+    },
+    "lean_formalized_total_theorems": 9939,
+    "lean_formalized_total_modules": 357,
+    "unique_rust_checks": 296,
+    "nodes_with_rust_checks_count": 475,
+    "rust_verified": true,
+    "rust_files_present": 768,
+    "rust_mechanized_nodes_count": 244
+  },
+  "graph_regressions": {
+    "exit_code": 0,
+    "tests_passed": 46,
+    "results": [
+      "test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.49s",
+      "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.45s",
+      "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s",
+      "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s"
+    ]
+  }
 }
