@@ -553,8 +553,11 @@ roots = [
 name = "SideRecordMinimum"
 srcDir = "lean4"
 
-# Codex spine rung 5 (DER-600); core only, no Mathlib.
+# Codex spine rung 5 (DER-600) + package composition (HYP-A-M2); core only.
 [[lean_lib]]
 name = "OmegaCodexPresentation"
 srcDir = "lean4"
-roots = ["OmegaCodex.Presentation"]
+roots = [
+  "OmegaCodex.Presentation",
+  "OmegaCodex.WitnessedPackageComposition"
+]
