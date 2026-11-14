@@ -22,23 +22,27 @@
   ],
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
   "recorded": {
-    "date": "2026-11-13",
-    "on_top_of_commit": "c4e436bbd2b594bb2ff5d3256e6443208210f03e",
+    "date": "2026-11-14",
+    "on_top_of_commit": "d7c2964ef936a5a4d3e03c2bc0e0de2010e8cb5c",
     "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
       "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
       "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
     ],
-    "environment": "Windows; CARGO_INCREMENTAL=0; CARGO_PROFILE_DEV_DEBUG=0; CARGO_PROFILE_TEST_DEBUG=0; CARGO_PROFILE_RELEASE_DEBUG=0; committed-byte sources",
+    "environment": "Windows, committed-byte isolated checkout, pinned workspace lockfile, offline cached dependencies.",
     "exit_status": {
       "debug": 0,
       "release": 0
     },
-    "note": "Four kernel targets passed in both debug and release after the workspace manifest changed. The six hashes bind the named files."
+    "tests_passed": {
+      "debug": 9,
+      "release": 9
+    },
+    "note": "The AutoP S2 integration on baseline a7b2c3c changed the workspace manifest without refreshing this six-file receipt. B2 does not change those six files. Replayed exactly the four named targets in both profiles and refreshed the existing source binding. This receipt still does not certify all Rust modules or B2; B2 has its own checks and direct comparison."
   },
   "supersedes": {
-    "path": "docs/rust_kernels_verification_history/at_c4e436bb_pre_refresh.json",
+    "path": "docs/rust_kernels_verification_history/pr107_pre_b2_manifest.json",
     "sha256": "dae3489dd681abe0f775858f6e3b71261137ffd18e6152cec87007039e127485",
-    "why": "AutoP S2 and fixed-basis fit registrations changed Cargo.toml. The same four kernel targets passed in debug and release."
+    "why": "Preserve the inherited receipt verbatim; bind the replayed four-target results to the actual post-AutoP-S2 Cargo.toml."
   }
 }

@@ -4060,6 +4060,24 @@
       "missing_mutation": "Mutation: (1) Reclassify OWE-119 as DERIVED without Lean theorems or Rust checks; verify DAG validation fails closed."
     },
     "DER-364": {
+      "soundness": "Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom sets. The five supplied rows and the declared Boolean verdicts are inputs, not measured frequencies.",
+      "prose_vs_code": "The copied count proofs are transported through definitional equalities, then Rat.ext supplies the four canonical rational values. Rust independently counts contingency cells and compares every row and rate with executable Lean.",
+      "boundaries_assumptions": "Host logic, Bool, Int, List, Rat and the ordered five-row sample are admitted. No arbitrary weighted path, empirical, population or whole-publication migration result is asserted. Original sources remain unchanged.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+      "missing_integration": "Integration: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+      "missing_e2e": "End-to-End: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+    },
+    "DER-365": {
+      "soundness": "Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom sets. The five supplied rows and the declared Boolean verdicts are inputs, not measured frequencies.",
+      "prose_vs_code": "The complete original leaf is retained byte for byte. Its two B1 declarations are registered to preserve the leaf whole; the active fixture adapter and independent numerical comparison are owned by DER-364.",
+      "boundaries_assumptions": "Host logic, Bool, Int, List, Rat and the ordered five-row sample are admitted. No arbitrary weighted path, empirical, population or whole-publication migration result is asserted. Original sources remain unchanged.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+      "missing_integration": "Integration: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+      "missing_e2e": "End-to-End: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+    },
+    "DER-366": {
       "soundness": "Local coverage review. Three theorem statements reduce over finite tables. The general conditional gate theorem still fixes the two-action codomain and an intact gate.",
       "prose_vs_code": "The Lean module checks claim labels and request decisions. The 43,046,721-policy census and cost comparisons are Rust evidence.",
       "boundaries_assumptions": "The external grant is a separate input whose validity is supplied. The theorem reasons about execution under the declared policy.",
@@ -20355,6 +20373,73 @@
     },
     "DER-364": {
       "id": "DER-364",
+      "code": "LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I B2: exact five-trace fixture with reused source proofs and rational rates",
+      "review_provenance": "Same author, integration perspective; this schema label does not assert an independent reviewer.",
+      "current_coverage": {
+        "lean_theorems_count": 15,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_five_trace.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ],
+      "missing_integration_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ],
+      "missing_end_to_end_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ]
+    },
+    "DER-365": {
+      "id": "DER-365",
+      "code": "LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I source leaf: retained Boolean witness and exact five-trace count proofs",
+      "review_provenance": "Same author, integration perspective; this schema label does not assert an independent reviewer.",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ],
+      "missing_integration_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ],
+      "missing_end_to_end_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ]
+    },
+    "DER-366": {
+      "id": "DER-366",
       "code": "WDP-OBSERVER-READOUT",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",

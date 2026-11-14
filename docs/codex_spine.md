@@ -6,14 +6,14 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 530 nodes: 339 on the seven rungs, 186 in bands off the ladder, 5 unsorted.
+The DAG has 532 nodes: 341 on the seven rungs, 186 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Floor | The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known. | met, with two-ness borrowed from the host | 15 | 5 |
 | 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 27 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 60 | 16 |
-| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 53 | 9 |
+| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 55 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 44 | 4 |
 | 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 48 | 15 |
 | 7 | Own language | The Omega engine builds from the Codex alone. | not met | 21 | 15 |
@@ -72,7 +72,7 @@ What it costs to tell things apart: probes, capacity, coding, readouts.
 - Forced, given the admissions: Exact probe cost n(n-1)/2 (DER-122), fixed-width coding N <= 2^w (DER-184), circuit counting (DER-185), side-record minimum (DER-209), counting forces an l1 cost on a declared window (DER-76); Kraft's inequality and its converse for prefix codes (DER-501); the single-shot source coding bound for integer-count sources, n^n <= 2^(sum n_i l_i) * prod n_i^n_i, met within one bit per symbol by Shannon lengths, with no real host (DER-502).
 - Admitted: The cost target (OWE-03), reciprocity and capacity conservation (OWE-14, OWE-15), a real-number host for entropy (OWE-59).
 - Missing: Rates and limits: real-valued entropy, irrational probabilities, block coding and the asymptotic theorem, McMillan's extension to uniquely decodable codes, and the noisy channel theorem (OWE-59). The exact minimum (Huffman) is not carried.
-- Derived nodes (53): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502
+- Derived nodes (55): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502, DER-364, DER-365
 - Owed nodes (9): OWE-17, OWE-14, OWE-15, OWE-16, OWE-18, OWE-19, OWE-43, OWE-59, OWE-116
 
 ## Rung 5. Presentation
@@ -130,7 +130,7 @@ IMG-02, IMG-03, IMG-04, IMG-05, IMG-06, IMG-07, IMG-08, IMG-09, DER-61, DER-62, 
 
 Authorization boundaries, evaluators, policies. Carried from the governance repositories. Not part of the theory's spine.
 
-TFQ-0589, TFQ-0590, TFQ-0592, TFQ-0570, TFQ-0626, TFQ-0653, TFQ-0684, DER-123, DER-189, DER-190, DER-364
+TFQ-0589, TFQ-0590, TFQ-0592, TFQ-0570, TFQ-0626, TFQ-0653, TFQ-0684, DER-123, DER-189, DER-190, DER-366
 
 ### Replay, ledgers and syntheses (19)
 

@@ -907,6 +907,8 @@ Obstructions of the triangle kind recur. On a three-window cover, presentation d
 
 Gluing can also be measured after the fact. For a triple of Boolean verdicts $(e_1, e_2, e_g)$ with defect $\delta = e_g - e_1 e_2$, $\delta \in \{-1, 0, 1\}$ and exactly one of three defect classes holds; on a list, global passes minus local passes equals the defect sum [DER-162]. The node's minimum: the task is to key the (local, global) classes exactly, the comparison class is keys into Bool, $\mathrm{Fin}\ 3$ and $\mathrm{Fin}\ 4$, the cost measure is the number of key values; 2 do not suffice, 3 do not suffice, 4 do [DER-162]. The node gives this no organisational reading.
 
+The exact five-trace fixture in LGGR Volume I B2 is carried with its original Lean count proofs [DER-365] and checked adapters [DER-364]. Its ordered rows include two separate occurrences of (1,1,0). They give local and global pass rates 3/5 and 1/5, mean defect -2/5, and NGD 2/5. An independent Rust contingency-table calculation agrees with executable Lean output. These are fixed-sample fractions, not empirical estimates. Every reused source proof and adapter, including the canonical rational fractions, has an empty axiom set. See [the derivation and custody evidence](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md). The rest of Volume I and every LGGR file remain in place.
+
 ### Histories that commute
 
 A last group concerns identity of histories: when two orders of the same events present the same outcome. Guarded history coherence holds across parallel path comparisons, with exact boundary annihilation on coherent 2-cells and a positive defect lower bound whenever parallel guarded histories disagree on a declared cochain functional [DER-42]; its swap invariance is the canonical chapter node [TFQ-0640]. For supplied read and write footprints that are disjoint in the Bernstein sense, respected by the operations, the two operations commute, and this discharges the commutation hypothesis of the guarded swap. Yet on a two-point system two schedules reach the same datum and record different tapes (`square_on_the_outcome`, `square_fails_on_the_tape`) [DER-128]. Sameness of outcome is not sameness of record.
@@ -1503,7 +1505,7 @@ $$ \rho(x) = \rho(y) \;\Longrightarrow\; v(x) = v(y), $$
 
 so one fiber with two validity values blocks every report-only decision (`split_fiber_blocks_total_authorization`), while the identity report decides every validity. For a terminalizer into three values, authorized, rejected and unresolved, the acceptance bit decides validity if and only if the terminalizer is acceptance-sound and acceptance-complete (`acceptance_bit_decides_iff`). Under a supplied premise that no total decider exists in a declared class, no terminalizer whose acceptance bit lies in that class is acceptance-sound, rejection-sound and closed at once, and countermodels on Bool show that each of the five hypotheses is needed [DER-189]. The premise is an input. The node says in terms that no Rice or halting theorem is used and that no minimum is claimed. It also records that site labels play no part: report-only authorization does not read them, so separation of sites is neither needed nor sufficient in the toy model, by definition. Over the zero-equivalence kernel of rung 2 [DER-05], a decision reading only the residual class exists if and only if validity is constant on its classes (`pd_quotient_decision_exists_iff`) [DER-189].
 
-The finite observer table checks which claim labels can coexist and gives an indifferent policy that agrees with the witness. An intact payment gate requires its external grant for every proposal [DER-364]. The [observer derivation](../dag/derivations/06_wdp/observer_readout/README.md) records the Lean declarations and the 300 rows compared with Rust.
+The finite observer table checks which claim labels can coexist and gives an indifferent policy that agrees with the witness. An intact payment gate requires its external grant for every proposal [DER-366]. The [observer derivation](../dag/derivations/06_wdp/observer_readout/README.md) records the Lean declarations and the 300 rows compared with Rust.
 
 #### Machines, codes and replay binding
 
@@ -2139,7 +2141,9 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [OWE-120 · The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation](atlas_claim_ledger.md#owe-120) | OWED | Succession | Yes |
 | [DER-363 · Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point](atlas_claim_ledger.md#der-363) | DERIVED | Own language | Yes |
 | [OWE-119 · Hardness of the search over an admitted family of presentations against the unpresented problem: open](atlas_claim_ledger.md#owe-119) | OWED | Own language | Yes |
-| [DER-364 · Finite observer readouts and the external authorization gate](atlas_claim_ledger.md#der-364) | DERIVED | Authority and receipts | Yes |
+| [DER-364 · LGGR I B2: exact five-trace fixture with reused source proofs and rational rates](atlas_claim_ledger.md#der-364) | DERIVED | Information | Yes |
+| [DER-365 · LGGR I source leaf: retained Boolean witness and exact five-trace count proofs](atlas_claim_ledger.md#der-365) | DERIVED | Information | Yes |
+| [DER-366 · Finite observer readouts and the external authorization gate](atlas_claim_ledger.md#der-366) | DERIVED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
