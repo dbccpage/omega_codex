@@ -947,6 +947,24 @@
         "replay_scope": "leanprover/lean4:v4.34.1; 1 exact pinned module compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
         "axiom_output": "'Coda.OR.gluing_requires_overlap' does not depend on any axioms",
         "statement_match": "Matches necessity of agreement in the shared coordinate for a supplied gluing. The runtime cover remains to be specified."
+      },
+      {
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:8",
+        "theorem": "Coda.OR.pair_gluing",
+        "axioms": [],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "replay_scope": "Exact archived source with Lean 4.33.0 and 4.35.0. Archive pins Lean 4.34.0-rc1.",
+        "signature_excerpt": "theorem pair_gluing (left : A × B) (right : B × C)\n    (h : Compatible left right) :\n    ∃ t : A × B × C, ((t.1, t.2.1) = left ∧ (t.2.1, t.2.2) = right) ∧\n      ∀ y : A × B × C, ((y.1, y.2.1) = left ∧ (y.2.1, y.2.2) = right) → y = t"
+      },
+      {
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:27",
+        "theorem": "Coda.OR.incompatible_countermodel",
+        "axioms": [],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "replay_scope": "Exact archived source with Lean 4.33.0 and 4.35.0. Archive pins Lean 4.34.0-rc1.",
+        "signature_excerpt": "theorem incompatible_countermodel :\n    ¬ ∃ t : Unit × Bool × Unit, (t.1,t.2.1) = ((),false) ∧\n      (t.2.1,t.2.2) = (true,())"
       }
     ],
     "code_ref": [
@@ -955,7 +973,7 @@
     "depends_on": [
       "CODA"
     ],
-    "missing_edge": "Supply restriction maps and an overlap cover. Compare missing overlap, incompatible values, and compatible incomplete coverage separately.",
+    "missing_edge": "Supply a cover, restrictions, and a checked correspondence from actual restricted sections to overlap flags. Compare one compatible pair, one incompatible pair and incomplete coverage. The tested OR stage reads supplied flags and accepts an empty overlap map.",
     "evidence_tag": "read",
     "definition_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/README.md:18",
@@ -964,7 +982,22 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| OR | [read] `Coda.OR.gluing_requires_overlap` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean#L21) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/axiom_report.txt#L13) | [read] A glued triple restricting to two supplied pairs forces equality of their shared coordinate. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer7_or.rs#L18) | [inferred] Supply restriction maps and an overlap cover. Compare missing overlap, incompatible values, and compatible incomplete coverage separately. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/README.md#L1) |"
+    "correspondence_evidence": "| OR | [read] `Coda.OR.gluing_requires_overlap` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean#L21) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/axiom_report.txt#L13) | [read] A glued triple restricting to two supplied pairs forces equality of their shared coordinate. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer7_or.rs#L18) | [inferred] Supply restriction maps and an overlap cover. Compare missing overlap, incompatible values, and compatible incomplete coverage separately. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/README.md#L1) |",
+    "runtime_boundary": {
+      "status": "VERIFIED_FINITE",
+      "evidence_tag": "ran",
+      "inventory_record": "CODA overlap evidence and finite authority firewall",
+      "rust_copy_count": 3,
+      "counts": {
+        "or_cases": 27,
+        "or_pass": 2,
+        "fda_cases": 324,
+        "fda_refused": 308,
+        "fda_closed": 16,
+        "fda_tokens": 0,
+        "overlap_control_pairs": 1
+      }
+    }
   },
   {
     "id": "CODA_FDA",
@@ -988,6 +1021,35 @@
         "replay_scope": "leanprover/lean4:v4.34.1; 2 exact pinned modules compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
         "axiom_output": "'Coda.FDA.terminal_has_history' depends on axioms: [propext]",
         "statement_match": "Matches the existence of successful pipeline intermediates. Checker soundness and permission are separate predicates."
+      },
+      {
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:33",
+        "theorem": "Coda.FDA.standing_sound",
+        "axioms": [],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "replay_scope": "Exact archived source with Lean 4.33.0 and 4.35.0. Archive pins Lean 4.34.0-rc1.",
+        "signature_excerpt": "theorem standing_sound {P E G : Type _} (R : Regime P E G)\n    (verifierSound : ∀ p e, R.verifies p e → R.truth p)\n    (grantSound : ∀ g p, R.recordedGrant g p → R.entitled g p)\n    {g : G} {p : P} (standing : Standing R g p) : R.truth p ∧ R.entitled g p"
+      },
+      {
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:45",
+        "theorem": "Coda.FDA.untrusted_verifier_countermodel",
+        "axioms": [],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "replay_scope": "Exact archived source with Lean 4.33.0 and 4.35.0. Archive pins Lean 4.34.0-rc1.",
+        "signature_excerpt": "theorem untrusted_verifier_countermodel :\n    ∃ R : Regime Unit Unit Unit, Standing R () () ∧ ¬ R.truth ()"
+      },
+      {
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:90",
+        "theorem": "Coda.FDA.routing_refusal_persists",
+        "axioms": [
+          "propext"
+        ],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "replay_scope": "Exact archived source with Lean 4.33.0 and 4.35.0. Archive pins Lean 4.34.0-rc1.",
+        "signature_excerpt": "theorem routing_refusal_persists {P S X E T F : Type _} (R : Pipeline P S X E T F)\n    {p : P} {f : F} (h : R.route p = .error f) : R.run p = .error f"
       }
     ],
     "code_ref": [
@@ -996,7 +1058,7 @@
     "depends_on": [
       "CODA"
     ],
-    "missing_edge": "Supply pipeline and grant relation. Define checker adequacy and a separate act permission for one host terminal.",
+    "missing_edge": "Supply an exact checker and a distinct verified grant relation. Bind the accepted predicate and grant to the same artifact and act. The tested FDA stage emits no authority token and its direct routing evidence does not establish checker or grant soundness.",
     "evidence_tag": "read",
     "definition_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/README.md:19",
@@ -1048,6 +1110,21 @@
         }
       ],
       "missing_test": "Hold external-grant verification and other authorization premises fixed while varying the residual predicate. Record the terminal branch and token outcome."
+    },
+    "runtime_boundary": {
+      "status": "VERIFIED_FINITE",
+      "evidence_tag": "ran",
+      "inventory_record": "CODA overlap evidence and finite authority firewall",
+      "rust_copy_count": 3,
+      "counts": {
+        "or_cases": 27,
+        "or_pass": 2,
+        "fda_cases": 324,
+        "fda_refused": 308,
+        "fda_closed": 16,
+        "fda_tokens": 0,
+        "overlap_control_pairs": 1
+      }
     }
   },
   {
@@ -20420,6 +20497,25 @@
           "line": 1115
         }
       ]
+    },
+    "coda_overlap_and_standing_review": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "inventory_record": "CODA overlap evidence and finite authority firewall",
+      "mathematical_refs": [
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:8",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:33"
+      ],
+      "code": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/verdict.py",
+          "blob": "ffe233c74daa0f4dfa9fc0d182072cf4156af393",
+          "line": 126
+        }
+      ],
+      "missing_edge": "Construct the seat cover and restrictions and check every required overlap on the current artifact. Show that the bound host predicate implies the target on its admitted domain. A separate verified grant is required for standing."
     }
   },
   {
