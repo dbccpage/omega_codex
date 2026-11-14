@@ -4283,6 +4283,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact obstruction.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs."
+    },
+    "DER-9118": {
+      "soundness": "Author review; no independent second review asserted. Both source equivalences, both reconstruction implications and both quotient factor claims are retained, with the exact published root.",
+      "prose_vs_code": "Both pair definitions, four leaf proof terms and the root are unchanged. Two finite equivalence proofs keep their statements with constructive replacements; full original terms and prerequisites are replayed historically.",
+      "boundaries_assumptions": "Supplied Boolean verdicts. The complete packet is checked before reconstruction, and incompatible packet/bit inputs are refused. Reconstruction is not evaluator adequacy or a physical observation.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside this supplied finite reconstruction.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21419,6 +21428,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs."
+      ]
+    },
+    "DER-9118": {
+      "id": "DER-9118",
+      "code": "LGGR-I-E14-ONE-BIT-RECONSTRUCTION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E14: full packet plus either verdict reconstructs the dashboard",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 23,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_one_bit_reconstruction.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 6,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs."
       ]
     }
   }

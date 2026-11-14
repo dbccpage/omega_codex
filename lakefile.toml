@@ -372,6 +372,7 @@ roots = [
   "WitnessedDifference.LggrIDefectMoments",
   "WitnessedDifference.LggrINgdExposure",
   "WitnessedDifference.LggrIDiagnosticQuotient", "WitnessedDifference.LggrIPacketInsufficiency",
+  "WitnessedDifference.LggrIOneBitReconstruction",
   "WitnessedDifference.CompletionRelativeObstruction",
   "WitnessedDifference.CfNegativeMassFixtures",
   # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.

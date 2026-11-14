@@ -90,3 +90,6 @@ mod lggr_diagnostic_quotient;
 
 #[path = "../../src/spine/information/lggr_packet_insufficiency.rs"]
 mod lggr_packet_insufficiency;
+
+#[path = "../../src/spine/information/lggr_one_bit_reconstruction.rs"]
+mod lggr_one_bit_reconstruction;

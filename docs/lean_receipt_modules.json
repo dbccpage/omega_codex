@@ -3962,6 +3962,18 @@
         "WitnessedDifference.LggrIDiagnosticQuotient"
       ],
       "receipt": "dag/derivations/09_information/der_9117/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIOneBitReconstruction",
+      "namespace": "WitnessedDifference.LggrIOneBitReconstruction.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIPacketInsufficiency"
+      ],
+      "receipt": "dag/derivations/09_information/der_9118/evidence/lean.json"
     }
   ]
 }

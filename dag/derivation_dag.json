@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 464 derived results (checked by 9736 constructive Lean 4.33.0 theorems across 347 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 465 derived results (checked by 9759 constructive Lean 4.33.0 theorems across 348 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 554-node derivation DAG is explicitly typed as DERIVED (464), OWED (80), or IMAGINED (10), all 9736 theorems across 347 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 555-node derivation DAG is explicitly typed as DERIVED (465), OWED (80), or IMAGINED (10), all 9759 theorems across 348 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 464,
+      "count": 465,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3542,6 +3542,16 @@
       "source": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
       "receipt": "dag/derivations/09_information/der_9117/evidence/lean.json",
       "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIOneBitReconstruction",
+      "source": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+      "receipt": "dag/derivations/09_information/der_9118/evidence/lean.json",
+      "theorems_checked": 23,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -39075,6 +39085,66 @@
           "dag/derivations/09_information/der_9117/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9118",
+      "code": "LGGR-I-E14-ONE-BIT-RECONSTRUCTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E14: full packet plus either verdict reconstructs the dashboard",
+      "statement": "E14 one-bit reconstruction for the complete five-field defect packet. Both packet-plus-local and packet-plus-global equality are equivalent to diagnostic equality; either supplied absolute verdict determines the other, and both packet/bit pairs factor through the diagnostic quotient. All six source leaf statements, both pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; two finite equivalence statements have constructive replacements, with original terms and prerequisite proofs preserved and replayed separately. Full-packet bridges invoke current Omega delta reconstruction and kind/bit equivalences; actual source/Omega quotient factors, computation, correspondence, source uniqueness and transported factor existence connect the entire source result. Twenty-three active declarations are checked: eight axiom-free and fifteen using only propext and/or Quot.sound. Rust reuses the finite factor engine and independently reconstructs both verdicts, rejecting malformed packets and incompatible packet/bit combinations. The executable comparison covers all eight traces, all 64 ordered pairs and all 8192 signed-i8 packet/bit inputs in both directions. Four admissible inputs per direction correspond to the four absolute dashboards. This is a supplied finite Boolean-verdict theorem, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers are unchanged and LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+        "lean_module": "WitnessedDifference.LggrIOneBitReconstruction",
+        "receipt_json": "dag/derivations/09_information/der_9118/evidence/lean.json",
+        "lean_theorems": [
+          "defect_packet_with_local_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_with_global_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_plus_local_determines_global",
+          "defect_packet_plus_global_determines_local",
+          "defect_packet_with_local_factors_through_diagnostic_dashboard",
+          "defect_packet_with_global_factors_through_diagnostic_dashboard",
+          "E14_defect_packet_plus_local_determines_global",
+          "source_local_pair",
+          "source_global_pair",
+          "omega_packet_plus_local_determines_global",
+          "omega_packet_plus_global_determines_local",
+          "omega_local_pair_iff_diagnostic",
+          "omega_global_pair_iff_diagnostic",
+          "source_local_factor_mk",
+          "source_global_factor_mk",
+          "omega_local_factor_mk",
+          "omega_global_factor_mk",
+          "local_factor_correspondence",
+          "global_factor_correspondence",
+          "source_local_factor_unique",
+          "source_global_factor_unique",
+          "source_local_factor_via_omega",
+          "source_global_factor_via_omega"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_one_bit_reconstruction.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
+          "dag/derivations/09_information/der_9118/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -49649,6 +49719,42 @@
       "kind": "derives",
       "note": "Exact five-field packet, diagnostic quotient and packet transport.",
       "to": "DER-9117"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean verdict carrier.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing unary factor construction and uniqueness.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Current Omega delta-plus-bit reconstruction and kind-plus-bit diagnostic equivalences.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source carrier, metric classifiers and source/Omega adapter.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-9116",
+      "kind": "derives",
+      "note": "Complete defect packet, diagnostic quotient, actual quotient maps and packet congruence.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-9117",
+      "kind": "derives",
+      "note": "Full packet/delta/kind correspondence, verdict transport and necessity of adding an absolute bit.",
+      "to": "DER-9118"
     }
   ],
   "admissions_catalog": {

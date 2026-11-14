@@ -2205,6 +2205,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9115 · LGGR I E11: NGD exposure decomposition and local-pass bound](atlas_claim_ledger.md#der-9115) | DERIVED | Information | Yes |
 | [DER-9116 · LGGR I E12: full defect packet through the diagnostic quotient](atlas_claim_ledger.md#der-9116) | DERIVED | Information | Yes |
 | [DER-9117 · LGGR I E13: full defect packet does not determine either verdict](atlas_claim_ledger.md#der-9117) | DERIVED | Information | Yes |
+| [DER-9118 · LGGR I E14: full packet plus either verdict reconstructs the dashboard](atlas_claim_ledger.md#der-9118) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2272,3 +2273,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E13: packet non-sufficiency
 
 [DER-9117](atlas_claim_ledger.md#der-9117) retains the exact 111/000 witness: all five packet fields agree while both absolute verdicts differ. Four source leaf proofs and the root are reused unchanged; one proof keeps its statement with a constructive replacement and historical replay. Full-packet bridges reuse current Omega delta witnesses and kind equivalence. Sixteen active declarations, exhaustive finite Rust checks and actual Lean execution support the [derivation and evidence](../dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md). The source local_pass_count name denotes a Boolean verdict here; no general list-count or empirical sufficiency claim is imported.
+
+## LGGR Volume I E14: one-bit reconstruction
+
+[DER-9118](atlas_claim_ledger.md#der-9118) retains both full packet/bit equivalences, both reconstruction implications and both quotient factors, plus the published root. Four leaf proof terms and the root are unchanged; two finite equivalence proofs keep their statements with constructive replacements and historical replay. Existing Omega reconstruction and diagnostic equivalence proofs are connected through explicit packet/bit adapters and actual quotient factors. Twenty-three active declarations and independent Rust/Lean checks of 8,192 packet/bit inputs in both directions support the [derivation and evidence](../dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md). Malformed packets and incompatible bits are refused; the result assumes supplied Boolean verdicts.

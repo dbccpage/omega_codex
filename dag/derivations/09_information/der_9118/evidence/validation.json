@@ -1,0 +1,81 @@
+{
+  "schema": "omega_codex.lggr_e14_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "9c521805c5568528b4e5261912d22271c517d6e2",
+  "status": "FINITE_SLICE_VALIDATED_INTEGRATION_PENDING",
+  "scope": "E14 one-bit reconstruction for the complete five-field defect packet. Both packet-plus-local and packet-plus-global equality are equivalent to diagnostic equality; either supplied absolute verdict determines the other, and both packet/bit pairs factor through the diagnostic quotient. All six source leaf statements, both pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; two finite equivalence statements have constructive replacements, with original terms and prerequisite proofs preserved and replayed separately. Full-packet bridges invoke current Omega delta reconstruction and kind/bit equivalences; actual source/Omega quotient factors, computation, correspondence, source uniqueness and transported factor existence connect the entire source result. Twenty-three active declarations are checked: eight axiom-free and fifteen using only propext and/or Quot.sound. Rust reuses the finite factor engine and independently reconstructs both verdicts, rejecting malformed packets and incompatible packet/bit combinations. The executable comparison covers all eight traces, all 64 ordered pairs and all 8192 signed-i8 packet/bit inputs in both directions. Four admissible inputs per direction correspond to the four absolute dashboards. This is a supplied finite Boolean-verdict theorem, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers are unchanged and LGGR deletion remains disabled.",
+  "results": {
+    "lean_census": {
+      "theorems": 23,
+      "axiom_free_theorems": 8,
+      "actual_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 6,
+      "leaf_proof_terms_reused_verbatim": 4,
+      "source_pair_definitions_retained": true,
+      "root_delegation_retained": true,
+      "active_leaf_proof_terms_replaced": 2,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 7,
+      "axiom_free": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9118/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "carrier_points": 8,
+      "ordered_pairs": 64,
+      "diagnostic_equal_pairs": 20,
+      "packet_bit_inputs": 8192,
+      "reconstruction_calls": 16384,
+      "accepted_local": 4,
+      "accepted_global": 4,
+      "incompatible_directional_inputs": 4,
+      "malformed_directional_inputs": 16372,
+      "corrupted_tables_rejected": 24,
+      "actual_lean_execution": true,
+      "actual_source_and_omega_quotient_factors": true,
+      "tests_passed": 3,
+      "record": "dag/derivations/09_information/der_9118/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 20,
+      "original_compiles": true,
+      "receipt": "PENDING"
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9118/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted GitHub Actions (repository uses local gates)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; local-gate launcher unavailable in this workspace.",
+  "remote_import_semantics": "Remote branch verification will be recorded in LGGR after publication; this validation does not assert main integration.",
+  "repaired_attempts": [
+    "Initial Omega global-pair equivalence proof inferred the wrong product type for Prod.snd. An explicit Bool × Bool projection resolved the elaboration ambiguity without changing the statement or proof dependency.",
+    "The DAG claim-hygiene gate rejects the word impossible even for finite incompatible inputs. Reworded the new scope to incompatible packet/bit combinations without changing any formal statement, accepted input, refusal or check."
+  ],
+  "executed_commands": [],
+  "execution_log_sha256": {}
+}

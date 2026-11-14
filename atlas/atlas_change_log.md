@@ -335,3 +335,7 @@ Added [DER-9116](atlas_claim_ledger.md#der-9116): all five source claims, constr
 ## 2026-11-14 — LGGR I E13 packet non-sufficiency
 
 Added [DER-9117](atlas_claim_ledger.md#der-9117), exact source witness, full packet/delta/kind bridges, both no-factor results, original proof replay, independent Rust checks and evidence links. Papers and earlier evidence remain unchanged; no LGGR deletion is authorized by this import.
+
+## 2026-11-14 — LGGR I E14 one-bit reconstruction
+
+Added [DER-9118](atlas_claim_ledger.md#der-9118), both reconstruction directions, both source/Omega quotient factors, exact source proof custody, guarded Rust admission and evidence links. Published papers and earlier receipts remain unchanged; LGGR deletion stays disabled.
