@@ -4104,7 +4104,7 @@
       "missing_e2e": "End-to-End: (1) A run on records of a real handoff; (2) a stated form for an attestation from outside the model.",
       "missing_mutation": "Mutation: (1) None applies before a statement exists."
     },
-    "DER-367": {
+    "DER-369": {
       "soundness": "Author review; no independent second review is asserted. G1 is a supplied equivalence and each corpus enumerates its admitted type exactly once. The new theorem derives list reindexing and conditional composition; it does not establish model membership for real traces.",
       "prose_vs_code": "The published generated-list theorem did not receive an independent full corpus. The new theorem supplies that missing argument, reuses the source equivalence proof and Omega finite-sum lemmas, and states G2/G3 separately. The conditional carrier theorem is distinct from the finite rational execution evidence.",
       "boundaries_assumptions": "An AmpCarrier, decidable full-path equality, finite complete corpora and G1/G2/G3 are explicit inputs. Rational Rust arithmetic is bounded and refuses overflow. Real-exponential action realization is separate work. No source deletion or whole-paper migration is certified.",
@@ -20559,8 +20559,8 @@
         "None applies before a statement exists."
       ]
     },
-    "DER-367": {
-      "id": "DER-367",
+    "DER-369": {
+      "id": "DER-369",
       "code": "LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",

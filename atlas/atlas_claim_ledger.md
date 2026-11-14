@@ -8992,12 +8992,12 @@ OWED: DER-349 states the fibre criterion for the justified no-change, for the ki
 
 <a id="der-367"></a>
 
-## DER-367 · LGGR I C1: evaluated kernel composition on independent complete finite corpora
+## DER-369 · LGGR I C1: evaluated kernel composition on independent complete finite corpora
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
 
 For an admitted AmpCarrier, a supplied boundary-slice split/concatenation equivalence G1, and independently supplied complete duplicate-free lists of full paths, boundaries and each dependent segment type, the global evaluated path sum equals the sum over boundaries of right and left evaluated segment-sum products, assuming G2 weight multiplication and G3 Boolean evaluator conjunction separately. The independent global list is shown to be a permutation of the generated Cartesian path list; equality of sums follows using existing PathSum sum_map, sum_flatMap, sum_mul and mul_sum proofs. G1 definitions and its equivalence proof are reused from LGGR 5a132051a6ca, with namespace relocation and explicit equivalence notation. The theorem is algebraic over the supplied carrier, not only an integer fixture; its concrete non-vacuity instance has two boundaries with different segment types and six independently ordered global paths. Rust checks G1 set equality with multiplicity and IDs before G2/G3, computes direct and factored exact rational sums independently, and refuses invalid weights and arithmetic overflow. All 256 integer/rational evaluator cases are compared with executable Lean. Admissions: S0_lean_core_host, path_amplitude_carrier, declared finite path types and exhaustive corpora, decidable equality on full paths, supplied weights/evaluators and the G1/G2/G3 laws. Real-exponential realization, operational corpus completeness and whole Volume I migration are not asserted. No LGGR deletion is certified.
 
-- [DAG node](../dag/derivation_dag.json) and [derivation](../dag/derivations/09_information/der_367_lggr_i_c1_kernel_composition.md).
-- [Lean source](../lean4/WitnessedDifference/LggrIKernelComposition.lean), [receipt](../dag/derivations/09_information/der_367/evidence/lean.json) and [custody](../dag/derivations/09_information/der_367/evidence/source_custody.json).
+- [DAG node](../dag/derivation_dag.json) and [derivation](../dag/derivations/09_information/der_369_lggr_i_c1_kernel_composition.md).
+- [Lean source](../lean4/WitnessedDifference/LggrIKernelComposition.lean), [receipt](../dag/derivations/09_information/der_369/evidence/lean.json) and [custody](../dag/derivations/09_information/der_369/evidence/source_custody.json).
 - [Rust numerical checks](../code/rust/src/spine/information/lggr_kernel_composition.rs) and [real Lean mutations](../code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs).

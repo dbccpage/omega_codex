@@ -49,22 +49,22 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
-      "sha256_lf": "40c55e231170557faeb3f1c81d2af9040149697239f50c52d9a3ef066d839db3"
+      "sha256_lf": "cc2d034d4415ec88bceeaa927f40efeca3c022f4cb1efc6c2a6425880ad6d02d"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-      "sha256_lf": "f839e9621dfd80b0a3f5e457354b87e9c2edc224ee2effa35c273f8392f8deee"
+      "sha256_lf": "2b207c74779c29f3e23e30b02fc18dc7a8b8d5423d0b57529f427fbddcb30edf"
     },
     {
-      "path": "dag/derivations/09_information/der_367/evidence/C1Oracle.lean",
+      "path": "dag/derivations/09_information/der_369/evidence/C1Oracle.lean",
       "sha256_lf": "1d5e6855669775921cb624fbb6c32bf9216f2d026777df7db9bdb06ed4eac0d8"
     },
     {
-      "path": "dag/derivations/09_information/der_367/evidence/comparison.tsv",
+      "path": "dag/derivations/09_information/der_369/evidence/comparison.tsv",
       "sha256_lf": "ab561f9ddef0de7816a2787a0c1e59566b22d65c583105ab2eca730a3b202656"
     },
     {
-      "path": "dag/derivations/09_information/der_367/evidence/theorem_types.txt",
+      "path": "dag/derivations/09_information/der_369/evidence/theorem_types.txt",
       "sha256_lf": "c9bed4aea6670fe6d2f06c14c239db8745ba0b74ff686e8569833ab973c21795"
     }
   ],

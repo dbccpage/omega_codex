@@ -56,7 +56,7 @@ fn c1_false_variants_fail() {
 #[test]
 fn c1_source_reuse_and_custody() {
     let root = repo_root();
-    let evidence = root.join("dag/derivations/09_information/der_367/evidence");
+    let evidence = root.join("dag/derivations/09_information/der_369/evidence");
     let m: serde_json::Value =
         serde_json::from_slice(&std::fs::read(evidence.join("source_custody.json")).unwrap())
             .unwrap();
