@@ -3678,6 +3678,17 @@
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_component_holonomy_verification.json"
     },
     {
+      "module": "WitnessedDifference.ObserverReadout",
+      "namespace": "WitnessedDifference.ObserverReadout.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ProposalAdmissionBridge"
+      ],
+      "receipt": "dag/derivations/06_wdp/observer_readout/observer_readout_verification.json"
+    },
+    {
       "module": "IncidenceGraphBudgets",
       "namespace": "OmegaCodex.IncidenceGraphBudgets.",
       "allowed_axioms": [

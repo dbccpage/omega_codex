@@ -37,6 +37,10 @@ Moved the 324 active Lean receipts next to their derivation stages or into the s
 
 PR #94 adds DER-363 (two exact rational Rust fixtures, no Lean) and the open presentation-search question OWE-119. The [worked example](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md) lives beside DER-363's evidence and retains its original status table. Review corrected the rank-bound counterexample, the constrained/unconstrained normal-equation distinction and the interpretation of local fit values. The Atlas and ledger now cover 529 nodes, including OWE-120 and the receipt relocations through main at `a608dbcc`.
 
+## Finite observer checks
+
+[DER-364](atlas_claim_ledger.md#der-364) registers the four Lean observer declarations from PR #111 at main revision `c4e436bb`. The [receipt](../dag/derivations/06_wdp/observer_readout/observer_readout_verification.json) binds the module and its local import. The Atlas and ledger cover 530 nodes.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.

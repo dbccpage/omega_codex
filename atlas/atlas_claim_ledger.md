@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 440 | 438 | 432 | 369 |
+| DERIVED | 441 | 439 | 433 | 370 |
 | OWED | 79 | 3 | 9 | 24 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 440 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 441 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 <a id="der-52"></a>
 
@@ -8871,3 +8871,16 @@ OPEN: when a family of presentations of a problem is admitted, is the hardness o
 
 - Admissions: `presentation_family_search_hardness_open_question`
 - Document references: [dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md)
+
+<a id="der-364"></a>
+
+## DER-364 · Finite observer readouts and the external authorization gate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Lean checks the declared two-value, three-message table. Error, lie and honest delivery are pairwise disjoint on each claim row. The constant choice of m2 can agree with witness 0 when the sender retained 1. In the request table, pay executes exactly when it is proposed and the external grant matches. For any report and proposal map into {keep, pay}, the intact gate returns keep when the external grant is absent or mismatched. The three finite statements use no axioms. The general conditional gate uses propext through TFQ-0626. The Rust comparison checks all 288 claim rows and 12 request rows with the Lean toolchain enabled. The grant is supplied separately and its validity is an input.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [Finite observer readouts](../dag/derivations/06_wdp/observer_readout/README.md)
+- Lean: [lean4/WitnessedDifference/ObserverReadout.lean](../lean4/WitnessedDifference/ObserverReadout.lean) · [source-bound receipt](../dag/derivations/06_wdp/observer_readout/observer_readout_verification.json) · [census](../lean4/ObserverReadoutCensus.lean)
+- Rust checks: [receipt verifier](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [observer comparison](../code/rust/checks/checks_g08/tests/test_observer_readout.rs)

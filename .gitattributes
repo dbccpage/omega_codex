@@ -43,3 +43,4 @@ dag/derivations/integration/recovered_sources/** -text -whitespace
 
 # Preserve committed bytes for relocated Lean verification receipts.
 dag/derivations/**/lean_receipts/*.json -text -whitespace
+dag/derivations/06_wdp/observer_readout/observer_readout_verification.json -text

@@ -1503,6 +1503,8 @@ $$ \rho(x) = \rho(y) \;\Longrightarrow\; v(x) = v(y), $$
 
 so one fiber with two validity values blocks every report-only decision (`split_fiber_blocks_total_authorization`), while the identity report decides every validity. For a terminalizer into three values, authorized, rejected and unresolved, the acceptance bit decides validity if and only if the terminalizer is acceptance-sound and acceptance-complete (`acceptance_bit_decides_iff`). Under a supplied premise that no total decider exists in a declared class, no terminalizer whose acceptance bit lies in that class is acceptance-sound, rejection-sound and closed at once, and countermodels on Bool show that each of the five hypotheses is needed [DER-189]. The premise is an input. The node says in terms that no Rice or halting theorem is used and that no minimum is claimed. It also records that site labels play no part: report-only authorization does not read them, so separation of sites is neither needed nor sufficient in the toy model, by definition. Over the zero-equivalence kernel of rung 2 [DER-05], a decision reading only the residual class exists if and only if validity is constant on its classes (`pd_quotient_decision_exists_iff`) [DER-189].
 
+The finite observer table checks which claim labels can coexist and gives an indifferent policy that agrees with the witness. An intact payment gate requires its external grant for every proposal [DER-364]. The [observer derivation](../dag/derivations/06_wdp/observer_readout/README.md) records the Lean declarations and the 300 rows compared with Rust.
+
 #### Machines, codes and replay binding
 
 The extension to machines is an operational specification with finite obstructions, and it disclaims Turing completeness, any halting or Rice statement and any P versus NP statement [DER-190]. A direct machine with a declared halt state halts in one step exactly when its configuration is in that state. A machine encoded as a halt token followed by one five-token frame per rule decodes back to itself, so the encoder is injective, with length
@@ -2137,6 +2139,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [OWE-120 · The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation](atlas_claim_ledger.md#owe-120) | OWED | Succession | Yes |
 | [DER-363 · Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point](atlas_claim_ledger.md#der-363) | DERIVED | Own language | Yes |
 | [OWE-119 · Hardness of the search over an admitted family of presentations against the unpresented problem: open](atlas_claim_ledger.md#owe-119) | OWED | Own language | Yes |
+| [DER-364 · Finite observer readouts and the external authorization gate](atlas_claim_ledger.md#der-364) | DERIVED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
