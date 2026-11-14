@@ -56,7 +56,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_full_residual.rs",
-      "sha256_lf": "37c26d0c1929817d113484387346b7559c59eff4dcbd2fd01da38eaad63bf47f"
+      "sha256_lf": "efa88258cc3e515cf163c310f8c01b6ec1e8d79ce1010c24a7e9c3e2a6ce0150"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
@@ -71,10 +71,18 @@
       "sha256_lf": "ddad0f09543788af1b1e898d41a21ef0ea4b3d031dcabb8861c79aad341abb96"
     },
     {
+      "path": "dag/derivations/09_information/der_9103/evidence/D3SignedOracle.lean",
+      "sha256_lf": "a672e7f37cd705a98d7ef67e0e369d95248997ddd7ee6a5088d70aab1e0e4ba3"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9103/evidence/signed_comparison.tsv",
+      "sha256_lf": "74f1dc85c5386e38090923dfc078b02ac67fa28d7582f900f0800976b2b37988"
+    },
+    {
       "path": "dag/derivations/09_information/der_9103/evidence/theorem_types.txt",
       "sha256_lf": "e6c4bcc582236911caa573e4b1a66d986fc2c1ec260092efd6d0b3282652c820"
     }
   ],
   "lggr_deletion_eligible": false,
-  "scope": "D3 exact four-term finite identity for arbitrary supplied local/global weights and Boolean evaluators. G1 remains explicit; neither G2 nor G3 is assumed. Generic carrier theorem explicitly supplies an additive inverse. No analytic real-exponential realization or empirical corpus adequacy is asserted."
+  "scope": "D3 exact four-term finite identity for arbitrary supplied weights and Boolean evaluators. Rust has an explicit signed rational checker and a separate nonnegative paper-model wrapper. G1 remains explicit; G2/G3 are not assumed. Generic carrier theorem supplies an additive inverse. No analytic real-exponential realization or empirical corpus adequacy is asserted."
 }

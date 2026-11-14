@@ -4152,7 +4152,7 @@
     "DER-9103": {
       "soundness": "Author review; no independent second review is asserted. The published expansion is retained unchanged and instantiated with discrepancies computed from actual inputs. Independent-corpus reindexing follows from G1; neither G2 nor G3 is a premise.",
       "prose_vs_code": "The integer theorem expands four signed terms. The carrier-general version explicitly supplies an additive inverse and defines the weight discrepancy from actual weights. Both are applied to the typed example, and omitting its interaction term changes the result.",
-      "boundaries_assumptions": "Finite complete duplicate-free corpora, decidable equality, G1, carrier laws, supplied weights and verdicts are explicit. Rust uses bounded nonnegative rational inputs and signed residuals. Neither real-exponential realization nor empirical adequacy follows from the finite comparisons.",
+      "boundaries_assumptions": "Finite complete duplicate-free corpora, decidable equality, G1, carrier laws, supplied weights and verdicts are explicit. Rust provides a bounded signed rational checker and separate nonnegative paper-model wrapper. Exact comparisons include both input domains. Real-exponential realization and empirical adequacy remain separate.",
       "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs.",
       "missing_integration": "Integration: An operational corpus admission bridge remains outside this declared finite model.",
       "missing_e2e": "End-to-End: Complete remote-main migration remains pending; C1 and D2 are unmerged dependencies.",

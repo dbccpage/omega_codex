@@ -77,15 +77,18 @@ mechanization; the real-exponential realization remains separate.
 
 Rust validates G1 independently: unique boundary/segment/global IDs, unique
 compatible-pair occurrences and exact global-to-pair coverage. It validates
-canonical nonnegative rational inputs and uses checked i128 arithmetic. It
+canonical rational inputs and uses checked i128 arithmetic. The paper-model
+wrapper additionally requires nonnegative weights; the explicit signed checker
+accepts negative weights. It
 then computes the direct global sum, local kernel products and three separate
 residual sums. It records both orientations of evaluator and weight defects.
 G2/G3 failures are accepted and measured; malformed G1 is refused.
 
-The execution domain is narrower than the integer theorem, which allows signed
-weights. Rust requires nonnegative actual/local weights but its discrepancies
-and all residuals are signed. Overflow is refused, including overflow arising
-before cancellation could restore a small total.
+Both Rust entry points use bounded i128 rational arithmetic; the formal theorem
+is unbounded. The nonnegative wrapper enforces the paper model, while the signed
+entry point exercises the wider algebraic domain. Malformed rationals and
+overflow are refused, including overflow arising before cancellation could
+restore a small total.
 
 The six-path corpus uses 128 independent local masks and 64 independent global
 masks, integer and rational local weights, and four global-weight patterns:
@@ -95,6 +98,13 @@ The oracle lists global paths in a different order, computes its local sums
 separately and reports all four terms and defect counts. The [table](der_9103/evidence/comparison.tsv)
 preserves every output row. Reversing all Rust corpus orderings preserves each
 result. The zero-weight case retains paths and their defects.
+
+A second independent Lean oracle checks all 1,000 combinations of three weights
+from {-3/2, -1, 0, 1, 3/2} and eight evaluator triples. The
+[signed comparison table](der_9103/evidence/signed_comparison.tsv) retains every
+row. The same inputs verify that the nonnegative wrapper rejects exactly the
+negative-weight cases. A two-path signed fixture also checks aggregation and
+reordering, and negative malformed rationals and arithmetic overflow are refused.
 
 A further check compares every G2-satisfying mask with D2, requiring weight and
 interaction residuals to vanish and the remaining quantities to agree. Controls

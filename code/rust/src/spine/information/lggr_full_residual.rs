@@ -1,5 +1,5 @@
 //! LGGR I D3: independent G1 validation and four-term correction without G2/G3.
-//! Nonnegative bounded rational weights; signed residuals, checked arithmetic.
+//! Explicit signed algebraic checker plus nonnegative paper-model wrapper.
 use super::lggr_evaluator_residual as d2;
 use super::lggr_kernel_composition::{self as c1, Corpus, Refusal};
 use crate::ExactRat;
@@ -17,8 +17,8 @@ pub struct Report {
     pub negative_weight_defects: usize,
     pub positive_weight_defects: usize,
 }
-fn valid(q: ExactRat) -> Result<(), Refusal> {
-    if q.num < 0 || q.den <= 0 || ExactRat::new(q.num, q.den).ok() != Some(q) {
+fn valid(q: ExactRat, signed: bool) -> Result<(), Refusal> {
+    if (!signed && q.num < 0) || q.den <= 0 || ExactRat::new(q.num, q.den).ok() != Some(q) {
         Err(Refusal::InvalidWeight)
     } else {
         Ok(())
@@ -43,6 +43,15 @@ fn masked(e: bool, w: ExactRat) -> ExactRat {
 
 // Keep G1 validation independent of the G2/G3-dependent earlier validators.
 pub fn fully_corrected(c: &Corpus) -> Result<Report, Refusal> {
+    checked(c, false)
+}
+
+/// Algebraic D3 accepts canonical signed rational weights explicitly.
+pub fn fully_corrected_signed(c: &Corpus) -> Result<Report, Refusal> {
+    checked(c, true)
+}
+
+fn checked(c: &Corpus, signed: bool) -> Result<Report, Refusal> {
     let mut boundary_ids = BTreeSet::new();
     let mut pairs = BTreeMap::new();
     for b in &c.boundaries {
@@ -55,7 +64,7 @@ pub fn fully_corrected(c: &Corpus) -> Result<Report, Refusal> {
                 if !seen.insert(s.id) {
                     return Err(Refusal::DuplicateSegment(b.id, side, s.id));
                 }
-                valid(s.weight)?;
+                valid(s.weight, signed)?;
             }
         }
         for r in &b.rights {
@@ -78,7 +87,7 @@ pub fn fully_corrected(c: &Corpus) -> Result<Report, Refusal> {
         if !pairs.contains_key(&key) {
             return Err(Refusal::UnknownPair(p.id));
         }
-        valid(p.weight)?;
+        valid(p.weight, signed)?;
     }
     for &key in pairs.keys() {
         if !used.contains(&key) {
@@ -201,9 +210,181 @@ pub fn comparison_text() -> String {
     out
 }
 
+fn signed_weights() -> [ExactRat; 5] {
+    [
+        ExactRat::new(-3, 2).unwrap(),
+        ExactRat::from_int(-1),
+        ExactRat::zero(),
+        ExactRat::one(),
+        ExactRat::new(3, 2).unwrap(),
+    ]
+}
+fn signed_example(g: usize, r: usize, l: usize, mask: u8) -> Corpus {
+    let w = signed_weights();
+    Corpus {
+        boundaries: vec![c1::Boundary {
+            id: 0,
+            rights: vec![c1::Segment {
+                id: 0,
+                weight: w[r],
+                pass: mask & 2 != 0,
+            }],
+            lefts: vec![c1::Segment {
+                id: 0,
+                weight: w[l],
+                pass: mask & 4 != 0,
+            }],
+        }],
+        global: vec![c1::GlobalPath {
+            id: 0,
+            boundary: 0,
+            right: 0,
+            left: 0,
+            weight: w[g],
+            pass: mask & 1 != 0,
+        }],
+    }
+}
+pub fn signed_comparison_text() -> String {
+    let mut out = String::new();
+    for g in 0..5 {
+        for r in 0..5 {
+            for l in 0..5 {
+                for mask in 0..8 {
+                    let a = fully_corrected_signed(&signed_example(g, r, l, mask)).unwrap();
+                    out += &format!(
+                        "S {} {} {} {} {}/{} {}/{} {}/{} {}/{} {}/{} {} {} {} {}\n",
+                        g,
+                        r,
+                        l,
+                        mask,
+                        a.global.num,
+                        a.global.den,
+                        a.factored.num,
+                        a.factored.den,
+                        a.evaluator.num,
+                        a.evaluator.den,
+                        a.weight.num,
+                        a.weight.den,
+                        a.cross.num,
+                        a.cross.den,
+                        a.negative_evaluator_defects,
+                        a.positive_evaluator_defects,
+                        a.negative_weight_defects,
+                        a.positive_weight_defects
+                    );
+                }
+            }
+        }
+    }
+    out
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn d3_signed_weights_and_nonnegative_boundary() {
+        let ws = signed_weights();
+        for g in 0..5 {
+            for r in 0..5 {
+                for l in 0..5 {
+                    for mask in 0..8 {
+                        let c = signed_example(g, r, l, mask);
+                        let signed = fully_corrected_signed(&c).unwrap();
+                        if [ws[g], ws[r], ws[l]].iter().all(|w| w.num >= 0) {
+                            assert_eq!(fully_corrected(&c), Ok(signed));
+                        } else {
+                            assert_eq!(fully_corrected(&c), Err(Refusal::InvalidWeight));
+                        }
+                    }
+                }
+            }
+        }
+        let mut c = signed_example(1, 1, 3, 7);
+        c.boundaries[0].rights[0].weight = ExactRat::from_int(-2);
+        c.boundaries[0].rights.push(c1::Segment {
+            id: 1,
+            weight: ExactRat::from_int(3),
+            pass: true,
+        });
+        c.global.push(c1::GlobalPath {
+            id: 1,
+            boundary: 0,
+            right: 1,
+            left: 0,
+            weight: ExactRat::from_int(4),
+            pass: true,
+        });
+        let a = fully_corrected_signed(&c).unwrap();
+        assert_eq!(
+            (a.global, a.factored, a.evaluator, a.weight, a.cross),
+            (
+                ExactRat::from_int(3),
+                ExactRat::one(),
+                ExactRat::zero(),
+                ExactRat::from_int(2),
+                ExactRat::zero()
+            )
+        );
+        c.global.reverse();
+        c.boundaries[0].rights.reverse();
+        assert_eq!(fully_corrected_signed(&c), Ok(a));
+        let mut bad = signed_example(1, 1, 3, 7);
+        bad.global[0].weight = ExactRat { num: -2, den: 2 };
+        assert_eq!(fully_corrected_signed(&bad), Err(Refusal::InvalidWeight));
+        let mut bad = signed_example(1, 3, 3, 7);
+        bad.global[0].weight = ExactRat::from_int(-i128::MAX);
+        bad.boundaries[0].rights[0].weight = ExactRat::from_int(2);
+        assert_eq!(fully_corrected_signed(&bad), Err(Refusal::Arithmetic));
+        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        assert_eq!(
+            std::fs::read_to_string(
+                root.join("dag/derivations/09_information/der_9103/evidence/signed_comparison.tsv")
+            )
+            .unwrap()
+            .replace("\r\n", "\n"),
+            signed_comparison_text()
+        );
+    }
+    #[test]
+    #[ignore = "requires pinned Lean; signed rational D3 comparison"]
+    fn d3_actual_signed_lean_rust_comparison() {
+        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let b = std::process::Command::new("lake")
+            .args(["build", "WitnessedDifference.LggrIFullResidual"])
+            .current_dir(&root)
+            .output()
+            .unwrap();
+        assert!(
+            b.status.success(),
+            "{}{}",
+            String::from_utf8_lossy(&b.stdout),
+            String::from_utf8_lossy(&b.stderr)
+        );
+        let o = std::process::Command::new("lake")
+            .args([
+                "env",
+                "lean",
+                "--run",
+                "dag/derivations/09_information/der_9103/evidence/D3SignedOracle.lean",
+            ])
+            .current_dir(root)
+            .output()
+            .unwrap();
+        assert!(
+            o.status.success(),
+            "{}{}",
+            String::from_utf8_lossy(&o.stdout),
+            String::from_utf8_lossy(&o.stderr)
+        );
+        assert_eq!(
+            String::from_utf8(o.stdout).unwrap().replace("\r\n", "\n"),
+            signed_comparison_text()
+        );
+    }
+
     #[test]
     fn d3_all_masks_weights_and_orderings() {
         for rational in [false, true] {

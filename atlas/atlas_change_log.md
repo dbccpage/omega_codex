@@ -278,4 +278,4 @@ Added DER-9102, preserving the published grouped-list proof and deriving integer
 
 ## 2026-11-14 — LGGR I D3 weight and evaluator corrections
 
-Added DER-9103 with the unchanged published expansion proofs, integer and carrier-general independent-corpus identities, sixteen Lean theorems, 65,536 exact Rust/Lean cases and seven rejected mutations. G1 remains explicit while G2/G3 failures are recorded. The interaction term is required in the concrete example. No source publication changes or LGGR deletion are certified.
+Added DER-9103 with the unchanged published expansion proofs, integer and carrier-general independent-corpus identities, sixteen Lean theorems, 65,536 nonnegative and 1,000 signed exact Rust/Lean cases and seven rejected mutations. G1 remains explicit while G2/G3 failures are recorded. The interaction term is required in the concrete example. No source publication changes or LGGR deletion are certified.
