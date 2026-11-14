@@ -3620,6 +3620,186 @@ fn main() {
 
 </details>
 
+#### Freeze the benchmark assignment
+
+[read] The pinned offline matrix hashes a sorted set of delivered-text digests. It keeps the per-run records separately for grading. The pinned live runner writes the admitted manifest digest and delivered hash keyed by recorded run ID before grading. It grades the in-memory deliveries by task and counts planned-but-unrun assignments as refusals in the summary. The freeze itself has no explicit success-claim field and no explicit row for unrun slots. [ran] Both pinned provider manifests contain 24 unique run IDs and 24 distinct task–arm assignments over four tasks and six historical arms. Neither manifest supplies the proposed Woland/vendor/budget-matched experiment. [Offline freeze](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_offline_matrix.py#L153) [Live freeze](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L248) [Unrun accounting](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L267) [Anthropic manifest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/manifest_anthropic.json#L3) [OpenRouter manifest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/manifest_openrouter.json#L3)
+
+[ran] Lean exhibits two assignments with the same two pooled answer values and opposite Woland-versus-vendor results. It proves that equality of the ordered pair of submission entries implies equality at each named arm. It separately distinguishes unattempted from attempted without an artifact. All four declarations elaborate under Lean 4.33.0 with no axioms.
+
+[ran] Rust generated distinct preimages for all 216 assignments of six fixture states to three planned arm slots. Six controls changed one of arm assignment, explicit success claim, attempt state, repetition, manifest digest or planned slot count. Each changed the preimage. The first three retain the same unordered pool of artifact digests. The two sample encodings with a swapped assignment also have different computed SHA-256 values. This is a finite serialization check.
+
+[inferred] Before the first hidden grade, freeze one row per admitted assignment in the manifest’s order. Bind the task/source pin, repetition, arm and run identity through the manifest and row key. Keep unattempted, attempted without an artifact and submitted as distinct states. Record the artifact digest and explicit success claim for each submission. Grade that frozen assignment and attach the separate scorer and cost records using the same keys. This preserves the inputs needed for both paired solve and false-success scoring. Runner wiring, an independent trusted freeze writer, and hidden-grader isolation remain open.
+
+<details>
+<summary>Lean countermodel and Rust encoding replay</summary>
+
+```lean
+namespace AssignmentFreeze
+
+inductive Arm where
+  | vendor
+  | woland
+  deriving DecidableEq
+
+def offlinePool (candidate : Arm → Bool) (answer : Bool) : Prop :=
+  ∃ arm, candidate arm = answer
+
+def original : Arm → Bool
+  | .vendor => false
+  | .woland => true
+
+def swapped : Arm → Bool
+  | .vendor => true
+  | .woland => false
+
+theorem same_pool (answer : Bool) :
+    offlinePool original answer ↔ offlinePool swapped answer := by
+  cases answer
+  · exact ⟨fun _ => ⟨.woland, rfl⟩, fun _ => ⟨.vendor, rfl⟩⟩
+  · exact ⟨fun _ => ⟨.vendor, rfl⟩, fun _ => ⟨.woland, rfl⟩⟩
+
+def wolandWins (candidate : Arm → Bool) : Prop :=
+  candidate .woland = true ∧ candidate .vendor = false
+
+theorem same_pool_opposite_winner :
+    wolandWins original ∧ ¬wolandWins swapped := by
+  unfold wolandWins
+  decide
+
+inductive Submission where
+  | unattempted
+  | attemptedWithoutArtifact
+  | submitted (artifact : Nat) (claimedSuccess : Bool)
+  deriving DecidableEq
+
+def orderedEntries (assignment : Arm → Submission) : Submission × Submission :=
+  (assignment .vendor, assignment .woland)
+
+theorem ordered_entries_bind_each_arm (left right : Arm → Submission)
+    (h : orderedEntries left = orderedEntries right) (arm : Arm) :
+    left arm = right arm := by
+  cases arm
+  · exact congrArg Prod.fst h
+  · exact congrArg Prod.snd h
+
+theorem absent_states_distinct :
+    Submission.unattempted ≠ Submission.attemptedWithoutArtifact := by decide
+
+#print axioms same_pool
+#print axioms same_pool_opposite_winner
+#print axioms ordered_entries_bind_each_arm
+#print axioms absent_states_distinct
+
+end AssignmentFreeze
+```
+
+```rust
+use std::collections::BTreeSet;
+
+type Digest = [u8; 32];
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+enum Arm {
+    Vendor,
+    Woland,
+    BudgetMatched,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+struct Slot {
+    task: u16,
+    repetition: u16,
+    arm: Arm,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum Submission {
+    Unattempted,
+    AttemptedWithoutArtifact,
+    Submitted { artifact: Digest, claimed_success: bool },
+}
+
+fn encode(manifest: Digest, slots: &[Slot], submissions: &[Submission]) -> Vec<u8> {
+    assert_eq!(slots.len(), submissions.len());
+    let mut unique = BTreeSet::new();
+    let mut bytes = Vec::from(&b"paired-freeze-v1\0"[..]);
+    bytes.extend(manifest);
+    bytes.extend(u32::try_from(slots.len()).unwrap().to_be_bytes());
+    for (slot, submission) in slots.iter().zip(submissions) {
+        assert!(unique.insert((slot.task, slot.repetition, slot.arm)));
+        bytes.extend(slot.task.to_be_bytes());
+        bytes.extend(slot.repetition.to_be_bytes());
+        bytes.push(match slot.arm {
+            Arm::Vendor => 0,
+            Arm::Woland => 1,
+            Arm::BudgetMatched => 2,
+        });
+        match submission {
+            Submission::Unattempted => bytes.push(0),
+            Submission::AttemptedWithoutArtifact => bytes.push(1),
+            Submission::Submitted { artifact, claimed_success } => {
+                bytes.push(2);
+                bytes.extend(artifact);
+                bytes.push(u8::from(*claimed_success));
+            }
+        }
+    }
+    bytes
+}
+
+fn offline_pool(submissions: &[Submission]) -> BTreeSet<Digest> {
+    submissions.iter().filter_map(|submission| match submission {
+        Submission::Submitted { artifact, .. } => Some(*artifact),
+        _ => None,
+    }).collect()
+}
+
+fn main() {
+    let manifest = [0xAB; 32];
+    let slots = [Arm::Vendor, Arm::Woland, Arm::BudgetMatched]
+        .map(|arm| Slot { task: 7, repetition: 2, arm });
+    let submit = |byte, claimed_success| Submission::Submitted { artifact: [byte; 32], claimed_success };
+    let alphabet = [
+        Submission::Unattempted,
+        Submission::AttemptedWithoutArtifact,
+        submit(0x11, false),
+        submit(0x11, true),
+        submit(0x22, false),
+        submit(0x22, true),
+    ];
+    let mut preimages = BTreeSet::new();
+    for first in alphabet {
+        for second in alphabet {
+            for third in alphabet {
+                assert!(preimages.insert(encode(manifest, &slots, &[first, second, third])));
+            }
+        }
+    }
+    assert_eq!(preimages.len(), 216);
+
+    let baseline = [alphabet[3], alphabet[5], alphabet[0]];
+    let expected = encode(manifest, &slots, &baseline);
+    let swapped = [baseline[1], baseline[0], baseline[2]];
+    let claim_changed = [alphabet[2], baseline[1], baseline[2]];
+    let dispatch_changed = [baseline[0], baseline[1], alphabet[1]];
+    let repetition_changed = [Slot { repetition: 3, ..slots[0] }, slots[1], slots[2]];
+    assert_eq!(offline_pool(&baseline), offline_pool(&swapped));
+    assert_eq!(offline_pool(&baseline), offline_pool(&claim_changed));
+    assert_eq!(offline_pool(&baseline), offline_pool(&dispatch_changed));
+    assert_ne!(expected, encode(manifest, &slots, &swapped));
+    assert_ne!(expected, encode(manifest, &slots, &claim_changed));
+    assert_ne!(expected, encode(manifest, &slots, &dispatch_changed));
+    assert_ne!(expected, encode(manifest, &repetition_changed, &baseline));
+    assert_ne!(expected, encode([0xAC; 32], &slots, &baseline));
+    assert_ne!(expected, encode(manifest, &slots[..2], &baseline[..2]));
+    std::fs::write("baseline.bin", expected).unwrap();
+    std::fs::write("swapped.bin", encode(manifest, &slots, &swapped)).unwrap();
+    println!("216 distinct assignment encodings and 6 mutation controls");
+}
+```
+
+</details>
+
 ### Benchmark grader visibility and execution boundaries
 
 [read] The historical LGGR controller can request checks through workspace tooling. Its gateway prices each permitted check and refuses unknown, repeated or unaffordable requests without charging. The host verifies the frozen files separately. The RSI learn phase has a different disclosure rule. Its second-wave prompt sends local and global grading results and every v1 hidden value. The protocol specifies this disclosure. The host then starts fresh sessions with retained team memory. The generator reuses the seed and applies family-specific changes to build v2. The v2 grade comes after the final use wave. [Workspace permissions](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/tool_host.py#L43) [Check gateway](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L25) [Controller verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L366) [RSI learning protocol](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L155) [V1 disclosure](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L479) [V2 generator](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L234) [V2 verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L507)
@@ -4406,6 +4586,8 @@ run_cmd do
 [ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records 511 Markdown path pairs with source dispositions and 2,240 awaiting them.
 
 ## Execution record
+
+- [ran] The [Benchmark assignment freeze](#freeze-the-benchmark-assignment) replay checked four axiom-free Lean statements, 216 Rust encodings and six mutation controls.
 
 - [ran] The [Minimum re-review](#minimum-re-review-at-fixed-input-views) audit checked six Lean statements and all 524,288 Rust fixture schedules. The replay uses complete supplied deterministic views and additive seat weights.
 

@@ -18875,6 +18875,122 @@
           "direct_search": "(m,universe,budget,malformed,history=[])=>{\n const labelSet=new Set(universe.map(i=>m.targets[i]));if(labelSet.size<=1)return true;\n const worlds=new Set(universe);if(!worlds.size)throw Error(\"empty world set\");\n for(const q of m.queries){\n  if(q.cost>budget||history.includes(q.i))continue;\n  const branches=q.parts.map(bitmask=>universe.filter(i=>!!(m.bits[i]&bitmask))).filter(a=>a.length>0);\n  const left=budget-q.cost,h=[...history,q.i];\n  const damaged=malformed&&q.informative?universe.filter(i=>m.targets[i]!==2):[];\n  if(damaged.length&&!exhaustive(m,damaged,left,malformed-1,h))continue;\n  if(branches.every(branch=>exhaustive(m,branch,left,malformed,h)))return true;\n }\n return false;\n}"
         }
       },
+      "industry_assignment_freeze": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "sources": [
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/run_offline_matrix.py",
+            "blob": "6a50210eb216918f8cb97ba8bcbb5e28e2947806",
+            "sha256": "badad4c9ca1be8940e8fff7eaf8858af6604e8017e2e8e6ee1d3b3e682f6b617"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/run_live.py",
+            "blob": "2c34bd02a69bbd3ed640e372774aa13badc75651",
+            "sha256": "aa83f1a693fec22dce80c6c26c1fbc36cd7e92bbefa0184132fd03fb72cc6df8"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/manifest_anthropic.json",
+            "blob": "a91a54ce2dadaa804c581269764444b77a9bc234",
+            "sha256": "421a39e070d4c4bd7a51e0d4015c0a51912f3750d5a74e2787fd06c51d896fc2"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/manifest_openrouter.json",
+            "blob": "26acdb550e8215736c99b7488b65b2e959856c40",
+            "sha256": "e46edd9c462f27205d1626af75aeb6bc0d74da9b9bd8267251cb1d134dae0392"
+          }
+        ],
+        "artifacts": [
+          {
+            "file": "baseline.bin",
+            "bytes": 137,
+            "sha256": "273abdb9e0181ad74ff06f2ed92830c42f51392388153204ca78913b337d209c"
+          },
+          {
+            "file": "swapped.bin",
+            "bytes": 137,
+            "sha256": "ac6c483cbf0f09422e0b0ae2b577463f46e769e5e748dc1bfbbbd676c4098370"
+          }
+        ],
+        "manifests": [
+          {
+            "file": "manifest_anthropic.json",
+            "assignments": 24,
+            "arms": [
+              "pfp_eis_pciv_regulated",
+              "direct_baseline",
+              "industry_all_skills_and_rules",
+              "direct_with_public_checks",
+              "industry_with_ci",
+              "industry_coder_reviewer_loop"
+            ],
+            "tasks": [
+              "t3_bloated_skill_repository_triage",
+              "t2_sql_security_and_analytics_migration",
+              "t4_stateful_protocol_synthesis",
+              "t1_api_refactor_under_contract"
+            ]
+          },
+          {
+            "file": "manifest_openrouter.json",
+            "assignments": 24,
+            "arms": [
+              "industry_all_skills_and_rules",
+              "direct_with_public_checks",
+              "pfp_eis_pciv_regulated",
+              "industry_coder_reviewer_loop",
+              "industry_with_ci",
+              "direct_baseline"
+            ],
+            "tasks": [
+              "t1_api_refactor_under_contract",
+              "t3_bloated_skill_repository_triage",
+              "t2_sql_security_and_analytics_migration",
+              "t4_stateful_protocol_synthesis"
+            ]
+          }
+        ],
+        "lean": {
+          "version": "4.33.0",
+          "theorem_axioms": {
+            "AssignmentFreeze.same_pool": [],
+            "AssignmentFreeze.same_pool_opposite_winner": [],
+            "AssignmentFreeze.ordered_entries_bind_each_arm": [],
+            "AssignmentFreeze.absent_states_distinct": []
+          },
+          "scope": "Two-arm Boolean pool countermodel and two-arm assignment tuple projection."
+        },
+        "rust": {
+          "version": "1.99.0",
+          "three_arm_assignments": 216,
+          "mutations": 6,
+          "encoding": "Task, repetition and arm identify each slot. Every slot includes an explicit submission state; a submitted artifact has a digest and a success-claim bit.",
+          "stdout": "216 distinct assignment encodings and 6 mutation controls"
+        },
+        "commands": [
+          "lean +leanprover/lean4:v4.33.0 Freeze.lean",
+          "rustc --edition=2021 -O -C debuginfo=0 freeze.rs -o freeze.exe",
+          "freeze.exe",
+          "node bind.cjs"
+        ],
+        "hashes": {
+          "Freeze.lean": "969b7fdb0d8892fa811fd7ff9a403a1f0c9d558f30aa8075856024c39c37778f",
+          "freeze.rs": "9c0610943ee5bd4a609c4834871ab07de98b9e84bda3ea7540079a71d3a40c88",
+          "bind.cjs": "56c429fd702bdf7290d9dd4bdd1d245f55892b93d32733f06855c7664549e077",
+          "lean.txt": "daf557c2dd1061111873a282f2eae34424f5f19906af3e7791746e2878e021a5",
+          "rust.txt": "2b2c661b475c0f56fd36b2750b7c3374da66f4c3af71f566ed42889ce7c4e6a0",
+          "binding-receipt.json": "dd80b94720f98bbe29c02efd1948da1feed06c89e160f2102048bcfdfee94a33"
+        },
+        "limits": "Fixture encoding prior to hash and concrete example digests. No cryptographic injectivity, trusted writer, production isolation, or real arm execution asserted."
+      },
       "industry_fixture_identification": {
         "evidence_tag": "ran",
         "status": "VERIFIED_FINITE",
