@@ -3760,11 +3760,301 @@
       "receipt": "dag/derivations/06_wdp/woland_successor_recheck/lean_receipts/woland_successor_recheck_verification.json"
     },
     {
+      "module": "WitnessedDifference.LggrIKernelComposition",
+      "namespace": "WitnessedDifference.LggrIKernelComposition.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Perm",
+        "Init.Data.List.Pairwise",
+        "WitnessedDifference.PathSum"
+      ],
+      "receipt": "dag/derivations/09_information/der_9101/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIEvaluatorResidual",
+      "namespace": "WitnessedDifference.LggrIEvaluatorResidual.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIKernelComposition",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/09_information/der_9102/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIFullResidual",
+      "namespace": "WitnessedDifference.LggrIFullResidual.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIEvaluatorResidual"
+      ],
+      "receipt": "dag/derivations/09_information/der_9103/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrICancellation",
+      "namespace": "WitnessedDifference.LggrICancellation.",
+      "allowed_axioms": [],
+      "imports": [
+        "WitnessedDifference.LggrIFiveTraceSource",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/09_information/der_9104/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIMetricDefinitions",
+      "namespace": "WitnessedDifference.LggrIMetricDefinitions.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.LggrIFiveTraceSource",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrICountGap",
+      "namespace": "WitnessedDifference.LggrICountGap.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIMetricDefinitions"
+      ],
+      "receipt": "dag/derivations/09_information/der_9106/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrILocalDashboard",
+      "namespace": "WitnessedDifference.LggrILocalDashboard.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap"
+      ],
+      "receipt": "dag/derivations/09_information/der_9107/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrILocalQuotient",
+      "namespace": "WitnessedDifference.LggrILocalQuotient.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap",
+        "ZeroEquivalence"
+      ],
+      "receipt": "dag/derivations/09_information/der_9108/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrINormalForms",
+      "namespace": "WitnessedDifference.LggrINormalForms.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap"
+      ],
+      "receipt": "dag/derivations/09_information/der_9109/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIZeroGate",
+      "namespace": "WitnessedDifference.LggrIZeroGate.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap"
+      ],
+      "receipt": "dag/derivations/09_information/der_9110/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIDecomposition",
+      "namespace": "WitnessedDifference.LggrIDecomposition.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIZeroGate"
+      ],
+      "receipt": "dag/derivations/09_information/der_9111/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrISignedBalance",
+      "namespace": "WitnessedDifference.LggrISignedBalance.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIDecomposition"
+      ],
+      "receipt": "dag/derivations/09_information/der_9112/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrITwoRateDashboard",
+      "namespace": "WitnessedDifference.LggrITwoRateDashboard.",
+      "allowed_axioms": [],
+      "imports": [
+        "WitnessedDifference.LggrISignedBalance"
+      ],
+      "receipt": "dag/derivations/09_information/der_9113/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIDefectMoments",
+      "namespace": "WitnessedDifference.LggrIDefectMoments.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrITwoRateDashboard"
+      ],
+      "receipt": "dag/derivations/09_information/der_9114/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrINgdExposure",
+      "namespace": "WitnessedDifference.LggrINgdExposure.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIDefectMoments"
+      ],
+      "receipt": "dag/derivations/09_information/der_9115/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIDiagnosticQuotient",
+      "namespace": "WitnessedDifference.LggrIDiagnosticQuotient.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrINgdExposure",
+        "WitnessedDifference.LggrILocalQuotient"
+      ],
+      "receipt": "dag/derivations/09_information/der_9116/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIPacketInsufficiency",
+      "namespace": "WitnessedDifference.LggrIPacketInsufficiency.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIDiagnosticQuotient"
+      ],
+      "receipt": "dag/derivations/09_information/der_9117/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIOneBitReconstruction",
+      "namespace": "WitnessedDifference.LggrIOneBitReconstruction.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIPacketInsufficiency"
+      ],
+      "receipt": "dag/derivations/09_information/der_9118/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIDefectKindNormalForm",
+      "namespace": "WitnessedDifference.LggrIDefectKindNormalForm.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIOneBitReconstruction"
+      ],
+      "receipt": "dag/derivations/09_information/der_9119/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIBoolKeyMinimality",
+      "namespace": "WitnessedDifference.LggrIBoolKeyMinimality.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIDefectKindNormalForm"
+      ],
+      "receipt": "dag/derivations/09_information/der_9120/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrICarrierKernel",
+      "namespace": "WitnessedDifference.LggrICarrierKernel.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrILocalQuotient"
+      ],
+      "receipt": "dag/derivations/09_information/der_9121/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIGlobalFailure",
+      "namespace": "WitnessedDifference.LggrIGlobalFailure.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap"
+      ],
+      "receipt": "dag/derivations/09_information/der_9122/evidence/lean.json"
+    },
+    {
       "module": "WitnessedDifference.WolandNewestRecheck",
       "namespace": "WitnessedDifference.WolandNewestRecheck.",
-      "allowed_axioms": ["propext"],
+      "allowed_axioms": [
+        "propext"
+      ],
       "imports": [],
       "receipt": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WolandSelectedRecheckVerdict",
+      "namespace": "WitnessedDifference.WolandSelectedRecheckVerdict.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.WolandNewestRecheck",
+        "WitnessedDifference.WolandSuccessorRecheck"
+      ],
+      "receipt": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ConstructiveOrderedField",
+      "namespace": "WitnessedDifference.ConstructiveOrderedField.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Grind"
+      ],
+      "receipt": "dag/derivations/09_information/der_9123/evidence/lean.json"
     }
   ]
 }

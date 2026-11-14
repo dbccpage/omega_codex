@@ -1,0 +1,80 @@
+{
+  "schema": "omega_codex.lggr_d3_custody/1",
+  "source_repository": "dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "e3cb274cdcfdecd145870714b6ba3b6b8328e2cd",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+      "sha256": "aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6",
+      "bytes": 5307
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+      "sha256": "0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db",
+      "bytes": 4025
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    }
+  ],
+  "source_sections": [
+    {
+      "source": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+      "start": "def correctedCompositeContribution",
+      "end": "#print axioms"
+    }
+  ],
+  "source_reuse": "The selected definitions and two proof terms are unchanged in the nested Source namespace. Their helper definitions/proof are reused from D2.Source. The independent-corpus and carrier-general theorems are new.",
+  "omega_proof_reuse": [
+    "LggrIKernelComposition.independent_corpus_reindexing",
+    "LggrIKernelComposition.sum_perm",
+    "LggrIKernelComposition.pair_sum_product",
+    "LggrIKernelComposition.evaluated_product",
+    "PathSum.sum_map",
+    "PathSum.sum_add",
+    "LggrIEvaluatorResidual.local_add_defect",
+    "LggrIEvaluatorResidual.weighted_residual_identity",
+    "LggrIEvaluatorResidual.residual_int_eq_delta_mul"
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+      "sha256_lf": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_full_residual.rs",
+      "sha256_lf": "37c26d0c1929817d113484387346b7559c59eff4dcbd2fd01da38eaad63bf47f"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
+      "sha256_lf": "4b44bd88d965ac867b6f0b64994899ee3f6540115dafbb84e3e6549da9ebcec9"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9103/evidence/D3Oracle.lean",
+      "sha256_lf": "ffcd78f89aec4b182f8be169af6a71d5cb37e8f638432f5bfc0471ce17ffbdfe"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9103/evidence/comparison.tsv",
+      "sha256_lf": "ddad0f09543788af1b1e898d41a21ef0ea4b3d031dcabb8861c79aad341abb96"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9103/evidence/theorem_types.txt",
+      "sha256_lf": "e6c4bcc582236911caa573e4b1a66d986fc2c1ec260092efd6d0b3282652c820"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "scope": "D3 exact four-term finite identity for arbitrary supplied local/global weights and Boolean evaluators. G1 remains explicit; neither G2 nor G3 is assumed. Generic carrier theorem explicitly supplies an additive inverse. No analytic real-exponential realization or empirical corpus adequacy is asserted."
+}

@@ -1,0 +1,118 @@
+@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.zeroRel_refl : ∀ {α : Type u_1} {β : Type u_2}
+  (P : WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference α β) (x : α), P.ZeroRel x x
+@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.zeroRel_symm : ∀ {α : Type u_1} {β : Type u_2}
+  (P : WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference α β) {x y : α},
+  P.ZeroRel x y → P.ZeroRel y x
+@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.zeroRel_trans : ∀ {α : Type u_1} {β : Type u_2}
+  (P : WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference α β) {x y z : α},
+  P.ZeroRel x y → P.ZeroRel y z → P.ZeroRel x z
+@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.zeroRel_equivalence : ∀ {α : Type u_1}
+  {β : Type u_2} (P : WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference α β), Equivalence P.ZeroRel
+@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf_eq_of_zero : ∀ {α : Type u_1}
+  {β : Type u_2} (P : WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference α β) {x y : α},
+  P.ZeroRel x y → P.classOf x = P.classOf y
+@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.invariantFactor_requires_congruence : ∀
+  {α : Type u_1} {β : Type u_2} {γ : Type u_3}
+  (P : WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference α β) (φ : α → γ)
+  (F : P.ResidualQuotient → γ), (∀ (x : α), F (P.classOf x) = φ x) → P.InvariantCongruent φ
+WitnessedDifference.LggrILocalQuotient.Source.local_dashboard_zero_identifies_all_green_and_lggr : WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.ZeroRel
+  WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple WitnessedDifference.LggrILocalQuotient.Source.lggrTriple
+WitnessedDifference.LggrILocalQuotient.Source.global_classifier_not_invariant_on_local_dashboard_zero : ¬WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.InvariantCongruent
+    WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple
+WitnessedDifference.LggrILocalQuotient.Source.evaluator_defect_not_invariant_on_local_dashboard_zero : ¬WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.InvariantCongruent
+    WitnessedDifference.LggrILocalQuotient.Source.tripleEvaluatorDefect
+WitnessedDifference.LggrILocalQuotient.Source.global_classifier_no_factor_through_local_dashboard_quotient : ¬∃ F,
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      F (WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.classOf x) =
+        WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x
+WitnessedDifference.LggrILocalQuotient.Source.evaluator_defect_no_factor_through_local_dashboard_quotient : ¬∃ F,
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      F (WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.classOf x) =
+        WitnessedDifference.LggrILocalQuotient.Source.tripleEvaluatorDefect x
+WitnessedDifference.LggrILocalQuotient.E4_local_dashboard_does_not_carry_global_or_delta : WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.ZeroRel
+    WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple
+    WitnessedDifference.LggrILocalQuotient.Source.lggrTriple ∧
+  ¬WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.InvariantCongruent
+        WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple ∧
+    ¬WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.InvariantCongruent
+        WitnessedDifference.LggrILocalQuotient.Source.tripleEvaluatorDefect
+WitnessedDifference.LggrILocalQuotient.from_toOmega : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrILocalQuotient.fromOmega (WitnessedDifference.LggrIMetricDefinitions.toOmega t) = t
+WitnessedDifference.LggrILocalQuotient.to_fromOmega : ∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.LggrIMetricDefinitions.toOmega (WitnessedDifference.LggrILocalQuotient.fromOmega t) = t
+WitnessedDifference.LggrILocalQuotient.zero_relation_correspondence : ∀
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.ZeroRel x y ↔
+    Setoid.r (WitnessedDifference.LggrIMetricDefinitions.toOmega x)
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega y)
+WitnessedDifference.LggrILocalQuotient.quotient_to_mk : ∀
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrILocalQuotient.toOmegaQuotient
+      (WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.classOf x) =
+    Quotient.mk WitnessedDifference.LggrILocalQuotient.omegaLocalSetoid
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega x)
+WitnessedDifference.LggrILocalQuotient.quotient_from_mk : ∀ (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.LggrILocalQuotient.fromOmegaQuotient
+      (Quotient.mk WitnessedDifference.LggrILocalQuotient.omegaLocalSetoid x) =
+    WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.classOf
+      (WitnessedDifference.LggrILocalQuotient.fromOmega x)
+WitnessedDifference.LggrILocalQuotient.quotient_left_inverse : ∀
+  (q : WitnessedDifference.LggrILocalQuotient.SourceQuotient),
+  WitnessedDifference.LggrILocalQuotient.fromOmegaQuotient (WitnessedDifference.LggrILocalQuotient.toOmegaQuotient q) =
+    q
+WitnessedDifference.LggrILocalQuotient.quotient_right_inverse : ∀
+  (q : WitnessedDifference.LggrILocalQuotient.OmegaQuotient),
+  WitnessedDifference.LggrILocalQuotient.toOmegaQuotient (WitnessedDifference.LggrILocalQuotient.fromOmegaQuotient q) =
+    q
+@WitnessedDifference.LggrILocalQuotient.descent_correspondence : ∀ {γ : Type}
+  (φ : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple → γ),
+  (∃ F,
+      ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+        F (WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.classOf x) = φ x) ↔
+    OmegaCodex.ZeroEquivalence.UnaryDescends WitnessedDifference.LggrILocalQuotient.omegaLocalSetoid fun x =>
+      φ (WitnessedDifference.LggrILocalQuotient.fromOmega x)
+WitnessedDifference.LggrILocalQuotient.global_readout_correspondence : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple t =
+    WitnessedDifference.EvaluatorGluingDefect.gpass (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+WitnessedDifference.LggrILocalQuotient.delta_readout_correspondence : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrILocalQuotient.Source.tripleEvaluatorDefect t =
+    WitnessedDifference.EvaluatorGluingDefect.delta (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+WitnessedDifference.LggrILocalQuotient.omega_exact_witness : Setoid.r
+    (WitnessedDifference.LggrIMetricDefinitions.toOmega WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple)
+    (WitnessedDifference.LggrIMetricDefinitions.toOmega WitnessedDifference.LggrILocalQuotient.Source.lggrTriple) ∧
+  WitnessedDifference.EvaluatorGluingDefect.gpass
+        (WitnessedDifference.LggrIMetricDefinitions.toOmega
+          WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple) ≠
+      WitnessedDifference.EvaluatorGluingDefect.gpass
+        (WitnessedDifference.LggrIMetricDefinitions.toOmega WitnessedDifference.LggrILocalQuotient.Source.lggrTriple) ∧
+    WitnessedDifference.EvaluatorGluingDefect.delta
+        (WitnessedDifference.LggrIMetricDefinitions.toOmega
+          WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple) ≠
+      WitnessedDifference.EvaluatorGluingDefect.delta
+        (WitnessedDifference.LggrIMetricDefinitions.toOmega WitnessedDifference.LggrILocalQuotient.Source.lggrTriple)
+WitnessedDifference.LggrILocalQuotient.omega_global_no_factor : ¬OmegaCodex.ZeroEquivalence.UnaryDescends
+    WitnessedDifference.LggrILocalQuotient.omegaLocalSetoid WitnessedDifference.EvaluatorGluingDefect.gpass
+WitnessedDifference.LggrILocalQuotient.omega_delta_no_factor : ¬OmegaCodex.ZeroEquivalence.UnaryDescends
+    WitnessedDifference.LggrILocalQuotient.omegaLocalSetoid WitnessedDifference.EvaluatorGluingDefect.delta
+WitnessedDifference.LggrILocalQuotient.source_local_readout_mk : ∀
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrILocalQuotient.sourceLocalReadout
+      (WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference.classOf x) =
+    WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x
+WitnessedDifference.LggrILocalQuotient.local_readout_correspondence : ∀
+  (q : WitnessedDifference.LggrILocalQuotient.SourceQuotient),
+  WitnessedDifference.LggrILocalQuotient.sourceLocalReadout q =
+    WitnessedDifference.LggrILocalQuotient.omegaLocalReadout (WitnessedDifference.LggrILocalQuotient.toOmegaQuotient q)
+WitnessedDifference.LggrILocalQuotient.omega_local_descends : OmegaCodex.ZeroEquivalence.UnaryDescends
+  WitnessedDifference.LggrILocalQuotient.omegaLocalSetoid WitnessedDifference.EvaluatorGluingDefect.loc
+WitnessedDifference.LggrILocalQuotient.class_readout_left_inverse : ∀ (b : Bool),
+  WitnessedDifference.LggrILocalQuotient.omegaLocalReadout (WitnessedDifference.LggrILocalQuotient.classForLocal b) = b
+WitnessedDifference.LggrILocalQuotient.class_readout_right_inverse : ∀
+  (q : WitnessedDifference.LggrILocalQuotient.OmegaQuotient),
+  WitnessedDifference.LggrILocalQuotient.classForLocal (WitnessedDifference.LggrILocalQuotient.omegaLocalReadout q) = q
+WitnessedDifference.LggrILocalQuotient.exact_two_class_boundary : WitnessedDifference.LggrILocalQuotient.classForLocal
+    false ≠
+  WitnessedDifference.LggrILocalQuotient.classForLocal true

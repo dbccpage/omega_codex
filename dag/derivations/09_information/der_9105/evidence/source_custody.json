@@ -1,0 +1,137 @@
+{
+  "schema": "omega_codex.lggr_e1_custody/1",
+  "source_repository": "dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "97d1972a3500726e42081ae4c3d46008596dd8f2",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "bytes": 3314
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "bytes": 24773
+    }
+  ],
+  "earlier_omega_root": {
+    "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "unchanged": true
+  },
+  "source_excerpts": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+      "destination": "dag/derivations/09_information/der_9105/evidence/source/metric_definitions.py.txt",
+      "start_line": 376,
+      "end_line": 477,
+      "sha256_lf": "e43dea4cb49d98486b44ae778019ec169bc2692fe63e19ae4401b8713b433557",
+      "start_anchor": "@dataclass\nclass MetricReport:",
+      "end_anchor": "    @staticmethod\n    def verify_identities(",
+      "scope": "Exact LF-preserved source excerpt for custody; not an executable Python dependency."
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+      "destination": "dag/derivations/09_information/der_9105/evidence/source/kernel_error.py.txt",
+      "start_line": 756,
+      "end_line": 770,
+      "sha256_lf": "385aae5299fac2cbb0b988c3e80c79be8fba331d0069defd5d8abeda4d80601f",
+      "start_anchor": "    @staticmethod\n    def evaluate_composition(",
+      "end_anchor": "    @staticmethod\n    def compute_action_evaluator_residual(",
+      "scope": "Exact LF-preserved source excerpt for custody; not an executable Python dependency."
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+      "destination": "dag/derivations/09_information/der_9105/evidence/source/kernel_modes_and_weights.py.txt",
+      "start_line": 640,
+      "end_line": 755,
+      "sha256_lf": "fa5240903727cb7954498f9d3a29387e16e52a2a30f54d88212db2dd659b3904",
+      "start_anchor": "VALID_KERNEL_MODES: Set[str]",
+      "end_anchor": "    @staticmethod\n    def evaluate_composition(",
+      "scope": "Exact LF-preserved source excerpt for custody; not an executable Python dependency."
+    }
+  ],
+  "source_definition_ranges": [
+    {
+      "source": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "start": "def isNGD",
+      "end": "theorem exactly_one_defect_class"
+    },
+    {
+      "source": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "start": "structure EvalTriple",
+      "end": "theorem defect_class_count_partition"
+    }
+  ],
+  "omega_proof_reuse": [
+    "EvaluatorGluingDefect.defect_kinds_partition_length",
+    "EvaluatorGluingDefect.egd_eq_ngd_add_pgd",
+    "EvaluatorGluingDefect.global_minus_local_eq_sumDelta",
+    "FiniteHermitianization.Q and RawRat constructive arithmetic"
+  ],
+  "remote_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256_lf": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+      "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+    }
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
+      "sha256_lf": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
+      "sha256_lf": "5f0743a0e18e1b05af5a112e9ee635bf1a239cd0d392363289df7ae462b5db31"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9105/evidence/E1Oracle.lean",
+      "sha256_lf": "f0cece3c656959f18cc4c77b7c4097a5e8f2f0abcdb23a0921732182110aa268"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9105/evidence/comparison.tsv",
+      "sha256_lf": "085c729253283e9db442ea960794dda7728da90f09f54e3e1badbde29b4cc780"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9105/evidence/theorem_types.txt",
+      "sha256_lf": "cfcb8024b4edd13c85d7b00dc7b677eea087c1577fe637df5e807071189d3525"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "scope": "E1 metric definitions on nonempty finite samples and supplied exact rational kernel masses. Scalar nRKE uses direct+epsilon with explicit zero-denominator refusal; the checked paper interface additionally requires matching mode tags and nonnegative inputs. Tags are supplied, not evidence that masses were generated correctly; exponential realization remains outside E1. Exact decimal epsilon is not a binary64 emulation."
+}

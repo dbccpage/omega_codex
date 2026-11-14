@@ -1,0 +1,383 @@
+{
+  "schema": "omega_codex.lggr_e12_source_custody/1",
+  "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "bytes": 3314
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "bytes": 24773
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
+      "bytes": 3951
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
+      "bytes": 5729
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
+      "bytes": 1872
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
+      "bytes": 2746
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
+      "bytes": 2488
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
+      "bytes": 3891
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
+      "bytes": 2333
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
+      "bytes": 2782
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
+      "bytes": 5141
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
+      "bytes": 4176
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
+      "bytes": 38627
+    }
+  ],
+  "earlier_omega_root": {
+    "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "unchanged": true
+  },
+  "reused_source_blocks": [
+    {
+      "id": "source_definitions",
+      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "text_lf": "structure DefectPacket where\n  delta : Int\n  ngd : Bool\n  pgd : Bool\n  zdr : Bool\n  egd : Bool\nderiving DecidableEq\n\ndef sameDiagnosticDashboardDiff (x y : EvalTriple) : Bool :=\n  (isLocalGreenTriple x == isLocalGreenTriple y) &&\n    (isGlobalGreenTriple x == isGlobalGreenTriple y)\n\ndef diagnosticDashboardPrimitiveDifference :\n    OmegaCore.PrimitiveDifference EvalTriple Bool where\n  δ := sameDiagnosticDashboardDiff\n  Zero := fun b => b = true\n  zero_refl := by\n    intro x\n    rcases x with ⟨x1, x2, xg⟩\n    cases x1 <;> cases x2 <;> cases xg <;> decide\n  zero_symm := by\n    intro x y hxy\n    rcases x with ⟨x1, x2, xg⟩\n    rcases y with ⟨y1, y2, yg⟩\n    cases x1 <;> cases x2 <;> cases xg <;>\n      cases y1 <;> cases y2 <;> cases yg <;>\n      cases hxy <;> decide\n  zero_trans := by\n    intro x y z hxy hyz\n    rcases x with ⟨x1, x2, xg⟩\n    rcases y with ⟨y1, y2, yg⟩\n    rcases z with ⟨z1, z2, zg⟩\n    cases x1 <;> cases x2 <;> cases xg <;>\n      cases y1 <;> cases y2 <;> cases yg <;>\n      cases z1 <;> cases z2 <;> cases zg <;>\n      cases hxy <;> cases hyz <;> decide\n\ndef defectPacket (t : EvalTriple) : DefectPacket :=\n  { delta := tripleEvaluatorDefect t\n    ngd := isNGDTriple t\n    pgd := isPGDTriple t\n    zdr := isZDRTriple t\n    egd := isEGDTriple t }",
+      "sha256_lf": "70840b838f27148f183e865a7c80c937f8091815481fd2e34737a8de2ba0e6ae"
+    },
+    {
+      "id": "defect_packet_factors_through_diagnostic_dashboard_quotient",
+      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "text_lf": "theorem defect_packet_factors_through_diagnostic_dashboard_quotient :\n    ∃ F :\n        OmegaCore.PrimitiveDifference.ResidualQuotient\n            diagnosticDashboardPrimitiveDifference → DefectPacket,\n      ∀ x : EvalTriple,\n        F (OmegaCore.PrimitiveDifference.classOf\n              diagnosticDashboardPrimitiveDifference x) =\n          defectPacket x := by\n  exact\n    (OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacket).2\n      defect_packet_invariant_on_diagnostic_dashboard",
+      "sha256_lf": "132b75df1ff0a0cf3ab12b9c8e32ea7a904dffe25c1fd580dcef09fda2433eef"
+    },
+    {
+      "id": "source_root",
+      "source_destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "text_lf": "theorem E12_diagnostic_dashboard_factors :\n    ∃ F : diagnosticDashboardPrimitiveDifference.ResidualQuotient → DefectPacket,\n      ∀ t : EvalTriple, F (diagnosticDashboardPrimitiveDifference.classOf t) = defectPacket t :=\n  defect_packet_factors_through_diagnostic_dashboard_quotient",
+      "sha256_lf": "2a71eb9f2d4a3de472b250c9bed74a4022eb3d361192f1ce448e3ae0827ab7c0"
+    }
+  ],
+  "adapted_source_declarations": [
+    {
+      "name": "diagnostic_dashboard_zero_iff_same_local_and_global",
+      "role": "source_leaf",
+      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "original_text_lf": "theorem diagnostic_dashboard_zero_iff_same_local_and_global\n    (x y : EvalTriple) :\n    diagnosticDashboardPrimitiveDifference.ZeroRel x y ↔\n      isLocalGreenTriple x = isLocalGreenTriple y ∧\n        isGlobalGreenTriple x = isGlobalGreenTriple y := by\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ]",
+      "original_sha256_lf": "55db41026cbdd22bc6a52963d4f11bbea8c8c2ccb08dd628dc73f27322cd3397",
+      "replacement_text_lf": "theorem diagnostic_dashboard_zero_iff_same_local_and_global\n    (x y : EvalTriple) :\n    diagnosticDashboardPrimitiveDifference.ZeroRel x y ↔\n      isLocalGreenTriple x = isLocalGreenTriple y ∧\n        isGlobalGreenTriple x = isGlobalGreenTriple y := by\n  change sameDiagnosticDashboardDiff x y = true ↔ _\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;> decide",
+      "statement_lf": "theorem diagnostic_dashboard_zero_iff_same_local_and_global\n    (x y : EvalTriple) :\n    diagnosticDashboardPrimitiveDifference.ZeroRel x y ↔\n      isLocalGreenTriple x = isLocalGreenTriple y ∧\n        isGlobalGreenTriple x = isGlobalGreenTriple y",
+      "audit_replay": {
+        "source": "dag/derivations/09_information/der_9116/evidence/LegacyProofAudit.lean",
+        "log": "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt"
+      },
+      "reason": "The original finite simplifier uses Classical.choice. Explicit finite decision proves the unchanged statement constructively."
+    },
+    {
+      "name": "diagnostic_dashboard_refines_local_dashboard",
+      "role": "source_leaf",
+      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "original_text_lf": "theorem diagnostic_dashboard_refines_local_dashboard\n    {x y : EvalTriple}\n    (hxy : diagnosticDashboardPrimitiveDifference.ZeroRel x y) :\n    localDashboardPrimitiveDifference.ZeroRel x y := by\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      localDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      sameLocalGreenDiff,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ] at hxy ⊢",
+      "original_sha256_lf": "6286965171f7f6a9e4a2fa409e7991e20c603f3db1ccf2198b8c330356877d05",
+      "replacement_text_lf": "theorem diagnostic_dashboard_refines_local_dashboard\n    {x y : EvalTriple}\n    (hxy : diagnosticDashboardPrimitiveDifference.ZeroRel x y) :\n    localDashboardPrimitiveDifference.ZeroRel x y := by\n  revert hxy\n  change sameDiagnosticDashboardDiff x y = true → sameLocalGreenDiff x y = true\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;> decide",
+      "statement_lf": "theorem diagnostic_dashboard_refines_local_dashboard\n    {x y : EvalTriple}\n    (hxy : diagnosticDashboardPrimitiveDifference.ZeroRel x y) :\n    localDashboardPrimitiveDifference.ZeroRel x y",
+      "audit_replay": {
+        "source": "dag/derivations/09_information/der_9116/evidence/LegacyProofAudit.lean",
+        "log": "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt"
+      },
+      "reason": "The original finite simplifier uses Classical.choice. Explicit finite decision proves the unchanged statement constructively."
+    },
+    {
+      "name": "diagnostic_dashboard_separates_all_green_and_lggr",
+      "role": "source_leaf",
+      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "original_text_lf": "theorem diagnostic_dashboard_separates_all_green_and_lggr :\n    ¬ diagnosticDashboardPrimitiveDifference.ZeroRel allGreenTriple lggrTriple := by\n  intro h\n  simp [\n    OmegaCore.PrimitiveDifference.ZeroRel,\n    diagnosticDashboardPrimitiveDifference,\n    sameDiagnosticDashboardDiff,\n    allGreenTriple,\n    lggrTriple,\n    isLocalGreenTriple,\n    isGlobalGreenTriple,\n    localProduct,\n    b2i\n  ] at h",
+      "original_sha256_lf": "8b2870b9842f8fe1d9859af5707e11f90ce36f7836a75868006a129d620a5614",
+      "replacement_text_lf": "theorem diagnostic_dashboard_separates_all_green_and_lggr :\n    ¬ diagnosticDashboardPrimitiveDifference.ZeroRel allGreenTriple lggrTriple := by\n  change ¬ (sameDiagnosticDashboardDiff allGreenTriple lggrTriple = true)\n  decide",
+      "statement_lf": "theorem diagnostic_dashboard_separates_all_green_and_lggr :\n    ¬ diagnosticDashboardPrimitiveDifference.ZeroRel allGreenTriple lggrTriple",
+      "audit_replay": {
+        "source": "dag/derivations/09_information/der_9116/evidence/LegacyProofAudit.lean",
+        "log": "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt"
+      },
+      "reason": "The original finite simplifier uses Classical.choice. Explicit finite decision proves the unchanged statement constructively."
+    },
+    {
+      "name": "defect_packet_invariant_on_diagnostic_dashboard",
+      "role": "source_leaf",
+      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "original_text_lf": "theorem defect_packet_invariant_on_diagnostic_dashboard :\n    OmegaCore.PrimitiveDifference.InvariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacket := by\n  intro x y hxy\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      defectPacket,\n      tripleEvaluatorDefect,\n      isEGDTriple,\n      isNGDTriple,\n      isPGDTriple,\n      isZDRTriple,\n      isNGD,\n      isPGD,\n      isZDR,\n      deltaEval,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ] at hxy ⊢",
+      "original_sha256_lf": "dd65394d3436ff26873f7a71a99116f5dbd596fbc87e292c8cee947fdcb84e03",
+      "replacement_text_lf": "theorem defect_packet_invariant_on_diagnostic_dashboard :\n    OmegaCore.PrimitiveDifference.InvariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacket := by\n  intro x y\n  change sameDiagnosticDashboardDiff x y = true → _\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;> decide",
+      "statement_lf": "theorem defect_packet_invariant_on_diagnostic_dashboard :\n    OmegaCore.PrimitiveDifference.InvariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacket",
+      "audit_replay": {
+        "source": "dag/derivations/09_information/der_9116/evidence/LegacyProofAudit.lean",
+        "log": "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt"
+      },
+      "reason": "The original finite simplifier uses Classical.choice. Explicit finite decision proves the unchanged statement constructively."
+    },
+    {
+      "name": "invariantFactor_exists_iff_invariantCongruent",
+      "role": "generic_quotient_criterion",
+      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "original_text_lf": "theorem invariantFactor_exists_iff_invariantCongruent\n    (P : PrimitiveDifference α β) (φ : α → γ) :\n    (∃ F : P.ResidualQuotient → γ,\n        ∀ x : α, F (P.classOf x) = φ x)\n      ↔ P.InvariantCongruent φ := by\n  constructor\n  · intro h\n    rcases h with ⟨F, hF⟩\n    exact invariantFactor_requires_congruence P φ F hF\n  · intro hcongr\n    exact ⟨P.invariantFactor φ hcongr, invariantFactor_classOf P φ hcongr⟩",
+      "original_sha256_lf": "826c37322f6ef7ddf14015ffaace9859846484ad4358def593575b69b05d9ddc",
+      "replacement_text_lf": "theorem invariantFactor_exists_iff_invariantCongruent\n    (P : PrimitiveDifference α β) (φ : α → γ) :\n    (∃ F : P.ResidualQuotient → γ,\n        ∀ x : α, F (P.classOf x) = φ x)\n      ↔ P.InvariantCongruent φ :=\n  OmegaCodex.ZeroEquivalence.unary_descends_iff (zeroSetoid P) φ",
+      "statement_lf": "theorem invariantFactor_exists_iff_invariantCongruent\n    (P : PrimitiveDifference α β) (φ : α → γ) :\n    (∃ F : P.ResidualQuotient → γ,\n        ∀ x : α, F (P.classOf x) = φ x)\n      ↔ P.InvariantCongruent φ",
+      "audit_replay": {
+        "source": "dag/derivations/09_information/der_9116/evidence/LegacyProofAudit.lean",
+        "log": "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt"
+      },
+      "reason": "Reuse current Omega unary_descends_iff directly on the E4 setoid; original generic quotient proof remains in the historical replay."
+    }
+  ],
+  "omega_proof_reuse": [
+    "WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class",
+    "OmegaCodex.ZeroEquivalence.unary_descends_iff",
+    "OmegaCodex.ZeroEquivalence.unaryFactor",
+    "OmegaCodex.ZeroEquivalence.unaryFactor_unique",
+    "WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference",
+    "WitnessedDifference.LggrILocalQuotient.from_toOmega",
+    "WitnessedDifference.LggrILocalQuotient.to_fromOmega"
+  ],
+  "remote_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+    }
+  ],
+  "bridge_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "sha256_lf": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+      "sha256_lf": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "sha256_lf": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "sha256_lf": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "sha256_lf": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "sha256_lf": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+      "sha256_lf": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+      "sha256_lf": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+      "sha256_lf": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIDefectMoments.lean",
+      "sha256_lf": "18036948506bf014241a0d436514bbcf66550406d4abf11d39b116633ec51d4e",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
+      "sha256_lf": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+      "sha256_lf": "7fcc1552e4e8b855364e3e5c6493cdfb3adbd45f6fdfb9085443c797699a6c67",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+      "sha256_lf": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "lean4/ZeroEquivalence.lean",
+      "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "code/rust/src/spine/distinction.rs",
+      "sha256_lf": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_local_quotient.rs",
+      "sha256_lf": "9f88dbaed2cc11cd256f823275e1fcc6a64eb8fe742c6bcdafc8d6ccfeccf63a",
+      "remote_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/149"
+    }
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIDiagnosticQuotient.lean",
+      "sha256_lf": "fd43bd92e3dc3d6bfa00ed394b93221f741bf5c9a4e1449dfa92c70972c57a94"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+      "sha256_lf": "13f0836ad02f53e10a2ea23826db56fedb92dd6759ceb805e1346395461a366f"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
+      "sha256_lf": "cdb976cdde4048db9ed87ffe2c404e5b2ae8f093e0f17a9ad60a30981c3192ab"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/E12Oracle.lean",
+      "sha256_lf": "faed8bb7a2793199267d2c3439fbe63a910da92413443bd84991864b94a9529e"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/theorem_types.txt",
+      "sha256_lf": "2f1b8ea54e19cbbe9e6cf326fafc7fbff5a1af2da4f6d677178e936f64fe0133"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/LegacyProofAudit.lean",
+      "sha256_lf": "9650059d229e500d103e93bf141c61a44b07d662c4d2d7ec168266dec4a84e40"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt",
+      "sha256_lf": "dd9e0c56d08a567fe624ce70e416665996ab3b88ac1204b3d80860540a0d5c0f"
+    }
+  ],
+  "comparison_fixtures": [
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/comparison.tsv",
+      "sha256_raw": "feb81b3e212e0493e3c05281f9791d32a57962c320de9f1daa94ba1bd2947fac",
+      "rows": 328,
+      "carrier_points": 8,
+      "ordered_pairs": 64,
+      "boolean_readouts": 256,
+      "producer": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+      "scope": "Fresh Rust output checked against actual source/Omega quotient factors, maps and exact five-field packets."
+    }
+  ],
+  "archived_source_audit": {
+    "full_leaf_text_lf": "structure DefectPacket where\n  delta : Int\n  ngd : Bool\n  pgd : Bool\n  zdr : Bool\n  egd : Bool\nderiving DecidableEq\n\ndef sameDiagnosticDashboardDiff (x y : EvalTriple) : Bool :=\n  (isLocalGreenTriple x == isLocalGreenTriple y) &&\n    (isGlobalGreenTriple x == isGlobalGreenTriple y)\n\ndef diagnosticDashboardPrimitiveDifference :\n    OmegaCore.PrimitiveDifference EvalTriple Bool where\n  δ := sameDiagnosticDashboardDiff\n  Zero := fun b => b = true\n  zero_refl := by\n    intro x\n    rcases x with ⟨x1, x2, xg⟩\n    cases x1 <;> cases x2 <;> cases xg <;> decide\n  zero_symm := by\n    intro x y hxy\n    rcases x with ⟨x1, x2, xg⟩\n    rcases y with ⟨y1, y2, yg⟩\n    cases x1 <;> cases x2 <;> cases xg <;>\n      cases y1 <;> cases y2 <;> cases yg <;>\n      cases hxy <;> decide\n  zero_trans := by\n    intro x y z hxy hyz\n    rcases x with ⟨x1, x2, xg⟩\n    rcases y with ⟨y1, y2, yg⟩\n    rcases z with ⟨z1, z2, zg⟩\n    cases x1 <;> cases x2 <;> cases xg <;>\n      cases y1 <;> cases y2 <;> cases yg <;>\n      cases z1 <;> cases z2 <;> cases zg <;>\n      cases hxy <;> cases hyz <;> decide\n\ndef defectPacket (t : EvalTriple) : DefectPacket :=\n  { delta := tripleEvaluatorDefect t\n    ngd := isNGDTriple t\n    pgd := isPGDTriple t\n    zdr := isZDRTriple t\n    egd := isEGDTriple t }\n\ntheorem diagnostic_dashboard_zero_iff_same_local_and_global\n    (x y : EvalTriple) :\n    diagnosticDashboardPrimitiveDifference.ZeroRel x y ↔\n      isLocalGreenTriple x = isLocalGreenTriple y ∧\n        isGlobalGreenTriple x = isGlobalGreenTriple y := by\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ]\n\ntheorem diagnostic_dashboard_refines_local_dashboard\n    {x y : EvalTriple}\n    (hxy : diagnosticDashboardPrimitiveDifference.ZeroRel x y) :\n    localDashboardPrimitiveDifference.ZeroRel x y := by\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      localDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      sameLocalGreenDiff,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ] at hxy ⊢\n\ntheorem diagnostic_dashboard_separates_all_green_and_lggr :\n    ¬ diagnosticDashboardPrimitiveDifference.ZeroRel allGreenTriple lggrTriple := by\n  intro h\n  simp [\n    OmegaCore.PrimitiveDifference.ZeroRel,\n    diagnosticDashboardPrimitiveDifference,\n    sameDiagnosticDashboardDiff,\n    allGreenTriple,\n    lggrTriple,\n    isLocalGreenTriple,\n    isGlobalGreenTriple,\n    localProduct,\n    b2i\n  ] at h\n\ntheorem defect_packet_invariant_on_diagnostic_dashboard :\n    OmegaCore.PrimitiveDifference.InvariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacket := by\n  intro x y hxy\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      defectPacket,\n      tripleEvaluatorDefect,\n      isEGDTriple,\n      isNGDTriple,\n      isPGDTriple,\n      isZDRTriple,\n      isNGD,\n      isPGD,\n      isZDR,\n      deltaEval,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ] at hxy ⊢\n\ntheorem defect_packet_factors_through_diagnostic_dashboard_quotient :\n    ∃ F :\n        OmegaCore.PrimitiveDifference.ResidualQuotient\n            diagnosticDashboardPrimitiveDifference → DefectPacket,\n      ∀ x : EvalTriple,\n        F (OmegaCore.PrimitiveDifference.classOf\n              diagnosticDashboardPrimitiveDifference x) =\n          defectPacket x := by\n  exact\n    (OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacket).2\n      defect_packet_invariant_on_diagnostic_dashboard",
+    "full_leaf_sha256_lf": "c81ff1f94aec08be8dc6457b4ac789c133ead5ff0b75d5b1532ecb662c4b2698",
+    "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+    "replay_source": "dag/derivations/09_information/der_9116/evidence/LegacyProofAudit.lean",
+    "log": "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt",
+    "theorems": 6,
+    "leaf_theorems": 5,
+    "root_delegation_included": true,
+    "axiom_free": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_quotient_helpers_preserved": true
+  },
+  "lggr_deletion_eligible": false,
+  "scope": "Complete E12 diagnostic quotient sufficiency for the full five-field packet: signed delta, NGD, PGD, ZDR and EGD. All source definitions, the original existential proof and root delegation are retained unchanged after LF normalization. Four finite source proof terms are replaced constructively without changing their statements; the complete original leaf and its quotient prerequisites remain preserved and replayed historically. The active generic criterion reuses current Omega unary_descends_iff on the exact E4 source setoid. Explicit source/Omega packet and relation maps, inverse quotient maps, factor computations and uniqueness connect the full claim to current Omega delta_determined_by_diag_class and unaryFactor machinery. Twenty-one active declarations are checked: seven axiom-free and fourteen using only propext and Quot.sound. Independent Rust uses all five packet fields and the existing finite factor constructor, with deliberately reversed target enumeration. Actual Lean replay checks eight packets, all 64 ordered pairs and 256 Boolean readouts; exactly 16 descend through the diagnostic quotient. The four diagnostic classes can carry a three-valued packet; packet equality need not recover the dashboard. Factorability alone does not establish truth on the traces. No empirical evaluator adequacy, arbitrary evaluator input or complete publication-migration claim."
+}

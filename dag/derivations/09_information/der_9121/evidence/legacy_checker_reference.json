@@ -1,0 +1,21 @@
+{
+  "schema": "omega_codex.lggr_e17_legacy_checker_reference/1",
+  "sources": [
+    {
+      "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/carrier_kernel_census.py",
+      "text_lf": "def carrier_verdicts_agree(\n    carrier: Callable[[Any], Any],\n    evaluator: Callable[[Any], bool],\n    trace: Any,\n    other: Any,\n) -> bool:\n    if carrier(trace) != carrier(other):\n        raise ValueError(\"traces are not in one carrier class\")\n    return induced_verdict(carrier, evaluator, trace) == induced_verdict(\n        carrier, evaluator, other\n    )",
+      "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+      "source_file_sha256_raw": "70f78f190991a3e4799671c48955d85d0104ed0c0d5053991827161f2bbbca18",
+      "text_sha256_lf": "315c38318aeaafbfa6075b6924f293c7058478fbdf7d6b95c5f21b16ae2671e0"
+    },
+    {
+      "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "text_lf": "def test_e17_carrier_collision_agrees() -> None:\n    assert carrier_verdicts_agree(lambda bit: 0, lambda _bit: True, True, False)",
+      "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+      "source_file_sha256_raw": "b59a6ccc8ea389f0562e99d079ae863d924cda03e4d689fe0fbf251b456b9ac0",
+      "text_sha256_lf": "f8276959c652f6d06f6b5166ffa46632f421db4ad30998a201b6730efc8cf545"
+    }
+  ],
+  "replacement": "code/rust/src/spine/information/lggr_carrier_kernel.rs",
+  "scope": "Read-only historical Python references; no Python file is imported or executed. The Rust checker retains the exact two-state constant-carrier/true-evaluator fixture, requires a carrier collision before reporting agreement, and checks strict Boolean tables. This is a pure finite-table counterpart of the source callables, not a claim about side-effecting callable behavior."
+}

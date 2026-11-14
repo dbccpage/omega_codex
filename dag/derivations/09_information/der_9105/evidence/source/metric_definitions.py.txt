@@ -1,0 +1,102 @@
+@dataclass
+class MetricReport:
+    """Summary report of EPK metrics over a sample of traces."""
+    sample_size: int
+    lpr: float                      # Local Pass Rate: mean(E_1 * E_2)
+    gpr: float                      # Global Pass Rate: mean(E_g)
+    mean_delta_e: float             # Mean Evaluator Defect: mean(Delta_E)
+    ngd_all: float                  # Unconditional NGD rate: mean(Delta_E == -1)
+    ngd_cond: Optional[float]       # Conditional NGD rate: Pr(E_g = 0 | E_1 * E_2 = 1)
+    pgd: float                      # Positive Gluing Defect rate: mean(Delta_E == 1)
+    zdr: float                      # Zero Defect Residual rate: mean(Delta_E == 0)
+    egd: float                      # Absolute Evaluator Gluing Defect rate: NGD + PGD
+    ngd_count: int
+    pgd_count: int
+    zdr_count: int
+    local_pass_count: int
+    global_pass_count: int
+    delta_sum: int
+
+    @property
+    def expected_gluing_defect(self) -> float:
+        return self.mean_delta_e
+
+    @property
+    def ngd(self) -> float:
+        return self.ngd_all
+
+    @property
+    def absolute_pass_rate_gap(self) -> float:
+        """Absolute difference between GPR and LPR: |GPR - LPR| = |mean(Delta_E)|."""
+        return abs(self.mean_delta_e)
+
+    @property
+    def rke(self) -> float:
+        """Deprecated property returning absolute pass-rate gap |mean(Delta_E)|.
+
+        WARNING: .rke on MetricReport returns the pass-rate gap |GPR - LPR|, not
+        the relative/residual kernel error (RKE) on weighted kernels.
+        Use .absolute_pass_rate_gap for pass-rate gap, or use
+        EvaluatedPathKernel.evaluate_composition(z_direct, z_composed) for true kernel RKE.
+        """
+        warnings.warn(
+            "MetricReport.rke is deprecated and will be removed in a future release. "
+            "It returns the pass-rate gap |mean(Delta_E)|, not kernel error RKE. "
+            "Use report.absolute_pass_rate_gap for pass rates, or "
+            "EvaluatedPathKernel.evaluate_composition() for true kernel RKE.",
+            DeprecationWarning,
+            stacklevel=2,
+        )
+        return self.absolute_pass_rate_gap
+
+
+MetricsResult = MetricReport
+
+
+class EPKMetrics:
+    """Computes and validates evaluated path kernel metrics and balance identities."""
+
+    @staticmethod
+    def compute(triples: Sequence[EvaluatorVerdictTriple]) -> MetricReport:
+        n = len(triples)
+        if n == 0:
+            raise ValueError("Cannot compute metrics over an empty trace set.")
+
+        local_passes = sum(t.local_product for t in triples)
+        global_passes = sum(t.eg for t in triples)
+        delta_sum = sum(t.delta_eval for t in triples)
+
+        ngd_count = sum(1 for t in triples if t.is_ngd)
+        pgd_count = sum(1 for t in triples if t.is_pgd)
+        zdr_count = sum(1 for t in triples if t.is_zdr)
+
+        lpr = local_passes / n
+        gpr = global_passes / n
+        mean_delta = delta_sum / n
+        ngd_all = ngd_count / n
+        pgd = pgd_count / n
+        zdr = zdr_count / n
+        egd = (ngd_count + pgd_count) / n
+
+        ngd_cond = (ngd_count / local_passes) if local_passes > 0 else None
+
+        report = MetricReport(
+            sample_size=n,
+            lpr=lpr,
+            gpr=gpr,
+            mean_delta_e=mean_delta,
+            ngd_all=ngd_all,
+            ngd_cond=ngd_cond,
+            pgd=pgd,
+            zdr=zdr,
+            egd=egd,
+            ngd_count=ngd_count,
+            pgd_count=pgd_count,
+            zdr_count=zdr_count,
+            local_pass_count=local_passes,
+            global_pass_count=global_passes,
+            delta_sum=delta_sum,
+        )
+        EPKMetrics.verify_identities(report)
+        return report
+

@@ -1,0 +1,9 @@
+# E3 author review
+
+This is the implementation author's review; no independent reviewer is asserted.
+
+The current Omega dashboard theorem has a different two-trace fixture and only three conjuncts. The import preserves the exact published singleton pair and all five source conjuncts, including NGD and signed-sum separation. The contiguous source fixture/three-proof block and complete root delegation are unchanged after LF normalization. Their current elaborations are axiom-free. The Omega counterpart is explicitly identified by a common passing prefix, and its global-count separation proof is reused. Existing E1/E2 correspondence transports all source conclusions. Three quantified no-reader theorems make the local-count-only domain explicit; they do not forbid richer dashboards.
+
+Rust reuses E2's independent count/sum code and adds a separate NGD scan. Each of five conditions is retained rather than collapsing partial collisions into success. Actual Lean checks every source/Omega output and condition for 5329 ordered pairs, plus both actual fixture identities. Seven corrupted tables and eight false Lean variants fail; empty, partial, unequal-size/local-count, permutation and duplication boundaries are included. The original module compiles. The census restricts the module to propext: ten empty axiom sets and one propext correspondence theorem.
+
+The custody check compares full source proof blocks, the complete root declaration, all checked inputs and the reused bridge sources. Seven original files and both root editions retain their hashes. The DAG distinguishes source proof reuse from the current Omega partial match. Separate S3/S4 receipts preserve all previous evidence. No empirical adequacy, weighted kernel statement, complete migration or LGGR deletion is certified.

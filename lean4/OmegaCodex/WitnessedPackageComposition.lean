@@ -300,6 +300,117 @@ theorem swapComposed_reach :
 theorem swapComposed_cost : swapComposed.workCost = 3 ∧ swapComposed.cert.length = 2 :=
   ⟨rfl, rfl⟩
 
+/-! ### Part 5: Cost Monotonicity and Obstruction Witness Transport -/
+
+theorem workCost_mono_left {Context : Type u} {Readout : Type v} {Adm Eff : Type}
+    {p : Pointed.{u, v, w₁} Context Readout}
+    {q : Pointed.{u, v, w₂} Context Readout}
+    {r : Pointed.{u, v, w₃} Context Readout}
+    (g : WitnessedPackage Adm Eff q r)
+    (f : WitnessedPackage Adm Eff p q)
+    (kappa : Nat) :
+    f.workCost ≤ (WitnessedPackage.compose g f kappa).workCost := by
+  rw [WitnessedPackage.compose_workCost]
+  omega
+
+theorem workCost_mono_right {Context : Type u} {Readout : Type v} {Adm Eff : Type}
+    {p : Pointed.{u, v, w₁} Context Readout}
+    {q : Pointed.{u, v, w₂} Context Readout}
+    {r : Pointed.{u, v, w₃} Context Readout}
+    (g : WitnessedPackage Adm Eff q r)
+    (f : WitnessedPackage Adm Eff p q)
+    (kappa : Nat) :
+    g.workCost ≤ (WitnessedPackage.compose g f kappa).workCost := by
+  rw [WitnessedPackage.compose_workCost]
+  omega
+
+theorem total_certSteps_le_workCost {Context : Type u} {Readout : Type v} {Adm Eff : Type}
+    {p q : Pointed.{u, v, w} Context Readout}
+    (ch : PkgChain Adm Eff p q) :
+    ch.collapse.certSteps ≤ ch.collapse.workCost :=
+  ch.collapse.cost_covers_cert
+
+theorem pkgChain_bounds_collapse_workCost {Context : Type u} {Readout : Type v} {Adm Eff : Type}
+    {p q : Pointed.{u, v, w} Context Readout}
+    (ch : PkgChain Adm Eff p q) :
+    ch.sumCosts ≤ ch.collapse.workCost ∧ ch.sumKappas ≤ ch.collapse.workCost := by
+  rw [PkgChain.collapse_workCost]
+  exact ⟨Nat.le_add_right _ _, Nat.le_add_left _ _⟩
+
+/-- Constructive distinguishing word separating two pointed presentations. -/
+structure DistinguishingWitness {Context : Type u} {Readout : Type v}
+    (p : Pointed.{u, v, w₁} Context Readout)
+    (q : Pointed.{u, v, w₂} Context Readout) where
+  word : List Context
+  separates : p.emission word ≠ q.emission word
+
+theorem DistinguishingWitness.refutes_same {Context : Type u} {Readout : Type v}
+    {p : Pointed.{u, v, w₁} Context Readout}
+    {q : Pointed.{u, v, w₂} Context Readout}
+    (w : DistinguishingWitness p q) : ¬ Same p q := by
+  intro hsame
+  exact w.separates (congrFun hsame w.word)
+
+def DistinguishingWitness.transport {Context : Type u} {Readout : Type v} {Adm Eff : Type}
+    {p₁ : Pointed.{u, v, w₁} Context Readout}
+    {p₂ : Pointed.{u, v, w₂} Context Readout}
+    {q₁ : Pointed.{u, v, w₃} Context Readout}
+    {q₂ : Pointed.{u, v, w} Context Readout}
+    (pkgP : WitnessedPackage Adm Eff p₁ p₂)
+    (pkgQ : WitnessedPackage Adm Eff q₁ q₂)
+    (w : DistinguishingWitness p₂ q₂) :
+    DistinguishingWitness p₁ q₁ where
+  word := w.word
+  separates := by
+    have hp : p₁.emission w.word = p₂.emission w.word :=
+      congrFun (WitnessedPackage.same pkgP) w.word
+    have hq : q₁.emission w.word = q₂.emission w.word :=
+      congrFun (WitnessedPackage.same pkgQ) w.word
+    rw [hp, hq]
+    exact w.separates
+
+theorem transport_via_packages {Context : Type u} {Readout : Type v} {Adm Eff : Type}
+    {p₁ : Pointed.{u, v, w₁} Context Readout}
+    {p₂ : Pointed.{u, v, w₂} Context Readout}
+    {q₁ : Pointed.{u, v, w₃} Context Readout}
+    {q₂ : Pointed.{u, v, w} Context Readout}
+    (pkgP : WitnessedPackage Adm Eff p₁ p₂)
+    (pkgQ : WitnessedPackage Adm Eff q₁ q₂)
+    (w : DistinguishingWitness p₂ q₂) :
+    (DistinguishingWitness.transport pkgP pkgQ w).word = w.word ∧ ¬ Same p₁ q₁ :=
+  ⟨rfl, (DistinguishingWitness.transport pkgP pkgQ w).refutes_same⟩
+
+theorem obstruction_of_decideSame_false
+    {Context Readout : Type} [DecidableEq Readout]
+    {n m : Nat}
+    (A : FinPresentation Context Readout n)
+    (B : FinPresentation Context Readout m)
+    (cs : List Context)
+    (x : Fin n) (y : Fin m)
+    (hfalse : decideSame A B cs x y = false) :
+    ∃ word, WordOver cs word ∧ word.length < n * m ∧
+      (⟨A.toPresentation, x⟩ : Pointed Context Readout).emission word ≠
+      (⟨B.toPresentation, y⟩ : Pointed Context Readout).emission word :=
+  distinguishing_word_lt A B cs x y hfalse
+
+theorem fin_package_transport_obstruction
+    {Context Readout Adm Eff : Type} [DecidableEq Readout]
+    {n m : Nat}
+    {p : Pointed.{0, 0, 0} Context Readout}
+    {q : Pointed.{0, 0, 0} Context Readout}
+    (A : FinPresentation Context Readout n)
+    (B : FinPresentation Context Readout m)
+    (cs : List Context)
+    (x : Fin n) (y : Fin m)
+    (pkgP : WitnessedPackage Adm Eff p ⟨A.toPresentation, x⟩)
+    (pkgQ : WitnessedPackage Adm Eff q ⟨B.toPresentation, y⟩)
+    (hfalse : decideSame A B cs x y = false) :
+    ¬ Same p q ∧
+      ∃ word, WordOver cs word ∧ word.length < n * m ∧ p.emission word ≠ q.emission word := by
+  obtain ⟨word, hover, hlt, hne⟩ := obstruction_of_decideSame_false A B cs x y hfalse
+  let w : DistinguishingWitness p q := DistinguishingWitness.transport pkgP pkgQ ⟨word, hne⟩
+  exact ⟨w.refutes_same, word, hover, hlt, w.separates⟩
+
 end OmegaCodex.WitnessedPackageComposition
 
 #print axioms OmegaCodex.WitnessedPackageComposition.WitnessedPackage.same
@@ -310,3 +421,10 @@ end OmegaCodex.WitnessedPackageComposition
 #print axioms OmegaCodex.WitnessedPackageComposition.PkgChain.collapse_workCost
 #print axioms OmegaCodex.WitnessedPackageComposition.ReachCertPkg.seq_cert_length
 #print axioms OmegaCodex.WitnessedPackageComposition.swapComposed_reach
+#print axioms OmegaCodex.WitnessedPackageComposition.workCost_mono_left
+#print axioms OmegaCodex.WitnessedPackageComposition.workCost_mono_right
+#print axioms OmegaCodex.WitnessedPackageComposition.total_certSteps_le_workCost
+#print axioms OmegaCodex.WitnessedPackageComposition.pkgChain_bounds_collapse_workCost
+#print axioms OmegaCodex.WitnessedPackageComposition.transport_via_packages
+#print axioms OmegaCodex.WitnessedPackageComposition.obstruction_of_decideSame_false
+#print axioms OmegaCodex.WitnessedPackageComposition.fin_package_transport_obstruction

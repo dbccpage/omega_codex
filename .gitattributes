@@ -60,4 +60,50 @@ dag/derivations/architecture_review/2026-11-13/** -text
 dag/derivations/06_wdp/woland_final_candidate/rust_verification.json -text
 dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json -text
 dag/derivations/06_wdp/woland_successor_recheck/rust_verification.json -text
+
+# Preserve the recorded C1 numerical execution output verbatim.
+dag/derivations/09_information/der_9101/evidence/numerical_execution.txt -text -whitespace
+
+# Preserve the exact LGGR D4 source edition; the older archive remains unchanged.
+dag/derivations/09_information/der_9104/evidence/source/*.lean -text -whitespace
 dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json -text
+
+# Keep these raw-byte-bound execution inputs unchanged on Windows checkouts.
+dag/derivations/09_information/der_364/evidence/lean_adapter.json -text -whitespace
+dag/derivations/09_information/der_364/evidence/lean_source.json -text -whitespace
+dag/derivations/09_information/der_9101/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9102/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9103/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9104/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9105/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9106/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9107/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9108/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9109/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9110/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9111/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9112/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9113/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9114/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9115/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9116/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9117/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9118/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9119/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9120/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9121/evidence/lean.json -text -whitespace
+dag/derivations/09_information/der_9122/evidence/lean.json -text -whitespace
+
+dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json -text
+
+# Raw-byte-bound LGGR comparison fixtures.
+dag/derivations/09_information/der_9106/evidence/comparison.tsv -text -whitespace
+dag/derivations/09_information/der_9110/evidence/comparison.tsv -text -whitespace
+dag/derivations/09_information/der_9116/evidence/comparison.tsv -text -whitespace
+dag/derivations/09_information/der_9117/evidence/comparison.tsv -text -whitespace
+dag/derivations/09_information/der_9118/evidence/comparison.tsv -text -whitespace
+dag/derivations/09_information/der_9119/evidence/comparison.tsv -text -whitespace
+dag/derivations/09_information/der_9120/evidence/comparison.tsv -text -whitespace
+dag/derivations/09_information/der_9121/evidence/comparison.tsv -text -whitespace
+
+dag/derivations/09_information/der_9123/evidence/lean.json -text -whitespace

@@ -1,0 +1,206 @@
+WitnessedDifference.LggrIDiagnosticQuotient.OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent.{u,
+    v, w}
+  {α : Type u} {β : Type v} {γ : Type w}
+  (P : WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.{u, v} α β) (φ : α → γ) :
+  Iff
+    (@Exists.{max (u + 1) (w + 1)}
+      (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ResidualQuotient.{u, v} α β P → γ)
+      fun
+        (F : @WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ResidualQuotient.{u, v} α β P → γ) =>
+      ∀ (x : α),
+        @Eq.{w + 1} γ (F (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{u, v} α β P x))
+          (φ x))
+    (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.InvariantCongruent.{u, v, w} α β γ P φ)
+WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnostic_dashboard_zero_iff_same_local_and_global
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Iff
+    (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+      WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x y)
+    (And
+      (@Eq.{1} Bool (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x)
+        (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y))
+      (@Eq.{1} Bool (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x)
+        (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y)))
+WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnostic_dashboard_refines_local_dashboard
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple}
+  (hxy :
+    @WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+      WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x y) :
+  @WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+    WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+    WitnessedDifference.LggrILocalQuotient.Source.localDashboardPrimitiveDifference x y
+WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnostic_dashboard_separates_all_green_and_lggr :
+  Not
+    (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+      WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference
+      WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple
+      WitnessedDifference.LggrILocalQuotient.Source.lggrTriple)
+WitnessedDifference.LggrIDiagnosticQuotient.Source.defect_packet_invariant_on_diagnostic_dashboard :
+  @WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.InvariantCongruent.{0, 0, 0}
+    WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+    WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+    WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference
+    WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket
+WitnessedDifference.LggrIDiagnosticQuotient.Source.defect_packet_factors_through_diagnostic_dashboard_quotient :
+  @Exists.{1}
+    (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ResidualQuotient.{0, 0}
+        WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference →
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket)
+    fun
+      (F :
+        @WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ResidualQuotient.{0, 0}
+            WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference →
+          WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket) =>
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+        (F
+          (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+WitnessedDifference.LggrIDiagnosticQuotient.E12_diagnostic_dashboard_factors :
+  @Exists.{1}
+    (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ResidualQuotient.{0, 0}
+        WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference →
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket)
+    fun
+      (F :
+        @WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ResidualQuotient.{0, 0}
+            WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference →
+          WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket) =>
+    ∀ (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+        (F
+          (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference t))
+        (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket t)
+WitnessedDifference.LggrIDiagnosticQuotient.source_packet
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+    (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket t)
+    (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket (WitnessedDifference.LggrIMetricDefinitions.toOmega t))
+WitnessedDifference.LggrIDiagnosticQuotient.source_relation
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Iff
+    (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+      WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x y)
+    (@Setoid.r.{1} WitnessedDifference.EvaluatorGluingDefect.EvalTriple
+      WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega x) (WitnessedDifference.LggrIMetricDefinitions.toOmega y))
+WitnessedDifference.LggrIDiagnosticQuotient.omega_packet_congruent :
+  @OmegaCodex.ZeroEquivalence.UnaryCongruent.{0, 0} WitnessedDifference.EvaluatorGluingDefect.EvalTriple
+    WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+    WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid
+    WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket
+WitnessedDifference.LggrIDiagnosticQuotient.quotient_to_mk
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.OmegaQuotient
+    (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient
+      (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+        WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+    (@Quotient.mk.{1} WitnessedDifference.EvaluatorGluingDefect.EvalTriple
+      WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega x))
+WitnessedDifference.LggrIDiagnosticQuotient.quotient_from_mk
+  (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient
+    (WitnessedDifference.LggrIDiagnosticQuotient.fromOmegaQuotient
+      (@Quotient.mk.{1} WitnessedDifference.EvaluatorGluingDefect.EvalTriple
+        WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid x))
+    (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+      WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference
+      (WitnessedDifference.LggrILocalQuotient.fromOmega x))
+WitnessedDifference.LggrIDiagnosticQuotient.quotient_left_inverse
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient) :
+  @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient
+    (WitnessedDifference.LggrIDiagnosticQuotient.fromOmegaQuotient
+      (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient q))
+    q
+WitnessedDifference.LggrIDiagnosticQuotient.quotient_right_inverse
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.OmegaQuotient) :
+  @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.OmegaQuotient
+    (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient
+      (WitnessedDifference.LggrIDiagnosticQuotient.fromOmegaQuotient q))
+    q
+WitnessedDifference.LggrIDiagnosticQuotient.source_factor_mk
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+    (WitnessedDifference.LggrIDiagnosticQuotient.sourceFactor
+      (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+        WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+    (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+WitnessedDifference.LggrIDiagnosticQuotient.omega_factor_mk (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+    (WitnessedDifference.LggrIDiagnosticQuotient.omegaFactor
+      (@Quotient.mk.{1} WitnessedDifference.EvaluatorGluingDefect.EvalTriple
+        WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid x))
+    (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x)
+WitnessedDifference.LggrIDiagnosticQuotient.factor_correspondence
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient) :
+  @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+    (WitnessedDifference.LggrIDiagnosticQuotient.sourceFactor q)
+    (WitnessedDifference.LggrIDiagnosticQuotient.omegaFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient q))
+WitnessedDifference.LggrIDiagnosticQuotient.source_factor_unique
+  (F :
+    WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient →
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket)
+  (hF :
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+        (F
+          (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)) :
+  @Eq.{1}
+    (WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient →
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket)
+    F WitnessedDifference.LggrIDiagnosticQuotient.sourceFactor
+WitnessedDifference.LggrIDiagnosticQuotient.omega_factor_unique
+  (F :
+    WitnessedDifference.LggrIDiagnosticQuotient.OmegaQuotient →
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket)
+  (hF :
+    ∀ (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+      @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+        (F
+          (@Quotient.mk.{1} WitnessedDifference.EvaluatorGluingDefect.EvalTriple
+            WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid x))
+        (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x)) :
+  @Eq.{1}
+    (WitnessedDifference.LggrIDiagnosticQuotient.OmegaQuotient →
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket)
+    F WitnessedDifference.LggrIDiagnosticQuotient.omegaFactor
+WitnessedDifference.LggrIDiagnosticQuotient.omega_packet_descends :
+  @OmegaCodex.ZeroEquivalence.UnaryDescends.{0, 0} WitnessedDifference.EvaluatorGluingDefect.EvalTriple
+    WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+    WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid
+    WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket
+WitnessedDifference.LggrIDiagnosticQuotient.source_factor_via_omega :
+  @Exists.{1}
+    (WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient →
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket)
+    fun
+      (F :
+        WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient →
+          WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket) =>
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      @Eq.{1} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket
+        (F
+          (@WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple Bool
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)

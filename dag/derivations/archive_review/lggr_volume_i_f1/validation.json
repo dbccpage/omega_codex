@@ -1,0 +1,59 @@
+{
+  "schema": "omega_codex.lggr_f1_assessment_validation/1",
+  "status": "ASSESSMENT_VALIDATED_CLAIM_EMPIRICAL_OPEN",
+  "source_matches": 4,
+  "pinned_source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "remote_main": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "graph_nodes_unchanged": true,
+  "lean_or_rust_code_changed": false,
+  "experiment_run": false,
+  "source_claim_derived": false,
+  "deletion_eligible": false,
+  "review": "Implementation-author source assessment; no independent review asserted.",
+  "required_gates": "No required build/execution gate is reached by documentation/DAG review-checkpoint paths. DAG and Atlas validators and graph regression checks are run directly.",
+  "checks": [
+    {
+      "command": "code/rust/target/debug/validate_derivation_dag.exe",
+      "exit_code": 0,
+      "summary": {
+        "valid": true,
+        "schema_version": "1.0.0",
+        "total_nodes": 559,
+        "bucket_counts": {
+          "DERIVED": 469,
+          "OWED": 80,
+          "IMAGINED": 10
+        },
+        "total_edges": 1790,
+        "requires_admission_edges": 683,
+        "lean_modules_verified": 352,
+        "total_lean_theorems": 9847,
+        "rust_checks_executed": 0,
+        "rust_checks_with_skipped_tests": {},
+        "rust_checks_executed_without_skips": 0
+      }
+    },
+    {
+      "command": "tools/atlas_receipts/target/debug/atlas_receipts.exe --root . --check",
+      "exit_code": 0,
+      "nodes": 559
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g09 --test test_derivation_dag --test test_dag_scope_counts",
+      "exit_code": 0,
+      "tests_passed": 27
+    }
+  ],
+  "review_findings": [
+    "Source hypothesis and all eight protocol requirements retained exactly after LF normalization.",
+    "Additional scoring/uncertainty/sensitivity requirements are labelled as reviewer requirements, not source text.",
+    "No derived node, theorem statement, existing checkpoint or evidence receipt changed.",
+    "Related finite theorems do not establish or refute the prospective may-improve hypothesis.",
+    "No experiment data, predictor, evaluator split or result fabricated; source deletion remains disabled."
+  ],
+  "execution_log_sha256": {
+    ".lake/f1-dag-validation.log": "9ed968bf774752a043bf98dfe33f1e06fdd8117f48c0308b1742f7b3927520f5",
+    ".lake/f1-atlas-validation.log": "b8e9c4dd7458ab52975f7dc761cdd88061300d939aa2b0c8a87e1697a4631f1c",
+    ".lake/f1-graph-regressions.log": "347305259ae751c92db8d39dc2e27c8a773d7dc129c811060516d9b7c74e1387"
+  }
+}

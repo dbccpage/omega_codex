@@ -27,3 +27,47 @@ pub mod accountability;
 pub mod detector_and_determination;
 pub mod window_capacity;
 pub mod lggr_five_trace;
+
+pub mod lggr_kernel_composition;
+
+pub mod lggr_evaluator_residual;
+
+pub mod lggr_full_residual;
+
+pub mod lggr_cancellation;
+
+pub mod lggr_metric_definitions;
+
+pub mod lggr_count_gap;
+
+pub mod lggr_local_dashboard;
+
+pub mod lggr_local_quotient;
+
+pub mod lggr_normal_forms;
+
+pub mod lggr_zero_gate;
+
+pub mod lggr_decomposition;
+
+pub mod lggr_signed_balance;
+
+pub mod lggr_two_rate_dashboard;
+
+pub mod lggr_defect_moments;
+
+pub mod lggr_ngd_exposure;
+
+pub mod lggr_diagnostic_quotient;
+
+pub mod lggr_packet_insufficiency;
+
+pub mod lggr_one_bit_reconstruction;
+
+pub mod lggr_defect_kind;
+
+pub mod lggr_bool_key;
+
+pub mod lggr_carrier_kernel;
+
+pub mod lggr_global_failure;

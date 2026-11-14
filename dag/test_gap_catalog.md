@@ -1,30 +1,30 @@
-# Two-Person Adversarial Test Gap Catalog across 538 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 562 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 538 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 562 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 538 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 562 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 538 | 100.0% |
-| Unconditionally Perfected Nodes | 431 | 80.1% |
+| Total Derivation DAG Nodes Audited | 562 | 100.0% |
+| Unconditionally Perfected Nodes | 455 | 81.0% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.1% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 101 | 18.8% |
-| Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 101 | 18.0% |
+| Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2348 | N/A |
-| Total Missing Integration Test Prescriptions | 1875 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1845 | N/A |
-| Total Missing Mutation Test Prescriptions | 1955 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **8023** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 31 | not missing |
+| Total Missing Unit Test Prescriptions | 2350 | N/A |
+| Total Missing Integration Test Prescriptions | 1921 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1891 | N/A |
+| Total Missing Mutation Test Prescriptions | 1957 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **8119** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 127 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (52 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (73 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -2534,6 +2534,846 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-9101` — LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION: LGGR I C1: evaluated kernel composition on independent complete finite corpora
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. G1 is a supplied equivalence and each corpus enumerates its admitted type exactly once. The new theorem...
+- Prose vs code gap: The published generated-list theorem did not receive an independent full corpus. The new theorem supplies that missing argument, reuses the source equivalence p...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'path_amplitude_carrier'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. G1 is a supplied equivalence and each corpus enumerates its admitted type exactly once. The new theorem derives list reindexing and conditional composition; it does not establish model membership for real traces.
+- *Prose vs Code*: The published generated-list theorem did not receive an independent full corpus. The new theorem supplies that missing argument, reuses the source equivalence proof and Omega finite-sum lemmas, and states G2/G3 separately. The conditional carrier theorem is distinct from the finite rational execution evidence.
+- *Boundaries & Assumptions*: An AmpCarrier, decidable full-path equality, finite complete corpora and G1/G2/G3 are explicit inputs. Rational Rust arithmetic is bounded and refuses overflow. Real-exponential action realization is separate work. No source deletion or whole-paper migration is certified.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'path_amplitude_carrier'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+
+**Missing End-to-End Tests**:
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9102` — LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL: LGGR I D2: defect-corrected kernel identity on independent finite corpora
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. G1 and complete duplicate-free corpora support the new independent global reindexing. G2 is explicit, w...
+- Prose vs code gap: The integer theorem uses the exact signed Boolean defect times product weight. The carrier-general theorem explicitly admits an additive inverse. Both are appli...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'path_amplitude_carrier'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. G1 and complete duplicate-free corpora support the new independent global reindexing. G2 is explicit, while G3 is not a premise. The original grouped-list theorem alone does not supply the independent corpus.
+- *Prose vs Code*: The integer theorem uses the exact signed Boolean defect times product weight. The carrier-general theorem explicitly admits an additive inverse. Both are applied to a typed example with a G3 failure. Rust checks nonnegative bounded rational weights and compares 16384 cases with actual Lean execution.
+- *Boundaries & Assumptions*: Supplied finite corpora, decidable full-path equality, G1, G2, weights and global/local verdicts remain assumptions. Residuals consume global verdicts. Zero residual does not certify pointwise agreement. Real-exponential realization and empirical corpus adequacy remain separate.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'path_amplitude_carrier'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] An operational corpus admission bridge remains outside the declared finite model.
+- [Adversary 2 - Mechanization] The real-exponential specialization needs an analytic carrier instance and weight-law derivation outside D2.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Complete remote-main publication migration remains pending; this branch depends on unmerged C1.
+- [Adversary 2 - Mechanization] An independently validated operational trace corpus is outside this finite algebraic slice.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9103` — LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL: LGGR I D3: four-term correction for evaluator and weight gluing failures
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. The published expansion is retained unchanged and instantiated with discrepancies computed from actual ...
+- Prose vs code gap: The integer theorem expands four signed terms. The carrier-general version explicitly supplies an additive inverse and defines the weight discrepancy from actua...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'path_amplitude_carrier'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. The published expansion is retained unchanged and instantiated with discrepancies computed from actual inputs. Independent-corpus reindexing follows from G1; neither G2 nor G3 is a premise.
+- *Prose vs Code*: The integer theorem expands four signed terms. The carrier-general version explicitly supplies an additive inverse and defines the weight discrepancy from actual weights. Both are applied to the typed example, and omitting its interaction term changes the result.
+- *Boundaries & Assumptions*: Finite complete duplicate-free corpora, decidable equality, G1, carrier laws, supplied weights and verdicts are explicit. Rust provides a bounded signed rational checker and separate nonnegative paper-model wrapper. Exact comparisons include both input domains. Real-exponential realization and empirical adequacy remain separate.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'path_amplitude_carrier'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] An operational corpus admission bridge remains outside this declared finite model.
+- [Adversary 2 - Mechanization] The analytic real-exponential specialization remains outside this algebraic identity.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Complete remote-main migration remains pending; C1 and D2 are unmerged dependencies.
+- [Adversary 2 - Mechanization] Independent validation of an operational trace corpus is outside this finite theorem.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9104` — LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS: LGGR I D4: cancellation retains nonzero pointwise defects
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. The exact source conclusion is projected from the current remote Omega cancellation_countermodel. Both ...
+- Prose vs code gap: The signed residual is zero but the two pointwise defects are -1 and +1, with EGD two. All four adapter axiom sets are empty. Nonnegative weighted Rust cases ar...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. The exact source conclusion is projected from the current remote Omega cancellation_countermodel. Both the arithmetic and ordered source fixture have explicit correspondence theorems.
+- *Prose vs Code*: The signed residual is zero but the two pointwise defects are -1 and +1, with EGD two. All four adapter axiom sets are empty. Nonnegative weighted Rust cases are supplementary finite execution, not a theorem for arbitrary weights.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts, finite observations and exact arithmetic. Unit positive weights already refute the implication. Zero weights are additionally tested without dropping observations. No semantic adequacy, empirical prevalence or complete migration is asserted.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Complete publication migration is a separate obligation; the two root source editions are retained separately.
+- [Adversary 2 - Mechanization] No statement about operational evaluator adequacy follows from this formal counterexample.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration remains pending while this and earlier PRs remain unmerged.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9105` — LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS: LGGR I E1: exact sample rates and kernel-error normalization
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. The exact source E1 conclusion uses the current remote DER-162 partition, with explicit source-to-Omega...
+- Prose vs code gap: All named metrics and denominator guards are explicit. Conditional NGD is absent if local-pass count is zero. The deprecated rate-gap alias is distinct from ker...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. The exact source E1 conclusion uses the current remote DER-162 partition, with explicit source-to-Omega predicate and count correspondence. Existing EGD and count-balance proofs identify the exact rates.
+- *Prose vs Code*: All named metrics and denominator guards are explicit. Conditional NGD is absent if local-pass count is zero. The deprecated rate-gap alias is distinct from kernel RKE. Core Rat was replaced by existing TFQ-0617 constructive arithmetic after its axiom census exposed Classical.choice; the final 27 theorem sets stay within propext and Quot.sound.
+- *Boundaries & Assumptions*: Nonempty finite samples and supplied verdicts/masses. Raw signed scalar algebra and a separate nonnegative matching-mode interface are explicit. Matching tags do not establish weight-generation correctness; binary64 and exponential realization are outside this slice.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Exponential realization and operational adequacy remain separate obligations; finite definitions do not supply them.
+- [Adversary 2 - Mechanization] Exact supplied-mass formulas do not reconstruct exponential weights or authenticate mode tags.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9106` — LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE: LGGR I E2: pass-count gap equals the signed defect sum
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. The complete source E2 integer identity is obtained from current remote DER-162 after exact predicate/c...
+- Prose vs code gap: The Rust defect sum is computed from per-trace verdicts independently of both pass counts. Actual Lean compares the source and Omega counters/sums, identities a...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. The complete source E2 integer identity is obtained from current remote DER-162 after exact predicate/count/map-sum correspondence. Empty lists and negative integer gaps remain in scope.
+- *Prose vs Code*: The Rust defect sum is computed from per-trace verdicts independently of both pass counts. Actual Lean compares the source and Omega counters/sums, identities and ordered defects with fresh Rust for 37449 samples. Eight adapter/boundary axiom sets are empty; the identity inherits only propext and Quot.sound.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts and finite lists. Occurrences retain multiplicity; subtraction is in Int. No N>0, rational denominator or weight premise is added. Evaluator adequacy and complete publication migration remain separate.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy is outside this integer bookkeeping theorem.
+- [Adversary 2 - Mechanization] Supplied Boolean verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9107` — LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL: LGGR I E3: local-pass count does not determine global, NGD or signed counts
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. The exact source singleton pair, three proof declarations and complete five-conjunct root delegation ar...
+- Prose vs code gap: All five witness conditions are checked separately. The complete source result is transported with existing E1/E2 adapters. Ten theorem axiom sets are empty and...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. The exact source singleton pair, three proof declarations and complete five-conjunct root delegation are retained. Current Omega has a different common-prefix fixture and three stated conjuncts; its global-count separation proof is reused without replacing the source claim.
+- *Prose vs Code*: All five witness conditions are checked separately. The complete source result is transported with existing E1/E2 adapters. Ten theorem axiom sets are empty and one uses only propext. Three no-reader theorems quantify functions of local-pass count alone.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts and finite lists. A partial collision need not separate all outputs; unequal sizes/local counts are not the exact source witness. Operational evaluator adequacy and publication migration remain separate.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy is outside the finite countermodel.
+- [Adversary 2 - Mechanization] The supplied Boolean verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9108` — LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION: LGGR I E4: the local-only quotient cannot carry global verdict or signed defect
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. The complete source E4 leaf and root are retained, including both quotient non-factorization proofs. Ex...
+- Prose vs code gap: Current Omega no-factor and descent lemmas are reused on the specified local-only setoid. The local verdict descends; global and signed-defect readouts do not. ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. The complete source E4 leaf and root are retained, including both quotient non-factorization proofs. Explicit inverse quotient maps and relation/readout correspondence close the previous adapter gap.
+- *Prose vs Code*: Current Omega no-factor and descent lemmas are reused on the specified local-only setoid. The local verdict descends; global and signed-defect readouts do not. Exact two-class inverse maps prevent conflating this quotient with full-triple identity.
+- *Boundaries & Assumptions*: Supplied Boolean triples, the specified local key and Lean core. Arbitrary richer observations and empirical evaluator adequacy are outside the claim. The finite enumeration supplements the formal quotient and non-factorization statements.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy is outside this finite quotient.
+- [Adversary 2 - Mechanization] The supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9109` — LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS: LGGR I E5: exact arithmetic and Boolean defect normal forms
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review is asserted. Every source iff, all five source proof declarations and the complete root delegation are retained. Cur...
+- Prose vs code gap: The exact source proof and a separate derivation through Omega predicates coexist. Eleven theorem statements are checked, with seven empty axiom sets and four u...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review is asserted. Every source iff, all five source proof declarations and the complete root delegation are retained. Current Omega supplies the Boolean definitions and existing signed-partition/zero-defect proofs; the source arithmetic embeddings are explicitly matched.
+- *Prose vs Code*: The exact source proof and a separate derivation through Omega predicates coexist. Eleven theorem statements are checked, with seven empty axiom sets and four using propext. Rust arithmetic and Boolean semantic calculations are separate and checked by actual Lean on all eight inputs.
+- *Boundaries & Assumptions*: Boolean verdicts and the specified product. Global failure alone is not NGD; PGD allows mixed local verdicts; ZDR includes locally red and globally red inputs. Nonbinary or empirical claims are outside the result.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy is outside the finite classification.
+- [Adversary 2 - Mechanization] The supplied Boolean verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9110` — LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE: LGGR I E6: exact arbitrary-list EGD zero gate
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. The complete arbitrary-list iff is retained. One original source proof uses Classical.choice and stays arc...
+- Prose vs code gap: Four matching source proofs and the root delegation are unchanged. Thirteen current declarations have seven empty axiom sets and six using propext and Quot.soun...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. The complete arbitrary-list iff is retained. One original source proof uses Classical.choice and stays archived; its active proof explicitly reuses the existing Omega constructive theorem with exact count and membership transport.
+- *Prose vs Code*: Four matching source proofs and the root delegation are unchanged. Thirteen current declarations have seven empty axiom sets and six using propext and Quot.sound. Actual Lean and Rust agree on 37449 bounded list cases; the arbitrary-list theorem is separately derived.
+- *Boundaries & Assumptions*: Boolean verdicts, finite occurrence lists, empty-list vacuity and no deduplication. A signed sum of zero does not imply zero EGD. The census does not establish empirical evaluator adequacy.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this exact list theorem.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9111` — LGGR-I-E7-ADDITIVE-DECOMPOSITION: LGGR I E7: exact arbitrary-list EGD decomposition
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. Both arbitrary-list source identities are retained and derived through existing Omega split and partition ...
+- Prose vs code gap: Two leaf proof terms and root delegation are unchanged. Eleven active declarations have three empty axiom sets and eight using propext and Quot.sound. Full hist...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. Both arbitrary-list source identities are retained and derived through existing Omega split and partition proofs. Two original inductions use Classical.choice and remain preserved outside the active registry.
+- *Prose vs Code*: Two leaf proof terms and root delegation are unchanged. Eleven active declarations have three empty axiom sets and eight using propext and Quot.sound. Full historical leaf audit retains all four proofs; the original subtraction proof loses its transitive classical dependency in the active context.
+- *Boundaries & Assumptions*: Boolean verdicts and finite occurrence lists, including empty lists and duplicates. Natural subtraction alone and balanced supplied counts do not identify valid source evidence. Bounded comparison is not the arbitrary-list proof.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this exact count theorem.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9112` — LGGR-I-E8-SIGNED-DEFECT-BALANCE: LGGR I E8: exact arbitrary-list signed defect balance
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. The complete arbitrary-list source balance is retained through exact E1/E2 adapters. Two original inductio...
+- Prose vs code gap: Eight leaf proof terms and root delegation are unchanged; two active proof terms reuse constructive Omega/E2 proofs. Thirteen active declarations: five axiom-fr...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. The complete arbitrary-list source balance is retained through exact E1/E2 adapters. Two original inductions use Classical.choice and remain preserved in the full historical leaf replay.
+- *Prose vs Code*: Eight leaf proof terms and root delegation are unchanged; two active proof terms reuse constructive Omega/E2 proofs. Thirteen active declarations: five axiom-free, eight using propext and Quot.sound. Historical replay: five axiom-free, five with Classical.choice.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts and finite occurrence lists. Signed zero allows cancellation. Balanced counts do not identify their source traces. Paired bounded census is distinct from the arbitrary-list theorem.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this exact signed-count theorem.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9113` — LGGR-I-E9-TWO-RATE-DASHBOARD: LGGR I E9: exact two-rate dashboard counterexample
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. The exact two ordered lists and all eight source conclusions are retained. Current Omega has the identical...
+- Prose vs code gap: Five source leaf proofs, source definitions and root delegation are unchanged. Nine active declarations are axiom-free. Actual profiles are compared before the ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. The exact two ordered lists and all eight source conclusions are retained. Current Omega has the identical witness in reversed order; all equality and inequality directions are explicitly transported.
+- *Prose vs Code*: Five source leaf proofs, source definitions and root delegation are unchanged. Nine active declarations are axiom-free. Actual profiles are compared before the eight-conjunct mask, so equality-pattern agreement cannot replace numerical correspondence.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts and finite occurrence lists. Normalized rates are used only at the common positive length-two witness. Empty-list census cases concern counts only. Enumeration does not assert minimality or evaluator adequacy.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this exact counterexample.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9114` — LGGR-I-E10-DEFECT-MOMENTS: LGGR I E10: exact defect moment reconstruction
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. Both source moment identities and both uniqueness statements are retained. Bounds and parity admission are...
+- Prose vs code gap: All four original leaf proof terms and the root delegation are unchanged. Earlier constructive E7/E8 dependencies remove the historical transitive choice depend...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. Both source moment identities and both uniqueness statements are retained. Bounds and parity admission are explicit before division, and sample length is required for ZDR.
+- *Prose vs Code*: All four original leaf proof terms and the root delegation are unchanged. Earlier constructive E7/E8 dependencies remove the historical transitive choice dependency. Nine active declarations use only propext and Quot.sound. Original dependencies are replayed separately.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts, finite occurrence lists and an integer arithmetic implementation. Machine limits and bounded enumeration are separate from arbitrary-list Lean statements. No empirical evaluator adequacy or complete migration closure.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 8, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this exact arithmetic reconstruction.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9115` — LGGR-I-E11-NGD-EXPOSURE: LGGR I E11: NGD exposure decomposition and local-pass bound
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. The full source exposure split and zero/positive implications are retained alongside the current Omega bou...
+- Prose vs code gap: Four source leaf proof terms, both definitions and the root delegation are unchanged. One unchanged count statement has a constructive induction, while its orig...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. The full source exposure split and zero/positive implications are retained alongside the current Omega bound. NGD cannot exceed local-pass count on the supplied Boolean carrier.
+- *Prose vs Code*: Four source leaf proof terms, both definitions and the root delegation are unchanged. One unchanged count statement has a constructive induction, while its original remains archived and historically replayed. Nine active declarations have only the stated constructive dependencies.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts and finite occurrence lists. Zero local exposure gives zero NGD count but leaves the conditional rate undefined. Arithmetic admission of counts does not establish trace correspondence or evaluator adequacy.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this exact finite count decomposition.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9116` — LGGR-I-E12-DIAGNOSTIC-QUOTIENT: LGGR I E12: full defect packet through the diagnostic quotient
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. All five source claims and the root are retained. The complete packet, quotient maps and inverse transport...
+- Prose vs code gap: Source definitions, existential proof term and root delegation are unchanged. Four finite statements have constructive proof replacements; full original proofs ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. All five source claims and the root are retained. The complete packet, quotient maps and inverse transports close the earlier classifier-only gap.
+- *Prose vs Code*: Source definitions, existential proof term and root delegation are unchanged. Four finite statements have constructive proof replacements; full original proofs and generic quotient helpers are historically replayed. The active criterion directly reuses current Omega descent machinery.
+- *Boundaries & Assumptions*: Supplied Boolean verdict carrier. Diagnostic equality implies packet equality; the reverse is false. Factorability alone does not establish that supplied packet values match actual trace calculations.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside the exact quotient statement.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9117` — LGGR-I-E13-PACKET-INSUFFICIENCY: LGGR I E13: full defect packet does not determine either verdict
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. All source claims and the exact 111/000 witness retain full packet equality and both verdict inequalities....
+- Prose vs code gap: Four source leaf proof terms and the root are unchanged. One exact-statement proof is made constructive. Original proof context is replayed with its actual axio...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. All source claims and the exact 111/000 witness retain full packet equality and both verdict inequalities.
+- *Prose vs Code*: Four source leaf proof terms and the root are unchanged. One exact-statement proof is made constructive. Original proof context is replayed with its actual axiom census.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts; the misleading local_pass_count name denotes a single-triple Boolean, not general aggregate counts. No claim of evaluator adequacy or physical execution.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this exact obstruction.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9118` — LGGR-I-E14-ONE-BIT-RECONSTRUCTION: LGGR I E14: full packet plus either verdict reconstructs the dashboard
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 23 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. Both source equivalences, both reconstruction implications and both quotient factor claims are retained, w...
+- Prose vs code gap: Both pair definitions, four leaf proof terms and the root are unchanged. Two finite equivalence proofs keep their statements with constructive replacements; ful...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. Both source equivalences, both reconstruction implications and both quotient factor claims are retained, with the exact published root.
+- *Prose vs Code*: Both pair definitions, four leaf proof terms and the root are unchanged. Two finite equivalence proofs keep their statements with constructive replacements; full original terms and prerequisites are replayed historically.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts. The complete packet is checked before reconstruction, and incompatible packet/bit inputs are refused. Reconstruction is not evaluator adequacy or a physical observation.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this supplied finite reconstruction.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9119` — LGGR-I-E15-DEFECT-KIND-NORMAL-FORM: LGGR I E15: exact defect-kind normal form and verdict reconstruction
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 29 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. Full packet/kind equivalence, both diagnostic equivalences, both reconstruction implications and both quot...
+- Prose vs code gap: The kind and pair definitions, four leaf proof terms and the root are unchanged. Three finite equivalence statements have constructive proofs, with original ter...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. Full packet/kind equivalence, both diagnostic equivalences, both reconstruction implications and both quotient factors are retained with the exact root.
+- *Prose vs Code*: The kind and pair definitions, four leaf proof terms and the root are unchanged. Three finite equivalence statements have constructive proofs, with original terms and prerequisites replayed historically. Both enum directions and source/Omega quotient functions are explicit.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts. Only the three exact normal-form packets are admitted; three packet classes remain distinct from four absolute diagnostic classes. No evaluator adequacy or physical observation is inferred.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this supplied finite classification.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9120` — LGGR-I-E16-BOOL-KEY-MINIMALITY: LGGR I E16: no Boolean key and the exact four-class diagnostic quotient
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. The three source leaf statements and root are retained. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 p...
+- Prose vs code gap: The published three-class wording is preserved but explicitly corrected: three named distinct classes suffice to exclude Bool, while the actual diagnostic quoti...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. The three source leaf statements and root are retained. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 proofs are transported; actual quotient functions are inverse to Fin 4.
+- *Prose vs Code*: The published three-class wording is preserved but explicitly corrected: three named distinct classes suffice to exclude Bool, while the actual diagnostic quotient has four classes. One leaf proof and the root are unchanged; two leaf proof terms are constructively replaced and their originals replayed.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts. Task: key equality iff diagnostic equivalence. Comparison class: finite keys with two, three or four values. Cost: number of key values. No evaluator adequacy, physical memory or complete migration inference.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 8, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this finite key problem.
+- [Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9122` — LGGR-I-E18-GLOBAL-FAILURE-PARTITION: LGGR I E18: global-failure partition and exact source count transport
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent reviewer asserted. Three source proof texts and root unchanged, with existing Omega arbitrary-list partition transported through e...
+- Prose vs code gap: The count theorem includes empty lists. The preserved Python-compatible report rejects empty inputs, and its helper requires both NGD and LRGR witnesses althoug...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent reviewer asserted. Three source proof texts and root unchanged, with existing Omega arbitrary-list partition transported through exact predicate and count adapters.
+- *Prose vs Code*: The count theorem includes empty lists. The preserved Python-compatible report rejects empty inputs, and its helper requires both NGD and LRGR witnesses although the strict inequality itself needs only LRGR.
+- *Boundaries & Assumptions*: Supplied Boolean verdicts and occurrence lists, including repeats. No semantic evaluator adequacy, probability sampling claim or physical interpretation.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Detector adequacy, blind-spot capacity and BSC-CERT remain separate source claims.
+- [Adversary 2 - Mechanization] Semantic detector adequacy and BSC-CERT are not inferred from the Boolean partition.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and whole-publication reconciliation remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
 ### Layer: 5_INTERNAL_METATHEORY (14 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
@@ -4335,7 +5175,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 2_SEAL_AND_ZERO_EQUIVALENCE (5 Nodes)
+### Layer: 2_SEAL_AND_ZERO_EQUIVALENCE (6 Nodes)
 
 #### `DER-05` — N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT: Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination
 
@@ -4580,6 +5420,46 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+
+---
+
+#### `DER-9121` — LGGR-I-E17-CARRIER-KERNEL-QUOTIENT: LGGR I E17: exact carrier-kernel quotient and induced readout transport
+
+- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent second review asserted. Exact carrier relation and both E17 roots are retained, with existing Omega quotient proofs supporting exp...
+- Prose vs code gap: The original compatibility alias denotes carrier collision, not verdict impossibility. The historical Python example checks induced verdict agreement only; the ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent second review asserted. Exact carrier relation and both E17 roots are retained, with existing Omega quotient proofs supporting explicit inverse quotient maps, faithful keys and induced readout factors.
+- *Prose vs Code*: The original compatibility alias denotes carrier collision, not verdict impossibility. The historical Python example checks induced verdict agreement only; the new Rust/Lean comparison checks actual quotient equality and maps as well.
+- *Boundaries & Assumptions*: Arbitrary supplied types and total projections in Lean. Exhaustive finite Rust/Lean corpus uses sizes 0..4, with three additional Rust eight-point boundary maps. Empty quotients have no elements; unused codomain values do not become realized classes. No semantic witness detection or evaluator adequacy is inferred.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Verdict impossibility and the other I1-I7 claims remain separate source claims.
+- [Adversary 2 - Mechanization] Arbitrary-source verdict impossibility and remaining I1-I7 claims are not discharged by the E17 relation claim.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.
+- [Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10518,7 +11398,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (72 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (73 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -13941,6 +14821,44 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Live admission and Woland run replay remain outside this slice.
 - [Adversary 2 - Mechanization] Live Woland admission and replay remain outside this slice.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] No separate mutation run is recorded.
+- [Adversary 2 - Mechanization] No separate mutation run is recorded.
+
+---
+
+#### `DER-371` — WOLAND-SELECTED-RECHECK-VERDICT: Woland verdict from the selected recheck
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: The newest eligible pair determines the verdict under the supplied replay and receipt data....
+- Prose vs code gap: Rust exercises one original acceptance and two successors, including stale and blocked status precedence....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The newest eligible pair determines the verdict under the supplied replay and receipt data.
+- *Prose vs Code*: Rust exercises one original acceptance and two successors, including stale and blocked status precedence.
+- *Boundaries & Assumptions*: The model takes a producer, effective acceptance, receipt binding result and final manifest as inputs.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Detailed binding mismatch field names are outside this fixture.
+- [Adversary 2 - Mechanization] Field-specific binding diagnostics are outside the fixture.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The model takes live admission and replay as inputs.
+- [Adversary 2 - Mechanization] A producer and admitted acceptance and replay data are premises.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Live Woland execution remains outside this slice.
+- [Adversary 2 - Mechanization] Live Woland runtime replay remains outside the slice.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] No separate mutation run is recorded.
@@ -20485,7 +21403,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (70 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (71 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -23726,6 +24644,46 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-9123` — CONSTRUCTIVE-ORDERED-FIELD-SUPPORT: Constructive ordered-field support: explicit comparison and exact product differences
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 22 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review; no independent reviewer asserted. Quantified theorem hypotheses include every field and order law plus decidable comparison. The full theorem and...
+- Prose vs code gap: Generic algebraic prerequisite only; neither epsilon-delta differentiability nor the published F2 optimum is established by this node. The zero inverse conventi...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author review; no independent reviewer asserted. Quantified theorem hypotheses include every field and order law plus decidable comparison. The full theorem and instance dependency audit excludes classical choice.
+- *Prose vs Code*: Generic algebraic prerequisite only; neither epsilon-delta differentiability nor the published F2 optimum is established by this node. The zero inverse convention is explicit.
+- *Boundaries & Assumptions*: The structure is supplied, not generated from the primitive mark. Seven rational inputs give bounded executable checks, not a proof for arbitrary fields.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Construct the rational adapter and connect the later calculus and activation-score derivations.
+- [Adversary 2 - Mechanization] The inhabited rational host and genuine derivative and interior-optimum proofs are later separate derivations.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Complete F2 claim import and remote-main integration remain pending.
+- [Adversary 2 - Mechanization] The complete F2 import and remote-main integration remain pending.
+
+**Missing Mutation Tests**:
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
 ### Layer: 1_MINIMAL_CHAIN_CORE (4 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
@@ -25432,7 +26390,31 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-367` | `WOLAND-FINAL-CANDIDATE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-368` | `WOLAND-ACCEPTANCE-SUCCESSOR` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-369` | `WOLAND-SUCCESSOR-RECHECK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-9101` | `LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9102` | `LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 19 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9103` | `LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9104` | `LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 4 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9105` | `LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9106` | `LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9107` | `LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9108` | `LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9109` | `LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9110` | `LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9111` | `LGGR-I-E7-ADDITIVE-DECOMPOSITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9112` | `LGGR-I-E8-SIGNED-DEFECT-BALANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9113` | `LGGR-I-E9-TWO-RATE-DASHBOARD` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9114` | `LGGR-I-E10-DEFECT-MOMENTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9115` | `LGGR-I-E11-NGD-EXPOSURE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9116` | `LGGR-I-E12-DIAGNOSTIC-QUOTIENT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 21 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9117` | `LGGR-I-E13-PACKET-INSUFFICIENCY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9118` | `LGGR-I-E14-ONE-BIT-RECONSTRUCTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 23 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9119` | `LGGR-I-E15-DEFECT-KIND-NORMAL-FORM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 29 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9120` | `LGGR-I-E16-BOOL-KEY-MINIMALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 19 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9121` | `LGGR-I-E17-CARRIER-KERNEL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `PERFECTED` | 26 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9122` | `LGGR-I-E18-GLOBAL-FAILURE-PARTITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 14 | NO | 0 | 2 | 2 | 0 | **4** |
 | `DER-370` | `WOLAND-NEWEST-RECHECK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-371` | `WOLAND-SELECTED-RECHECK-VERDICT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-9123` | `CONSTRUCTIVE-ORDERED-FIELD-SUPPORT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 0 | 2 | 2 | 0 | **4** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

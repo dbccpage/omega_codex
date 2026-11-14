@@ -1,0 +1,196 @@
+WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_with_local_eq_iff_diagnostic_dashboard_zero
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithLocal x)
+      (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithLocal y) ↔
+    WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x y
+'WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_with_local_eq_iff_diagnostic_dashboard_zero' does not depend on any axioms
+WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_with_global_eq_iff_diagnostic_dashboard_zero
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithGlobal x)
+      (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithGlobal y) ↔
+    WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x y
+'WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_with_global_eq_iff_diagnostic_dashboard_zero' does not depend on any axioms
+WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_plus_local_determines_global
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple}
+  (hpacket :
+    Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y))
+  (hlocal :
+    Eq.{1} (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x)
+      (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y)) :
+  Eq.{1} (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x)
+    (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y)
+'WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_plus_local_determines_global' depends on axioms: [propext]
+WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_plus_global_determines_local
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple}
+  (hpacket :
+    Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y))
+  (hglobal :
+    Eq.{1} (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x)
+      (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y)) :
+  Eq.{1} (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x)
+    (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y)
+'WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_plus_global_determines_local' depends on axioms: [propext]
+WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_with_local_factors_through_diagnostic_dashboard :
+  Exists.{1} fun F =>
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      Eq.{1}
+        (F
+          (WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithLocal x)
+'WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_with_local_factors_through_diagnostic_dashboard' depends on axioms: [Quot.sound.{u}]
+WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_with_global_factors_through_diagnostic_dashboard :
+  Exists.{1} fun F =>
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      Eq.{1}
+        (F
+          (WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithGlobal x)
+'WitnessedDifference.LggrIOneBitReconstruction.Source.defect_packet_with_global_factors_through_diagnostic_dashboard' depends on axioms: [Quot.sound.{u}]
+WitnessedDifference.LggrIOneBitReconstruction.E14_defect_packet_plus_local_determines_global
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple}
+  (hPacket :
+    Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y))
+  (hLocal :
+    Eq.{1} (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x)
+      (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y)) :
+  Eq.{1} (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x)
+    (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y)
+'WitnessedDifference.LggrIOneBitReconstruction.E14_defect_packet_plus_local_determines_global' depends on axioms: [propext]
+WitnessedDifference.LggrIOneBitReconstruction.source_local_pair
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithLocal x)
+    (WitnessedDifference.LggrIOneBitReconstruction.omegaPacketWithLocal
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega x))
+'WitnessedDifference.LggrIOneBitReconstruction.source_local_pair' does not depend on any axioms
+WitnessedDifference.LggrIOneBitReconstruction.source_global_pair
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithGlobal x)
+    (WitnessedDifference.LggrIOneBitReconstruction.omegaPacketWithGlobal
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega x))
+'WitnessedDifference.LggrIOneBitReconstruction.source_global_pair' does not depend on any axioms
+WitnessedDifference.LggrIOneBitReconstruction.omega_packet_plus_local_determines_global
+  {x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple}
+  (hp :
+    Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x)
+      (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket y))
+  (hl : Eq.{1} (WitnessedDifference.EvaluatorGluingDefect.loc x) (WitnessedDifference.EvaluatorGluingDefect.loc y)) :
+  Eq.{1} x.eg y.eg
+'WitnessedDifference.LggrIOneBitReconstruction.omega_packet_plus_local_determines_global' does not depend on any axioms
+WitnessedDifference.LggrIOneBitReconstruction.omega_packet_plus_global_determines_local
+  {x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple}
+  (hp :
+    Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x)
+      (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket y))
+  (hg : Eq.{1} x.eg y.eg) :
+  Eq.{1} (WitnessedDifference.EvaluatorGluingDefect.loc x) (WitnessedDifference.EvaluatorGluingDefect.loc y)
+'WitnessedDifference.LggrIOneBitReconstruction.omega_packet_plus_global_determines_local' does not depend on any axioms
+WitnessedDifference.LggrIOneBitReconstruction.omega_local_pair_iff_diagnostic
+  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIOneBitReconstruction.omegaPacketWithLocal x)
+      (WitnessedDifference.LggrIOneBitReconstruction.omegaPacketWithLocal y) ↔
+    Eq.{1} (WitnessedDifference.EvaluatorGluingDefect.diagClass x)
+      (WitnessedDifference.EvaluatorGluingDefect.diagClass y)
+'WitnessedDifference.LggrIOneBitReconstruction.omega_local_pair_iff_diagnostic' depends on axioms: [propext]
+WitnessedDifference.LggrIOneBitReconstruction.omega_global_pair_iff_diagnostic
+  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIOneBitReconstruction.omegaPacketWithGlobal x)
+      (WitnessedDifference.LggrIOneBitReconstruction.omegaPacketWithGlobal y) ↔
+    Eq.{1} (WitnessedDifference.EvaluatorGluingDefect.diagClass x)
+      (WitnessedDifference.EvaluatorGluingDefect.diagClass y)
+'WitnessedDifference.LggrIOneBitReconstruction.omega_global_pair_iff_diagnostic' depends on axioms: [propext]
+WitnessedDifference.LggrIOneBitReconstruction.source_local_factor_mk
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1}
+    (WitnessedDifference.LggrIOneBitReconstruction.sourceLocalFactor
+      (WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+    (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithLocal x)
+'WitnessedDifference.LggrIOneBitReconstruction.source_local_factor_mk' does not depend on any axioms
+WitnessedDifference.LggrIOneBitReconstruction.source_global_factor_mk
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1}
+    (WitnessedDifference.LggrIOneBitReconstruction.sourceGlobalFactor
+      (WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+    (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithGlobal x)
+'WitnessedDifference.LggrIOneBitReconstruction.source_global_factor_mk' does not depend on any axioms
+WitnessedDifference.LggrIOneBitReconstruction.omega_local_factor_mk
+  (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  Eq.{1}
+    (WitnessedDifference.LggrIOneBitReconstruction.omegaLocalFactor
+      (Quotient.mk.{1} WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid x))
+    (WitnessedDifference.LggrIOneBitReconstruction.omegaPacketWithLocal x)
+'WitnessedDifference.LggrIOneBitReconstruction.omega_local_factor_mk' depends on axioms: [propext]
+WitnessedDifference.LggrIOneBitReconstruction.omega_global_factor_mk
+  (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  Eq.{1}
+    (WitnessedDifference.LggrIOneBitReconstruction.omegaGlobalFactor
+      (Quotient.mk.{1} WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid x))
+    (WitnessedDifference.LggrIOneBitReconstruction.omegaPacketWithGlobal x)
+'WitnessedDifference.LggrIOneBitReconstruction.omega_global_factor_mk' depends on axioms: [propext]
+WitnessedDifference.LggrIOneBitReconstruction.local_factor_correspondence
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient) :
+  Eq.{1} (WitnessedDifference.LggrIOneBitReconstruction.sourceLocalFactor q)
+    (WitnessedDifference.LggrIOneBitReconstruction.omegaLocalFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient q))
+'WitnessedDifference.LggrIOneBitReconstruction.local_factor_correspondence' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.LggrIOneBitReconstruction.global_factor_correspondence
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient) :
+  Eq.{1} (WitnessedDifference.LggrIOneBitReconstruction.sourceGlobalFactor q)
+    (WitnessedDifference.LggrIOneBitReconstruction.omegaGlobalFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient q))
+'WitnessedDifference.LggrIOneBitReconstruction.global_factor_correspondence' depends on axioms: [propext,
+ Quot.sound.{u}]
+WitnessedDifference.LggrIOneBitReconstruction.source_local_factor_unique
+  (F :
+    WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient →
+      Prod.{0, 0} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket Bool)
+  (hF :
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      Eq.{1}
+        (F
+          (WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithLocal x)) :
+  Eq.{1} F WitnessedDifference.LggrIOneBitReconstruction.sourceLocalFactor
+'WitnessedDifference.LggrIOneBitReconstruction.source_local_factor_unique' depends on axioms: [Quot.sound.{u}]
+WitnessedDifference.LggrIOneBitReconstruction.source_global_factor_unique
+  (F :
+    WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient →
+      Prod.{0, 0} WitnessedDifference.LggrIDiagnosticQuotient.Source.DefectPacket Bool)
+  (hF :
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      Eq.{1}
+        (F
+          (WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithGlobal x)) :
+  Eq.{1} F WitnessedDifference.LggrIOneBitReconstruction.sourceGlobalFactor
+'WitnessedDifference.LggrIOneBitReconstruction.source_global_factor_unique' depends on axioms: [Quot.sound.{u}]
+WitnessedDifference.LggrIOneBitReconstruction.source_local_factor_via_omega :
+  Exists.{1} fun F =>
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      Eq.{1}
+        (F
+          (WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithLocal x)
+'WitnessedDifference.LggrIOneBitReconstruction.source_local_factor_via_omega' depends on axioms: [propext,
+ Quot.sound.{u}]
+WitnessedDifference.LggrIOneBitReconstruction.source_global_factor_via_omega :
+  Exists.{1} fun F =>
+    ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      Eq.{1}
+        (F
+          (WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.classOf.{0, 0}
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x))
+        (WitnessedDifference.LggrIOneBitReconstruction.Source.defectPacketWithGlobal x)
+'WitnessedDifference.LggrIOneBitReconstruction.source_global_factor_via_omega' depends on axioms: [propext,
+ Quot.sound.{u}]

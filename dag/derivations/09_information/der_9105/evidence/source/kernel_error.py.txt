@@ -1,0 +1,15 @@
+    @staticmethod
+    def evaluate_composition(
+        z_direct: float,
+        z_composed_sum: float,
+        eps: float = 1e-12,
+    ) -> Tuple[float, float]:
+        """
+        Returns (RKE, nRKE):
+        RKE = |Z(S_c | S_a) - sum_{S_b} Z(S_c | S_b) Z(S_b | S_a)|
+        nRKE = RKE / (Z(S_c | S_a) + eps)
+        """
+        rke = abs(z_direct - z_composed_sum)
+        nrke = rke / (z_direct + eps)
+        return (rke, nrke)
+

@@ -1,0 +1,69 @@
+WitnessedDifference.LggrIZeroGate.source_nonzero (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.isEGDTriple t)
+    (WitnessedDifference.EvaluatorGluingDefect.nz (WitnessedDifference.LggrIMetricDefinitions.toOmega t))
+WitnessedDifference.LggrIZeroGate.source_egd_count
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+    (WitnessedDifference.EvaluatorGluingDefect.egd
+      (List.map.{0, 0} WitnessedDifference.LggrIMetricDefinitions.toOmega samples))
+WitnessedDifference.LggrIZeroGate.source_all_zdr
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  WitnessedDifference.LggrIZeroGate.Source.allZDR samples ↔
+    ∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+      Membership.mem.{0, 0} (List.map.{0, 0} WitnessedDifference.LggrIMetricDefinitions.toOmega samples) t →
+        Eq.{1} (WitnessedDifference.EvaluatorGluingDefect.zdr t) Bool.true
+WitnessedDifference.LggrIZeroGate.source_zero_gate_from_omega
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples) 0 ↔
+    WitnessedDifference.LggrIZeroGate.Source.allZDR samples
+WitnessedDifference.LggrIZeroGate.Source.egd_false_iff_zdr_true
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.isEGDTriple t) Bool.false ↔
+    Eq.{1} (WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple t) Bool.true
+WitnessedDifference.LggrIZeroGate.Source.egd_true_iff_zdr_false
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.isEGDTriple t) Bool.true ↔
+    Eq.{1} (WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple t) Bool.false
+WitnessedDifference.LggrIZeroGate.Source.egd_count_zero_iff_all_zdr
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples) 0 ↔
+    WitnessedDifference.LggrIZeroGate.Source.allZDR samples
+WitnessedDifference.LggrIZeroGate.Source.cancellation_sample_zero_delta_but_positive_egd :
+  Eq.{1}
+      (WitnessedDifference.LggrICountGap.Source.deltaSum WitnessedDifference.LggrIZeroGate.Source.cancellationSamples)
+      0 ∧
+    Eq.{1}
+        (WitnessedDifference.LggrIZeroGate.Source.egdCount WitnessedDifference.LggrIZeroGate.Source.cancellationSamples)
+        2 ∧
+      Eq.{1}
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+            WitnessedDifference.LggrIZeroGate.Source.cancellationSamples)
+          1 ∧
+        Eq.{1}
+            (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+              WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+              WitnessedDifference.LggrIZeroGate.Source.cancellationSamples)
+            1 ∧
+          Eq.{1}
+            (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+              WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+              WitnessedDifference.LggrIZeroGate.Source.cancellationSamples)
+            0
+WitnessedDifference.LggrIZeroGate.Source.zero_mean_delta_does_not_force_zero_egd :
+  Exists.{1} fun samples =>
+    Eq.{1} (WitnessedDifference.LggrICountGap.Source.deltaSum samples) 0 ∧
+      Ne.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples) 0
+WitnessedDifference.LggrIZeroGate.E6_egd_zero_iff_all_zdr
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples) 0 ↔
+    WitnessedDifference.LggrIZeroGate.Source.allZDR samples
+WitnessedDifference.LggrIZeroGate.all_zdr_bool_iff
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (List.all.{0} samples WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple) Bool.true ↔
+    WitnessedDifference.LggrIZeroGate.Source.allZDR samples
+WitnessedDifference.LggrIZeroGate.empty_list_gate :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount List.nil.{0}) 0 ∧
+    WitnessedDifference.LggrIZeroGate.Source.allZDR List.nil.{0}
+WitnessedDifference.LggrIZeroGate.cancellation_is_not_all_zdr :
+  ¬WitnessedDifference.LggrIZeroGate.Source.allZDR WitnessedDifference.LggrIZeroGate.Source.cancellationSamples

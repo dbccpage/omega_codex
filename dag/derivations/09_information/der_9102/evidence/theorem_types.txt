@@ -1,0 +1,195 @@
+@WitnessedDifference.LggrIEvaluatorResidual.Source.list_sum_map_congr_mem : ∀ {α : Type} (xs : List α) (f g : α → Int),
+  (∀ (x : α), x ∈ xs → f x = g x) → (List.map f xs).sum = (List.map g xs).sum
+'WitnessedDifference.LggrIEvaluatorResidual.Source.list_sum_map_congr_mem' depends on axioms: [propext]
+@WitnessedDifference.LggrIEvaluatorResidual.Source.pointwise_eval_defect_identity : ∀ {α : Type}
+  (localEval delta weight : α → Int) (p : α),
+  (localEval p + delta p) * weight p = localEval p * weight p + delta p * weight p
+'WitnessedDifference.LggrIEvaluatorResidual.Source.pointwise_eval_defect_identity' depends on axioms: [propext]
+@WitnessedDifference.LggrIEvaluatorResidual.Source.list_sum_map_add : ∀ {α : Type} (xs : List α) (f g : α → Int),
+  (List.map (fun x => f x + g x) xs).sum = (List.map f xs).sum + (List.map g xs).sum
+'WitnessedDifference.LggrIEvaluatorResidual.Source.list_sum_map_add' depends on axioms: [propext]
+@WitnessedDifference.LggrIEvaluatorResidual.Source.defect_corrected_kernel_identity : ∀ {α : Type}
+  (rows : List (List α)) (localEval delta weight : α → Int),
+  WitnessedDifference.LggrIEvaluatorResidual.Source.weightedKernel rows (fun p => localEval p + delta p) weight =
+    WitnessedDifference.LggrIEvaluatorResidual.Source.weightedKernel rows localEval weight +
+      WitnessedDifference.LggrIEvaluatorResidual.Source.evaluatorResidual rows delta weight
+'WitnessedDifference.LggrIEvaluatorResidual.Source.defect_corrected_kernel_identity' depends on axioms: [propext]
+WitnessedDifference.LggrIEvaluatorResidual.evaluated_eq_bit_mul : ∀ (e : Bool) (w : Int),
+  WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps e w =
+    WitnessedDifference.LggrIEvaluatorResidual.bit e * w
+'WitnessedDifference.LggrIEvaluatorResidual.evaluated_eq_bit_mul' depends on axioms: [propext]
+WitnessedDifference.LggrIEvaluatorResidual.local_add_defect : ∀ (eg er el : Bool),
+  WitnessedDifference.LggrIEvaluatorResidual.bit (er && el) +
+      WitnessedDifference.LggrIEvaluatorResidual.defect eg er el =
+    WitnessedDifference.LggrIEvaluatorResidual.bit eg
+'WitnessedDifference.LggrIEvaluatorResidual.local_add_defect' does not depend on any axioms
+WitnessedDifference.LggrIEvaluatorResidual.pointwise_residual : ∀ (eg er el : Bool) (w : Int),
+  WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps eg w =
+    WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps (er && el) w +
+      WitnessedDifference.LggrIEvaluatorResidual.defect eg er el * w
+'WitnessedDifference.LggrIEvaluatorResidual.pointwise_residual' depends on axioms: [propext]
+WitnessedDifference.LggrIEvaluatorResidual.evaluated_int_product : ∀ (er el : Bool) (wr wl : Int),
+  WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps (er && el) (wr * wl) =
+    WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps er wr *
+      WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps el wl
+'WitnessedDifference.LggrIEvaluatorResidual.evaluated_int_product' depends on axioms: [propext]
+@WitnessedDifference.LggrIEvaluatorResidual.sum_int_add : ∀ {X : Type} (xs : List X) (f g : X → Int),
+  (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps xs fun x => f x + g x) =
+    WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps xs f +
+      WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps xs g
+'WitnessedDifference.LggrIEvaluatorResidual.sum_int_add' depends on axioms: [propext]
+@WitnessedDifference.LggrIEvaluatorResidual.weighted_residual_identity : ∀ {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) (neg : A → A),
+  (∀ (w : A), C.add w (neg w) = C.zero) →
+    ∀ (eg localPass : Bool) (w : A),
+      WitnessedDifference.LggrIKernelComposition.evaluated C eg w =
+        C.add (WitnessedDifference.LggrIKernelComposition.evaluated C localPass w)
+          (WitnessedDifference.LggrIEvaluatorResidual.weightedResidual C neg eg localPass w)
+'WitnessedDifference.LggrIEvaluatorResidual.weighted_residual_identity' depends on axioms: [propext]
+WitnessedDifference.LggrIEvaluatorResidual.residual_int_eq_delta_mul : ∀ (eg er el : Bool) (w : Int),
+  WitnessedDifference.LggrIEvaluatorResidual.weightedResidual WitnessedDifference.PathSum.intAmps (fun x => -x) eg
+      (er && el) w =
+    WitnessedDifference.LggrIEvaluatorResidual.defect eg er el * w
+'WitnessedDifference.LggrIEvaluatorResidual.residual_int_eq_delta_mul' depends on axioms: [propext]
+WitnessedDifference.LggrIEvaluatorResidual.defect_eq_existing : ∀ (eg er el : Bool),
+  WitnessedDifference.LggrIEvaluatorResidual.defect eg er el =
+    WitnessedDifference.EvaluatorGluingDefect.delta { e1 := er, e2 := el, eg := eg }
+'WitnessedDifference.LggrIEvaluatorResidual.defect_eq_existing' does not depend on any axioms
+@WitnessedDifference.LggrIEvaluatorResidual.D2_defect_corrected_independent_kernel : ∀ {State Boundary : Type}
+  {toState : Boundary → State} {a c : State} {Path : State → State → Type} [DecidableEq (Path a c)]
+  (g1 : WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path)
+  (global : WitnessedDifference.LggrIKernelComposition.Corpus (Path a c))
+  (bs : WitnessedDifference.LggrIKernelComposition.Corpus Boundary)
+  (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path (toState b) c))
+  (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path a (toState b)))
+  (wg : Path a c → Int) (wr : (b : Boundary) → Path (toState b) c → Int)
+  (wl : (b : Boundary) → Path a (toState b) → Int) (eg : Path a c → Bool)
+  (er : (b : Boundary) → Path (toState b) c → Bool) (el : (b : Boundary) → Path a (toState b) → Bool),
+  (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), wg (g1.concat r l) = wr b r * wl b l) →
+    (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps global.items fun p =>
+        WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps (eg p) (wg p)) =
+      (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps bs.items fun b =>
+          (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps (rights b).items fun r =>
+              WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps (er b r)
+                (wr b r)) *
+            WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps (lefts b).items fun l =>
+              WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps (el b l)
+                (wl b l)) +
+        WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+          (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts).items fun p =>
+          WitnessedDifference.LggrIEvaluatorResidual.defect (eg (g1.concat p.snd.fst p.snd.snd)) (er p.fst p.snd.fst)
+              (el p.fst p.snd.snd) *
+            (wr p.fst p.snd.fst * wl p.fst p.snd.snd)
+'WitnessedDifference.LggrIEvaluatorResidual.D2_defect_corrected_independent_kernel' depends on axioms: [propext,
+ Quot.sound]
+@WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier : ∀ {State Boundary : Type}
+  {toState : Boundary → State} {a c : State} {Path : State → State → Type} {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) (neg : A → A),
+  (∀ (w : A), C.add w (neg w) = C.zero) →
+    ∀ [DecidableEq (Path a c)]
+      (g1 : WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path)
+      (global : WitnessedDifference.LggrIKernelComposition.Corpus (Path a c))
+      (bs : WitnessedDifference.LggrIKernelComposition.Corpus Boundary)
+      (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path (toState b) c))
+      (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path a (toState b)))
+      (wg : Path a c → A) (wr : (b : Boundary) → Path (toState b) c → A) (wl : (b : Boundary) → Path a (toState b) → A)
+      (eg : Path a c → Bool) (er : (b : Boundary) → Path (toState b) c → Bool)
+      (el : (b : Boundary) → Path a (toState b) → Bool),
+      (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)),
+          wg (g1.concat r l) = C.mul (wr b r) (wl b l)) →
+        (WitnessedDifference.PathSum.sum C global.items fun p =>
+            WitnessedDifference.LggrIKernelComposition.evaluated C (eg p) (wg p)) =
+          C.add
+            (WitnessedDifference.PathSum.sum C bs.items fun b =>
+              C.mul
+                (WitnessedDifference.PathSum.sum C (rights b).items fun r =>
+                  WitnessedDifference.LggrIKernelComposition.evaluated C (er b r) (wr b r))
+                (WitnessedDifference.PathSum.sum C (lefts b).items fun l =>
+                  WitnessedDifference.LggrIKernelComposition.evaluated C (el b l) (wl b l)))
+            (WitnessedDifference.PathSum.sum C
+              (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts).items fun p =>
+              WitnessedDifference.LggrIEvaluatorResidual.weightedResidual C neg (eg (g1.concat p.snd.fst p.snd.snd))
+                (er p.fst p.snd.fst && el p.fst p.snd.snd) (C.mul (wr p.fst p.snd.fst) (wl p.fst p.snd.snd)))
+'WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIEvaluatorResidual.Example.g3_fails : WitnessedDifference.LggrIEvaluatorResidual.Example.globalPass
+    (WitnessedDifference.LggrIKernelComposition.Example.g1.concat false false) ≠
+  (true && true)
+'WitnessedDifference.LggrIEvaluatorResidual.Example.g3_fails' depends on axioms: [propext]
+WitnessedDifference.LggrIEvaluatorResidual.Example.example_residual_identity : (WitnessedDifference.PathSum.sum
+    WitnessedDifference.PathSum.intAmps WitnessedDifference.LggrIKernelComposition.Example.global.items fun p =>
+    WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps
+      (WitnessedDifference.LggrIEvaluatorResidual.Example.globalPass p)
+      (WitnessedDifference.LggrIKernelComposition.Example.wg p)) =
+  (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+      WitnessedDifference.LggrIKernelComposition.Example.bools.items fun b =>
+      WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+          (WitnessedDifference.LggrIKernelComposition.Example.rights b).items
+          (WitnessedDifference.LggrIKernelComposition.Example.wr b) *
+        WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+          (WitnessedDifference.LggrIKernelComposition.Example.lefts b).items
+          (WitnessedDifference.LggrIKernelComposition.Example.wl b)) +
+    WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+      (WitnessedDifference.LggrIKernelComposition.pairCorpus WitnessedDifference.LggrIKernelComposition.Example.bools
+          WitnessedDifference.LggrIKernelComposition.Example.rights
+          WitnessedDifference.LggrIKernelComposition.Example.lefts).items
+      fun p =>
+      WitnessedDifference.LggrIEvaluatorResidual.defect
+          (WitnessedDifference.LggrIEvaluatorResidual.Example.globalPass
+            (WitnessedDifference.LggrIKernelComposition.Example.g1.concat p.snd.fst p.snd.snd))
+          true true *
+        (WitnessedDifference.LggrIKernelComposition.Example.wr p.fst p.snd.fst *
+          WitnessedDifference.LggrIKernelComposition.Example.wl p.fst p.snd.snd)
+'WitnessedDifference.LggrIEvaluatorResidual.Example.example_residual_identity' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIEvaluatorResidual.Example.example_generic_residual_identity : (WitnessedDifference.PathSum.sum
+    WitnessedDifference.PathSum.intAmps WitnessedDifference.LggrIKernelComposition.Example.global.items fun p =>
+    WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps
+      (WitnessedDifference.LggrIEvaluatorResidual.Example.globalPass p)
+      (WitnessedDifference.LggrIKernelComposition.Example.wg p)) =
+  (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+      WitnessedDifference.LggrIKernelComposition.Example.bools.items fun b =>
+      WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+          (WitnessedDifference.LggrIKernelComposition.Example.rights b).items
+          (WitnessedDifference.LggrIKernelComposition.Example.wr b) *
+        WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+          (WitnessedDifference.LggrIKernelComposition.Example.lefts b).items
+          (WitnessedDifference.LggrIKernelComposition.Example.wl b)) +
+    WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+      (WitnessedDifference.LggrIKernelComposition.pairCorpus WitnessedDifference.LggrIKernelComposition.Example.bools
+          WitnessedDifference.LggrIKernelComposition.Example.rights
+          WitnessedDifference.LggrIKernelComposition.Example.lefts).items
+      fun p =>
+      WitnessedDifference.LggrIEvaluatorResidual.defect
+          (WitnessedDifference.LggrIEvaluatorResidual.Example.globalPass
+            (WitnessedDifference.LggrIKernelComposition.Example.g1.concat p.snd.fst p.snd.snd))
+          true true *
+        (WitnessedDifference.LggrIKernelComposition.Example.wr p.fst p.snd.fst *
+          WitnessedDifference.LggrIKernelComposition.Example.wl p.fst p.snd.snd)
+'WitnessedDifference.LggrIEvaluatorResidual.Example.example_generic_residual_identity' depends on axioms: [propext,
+ Quot.sound]
+WitnessedDifference.LggrIEvaluatorResidual.Example.example_totals : (WitnessedDifference.PathSum.sum
+      WitnessedDifference.PathSum.intAmps WitnessedDifference.LggrIKernelComposition.Example.global.items fun p =>
+      WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps
+        (WitnessedDifference.LggrIEvaluatorResidual.Example.globalPass p)
+        (WitnessedDifference.LggrIKernelComposition.Example.wg p)) =
+    53 ∧
+  (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+      (WitnessedDifference.LggrIKernelComposition.pairCorpus WitnessedDifference.LggrIKernelComposition.Example.bools
+          WitnessedDifference.LggrIKernelComposition.Example.rights
+          WitnessedDifference.LggrIKernelComposition.Example.lefts).items
+      fun p =>
+      WitnessedDifference.LggrIEvaluatorResidual.defect
+          (WitnessedDifference.LggrIEvaluatorResidual.Example.globalPass
+            (WitnessedDifference.LggrIKernelComposition.Example.g1.concat p.snd.fst p.snd.snd))
+          true true *
+        (WitnessedDifference.LggrIKernelComposition.Example.wr p.fst p.snd.fst *
+          WitnessedDifference.LggrIKernelComposition.Example.wl p.fst p.snd.snd)) =
+    -10
+'WitnessedDifference.LggrIEvaluatorResidual.Example.example_totals' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIEvaluatorResidual.Example.weighted_cancellation_retains_two_defects : WitnessedDifference.LggrIEvaluatorResidual.weightedResidual
+        WitnessedDifference.PathSum.intAmps (fun x => -x) false true 5 +
+      WitnessedDifference.LggrIEvaluatorResidual.weightedResidual WitnessedDifference.PathSum.intAmps (fun x => -x) true
+        false 5 =
+    0 ∧
+  WitnessedDifference.LggrIEvaluatorResidual.defect false true true = -1 ∧
+    WitnessedDifference.LggrIEvaluatorResidual.defect true false false = 1
+'WitnessedDifference.LggrIEvaluatorResidual.Example.weighted_cancellation_retains_two_defects' depends on axioms: [propext]

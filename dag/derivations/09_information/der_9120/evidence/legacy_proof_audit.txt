@@ -1,0 +1,10 @@
+'E16LegacyProofAudit.three_pairwise_distinct_diagnostic_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E16LegacyProofAudit.bool_dashboard_cannot_be_exact_diagnostic_dashboard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E16LegacyProofAudit.exact_diagnostic_dashboard_needs_non_bool_key' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E16LegacyProofAudit.E16_bool_dashboard_cannot_be_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

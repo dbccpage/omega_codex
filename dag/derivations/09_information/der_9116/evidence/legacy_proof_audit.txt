@@ -1,0 +1,16 @@
+'E12ProofPreview.diagnostic_dashboard_zero_iff_same_local_and_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E12ProofPreview.diagnostic_dashboard_refines_local_dashboard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E12ProofPreview.diagnostic_dashboard_separates_all_green_and_lggr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E12ProofPreview.defect_packet_invariant_on_diagnostic_dashboard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E12ProofPreview.defect_packet_factors_through_diagnostic_dashboard_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E12ProofPreview.E12_diagnostic_dashboard_factors' depends on axioms: [propext, Classical.choice, Quot.sound]

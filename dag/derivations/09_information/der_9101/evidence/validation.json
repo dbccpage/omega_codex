@@ -1,0 +1,228 @@
+{
+  "schema": "omega_codex.lggr_c1_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "156b9733b32a613d63dbfe57baf9b8bf7d449198",
+  "scope": "C1 conditional finite composition over the supplied AmpCarrier and complete independent corpora; C2 definitions are reused. No real-exponential realization, empirical corpus adequacy or whole-publication migration is certified.",
+  "status": "LOCAL_VALIDATED_PR_UNMERGED",
+  "results": {
+    "lean_census": {
+      "theorems": 13,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "classical_choice": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 5,
+      "integer_cases": 128,
+      "rational_cases": 128,
+      "actual_lean_execution": true
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 7,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 406
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 538,
+      "edges": 1684,
+      "modules": 331,
+      "theorems": 9507
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 538,
+      "check_mode_passed": true
+    },
+    "rust_workspace_build": {
+      "exit_code": 0,
+      "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace"
+    },
+    "graph_and_catalog_regressions": {
+      "dag_tests": 22,
+      "scope_count_tests": 5,
+      "tripartite_tests": 6,
+      "gap_catalog_tests": 13,
+      "failures": 0
+    },
+    "required_gates": [
+      {
+        "name": "rust_workspace_build",
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "exit_code": 0
+      },
+      {
+        "name": "fisher_compile",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s1",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s2",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s3",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "exit_code": 0
+      },
+      {
+        "name": "atpu_s4",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "exit_code": 0
+      }
+    ],
+    "required_gates_note": "S3/S4 were recorded and then rerun with recording disabled after integrating 0fe1da57; both pass. The final full Rust build and 406-job Lake build also pass. S1/S2/Fisher passed on identical relevant sources before that integration; the new upstream work does not alter their source closures except the separately rechecked Lake configuration.",
+    "s3_final": {
+      "tests_passed": 3,
+      "recording_disabled": true,
+      "source_files": 53,
+      "authored_theorems": 49
+    },
+    "s4_final": {
+      "tests_passed": 16,
+      "recording_disabled": true,
+      "census_rows": 512,
+      "authored_theorems": 7,
+      "generated_netlist_theorems": 1,
+      "semantic_netlist_mutants": 3,
+      "physical_measurements": 0
+    },
+    "kernel_receipt_replay": {
+      "debug_tests": 9,
+      "release_tests": 9,
+      "earlier_receipt_preserved": "docs/rust_kernels_verification_history/pre_c1_s4_manifest.json",
+      "c1_replay_record": "dag/derivations/09_information/der_9101/evidence/kernel_replay_before_second_integration.json",
+      "note": "The final integration retains the independently refreshed upstream active kernel receipt; all six bound hashes match."
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "findings_repaired": [
+      "The standard core permutation/count lemma introduced Classical.choice. Replaced it with constructive nodup extensionality using the supplied DecidableEq.",
+      "The direct Lean comparison must build the current module before execution; added an explicit prebuild.",
+      "Published C1d sums a generated path list. The new theorem receives a distinct complete global corpus and derives reindexing from G1, with a concrete typed non-vacuity instance.",
+      "Resolved repeated concurrent DAG identifier allocations by assigning the unused DER-9101; repaired all ledger anchors and graph references.",
+      "The Lake target addition invalidated whole-configuration S3/S4 receipts. Earlier receipts are retained and separate C1 integration receipts were recorded by execution then verified with recording disabled.",
+      "Preserved the pre-integration runs under their original identifiers and retained the final source-bound execution receipt at the current identifier."
+    ],
+    "scope_checks": [
+      "G2 and G3 remain separate hypotheses and refusal reasons.",
+      "Global pair equality checks occurrence uniqueness and cannot be inferred from aggregate sum equality.",
+      "Both canonical finite corpus completeness and its operational-model boundary are explicit.",
+      "Rational Rust arithmetic refuses overflow and malformed values.",
+      "The source G1 proof body and definitions are retained under only the documented namespace/notation changes."
+    ]
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "integration_history": [
+    {
+      "base": "f508f5149cc194789d16804302e16b6409a04adf",
+      "lake_jobs": 405,
+      "required_gates": [
+        {
+          "name": "rust_workspace_build",
+          "exit_code": 0,
+          "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+          "log": ".lake/c1-gate-rust_workspace_build.log"
+        },
+        {
+          "name": "fisher_compile",
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+          "log": ".lake/c1-gate-fisher_compile.log"
+        },
+        {
+          "name": "autop_s1",
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+          "log": ".lake/c1-gate-autop_s1.log"
+        },
+        {
+          "name": "autop_s2",
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+          "log": ".lake/c1-gate-autop_s2.log"
+        },
+        {
+          "name": "autop_s3",
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+          "log": ".lake/c1-gate-autop_s3.log"
+        },
+        {
+          "name": "atpu_s4",
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+          "log": ".lake/c1-gate-atpu_s4.log"
+        }
+      ],
+      "audit": "Stopped before output after remote main advanced and allocated the same provisional identifier."
+    }
+  ],
+  "omega_integrated_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "executed_commands": [
+    {
+      "name": "lake",
+      "command": "lake build",
+      "exit_code": 0
+    },
+    {
+      "name": "numeric_final",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information c1_ -- --include-ignored",
+      "exit_code": 0
+    },
+    {
+      "name": "mutations_final",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 --bin gated_execution -- record code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
+      "exit_code": 0
+    },
+    {
+      "name": "dag",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+      "exit_code": 0
+    },
+    {
+      "name": "atlas_final",
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root .",
+      "exit_code": 0
+    },
+    {
+      "name": "tripartite_final",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g04 --bin generate_tripartite_correspondence_audit",
+      "exit_code": 0
+    },
+    {
+      "name": "gap_final",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --bin generate_test_gap_catalog",
+      "exit_code": 0
+    }
+  ],
+  "remote_import_semantics": "remote_import_verified refers to integration into remote main. An unmerged branch is not a complete main import; remote branch verification is recorded separately in LGGR.",
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware",
+    "Real-exponential analytic realization"
+  ],
+  "local_gate_launcher": "Required commands were run directly; the local-gate launcher was unavailable.",
+  "known_repository_limit": "CONTRIBUTING documents build_dag --check as stale against the canonical DAG. No bulk graph rewrite was attempted."
+}

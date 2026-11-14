@@ -1,0 +1,27 @@
+# DER-9123: constructive ordered-field support
+
+Under a supplied Lean core linearly ordered field with explicit decidable comparison, 22 theorems establish constructive order conversions, signs of products and inverses, multiplication monotonicity, subtraction identities and exact product-difference quotient decompositions. Six named instances derive equality and strict-order decisions plus associative and commutative operations from those same assumptions. All 28 declarations exclude Classical.choice and sorryAx; actual logical axioms are at most propext and Quot.sound. Independent exact Rust checks cover 49 pairs, 343 triples, 2401 quadruples and 16807 quotient cases over seven rational inputs, including zero and negative boundary controls. Twenty-two altered theorem statements are checked for Lean rejection with a compiling original. This is generic host support motivated by LGGR Volume I F2, not yet a derivative, an interior-optimum theorem, an inhabited rational field adapter, or a construction of the real numbers. The field and its order laws are quantified supplied data, not derived from the initial mark. Quotient identities include zero denominators under the field inverse-zero convention and do not cancel division by zero. F2 remains incomplete; no LGGR deletion is enabled.
+
+## Source and placement
+
+LGGR Volume I F2 (section 7.1, source revision 5a132051a6ca5f44eed0d3e72c964d524b04208f) asserts the derivative of S=C(1-D) and a necessary condition at an interior optimum. Its archived Lean leaf proves an integer expression identity and rearranges a supplied zero expression. That is insufficient to establish differentiability or Fermat's theorem. Current remote Omega main 3a321bc8ac73828e20c49252af9baa6d4dfae227 has the discrete dual-number result DER-107; its smooth tier is explicitly open. This new module supplies generic constructive algebra for the missing analysis, without promoting that discrete result to a calculus proof.
+
+The module belongs in Omega's **Outside models and analysis** band. It is reusable ordered-field support; local/global verdicts do not enter its statements. OWE-01 records the supplied host dependency. There is no derivation edge from a finite counting or discrete Noether theorem because neither is used in this module.
+
+The [custody manifest](der_9123/evidence/source_custody.json) binds the unchanged paper, claim ledger, archived source leaf, pinned toolchain and active module. Original source proof terms will be reused in the final F2 claim module; they are not replaced or deleted here.
+
+## Derivation and assumptions
+
+The universally quantified type R supplies Field, LE, LT, LawfulOrderLT, IsLinearOrder, OrderedRing and DecidableLE. Order comparisons split by the explicit decision procedure. Product signs follow from strict multiplication positivity plus zero cases. Inverse positivity follows by contradiction from a positive element times a nonpositive inverse, contradicting 0<1 after valid nonzero cancellation. Product-difference and quotient identities use distributivity and commutativity. There is no classical tactic invocation.
+
+The [Lean module](../../../lean4/WitnessedDifference/ConstructiveOrderedField.lean) has 22 registered theorems: `le_of_not_le`, `lt_of_not_le`, `le_of_not_lt`, `lt_of_le_of_ne`, `not_lt_of_le`, `mul_nonneg`, `sub_mul`, `mul_sub`, `mul_le_right`, `mul_le_left`, `mul_nonpos_of_nonneg_of_nonpos`, `mul_nonpos_of_nonpos_of_nonneg`, `mul_nonneg_of_nonpos_of_nonpos`, `inv_pos`, `sub_add_sub_cancel`, `add_sub_add`, `product_sub`, `product_error`, `quotient_add`, `quotient_product_sub`, `sub_nonpos`, `neg_lt_neg`. The [receipt](der_9123/evidence/lean.json) records exact hashes and theorem dependencies. The [full types and instance audit](der_9123/evidence/theorem_types.txt) also covers decidableEq, decidableLT, addAssociative, addCommutative, mulAssociative and mulCommutative. The instances are not counted as extra theorems.
+
+## Executable evidence
+
+The [Rust suite](../../../code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs) implements normalized exact fractions independently in a private bounded test oracle. Its seven inputs are -2,-1,-1/2,0,1/2,1,2. It checks all applicable order/sign laws and all product/quotient decompositions, and exhibits failures when positivity or strictness premises are dropped. The zero inverse is explicitly zero; no nonzero cancellation is asserted at zero. Every arithmetic intermediate is within i128 on this fixed domain. This is independent numerical evidence and not an executable Lean-versus-Rust table comparison.
+
+The same suite compiles the original and all six instances, then checks 22 altered theorem statements, one for each theorem. Failed elaboration establishes rejection by the current proof, not universal mutation adequacy. [Execution receipt](../../../docs/gated_execution_receipts/test_constructive_ordered_field.json), [validation](der_9123/evidence/validation.json) and [author review](der_9123/evidence/author_review.md) record actual results and remaining limits.
+
+## Continuation
+
+Separate derivations must supply the rational quotient adapter, epsilon-delta calculus and the F2 activation-score theorem. This node alone does not finish F2, establish real completeness, prove stationarity sufficient, or discharge F3. All LGGR files and published artifacts remain preserved; deletion eligibility is false.

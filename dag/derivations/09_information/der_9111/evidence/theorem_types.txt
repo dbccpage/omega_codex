@@ -1,0 +1,95 @@
+WitnessedDifference.LggrIDecomposition.omega_egd_zdr_partition
+  (samples : List.{0} WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  Eq.{1}
+    (HAdd.hAdd.{0, 0, 0} (WitnessedDifference.EvaluatorGluingDefect.egd samples)
+      (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr samples))
+    (List.length.{0} samples)
+WitnessedDifference.LggrIDecomposition.source_decomposition_from_omega
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+      (HAdd.hAdd.{0, 0, 0}
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples)) ∧
+    Eq.{1}
+      (HAdd.hAdd.{0, 0, 0} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple samples))
+      (List.length.{0} samples)
+WitnessedDifference.LggrIDecomposition.source_subtraction_from_omega
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+    (HSub.hSub.{0, 0, 0} (List.length.{0} samples)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple samples))
+WitnessedDifference.LggrIDecomposition.source_count_bounds
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  LE.le.{0} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples) (List.length.{0} samples) ∧
+    LE.le.{0}
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+        (WitnessedDifference.LggrIZeroGate.Source.egdCount samples) ∧
+      LE.le.{0}
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples)
+          (WitnessedDifference.LggrIZeroGate.Source.egdCount samples) ∧
+        LE.le.{0}
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple samples)
+          (List.length.{0} samples)
+WitnessedDifference.LggrIDecomposition.empty_decomposition :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount List.nil.{0}) 0 ∧
+    Eq.{1}
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple List.nil.{0})
+        0 ∧
+      Eq.{1}
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple List.nil.{0})
+          0 ∧
+        Eq.{1}
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple List.nil.{0})
+          0
+WitnessedDifference.LggrIDecomposition.truncated_subtraction_is_insufficient :
+  Eq.{1} 0 (HSub.hSub.{0, 0, 0} 1 2) ∧ ¬Eq.{1} (HAdd.hAdd.{0, 0, 0} 0 2) 1
+WitnessedDifference.LggrIDecomposition.Source.pointwise_egd_iff_ngd_or_pgd
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.isEGDTriple t) Bool.true ↔
+    Eq.{1} (WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t) Bool.true ∨
+      Eq.{1} (WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple t) Bool.true
+WitnessedDifference.LggrIDecomposition.Source.egd_count_eq_ngd_plus_pgd
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+    (HAdd.hAdd.{0, 0, 0}
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))
+WitnessedDifference.LggrIDecomposition.Source.egd_zdr_count_partition
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1}
+    (HAdd.hAdd.{0, 0, 0} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple samples))
+    (List.length.{0} samples)
+WitnessedDifference.LggrIDecomposition.Source.egd_count_eq_length_minus_zdr_count
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+    (HSub.hSub.{0, 0, 0} (List.length.{0} samples)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple samples))
+WitnessedDifference.LggrIDecomposition.E7_egd_decomposition
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+      (HAdd.hAdd.{0, 0, 0}
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples)) ∧
+    Eq.{1}
+      (HAdd.hAdd.{0, 0, 0} (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple samples))
+      (List.length.{0} samples)

@@ -22,7 +22,7 @@ Three habits run through every chapter, and they are the point of the exercise.
 
 ## Architecture review checkpoint
 
-The [foundations-first review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md) traces 33 mathematical spine nodes across seven pinned repositories and records gaps between those results and Woland’s runtime mechanisms. The [claim ledger](atlas_claim_ledger.md#architecture-review-checkpoint) records the checkpoint’s scope and links its evidence. The duplicate inventory records source classifications for 1,790 of 3,360 candidate blob pairs, with 1,570 awaiting adjudication. [Latest source comparison batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#learning-proposals-immune-checks-and-provisional-custody)
+The [foundations-first review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md) traces 33 mathematical spine nodes across seven pinned repositories and records gaps between those results and Woland’s runtime mechanisms. The [claim ledger](atlas_claim_ledger.md#architecture-review-checkpoint) records the checkpoint’s scope and links its evidence. The duplicate inventory records source classifications for all 3,360 indexed candidate blob pairs. [Latest checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#disposition-of-the-renamed-lean-candidates) [LGGR development preflight](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-development-cohort-preflight) [Benchmark adapter preflight](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#benchmark-adapter-cost-and-checker-boundaries) [Woland transport replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-offline-transport-replay) [RSI and Bell package custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#rsi-and-bell-package-custody) [Quorum transcript](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#quorum-transcript-and-target-recovery) [Codex–TFQ anchor audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#codex-and-tfq-proof-and-check-anchors) [Earlier-pin audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin) [PFP ablation identification](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#what-the-offline-ablation-can-measure) [Benchmark assignment freeze](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#freeze-the-benchmark-assignment) [H3 statement locks](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-locks-for-h3) [H3 statement-type replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-type-replay) [Minimum re-review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minimum-re-review-at-fixed-input-views) [Markdown claim and custody crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#markdown-claim-and-custody-crosswalk) [Operad skill audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-skill-corpus-and-host-projections) [Operad rename lineage](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-skill-lineage-through-the-pfp-rename) [Later Operad edits](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-edits-after-the-pfp-rename) [Operad import tree](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-divergence-from-the-shared-import-tree) [Operad patterns and rules](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-pattern-and-rule-ancestry) [Operad receipt custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-receipt-custody-and-predecessor-manifests) [Operad catalog bindings](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-catalog-bindings-and-skill-identity) [LGGR paper custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-paper-and-release-custody) [LGGR cross-paper wording](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#shared-paper-wording-across-distinct-lggr-packages) [PCIV documentation editions](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pciv-documentation-and-educational-editions) [PFP document and challenge custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-document-imports-and-tower-challenge-identity) [PFP education custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-educational-encyclopedia-and-lean-custody) [Density-lift release custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#density-lift-release-custody-and-lean-censuses) [Institutions paper and WDP custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#institutions-paper-wording-and-wdp-source-custody) [Contract Markdown custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#contract-markdown-custody-and-packet-routing) [Rust contract admission](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#rust-contract-crate-admission-comparison) [Challenge package custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#challenge-package-identity-and-checker-custody)
 
 ## The story in brief
 
@@ -1521,6 +1521,8 @@ Once the successor has its own replayed recheck, that result controls the verdic
 
 Woland selects the newest eligible recheck by replaying each candidate observation against its historical prefix and the continuations effective there. A blocked matching pair is eligible. A later continuation cannot rebind an earlier observation [DER-370].
 
+Only the selected pair determines the verdict. A stale acceptance takes precedence over blocking. For a current unblocked pair, receipt binding and the final manifest determine whether the exit status can decide [DER-371].
+
 #### Machines, codes and replay binding
 
 The extension to machines is an operational specification with finite obstructions, and it disclaims Turing completeness, any halting or Rice statement and any P versus NP statement [DER-190]. A direct machine with a declared halt state halts in one step exactly when its configuration is in that state. A machine encoded as a halt token followed by one five-token frame per rule decodes back to itself, so the encoder is injective, with length
@@ -1608,7 +1610,7 @@ Nothing in these bands is forced in the spine's sense, because none of them is a
 
 Admitted throughout is the host [OWE-01]. The ledger band also uses the cost, retention, multiplicity, family and dynamics admissions [OWE-03, OWE-04]. The governance band supplies its no-decider premise and the ScopedSound hypothesis as inputs [DER-189, DER-123]. The analysis band admits the reading of integer statements as rational ones and treats continuum numbers as host values [DER-194, DER-179].
 
-Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 16 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
+Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 17 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
 
 ### Where these bands touch the ladder
 
@@ -2190,9 +2192,121 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-367 · Woland final-candidate verdict refinement](atlas_claim_ledger.md#der-367) | DERIVED | Authority and receipts | Yes |
 | [DER-368 · Woland acceptance-successor verdict refinement](atlas_claim_ledger.md#der-368) | DERIVED | Authority and receipts | Yes |
 | [DER-369 · Woland successor recheck verdict](atlas_claim_ledger.md#der-369) | DERIVED | Authority and receipts | Yes |
+| [DER-9101 · LGGR I C1: evaluated kernel composition on independent complete finite corpora](atlas_claim_ledger.md#der-9101) | DERIVED | Information | Yes |
+| [DER-9102 · LGGR I D2: defect-corrected kernel identity on independent finite corpora](atlas_claim_ledger.md#der-9102) | DERIVED | Information | Yes |
+| [DER-9103 · LGGR I D3: four-term correction for evaluator and weight gluing failures](atlas_claim_ledger.md#der-9103) | DERIVED | Information | Yes |
+| [DER-9104 · LGGR I D4: cancellation retains nonzero pointwise defects](atlas_claim_ledger.md#der-9104) | DERIVED | Information | Yes |
+| [DER-9105 · LGGR I E1: exact sample rates and kernel-error normalization](atlas_claim_ledger.md#der-9105) | DERIVED | Information | Yes |
+| [DER-9106 · LGGR I E2: pass-count gap equals the signed defect sum](atlas_claim_ledger.md#der-9106) | DERIVED | Information | Yes |
+| [DER-9107 · LGGR I E3: local-pass count does not determine global, NGD or signed counts](atlas_claim_ledger.md#der-9107) | DERIVED | Information | Yes |
+| [DER-9108 · LGGR I E4: the local-only quotient cannot carry global verdict or signed defect](atlas_claim_ledger.md#der-9108) | DERIVED | Information | Yes |
+| [DER-9109 · LGGR I E5: exact arithmetic and Boolean defect normal forms](atlas_claim_ledger.md#der-9109) | DERIVED | Information | Yes |
+| [DER-9110 · LGGR I E6: exact arbitrary-list EGD zero gate](atlas_claim_ledger.md#der-9110) | DERIVED | Information | Yes |
+| [DER-9111 · LGGR I E7: exact arbitrary-list EGD decomposition](atlas_claim_ledger.md#der-9111) | DERIVED | Information | Yes |
+| [DER-9112 · LGGR I E8: exact arbitrary-list signed defect balance](atlas_claim_ledger.md#der-9112) | DERIVED | Information | Yes |
+| [DER-9113 · LGGR I E9: exact two-rate dashboard counterexample](atlas_claim_ledger.md#der-9113) | DERIVED | Information | Yes |
+| [DER-9114 · LGGR I E10: exact defect moment reconstruction](atlas_claim_ledger.md#der-9114) | DERIVED | Information | Yes |
+| [DER-9115 · LGGR I E11: NGD exposure decomposition and local-pass bound](atlas_claim_ledger.md#der-9115) | DERIVED | Information | Yes |
+| [DER-9116 · LGGR I E12: full defect packet through the diagnostic quotient](atlas_claim_ledger.md#der-9116) | DERIVED | Information | Yes |
+| [DER-9117 · LGGR I E13: full defect packet does not determine either verdict](atlas_claim_ledger.md#der-9117) | DERIVED | Information | Yes |
+| [DER-9118 · LGGR I E14: full packet plus either verdict reconstructs the dashboard](atlas_claim_ledger.md#der-9118) | DERIVED | Information | Yes |
+| [DER-9119 · LGGR I E15: exact defect-kind normal form and verdict reconstruction](atlas_claim_ledger.md#der-9119) | DERIVED | Information | Yes |
+| [DER-9120 · LGGR I E16: no Boolean key and the exact four-class diagnostic quotient](atlas_claim_ledger.md#der-9120) | DERIVED | Information | Yes |
+| [DER-9121 · LGGR I E17: exact carrier-kernel quotient and induced readout transport](atlas_claim_ledger.md#der-9121) | DERIVED | Distinction | Yes |
+| [DER-9122 · LGGR I E18: global-failure partition and exact source count transport](atlas_claim_ledger.md#der-9122) | DERIVED | Information | Yes |
 | [DER-370 · Woland newest replay pair across successors](atlas_claim_ledger.md#der-370) | DERIVED | Authority and receipts | Yes |
+| [DER-371 · Woland verdict from the selected recheck](atlas_claim_ledger.md#der-371) | DERIVED | Authority and receipts | Yes |
+| [DER-9123 · Constructive ordered-field support: explicit comparison and exact product differences](atlas_claim_ledger.md#der-9123) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
 
 The [paper and DOI inventory](atlas_change_log.md#papers-and-doi-inventory) links to the sources and publication metadata present in this checkout.
+
+LGGR I C1 now has [independent-corpus composition](../dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md) at [DER-9101](atlas_claim_ledger.md#der-9101). The source G1 equivalence and existing Omega sum proofs are reused. A complete duplicate-free independent path corpus is reindexed by the dependent boundary decomposition before separate G2/G3 factorization. Exact integer/rational Rust comparisons and explicit refusals accompany the conditional theorem; the real-exponential instance and publication-package migration remain separate.
+
+LGGR I D2 now has [defect-corrected composition](../dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md) at [DER-9102](atlas_claim_ledger.md#der-9102). The original grouped-list proof is retained, and C1 supplies the independent-corpus bridge. G1/G2 imply global = local products + signed weighted evaluator residual without G3. The proofs and exact Rust/Lean comparisons retain cancelling and zero-weight defects. Real-exponential realization, empirical completeness and full publication migration remain separate.
+
+LGGR I D3 adds [four-term correction](../dag/derivations/09_information/der_9103_lggr_i_d3_full_residual.md) at [DER-9103](atlas_claim_ledger.md#der-9103): local products plus evaluator, weight and interaction residuals. Neither G2 nor G3 is assumed. The source expansion is retained, C1 reindexes independent corpora, and exact Rust/Lean execution distinguishes all terms even under cancellation. Analytic realization and empirical corpus adequacy remain separate.
+
+### LGGR I D4: signed cancellation retains defects
+
+The two published traces have defects -1 and +1. Their signed total is zero, yet both defects remain nonzero. The exact D4 conclusion is projected from Omega's existing cancellation countermodel [DER-162, DER-9104], using the byte-preserved source arithmetic [DER-365]. Rust retains the pointwise defects separately from the signed and weighted totals; 1600 actual Lean comparisons cover ordered Boolean pairs and five rational weights. The result refutes an implication about supplied verdicts, without asserting semantic adequacy. Both editions of the published root source remain preserved, and no LGGR deletion is eligible.
+
+### LGGR I E1: exact rates and kernel-error denominators
+
+The [E1 derivation](../dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md) connects all named sample rates, conditional NGD and kernel-error definitions [DER-9105]. It reuses the evaluator partition and count identities [DER-162], the preserved source arithmetic [DER-365] and existing constructive rational quotient [TFQ-0617]. Undefined conditional rates and zero normalization denominators remain explicit. The deprecated pass-rate-gap alias is distinguished from weighted kernel RKE. Actual Lean/Rust comparisons cover 4681 samples, 245 scalar cases and 2205 mode decisions; exponential realization, supplied-tag authenticity and empirical adequacy remain separate. The paper remains unchanged.
+
+### LGGR I E2: pass-count gap and signed defect sum
+
+The [E2 derivation](../dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md) carries the full published integer count identity [DER-9106]. Source counters and map-sums are matched to the existing Omega count-gap proof [DER-162] using the existing source bridge [DER-9105]. Empty samples remain valid, duplicate occurrences count separately and negative gaps are retained. Independent Rust and actual Lean agree on 37449 lists, with seven corrupted-table challenges and eight rejected Lean mutations. Supplied verdicts do not establish evaluator adequacy. The published paper is unchanged.
+
+### LGGR I E3: the complete local-dashboard counterexample
+
+The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md) preserves the exact published singleton pair and all five conclusions [DER-9107]. Equal local counts and lengths coexist with different global counts, NGD counts and signed sums. The current Omega common-prefix witness [DER-162] is explicitly related, while source proofs and existing E1/E2 bridges [DER-9105, DER-9106] retain the full claim. Actual Lean/Rust checks cover 5329 pairs, including partial collisions where some outputs agree. This does not establish evaluator adequacy. The paper remains unchanged.
+
+## LGGR Volume I E4 quotient import
+
+[DER-9108](atlas_claim_ledger.md#der-9108) retains the exact local-dashboard kernel and its complete source proofs. Explicit inverse quotient maps connect it to current Omega; both global and signed readouts fail to descend while the local readout descends. See the [derivation](../dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md), [claim ledger](atlas_claim_ledger.md) and [evidence](../dag/derivations/09_information/der_9108/evidence/validation.json). The published paper is unchanged and no LGGR deletion is eligible.
+
+## LGGR Volume I E5 normal forms
+
+[DER-9109](atlas_claim_ledger.md#der-9109) retains the complete source proof and derives all three arithmetic iff statements through current Omega Boolean predicates. It also reuses the existing signed partition and zero-defect proofs. See the [derivation](../dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md), [claim ledger](atlas_claim_ledger.md) and [evidence](../dag/derivations/09_information/der_9109/evidence/validation.json). The published paper is unchanged; no LGGR deletion is eligible.
+
+## LGGR I E6: arbitrary-list zero gate
+
+[DER-9110](atlas_claim_ledger.md#der-9110) derives the exact source zero-count iff all-ZDR condition through current Omega for every finite list, including empty and repeated inputs. The source classical proof is preserved and separately audited; its active statement is derived constructively, with four other source proofs and the root delegation reused. Actual Lean/Rust agreement on 37,449 lists and mutation checks remain distinct from the arbitrary-list theorem. [Derivation and limits](../dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md).
+
+## LGGR I E7: arbitrary-list decomposition
+
+[DER-9111](atlas_claim_ledger.md#der-9111) derives both exact source additive count identities through current Omega for every finite list, including empty and repeated inputs. All original proofs remain preserved and audited; two active proof terms reuse the constructive Omega identities. Checked Rust arithmetic and actual Lean comparison reuse the E6 fixture of 37,449 lists. The guarded complement and count bounds are distinct from a truncated-subtraction check on arbitrary supplied counts. [Derivation and limits](../dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md).
+
+## LGGR I E8: arbitrary-list signed balance
+
+[DER-9112](atlas_claim_ledger.md#der-9112) derives the exact source signed PGD-minus-NGD identity through current Omega for every finite list. All ten original proofs remain preserved; eight proof terms are reused unchanged and two unchanged statements reuse constructive Omega/E2 proofs. Boolean Rust class counts are checked independently of signed sums; actual paired Lean replay reuses E2/E6 fixtures across 37,449 lists. Cancellation, negative values, duplicate occurrences and the count-balance iff are retained. [Derivation and limits](../dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md).
+
+## LGGR I E9: exact two-rate dashboard counterexample
+
+[DER-9113](atlas_claim_ledger.md#der-9113) retains the exact ordered clean/cancelling lists and all eight published conclusions. Nine axiom-free declarations reuse the full source proofs and Omega's identical witness in reversed order. Actual Lean/Rust checks compare eight numerical fields for 73 lists before all eight conclusions on 5,329 pairs. Equal normalized rates are asserted at the common positive length-two source witness; empty-list checks concern counts. [Derivation and limits](../dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md).
+
+## LGGR Volume I E10: defect moment reconstruction
+
+[DER-9114](atlas_claim_ledger.md#der-9114) retains the two signed moment identities and both source uniqueness statements for arbitrary finite lists. All four leaf proof terms and the complete root delegation are reused unchanged with constructive E7/E8 dependencies; current Omega moment identities are also explicitly transported. Nine active declarations use only propext and Quot.sound. Guarded Rust recovery is checked against 822 independent partition packets and actual Lean source/Omega execution on 37,449 lists, using the preserved E6 occurrence table. Sample length is required for ZDR; parity and signed bounds are explicit. [Derivation and evidence](../dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md).
+
+## LGGR Volume I E11: NGD exposure bound
+
+[DER-9115](atlas_claim_ledger.md#der-9115) retains the complete source local = LGG + NGD decomposition, NGD bound and zero/positive exposure implications. Four leaf proofs and the root delegation are reused unchanged; one exact-statement induction is made constructive while its original remains preserved. The existing Omega bound and exact LGG maps are reused. Nine active declarations and actual Lean/Rust replay on 37,449 lists are connected to the [derivation and evidence](../dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md). Zero local exposure leaves the conditional rate undefined; arithmetic admission alone does not identify the actual traces.
+
+## LGGR Volume I E12: full packet through the diagnostic quotient
+
+[DER-9116](atlas_claim_ledger.md#der-9116) carries all five source claims and the full root through explicit source/Omega packet and quotient correspondence. The existing Omega classifier and generic descent/uniqueness proofs support actual full-packet factors and inverse quotient maps. All source definitions, the existential proof and root delegation are retained; four finite proofs keep their exact statements with constructive replacements, while the full original leaf is replayed historically. Twenty-one active declarations and actual Lean/Rust checks of eight packets, 64 pairs and 256 Boolean readouts are connected in the [derivation and evidence](../dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md). Factorability alone is distinct from truth on the traces, and packet equality is coarser than the four-class diagnostic dashboard.
+
+## LGGR Volume I E13: packet non-sufficiency
+
+[DER-9117](atlas_claim_ledger.md#der-9117) retains the exact 111/000 witness: all five packet fields agree while both absolute verdicts differ. Four source leaf proofs and the root are reused unchanged; one proof keeps its statement with a constructive replacement and historical replay. Full-packet bridges reuse current Omega delta witnesses and kind equivalence. Sixteen active declarations, exhaustive finite Rust checks and actual Lean execution support the [derivation and evidence](../dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md). The source local_pass_count name denotes a Boolean verdict here; no general list-count or empirical sufficiency claim is imported.
+
+## LGGR Volume I E14: one-bit reconstruction
+
+[DER-9118](atlas_claim_ledger.md#der-9118) retains both full packet/bit equivalences, both reconstruction implications and both quotient factors, plus the published root. Four leaf proof terms and the root are unchanged; two finite equivalence proofs keep their statements with constructive replacements and historical replay. Existing Omega reconstruction and diagnostic equivalence proofs are connected through explicit packet/bit adapters and actual quotient factors. Twenty-three active declarations and independent Rust/Lean checks of 8,192 packet/bit inputs in both directions support the [derivation and evidence](../dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md). Malformed packets and incompatible bits are refused; the result assumes supplied Boolean verdicts.
+
+## LGGR Volume I E15: defect-kind normal form
+
+[DER-9119](atlas_claim_ledger.md#der-9119) retains the full packet/kind equivalence, both kind/verdict diagnostic equivalences, both reconstruction directions and both quotient factors, plus the root. Four leaf proofs and the root are unchanged; three finite proofs are adapted constructively with original replay. Explicit inverse enum maps, existing Omega proofs and actual quotient factors connect all source claims. Twenty-nine active declarations and independent Rust/Lean checks support the [derivation and evidence](../dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md). The three packet classes remain distinct from four absolute diagnostic classes.
+
+## LGGR Volume I E16: Boolean key obstruction
+
+[DER-9120](atlas_claim_ledger.md#der-9120) retains all three source statements and the root, reuses existing Omega key impossibility and exactness proofs, and gives inverse functions between the actual diagnostic quotient and Fin 4. Nineteen active declarations, exhaustive Rust key checks and actual Lean quotient execution support the [derivation and evidence](../dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md). The unchanged published ledger’s “three-class” wording is explicitly corrected: three distinct witnesses suffice to rule out Bool, while the diagnostic quotient has four classes.
+
+## LGGR Volume I E17: carrier-kernel quotient
+
+[DER-9121](atlas_claim_ledger.md#der-9121) belongs on rung R2: generic carrier equality, quotient class equality and induced readout transport follow through existing Omega zero-equivalence machinery. Exact source definitions, two source proof texts and both published E17 declarations are retained. Actual inverse quotient maps, faithful realized keys and unique readout factors are checked, including empty/singleton carriers and unused codomain values. Twenty-six declarations and exhaustive Rust/Lean comparison of 499 projections support the [derivation and evidence](../dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md). The legacy alias is a collision-relation statement; verdict impossibility remains I1.
+
+## LGGR Volume I E18: global-failure partition
+
+[DER-9122](atlas_claim_ledger.md#der-9122) connects the unchanged source count partition to existing Omega proofs through exact predicate/count adapters. Fourteen declarations and actual Rust/Lean checks on 37,449 ordered lists support the [derivation and evidence](../dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md). The empty-list theorem and the stricter historical report/helper API are recorded separately.
+
+## LGGR Volume I F1: open empirical assessment
+
+F1 remains **EMPIRICAL_OPEN**. Its published prospective protocol includes no benchmark run, and the assessed current remote Omega results do not establish held-out predictive improvement. The [source assessment](../dag/derivations/archive_review/lggr_volume_i_f1/assessment.md) preserves all eight protocol requirements, related finite results, missing evidence and the same-trace target-leakage boundary. The [DAG review checkpoint](../dag/derivation_dag.json) records this assessment without adding a DERIVED node. No Lean proof or Rust experiment result is claimed; LGGR deletion remains disabled.
+
+The ordered-field support for LGGR Volume I F2 is a generic analysis prerequisite [DER-9123]. Its 22 lemmas and six instances use explicitly supplied field/order laws and decidable comparison, without classical choice. Exact rational Rust checks and source-bound proof receipts accompany it. It belongs to Outside models and analysis; the derivative and interior-optimum claim remain pending separate derivations. See [the derivation](../dag/derivations/09_information/der_9123_constructive_ordered_field.md).

@@ -1,0 +1,267 @@
+@WitnessedDifference.LggrIFullResidual.Source.pointwise_full_defect_expansion : ∀ {α : Type}
+  (localEval deltaEval localWeight deltaWeight : α → Int) (p : α),
+  Eq.{1}
+    (WitnessedDifference.LggrIFullResidual.Source.correctedCompositeContribution localEval deltaEval localWeight
+      deltaWeight p)
+    (WitnessedDifference.LggrIFullResidual.Source.fullyCorrectedExpansion localEval deltaEval localWeight deltaWeight p)
+'WitnessedDifference.LggrIFullResidual.Source.pointwise_full_defect_expansion' depends on axioms: [propext]
+@WitnessedDifference.LggrIFullResidual.Source.fully_corrected_kernel_identity : ∀ {α : Type}
+  (rows : List.{0} (List.{0} α)) (localEval deltaEval localWeight deltaWeight : α → Int),
+  Eq.{1}
+    (WitnessedDifference.LggrIEvaluatorResidual.Source.flatKernel rows
+      (WitnessedDifference.LggrIFullResidual.Source.correctedCompositeContribution localEval deltaEval localWeight
+        deltaWeight))
+    (WitnessedDifference.LggrIEvaluatorResidual.Source.flatKernel rows
+      (WitnessedDifference.LggrIFullResidual.Source.fullyCorrectedExpansion localEval deltaEval localWeight
+        deltaWeight))
+'WitnessedDifference.LggrIFullResidual.Source.fully_corrected_kernel_identity' depends on axioms: [propext]
+WitnessedDifference.LggrIFullResidual.weight_reconstruct : ∀ (wg wr wl : Int),
+  Eq.{1} (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} wr wl) (WitnessedDifference.LggrIFullResidual.weightDefect wg wr wl))
+    wg
+'WitnessedDifference.LggrIFullResidual.weight_reconstruct' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.LggrIFullResidual.pointwise_four_term : ∀ (eg er el : Bool) (wg wr wl : Int),
+  Eq.{1} (WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps eg wg)
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0}
+        (HAdd.hAdd.{0, 0, 0}
+          (HMul.hMul.{0, 0, 0}
+            (WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps er wr)
+            (WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps el wl))
+          (HMul.hMul.{0, 0, 0} (WitnessedDifference.LggrIEvaluatorResidual.defect eg er el)
+            (HMul.hMul.{0, 0, 0} wr wl)))
+        (HMul.hMul.{0, 0, 0} (WitnessedDifference.LggrIEvaluatorResidual.bit (er && el))
+          (WitnessedDifference.LggrIFullResidual.weightDefect wg wr wl)))
+      (HMul.hMul.{0, 0, 0} (WitnessedDifference.LggrIEvaluatorResidual.defect eg er el)
+        (WitnessedDifference.LggrIFullResidual.weightDefect wg wr wl)))
+'WitnessedDifference.LggrIFullResidual.pointwise_four_term' depends on axioms: [propext, Quot.sound.{u}]
+@WitnessedDifference.LggrIFullResidual.carrier_weight_reconstruct : ∀ {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier.{0} A) (neg : A → A),
+  (∀ (w : A),
+      Eq.{1} (WitnessedDifference.PathSum.AmpCarrier.add.{0} C w (neg w))
+        (WitnessedDifference.PathSum.AmpCarrier.zero.{0} C)) →
+    ∀ (wg product : A),
+      Eq.{1}
+        (WitnessedDifference.PathSum.AmpCarrier.add.{0} C product
+          (WitnessedDifference.LggrIFullResidual.carrierWeightDefect C neg wg product))
+        wg
+'WitnessedDifference.LggrIFullResidual.carrier_weight_reconstruct' does not depend on any axioms
+@WitnessedDifference.LggrIFullResidual.evaluated_add : ∀ {A : Type} (C : WitnessedDifference.PathSum.AmpCarrier.{0} A)
+  (e : Bool) (x y : A),
+  Eq.{1}
+    (WitnessedDifference.LggrIKernelComposition.evaluated C e (WitnessedDifference.PathSum.AmpCarrier.add.{0} C x y))
+    (WitnessedDifference.PathSum.AmpCarrier.add.{0} C (WitnessedDifference.LggrIKernelComposition.evaluated C e x)
+      (WitnessedDifference.LggrIKernelComposition.evaluated C e y))
+'WitnessedDifference.LggrIFullResidual.evaluated_add' depends on axioms: [propext]
+@WitnessedDifference.LggrIFullResidual.pointwise_four_term_carrier : ∀ {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier.{0} A) (neg : A → A),
+  (∀ (w : A),
+      Eq.{1} (WitnessedDifference.PathSum.AmpCarrier.add.{0} C w (neg w))
+        (WitnessedDifference.PathSum.AmpCarrier.zero.{0} C)) →
+    ∀ (eg er el : Bool) (wg wr wl : A),
+      Eq.{1} (WitnessedDifference.LggrIKernelComposition.evaluated C eg wg)
+        (WitnessedDifference.PathSum.AmpCarrier.add.{0} C
+          (WitnessedDifference.PathSum.AmpCarrier.add.{0} C
+            (WitnessedDifference.PathSum.AmpCarrier.add.{0} C
+              (WitnessedDifference.PathAction.PhaseCarrier.mul.{0}
+                (WitnessedDifference.PathSum.AmpCarrier.toPhaseCarrier.{0} C)
+                (WitnessedDifference.LggrIKernelComposition.evaluated C er wr)
+                (WitnessedDifference.LggrIKernelComposition.evaluated C el wl))
+              (WitnessedDifference.LggrIEvaluatorResidual.weightedResidual C neg eg (er && el)
+                (WitnessedDifference.PathAction.PhaseCarrier.mul.{0}
+                  (WitnessedDifference.PathSum.AmpCarrier.toPhaseCarrier.{0} C) wr wl)))
+            (WitnessedDifference.LggrIKernelComposition.evaluated C (er && el)
+              (WitnessedDifference.LggrIFullResidual.carrierWeightDefect C neg wg
+                (WitnessedDifference.PathAction.PhaseCarrier.mul.{0}
+                  (WitnessedDifference.PathSum.AmpCarrier.toPhaseCarrier.{0} C) wr wl))))
+          (WitnessedDifference.LggrIEvaluatorResidual.weightedResidual C neg eg (er && el)
+            (WitnessedDifference.LggrIFullResidual.carrierWeightDefect C neg wg
+              (WitnessedDifference.PathAction.PhaseCarrier.mul.{0}
+                (WitnessedDifference.PathSum.AmpCarrier.toPhaseCarrier.{0} C) wr wl))))
+'WitnessedDifference.LggrIFullResidual.pointwise_four_term_carrier' depends on axioms: [propext]
+WitnessedDifference.LggrIFullResidual.carrier_weight_int : ∀ (wg wr wl : Int),
+  Eq.{1}
+    (WitnessedDifference.LggrIFullResidual.carrierWeightDefect WitnessedDifference.PathSum.intAmps
+      (fun x => Neg.neg.{0} x) wg (HMul.hMul.{0, 0, 0} wr wl))
+    (WitnessedDifference.LggrIFullResidual.weightDefect wg wr wl)
+'WitnessedDifference.LggrIFullResidual.carrier_weight_int' depends on axioms: [propext]
+@WitnessedDifference.LggrIFullResidual.D3_fully_corrected_independent_kernel : ∀ {State Boundary : Type}
+  {toState : Boundary → State} {a c : State} {Path : State → State → Type} [DecidableEq.{1} (Path a c)]
+  (g1 : WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path)
+  (global : WitnessedDifference.LggrIKernelComposition.Corpus.{0} (Path a c))
+  (bs : WitnessedDifference.LggrIKernelComposition.Corpus.{0} Boundary)
+  (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus.{0} (Path (toState b) c))
+  (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus.{0} (Path a (toState b)))
+  (wg : Path a c → Int) (wr : (b : Boundary) → Path (toState b) c → Int)
+  (wl : (b : Boundary) → Path a (toState b) → Int) (eg : Path a c → Bool)
+  (er : (b : Boundary) → Path (toState b) c → Bool) (el : (b : Boundary) → Path a (toState b) → Bool),
+  Eq.{1}
+    (WitnessedDifference.PathSum.sum.{0, 0} WitnessedDifference.PathSum.intAmps
+      (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0} global) fun p =>
+      WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps (eg p) (wg p))
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0}
+        (HAdd.hAdd.{0, 0, 0}
+          (WitnessedDifference.PathSum.sum.{0, 0} WitnessedDifference.PathSum.intAmps
+            (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0} bs) fun b =>
+            HMul.hMul.{0, 0, 0}
+              (WitnessedDifference.PathSum.sum.{0, 0} WitnessedDifference.PathSum.intAmps
+                (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0} (rights b)) fun r =>
+                WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps (er b r)
+                  (wr b r))
+              (WitnessedDifference.PathSum.sum.{0, 0} WitnessedDifference.PathSum.intAmps
+                (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0} (lefts b)) fun l =>
+                WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps (el b l)
+                  (wl b l)))
+          (WitnessedDifference.PathSum.sum.{0, 0} WitnessedDifference.PathSum.intAmps
+            (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0}
+              (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts))
+            fun p =>
+            HMul.hMul.{0, 0, 0}
+              (WitnessedDifference.LggrIEvaluatorResidual.defect
+                (eg (g1.concat (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+                (er (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)))
+                (el (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+              (HMul.hMul.{0, 0, 0} (wr (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)))
+                (wl (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))))
+        (WitnessedDifference.PathSum.sum.{0, 0} WitnessedDifference.PathSum.intAmps
+          (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0}
+            (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts))
+          fun p =>
+          HMul.hMul.{0, 0, 0}
+            (WitnessedDifference.LggrIEvaluatorResidual.bit
+              (er (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) &&
+                el (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+            (WitnessedDifference.LggrIFullResidual.weightDefect
+              (wg (g1.concat (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+              (wr (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)))
+              (wl (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))))
+      (WitnessedDifference.PathSum.sum.{0, 0} WitnessedDifference.PathSum.intAmps
+        (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0}
+          (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts))
+        fun p =>
+        HMul.hMul.{0, 0, 0}
+          (WitnessedDifference.LggrIEvaluatorResidual.defect
+            (eg (g1.concat (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+            (er (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)))
+            (el (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+          (WitnessedDifference.LggrIFullResidual.weightDefect
+            (wg (g1.concat (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+            (wr (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)))
+            (wl (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))))
+'WitnessedDifference.LggrIFullResidual.D3_fully_corrected_independent_kernel' depends on axioms: [propext,
+ Quot.sound.{u}]
+@WitnessedDifference.LggrIFullResidual.D3_fully_corrected_over_carrier : ∀ {State Boundary : Type}
+  {toState : Boundary → State} {a c : State} {Path : State → State → Type} {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier.{0} A) (neg : A → A),
+  (∀ (w : A),
+      Eq.{1} (WitnessedDifference.PathSum.AmpCarrier.add.{0} C w (neg w))
+        (WitnessedDifference.PathSum.AmpCarrier.zero.{0} C)) →
+    ∀ [DecidableEq.{1} (Path a c)]
+      (g1 : WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path)
+      (global : WitnessedDifference.LggrIKernelComposition.Corpus.{0} (Path a c))
+      (bs : WitnessedDifference.LggrIKernelComposition.Corpus.{0} Boundary)
+      (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus.{0} (Path (toState b) c))
+      (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus.{0} (Path a (toState b)))
+      (wg : Path a c → A) (wr : (b : Boundary) → Path (toState b) c → A) (wl : (b : Boundary) → Path a (toState b) → A)
+      (eg : Path a c → Bool) (er : (b : Boundary) → Path (toState b) c → Bool)
+      (el : (b : Boundary) → Path a (toState b) → Bool),
+      Eq.{1}
+        (WitnessedDifference.PathSum.sum.{0, 0} C (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0} global)
+          fun p => WitnessedDifference.LggrIKernelComposition.evaluated C (eg p) (wg p))
+        (WitnessedDifference.PathSum.AmpCarrier.add.{0} C
+          (WitnessedDifference.PathSum.AmpCarrier.add.{0} C
+            (WitnessedDifference.PathSum.AmpCarrier.add.{0} C
+              (WitnessedDifference.PathSum.sum.{0, 0} C (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0} bs)
+                fun b =>
+                WitnessedDifference.PathAction.PhaseCarrier.mul.{0}
+                  (WitnessedDifference.PathSum.AmpCarrier.toPhaseCarrier.{0} C)
+                  (WitnessedDifference.PathSum.sum.{0, 0} C
+                    (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0} (rights b)) fun r =>
+                    WitnessedDifference.LggrIKernelComposition.evaluated C (er b r) (wr b r))
+                  (WitnessedDifference.PathSum.sum.{0, 0} C
+                    (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0} (lefts b)) fun l =>
+                    WitnessedDifference.LggrIKernelComposition.evaluated C (el b l) (wl b l)))
+              (WitnessedDifference.PathSum.sum.{0, 0} C
+                (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0}
+                  (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts))
+                fun p =>
+                WitnessedDifference.LggrIEvaluatorResidual.weightedResidual C neg
+                  (eg (g1.concat (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+                  (er (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) &&
+                    el (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p)))
+                  (WitnessedDifference.PathAction.PhaseCarrier.mul.{0}
+                    (WitnessedDifference.PathSum.AmpCarrier.toPhaseCarrier.{0} C)
+                    (wr (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)))
+                    (wl (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))))
+            (WitnessedDifference.PathSum.sum.{0, 0} C
+              (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0}
+                (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts))
+              fun p =>
+              WitnessedDifference.LggrIKernelComposition.evaluated C
+                (er (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) &&
+                  el (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p)))
+                (WitnessedDifference.LggrIFullResidual.carrierWeightDefect C neg
+                  (wg (g1.concat (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+                  (WitnessedDifference.PathAction.PhaseCarrier.mul.{0}
+                    (WitnessedDifference.PathSum.AmpCarrier.toPhaseCarrier.{0} C)
+                    (wr (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)))
+                    (wl (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p)))))))
+          (WitnessedDifference.PathSum.sum.{0, 0} C
+            (WitnessedDifference.LggrIKernelComposition.Corpus.items.{0}
+              (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts))
+            fun p =>
+            WitnessedDifference.LggrIEvaluatorResidual.weightedResidual C neg
+              (eg (g1.concat (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+              (er (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) &&
+                el (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p)))
+              (WitnessedDifference.LggrIFullResidual.carrierWeightDefect C neg
+                (wg (g1.concat (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p))))
+                (WitnessedDifference.PathAction.PhaseCarrier.mul.{0}
+                  (WitnessedDifference.PathSum.AmpCarrier.toPhaseCarrier.{0} C)
+                  (wr (Sigma.fst.{0, 0} p) (Prod.fst.{0, 0} (Sigma.snd.{0, 0} p)))
+                  (wl (Sigma.fst.{0, 0} p) (Prod.snd.{0, 0} (Sigma.snd.{0, 0} p)))))))
+'WitnessedDifference.LggrIFullResidual.D3_fully_corrected_over_carrier' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.LggrIFullResidual.Example.g2_fails : Ne.{1}
+  (WitnessedDifference.LggrIFullResidual.Example.fullWeight
+    (WitnessedDifference.LggrIKernelComposition.Example.g1.concat false false))
+  (HMul.hMul.{0, 0, 0} (WitnessedDifference.LggrIKernelComposition.Example.wr false false)
+    (WitnessedDifference.LggrIKernelComposition.Example.wl false false))
+'WitnessedDifference.LggrIFullResidual.Example.g2_fails' depends on axioms: [propext]
+WitnessedDifference.LggrIFullResidual.Example.g3_fails : Ne.{1}
+  (WitnessedDifference.LggrIFullResidual.Example.globalPass
+    (WitnessedDifference.LggrIKernelComposition.Example.g1.concat false false))
+  (true && true)
+'WitnessedDifference.LggrIFullResidual.Example.g3_fails' depends on axioms: [propext]
+WitnessedDifference.LggrIFullResidual.Example.example_four_term_identity : Eq.{1}
+  WitnessedDifference.LggrIFullResidual.Example.globalTotal
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0} WitnessedDifference.LggrIFullResidual.Example.localTotal
+        WitnessedDifference.LggrIFullResidual.Example.evalResidual)
+      WitnessedDifference.LggrIFullResidual.Example.weightResidual)
+    WitnessedDifference.LggrIFullResidual.Example.crossResidual)
+'WitnessedDifference.LggrIFullResidual.Example.example_four_term_identity' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.LggrIFullResidual.Example.example_generic_four_term_identity : Eq.{1}
+  WitnessedDifference.LggrIFullResidual.Example.globalTotal
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0} WitnessedDifference.LggrIFullResidual.Example.localTotal
+        WitnessedDifference.LggrIFullResidual.Example.evalResidual)
+      WitnessedDifference.LggrIFullResidual.Example.weightResidual)
+    WitnessedDifference.LggrIFullResidual.Example.crossResidual)
+'WitnessedDifference.LggrIFullResidual.Example.example_generic_four_term_identity' depends on axioms: [propext,
+ Quot.sound.{u}]
+WitnessedDifference.LggrIFullResidual.Example.example_four_terms_nonzero : Eq.{1}
+    WitnessedDifference.LggrIFullResidual.Example.globalTotal 63 ∧
+  Eq.{1} WitnessedDifference.LggrIFullResidual.Example.localTotal 63 ∧
+    Eq.{1} WitnessedDifference.LggrIFullResidual.Example.evalResidual (-10) ∧
+      Eq.{1} WitnessedDifference.LggrIFullResidual.Example.weightResidual 12 ∧
+        Eq.{1} WitnessedDifference.LggrIFullResidual.Example.crossResidual (-2)
+'WitnessedDifference.LggrIFullResidual.Example.example_four_terms_nonzero' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.LggrIFullResidual.Example.cross_term_is_required : Ne.{1}
+  WitnessedDifference.LggrIFullResidual.Example.globalTotal
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0} WitnessedDifference.LggrIFullResidual.Example.localTotal
+      WitnessedDifference.LggrIFullResidual.Example.evalResidual)
+    WitnessedDifference.LggrIFullResidual.Example.weightResidual)
+'WitnessedDifference.LggrIFullResidual.Example.cross_term_is_required' depends on axioms: [propext, Quot.sound.{u}]

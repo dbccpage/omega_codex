@@ -1,0 +1,70 @@
+WitnessedDifference.LggrINormalForms.Source.ngd_iff_local_green_global_red : ∀ (e1 e2 eg : Bool),
+  WitnessedDifference.LggrIMetricDefinitions.Source.isNGD e1 e2 eg = true ↔
+    PaperAE004.localProduct e1 e2 = 1 ∧ PaperAE004.b2i eg = 0
+WitnessedDifference.LggrINormalForms.Source.pgd_iff_local_red_global_green : ∀ (e1 e2 eg : Bool),
+  WitnessedDifference.LggrIMetricDefinitions.Source.isPGD e1 e2 eg = true ↔
+    PaperAE004.localProduct e1 e2 = 0 ∧ PaperAE004.b2i eg = 1
+WitnessedDifference.LggrINormalForms.Source.zdr_iff_global_equals_local_product : ∀ (e1 e2 eg : Bool),
+  WitnessedDifference.LggrIMetricDefinitions.Source.isZDR e1 e2 eg = true ↔
+    PaperAE004.b2i eg = PaperAE004.localProduct e1 e2
+WitnessedDifference.LggrINormalForms.Source.local_green_global_red_iff_ngd : ∀ (e1 e2 eg : Bool),
+  PaperAE004.localProduct e1 e2 = 1 ∧ PaperAE004.b2i eg = 0 ↔
+    WitnessedDifference.LggrIMetricDefinitions.Source.isNGD e1 e2 eg = true
+WitnessedDifference.LggrINormalForms.Source.defect_class_semantic_normal_forms : ∀ (e1 e2 eg : Bool),
+  (WitnessedDifference.LggrIMetricDefinitions.Source.isNGD e1 e2 eg = true ↔
+      PaperAE004.localProduct e1 e2 = 1 ∧ PaperAE004.b2i eg = 0) ∧
+    (WitnessedDifference.LggrIMetricDefinitions.Source.isPGD e1 e2 eg = true ↔
+        PaperAE004.localProduct e1 e2 = 0 ∧ PaperAE004.b2i eg = 1) ∧
+      (WitnessedDifference.LggrIMetricDefinitions.Source.isZDR e1 e2 eg = true ↔
+        PaperAE004.b2i eg = PaperAE004.localProduct e1 e2)
+WitnessedDifference.LggrINormalForms.E5_defect_class_semantic_normal_forms : ∀ (e1 e2 eg : Bool),
+  (WitnessedDifference.LggrIMetricDefinitions.Source.isNGD e1 e2 eg = true ↔
+      PaperAE004.localProduct e1 e2 = 1 ∧ PaperAE004.b2i eg = 0) ∧
+    (WitnessedDifference.LggrIMetricDefinitions.Source.isPGD e1 e2 eg = true ↔
+        PaperAE004.localProduct e1 e2 = 0 ∧ PaperAE004.b2i eg = 1) ∧
+      (WitnessedDifference.LggrIMetricDefinitions.Source.isZDR e1 e2 eg = true ↔
+        PaperAE004.b2i eg = PaperAE004.localProduct e1 e2)
+WitnessedDifference.LggrINormalForms.omega_boolean_normal_forms : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  (WitnessedDifference.EvaluatorGluingDefect.ngd t = true ↔
+      WitnessedDifference.EvaluatorGluingDefect.loc t = true ∧
+        WitnessedDifference.EvaluatorGluingDefect.gpass t = false) ∧
+    (WitnessedDifference.EvaluatorGluingDefect.pgd t = true ↔
+        WitnessedDifference.EvaluatorGluingDefect.loc t = false ∧
+          WitnessedDifference.EvaluatorGluingDefect.gpass t = true) ∧
+      (WitnessedDifference.EvaluatorGluingDefect.zdr t = true ↔
+        WitnessedDifference.EvaluatorGluingDefect.gpass t = WitnessedDifference.EvaluatorGluingDefect.loc t)
+WitnessedDifference.LggrINormalForms.source_rhs_normal_forms : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  (PaperAE004.localProduct t.e1 t.e2 = 1 ∧ PaperAE004.b2i t.eg = 0 ↔
+      WitnessedDifference.EvaluatorGluingDefect.loc (WitnessedDifference.LggrIMetricDefinitions.toOmega t) = true ∧
+        WitnessedDifference.EvaluatorGluingDefect.gpass (WitnessedDifference.LggrIMetricDefinitions.toOmega t) =
+          false) ∧
+    (PaperAE004.localProduct t.e1 t.e2 = 0 ∧ PaperAE004.b2i t.eg = 1 ↔
+        WitnessedDifference.EvaluatorGluingDefect.loc (WitnessedDifference.LggrIMetricDefinitions.toOmega t) = false ∧
+          WitnessedDifference.EvaluatorGluingDefect.gpass (WitnessedDifference.LggrIMetricDefinitions.toOmega t) =
+            true) ∧
+      (PaperAE004.b2i t.eg = PaperAE004.localProduct t.e1 t.e2 ↔
+        WitnessedDifference.EvaluatorGluingDefect.gpass (WitnessedDifference.LggrIMetricDefinitions.toOmega t) =
+          WitnessedDifference.EvaluatorGluingDefect.loc (WitnessedDifference.LggrIMetricDefinitions.toOmega t))
+WitnessedDifference.LggrINormalForms.source_normal_forms_from_omega : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  (WitnessedDifference.LggrIMetricDefinitions.Source.isNGD t.e1 t.e2 t.eg = true ↔
+      PaperAE004.localProduct t.e1 t.e2 = 1 ∧ PaperAE004.b2i t.eg = 0) ∧
+    (WitnessedDifference.LggrIMetricDefinitions.Source.isPGD t.e1 t.e2 t.eg = true ↔
+        PaperAE004.localProduct t.e1 t.e2 = 0 ∧ PaperAE004.b2i t.eg = 1) ∧
+      (WitnessedDifference.LggrIMetricDefinitions.Source.isZDR t.e1 t.e2 t.eg = true ↔
+        PaperAE004.b2i t.eg = PaperAE004.localProduct t.e1 t.e2)
+WitnessedDifference.LggrINormalForms.omega_signed_class_iffs : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  (WitnessedDifference.EvaluatorGluingDefect.ngd t = true ↔ WitnessedDifference.EvaluatorGluingDefect.delta t = -1) ∧
+    (WitnessedDifference.EvaluatorGluingDefect.pgd t = true ↔ WitnessedDifference.EvaluatorGluingDefect.delta t = 1) ∧
+      (WitnessedDifference.EvaluatorGluingDefect.zdr t = true ↔ WitnessedDifference.EvaluatorGluingDefect.delta t = 0)
+WitnessedDifference.LggrINormalForms.source_signed_class_iffs : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  (WitnessedDifference.LggrIMetricDefinitions.Source.isNGD t.e1 t.e2 t.eg = true ↔
+      PaperAE004.deltaEval t.e1 t.e2 t.eg = -1) ∧
+    (WitnessedDifference.LggrIMetricDefinitions.Source.isPGD t.e1 t.e2 t.eg = true ↔
+        PaperAE004.deltaEval t.e1 t.e2 t.eg = 1) ∧
+      (WitnessedDifference.LggrIMetricDefinitions.Source.isZDR t.e1 t.e2 t.eg = true ↔
+        PaperAE004.deltaEval t.e1 t.e2 t.eg = 0)

@@ -1,0 +1,123 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+  "source_sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "qAbs_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_cast_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "source_ngd": [],
+    "source_pgd": [],
+    "source_zdr": [],
+    "source_class_count": [],
+    "E1_ngd_pgd_zdr_partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty_sample_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonempty_sample_accepted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "E1_rate_definitions": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conditional_ngd_none_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conditional_ngd_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absolute_defect_rate_from_omega": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_div": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalized_count_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pass_rate_gap_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rke_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nrke_zero_denominator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nrke_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nrke_defined_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "default_epsilon_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mismatched_modes_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checked_kernel_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rate_gap_is_not_kernel_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_kernels_default_normalization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_direct_positive_composed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_epsilon_zero_direct_refused": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,313 @@
+WitnessedDifference.LggrITwoRateDashboard.Source.rate_matched_clean_sample_counts :
+  And
+    (@Eq.{1} Nat
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (And
+      (@Eq.{1} Nat
+        (WitnessedDifference.LggrICountGap.Source.localPassCount
+          WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+      (And
+        (@Eq.{1} Nat
+          (WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+        (And
+          (@Eq.{1} Int
+            (WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+            (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))))
+          (And
+            (@Eq.{1} Nat
+              (WitnessedDifference.LggrIZeroGate.Source.egdCount
+                WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+            (And
+              (@Eq.{1} Nat
+                (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+                  WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+              (And
+                (@Eq.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+                (@Eq.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))))
+WitnessedDifference.LggrITwoRateDashboard.Source.rate_matched_cancelling_sample_counts :
+  And
+    (@Eq.{1} Nat
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (And
+      (@Eq.{1} Nat
+        (WitnessedDifference.LggrICountGap.Source.localPassCount
+          WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+      (And
+        (@Eq.{1} Nat
+          (WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+        (And
+          (@Eq.{1} Int
+            (WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+            (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))))
+          (And
+            (@Eq.{1} Nat
+              (WitnessedDifference.LggrIZeroGate.Source.egdCount
+                WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (And
+              (@Eq.{1} Nat
+                (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+                  WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+              (And
+                (@Eq.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+                (@Eq.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+                  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))))
+WitnessedDifference.LggrITwoRateDashboard.Source.same_lpr_gpr_and_delta_sum_different_egd :
+  And
+    (@Eq.{1} Nat
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+    (And
+      (@Eq.{1} Nat
+        (WitnessedDifference.LggrICountGap.Source.localPassCount
+          WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+        (WitnessedDifference.LggrICountGap.Source.localPassCount
+          WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+      (And
+        (@Eq.{1} Nat
+          (WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+          (WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+        (And
+          (@Eq.{1} Int
+            (WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+            (WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+          (And
+            (@Ne.{1} Nat
+              (WitnessedDifference.LggrIZeroGate.Source.egdCount
+                WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+              (WitnessedDifference.LggrIZeroGate.Source.egdCount
+                WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+            (And
+              (@Ne.{1} Nat
+                (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+                  WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+                  WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+              (And
+                (@Ne.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+                (@Ne.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))))))))
+WitnessedDifference.LggrITwoRateDashboard.Source.pass_rates_do_not_determine_egd :
+  @Exists.{1} (List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+    fun (clean : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) =>
+    @Exists.{1} (List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+      fun (cancelling : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) =>
+      And
+        (@Eq.{1} Nat (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple clean)
+          (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple cancelling))
+        (And
+          (@Eq.{1} Nat (WitnessedDifference.LggrICountGap.Source.localPassCount clean)
+            (WitnessedDifference.LggrICountGap.Source.localPassCount cancelling))
+          (And
+            (@Eq.{1} Nat (WitnessedDifference.LggrICountGap.Source.globalPassCount clean)
+              (WitnessedDifference.LggrICountGap.Source.globalPassCount cancelling))
+            (And
+              (@Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum clean)
+                (WitnessedDifference.LggrICountGap.Source.deltaSum cancelling))
+              (@Ne.{1} Nat (WitnessedDifference.LggrIZeroGate.Source.egdCount clean)
+                (WitnessedDifference.LggrIZeroGate.Source.egdCount cancelling)))))
+WitnessedDifference.LggrITwoRateDashboard.Source.pass_rates_do_not_determine_defect_partition :
+  @Exists.{1} (List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+    fun (clean : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) =>
+    @Exists.{1} (List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+      fun (cancelling : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) =>
+      And
+        (@Eq.{1} Nat (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple clean)
+          (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple cancelling))
+        (And
+          (@Eq.{1} Nat (WitnessedDifference.LggrICountGap.Source.localPassCount clean)
+            (WitnessedDifference.LggrICountGap.Source.localPassCount cancelling))
+          (And
+            (@Eq.{1} Nat (WitnessedDifference.LggrICountGap.Source.globalPassCount clean)
+              (WitnessedDifference.LggrICountGap.Source.globalPassCount cancelling))
+            (And
+              (@Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum clean)
+                (WitnessedDifference.LggrICountGap.Source.deltaSum cancelling))
+              (And
+                (@Ne.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple clean)
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple cancelling))
+                (And
+                  (@Ne.{1} Nat
+                    (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                      WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple clean)
+                    (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                      WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple cancelling))
+                  (@Ne.{1} Nat
+                    (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                      WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple clean)
+                    (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                      WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple cancelling)))))))
+WitnessedDifference.LggrITwoRateDashboard.E9_pass_rates_do_not_determine_egd :
+  And
+    (@Eq.{1} Nat
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+    (And
+      (@Eq.{1} Nat
+        (WitnessedDifference.LggrICountGap.Source.localPassCount
+          WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+        (WitnessedDifference.LggrICountGap.Source.localPassCount
+          WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+      (And
+        (@Eq.{1} Nat
+          (WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+          (WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+        (And
+          (@Eq.{1} Int
+            (WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+            (WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+          (And
+            (@Ne.{1} Nat
+              (WitnessedDifference.LggrIZeroGate.Source.egdCount
+                WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+              (WitnessedDifference.LggrIZeroGate.Source.egdCount
+                WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+            (And
+              (@Ne.{1} Nat
+                (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+                  WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+                  WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+              (And
+                (@Ne.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+                (@Ne.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))))))))
+WitnessedDifference.LggrITwoRateDashboard.clean_to_omega :
+  @Eq.{1} (List.{0} WitnessedDifference.EvaluatorGluingDefect.EvalTriple)
+    (@List.map.{0, 0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+      WitnessedDifference.EvaluatorGluingDefect.EvalTriple WitnessedDifference.LggrIMetricDefinitions.toOmega
+      WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+    WitnessedDifference.EvaluatorGluingDefect.sampleD
+WitnessedDifference.LggrITwoRateDashboard.cancelling_to_omega :
+  @Eq.{1} (List.{0} WitnessedDifference.EvaluatorGluingDefect.EvalTriple)
+    (@List.map.{0, 0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+      WitnessedDifference.EvaluatorGluingDefect.EvalTriple WitnessedDifference.LggrIMetricDefinitions.toOmega
+      WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples)
+    WitnessedDifference.EvaluatorGluingDefect.sampleC
+WitnessedDifference.LggrITwoRateDashboard.complete_source_counterexample_from_omega :
+  And
+    (@Eq.{1} Nat
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+    (And
+      (@Eq.{1} Nat
+        (WitnessedDifference.LggrICountGap.Source.localPassCount
+          WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+        (WitnessedDifference.LggrICountGap.Source.localPassCount
+          WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+      (And
+        (@Eq.{1} Nat
+          (WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+          (WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+        (And
+          (@Eq.{1} Int
+            (WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+            (WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+          (And
+            (@Ne.{1} Nat
+              (WitnessedDifference.LggrIZeroGate.Source.egdCount
+                WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+              (WitnessedDifference.LggrIZeroGate.Source.egdCount
+                WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+            (And
+              (@Ne.{1} Nat
+                (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+                  WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+                  WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+              (And
+                (@Ne.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))
+                (@Ne.{1} Nat
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCleanSamples)
+                  (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+                    WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple
+                    WitnessedDifference.LggrITwoRateDashboard.Source.rateMatchedCancellingSamples))))))))

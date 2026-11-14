@@ -1,0 +1,48 @@
+{
+  "verified": true,
+  "authority_effect": "None",
+  "crate_name": "omega_codex_kernels",
+  "debug_tests_passed": true,
+  "release_tests_passed": true,
+  "file_sha256": {
+    "code/rust/Cargo.toml": "3ee1bbfd916217972a2db47b38fb0535c9faf747a6b8bf88d3aa83d16956782f",
+    "code/rust/src/lib.rs": "6ebe582c4ee1263cb864816e94ea1557bce298d83eac4685cb78280a4569a262",
+    "code/rust/tests/unit/test_kernels_unit.rs": "4dbfc6490f632ee847b456f139616931adacc9696c2f9f2547db9b45b67f3d2b",
+    "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
+    "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e",
+    "code/rust/tests/mutation/test_adversarial_mutations.rs": "e04aa65b929ef3fa9931b73a9839ad13bff040163d6848c129e276748c9e83fb"
+  },
+  "kernels": [
+    "ExactRat",
+    "FiniteComplex2D",
+    "DualCirculationWitness",
+    "FourStateTable",
+    "PrimeTriadResidue",
+    "replay_admission_ledger"
+  ],
+  "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
+  "recorded": {
+    "date": "2026-11-14",
+    "on_top_of_commit": "d7c2964ef936a5a4d3e03c2bc0e0de2010e8cb5c",
+    "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "commands": [
+      "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
+      "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
+    ],
+    "environment": "Windows, committed-byte isolated checkout, pinned workspace lockfile, offline cached dependencies.",
+    "exit_status": {
+      "debug": 0,
+      "release": 0
+    },
+    "tests_passed": {
+      "debug": 9,
+      "release": 9
+    },
+    "note": "The AutoP S2 integration on baseline a7b2c3c changed the workspace manifest without refreshing this six-file receipt. B2 does not change those six files. Replayed exactly the four named targets in both profiles and refreshed the existing source binding. This receipt still does not certify all Rust modules or B2; B2 has its own checks and direct comparison."
+  },
+  "supersedes": {
+    "path": "docs/rust_kernels_verification_history/pr107_pre_b2_manifest.json",
+    "sha256": "dae3489dd681abe0f775858f6e3b71261137ffd18e6152cec87007039e127485",
+    "why": "Preserve the inherited receipt verbatim; bind the replayed four-target results to the actual post-AutoP-S2 Cargo.toml."
+  }
+}

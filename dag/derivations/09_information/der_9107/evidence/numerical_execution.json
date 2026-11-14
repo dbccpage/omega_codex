@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.lggr_e3_numerical_execution/1",
+  "date": "2026-11-14",
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e3_ -- --include-ignored",
+  "exit_code": 0,
+  "tests_passed": 4,
+  "tests_ignored": 0,
+  "cases": {
+    "ordered_sample_pairs": 5329,
+    "samples_per_side": 73,
+    "maximum_length": 2,
+    "boolean_triples": 8,
+    "corrupted_comparison_tables_rejected": 7,
+    "exact_source_and_omega_fixtures": true
+  },
+  "separate_lean_mutation_tests": {
+    "tests_passed": 4,
+    "false_variants_rejected": 8,
+    "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_local_dashboard -- --nocapture"
+  },
+  "source_sha256_lf": {
+    "lean4/WitnessedDifference/LggrILocalDashboard.lean": "930a24cf46ee3622a7467dd650467301c5101510c17cb4768601f70aa8261c92",
+    "code/rust/src/spine/information/lggr_local_dashboard.rs": "0dde6b58351cd2fea6053a6ba91c0e456f2981463dfe719680c88d9cec87d7de",
+    "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs": "77832adfaaab7bc4927ede622e285aa9a3a11fb0b49b673ef48db0109106ae64",
+    "dag/derivations/09_information/der_9107/evidence/E3Oracle.lean": "3ee8a75ee335b9fbdc176fdc521151078ff761e29c22bea85c6e219a9e90b6d0",
+    "dag/derivations/09_information/der_9107/evidence/comparison.tsv": "9b827c676603199d284ffb840c53d5102fad528e0d20660423bfd4c4477627f1",
+    "dag/derivations/09_information/der_9107/evidence/theorem_types.txt": "b79d37db68555779faa20389ac7ddda278a75c9b9af5fc3d947ad4de16c09378",
+    "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+    "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+    "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c"
+  },
+  "log_sha256": "6cecf0c41399f34d263b44b9135e87f749a9bf7b95d493400feb96ae732d2ceb",
+  "scope": "Actual Lean source/Omega counters and sums agree with fresh Rust for all ordered list pairs through length two. Every witness condition and both actual registered fixtures are checked; seven corrupted tables are rejected."
+}

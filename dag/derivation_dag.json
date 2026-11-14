@@ -21,39 +21,66 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "151706bd4cf883edbad61d132775b29eddfd9fb39117ba5eac8ee12be6bc6021"
+          "sha256": "b8e0b69a6c5a9ae814f95214ac239aad9a94feac7ebcc0f79a408e2c5fd6d4b6"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "10e09ab7600c4d71d85322f69c45c21e60931d01f7b21cb27cded9cbb23e0a8a"
+          "sha256": "b32a1f831226a5f106e709443932869f8ffe6a350c7ac2e94afb16542df0a33d"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "e3d9bec5f7affa6a3ef5e2ed2c5085c4edc1d9145fe976a5436f503f9f39e751",
+          "sha256": "262edddefe0f9ff3bef1d246e5dd879526bd158c8fe14883ad761519bdaa3697",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "040894d7204645617abef11cdf8c5610065116755dc810d60f0f0283fc8f615f"
+          "uncompressed_sha256": "a5771dd11a85833adb5d0d3dae26614289e44fefa76059e9a30f42de0ea45f0b"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 982,
+        "inventory_records": 1472,
         "cross_language_candidate_blob_pairs": 3360,
-        "source_classified_blob_pairs": 1790,
-        "unreviewed_blob_pairs": 1570
+        "source_classified_blob_pairs": 3360,
+        "unreviewed_blob_pairs": 0,
+        "markdown_candidate_path_pairs": 2751,
+        "markdown_reviewed_path_pairs": 2629,
+        "markdown_unreviewed_path_pairs": 122,
+        "markdown_path_pairs_with_drift_measure_or_prior_review": 2629
       },
-      "open": "Semantic duplicate adjudication across the seven pinned repositories remains incomplete."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 122 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
+    },
+    {
+      "id": "LGGR-I-F1-2026-11-14",
+      "status": "EMPIRICAL_OPEN",
+      "authority_effect": "None",
+      "source_claim": "LGGR-PI-F1",
+      "atlas": "atlas/atlas.md#lggr-volume-i-f1-open-empirical-assessment",
+      "atlas_ledger": "atlas/atlas_claim_ledger.md#lggr-volume-i-f1-open-empirical-assessment",
+      "pinned_sources": {
+        "local_green_global_red_lggr": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+        "omega_codex": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+      },
+      "artifacts": [
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_f1/assessment.md",
+          "sha256": "c87938caaaad010053dc6c982ea9f5b59bd2259d5fe26ac8ed4431f98c0eb514"
+        },
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_f1/assessment.json",
+          "sha256": "0423a29577a4e814ae715c742a7cc2e4137d373540e453ad1c9acc59ea6f05b1"
+        }
+      ],
+      "open": "Prospective held-out experiment with justified evaluators and frozen features remains absent from the assessed evidence. No F1 derivation or predictive improvement is asserted; no LGGR deletion is enabled."
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 448 derived results (checked by 9501 constructive Lean 4.33.0 theorems across 331 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 472 derived results (checked by 9883 constructive Lean 4.33.0 theorems across 355 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 538-node derivation DAG is explicitly typed as DERIVED (448), OWED (80), or IMAGINED (10), all 9501 theorems across 331 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 562-node derivation DAG is explicitly typed as DERIVED (472), OWED (80), or IMAGINED (10), all 9883 theorems across 355 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 448,
+      "count": 472,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3386,12 +3413,243 @@
       "allowed_axioms": []
     },
     {
+      "module": "WitnessedDifference.LggrIKernelComposition",
+      "source": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "receipt": "dag/derivations/09_information/der_9101/evidence/lean.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIEvaluatorResidual",
+      "source": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "receipt": "dag/derivations/09_information/der_9102/evidence/lean.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIFullResidual",
+      "source": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+      "receipt": "dag/derivations/09_information/der_9103/evidence/lean.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrICancellation",
+      "source": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "receipt": "dag/derivations/09_information/der_9104/evidence/lean.json",
+      "theorems_checked": 4,
+      "allowed_axioms": []
+    },
+    {
+      "module": "WitnessedDifference.LggrIMetricDefinitions",
+      "source": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrICountGap",
+      "source": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "receipt": "dag/derivations/09_information/der_9106/evidence/lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrILocalDashboard",
+      "source": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+      "receipt": "dag/derivations/09_information/der_9107/evidence/lean.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrILocalQuotient",
+      "source": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+      "receipt": "dag/derivations/09_information/der_9108/evidence/lean.json",
+      "theorems_checked": 31,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrINormalForms",
+      "source": "lean4/WitnessedDifference/LggrINormalForms.lean",
+      "receipt": "dag/derivations/09_information/der_9109/evidence/lean.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIZeroGate",
+      "source": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "receipt": "dag/derivations/09_information/der_9110/evidence/lean.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIDecomposition",
+      "source": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "receipt": "dag/derivations/09_information/der_9111/evidence/lean.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrISignedBalance",
+      "source": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+      "receipt": "dag/derivations/09_information/der_9112/evidence/lean.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrITwoRateDashboard",
+      "source": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+      "receipt": "dag/derivations/09_information/der_9113/evidence/lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": []
+    },
+    {
+      "module": "WitnessedDifference.LggrIDefectMoments",
+      "source": "lean4/WitnessedDifference/LggrIDefectMoments.lean",
+      "receipt": "dag/derivations/09_information/der_9114/evidence/lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrINgdExposure",
+      "source": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+      "receipt": "dag/derivations/09_information/der_9115/evidence/lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIDiagnosticQuotient",
+      "source": "lean4/WitnessedDifference/LggrIDiagnosticQuotient.lean",
+      "receipt": "dag/derivations/09_information/der_9116/evidence/lean.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIPacketInsufficiency",
+      "source": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+      "receipt": "dag/derivations/09_information/der_9117/evidence/lean.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIOneBitReconstruction",
+      "source": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+      "receipt": "dag/derivations/09_information/der_9118/evidence/lean.json",
+      "theorems_checked": 23,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIDefectKindNormalForm",
+      "source": "lean4/WitnessedDifference/LggrIDefectKindNormalForm.lean",
+      "receipt": "dag/derivations/09_information/der_9119/evidence/lean.json",
+      "theorems_checked": 29,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIBoolKeyMinimality",
+      "source": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+      "receipt": "dag/derivations/09_information/der_9120/evidence/lean.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrICarrierKernel",
+      "source": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+      "receipt": "dag/derivations/09_information/der_9121/evidence/lean.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIGlobalFailure",
+      "source": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+      "receipt": "dag/derivations/09_information/der_9122/evidence/lean.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
       "module": "WitnessedDifference.WolandNewestRecheck",
       "source": "lean4/WitnessedDifference/WolandNewestRecheck.lean",
       "receipt": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json",
       "theorems_checked": 7,
       "allowed_axioms": [
         "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WolandSelectedRecheckVerdict",
+      "source": "lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
+      "receipt": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ConstructiveOrderedField",
+      "source": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "receipt": "dag/derivations/09_information/der_9123/evidence/lean.json",
+      "theorems_checked": 22,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
       ]
     }
   ],
@@ -38050,6 +38308,1187 @@
       }
     },
     {
+      "id": "DER-9101",
+      "code": "LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I C1: evaluated kernel composition on independent complete finite corpora",
+      "statement": "For an admitted AmpCarrier, a supplied boundary-slice split/concatenation equivalence G1, and independently supplied complete duplicate-free lists of full paths, boundaries and each dependent segment type, the global evaluated path sum equals the sum over boundaries of right and left evaluated segment-sum products, assuming G2 weight multiplication and G3 Boolean evaluator conjunction separately. The independent global list is shown to be a permutation of the generated Cartesian path list; equality of sums follows using existing PathSum sum_map, sum_flatMap, sum_mul and mul_sum proofs. G1 definitions and its equivalence proof are reused from LGGR 5a132051a6ca, with namespace relocation and explicit equivalence notation. The theorem is algebraic over the supplied carrier, not only an integer fixture; its concrete non-vacuity instance has two boundaries with different segment types and six independently ordered global paths. Rust checks G1 set equality with multiplicity and IDs before G2/G3, computes direct and factored exact rational sums independently, and refuses invalid weights and arithmetic overflow. All 256 integer/rational evaluator cases are compared with executable Lean. Admissions: S0_lean_core_host, path_amplitude_carrier, declared finite path types and exhaustive corpora, decidable equality on full paths, supplied weights/evaluators and the G1/G2/G3 laws. Real-exponential realization, operational corpus completeness and whole Volume I migration are not asserted. No LGGR deletion is certified.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "path_amplitude_carrier"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "lean_module": "WitnessedDifference.LggrIKernelComposition",
+        "receipt_json": "dag/derivations/09_information/der_9101/evidence/lean.json",
+        "lean_theorems": [
+          "sigmaItems_nodup",
+          "sigmaItems_complete",
+          "nodup_same_members_perm",
+          "corpus_perm",
+          "sum_perm",
+          "independent_corpus_reindexing",
+          "evaluated_product",
+          "pair_sum_product",
+          "C1_evaluated_kernel_composition",
+          "example_g2",
+          "example_reindexing",
+          "example_composition",
+          "example_total"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_kernel_composition.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md",
+          "dag/derivations/09_information/der_9101/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9102",
+      "code": "LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I D2: defect-corrected kernel identity on independent finite corpora",
+      "statement": "Given the G1 boundary-slice equivalence, independent complete duplicate-free corpora and G2 multiplicative weights, the evaluated global path sum equals the boundary sum of local kernel products plus the signed weighted evaluator residual. G3 is not assumed. A carrier-general theorem uses an explicitly supplied additive inverse; an integer theorem identifies each residual with (global Boolean indicator minus the conjunction of local indicators) times the product weight. Published grouped-list definitions and four proof terms are retained unchanged under a nested namespace; C1 reindexing and existing Omega finite-sum lemmas provide the independent-corpus bridge. A concrete typed example applies both new theorems with local total 63, global total 53 and residual -10, and explicitly refutes G3. A weighted cancellation witness retains nonzero pointwise defects despite zero total residual. Rust validates G1/G2 before independently computing global sum, product of local sums and residual; all 16384 integer/rational local/global evaluator cases agree exactly with executable Lean. This is finite conditional bookkeeping over supplied data, not a prediction of global verdicts from local reports, a real-exponential realization, an empirical corpus adequacy result or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "path_amplitude_carrier"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "lean_module": "WitnessedDifference.LggrIEvaluatorResidual",
+        "receipt_json": "dag/derivations/09_information/der_9102/evidence/lean.json",
+        "lean_theorems": [
+          "list_sum_map_congr_mem",
+          "pointwise_eval_defect_identity",
+          "list_sum_map_add",
+          "defect_corrected_kernel_identity",
+          "evaluated_eq_bit_mul",
+          "local_add_defect",
+          "pointwise_residual",
+          "evaluated_int_product",
+          "sum_int_add",
+          "weighted_residual_identity",
+          "residual_int_eq_delta_mul",
+          "defect_eq_existing",
+          "D2_defect_corrected_independent_kernel",
+          "D2_weighted_residual_over_carrier",
+          "g3_fails",
+          "example_residual_identity",
+          "example_generic_residual_identity",
+          "example_totals",
+          "weighted_cancellation_retains_two_defects"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_evaluator_residual.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md",
+          "dag/derivations/09_information/der_9102/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9103",
+      "code": "LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I D3: four-term correction for evaluator and weight gluing failures",
+      "statement": "With a supplied G1 boundary-slice equivalence and independent complete duplicate-free finite corpora, the evaluated global path sum equals the boundary sum of local kernel products plus evaluator, weight and interaction residual sums. Neither G2 weight factorization nor G3 evaluator conjunction is assumed. The integer theorem defines weight defect from actual global weight minus the local product and reuses the published four-term proof. A carrier-general theorem constructs this discrepancy using an explicitly supplied additive inverse. Both new theorems apply to a typed example with totals 63 = 63 - 10 + 12 - 2, failures of G2 and G3, and a necessary interaction term. Rust validates G1 before separately computing all four terms; 65536 nonnegative integer/rational cases cover independent verdicts and four global-weight patterns, and 1000 signed rational weight/verdict cases exercise an explicit signed checker; both compare exactly with actual Lean. The nonnegative paper-model wrapper separately rejects negative weights. This is conditional finite bookkeeping over supplied weights, verdicts and corpora; it does not establish real-exponential realization, operational corpus adequacy or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "path_amplitude_carrier"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "lean_module": "WitnessedDifference.LggrIFullResidual",
+        "receipt_json": "dag/derivations/09_information/der_9103/evidence/lean.json",
+        "lean_theorems": [
+          "pointwise_full_defect_expansion",
+          "fully_corrected_kernel_identity",
+          "weight_reconstruct",
+          "pointwise_four_term",
+          "carrier_weight_reconstruct",
+          "evaluated_add",
+          "pointwise_four_term_carrier",
+          "carrier_weight_int",
+          "D3_fully_corrected_independent_kernel",
+          "D3_fully_corrected_over_carrier",
+          "g2_fails",
+          "g3_fails",
+          "example_four_term_identity",
+          "example_generic_four_term_identity",
+          "example_four_terms_nonzero",
+          "cross_term_is_required"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_full_residual.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9103_lggr_i_d3_full_residual.md",
+          "dag/derivations/09_information/der_9103/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9104",
+      "code": "LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I D4: cancellation retains nonzero pointwise defects",
+      "statement": "The exact published two-trace fixture has Boolean verdicts (true,true,false) and (false,false,true), giving integer defects -1 and +1. Their signed residual is zero while each defect is nonzero and their nonzero-defect count is two. D4_cancellation_not_pointwise_zero is obtained directly from the existing DER-162 cancellation_countermodel; source_delta_matches_omega and source_fixture_matches_omega establish correspondence to the byte-preserved LGGR arithmetic definitions and exact source fixture. All four adapter theorems have empty axiom sets. Independent Rust retains every pointwise defect separately from both signed count and weighted residual. Actual Lean and Rust agree on all 1600 ordered pairs of Boolean triples and nonnegative rational weights from {0,1/3,1,5/2,7}; unequal weights, zero-weight defects, reordered occurrences, empty and singleton lists, malformed rationals and arithmetic overflow are tested. The counterexample refutes residual-zero implying pointwise-zero, even at strictly positive unit weights. It is not a semantic adequacy criterion or a claim about empirical frequencies. The exact published root source edition is preserved additionally because it differs from the older Omega archive; neither version is overwritten and no LGGR deletion is certified.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "lean_module": "WitnessedDifference.LggrICancellation",
+        "receipt_json": "dag/derivations/09_information/der_9104/evidence/lean.json",
+        "lean_theorems": [
+          "source_delta_matches_omega",
+          "source_fixture_matches_omega",
+          "D4_cancellation_not_pointwise_zero",
+          "retained_defect_count"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_cancellation.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9104_lggr_i_d4_cancellation.md",
+          "dag/derivations/09_information/der_9104/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9105",
+      "code": "LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E1: exact sample rates and kernel-error normalization",
+      "statement": "For a supplied nonempty finite list of Boolean evaluator triples, LPR, GPR, mean defect, unconditional NGD, PGD, ZDR and EGD are their named integer counts divided by sample size. Conditional NGD is absent when local-pass count is zero and otherwise divides NGD count by local-pass count. The exact source class-partition statement is transported from DER-162 using unchanged source predicates and counters; the existing EGD decomposition and global-minus-local identity identify the corresponding normalized metrics. RKE is the absolute discrepancy of supplied direct and composed kernel masses; nRKE divides it by direct mass plus epsilon, with an explicit absent result at a zero denominator. The exact decimal default epsilon is 1/1000000000000. A checked paper interface additionally requires matching supplied mode tags and nonnegative masses and epsilon. The deprecated source MetricReport.rke alias is only the absolute pass-rate gap: two unit-weight NGD traces have rate gap one and kernel RKE two. All 27 Lean theorems use the existing constructive rational quotient from TFQ-0617 and have dependencies within propext and Quot.sound. Independent exact Rust output is checked by actual Lean on 4681 samples, 245 signed scalar cases and 2205 mode/domain decisions; seven corrupted comparison challenges and nine false Lean variants are rejected. These are finite definitions and checks on supplied data, not exponential-weight realization, binary64 emulation, validation of mode-label authenticity, empirical adequacy or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "lean_module": "WitnessedDifference.LggrIMetricDefinitions",
+        "receipt_json": "dag/derivations/09_information/der_9105/evidence/lean.json",
+        "lean_theorems": [
+          "qAbs_zero_iff",
+          "q_cast_sub",
+          "source_ngd",
+          "source_pgd",
+          "source_zdr",
+          "source_class_count",
+          "E1_ngd_pgd_zdr_partition",
+          "empty_sample_refused",
+          "nonempty_sample_accepted",
+          "E1_rate_definitions",
+          "conditional_ngd_none_iff",
+          "conditional_ngd_formula",
+          "absolute_defect_rate_from_omega",
+          "sub_div",
+          "normalized_count_balance",
+          "pass_rate_gap_formula",
+          "rke_zero_iff",
+          "nrke_zero_denominator",
+          "nrke_formula",
+          "nrke_defined_iff",
+          "default_epsilon_positive",
+          "mismatched_modes_refused",
+          "checked_kernel_formula",
+          "rate_gap_is_not_kernel_error",
+          "zero_kernels_default_normalization",
+          "zero_direct_positive_composed",
+          "zero_epsilon_zero_direct_refused"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_metric_definitions.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md",
+          "dag/derivations/09_information/der_9105/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9106",
+      "code": "LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E2: pass-count gap equals the signed defect sum",
+      "statement": "For every finite list of supplied Boolean evaluator triples, including the empty list, the global-pass count minus the local-pass count in Int equals the sum of pointwise evaluator defects. Local pass means conjunction of the two local verdicts. The published predicates, counters and map-sum definition are retained exactly and identified with the current remote Omega definitions; the complete source E2 conclusion is obtained from DER-162 global_minus_local_eq_sumDelta through the existing E1 source-count adapter. Eight correspondence/boundary theorems have empty axiom sets; the E2 identity depends only on propext and Quot.sound. Independent Rust computes both pass counts and the pointwise sum separately, retaining negative values, duplicate occurrences and ordered defect vectors. Actual Lean compares source and Omega results with fresh Rust on all 37449 lists of length zero through five; seven corrupted comparison tables and eight false Lean variants are rejected. This is an integer bookkeeping identity on supplied verdicts, without division, weight assumptions, inferred global verdicts, empirical adequacy or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "lean_module": "WitnessedDifference.LggrICountGap",
+        "receipt_json": "dag/derivations/09_information/der_9106/evidence/lean.json",
+        "lean_theorems": [
+          "source_local",
+          "source_global",
+          "source_delta",
+          "source_local_count",
+          "source_global_count",
+          "source_delta_sum",
+          "E2_count_gap_eq_delta_sum",
+          "empty_sample_counts",
+          "negative_count_gap_retained"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_count_gap.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md",
+          "dag/derivations/09_information/der_9106/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9107",
+      "code": "LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E3: local-pass count does not determine global, NGD or signed counts",
+      "statement": "The exact published singleton samples (true,true,true) and (true,true,false) have equal local-pass counts and equal lengths, but different global-pass counts, NGD counts and signed defect sums. The two fixture definitions, three source proof declarations and complete five-conjunct E3 root declaration are retained unchanged under the already matched source definitions. Existing E1/E2 adapters transport the full result to Omega counters. The current remote Omega example has a common passing prefix and originally states three conjuncts; its exact relation to the source pair is established, and its existing global-count separation proof is reused. Three further theorems rule out a function of local-pass count alone reproducing each output on every sample. Ten of the eleven theorems have empty axiom sets and the remaining correspondence theorem uses only propext. Rust reuses the independently computed E2 counts and pointwise sums, adds a separate NGD count, and retains all five witness conditions. Actual source/Omega Lean and Rust agree on all 5329 ordered pairs of lists of length zero through two; seven corrupted comparison tables and eight false Lean variants are rejected. Partial collisions, unequal lengths, empty samples, ordering and occurrence multiplicity are checked. This is a formal counterexample on supplied Boolean verdicts, not empirical evaluator adequacy, a weighted kernel claim or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "lean_module": "WitnessedDifference.LggrILocalDashboard",
+        "receipt_json": "dag/derivations/09_information/der_9107/evidence/lean.json",
+        "lean_theorems": [
+          "singleton_all_green_dashboard_counts",
+          "singleton_lggr_dashboard_counts",
+          "same_local_pass_count_different_global_ngd_and_delta",
+          "E3_local_pass_count_does_not_determine_global",
+          "source_ngd_count",
+          "common_passing_prefix_correspondence",
+          "global_count_separation_from_omega",
+          "omega_complete_source_fixture",
+          "no_local_count_global_reader",
+          "no_local_count_ngd_reader",
+          "no_local_count_delta_reader"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_local_dashboard.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md",
+          "dag/derivations/09_information/der_9107/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9108",
+      "code": "LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E4: the local-only quotient cannot carry global verdict or signed defect",
+      "statement": "The exact published Boolean local-dashboard kernel identifies the all-green and local-green/global-red triples. Its global verdict and signed evaluator defect are not invariant on that relation and do not factor through its residual quotient. The complete source leaf, its five proof declarations, the required primitive-kernel definitions and six supporting proof declarations, and the complete E4 root declaration are retained unchanged after LF normalization. An explicit bijective carrier adapter induces maps in both directions between the legacy quotient and the current Omega local-verdict setoid quotient; both round trips, relation correspondence and readout descent correspondence are established. Existing Omega unary_no_factor_of_witness is instantiated for both failed readouts. The local verdict itself descends and the quotient has exactly two classes, with explicit inverse class/readout maps. Thirty-one Lean declarations are checked: fifteen axiom-free, the rest within propext and Quot.sound. Rust reuses the existing finite-kernel and unary-factor implementations, keeps source and target enumeration distinct, and checks all eight carriers, 64 relation pairs, 256 Boolean readouts and 6561 ternary readouts against actual Lean quotient maps and readouts. Four Boolean and nine ternary readouts descend; global verdict and signed defect do not. Nine corrupted comparison tables and nine false Lean variants are rejected. This concerns supplied Boolean verdicts and this specified quotient; richer observations, empirical evaluator adequacy and complete publication migration remain separate.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+        "lean_module": "WitnessedDifference.LggrILocalQuotient",
+        "receipt_json": "dag/derivations/09_information/der_9108/evidence/lean.json",
+        "lean_theorems": [
+          "zeroRel_refl",
+          "zeroRel_symm",
+          "zeroRel_trans",
+          "zeroRel_equivalence",
+          "classOf_eq_of_zero",
+          "invariantFactor_requires_congruence",
+          "local_dashboard_zero_identifies_all_green_and_lggr",
+          "global_classifier_not_invariant_on_local_dashboard_zero",
+          "evaluator_defect_not_invariant_on_local_dashboard_zero",
+          "global_classifier_no_factor_through_local_dashboard_quotient",
+          "evaluator_defect_no_factor_through_local_dashboard_quotient",
+          "E4_local_dashboard_does_not_carry_global_or_delta",
+          "from_toOmega",
+          "to_fromOmega",
+          "zero_relation_correspondence",
+          "quotient_to_mk",
+          "quotient_from_mk",
+          "quotient_left_inverse",
+          "quotient_right_inverse",
+          "descent_correspondence",
+          "global_readout_correspondence",
+          "delta_readout_correspondence",
+          "omega_exact_witness",
+          "omega_global_no_factor",
+          "omega_delta_no_factor",
+          "source_local_readout_mk",
+          "local_readout_correspondence",
+          "omega_local_descends",
+          "class_readout_left_inverse",
+          "class_readout_right_inverse",
+          "exact_two_class_boundary"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_local_quotient.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md",
+          "dag/derivations/09_information/der_9108/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9109",
+      "code": "LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E5: exact arithmetic and Boolean defect normal forms",
+      "statement": "For supplied Boolean local and global verdicts, the complete source E5 statement identifies NGD with localProduct=1 and global bit=0, PGD with localProduct=0 and global bit=1, and ZDR with equality of the global bit and local product. All three iff statements, all five source leaf proofs and the complete root declaration are retained unchanged after LF normalization. A second derivation transports current Omega Boolean normal forms through the existing E1 predicate adapters and an explicit arithmetic-embedding adapter. Existing Omega exactly_one_defect_class and delta_eq_zero_iff_zdr supply the three signed-class equivalences, transported through E2 signed-defect correspondence. Eleven Lean declarations are checked: seven axiom-free and four using only propext. Rust independently calculates the integer product/defect classes and Boolean semantic forms, and actual source/Omega Lean execution agrees with fresh Rust on every one of the eight Boolean triples. All three classes, both sides of every equivalence, input identity and coverage are retained. Eight corrupted comparison tables and eight false Lean variants are rejected. The checks distinguish NGD from all global failures, allow PGD on mixed local verdicts, and include both all-green and local-red/global-red zero-defect cases. This is the finite Boolean classification; it does not establish empirical evaluator adequacy, nonbinary evaluator behavior, weighted kernels or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrINormalForms.lean",
+        "lean_module": "WitnessedDifference.LggrINormalForms",
+        "receipt_json": "dag/derivations/09_information/der_9109/evidence/lean.json",
+        "lean_theorems": [
+          "ngd_iff_local_green_global_red",
+          "pgd_iff_local_red_global_green",
+          "zdr_iff_global_equals_local_product",
+          "local_green_global_red_iff_ngd",
+          "defect_class_semantic_normal_forms",
+          "E5_defect_class_semantic_normal_forms",
+          "omega_boolean_normal_forms",
+          "source_rhs_normal_forms",
+          "source_normal_forms_from_omega",
+          "omega_signed_class_iffs",
+          "source_signed_class_iffs"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_normal_forms.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md",
+          "dag/derivations/09_information/der_9109/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9110",
+      "code": "LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E6: exact arbitrary-list EGD zero gate",
+      "statement": "For every finite list of supplied Boolean evaluation triples, the exact source EGD count is zero iff every member is ZDR, including empty lists and repeated occurrences. Source definitions, four matching leaf proofs and the complete root statement/delegation are retained unchanged after LF normalization. The original source induction elaborates with Classical.choice; its original archived bytes and proof text remain preserved, while the active proof of the unchanged statement explicitly reuses current Omega egd_zero_iff_all_zdr through count and quantified-membership adapters. Thirteen Lean declarations are checked: seven axiom-free and six using only propext and Quot.sound. An executable all check is related to the quantified source condition. The cancelling source list has signed sum zero, positive EGD count and fails all-ZDR. Rust independently computes nonzero occurrence counts from exact signed defects and the quantified Boolean condition; actual Lean source/Omega calculations agree on all 37449 ordered lists of lengths zero through five. Eleven corrupted tables and twelve false Lean variants are rejected. The finite numerical census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input, weighted-kernel or complete publication-migration claim is made.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+        "lean_module": "WitnessedDifference.LggrIZeroGate",
+        "receipt_json": "dag/derivations/09_information/der_9110/evidence/lean.json",
+        "lean_theorems": [
+          "source_nonzero",
+          "source_egd_count",
+          "source_all_zdr",
+          "source_zero_gate_from_omega",
+          "egd_false_iff_zdr_true",
+          "egd_true_iff_zdr_false",
+          "egd_count_zero_iff_all_zdr",
+          "cancellation_sample_zero_delta_but_positive_egd",
+          "zero_mean_delta_does_not_force_zero_egd",
+          "E6_egd_zero_iff_all_zdr",
+          "all_zdr_bool_iff",
+          "empty_list_gate",
+          "cancellation_is_not_all_zdr"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_zero_gate.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md",
+          "dag/derivations/09_information/der_9110/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9111",
+      "code": "LGGR-I-E7-ADDITIVE-DECOMPOSITION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E7: exact arbitrary-list EGD decomposition",
+      "statement": "For every finite list of supplied Boolean evaluation triples, the exact source counts satisfy EGD = NGD + PGD and EGD + ZDR = length, including empty lists and repeated occurrences. The source pointwise and subtraction proof terms and complete root delegation are retained after LF normalization. Two original count inductions elaborate with Classical.choice; all four original leaf proofs remain archived and replayed separately, while the two active proof terms derive the unchanged statements from existing Omega split and partition identities through exact E1/E6 adapters. Existing Omega subtraction is also reused. Eleven active Lean declarations are checked: three axiom-free and eight using only propext and Quot.sound. The additive equations give count bounds and the guarded complement; natural subtraction alone admits inconsistent supplied counts. Rust independently computes signed occurrence counts and checks arithmetic overflow and both identities. Actual Lean source/Omega calculations agree on the reused E6 table of all 37449 ordered lists of lengths zero through five; twelve corrupted tables and twelve false Lean variants are rejected. Balanced but false count records are rejected by trace comparison. The finite census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+        "lean_module": "WitnessedDifference.LggrIDecomposition",
+        "receipt_json": "dag/derivations/09_information/der_9111/evidence/lean.json",
+        "lean_theorems": [
+          "omega_egd_zdr_partition",
+          "source_decomposition_from_omega",
+          "source_subtraction_from_omega",
+          "source_count_bounds",
+          "empty_decomposition",
+          "truncated_subtraction_is_insufficient",
+          "pointwise_egd_iff_ngd_or_pgd",
+          "egd_count_eq_ngd_plus_pgd",
+          "egd_zdr_count_partition",
+          "egd_count_eq_length_minus_zdr_count",
+          "E7_egd_decomposition"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_decomposition.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md",
+          "dag/derivations/09_information/der_9111/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9112",
+      "code": "LGGR-I-E8-SIGNED-DEFECT-BALANCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E8: exact arbitrary-list signed defect balance",
+      "statement": "For every finite list of supplied Boolean evaluation triples, the exact source signed defect sum equals PGD count minus NGD count as an integer, including empty lists, repeated occurrences and cancellation. The complete source leaf has ten proofs: eight proof terms and the complete root delegation are retained after LF normalization. Two original inductions use Classical.choice; the full archived leaf and historical replay remain preserved while the two active proof terms reuse current Omega signed balance and the checked E2 pass-gap theorem without changing their statements. Existing Omega zero-balance iff is also transported. Thirteen active Lean declarations are checked: five axiom-free and eight using only propext and Quot.sound. The pass-count gap equals the signed sum; zero signed sum and equal pass counts are each equivalent to equal NGD and PGD counts, without requiring either count to be zero. Rust counts classes from Boolean verdict patterns independently of the summed pointwise integer defects. Fresh E2/E6 fixture generation is checked against this independent E8 kernel and actual Lean source/Omega replay for all 37449 ordered lists of lengths zero through five. Fourteen corrupted paired tables and thirteen false Lean variants are rejected. Signed subtraction retains negative defects; balanced count equations alone do not identify the actual traces. The bounded census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+        "lean_module": "WitnessedDifference.LggrISignedBalance",
+        "receipt_json": "dag/derivations/09_information/der_9112/evidence/lean.json",
+        "lean_theorems": [
+          "source_signed_balance_from_omega",
+          "source_zero_balance_from_omega",
+          "deltaSum_cons",
+          "localPassCount_cons",
+          "globalPassCount_cons",
+          "pointwise_delta_eq_pgd_minus_ngd_indicator",
+          "pointwise_global_minus_local_indicator_eq_delta",
+          "delta_sum_eq_pgd_count_minus_ngd_count",
+          "global_minus_local_count_eq_delta_sum",
+          "global_minus_local_count_eq_pgd_minus_ngd",
+          "zero_signed_delta_iff_ngd_pgd_counts_balance",
+          "global_count_eq_local_count_iff_ngd_pgd_counts_balance",
+          "E8_signed_defect_balance"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_signed_balance.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md",
+          "dag/derivations/09_information/der_9112/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9113",
+      "code": "LGGR-I-E9-TWO-RATE-DASHBOARD",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E9: exact two-rate dashboard counterexample",
+      "statement": "The exact published ordered clean and cancelling lists each have length two, local pass count one, global pass count one and signed defect sum zero, while their EGD, NGD, PGD and ZDR counts all differ: the packets are (0,0,0,2) and (2,1,1,0). Thus the equal normalized pass rates at their common positive length do not determine the defect packet. Both source fixture definitions, all five source leaf proofs and the complete eight-conjunct root statement/delegation are retained after LF normalization. Exact maps identify current Omega sampleD and sampleC, and a second derivation reuses all eight conclusions of dashboard_rates_countermodel in the reversed witness orientation through E1/E2/E6 adapters. All nine active Lean declarations are axiom-free. Rust combines independent Boolean class counts and signed nonzero-occurrence counts, comparing all eight actual profile values for 73 ordered lists of lengths zero through two, then all eight conclusion bits for their 5329 ordered pairs. Actual Lean source/Omega execution agrees, finding 72 complete witnesses and 729 equal dashboards in that bounded census. Sixteen corrupted tables and eighteen false Lean variants are rejected, including each root conjunct and both fixture definitions. Empty-list checks concern counts only. No empirical evaluator adequacy, minimality, nonbinary input or complete publication-migration claim is made.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+        "lean_module": "WitnessedDifference.LggrITwoRateDashboard",
+        "receipt_json": "dag/derivations/09_information/der_9113/evidence/lean.json",
+        "lean_theorems": [
+          "rate_matched_clean_sample_counts",
+          "rate_matched_cancelling_sample_counts",
+          "same_lpr_gpr_and_delta_sum_different_egd",
+          "pass_rates_do_not_determine_egd",
+          "pass_rates_do_not_determine_defect_partition",
+          "E9_pass_rates_do_not_determine_egd",
+          "clean_to_omega",
+          "cancelling_to_omega",
+          "complete_source_counterexample_from_omega"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_two_rate_dashboard.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md",
+          "dag/derivations/09_information/der_9113/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9114",
+      "code": "LGGR-I-E10-DEFECT-MOMENTS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E10: exact defect moment reconstruction",
+      "statement": "Complete E10 moment reconstruction for arbitrary finite occurrence lists: EGD plus signed sum equals twice PGD, and EGD minus signed sum equals twice NGD. The four original leaf proof terms and complete root delegation are reused unchanged after LF normalization with constructive E7/E8 dependencies; original proofs with their historical dependencies are preserved and replayed separately. A second bridge reuses both current Omega moment identities through exact E1/E2/E6 adapters. Half recovery, source bounds/parity and guarded partition reconstruction are explicit. All nine active declarations use only propext and Quot.sound. Rust rejects length, signed-range and parity violations, handles signed and machine-boundary values, and independently checks 822 integer packets against partition enumeration. Actual Lean source/Omega replay reuses the exact E6 occurrence table on all 37449 lists through length five, preserving multiplicity and both uniqueness conclusions. The bounded census and machine implementation remain separate from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIDefectMoments.lean",
+        "lean_module": "WitnessedDifference.LggrIDefectMoments",
+        "receipt_json": "dag/derivations/09_information/der_9114/evidence/lean.json",
+        "lean_theorems": [
+          "egd_plus_delta_eq_twice_pgd_count",
+          "egd_minus_delta_eq_twice_ngd_count",
+          "same_egd_and_delta_sum_imply_same_ngd_pgd_counts",
+          "same_length_egd_and_delta_sum_imply_same_defect_partition",
+          "E10_defect_moment_reconstruction",
+          "source_moments_from_omega",
+          "source_half_recovery",
+          "source_moment_admissibility",
+          "guarded_moment_reconstruction"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_defect_moments.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md",
+          "dag/derivations/09_information/der_9114/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9115",
+      "code": "LGGR-I-E11-NGD-EXPOSURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E11: NGD exposure decomposition and local-pass bound",
+      "statement": "Complete E11 local exposure decomposition and NGD bound for arbitrary finite occurrence lists. The source definitions, four matching leaf proof terms and full root delegation are retained unchanged after LF normalization. The one original count induction and entire leaf remain preserved and replayed historically; its unchanged active statement has an explicit constructive induction. The bound is also transported from the current Omega theorem through exact E1/E2 adapters, and exact LGG predicate/count maps are retained. Nine active declarations are checked: three axiom-free and six using only propext and Quot.sound. Rust directly counts local, locally-and-globally-green and NGD occurrences, checks the additive split and overflow, and retains an undefined conditional NGD rate when local-pass count is zero. Positive denominators use exact rational values, cross-checked with E1. Actual Lean source/Omega execution reuses the paired E6/E2 occurrence tables on all 37449 ordered lists through length five, including empty inputs, repeated occurrences and positive/zero exposure implications. Arithmetic admission alone does not identify actual traces. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+        "lean_module": "WitnessedDifference.LggrINgdExposure",
+        "receipt_json": "dag/derivations/09_information/der_9115/evidence/lean.json",
+        "lean_theorems": [
+          "pointwise_local_green_iff_lgg_or_ngd",
+          "local_pass_count_eq_lgg_count_plus_ngd_count",
+          "ngd_count_le_local_pass_count",
+          "local_pass_count_zero_implies_ngd_count_zero",
+          "ngd_count_positive_implies_local_pass_count_positive",
+          "E11_ngd_bounded_by_local_pass_count",
+          "source_bound_from_omega",
+          "source_lgg",
+          "source_lgg_count"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md",
+          "dag/derivations/09_information/der_9115/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9116",
+      "code": "LGGR-I-E12-DIAGNOSTIC-QUOTIENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E12: full defect packet through the diagnostic quotient",
+      "statement": "Complete E12 diagnostic quotient sufficiency for the full five-field packet: signed delta, NGD, PGD, ZDR and EGD. All source definitions, the original existential proof and root delegation are retained unchanged after LF normalization. Four finite source proof terms are replaced constructively without changing their statements; the complete original leaf and its quotient prerequisites remain preserved and replayed historically. The active generic criterion reuses current Omega unary_descends_iff on the exact E4 source setoid. Explicit source/Omega packet and relation maps, inverse quotient maps, factor computations and uniqueness connect the full claim to current Omega delta_determined_by_diag_class and unaryFactor machinery. Twenty-one active declarations are checked: seven axiom-free and fourteen using only propext and Quot.sound. Independent Rust uses all five packet fields and the existing finite factor constructor, with deliberately reversed target enumeration. Actual Lean replay checks eight packets, all 64 ordered pairs and 256 Boolean readouts; exactly 16 descend through the diagnostic quotient. The four diagnostic classes can carry a three-valued packet; packet equality need not recover the dashboard. Factorability alone does not establish truth on the traces. No empirical evaluator adequacy, arbitrary evaluator input or complete publication-migration claim.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIDiagnosticQuotient.lean",
+        "lean_module": "WitnessedDifference.LggrIDiagnosticQuotient",
+        "receipt_json": "dag/derivations/09_information/der_9116/evidence/lean.json",
+        "lean_theorems": [
+          "invariantFactor_exists_iff_invariantCongruent",
+          "diagnostic_dashboard_zero_iff_same_local_and_global",
+          "diagnostic_dashboard_refines_local_dashboard",
+          "diagnostic_dashboard_separates_all_green_and_lggr",
+          "defect_packet_invariant_on_diagnostic_dashboard",
+          "defect_packet_factors_through_diagnostic_dashboard_quotient",
+          "E12_diagnostic_dashboard_factors",
+          "source_packet",
+          "source_relation",
+          "omega_packet_congruent",
+          "quotient_to_mk",
+          "quotient_from_mk",
+          "quotient_left_inverse",
+          "quotient_right_inverse",
+          "source_factor_mk",
+          "omega_factor_mk",
+          "factor_correspondence",
+          "source_factor_unique",
+          "omega_factor_unique",
+          "omega_packet_descends",
+          "source_factor_via_omega"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md",
+          "dag/derivations/09_information/der_9116/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9117",
+      "code": "LGGR-I-E13-PACKET-INSUFFICIENCY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E13: full defect packet does not determine either verdict",
+      "statement": "E13 full defect-packet non-sufficiency: the exact source triples 111 and 000 have equal signed delta, NGD, PGD, ZDR and EGD fields, while both local and global verdicts differ. All five source leaf statements and the published root are retained; four leaf proof terms and the root are reused verbatim after LF normalization. One finite proof is adapted constructively; the complete original leaf and its E12 quotient prerequisites are preserved and replayed historically. Full-packet/delta/kind bridges reuse current Omega delta_not_determine_local, delta_not_determine_global and kind_eq_iff_delta_eq; named-witness transport keeps both inequalities. Source and Omega no-factor theorems exclude any packet-to-Bool readout recovering either verdict on all eight traces. Sixteen active declarations are checked: fifteen axiom-free and one using only propext. Rust checks all 64 ordered pairs, the six diagnostic collisions, all eight Boolean readouts on the three legal packet values, and rejects malformed packets. The source theorem named local_pass_count is an individual Boolean-verdict claim, not a general list-count or empirical sufficiency theorem. Published papers remain unchanged; no LGGR deletion or complete publication migration is certified.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+        "lean_module": "WitnessedDifference.LggrIPacketInsufficiency",
+        "receipt_json": "dag/derivations/09_information/der_9117/evidence/lean.json",
+        "lean_theorems": [
+          "diagnostic_dashboard_zero_implies_defect_packet_eq",
+          "defect_packet_eq_does_not_imply_diagnostic_dashboard_zero",
+          "same_defect_packet_can_have_different_local_and_global_verdicts",
+          "defect_packet_does_not_determine_local_pass_count",
+          "defect_packet_does_not_determine_global_verdict",
+          "E13_defect_packet_non_sufficiency",
+          "omega_packet_eq_iff_delta_eq",
+          "source_packet_eq_iff_omega_kind",
+          "omega_packet_not_determine_local",
+          "omega_packet_not_determine_global",
+          "source_verdicts",
+          "omega_exact_witness",
+          "source_local_no_factor",
+          "source_global_no_factor",
+          "omega_local_no_factor",
+          "omega_global_no_factor"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_packet_insufficiency.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md",
+          "dag/derivations/09_information/der_9117/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9118",
+      "code": "LGGR-I-E14-ONE-BIT-RECONSTRUCTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E14: full packet plus either verdict reconstructs the dashboard",
+      "statement": "E14 one-bit reconstruction for the complete five-field defect packet. Both packet-plus-local and packet-plus-global equality are equivalent to diagnostic equality; either supplied absolute verdict determines the other, and both packet/bit pairs factor through the diagnostic quotient. All six source leaf statements, both pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; two finite equivalence statements have constructive replacements, with original terms and prerequisite proofs preserved and replayed separately. Full-packet bridges invoke current Omega delta reconstruction and kind/bit equivalences; actual source/Omega quotient factors, computation, correspondence, source uniqueness and transported factor existence connect the entire source result. Twenty-three active declarations are checked: eight axiom-free and fifteen using only propext and/or Quot.sound. Rust reuses the finite factor engine and independently reconstructs both verdicts, rejecting malformed packets and incompatible packet/bit combinations. The executable comparison covers all eight traces, all 64 ordered pairs and all 8192 signed-i8 packet/bit inputs in both directions. Four admissible inputs per direction correspond to the four absolute dashboards. This is a supplied finite Boolean-verdict theorem, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers are unchanged and LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+        "lean_module": "WitnessedDifference.LggrIOneBitReconstruction",
+        "receipt_json": "dag/derivations/09_information/der_9118/evidence/lean.json",
+        "lean_theorems": [
+          "defect_packet_with_local_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_with_global_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_plus_local_determines_global",
+          "defect_packet_plus_global_determines_local",
+          "defect_packet_with_local_factors_through_diagnostic_dashboard",
+          "defect_packet_with_global_factors_through_diagnostic_dashboard",
+          "E14_defect_packet_plus_local_determines_global",
+          "source_local_pair",
+          "source_global_pair",
+          "omega_packet_plus_local_determines_global",
+          "omega_packet_plus_global_determines_local",
+          "omega_local_pair_iff_diagnostic",
+          "omega_global_pair_iff_diagnostic",
+          "source_local_factor_mk",
+          "source_global_factor_mk",
+          "omega_local_factor_mk",
+          "omega_global_factor_mk",
+          "local_factor_correspondence",
+          "global_factor_correspondence",
+          "source_local_factor_unique",
+          "source_global_factor_unique",
+          "source_local_factor_via_omega",
+          "source_global_factor_via_omega"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_one_bit_reconstruction.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
+          "dag/derivations/09_information/der_9118/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9119",
+      "code": "LGGR-I-E15-DEFECT-KIND-NORMAL-FORM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E15: exact defect-kind normal form and verdict reconstruction",
+      "statement": "E15 defect-kind normal form: equality of the complete five-field defect packet is equivalent to equality of the source NGD/PGD/ZDR kind. Kind plus either absolute verdict characterizes the diagnostic quotient and determines the other verdict; both kind/verdict pairs factor through that quotient. All seven source leaf statements, the kind and pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; three finite equivalences have constructive replacements, with original terms and prerequisites preserved and replayed separately. Explicit mutually inverse enum maps connect source kinds to current Omega negative/positive/zero kinds; full-packet and verdict bridges invoke existing Omega classification and reconstruction theorems. Actual source/Omega quotient functions, computation, correspondence, uniqueness and transported factor existence complete the import. Twenty-nine active declarations are checked: eighteen axiom-free, three using propext and eight using Quot.sound. Rust checks all eight traces, 64 ordered pairs, three exact normal forms, both verdict reconstruction directions and all 4096 signed-i8/four-Boolean packet inputs. Only three packets are admitted. This is a finite supplied-verdict classification, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers remain unchanged and LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIDefectKindNormalForm.lean",
+        "lean_module": "WitnessedDifference.LggrIDefectKindNormalForm",
+        "receipt_json": "dag/derivations/09_information/der_9119/evidence/lean.json",
+        "lean_theorems": [
+          "defect_packet_eq_iff_defect_kind_eq",
+          "defect_kind_with_local_eq_iff_diagnostic_dashboard_zero",
+          "defect_kind_with_global_eq_iff_diagnostic_dashboard_zero",
+          "defect_kind_plus_local_determines_global",
+          "defect_kind_plus_global_determines_local",
+          "defect_kind_with_local_factors_through_diagnostic_dashboard",
+          "defect_kind_with_global_factors_through_diagnostic_dashboard",
+          "E15_defect_packet_eq_iff_defect_kind_eq",
+          "kind_left_inverse",
+          "kind_right_inverse",
+          "kind_correspondence",
+          "packet_equivalence_via_omega",
+          "pair_left_inverse",
+          "source_local_pair",
+          "source_global_pair",
+          "source_local_reconstruction_via_omega",
+          "source_global_reconstruction_via_omega",
+          "omega_local_pair_iff_diagnostic",
+          "omega_global_pair_iff_diagnostic",
+          "source_local_factor_mk",
+          "source_global_factor_mk",
+          "omega_local_factor_mk",
+          "omega_global_factor_mk",
+          "local_factor_correspondence",
+          "global_factor_correspondence",
+          "source_local_factor_unique",
+          "source_global_factor_unique",
+          "source_local_factor_via_omega",
+          "source_global_factor_via_omega"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_defect_kind.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
+          "dag/derivations/09_information/der_9119/evidence/source_custody.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9120",
+      "code": "LGGR-I-E16-BOOL-KEY-MINIMALITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E16: no Boolean key and the exact four-class diagnostic quotient",
+      "statement": "E16: no Boolean key exactly represents diagnostic equivalence on the eight supplied-verdict traces. All three source leaf statements and the published root are retained; one leaf proof term and the root are reused unchanged after LF normalization, and two leaf proofs are constructively adapted with originals replayed separately. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 results transfer across the source/target equivalence. Actual diagnostic quotient functions have checked inverse laws with Fin 4, unique on representatives and compatible with the Omega quotient. The published ledger says three-class diagnostic quotient; only the claim that three distinct classes suffice to rule out Bool is valid. The actual quotient has four classes, with fibers 3,3,1,1; this discrepancy is recorded without changing the publication. Nineteen active theorems: eight axiom-free, six using propext and five using propext plus Quot.sound. Rust enumerates all 72,353 two-, three- and four-valued trace keys. Actual Lean checks all 256 Boolean trace keys and 353 quotient readouts, with 33 corrupted tables rejected. The cost is the number of key values for exact diagnostic equality; no physical bit, evaluator adequacy or complete publication migration claim. LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+        "lean_module": "WitnessedDifference.LggrIBoolKeyMinimality",
+        "receipt_json": "dag/derivations/09_information/der_9120/evidence/lean.json",
+        "lean_theorems": [
+          "three_pairwise_distinct_diagnostic_classes",
+          "bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+          "exact_diagnostic_dashboard_needs_non_bool_key",
+          "E16_bool_dashboard_cannot_be_exact",
+          "named_witness_correspondence",
+          "three_classes_via_omega",
+          "source_no_bool_key_via_omega",
+          "source_no_three_key_via_omega",
+          "source_key4_exact",
+          "key_representative_roundtrip",
+          "key_factor_mk",
+          "key_factor_right_inverse",
+          "key_factor_left_inverse",
+          "representatives_distinct",
+          "source_key_factor_unique",
+          "omega_key_factor_mk",
+          "key_factor_correspondence",
+          "quotient_no_bool_key",
+          "quotient_no_three_key"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_bool_key.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md",
+          "dag/derivations/09_information/der_9120/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9120/evidence/claim_correction.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9121",
+      "code": "LGGR-I-E17-CARRIER-KERNEL-QUOTIENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+      "title": "LGGR I E17: exact carrier-kernel quotient and induced readout transport",
+      "statement": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29",
+        "N30",
+        "N31",
+        "N32",
+        "N33"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+        "lean_module": "WitnessedDifference.LggrICarrierKernel",
+        "receipt_json": "dag/derivations/09_information/der_9121/evidence/lean.json",
+        "lean_theorems": [
+          "carrierKernelPD_zeroRel",
+          "kernel_constancy",
+          "E17_carrier_collision_induces_zero_relation",
+          "E17_carrier_cannot_separate_witness",
+          "omega_relation",
+          "relation_correspondence",
+          "to_omega_mk",
+          "from_omega_mk",
+          "quotient_left_inverse",
+          "quotient_right_inverse",
+          "source_class_eq_iff_carrier",
+          "collision_classes",
+          "separation_classes",
+          "source_key_mk",
+          "omega_key_mk",
+          "key_correspondence",
+          "source_key_injective",
+          "source_key_realized",
+          "source_readout_mk",
+          "omega_readout_mk",
+          "readout_correspondence",
+          "source_readout_unique",
+          "source_readout_from_key",
+          "empty_source_quotient",
+          "empty_omega_quotient",
+          "source_quotient_subsingleton_iff"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_carrier_kernel.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md",
+          "dag/derivations/09_information/der_9121/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9122",
+      "code": "LGGR-I-E18-GLOBAL-FAILURE-PARTITION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E18: global-failure partition and exact source count transport",
+      "statement": "E18: every list of supplied Boolean verdict triples has global-failure count equal to NGD count plus LRGR count. The three supporting source proof texts and published root are retained unchanged; the exact predicates and counters are identified with current Omega, and failures_eq_ngd_add_lrgr is reused through the existing E1/E2 count adapters. Pointwise classes are disjoint and cover exactly global failures. The strict inequality NGD < failures is equivalent to an LRGR occurrence; the legacy helper deliberately requires both NGD and LRGR occurrences. Fourteen active declarations: eight axiom-free and six using propext plus Quot.sound. Rust and actual Lean check all 37,449 Boolean lists of lengths 0..5 using the retained E6/E2 occurrence tables. Rust separately preserves the exact historical four-trace fixture and empty-input/both-witness refusals, checks duplicate occurrences and rejects inconsistent or overflowing supplied counts. The count theorem includes empty lists; the legacy report API does not. No evaluator adequacy, external truth classifier, physical result or complete publication migration is inferred. LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29",
+        "N30",
+        "N31",
+        "N32",
+        "N33"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "lean_module": "WitnessedDifference.LggrIGlobalFailure",
+        "receipt_json": "dag/derivations/09_information/der_9122/evidence/lean.json",
+        "lean_theorems": [
+          "sample_count_eq_global_pass_add_global_failure",
+          "global_failure_indicator_eq_ngd_add_lrgr",
+          "global_failure_count_eq_ngd_add_lrgr",
+          "E18_global_failure_decomposition",
+          "source_lrgr",
+          "source_failure",
+          "source_lrgr_count",
+          "source_failure_count",
+          "source_partition_from_omega",
+          "failure_iff_ngd_or_lrgr",
+          "failure_classes_disjoint",
+          "source_strict_gap",
+          "source_guarded_strict_gap",
+          "empty_counts"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_global_failure.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md",
+          "dag/derivations/09_information/der_9122/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9122/evidence/legacy_checker_reference.json"
+        ]
+      }
+    },
+    {
       "id": "DER-370",
       "code": "WOLAND-NEWEST-RECHECK",
       "bucket": "DERIVED",
@@ -38085,6 +39524,99 @@
         "doc_refs": [
           "dag/derivations/06_wdp/woland_newest_recheck/README.md",
           "dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-371",
+      "code": "WOLAND-SELECTED-RECHECK-VERDICT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Woland verdict from the selected recheck",
+      "statement": "Fix a final candidate, its host-custodied manifest, an effective acceptance, and supplied historical replay and receipt data. The newest eligible replay pair determines the verdict. If no pair is eligible there is no host check on record. If the selected action's acceptance is stale, the verdict is CURRENT_ACCEPTANCE_UNCHECKED even when the pair is blocked. For a current action, blocking precedes receipt evaluation. For a current unblocked pair with a receipt, binding mismatch precedes manifest mismatch, and a correctly bound receipt on the final manifest gives CHECK_PASSED at exit zero or CHECK_FAILED otherwise. The verdict reads no other receipt once the pair is fixed.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
+        "lean_module": "WitnessedDifference.WolandSelectedRecheckVerdict",
+        "receipt_json": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json",
+        "lean_theorems": [
+          "newest_pair_determines_verdict",
+          "stale_precedes_blocking_and_receipt",
+          "current_blocked_precedes_receipt",
+          "current_completed_uses_selected_receipt",
+          "other_receipts_irrelevant",
+          "no_selected_pair_no_host_check",
+          "selected_completed_outcome"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/woland_selected_recheck_verdict/README.md",
+          "dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9123",
+      "code": "CONSTRUCTIVE-ORDERED-FIELD-SUPPORT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Constructive ordered-field support: explicit comparison and exact product differences",
+      "statement": "Under a supplied Lean core linearly ordered field with explicit decidable comparison, 22 theorems establish constructive order conversions, signs of products and inverses, multiplication monotonicity, subtraction identities and exact product-difference quotient decompositions. Six named instances derive equality and strict-order decisions plus associative and commutative operations from those same assumptions. All 28 declarations exclude Classical.choice and sorryAx; actual logical axioms are at most propext and Quot.sound. Independent exact Rust checks cover 49 pairs, 343 triples, 2401 quadruples and 16807 quotient cases over seven rational inputs, including zero and negative boundary controls. Twenty-two altered theorem statements are checked for Lean rejection with a compiling original. This is generic host support motivated by LGGR Volume I F2, not yet a derivative, an interior-optimum theorem, an inhabited rational field adapter, or a construction of the real numbers. The field and its order laws are quantified supplied data, not derived from the initial mark. Quotient identities include zero denominators under the field inverse-zero convention and do not cancel division by zero. F2 remains incomplete; no LGGR deletion is enabled.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+        "lean_module": "WitnessedDifference.ConstructiveOrderedField",
+        "receipt_json": "dag/derivations/09_information/der_9123/evidence/lean.json",
+        "lean_theorems": [
+          "le_of_not_le",
+          "lt_of_not_le",
+          "le_of_not_lt",
+          "lt_of_le_of_ne",
+          "not_lt_of_le",
+          "mul_nonneg",
+          "sub_mul",
+          "mul_sub",
+          "mul_le_right",
+          "mul_le_left",
+          "mul_nonpos_of_nonneg_of_nonpos",
+          "mul_nonpos_of_nonpos_of_nonneg",
+          "mul_nonneg_of_nonpos_of_nonpos",
+          "inv_pos",
+          "sub_add_sub_cancel",
+          "add_sub_add",
+          "product_sub",
+          "product_error",
+          "quotient_add",
+          "quotient_product_sub",
+          "sub_nonpos",
+          "neg_lt_neg"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9123_constructive_ordered_field.md",
+          "dag/derivations/09_information/der_9123/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9123/evidence/validation.json"
         ]
       }
     }
@@ -48178,6 +49710,660 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-9101",
+      "kind": "requires_admission",
+      "note": "Lean core host."
+    },
+    {
+      "from": "OWE-118",
+      "to": "DER-9101",
+      "kind": "requires_admission",
+      "note": "Existing AmpCarrier supplies finite additive and multiplicative laws; no action or physical interpretation is imported."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-9101",
+      "kind": "derives",
+      "note": "Reuse the generic finite-sum lemmas, not amp_compose or its fixed transition model."
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Lean core host.",
+      "to": "DER-9102"
+    },
+    {
+      "from": "OWE-118",
+      "kind": "requires_admission",
+      "note": "Supplied amplitude carrier; the generic theorem takes an additive inverse and cancellation law as explicit arguments.",
+      "to": "DER-9102"
+    },
+    {
+      "from": "DER-9101",
+      "kind": "derives",
+      "note": "Reuse independent complete-corpus reindexing and dependent product-of-sums proofs.",
+      "to": "DER-9102"
+    },
+    {
+      "from": "DER-344",
+      "kind": "derives",
+      "note": "Reuse the finite sum addition/map lemmas, not the fixed-transition amplitude composition model.",
+      "to": "DER-9102"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Explicitly identify the signed Boolean defect with the existing evaluator gluing defect.",
+      "to": "DER-9102"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9103",
+      "kind": "requires_admission",
+      "note": "Lean core host."
+    },
+    {
+      "from": "OWE-118",
+      "to": "DER-9103",
+      "kind": "requires_admission",
+      "note": "Supplied amplitude carrier; additive inverse and cancellation law are explicit additional arguments."
+    },
+    {
+      "from": "DER-9101",
+      "to": "DER-9103",
+      "kind": "derives",
+      "note": "Independent complete-corpus reindexing and product-of-sums identity."
+    },
+    {
+      "from": "DER-9102",
+      "to": "DER-9103",
+      "kind": "derives",
+      "note": "Signed Boolean residual identities, source helper proofs and explicit carrier cancellation."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-9103",
+      "kind": "derives",
+      "note": "Generic finite sum map/add lemmas; no fixed-transition amplitude model is assumed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9104",
+      "kind": "requires_admission",
+      "note": "Lean core host with the supplied Boolean verdict and integer arithmetic presentation."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9104",
+      "kind": "derives",
+      "note": "Reuse cancellation_countermodel directly, including nonzero pointwise defects and EGD two."
+    },
+    {
+      "from": "DER-365",
+      "to": "DER-9104",
+      "kind": "derives",
+      "note": "Byte-preserved source arithmetic definitions; correspondence to the Omega defect function."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9105",
+      "kind": "requires_admission",
+      "note": "Supplied Lean host, exact finite lists, Boolean verdicts and rational masses."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9105",
+      "kind": "derives",
+      "note": "Existing class-partition, EGD-count and signed-count identities."
+    },
+    {
+      "from": "DER-365",
+      "to": "DER-9105",
+      "kind": "derives",
+      "note": "Byte-preserved source arithmetic for the unchanged source predicates."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-9105",
+      "kind": "derives",
+      "note": "Constructive RawRat and rational quotient arithmetic; no Hermitian-space premise is used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9106",
+      "kind": "requires_admission",
+      "note": "Supplied Lean host, Boolean verdict triples and finite lists; subtraction takes place in Int."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9106",
+      "kind": "derives",
+      "note": "Existing arbitrary-list global-minus-local count identity, including empty samples."
+    },
+    {
+      "from": "DER-9105",
+      "to": "DER-9106",
+      "kind": "derives",
+      "note": "Reuses the exact source triple, source-to-Omega map and source-count correspondence; rational metric definitions are not premises."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9107",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean evaluator triples."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9107",
+      "kind": "derives",
+      "note": "Current Omega dashboard countermodel supplies global-count separation after its common passing prefix is identified."
+    },
+    {
+      "from": "DER-9105",
+      "to": "DER-9107",
+      "kind": "derives",
+      "note": "Retained source triple/class counter and source-to-Omega NGD correspondence."
+    },
+    {
+      "from": "DER-9106",
+      "to": "DER-9107",
+      "kind": "derives",
+      "note": "Exact published local/global counters and deltaSum, their correspondence, and the independent Rust count/sum implementation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9108",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean verdicts and the explicit local-only quotient."
+    },
+    {
+      "from": "DER-05",
+      "to": "DER-9108",
+      "kind": "derives",
+      "note": "Reuses unary_no_factor_of_witness, unary_descends_iff, unaryFactor and the finite Rust kernel/factor implementations."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9108",
+      "kind": "derives",
+      "note": "Current Omega verdict and signed-defect definitions."
+    },
+    {
+      "from": "DER-9105",
+      "to": "DER-9108",
+      "kind": "derives",
+      "note": "Exact source triple carrier and invertible coordinate adapter."
+    },
+    {
+      "from": "DER-9106",
+      "to": "DER-9108",
+      "kind": "derives",
+      "note": "Exact source local/global readouts and signed-defect correspondence."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9109",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean evaluator domain."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9109",
+      "kind": "derives",
+      "note": "Current Boolean semantic predicates, complete signed partition and zero-defect iff."
+    },
+    {
+      "from": "DER-9105",
+      "to": "DER-9109",
+      "kind": "derives",
+      "note": "Exact source defect predicates and all three source-to-Omega Boolean adapters."
+    },
+    {
+      "from": "DER-9106",
+      "to": "DER-9109",
+      "kind": "derives",
+      "note": "Exact source-to-Omega signed-defect correspondence."
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean evaluator domain and finite lists.",
+      "to": "DER-9110"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list egd_zero_iff_all_zdr constructive proof.",
+      "to": "DER-9110"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source predicates, source class-count transport and ZDR predicate correspondence.",
+      "to": "DER-9110"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact source signed-sum definition and checked Rust signed-defect implementation.",
+      "to": "DER-9110"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean evaluator domain and finite occurrence lists.",
+      "to": "DER-9111"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list split, three-class partition and subtraction identities.",
+      "to": "DER-9111"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source class-count and predicate correspondence for NGD, PGD and ZDR.",
+      "to": "DER-9111"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Exact source EGD count transport and independent Rust signed occurrence counts; reuses its comparison fixture.",
+      "to": "DER-9111"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean evaluator domain and finite occurrence lists.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list signed class-balance and zero-balance iff proofs.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source class-count transport and NGD/PGD predicate correspondence.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact source signed-sum transport and already checked source pass-gap identity; independent Rust pointwise sum.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "DER-9111",
+      "kind": "derives",
+      "note": "Retains the source leaf import context; this context carries the E6 fixture and its source counts. The signed-balance calculation separately uses the E1/E2 adapters.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean evaluator domain and finite occurrence lists.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing complete eight-conjunct two-rate counterexample over the identical named lists in reversed orientation.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source class-count and NGD/PGD/ZDR predicate correspondence.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact source local/global count and signed-sum correspondence.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Exact EGD-count correspondence and independent nonzero occurrence counter.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-9112",
+      "kind": "derives",
+      "note": "Retains source leaf import context and supplies independent Boolean class-count Rust implementation.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean verdicts and finite occurrence lists.",
+      "to": "DER-9114"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing plus/minus signed-moment identities reused through source adapters.",
+      "to": "DER-9114"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source class-count and predicate correspondence.",
+      "to": "DER-9114"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact signed-sum correspondence and signed Rust kernel.",
+      "to": "DER-9114"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Exact EGD correspondence, occurrence counts and preserved shared comparison table.",
+      "to": "DER-9114"
+    },
+    {
+      "from": "DER-9111",
+      "kind": "derives",
+      "note": "Constructive EGD decomposition and ZDR complement for the unchanged source proofs.",
+      "to": "DER-9114"
+    },
+    {
+      "from": "DER-9112",
+      "kind": "derives",
+      "note": "Constructive signed-balance proof and independent Boolean class counts.",
+      "to": "DER-9114"
+    },
+    {
+      "from": "DER-9113",
+      "kind": "derives",
+      "note": "Preserves the original source import context and counterexample motivating reconstruction.",
+      "to": "DER-9114"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean verdicts and finite occurrence lists.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list NGD bound transported to the exact source statement.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact class-count and NGD predicate maps; existing exact-rational metric implementation.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact local-pass correspondence and preserved E2 occurrence comparison table.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Preserved E6 defect-class and occurrence comparison table.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-9114",
+      "kind": "derives",
+      "note": "Retains the original source import context through defect moment reconstruction.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean verdict triples and exact equality.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing unary descent, factor construction and uniqueness for a supplied setoid.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing diagnostic class and defect-value congruence.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source verdict carrier, packet classifier definitions and carrier adapter.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact local/global verdict correspondence.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-9108",
+      "kind": "derives",
+      "note": "Exact source primitive difference kernel, local-only quotient and inverse carrier maps.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-9115",
+      "kind": "derives",
+      "note": "Preserves the original source import context through local exposure decomposition.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean verdict triples.",
+      "to": "DER-9117"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Current Omega delta non-sufficiency and kind/delta equivalence, connected to the complete packet.",
+      "to": "DER-9117"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source carrier, defect classifier and source/Omega adapter.",
+      "to": "DER-9117"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Source local/global verdict definitions.",
+      "to": "DER-9117"
+    },
+    {
+      "from": "DER-9116",
+      "kind": "derives",
+      "note": "Exact five-field packet, diagnostic quotient and packet transport.",
+      "to": "DER-9117"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean verdict carrier.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing unary factor construction and uniqueness.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Current Omega delta-plus-bit reconstruction and kind-plus-bit diagnostic equivalences.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source carrier, metric classifiers and source/Omega adapter.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-9116",
+      "kind": "derives",
+      "note": "Complete defect packet, diagnostic quotient, actual quotient maps and packet congruence.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "DER-9117",
+      "kind": "derives",
+      "note": "Full packet/delta/kind correspondence, verdict transport and necessity of adding an absolute bit.",
+      "to": "DER-9118"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean verdict carrier.",
+      "to": "DER-9119"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing unary factor construction and uniqueness.",
+      "to": "DER-9119"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Current Omega kind classification, diagnostic equivalences and delta/verdict reconstruction.",
+      "to": "DER-9119"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source carrier, metric classifiers and source/Omega adapter.",
+      "to": "DER-9119"
+    },
+    {
+      "from": "DER-9116",
+      "kind": "derives",
+      "note": "Complete defect packet and actual diagnostic quotient maps.",
+      "to": "DER-9119"
+    },
+    {
+      "from": "DER-9117",
+      "kind": "derives",
+      "note": "Complete source packet equality iff Omega kind equality and both verdict transports.",
+      "to": "DER-9119"
+    },
+    {
+      "from": "DER-9118",
+      "kind": "derives",
+      "note": "Preserved source prerequisite and guarded Rust reconstruction from complete normal-form packets.",
+      "to": "DER-9119"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean verdict carrier.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing unary factor construction and uniqueness.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing no-Bool, no-Fin-3 and exact-Fin-4 diagnostic key proofs.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source carrier and source/Omega adapter.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9108",
+      "kind": "derives",
+      "note": "Inverse trace transport for exact key impossibility and reversed Rust enumeration.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9116",
+      "kind": "derives",
+      "note": "Actual diagnostic quotient maps and relation correspondence.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9117",
+      "kind": "derives",
+      "note": "Exact named source witness triples.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9119",
+      "kind": "derives",
+      "note": "Preserved source prerequisite context; separates three defect-kind classes from four diagnostic classes.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, types, carrier projection and Boolean readout.",
+      "to": "DER-9121"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing quotient class equality, unary factors, uniqueness and subsingleton criterion.",
+      "to": "DER-9121"
+    },
+    {
+      "from": "DER-9108",
+      "kind": "derives",
+      "note": "Exact preserved source PrimitiveDifference construction and quotient declarations.",
+      "to": "DER-9121"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean verdict triples, finite lists and occurrence counts.",
+      "to": "DER-9122"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list failure partition, positive-count witness criterion and strict-gap characterization.",
+      "to": "DER-9122"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Retained E1/E2 source definitions, triple map, predicate and count correspondence.",
+      "to": "DER-9122"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Retained E6 occurrence table and source counter definitions reused by the independent executable comparison.",
+      "to": "DER-9122"
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-370",
       "kind": "requires_admission",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
@@ -48187,6 +50373,30 @@
       "to": "DER-370",
       "kind": "derives",
       "note": "Expands the replay-pair selection premise used by the successor-recheck verdict model."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-371",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-369",
+      "to": "DER-371",
+      "kind": "derives",
+      "note": "Reuse the completed recheck verdict precedence."
+    },
+    {
+      "from": "DER-370",
+      "to": "DER-371",
+      "kind": "derives",
+      "note": "Use historical prefix replay and newest eligible pair selection."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9123",
+      "kind": "requires_admission",
+      "note": "Supplied core host and quantified Field/OrderedRing/lawful linear order with explicit DecidableLE; this conditional support does not construct the host or derive it from the initial mark."
     }
   ],
   "admissions_catalog": {

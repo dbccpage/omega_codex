@@ -1,0 +1,116 @@
+WitnessedDifference.ConstructiveOrderedField.le_of_not_le.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  {a b : R} (h : ¬LE.le.{u} a b) : LE.le.{u} b a
+'WitnessedDifference.ConstructiveOrderedField.le_of_not_le' does not depend on any axioms
+WitnessedDifference.ConstructiveOrderedField.lt_of_not_le.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  {a b : R} (h : ¬LE.le.{u} a b) : LT.lt.{u} b a
+'WitnessedDifference.ConstructiveOrderedField.lt_of_not_le' does not depend on any axioms
+WitnessedDifference.ConstructiveOrderedField.le_of_not_lt.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  {a b : R} (h : ¬LT.lt.{u} a b) : LE.le.{u} b a
+'WitnessedDifference.ConstructiveOrderedField.le_of_not_lt' does not depend on any axioms
+WitnessedDifference.ConstructiveOrderedField.lt_of_le_of_ne.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  {a b : R} (hle : LE.le.{u} a b) (hne : Ne.{u + 1} a b) : LT.lt.{u} a b
+'WitnessedDifference.ConstructiveOrderedField.lt_of_le_of_ne' does not depend on any axioms
+WitnessedDifference.ConstructiveOrderedField.not_lt_of_le.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  {a b : R} (h : LE.le.{u} a b) : ¬LT.lt.{u} b a
+'WitnessedDifference.ConstructiveOrderedField.not_lt_of_le' does not depend on any axioms
+WitnessedDifference.ConstructiveOrderedField.mul_nonneg.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] {a b : R}
+  (ha : LE.le.{u} 0 a) (hb : LE.le.{u} 0 b) : LE.le.{u} 0 (HMul.hMul.{u, u, u} a b)
+'WitnessedDifference.ConstructiveOrderedField.mul_nonneg' depends on axioms: [propext]
+WitnessedDifference.ConstructiveOrderedField.sub_mul.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] (a b c : R) :
+  Eq.{u + 1} (HMul.hMul.{u, u, u} (HSub.hSub.{u, u, u} a b) c)
+    (HSub.hSub.{u, u, u} (HMul.hMul.{u, u, u} a c) (HMul.hMul.{u, u, u} b c))
+'WitnessedDifference.ConstructiveOrderedField.sub_mul' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.mul_sub.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] (a b c : R) :
+  Eq.{u + 1} (HMul.hMul.{u, u, u} a (HSub.hSub.{u, u, u} b c))
+    (HSub.hSub.{u, u, u} (HMul.hMul.{u, u, u} a b) (HMul.hMul.{u, u, u} a c))
+'WitnessedDifference.ConstructiveOrderedField.mul_sub' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.mul_le_right.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  {a b c : R} (hab : LE.le.{u} a b) (hc : LE.le.{u} 0 c) : LE.le.{u} (HMul.hMul.{u, u, u} a c) (HMul.hMul.{u, u, u} b c)
+'WitnessedDifference.ConstructiveOrderedField.mul_le_right' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.mul_le_left.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] {a b c : R}
+  (hab : LE.le.{u} a b) (hc : LE.le.{u} 0 c) : LE.le.{u} (HMul.hMul.{u, u, u} c a) (HMul.hMul.{u, u, u} c b)
+'WitnessedDifference.ConstructiveOrderedField.mul_le_left' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.mul_nonpos_of_nonneg_of_nonpos.{u} {R : Type u} [Lean.Grind.Field.{u} R]
+  [LE.{u} R] [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R]
+  [DecidableLE.{u} R] {a b : R} (ha : LE.le.{u} 0 a) (hb : LE.le.{u} b 0) : LE.le.{u} (HMul.hMul.{u, u, u} a b) 0
+'WitnessedDifference.ConstructiveOrderedField.mul_nonpos_of_nonneg_of_nonpos' depends on axioms: [propext,
+ Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.mul_nonpos_of_nonpos_of_nonneg.{u} {R : Type u} [Lean.Grind.Field.{u} R]
+  [LE.{u} R] [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R]
+  [DecidableLE.{u} R] {a b : R} (ha : LE.le.{u} a 0) (hb : LE.le.{u} 0 b) : LE.le.{u} (HMul.hMul.{u, u, u} a b) 0
+'WitnessedDifference.ConstructiveOrderedField.mul_nonpos_of_nonpos_of_nonneg' depends on axioms: [propext,
+ Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.mul_nonneg_of_nonpos_of_nonpos.{u} {R : Type u} [Lean.Grind.Field.{u} R]
+  [LE.{u} R] [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R]
+  [DecidableLE.{u} R] {a b : R} (ha : LE.le.{u} a 0) (hb : LE.le.{u} b 0) : LE.le.{u} 0 (HMul.hMul.{u, u, u} a b)
+'WitnessedDifference.ConstructiveOrderedField.mul_nonneg_of_nonpos_of_nonpos' depends on axioms: [propext,
+ Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.inv_pos.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] {a : R}
+  (ha : LT.lt.{u} 0 a) : LT.lt.{u} 0 (Inv.inv.{u} a)
+'WitnessedDifference.ConstructiveOrderedField.inv_pos' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.sub_add_sub_cancel.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  (a b c : R) :
+  Eq.{u + 1} (HAdd.hAdd.{u, u, u} (HSub.hSub.{u, u, u} a b) (HSub.hSub.{u, u, u} b c)) (HSub.hSub.{u, u, u} a c)
+'WitnessedDifference.ConstructiveOrderedField.sub_add_sub_cancel' does not depend on any axioms
+WitnessedDifference.ConstructiveOrderedField.add_sub_add.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] (x a y b : R) :
+  Eq.{u + 1} (HAdd.hAdd.{u, u, u} (HSub.hSub.{u, u, u} x a) (HSub.hSub.{u, u, u} y b))
+    (HSub.hSub.{u, u, u} (HAdd.hAdd.{u, u, u} x y) (HAdd.hAdd.{u, u, u} a b))
+'WitnessedDifference.ConstructiveOrderedField.add_sub_add' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.product_sub.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] (x a y b : R) :
+  Eq.{u + 1}
+    (HAdd.hAdd.{u, u, u} (HMul.hMul.{u, u, u} (HSub.hSub.{u, u, u} x a) y)
+      (HMul.hMul.{u, u, u} a (HSub.hSub.{u, u, u} y b)))
+    (HSub.hSub.{u, u, u} (HMul.hMul.{u, u, u} x y) (HMul.hMul.{u, u, u} a b))
+'WitnessedDifference.ConstructiveOrderedField.product_sub' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.product_error.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  (x a y b : R) :
+  Eq.{u + 1}
+    (HAdd.hAdd.{u, u, u}
+      (HAdd.hAdd.{u, u, u} (HMul.hMul.{u, u, u} (HSub.hSub.{u, u, u} x a) (HSub.hSub.{u, u, u} y b))
+        (HMul.hMul.{u, u, u} (HSub.hSub.{u, u, u} x a) b))
+      (HMul.hMul.{u, u, u} (HSub.hSub.{u, u, u} y b) a))
+    (HSub.hSub.{u, u, u} (HMul.hMul.{u, u, u} x y) (HMul.hMul.{u, u, u} a b))
+'WitnessedDifference.ConstructiveOrderedField.product_error' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.quotient_add.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  (x y h : R) :
+  Eq.{u + 1} (HAdd.hAdd.{u, u, u} (HDiv.hDiv.{u, u, u} x h) (HDiv.hDiv.{u, u, u} y h))
+    (HDiv.hDiv.{u, u, u} (HAdd.hAdd.{u, u, u} x y) h)
+'WitnessedDifference.ConstructiveOrderedField.quotient_add' depends on axioms: [propext]
+WitnessedDifference.ConstructiveOrderedField.quotient_product_sub.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R]
+  (x a y b h : R) :
+  Eq.{u + 1}
+    (HAdd.hAdd.{u, u, u} (HMul.hMul.{u, u, u} (HDiv.hDiv.{u, u, u} (HSub.hSub.{u, u, u} x a) h) y)
+      (HMul.hMul.{u, u, u} a (HDiv.hDiv.{u, u, u} (HSub.hSub.{u, u, u} y b) h)))
+    (HDiv.hDiv.{u, u, u} (HSub.hSub.{u, u, u} (HMul.hMul.{u, u, u} x y) (HMul.hMul.{u, u, u} a b)) h)
+'WitnessedDifference.ConstructiveOrderedField.quotient_product_sub' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveOrderedField.sub_nonpos.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] {a b : R}
+  (hab : LE.le.{u} a b) : LE.le.{u} (HSub.hSub.{u, u, u} a b) 0
+'WitnessedDifference.ConstructiveOrderedField.sub_nonpos' does not depend on any axioms
+WitnessedDifference.ConstructiveOrderedField.neg_lt_neg.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [Std.LawfulOrderLT.{u} R] [Std.IsLinearOrder.{u} R] [Lean.Grind.OrderedRing.{u} R] [DecidableLE.{u} R] {a b : R}
+  (hab : LT.lt.{u} a b) : LT.lt.{u} (Neg.neg.{u} b) (Neg.neg.{u} a)
+'WitnessedDifference.ConstructiveOrderedField.neg_lt_neg' depends on axioms: [propext]
+'WitnessedDifference.ConstructiveOrderedField.decidableEq' depends on axioms: [propext]
+'WitnessedDifference.ConstructiveOrderedField.decidableLT' does not depend on any axioms
+'WitnessedDifference.ConstructiveOrderedField.addAssociative' does not depend on any axioms
+'WitnessedDifference.ConstructiveOrderedField.addCommutative' does not depend on any axioms
+'WitnessedDifference.ConstructiveOrderedField.mulAssociative' does not depend on any axioms
+'WitnessedDifference.ConstructiveOrderedField.mulCommutative' does not depend on any axioms

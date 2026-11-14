@@ -1,0 +1,183 @@
+{
+  "schema": "omega_codex.lggr_d3_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "e3cb274cdcfdecd145870714b6ba3b6b8328e2cd",
+  "status": "LOCAL_VALIDATED_PR_UNMERGED",
+  "scope": "D3 exact four-term finite identity for arbitrary supplied weights and Boolean evaluators. Rust has an explicit signed rational checker and a separate nonnegative paper-model wrapper. G1 remains explicit; G2/G3 are not assumed. Generic carrier theorem supplies an additive inverse. No analytic real-exponential realization or empirical corpus adequacy is asserted.",
+  "results": {
+    "lean_census": {
+      "theorems": 16,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "classical_choice": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 8,
+      "integer_cases": 32768,
+      "rational_cases": 32768,
+      "signed_rational_cases": 1000,
+      "actual_lean_execution": true
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 7,
+      "original_compiles": true,
+      "receipt": "docs/gated_execution_receipts/test_lggr_full_residual.json",
+      "commit": "958bff67130575ec8068f39e863506e0936bc322"
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 408
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 540,
+      "edges": 1694,
+      "modules": 333,
+      "theorems": 9542
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 540,
+      "check_mode_passed": true
+    },
+    "required_gates": [
+      {
+        "exit_code": 0,
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "name": "rust_workspace_build"
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "name": "fisher_compile"
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "name": "autop_s1"
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "name": "autop_s2"
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "name": "autop_s3"
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "name": "atpu_s4"
+      }
+    ],
+    "s3_final": {
+      "tests_passed": 3,
+      "recording_disabled": true
+    },
+    "s4_final": {
+      "tests_passed": 16,
+      "recording_disabled": true,
+      "physical_measurements": 0
+    },
+    "graph_regressions": {
+      "dag_tests": 22,
+      "scope_count_tests": 5,
+      "failures": 0
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    },
+    "rust_workspace_build": {
+      "exit_code": 0,
+      "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+      "after_signed_weight_extension": true
+    },
+    "required_gates_note": "The workspace build was rerun after adding signed rational inputs. All remaining required gates passed on unchanged relevant sources and unchanged Lake configuration; S3/S4 normal runs had recording disabled.",
+    "graph_and_catalog_regressions": {
+      "dag_tests": 22,
+      "scope_count_tests": 5,
+      "tripartite_tests": 6,
+      "gap_catalog_tests": 13,
+      "failures": 0
+    },
+    "generated_audits": {
+      "tripartite_exit_code": 0,
+      "gap_catalog_exit_code": 0,
+      "classification": "PERFECTED",
+      "classification_scope": "Artifact/receipt classification only; no analytic, empirical or migration closure."
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9103/evidence/author_review.md",
+    "signed_weight_gap_repaired": true
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware",
+    "Analytic real-exponential realization"
+  ],
+  "local_gate_launcher": "Required commands were run directly; the local-gate launcher was unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "prior_execution": {
+    "commit": "ee11730888498669fc6b632f9cb3e28815d34cb9",
+    "receipt": "dag/derivations/09_information/der_9103/evidence/pre_signed_execution.json",
+    "custody": "dag/derivations/09_information/der_9103/evidence/pre_signed_source_custody.json",
+    "numerical": "dag/derivations/09_information/der_9103/evidence/pre_signed_numerical_execution.json",
+    "note": "Preserved earlier nonnegative-only execution; final scope adds signed inputs."
+  },
+  "executed_commands": [
+    {
+      "name": "lake",
+      "command": "lake build",
+      "exit_code": 0
+    },
+    {
+      "name": "numerical",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information d3_ -- --include-ignored",
+      "exit_code": 0
+    },
+    {
+      "name": "mutations",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 --bin gated_execution -- record code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
+      "exit_code": 0
+    },
+    {
+      "name": "lean_receipt",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.LggrIFullResidual --verify-receipt",
+      "exit_code": 0
+    },
+    {
+      "name": "dag",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+      "exit_code": 0
+    },
+    {
+      "name": "tripartite",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g04 --bin generate_tripartite_correspondence_audit",
+      "exit_code": 0
+    },
+    {
+      "name": "gap_catalog",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --bin generate_test_gap_catalog",
+      "exit_code": 0
+    },
+    {
+      "name": "atlas",
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+      "exit_code": 0
+    }
+  ]
+}

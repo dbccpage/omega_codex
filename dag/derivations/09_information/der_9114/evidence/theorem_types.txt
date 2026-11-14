@@ -1,0 +1,210 @@
+WitnessedDifference.LggrIDefectMoments.Source.egd_plus_delta_eq_twice_pgd_count : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @Eq.{1} Int
+    (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd)
+      (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples))
+      (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+    (@HMul.hMul.{0, 0, 0} Int Int Int (@instHMul.{0} Int Int.instMul)
+      (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples)))
+WitnessedDifference.LggrIDefectMoments.Source.egd_minus_delta_eq_twice_ngd_count : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @Eq.{1} Int
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples))
+      (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+    (@HMul.hMul.{0, 0, 0} Int Int Int (@instHMul.{0} Int Int.instMul)
+      (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)))
+WitnessedDifference.LggrIDefectMoments.Source.same_egd_and_delta_sum_imply_same_ngd_pgd_counts : ∀
+  (xs ys : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+  (hE :
+    @Eq.{1} Nat (WitnessedDifference.LggrIZeroGate.Source.egdCount xs)
+      (WitnessedDifference.LggrIZeroGate.Source.egdCount ys))
+  (hD :
+    @Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum xs)
+      (WitnessedDifference.LggrICountGap.Source.deltaSum ys)),
+  And
+    (@Eq.{1} Nat
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple xs)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple ys))
+    (@Eq.{1} Nat
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple xs)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple ys))
+WitnessedDifference.LggrIDefectMoments.Source.same_length_egd_and_delta_sum_imply_same_defect_partition : ∀
+  (xs ys : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+  (hLen :
+    @Eq.{1} Nat (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple xs)
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple ys))
+  (hE :
+    @Eq.{1} Nat (WitnessedDifference.LggrIZeroGate.Source.egdCount xs)
+      (WitnessedDifference.LggrIZeroGate.Source.egdCount ys))
+  (hD :
+    @Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum xs)
+      (WitnessedDifference.LggrICountGap.Source.deltaSum ys)),
+  And
+    (@Eq.{1} Nat
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple xs)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple ys))
+    (And
+      (@Eq.{1} Nat
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple xs)
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple ys))
+      (@Eq.{1} Nat
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple xs)
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple ys)))
+WitnessedDifference.LggrIDefectMoments.E10_defect_moment_reconstruction : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  And
+    (@Eq.{1} Int
+      (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd)
+        (@Nat.cast.{0} Int instNatCastInt
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIZeroGate.Source.isEGDTriple samples))
+        (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+      (@HMul.hMul.{0, 0, 0} Int Int Int (@instHMul.{0} Int Int.instMul)
+        (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))
+        (@Nat.cast.{0} Int instNatCastInt
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))))
+    (@Eq.{1} Int
+      (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+        (@Nat.cast.{0} Int instNatCastInt
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIZeroGate.Source.isEGDTriple samples))
+        (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+      (@HMul.hMul.{0, 0, 0} Int Int Int (@instHMul.{0} Int Int.instMul)
+        (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))
+        (@Nat.cast.{0} Int instNatCastInt
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples))))
+WitnessedDifference.LggrIDefectMoments.source_moments_from_omega : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  And
+    (@Eq.{1} Int
+      (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd)
+        (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples))
+        (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+      (@HMul.hMul.{0, 0, 0} Int Int Int (@instHMul.{0} Int Int.instMul)
+        (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))
+        (@Nat.cast.{0} Int instNatCastInt
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))))
+    (@Eq.{1} Int
+      (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+        (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples))
+        (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+      (@HMul.hMul.{0, 0, 0} Int Int Int (@instHMul.{0} Int Int.instMul)
+        (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))
+        (@Nat.cast.{0} Int instNatCastInt
+          (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples))))
+WitnessedDifference.LggrIDefectMoments.source_half_recovery : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  And
+    (@Eq.{1} Int
+      (@HDiv.hDiv.{0, 0, 0} Int Int Int (@instHDiv.{0} Int Int.instDiv)
+        (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd)
+          (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples))
+          (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+        (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2))))
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples)))
+    (@Eq.{1} Int
+      (@HDiv.hDiv.{0, 0, 0} Int Int Int (@instHDiv.{0} Int Int.instDiv)
+        (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+          (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples))
+          (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+        (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2))))
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)))
+WitnessedDifference.LggrIDefectMoments.source_moment_admissibility : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  And
+    (@LE.le.{0} Nat instLENat (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)
+      (@List.length.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple samples))
+    (And
+      (@LE.le.{0} Int Int.instLEInt
+        (@Neg.neg.{0} Int Int.instNegInt
+          (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)))
+        (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+      (And
+        (@LE.le.{0} Int Int.instLEInt (WitnessedDifference.LggrICountGap.Source.deltaSum samples)
+          (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples)))
+        (And
+          (@Eq.{1} Int
+            (@HMod.hMod.{0, 0, 0} Int Int Int (@instHMod.{0} Int Int.instMod)
+              (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd)
+                (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples))
+                (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+              (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2))))
+            (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))))
+          (@Eq.{1} Int
+            (@HMod.hMod.{0, 0, 0} Int Int Int (@instHMod.{0} Int Int.instMod)
+              (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+                (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrIZeroGate.Source.egdCount samples))
+                (WitnessedDifference.LggrICountGap.Source.deltaSum samples))
+              (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2))))
+            (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0)))))))
+WitnessedDifference.LggrIDefectMoments.guarded_moment_reconstruction : ∀ (n e : Nat) (d : Int)
+  (hlen : @LE.le.{0} Nat instLENat e n)
+  (hlo : @LE.le.{0} Int Int.instLEInt (@Neg.neg.{0} Int Int.instNegInt (@Nat.cast.{0} Int instNatCastInt e)) d)
+  (hhi : @LE.le.{0} Int Int.instLEInt d (@Nat.cast.{0} Int instNatCastInt e))
+  (hpar :
+    @Eq.{1} Int
+      (@HMod.hMod.{0, 0, 0} Int Int Int (@instHMod.{0} Int Int.instMod)
+        (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd) (@Nat.cast.{0} Int instNatCastInt e) d)
+        (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2))))
+      (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0)))),
+  And
+    (@LE.le.{0} Int Int.instLEInt (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0)))
+      (@HDiv.hDiv.{0, 0, 0} Int Int Int (@instHDiv.{0} Int Int.instDiv)
+        (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd) (@Nat.cast.{0} Int instNatCastInt e) d)
+        (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))))
+    (And
+      (@LE.le.{0} Int Int.instLEInt (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0)))
+        (@HDiv.hDiv.{0, 0, 0} Int Int Int (@instHDiv.{0} Int Int.instDiv)
+          (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub) (@Nat.cast.{0} Int instNatCastInt e) d)
+          (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))))
+      (And
+        (@Eq.{1} Int
+          (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd)
+            (@HDiv.hDiv.{0, 0, 0} Int Int Int (@instHDiv.{0} Int Int.instDiv)
+              (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd) (@Nat.cast.{0} Int instNatCastInt e) d)
+              (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2))))
+            (@HDiv.hDiv.{0, 0, 0} Int Int Int (@instHDiv.{0} Int Int.instDiv)
+              (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub) (@Nat.cast.{0} Int instNatCastInt e) d)
+              (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))))
+          (@Nat.cast.{0} Int instNatCastInt e))
+        (And
+          (@Eq.{1} Int
+            (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+              (@HDiv.hDiv.{0, 0, 0} Int Int Int (@instHDiv.{0} Int Int.instDiv)
+                (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd) (@Nat.cast.{0} Int instNatCastInt e)
+                  d)
+                (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2))))
+              (@HDiv.hDiv.{0, 0, 0} Int Int Int (@instHDiv.{0} Int Int.instDiv)
+                (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub) (@Nat.cast.{0} Int instNatCastInt e)
+                  d)
+                (@OfNat.ofNat.{0} Int (nat_lit 2) (@instOfNat (nat_lit 2)))))
+            d)
+          (@Eq.{1} Nat
+            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+              (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat) n e) e)
+            n))))
