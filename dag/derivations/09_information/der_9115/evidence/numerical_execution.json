@@ -49,7 +49,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 11,
-    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_ngd_exposure -- --nocapture"
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_ngd_exposure.json",
+    "commit": "a62de92c7db1b987cc28384d72ad9c32767d36f9"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrINgdExposure.lean": "7fcc1552e4e8b855364e3e5c6493cdfb3adbd45f6fdfb9085443c797699a6c67",
