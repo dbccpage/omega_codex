@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 532 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 426 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 100 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 534 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 427 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 426 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 220 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 68 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 427 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 221 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 532,
-    "perfected_count": 426,
+    "total_nodes": 534,
+    "perfected_count": 427,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 100,
+    "non_perfected_count": 101,
     "bucket_counts": {
-      "DERIVED": 443,
-      "OWED": 79,
+      "DERIVED": 444,
+      "OWED": 80,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 441,
+      "lean_verified": 442,
       "lean_partial": 3,
-      "lean_missing": 88,
-      "checks_present": 444,
-      "checks_missing": 88,
-      "gated_nodes": 159,
-      "gated_execution_verified": 15,
+      "lean_missing": 89,
+      "checks_present": 445,
+      "checks_missing": 89,
+      "gated_nodes": 160,
+      "gated_execution_verified": 16,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 220,
-      "prose_documented": 532,
+      "rust_mechanized": 221,
+      "prose_documented": 534,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 443
+      "nodes_with_ungated_checks": 444
     },
-    "lean_formalized_total_theorems": 9453,
-    "lean_formalized_total_modules": 326,
-    "unique_rust_checks": 264,
-    "nodes_with_rust_checks_count": 444,
+    "lean_formalized_total_theorems": 9480,
+    "lean_formalized_total_modules": 327,
+    "unique_rust_checks": 266,
+    "nodes_with_rust_checks_count": 445,
     "rust_verified": true,
-    "rust_files_present": 690,
-    "rust_mechanized_nodes_count": 220
+    "rust_files_present": 693,
+    "rust_mechanized_nodes_count": 221
   },
   "perfected_nodes": [
     "DER-52",
@@ -478,7 +478,8 @@
     "DER-348",
     "DER-364",
     "DER-365",
-    "DER-366"
+    "DER-366",
+    "DER-349"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -588,7 +589,8 @@
     "OWE-118",
     "OWE-120",
     "DER-363",
-    "OWE-119"
+    "OWE-119",
+    "OWE-121"
   ],
   "nodes": [
     {
@@ -53864,12 +53866,13 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 5,
           "doc_files": [
             "atlas/archive/claims/03_finite_obstruction/priced_observation.md",
             "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
             "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
-            "docs/priced_observation_statement_digests.json"
+            "docs/priced_observation_statement_digests.json",
+            "dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json"
           ],
           "research_map_refs": [
             "N28",
@@ -55435,6 +55438,202 @@
           "S0_lean_core_host"
         ],
         "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-349",
+      "code": "ACCOUNTABILITY-FIBRE-INSTANCES",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.AccountabilityInstances",
+          "source_file": "lean4/WitnessedDifference/AccountabilityInstances.lean",
+          "receipt_file": "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 27,
+          "theorems": [
+            "all_green_same_report",
+            "lggr_mixed_green_no_decoder",
+            "lggr_all_green_red",
+            "lggr_two_evaluators_defect",
+            "kind_a_fixture",
+            "kind_b_fixture",
+            "responder_iff_fiberConstant",
+            "correct_asks_on_mixed",
+            "correct_answers_on_constant",
+            "correct_unique",
+            "silent_answer_refuted",
+            "reflexive_ask_refuted",
+            "unsafe_of_fibre_veto",
+            "spt_fixture_lamp_off_constant",
+            "spt_fixture_keep_on_off_refuted",
+            "spt_fixture_ask_on_off_refuted",
+            "spt_fixture_lamp_on_must_ask",
+            "spt_fixture_correct_responder_exists",
+            "fiberConstant_restrict",
+            "fiberConstant_refine",
+            "enlarge_breaks",
+            "coarsen_breaks",
+            "establishes_closed",
+            "closed_not_establishes",
+            "no_promotion",
+            "waiver_blocks_certification",
+            "handoff_no_decoder"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 4,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs",
+            "code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs",
+            "code/rust/tests/spine/information.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs",
+              "commit": "f70a550d4770bf6c535595329ef2dda1467bbacb",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_accountability_instances_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs",
+            "code/rust/tests/spine/information.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/accountability.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "docs/research_map.md",
+            "dag/derivations/integration/der_349_accountability_instances.md",
+            "dag/derivations/integration/accountability_fixtures.json"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07",
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-121",
+      "code": "ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-121). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/der_349_accountability_instances.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07",
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "accountability_operational_binding_admission"
+        ],
+        "defines_admissions": [
+          "accountability_operational_binding_admission"
+        ],
         "open_bridge_dependencies": []
       }
     }
