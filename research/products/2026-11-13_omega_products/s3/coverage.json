@@ -1,0 +1,132 @@
+{
+  "schema": "omega.autop.s3.coverage.v1",
+  "profile": "omega.finite.v1",
+  "source_revision": "a7b2c3c1a69cd6ae1c8796f8457135af201d3839",
+  "contract_lf_sha256": "3cf6c0f6e9a3d81cc14d2157de35931c2e44ac643e67f823119ea388560fcb9b",
+  "core_modules_root": "code/rust/autop_s2/lean",
+  "rust_adapter": "code/rust/autop_s2/src/formal.rs",
+  "integration_gate": "autop_s3",
+  "transport": {
+    "target": "AutoPFiniteCensus",
+    "build": "lake build AutoPFiniteCore +AutoPFiniteCensus:olean",
+    "run": "lake env lean --run code/rust/autop_s2/lean/AutoPFiniteCensus.lean",
+    "proof_status": "Outside the proof library; standard JSON uses Classical.choice, recorded separately in the receipt. The 49 authored theorem dependencies stay within propext and Quot.sound."
+  },
+  "coverage": [
+    {
+      "construct": "Bool, Nat64, Bits4, EdgeMask, nominal IDs and enums; flat structural records and nominal entities",
+      "formal": [
+        "AutoPFinite.erase_value_typed",
+        "AutoPFinite.checker_sound",
+        "AutoPFinite.execute_success_typed"
+      ],
+      "bridge": "Rust source parsing, typing, normalization, strict input decoding and core extraction are tested, not proved."
+    },
+    {
+      "construct": "Variables, fields, arithmetic, comparisons, if, short-circuit, let, Option<Row>",
+      "formal": [
+        "AutoPFinite.execute_success_typed",
+        "AutoPFinite.add_value",
+        "AutoPFinite.multiply_value",
+        "AutoPFinite.subtract_value"
+      ],
+      "bridge": "Type preservation is for the Lean core's intrinsically typed evaluator. It does not imply arithmetic values match Rust for all programs."
+    },
+    {
+      "construct": "Acyclic first-order functions and receiver methods",
+      "formal": [
+        "AutoPFinite.receiver_lowering",
+        "AutoPFinite.receiver_value_preservation"
+      ],
+      "bridge": "Finite expansion into nameless bindings is bounded and tested. The core checker accepts an expanded expression, not the Rust function table. Receiver theorem equates two core constructors at equal core fuel."
+    },
+    {
+      "construct": "Finite relations: select, project, union, equijoin",
+      "formal": [
+        "AutoPFinite.selection_membership",
+        "AutoPFinite.projection_membership",
+        "AutoPFinite.projection_nodup",
+        "AutoPFinite.union_membership",
+        "AutoPFinite.equijoin_membership",
+        "AutoPFinite.query_execution",
+        "AutoPFinite.query_result_membership",
+        "AutoPFinite.join_execution",
+        "AutoPFinite.join_result_membership",
+        "AutoPFinite.rows_canonical_nodup"
+      ],
+      "bridge": "Actual query/join helper theorems require successful predicate evaluation and successful projection on selected rows. Relations in arbitrary typed environments are lists; global canonicality of every arbitrary environment is not claimed."
+    },
+    {
+      "construct": "count, checked sum, choose_min",
+      "formal": [
+        "AutoPFinite.count_success",
+        "AutoPFinite.count_empty",
+        "AutoPFinite.sum_empty",
+        "AutoPFinite.sequential_sum_value",
+        "AutoPFinite.sequential_keys_value",
+        "AutoPFinite.minimum_empty",
+        "AutoPFinite.minimum_success",
+        "AutoPFinite.distinct_minimum_keys",
+        "AutoPFinite.minimum_rejects_duplicate_key"
+      ],
+      "bridge": "Returned minimum is an input member with a least lexicographic tuple and pairwise distinct keys. No general progress/completeness or equal Rust work threshold theorem."
+    },
+    {
+      "construct": "Explicit relation keys",
+      "formal": [
+        "AutoPFinite.key_guard_success"
+      ],
+      "bridge": "The guard is executable; the named theorem proves it leaves successful rows unchanged. Key uniqueness itself is exercised by the comparison, not claimed as a separate proved refinement type."
+    },
+    {
+      "construct": "Pure effects and one terminal public C5 preparation",
+      "formal": [
+        "AutoPFinite.pure_has_no_observations",
+        "AutoPFinite.Boundary.preparation_has_no_read",
+        "AutoPFinite.Boundary.preparation_preserves",
+        "AutoPFinite.Boundary.offer_scope_preserved"
+      ],
+      "bridge": "No observation constructor exists in the pure core. Rust preparation, S1 text generation, parsing and actual capability calls remain tested bridges."
+    },
+    {
+      "construct": "Evidence context, issued ledger and finite repair",
+      "formal": [
+        "AutoPFinite.Boundary.evidence_binding",
+        "AutoPFinite.Boundary.unissued_reading_rejected",
+        "AutoPFinite.Boundary.finite_repair_correct",
+        "AutoPFinite.Boundary.accepted_repair_bound_and_minimum"
+      ],
+      "bridge": "The authority/ledger and hidden completion are model inputs. Digest fields are strings compared for equality; there is no SHA injectivity or physical authentication axiom."
+    }
+  ],
+  "outside": [
+    "Arbitrary nested records, relations or options",
+    "Stats result packaging with an optional row",
+    "Option of a scalar",
+    "Complete source grammar or JSON correctness",
+    "General correctness of Rust call expansion and context shifting",
+    "All Rust allocation/work costs or matching fuel thresholds",
+    "General progress and minimum existence",
+    "Physical instrument origin, hardware advantage or mathematical novelty"
+  ],
+  "limits": {
+    "adapter_nodes": 32768,
+    "adapter_conservative_serialized_bytes": 1048576,
+    "wire_line_bytes": 1048576,
+    "wire_bracket_depth": 256,
+    "wire_expression_depth": 128,
+    "max_core_check_fuel": 512,
+    "max_core_eval_fuel": 512,
+    "fuel_meaning": "Expression depth, independent of flat argument-list width; separate from cumulative Rust work, read price, edit cost and elapsed time."
+  },
+  "comparison": {
+    "relations": 16,
+    "ordered_relation_pairs": 256,
+    "receiver_inputs": 32,
+    "receiver_forms_per_input": 3,
+    "c5_subset_executions": 2048,
+    "c5_public": "Board ID/version 1; outer 1; mask 31; budget 8; 16 offer subsets; 64 price triples in {0,1,2,3}^3; both hidden values; outer-parity price 0"
+  },
+  "follow_on": "S4 is not implemented or authorized by this slice."
+}
+

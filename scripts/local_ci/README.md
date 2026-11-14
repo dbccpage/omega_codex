@@ -11,10 +11,15 @@ reads `ci/gates.toml`. It runs natively on this machine, with no Docker, WSL or 
 | `rust_fisher_check_tests_build` | REQUIRED | Fisher and shared check paths declared in `ci/gates.toml` | Compile the two Fisher integration test targets offline with `--no-run` |
 | `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
 | `autop_s1` | REQUIRED | AutoP S1, its Lean dependencies, or circuit artifacts declared in `ci/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored` |
+| `autop_s2` | REQUIRED | AutoP S2 and its S1/workspace dependencies | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2` |
+| `autop_s3` | REQUIRED | AutoP S1/S2, selected core, proof receipt and dependencies declared in `ci/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1` |
 | `suggest_checks` | ADVISORY | every run | `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin select_checks --` (lists deeper checks; runs nothing) |
 
 The required checks are selected by the changed paths in `ci/gates.toml`.
 The S1 gate includes its Lean comparison, which builds its scoped target first.
+The S3 gate likewise builds its core before the Rust/Lean comparison, current
+theorem/axiom receipt check, and semantic definition mutations. The full Lean
+build also watches `code/rust/autop_s2/lean/**`.
 Other execution of mutation suites, receipt replays, and Rust check suites is opt-in.
 
 ```powershell

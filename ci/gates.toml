@@ -1,6 +1,6 @@
 # Gates for local-gate (dbccpage/local-gate): `local-gate run` in this checkout.
 # Per PR, REQUIRED checks include the Rust and Lean builds and the path-scoped
-# Fisher compilation and AutoP S1/S2 execution gates below.
+# Fisher compilation and AutoP S1/S2/S3 execution gates below.
 # Other deeper checks (Lean mutation suites, receipt replays, Rust check suites) are opt-in until the math settles;
 # `suggest_checks` lists which of them a change reaches, without running them.
 
@@ -24,7 +24,7 @@ why = "rust_build compiles libraries and binaries, not integration tests. This c
 id = "lean_build"
 disposition = "REQUIRED"
 run = ["lake", "build"]
-paths = ["lean4/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+paths = ["lean4/**", "code/rust/autop_s2/lean/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
 timeout = 3600
 why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
 
@@ -42,7 +42,15 @@ disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2"]
 paths = ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "ci/gates.toml"]
 timeout = 1200
-why = "Execute the finite language, independent set oracle, 50,176 C5 lowering/verification cases, strict input/effect/evidence boundaries, CLI, and resource stops. General Lean language preservation is deferred to S3."
+why = "Execute the finite language, independent set oracle, 50,176 C5 lowering/verification cases, strict input/effect/evidence boundaries, CLI, and resource stops. The selected Lean core comparison is run separately by autop_s3."
+
+[[gate]]
+id = "autop_s3"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2", "--test", "s3_conformance", "--", "--include-ignored", "--test-threads=1"]
+paths = ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "ci/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "research/products/2026-11-13_omega_products/s3/**"]
+timeout = 1200
+why = "Build the selected Lean core, execute it against parsed/normalized Rust programs, audit current theorem statements/axioms and source-bound receipt, and reject semantic definition mutants. Explicitly enables the Lean test; does not depend on another gate's cache or order."
 
 [[gate]]
 id = "suggest_checks"
