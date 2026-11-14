@@ -9014,12 +9014,14 @@ Fix a completed, correctly bound, exit-zero host recheck as the last recheck. An
 - [Lean source](../lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_acceptance_successor/lean_receipts/woland_acceptance_successor_verification.json)
 - [Rust check](../code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json)
 
-## DER-369 · LGGR I C1: evaluated kernel composition on independent complete finite corpora
+<a id="der-9101"></a>
+
+## DER-9101 · LGGR I C1: evaluated kernel composition on independent complete finite corpora
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
 
 For an admitted AmpCarrier, a supplied boundary-slice split/concatenation equivalence G1, and independently supplied complete duplicate-free lists of full paths, boundaries and each dependent segment type, the global evaluated path sum equals the sum over boundaries of right and left evaluated segment-sum products, assuming G2 weight multiplication and G3 Boolean evaluator conjunction separately. The independent global list is shown to be a permutation of the generated Cartesian path list; equality of sums follows using existing PathSum sum_map, sum_flatMap, sum_mul and mul_sum proofs. G1 definitions and its equivalence proof are reused from LGGR 5a132051a6ca, with namespace relocation and explicit equivalence notation. The theorem is algebraic over the supplied carrier, not only an integer fixture; its concrete non-vacuity instance has two boundaries with different segment types and six independently ordered global paths. Rust checks G1 set equality with multiplicity and IDs before G2/G3, computes direct and factored exact rational sums independently, and refuses invalid weights and arithmetic overflow. All 256 integer/rational evaluator cases are compared with executable Lean. Admissions: S0_lean_core_host, path_amplitude_carrier, declared finite path types and exhaustive corpora, decidable equality on full paths, supplied weights/evaluators and the G1/G2/G3 laws. Real-exponential realization, operational corpus completeness and whole Volume I migration are not asserted. No LGGR deletion is certified.
 
-- [DAG node](../dag/derivation_dag.json) and [derivation](../dag/derivations/09_information/der_369_lggr_i_c1_kernel_composition.md).
-- [Lean source](../lean4/WitnessedDifference/LggrIKernelComposition.lean), [receipt](../dag/derivations/09_information/der_369/evidence/lean.json) and [custody](../dag/derivations/09_information/der_369/evidence/source_custody.json).
+- [DAG node](../dag/derivation_dag.json) and [derivation](../dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md).
+- [Lean source](../lean4/WitnessedDifference/LggrIKernelComposition.lean), [receipt](../dag/derivations/09_information/der_9101/evidence/lean.json) and [custody](../dag/derivations/09_information/der_9101/evidence/source_custody.json).
 - [Rust numerical checks](../code/rust/src/spine/information/lggr_kernel_composition.rs) and [real Lean mutations](../code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs).

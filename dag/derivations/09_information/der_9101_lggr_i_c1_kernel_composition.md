@@ -1,5 +1,5 @@
 ---
-id: "DER-369"
+id: "DER-9101"
 code: "LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION"
 title: "LGGR I C1: evaluated kernel composition on independent complete finite corpora"
 stage: "09_information"
@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.LggrIKernelComposition"
 lean_file: "lean4/WitnessedDifference/LggrIKernelComposition.lean"
-receipt: "der_369/evidence/lean.json"
+receipt: "dag/derivations/09_information/der_9101/evidence/lean.json"
 parents: ["OWE-01", "OWE-118", "DER-344"]
 children: []
 rust_checks:
@@ -18,7 +18,7 @@ rust_checks:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-369: LGGR Volume I C1 / Theorem 1
+# DER-9101: LGGR Volume I C1 / Theorem 1
 
 ## §1. Mathematical Statement
 
@@ -60,8 +60,8 @@ The new constructive nodup extensionality proof avoids the standard core
 perm_iff_count lemma's Classical.choice dependency. The thirteen checked
 theorems use only propext and Quot.sound, or subsets thereof. The reused
 source equivalence definition has no axiom dependencies. See the
-[receipt](der_369/evidence/lean.json) and
-[full types](der_369/evidence/theorem_types.txt).
+[receipt](der_9101/evidence/lean.json) and
+[full types](der_9101/evidence/theorem_types.txt).
 
 ## §3. Exact Source Correspondence
 
@@ -81,7 +81,7 @@ paper's conditional finite composition statement, not an assertion that all
 legacy generated-list theorem types are definitionally identical to the new
 corpus theorem. The manuscript, original ledger and original G1 file already
 exist byte-identically in Omega's archive; their hashes are recorded in the
-[custody map](der_369/evidence/source_custody.json).
+[custody map](der_9101/evidence/source_custody.json).
 
 ## §4. Rust Correspondence and Checks
 
@@ -141,4 +141,4 @@ $env:OMEGA_TEST_LEAN_MUTATIONS = '1'
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_kernel_composition -- --nocapture
 ~~~
 
-[Validation](der_369/evidence/validation.json) records actual execution results.
+[Validation](der_9101/evidence/validation.json) records actual execution results.

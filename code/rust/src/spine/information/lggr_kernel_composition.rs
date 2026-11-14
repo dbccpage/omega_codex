@@ -269,7 +269,7 @@ mod tests {
         let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
         assert_eq!(
             std::fs::read_to_string(
-                root.join("dag/derivations/09_information/der_369/evidence/comparison.tsv")
+                root.join("dag/derivations/09_information/der_9101/evidence/comparison.tsv")
             )
             .unwrap()
             .replace("\r\n", "\n"),
@@ -401,7 +401,7 @@ mod tests {
                 "env",
                 "lean",
                 "--run",
-                "dag/derivations/09_information/der_369/evidence/C1Oracle.lean",
+                "dag/derivations/09_information/der_9101/evidence/C1Oracle.lean",
             ])
             .current_dir(root)
             .output()

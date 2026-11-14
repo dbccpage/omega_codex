@@ -2185,12 +2185,11 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [OWE-121 · The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation](atlas_claim_ledger.md#owe-121) | OWED | Authority and receipts | Yes |
 | [DER-367 · Woland final-candidate verdict refinement](atlas_claim_ledger.md#der-367) | DERIVED | Authority and receipts | Yes |
 | [DER-368 · Woland acceptance-successor verdict refinement](atlas_claim_ledger.md#der-368) | DERIVED | Authority and receipts | Yes |
-
-| [DER-369 · LGGR I C1: evaluated kernel composition on independent complete finite corpora](atlas_claim_ledger.md#der-369) | DERIVED | Information | Yes |
+| [DER-9101 · LGGR I C1: evaluated kernel composition on independent complete finite corpora](atlas_claim_ledger.md#der-9101) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
 
 The [paper and DOI inventory](atlas_change_log.md#papers-and-doi-inventory) links to the sources and publication metadata present in this checkout.
 
-LGGR I C1 now has [independent-corpus composition](../dag/derivations/09_information/der_369_lggr_i_c1_kernel_composition.md) at [DER-369](atlas_claim_ledger.md#der-367). The source G1 equivalence and existing Omega sum proofs are reused. A complete duplicate-free independent path corpus is reindexed by the dependent boundary decomposition before separate G2/G3 factorization. Exact integer/rational Rust comparisons and explicit refusals accompany the conditional theorem; the real-exponential instance and publication-package migration remain separate.
+LGGR I C1 now has [independent-corpus composition](../dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md) at [DER-9101](atlas_claim_ledger.md#der-9101). The source G1 equivalence and existing Omega sum proofs are reused. A complete duplicate-free independent path corpus is reindexed by the dependent boundary decomposition before separate G2/G3 factorization. Exact integer/rational Rust comparisons and explicit refusals accompany the conditional theorem; the real-exponential instance and publication-package migration remain separate.

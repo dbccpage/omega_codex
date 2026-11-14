@@ -53,7 +53,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 446,
+      "count": 447,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3381,7 +3381,7 @@
     {
       "module": "WitnessedDifference.LggrIKernelComposition",
       "source": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
-      "receipt": "dag/derivations/09_information/der_369/evidence/lean.json",
+      "receipt": "dag/derivations/09_information/der_9101/evidence/lean.json",
       "theorems_checked": 13,
       "allowed_axioms": [
         "propext",
@@ -38006,7 +38006,7 @@
       }
     },
     {
-      "id": "DER-369",
+      "id": "DER-9101",
       "code": "LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
@@ -38026,7 +38026,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
         "lean_module": "WitnessedDifference.LggrIKernelComposition",
-        "receipt_json": "dag/derivations/09_information/der_369/evidence/lean.json",
+        "receipt_json": "dag/derivations/09_information/der_9101/evidence/lean.json",
         "lean_theorems": [
           "sigmaItems_nodup",
           "sigmaItems_complete",
@@ -38051,8 +38051,8 @@
           "code/rust/src/spine/information/lggr_kernel_composition.rs"
         ],
         "doc_refs": [
-          "dag/derivations/09_information/der_369_lggr_i_c1_kernel_composition.md",
-          "dag/derivations/09_information/der_369/evidence/source_custody.json"
+          "dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md",
+          "dag/derivations/09_information/der_9101/evidence/source_custody.json"
         ]
       }
     }
@@ -48134,19 +48134,19 @@
     },
     {
       "from": "OWE-01",
-      "to": "DER-369",
+      "to": "DER-9101",
       "kind": "requires_admission",
       "note": "Lean core host."
     },
     {
       "from": "OWE-118",
-      "to": "DER-369",
+      "to": "DER-9101",
       "kind": "requires_admission",
       "note": "Existing AmpCarrier supplies finite additive and multiplicative laws; no action or physical interpretation is imported."
     },
     {
       "from": "DER-344",
-      "to": "DER-369",
+      "to": "DER-9101",
       "kind": "derives",
       "note": "Reuse the generic finite-sum lemmas, not amp_compose or its fixed transition model."
     }

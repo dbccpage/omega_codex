@@ -266,4 +266,4 @@ Added a glossary of the six accountability names (LGGR, SPT, KWIK, KWIO, PEA, CR
 
 ## 2026-11-14: LGGR I C1 independent-corpus composition
 
-Added DER-369 with the published G1 definitions and proof terms, constructive corpus reindexing and existing Omega sum lemmas. Thirteen Lean theorems, independent exact Rust validation and the original source hashes are connected in the Atlas and DAG. C1 is conditional on its explicit finite-corpus/G1/G2/G3 premises; source publication files remain unchanged.
+Added DER-9101 with the published G1 definitions and proof terms, constructive corpus reindexing and existing Omega sum lemmas. Thirteen Lean theorems, independent exact Rust validation and the original source hashes are connected in the Atlas and DAG. C1 is conditional on its explicit finite-corpus/G1/G2/G3 premises; source publication files remain unchanged.
