@@ -3731,6 +3731,15 @@
         "WitnessedDifference.ProposalAdmissionBridge"
       ],
       "receipt": "dag/derivations/06_wdp/observer_readout/observer_readout_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WolandFinalCandidate",
+      "namespace": "WitnessedDifference.WolandFinalCandidate.",
+      "allowed_axioms": [],
+      "imports": [
+        "WitnessedDifference.FiberMinimaxAcceptor"
+      ],
+      "receipt": "dag/derivations/06_wdp/woland_final_candidate/lean_receipts/woland_final_candidate_verification.json"
     }
   ]
 }

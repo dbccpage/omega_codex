@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 444 | 442 | 436 | 373 |
+| DERIVED | 445 | 443 | 437 | 374 |
 | OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 444 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 445 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## Architecture review checkpoint
 
@@ -8989,3 +8989,15 @@ OWED: DER-349 states the fibre criterion for the justified no-change, for the ki
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
 - Document references: [dag/derivations/integration/der_349_accountability_instances.md](../dag/derivations/integration/der_349_accountability_instances.md)
+
+<a id="der-367"></a>
+
+## DER-367 · Woland final-candidate verdict refinement
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Fix a completed, correctly bound host recheck that exited zero on one checked manifest. Two endings expose the same recheck report. One retains that manifest and the other has a different final manifest. No deterministic decoder of the recheck report is exact on both endings. Any report-only decoder that avoids a false pass must withhold CHECK_PASSED on both. A host-custodied observation of manifest equality makes the verdict exact: matching manifests give CHECK_PASSED and differing manifests give OPEN_RESIDUAL with CHECK_NOT_ON_FINAL_CANDIDATE. With the observation withheld, the model leaves both endings open with the comparison unobserved. All four Lean theorems have empty axiom dependencies. The Rust fixture passes all four combinations.
+
+- [Written derivation](../dag/derivations/06_wdp/woland_final_candidate/README.md)
+- [Lean source](../lean4/WitnessedDifference/WolandFinalCandidate.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_final_candidate/lean_receipts/woland_final_candidate_verification.json)
+- [Rust check](../code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_final_candidate/rust_verification.json)

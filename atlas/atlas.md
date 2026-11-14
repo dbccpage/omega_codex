@@ -1513,6 +1513,8 @@ so one fiber with two validity values blocks every report-only decision (`split_
 
 The finite observer table checks which claim labels can coexist and gives an indifferent policy that agrees with the witness. An intact payment gate requires its external grant for every proposal [DER-366]. The [observer derivation](../dag/derivations/06_wdp/observer_readout/README.md) records the Lean declarations and the 300 rows compared with Rust.
 
+A passing Woland recheck can describe two run endings with different final manifests. A decoder of that report alone must withhold a pass to stay sound. A trusted observation of manifest equality resolves both verdicts [DER-367].
+
 #### Machines, codes and replay binding
 
 The extension to machines is an operational specification with finite obstructions, and it disclaims Turing completeness, any halting or Rice statement and any P versus NP statement [DER-190]. A direct machine with a declared halt state halts in one step exactly when its configuration is in that state. A machine encoded as a halt token followed by one five-token frame per rule decodes back to itself, so the encoder is injective, with length
@@ -2166,6 +2168,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-366 · Finite observer readouts and the external authorization gate](atlas_claim_ledger.md#der-366) | DERIVED | Authority and receipts | Yes |
 | [DER-349 · Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It](atlas_claim_ledger.md#der-349) | DERIVED | Authority and receipts | Yes |
 | [OWE-121 · The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation](atlas_claim_ledger.md#owe-121) | OWED | Authority and receipts | Yes |
+| [DER-367 · Woland final-candidate verdict refinement](atlas_claim_ledger.md#der-367) | DERIVED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
