@@ -22,7 +22,7 @@ Three habits run through every chapter, and they are the point of the exercise.
 
 ## Architecture review checkpoint
 
-The [foundations-first review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md) traces 33 mathematical spine nodes across seven pinned repositories and records gaps between those results and Woland’s runtime mechanisms. The [claim ledger](atlas_claim_ledger.md#architecture-review-checkpoint) records the checkpoint’s scope and links its evidence. The duplicate inventory records source classifications for 578 of 3,360 candidate blob pairs, with 2,782 awaiting adjudication. [Latest source comparison batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#source-comparisons-for-the-next-28-pairs)
+The [foundations-first review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md) traces 33 mathematical spine nodes across seven pinned repositories and records gaps between those results and Woland’s runtime mechanisms. The [claim ledger](atlas_claim_ledger.md#architecture-review-checkpoint) records the checkpoint’s scope and links its evidence. The duplicate inventory records source classifications for 1,790 of 3,360 candidate blob pairs, with 1,570 awaiting adjudication. [Latest source comparison batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#learning-proposals-immune-checks-and-provisional-custody)
 
 ## The story in brief
 
@@ -1513,6 +1513,10 @@ so one fiber with two validity values blocks every report-only decision (`split_
 
 The finite observer table checks which claim labels can coexist and gives an indifferent policy that agrees with the witness. An intact payment gate requires its external grant for every proposal [DER-366]. The [observer derivation](../dag/derivations/06_wdp/observer_readout/README.md) records the Lean declarations and the 300 rows compared with Rust.
 
+A passing Woland recheck can describe two run endings with different final manifests. A decoder of that report alone must withhold a pass to stay sound. A trusted observation of manifest equality resolves both verdicts [DER-367].
+
+When an admitted successor changes the command and source, a passing recheck applies only while the original acceptance is current and its checked manifest remains final. Stale acceptance takes precedence over a stale manifest. Either comparison alone loses a verdict distinction [DER-368].
+
 #### Machines, codes and replay binding
 
 The extension to machines is an operational specification with finite obstructions, and it disclaims Turing completeness, any halting or Rice statement and any P versus NP statement [DER-190]. A direct machine with a declared halt state halts in one step exactly when its configuration is in that state. A machine encoded as a halt token followed by one five-token frame per rule decodes back to itself, so the encoder is injective, with length
@@ -1544,6 +1548,19 @@ A correct responder answers $f$ where it is constant on the report class and ask
 An obligation is outstanding, discharged, waived, superseded or refused, and only a discharge establishes what was owed. Under a supplied certification rule, an obligation that is not discharged anywhere along a dependency path blocks certification at the start of the path (`no_promotion`). Two ledgers with one summary that differ in what is established refute every decoder of that from the summary (`handoff_no_decoder`). Fifteen simulated control-room fixtures are recomputed in Rust, with planted errors refused; their rules for an empty report class, stale evidence, authority labels and handoff have no Lean statement [DER-349].
 
 The statements are over supplied models. A proposal type with a no-change variant in a running engine, authority beyond supplied labels, time and stale evidence, dependent sensors, and whether the admitted model contains the actual situation are owed, and the last cannot be discharged by replay inside the model [OWE-121].
+
+#### Glossary of the six accountability names
+
+The governance repositories use six short names for these situations. Each is one reading of the fibre criterion above or a debt beside it, and none adds a criterion (reading, no node). The expansions are the ones the source repositories use.
+
+| Name | Stands for | In plain words | In the theory |
+| --- | --- | --- | --- |
+| LGGR | Local Green, Global Red | Every local check passes, and the whole is still wrong. | Three kinds: a wrong rule with nothing lost (`lggr_all_green_red`), lost information (`lggr_mixed_green_no_decoder`), and a report that no presentation gives [DER-349, DER-162, DER-117]. |
+| SPT | Silent Parrot Test | The right answer may be "change nothing", and saying so needs a reason. Neither a needless change nor reflexive waiting passes. | No change is one value of the needed action. A correct responder answers where the action is constant on the report class and asks where it is not (`correct_unique`, `silent_answer_refuted`, `reflexive_ask_refuted`) [DER-349]. |
+| KWIK | Know What It Knows | Keep what is established apart from what is assumed, observed or guessed, and state its scope. | A conclusion survives fewer presentations or a finer report, and can break under more presentations or a coarser report (`fiberConstant_restrict`, `fiberConstant_refine`, `enlarge_breaks`, `coarsen_breaks`) [DER-349, TFQ-0626]. Whether the actual situation is among the admitted presentations is owed [OWE-121]. |
+| KWIO | Know What It Owes | Every open obligation stays visible, and closing one is not the same as meeting it. | Five states, and only a discharge establishes (`closed_not_establishes`). An undischarged obligation on a dependency path blocks certification (`no_promotion`), and a handoff summary that loses what is established has no decoder (`handoff_no_decoder`) [DER-349]. |
+| PEA | Proposal, Evaluation, Authorization | Three separate roles. A passing check never by itself ends, merges or ships anything. | One report class with two validity values blocks every report-only authorization (`split_fiber_blocks_total_authorization`) [DER-189, TFQ-0684]. Authority beyond supplied role labels is owed [OWE-121]. |
+| CRC | Control Room Collapse | The local displays reassure while the global state is unsafe or unjustified. | No new mechanism: lost information, as in the second kind of LGGR, followed by an ending the evaluation does not support. Simulated control-room fixtures are recomputed in Rust [DER-349]. Time, stale evidence and dependent sensors are owed [OWE-121]. |
 
 ### Outside models and analysis
 
@@ -1587,7 +1604,7 @@ Nothing in these bands is forced in the spine's sense, because none of them is a
 
 Admitted throughout is the host [OWE-01]. The ledger band also uses the cost, retention, multiplicity, family and dynamics admissions [OWE-03, OWE-04]. The governance band supplies its no-decider premise and the ScopedSound hypothesis as inputs [DER-189, DER-123]. The analysis band admits the reading of integer statements as rational ones and treats continuum numbers as host values [DER-194, DER-179].
 
-Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 12 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
+Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 14 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
 
 ### Where these bands touch the ladder
 
@@ -2166,7 +2183,10 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-366 · Finite observer readouts and the external authorization gate](atlas_claim_ledger.md#der-366) | DERIVED | Authority and receipts | Yes |
 | [DER-349 · Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It](atlas_claim_ledger.md#der-349) | DERIVED | Authority and receipts | Yes |
 | [OWE-121 · The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation](atlas_claim_ledger.md#owe-121) | OWED | Authority and receipts | Yes |
-| [DER-369 · LGGR I C1: evaluated kernel composition on independent complete finite corpora](atlas_claim_ledger.md#der-367) | DERIVED | Information | Yes |
+| [DER-367 · Woland final-candidate verdict refinement](atlas_claim_ledger.md#der-367) | DERIVED | Authority and receipts | Yes |
+| [DER-368 · Woland acceptance-successor verdict refinement](atlas_claim_ledger.md#der-368) | DERIVED | Authority and receipts | Yes |
+
+| [DER-369 · LGGR I C1: evaluated kernel composition on independent complete finite corpora](atlas_claim_ledger.md#der-369) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

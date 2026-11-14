@@ -57,6 +57,22 @@ The next source comparison batch adds 26 classifications across the pinned sourc
 
 Reviewed the next 28 candidate blob pairs across 32 pinned path pairs, bringing the checkpoint to 578 of 3,360. [Source comparisons](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#source-comparisons-for-the-next-28-pairs)
 
+The checkpoint now classifies 804 of 3,360 candidate blob pairs. The report, spine records and compressed inventory carry forward the pinned comparisons and scoped Lean and Rust review checks. The remaining 2,556 pairs await source adjudication.
+
+The checkpoint now classifies 1,110 of 3,360 candidate blob pairs across 1,284 path pairs. The remaining 2,250 await adjudication. The [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#custody-records-review-checks-and-ordered-transport) and the compressed inventory preserve the overlapping PR #118 records.
+
+The checkpoint now classifies 1,389 of 3,360 candidate blob pairs across 1,595 path pairs. The remaining 1,971 await adjudication. The [latest source comparison batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#finite-probe-acquisition-certification-panels-and-genesis-replay) records the scoped four-point probe acquisition and primitive passage checks.
+
+The checkpoint now classifies 1,790 of 3,360 candidate blob pairs across 2,006 path pairs. The remaining 1,570 await adjudication. The [latest source comparison batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#learning-proposals-immune-checks-and-provisional-custody) records learning proposal, immune gate and provisional custody comparisons, including a scoped Rust replay.
+
+## Woland final-candidate verdict
+
+[DER-367](atlas_claim_ledger.md#der-367) registers the two-state Woland result from [PR #120](https://github.com/dbccpage/omega_codex/pull/120). Its Lean and Rust receipts bind the four axiom-free theorems and the four fixture cases. The Atlas and ledger cover 535 nodes.
+
+## Woland acceptance-successor verdict
+
+[DER-368](atlas_claim_ledger.md#der-368) makes current acceptance and the final manifest separate premises for a passing recheck. It records four axiom-free Lean theorems and four Rust cases with source-bound receipts. The Atlas and ledger cover 536 nodes.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
@@ -243,6 +259,10 @@ These labels come from READMEs next to publication metadata. A DOI may describe 
 ## 2026-11-14 · LGGR I B2 exact fixture import
 
 Added [DER-364](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md): byte-identical standalone source proofs, explicit Omega counter adapters, exact rational wrappers, independent Rust fixture checks and direct Lean/Rust agreement. Source custody and actual axiom dependencies are recorded beside the derivation. The [Atlas](atlas.md) and [claim ledger](atlas_claim_ledger.md) include this bounded slice. No LGGR publication, historical evidence or source file was changed or deleted.
+
+## 2026-11-14 · Accountability glossary
+
+Added a glossary of the six accountability names (LGGR, SPT, KWIK, KWIO, PEA, CRC) to chapter 10 of [the Atlas](atlas.md), under "No change, and what is owed". Each name gets its expansion, one plain line, and the nodes that state it. No node, claim or [claim ledger](atlas_claim_ledger.md) entry changed.
 
 ## 2026-11-14: LGGR I C1 independent-corpus composition
 

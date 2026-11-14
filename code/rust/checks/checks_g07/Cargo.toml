@@ -242,3 +242,13 @@ required-features = ["grp_e"]
 name = "test_gated_receipts_v1"
 path = "tests/test_gated_receipts_v1.rs"
 required-features = ["grp_e"]
+
+[[bin]]
+name = "bench_behavioral_quotient"
+path = "src/bin/bench_behavioral_quotient.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_bench_behavioral_quotient"
+path = "tests/test_bench_behavioral_quotient.rs"
+required-features = ["grp_c"]
