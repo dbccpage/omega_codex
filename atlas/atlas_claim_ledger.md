@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 446 | 444 | 438 | 375 |
+| DERIVED | 447 | 445 | 439 | 376 |
 | OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 446 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 447 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## Architecture review checkpoint
 
@@ -9013,3 +9013,15 @@ Fix a completed, correctly bound, exit-zero host recheck as the last recheck. An
 - [Written derivation](../dag/derivations/06_wdp/woland_acceptance_successor/README.md)
 - [Lean source](../lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_acceptance_successor/lean_receipts/woland_acceptance_successor_verification.json)
 - [Rust check](../code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json)
+
+<a id="der-369"></a>
+
+## DER-369 · Woland successor recheck verdict
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Fix an admitted, current Woland acceptance successor and an original replayed recheck. Before the successor has a replayed recheck, the verdict stays OPEN_RESIDUAL with CURRENT_ACCEPTANCE_UNCHECKED. The latest successor recheck controls the verdict regardless of the original exit: blocked gives LAST_RECHECK_BLOCKED, a binding mismatch gives CHECK_BINDING_MISMATCH, and a differing final manifest gives CHECK_NOT_ON_FINAL_CANDIDATE. A completed, correctly bound successor recheck on the final manifest gives CHECK_PASSED at exit zero and CHECK_FAILED otherwise. Six Lean theorems have no axiom dependencies. Seven Rust tests cover both original exits in each case.
+
+- [Written derivation](../dag/derivations/06_wdp/woland_successor_recheck/README.md)
+- [Lean source](../lean4/WitnessedDifference/WolandSuccessorRecheck.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_successor_recheck/lean_receipts/woland_successor_recheck_verification.json)
+- [Rust check](../code/rust/checks/checks_g08/tests/test_woland_successor_recheck.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_successor_recheck/rust_verification.json)
