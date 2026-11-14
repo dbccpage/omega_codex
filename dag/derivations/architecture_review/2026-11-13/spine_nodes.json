@@ -18459,7 +18459,173 @@
           }
         ]
       },
-      "missing_edge": "Prove that any possible finding in the omitted seats appears in the retained prefix on the admitted task domain, or measure losses against a full cohort using frozen identical candidate inputs. A sound separate host check can decide the target without preserving every advisory finding."
+      "missing_edge": "Prove that any possible finding in the omitted seats appears in the retained prefix on the admitted task domain, or measure losses against a full cohort using frozen identical candidate inputs. A sound separate host check can decide the target without preserving every advisory finding.",
+      "pinned_runtime_replay": {
+        "evidence_tag": "ran",
+        "status": "VERIFIED_FINITE",
+        "summary": "The pinned quorum3 preset matched the independent traversal on 32,768 fresh-cohort cases with zero or one unique finding per seat and 24,576 repair cases across 8,192 prior-finder subsets and three current report patterns. The fresh counterexample skips Bengalsky and retains Woland.",
+        "receipt": {
+          "source_pins": [
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine_woland/use_cases/teamwork_schedule.py",
+              "blob": "3331c9b36caf27b82e86d97174e45da7bf5c9fe5",
+              "line": 62
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine_woland/use_cases/teamwork/brief.py",
+              "blob": "3569c2eed55d467e80e14bc155e04716a09d007f",
+              "line": 40
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+              "blob": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+              "line": 378
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml",
+              "blob": "386c88d6683eb49778974f4329921a7e4bcd4c88",
+              "line": 29
+            }
+          ],
+          "command": "python -I -B check.py <scratch>",
+          "exit_code": 0,
+          "scope": "Pinned policy module, actual quorum3 preset and five pinned AST definitions with a supplied cohort state. Full driver, repair generation, model replies, timing, and host verdict are outside the replay.",
+          "script": "\nimport ast\nimport collections\nimport hashlib\nimport importlib.util\nimport json\nimport pathlib\nimport sys\nimport types\n\nimport pydantic\nimport yaml\n\nroot = pathlib.Path(sys.argv[1])\ndef tree(name):\n    return ast.parse((root / name).read_bytes(), filename=name)\ndef select(items, names):\n    return [item for item in items if isinstance(item, (ast.FunctionDef, ast.Assign)) and (\n        getattr(item, \"name\", None) in names or\n        any(isinstance(target, ast.Name) and target.id in names for target in getattr(item, \"targets\", ()))\n    )]\n\ndef install(name, file):\n    spec = importlib.util.spec_from_file_location(name, root / file)\n    module = importlib.util.module_from_spec(spec)\n    sys.modules[name] = module\n    spec.loader.exec_module(module)\n    return module\n\nschedule_module = install(\"pinned_schedule\", \"schedule.py\")\nbrief = tree(\"brief.py\")\ntrace = tree(\"trace.py\")\nenv = {\"seat_decision\": schedule_module.seat_decision}\nnodes = select(brief.body, {\"RETINUE_ROLE_ORDER\", \"_APPROVAL_WORDS\"})\nnodes += select(trace.body, {\"_cohort_clean_findings\", \"_v3_note_clean\"})\nclasses = [item for item in trace.body if isinstance(item, ast.ClassDef) and item.name == \"_V3\"]\nassert len(classes) == 1\nnodes += select(classes[0].body, {\"advance\"})\nassert len(nodes) == 5\n# Postpone type annotation resolution. The five selected AST nodes are otherwise unchanged.\nfuture = ast.parse(\"from __future__ import annotations\").body\nmodule = ast.fix_missing_locations(ast.Module(body=future + nodes, type_ignores=[]))\nexec(compile(module, \"pinned_helpers\", \"exec\"), env)\n\nroster = env[\"RETINUE_ROLE_ORDER\"]\nreview = roster[6:21]\nassert len(roster) == 22 and len(review) == 15\nassert [role for role in review if role in schedule_module.REQUIRED_SEATS] == [\"koroviev\", \"woland\"]\nassert len(set(review)) == len(review)\nspec = yaml.safe_load((root / \"schedules.yaml\").read_bytes())[\"schedules\"][\"quorum3\"]\nschedule = schedule_module.compile_schedule(\"quorum3\", spec, roster, roster[:5])\nsteps = tuple(types.SimpleNamespace(role_id=role) for role in roster)\ndef pinned(findings, repair=False, prior=frozenset()):\n    state = types.SimpleNamespace(\n        schedule=schedule, plan=types.SimpleNamespace(steps=steps),\n        clean_streak=0, frontier=(), in_repair_cohort=repair, prior_finders=prior,\n        cursor=6, schedule_skips=[], cohort_index=2 if repair else 1,\n        cohort_finders=set(), candidate_reviewer_claims=[],\n    )\n    state.cursor = env[\"advance\"](state, state.cursor)\n    visited = []\n    while state.cursor < 21:\n        role = roster[state.cursor]\n        visited.append(role)\n        row = types.SimpleNamespace(metadata={\"role_id\": role}, findings=findings[role])\n        clean = env[\"_cohort_clean_findings\"](row)\n        env[\"_v3_note_clean\"](state, row, clean)\n        state.cursor = env[\"advance\"](state, state.cursor)\n    return (tuple(visited), tuple((s[\"role_id\"], s[\"reason\"]) for s in state.schedule_skips), state.frontier)\n\ndef direct(findings, repair=False, prior=frozenset()):\n    visited, skips, result = [], [], set()\n    streak = 0\n    for role in review:\n        required = role in {\"koroviev\", \"woland\"}\n        if repair and not required and role not in prior:\n            skips.append((role, \"REPAIR_COHORT_SCOPE\"))\n            continue\n        if streak >= 3 and not required:\n            skips.append((role, \"QUORUM_REACHED\"))\n            continue\n        visited.append(role)\n        result.update(findings[role])\n        streak = 0 if findings[role] else streak + 1\n    return tuple(visited), tuple(skips), tuple(sorted(result))\n\ndef compare(findings, repair=False, prior=frozenset()):\n    actual = pinned(findings, repair, prior)\n    expected = direct(findings, repair, prior)\n    if actual != expected:\n        raise AssertionError((actual, expected))\n    return actual\n\ncount = collections.Counter()\nskipped_count = collections.Counter()\nfor mask in range(1 << len(review)):\n    findings = {role: ((\"finding-\" + role,) if mask & (1 << i) else ()) for i, role in enumerate(review)}\n    visited, skips, retained = compare(findings)\n    count[\"fresh_cases\"] += 1\n    count[\"fresh_with_skips\"] += bool(skips)\n    count[\"fresh_losing_findings\"] += len(retained) < mask.bit_count()\n    skipped_count[len(skips)] += 1\n\noptional = [role for role in review if role not in {\"koroviev\", \"woland\"}]\nfor prior_mask in range(1 << len(optional)):\n    prior = frozenset(role for i, role in enumerate(optional) if prior_mask & (1 << i))\n    for flagged in (frozenset(), frozenset(optional), frozenset({\"koroviev\", \"woland\"})):\n        findings = {role: ((\"finding-\" + role,) if role in flagged else ()) for role in review}\n        visited, skips, retained = compare(findings, True, prior)\n        count[\"repair_cases\"] += 1\n        count[\"repair_with_quorum_skip\"] += any(reason == \"QUORUM_REACHED\" for _, reason in skips)\n        count[\"repair_with_scope_skip\"] += any(reason == \"REPAIR_COHORT_SCOPE\" for _, reason in skips)\n\nfindings = {role: () for role in review}\nfindings[\"bengalsky\"] = (\"omitted\",)\nfindings[\"woland\"] = (\"retained\",)\nvisited, skips, retained = compare(findings)\nassert visited == (\"koroviev\", \"annushka\", \"polina\", \"woland\")\nassert (\"bengalsky\", \"QUORUM_REACHED\") in skips and retained == (\"retained\",)\nassert env[\"_cohort_clean_findings\"](types.SimpleNamespace(metadata={\"approval\": True}, findings=(\"raw finding\",))) == []\nassert env[\"_cohort_clean_findings\"](types.SimpleNamespace(metadata={}, findings=(\"  CLEAN  \", \"proof gap\"))) == [\"proof gap\"]\n\nresult = {\n    \"python\": sys.version.split()[0], \"pydantic\": pydantic.__version__, \"yaml\": yaml.__version__,\n    \"counts\": count, \"fresh_skip_histogram\": skipped_count, \"review_roles\": review,\n    \"counterexample\": {\"findings\": findings, \"visited\": visited, \"skipped\": skips, \"retained\": retained},\n    \"normalization_controls\": 2,\n}\nprint(json.dumps(result, sort_keys=True))\n",
+          "result": {
+            "counterexample": {
+              "findings": {
+                "abadonna": [],
+                "annushka": [],
+                "aphranius": [],
+                "bengalsky": [
+                  "omitted"
+                ],
+                "koroviev": [],
+                "levy_matvei": [],
+                "liudmila": [],
+                "margarita": [],
+                "mark_ratslayer": [],
+                "master": [],
+                "polina": [],
+                "pontius_pilate": [],
+                "stravinsky": [],
+                "woland": [
+                  "retained"
+                ],
+                "yeshua": []
+              },
+              "retained": [
+                "retained"
+              ],
+              "skipped": [
+                [
+                  "bengalsky",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "stravinsky",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "liudmila",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "levy_matvei",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "aphranius",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "pontius_pilate",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "mark_ratslayer",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "yeshua",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "margarita",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "abadonna",
+                  "QUORUM_REACHED"
+                ],
+                [
+                  "master",
+                  "QUORUM_REACHED"
+                ]
+              ],
+              "visited": [
+                "koroviev",
+                "annushka",
+                "polina",
+                "woland"
+              ]
+            },
+            "counts": {
+              "fresh_cases": 32768,
+              "fresh_losing_findings": 19024,
+              "fresh_with_skips": 20224,
+              "repair_cases": 24576,
+              "repair_with_quorum_skip": 15914,
+              "repair_with_scope_skip": 24573
+            },
+            "fresh_skip_histogram": {
+              "0": 12544,
+              "1": 1096,
+              "2": 1192,
+              "3": 1296,
+              "4": 1408,
+              "5": 1536,
+              "6": 1664,
+              "7": 1792,
+              "8": 2048,
+              "9": 2048,
+              "10": 2048,
+              "11": 4096
+            },
+            "normalization_controls": 2,
+            "pydantic": "2.13.5",
+            "python": "3.13.11",
+            "review_roles": [
+              "koroviev",
+              "annushka",
+              "polina",
+              "bengalsky",
+              "stravinsky",
+              "liudmila",
+              "levy_matvei",
+              "aphranius",
+              "pontius_pilate",
+              "mark_ratslayer",
+              "yeshua",
+              "margarita",
+              "abadonna",
+              "master",
+              "woland"
+            ],
+            "yaml": "6.0.3"
+          }
+        },
+        "comparison": "Visit, skip reason, and retained findings under a fixed candidate, hypothetical findings and supplied cohort state.",
+        "remaining": "The replay isolates the scheduling helpers. It leaves the full driver, model behavior, terminal verdict and empirical finding-loss rate open."
+      }
     },
     "seat_redundancy_condition": {
       "status": "CONDITIONAL",
