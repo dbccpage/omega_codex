@@ -66,7 +66,7 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 ## T4. Falsifiable endpoints
 
-[inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units.
+[inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units. [ran] The tested pinned Woland budget path admits at most 4,000,000 micro-USD of host-rated allowance for one run. [Budget and process evidence](#benchmark-adapter-cost-and-checker-boundaries)
 
 | Endpoint and paired unit | Prediction and existing evaluation | Falsifier |
 | --- | --- | --- |
@@ -2980,6 +2980,122 @@ fn main() {
 
 </details>
 
+### Benchmark adapter cost and checker boundaries
+
+[read] The pinned Woland Anthropic template uses a 4,000,000 micro-USD run allowance. The remote factory checks it before making the gateway. The PFP gateway factory checks it again before credential discovery. The ledger stops opening attempts when its estimate and reservation cross its 80% threshold. The retained provider cost and host-rated cost have separate fields. [ran] On ten inputs, the two extracted factory functions reached their respective inert boundaries only for the three positive integers at or below 4,000,000. Both refused 4,000,001 and 8,000,000 before those boundaries. A twelve-input, eight-output usage control rated to 52 micro-USD using the supplied fixture tariff. [Anthropic template](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_anthropic.py#L47) [Remote factory](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_remote.py#L279) [PFP gateway factory](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L244) [Reservation admission](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L722) [Separate cost fields](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_remote.py#L245)
+
+[ran] Local Claude Code 2.1.309 reported the expected controls for model, effort, budget, session persistence and tool configuration in its help output. The probe ran only version and help with isolated settings and optional traffic disabled. [read] Anthropic describes the CLI cap as a client-side estimate that can overshoot. Resuming a conversation excludes the earlier invocation’s spend from the cap. [inferred] Use a host-owned per-task meter across all attempts of A, B and C. Freeze one common exact rating basis and the rules for failed or missing usage. If the endpoint is in billed micro-USD, reconcile the task sum to billing before passing its guard. The proposed 8,000,000 endpoint guard can stay in the preregistration. A single pinned B run has a lower local allowance, which must be visible in the run manifest and in the choice of matching C’s budget. [Claude Code CLI reference](https://code.claude.com/docs/en/cli-reference)
+
+[read] Woland’s default configured checker launches a child with argument-vector execution and inherits the parent environment. [ran] A benign child executing through that exact function saw a dummy parent marker. With the parent marker removed, the same child reported it absent. [inferred] The public checker needs an explicit environment and a distinct execution scope from sealed host state. A sentinels-only check can establish observations on enumerated channels. An isolation claim needs the actual launched processes and denial checks for the protected roots and connections. [Default configured checker](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_intelligence_host.py#L246)
+
+[read] The pinned PFP industry benchmark dispatches via ProviderSolver and its six registered arms omit the proposed Woland and budget-matched Claude Code adapters. [inferred] The first integrated dry run must use the Woland transport-injection seam and the vendor CLI’s own request/output path under a no-model test environment. A replacement solver demonstrates scoring only. [PFP arm registry](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/arms.py#L35) [PFP provider dispatch](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L232) [Existing offline transport fixture](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L42)
+
+<details>
+<summary>Source-bound offline probe</summary>
+
+[ran] Export the four pinned files by the spine manifest and verify their blob and SHA-256 values. Python 3.13.11 ran the following listing with python -I -B probe.py and exited zero. The factories use stub collaborators and no real credential lookup. The child check prints only the presence of the synthetic marker.
+
+```python
+import ast
+from pathlib import Path
+from types import SimpleNamespace
+import hashlib
+import json
+
+def extract(path, name, cls=None, global_vars=None):
+    module = ast.parse(Path(path).read_bytes(), filename=path)
+    if cls:
+        module = next(node for node in module.body if isinstance(node, ast.ClassDef) and node.name == cls)
+    item = next(node for node in module.body if isinstance(node, ast.FunctionDef) and node.name == name)
+    scope = {} if global_vars is None else dict(global_vars)
+    code = ast.Module(body=[item], type_ignores=[])
+    exec(compile(code, path, "exec"), scope)
+    return scope[name]
+
+tree = ast.parse(Path("estimated_gateway.py").read_bytes())
+const = next(n.value for n in tree.body if isinstance(n, ast.Assign) and len(n.targets) == 1
+             and isinstance(n.targets[0], ast.Name) and n.targets[0].id == "ANTHROPIC_RUN_CEILING_MICROUSD")
+limit = ast.literal_eval(const)
+check_scope = extract("estimated_gateway.py", "_run_scope", global_vars={"re": __import__("re")})
+rate = extract("estimated_gateway.py", "rate_anthropic_usage", global_vars={"Decimal": __import__("decimal").Decimal})
+sent = []
+def forbid_credential(*args, **kwargs):
+    sent.append("resolve_credential")
+    raise RuntimeError("credential control")
+
+create_gateway = extract("estimated_gateway.py", "create_accounted_anthropic_gateway", global_vars={
+    "anthropic_price": lambda snapshot,model: dict(row=snapshot),
+    "ANTHROPIC_RUN_CEILING_MICROUSD": limit,
+    "ANTHROPIC_MAX_OUTPUT_TOKENS": 32000,
+    "_run_scope": check_scope,
+    "math": __import__("math"),
+    "resolve_credential": forbid_credential,
+})
+
+def extract_remote(name):
+    return extract("teamwork_remote.py",name,"RemoteProviderTemplate")
+template = SimpleNamespace(effective_ceiling_microusd=lambda **_: limit, ceiling_label="$4.00",
+                           name="anthropic", default_calls_estimated=42)
+def synthetic_gateway(*args, **kwargs):
+    sent.append("gateway")
+    return {"request":kwargs}
+template.check_ceiling = lambda ceiling, **kw: extract_remote("check_ceiling")(template,ceiling,**kw)
+template.gateway = synthetic_gateway
+
+def bind_factory(gateway, model, **kwargs):
+    return (gateway,model,kwargs)
+bind_factory.template = template
+build = extract("teamwork_remote.py","build_remote_executor",global_vars={
+    "RemoteTeamworkExecutor":object, "Path":Path
+})
+
+valid = dict(accounting_path="scratch.sqlite3",run_id="test-run",
+             objective_sha256=hashlib.sha256(b"fixed public objective").hexdigest(),
+             pricing_snapshot={"rows":[]})
+results = []
+for amount in [-1, 0, False, True, "4000000", 1, 3_999_999, 4_000_000, 4_000_001, 8_000_000]:
+    sent.clear()
+    allowed = type(amount) is int and 0 < amount <= limit
+    try:
+        out=build(bind_factory,"claude-opus-5-5",512,max_estimated_cost_microusd=amount,**valid)
+        assert allowed and out[0]["request"]["max_estimated_cost_microusd"] == amount
+    except ValueError as exc:
+        assert not allowed and str(exc).startswith("WOLAND_RUN_BUDGET_REQUIRED"),str(exc)
+    assert sent == (["gateway"] if allowed else []), (amount,sent)
+    sent.clear()
+    try:
+        create_gateway("claude-opus-5-5",512,max_estimated_cost_microusd=amount,**valid)
+        raise AssertionError("credential boundary not reached")
+    except RuntimeError as exc:
+        assert allowed and str(exc) == "credential control"
+    except ValueError as exc:
+        assert not allowed, str(exc)
+    assert sent == (["resolve_credential"] if allowed else []),(amount,sent)
+    results.append({"cap":str(amount),"remote_factory_reaches_gateway":allowed,"pfp_gateway_reaches_stub_credential":allowed})
+rate_result = rate({"usage":{"input_tokens":12,"output_tokens":8}},
+                   {"row":{"pricing":{"prompt":"0.000001","completion":"0.000005"}}})
+assert rate_result == "0.000052",rate_result
+report = {"cost_objects":{"rated_usd":rate_result},"configured_ceiling_microusd":limit,"rows":results,"real_credentials_read":0,"transports_created":0}
+
+import os
+import subprocess
+import sys
+
+os.environ["OMEGA_PUBLIC_CHECKER_CONTROL"] = "private_dummy_only"
+run_command = extract("teamwork_intelligence_host.py", "_run_configured_command", global_vars={"subprocess":subprocess})
+child_probe = "import os; print('marker_present='+str('OMEGA_PUBLIC_CHECKER_CONTROL' in os.environ))"
+launch = (sys.executable,"-I","-B","-c",child_probe)
+kind, child, meta = run_command(None,launch,10,None,None,None)
+assert (kind,child.returncode,child.stdout.strip(),meta)==("ok",0,b"marker_present=True",{})
+del os.environ["OMEGA_PUBLIC_CHECKER_CONTROL"]
+kind, child, meta = run_command(None,launch,10,None,None,None)
+assert (kind,child.returncode,child.stdout.strip(),meta)==("ok",0,b"marker_present=False",{})
+report["default_configured_checker_process"]={"dummy_parent_marker_inherited":True,"marker_removed_negative_control":True}
+print(json.dumps(report,indent=2))
+```
+
+</details>
+
 ### Power against both comparators
 
 [ran] Recomputed the exact multinomial acceptance probabilities for the primary sign test plus observed margin. With equal marginal planning rates against A and C, write p for either one-comparator pass probability. Without assuming dependence between comparisons, the joint primary pass probability lies between max(0, 2p − 1) and p. At the original alternatives, outward-rounded bounds are 6.19–53.10% for H1, 0–47.46% for H2 and 0–49.20% for H3. At the stronger alternatives above, they are 89.60–94.81%, 94.88–97.45% and 89.74–94.88%, respectively. These bounds cover the primary criterion alone. Adding guards or caps can lower the full endpoint probability.
@@ -3138,6 +3254,8 @@ def main (args : List String) : IO UInt32 := do
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The [adapter admission preflight](#benchmark-adapter-cost-and-checker-boundaries) exercised two source budget boundaries, the configured checker child and vendor CLI help. Cross-arm adapter and isolation integration remain open.
 
 - [ran] The [LGGR development cohort preflight](#lggr-development-cohort-preflight) checked 280 grader outcomes, 120 single-read decisions and 160 four-unit certificate classifications.
 

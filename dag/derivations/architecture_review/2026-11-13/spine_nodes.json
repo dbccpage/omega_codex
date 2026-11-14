@@ -20519,6 +20519,144 @@
           "'historicalMarginHeadroom' does not depend on any axioms"
         ]
       },
+      "adapter_admission_preflight": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "scope": "Extracted source function bodies with inert boundaries plus an actual configured-checker child on synthetic environment data. CLI ran version and help only.",
+        "source_files": [
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/infrastructure/teamwork_remote.py",
+            "blob": "63caacc4aa7d2ab0f234781b13bcc78230043fcc",
+            "sha256": "14312f8da4aaff3487431b3134cf1e5777a580e49240fea915298446987607fd",
+            "name": "teamwork_remote.py"
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/infrastructure/teamwork_anthropic.py",
+            "blob": "521f337f9b9a905aebecbadb0b5f475677726cd3",
+            "sha256": "bdd018a1d3eb158415580d58c9d69c47883d725de0dae217e71c089ed770b6da",
+            "name": "teamwork_anthropic.py"
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/estimated_gateway.py",
+            "blob": "7d10fe22676ce2642bfdf5c2e11a3bd705df0f6f",
+            "sha256": "04ba6832a2ff3d5b0a3fc983bda972903916643da4a1ca345c138f5a7b19a5b7",
+            "name": "estimated_gateway.py"
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/infrastructure/teamwork_intelligence_host.py",
+            "blob": "f34daaca3d0c2aaad3f857f83db8d91fd2ece638",
+            "sha256": "f0512d1a0bb1843f707776975fa3384b3b07091a1e6e6f82c7c62eb17563c8ac",
+            "name": "teamwork_intelligence_host.py"
+          }
+        ],
+        "source_probe_sha256": "1b63d7b3b00c80f2bb34a59b71e2457e9088c0201acd97bec279c8f2b675b210",
+        "result_sha256": "9b2e6a4fbfcafc76f80b970c714e66f77c69ba639e2fb4c13a5169d3f53834c7",
+        "output": {
+          "cost_objects": {
+            "rated_usd": "0.000052"
+          },
+          "configured_ceiling_microusd": 4000000,
+          "rows": [
+            {
+              "cap": "-1",
+              "remote_factory_reaches_gateway": false,
+              "pfp_gateway_reaches_stub_credential": false
+            },
+            {
+              "cap": "0",
+              "remote_factory_reaches_gateway": false,
+              "pfp_gateway_reaches_stub_credential": false
+            },
+            {
+              "cap": "False",
+              "remote_factory_reaches_gateway": false,
+              "pfp_gateway_reaches_stub_credential": false
+            },
+            {
+              "cap": "True",
+              "remote_factory_reaches_gateway": false,
+              "pfp_gateway_reaches_stub_credential": false
+            },
+            {
+              "cap": "4000000",
+              "remote_factory_reaches_gateway": false,
+              "pfp_gateway_reaches_stub_credential": false
+            },
+            {
+              "cap": "1",
+              "remote_factory_reaches_gateway": true,
+              "pfp_gateway_reaches_stub_credential": true
+            },
+            {
+              "cap": "3999999",
+              "remote_factory_reaches_gateway": true,
+              "pfp_gateway_reaches_stub_credential": true
+            },
+            {
+              "cap": "4000000",
+              "remote_factory_reaches_gateway": true,
+              "pfp_gateway_reaches_stub_credential": true
+            },
+            {
+              "cap": "4000001",
+              "remote_factory_reaches_gateway": false,
+              "pfp_gateway_reaches_stub_credential": false
+            },
+            {
+              "cap": "8000000",
+              "remote_factory_reaches_gateway": false,
+              "pfp_gateway_reaches_stub_credential": false
+            }
+          ],
+          "real_credentials_read": 0,
+          "transports_created": 0,
+          "default_configured_checker_process": {
+            "dummy_parent_marker_inherited": true,
+            "marker_removed_negative_control": true
+          }
+        },
+        "claude_code": {
+          "version": "2.1.309 (Claude Code)",
+          "flags": {
+            "--max-budget-usd": true,
+            "--strict-mcp-config": true,
+            "--no-session-persistence": true,
+            "--model": true,
+            "--effort": true,
+            "--tools": true,
+            "--output-format": true,
+            "--bare": true
+          },
+          "help_sha256": "b10f5c36adfe3285f6c5a0d18284f466e6c4486499de56ef62745e13312a7fbc",
+          "binary_sha256": "5441781f2b6bbd07354b4a74560ee88c68c9bf05d6db3c7e24c452c91673dc53"
+        },
+        "cli_evidence_sha256": "758f15ec66b53f6709e5418ef50483ff45776b19b596997a0b5f8ca88618cb89",
+        "tool": "Python 3.13.11",
+        "commands": [
+          [
+            "python -I -B probe.py",
+            0
+          ],
+          [
+            "claude --version",
+            0
+          ],
+          [
+            "claude --help",
+            0
+          ]
+        ],
+        "cli_reference": "https://code.claude.com/docs/en/cli-reference",
+        "remaining": "Bind one shared task-level cost basis and a measured reservation policy, keep the 8,000,000 endpoint threshold separate from the pinned 4,000,000 run allowance, isolate checker children, and test the actual three-arm protocol using deterministic transport replies."
+      },
       "lggr_development_cohort_preflight": {
         "status": "VERIFIED_FINITE",
         "evidence_tag": "ran",
