@@ -14,6 +14,14 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 Among the 444 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
+## Architecture review checkpoint
+
+**ARCH-REVIEW-2026-11-13** · In progress · AuthorityEffect: None
+
+The source review classifies 524 of 3,360 cross-language candidate blob pairs, including all 19 candidates with explicit source references in Rust headers. The remaining 2,836 pairs await source adjudication. The 33-node spine records named Lean and code references, axiom dependencies where checked, and missing edges. The report also records three candidate experiments and a source audit of the earlier architecture review.
+
+The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
+
 <a id="der-52"></a>
 
 ## DER-52 · Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration

@@ -2,6 +2,49 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
+  "review_checkpoints": [
+    {
+      "id": "ARCH-REVIEW-2026-11-13",
+      "status": "IN_PROGRESS",
+      "authority_effect": "None",
+      "atlas": "atlas/atlas.md#architecture-review-checkpoint",
+      "atlas_ledger": "atlas/atlas_claim_ledger.md#architecture-review-checkpoint",
+      "pinned_sources": {
+        "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+      },
+      "artifacts": [
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
+          "sha256": "148259e84194bdf9cbbdf9ede2b72fc06eb53437c7850ad0bd9bac76314ac91d"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
+          "sha256": "403c99aaaf270a454b80257168c53628a96069f9223521a21b88e03e418a2741"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
+          "sha256": "74ee2a59d6ac3fc83bb2199ba92d154ee5ccd22c71c1e9da4cbe4d9269f0fd7c",
+          "uncompressed_name": "dual_homes.json",
+          "uncompressed_sha256": "c8200a83a117f349839ee91c3dc4809d41ca5aec072fccc84a0ee87cd33e3f2e"
+        }
+      ],
+      "coverage": {
+        "spine_nodes": 33,
+        "spine_edges": 47,
+        "inventory_records": 627,
+        "cross_language_candidate_blob_pairs": 3360,
+        "source_classified_blob_pairs": 524,
+        "unreviewed_blob_pairs": 2836
+      },
+      "open": "Semantic duplicate adjudication across the seven pinned repositories remains incomplete."
+    }
+  ],
   "claim_hygiene_scope": {
     "supports": "A machine-readable, acyclicity-checked dependency graph separating 444 derived results (checked by 9480 constructive Lean 4.33.0 theorems across 327 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
