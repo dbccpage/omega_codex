@@ -1,0 +1,34 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WolandFirstBindingMismatch.lean",
+  "source_sha256": "7f0841340533e33e2ab6d56108fd90d92b89d7f8d6f0a5bc61b82ed0b7f74e85",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "acceptance_first_iff": [
+      "propext"
+    ],
+    "receipt_first_iff": [
+      "propext"
+    ],
+    "acceptance_none_iff": [
+      "propext"
+    ],
+    "receipt_none_iff": [
+      "propext"
+    ],
+    "absent_acceptance_source_matches_empty": [
+      "propext"
+    ],
+    "unbound_receipt_source_ignored": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

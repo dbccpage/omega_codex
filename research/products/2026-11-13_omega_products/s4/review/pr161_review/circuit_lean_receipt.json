@@ -53,7 +53,7 @@
     "code/rust/atpu_c5_protocol/Cargo.toml": "b9b784823ac5e8958f9183fd1349940cc4d0ba9e6ab0c62321195480d08e0608",
     "code/rust/atpu_c5_protocol/src/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
-    "lakefile.toml": "3aff9a65b5f322fadf23b273e3b663a8b9e12c17b60d04f363317ddf777c8050",
+    "lakefile.toml": "311746bdd7f667f7cfbf3730390665c7faf8716f66b805bfc725bd17303ec45d",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
     "lean4/WitnessedDifference/EditableChordSquare.lean": "6be0daf36750e150c93b866a530ef062d05d06d2f81a250bf22cb03bda9fa64f",

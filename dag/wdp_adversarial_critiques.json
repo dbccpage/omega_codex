@@ -4365,6 +4365,15 @@
       "missing_e2e": "End-to-End: Complete F2 import and remote-main integration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs."
     },
+    "DER-372": {
+      "soundness": "The first-field and all-match characterizations cover arbitrary bindings in the model.",
+      "prose_vs_code": "The Rust mirror exhausts two equality classes per checker, task and command, with four optional source values.",
+      "boundaries_assumptions": "Replay supplies the bindings and identifiers are abstract tokens.",
+      "missing_unit": "Unit: Command token serialization is outside the fixture.",
+      "missing_integration": "Integration: Live replay and binding construction are supplied.",
+      "missing_e2e": "End-to-End: The diagnostic is checked in isolation from live Woland.",
+      "missing_mutation": "Mutation: No separate mutation run is recorded."
+    },
     "DER-9125": {
       "soundness": "Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0<a<1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.",
       "prose_vs_code": "Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof.",
@@ -21821,6 +21830,38 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs."
+      ]
+    },
+    "DER-372": {
+      "id": "DER-372",
+      "code": "WOLAND-FIRST-BINDING-MISMATCH",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Woland first mismatched binding field",
+      "current_coverage": {
+        "lean_theorems_count": 6,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "Pinned Woland acceptance and receipt binding checks.",
+      "missing_unit_tests": [
+        "Runtime token serialization is outside the fixture."
+      ],
+      "missing_integration_tests": [
+        "Replay and binding construction are inputs."
+      ],
+      "missing_end_to_end_tests": [
+        "Live Woland replay is outside this slice."
+      ],
+      "missing_mutation_tests": [
+        "No separate mutation run is recorded."
       ]
     },
     "DER-9125": {

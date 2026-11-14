@@ -4070,6 +4070,15 @@
       "receipt": "dag/derivations/09_information/der_9124/evidence/lean.json"
     },
     {
+      "module": "WitnessedDifference.WolandFirstBindingMismatch",
+      "namespace": "WitnessedDifference.WolandFirstBindingMismatch.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/06_wdp/woland_first_binding_mismatch/lean_receipts/woland_first_binding_mismatch_verification.json"
+    },
+    {
       "module": "WitnessedDifference.LocalCalculus",
       "namespace": "WitnessedDifference.LocalCalculus.",
       "allowed_axioms": [
