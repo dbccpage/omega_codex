@@ -21,28 +21,32 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "151706bd4cf883edbad61d132775b29eddfd9fb39117ba5eac8ee12be6bc6021"
+          "sha256": "58a8cc68265dba4d133af8bf244e57c584df298d50e09c126a33f00d72a0a1b2"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "10e09ab7600c4d71d85322f69c45c21e60931d01f7b21cb27cded9cbb23e0a8a"
+          "sha256": "b32a1f831226a5f106e709443932869f8ffe6a350c7ac2e94afb16542df0a33d"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "e3d9bec5f7affa6a3ef5e2ed2c5085c4edc1d9145fe976a5436f503f9f39e751",
+          "sha256": "dd73b27523e0494e44b20846bcb50ac258d8e8b47d027e83f752a51b83986aff",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "040894d7204645617abef11cdf8c5610065116755dc810d60f0f0283fc8f615f"
+          "uncompressed_sha256": "b4f8f73dc5ac8c2f48f1d057dbf6d96d0e588a0a45c98cf5bce232e1e194e521"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 982,
+        "inventory_records": 1464,
         "cross_language_candidate_blob_pairs": 3360,
-        "source_classified_blob_pairs": 1790,
-        "unreviewed_blob_pairs": 1570
+        "source_classified_blob_pairs": 3360,
+        "unreviewed_blob_pairs": 0,
+        "markdown_candidate_path_pairs": 2751,
+        "markdown_reviewed_path_pairs": 1955,
+        "markdown_unreviewed_path_pairs": 796,
+        "markdown_path_pairs_with_drift_measure_or_prior_review": 1955
       },
-      "open": "Semantic duplicate adjudication across the seven pinned repositories remains incomplete."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 796 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
     },
     {
       "id": "LGGR-I-F1-2026-11-14",
