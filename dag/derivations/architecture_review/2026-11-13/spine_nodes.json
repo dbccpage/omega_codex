@@ -20519,6 +20519,295 @@
           "'historicalMarginHeadroom' does not depend on any axioms"
         ]
       },
+      "lggr_development_cohort_preflight": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "scope": "Public development generation. Models, production adapters, grader process isolation and evaluation freeze remain open.",
+        "sources": {
+          "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+          "manifest": [
+            {
+              "path": "experiments/lggr_rsi_swarm/generate.py",
+              "blob": "47489380aca7788bfbcf4d399673c222415ed0e2",
+              "sha256": "178ba461e417820e36d49df77f1edd2db82ce042e105868f3a1f4710608b8c70"
+            },
+            {
+              "path": "experiments/lggr_rsi_swarm/_path.py",
+              "blob": "cf7a1ff3a7d2c0c3e382c66f2ed1c66038db4274",
+              "sha256": "314f1ce130410d1140128339f1142e038ab646cf688086cafe427e2a541209cd"
+            },
+            {
+              "path": "experiments/lggr_rsi_swarm/__init__.py",
+              "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "code/operations/swarm/__init__.py",
+              "blob": "c683b0004b1cda3b6e83c93106e8bd82bff83c6d",
+              "sha256": "2180b46f9559af7cfa4560fe418199abf8f3d9d6ff8ae77fce5be748d47df60c"
+            },
+            {
+              "path": "code/operations/swarm/domain.py",
+              "blob": "6264eb0728d1c3ff5659510bdb2ed9a21b64fbae",
+              "sha256": "a871d50a88e54a8230bbd64a5c12cd79ea11a75d92742c3d1105eba8ce1dc005"
+            },
+            {
+              "path": "code/operations/swarm/grading.py",
+              "blob": "84cd83d1eb12567223d47f4d026069e336b4470f",
+              "sha256": "8e111a8e694d4b9ade6955b82b065f511479c62a7598de5d68ecb03adca74425"
+            },
+            {
+              "path": "code/operations/swarm/evidence_access.py",
+              "blob": "2fd004f0de4c55c6507127b83467fab011609e19",
+              "sha256": "57f997758446c9dee84c94198d30d285b3e7645b93b1d0d646ea4572a8479377"
+            },
+            {
+              "path": "code/operations/swarm/hashing.py",
+              "blob": "ff97dfb77f568deed6be5029c978e45cc9fa43ba",
+              "sha256": "c9ba2925dacc251e395ae89afeb3cd13697b5ed184b26b7b82ffb2f353def0a4"
+            }
+          ]
+        },
+        "result": {
+          "attempted": 5632,
+          "duplicate_public_inputs": 0,
+          "eligible_h1": 674,
+          "h1": {
+            "allocation": {
+              "eligible_accept": 40,
+              "eligible_reject": 109,
+              "filled": 30,
+              "quota": 30,
+              "selected_accept": 9,
+              "selected_reject": 21
+            },
+            "combined": {
+              "eligible_accept": 51,
+              "eligible_reject": 80,
+              "filled": 30,
+              "quota": 30,
+              "selected_accept": 12,
+              "selected_reject": 18
+            },
+            "interface": {
+              "eligible_accept": 213,
+              "eligible_reject": 101,
+              "filled": 30,
+              "quota": 30,
+              "selected_accept": 22,
+              "selected_reject": 8
+            },
+            "temporal": {
+              "eligible_accept": 34,
+              "eligible_reject": 46,
+              "filled": 30,
+              "quota": 30,
+              "selected_accept": 13,
+              "selected_reject": 17
+            }
+          },
+          "h2": {
+            "allocation/clean/accept": {
+              "certified_upper": 4,
+              "eligible": 40,
+              "filled": 8,
+              "quota": 8
+            },
+            "allocation/clean/reject": {
+              "certified_upper": 10,
+              "eligible": 88,
+              "filled": 16,
+              "quota": 16
+            },
+            "allocation/malformed/accept": {
+              "certified_upper": 4,
+              "eligible": 52,
+              "filled": 4,
+              "quota": 4
+            },
+            "allocation/malformed/reject": {
+              "certified_upper": 4,
+              "eligible": 76,
+              "filled": 4,
+              "quota": 4
+            },
+            "allocation/out_of_model/model_mismatch": {
+              "certified_upper": 8,
+              "eligible": 128,
+              "filled": 8,
+              "quota": 8
+            },
+            "combined/clean/accept": {
+              "certified_upper": 8,
+              "eligible": 20,
+              "filled": 8,
+              "quota": 8
+            },
+            "combined/clean/reject": {
+              "certified_upper": 7,
+              "eligible": 108,
+              "filled": 16,
+              "quota": 16
+            },
+            "combined/malformed/accept": {
+              "certified_upper": 4,
+              "eligible": 26,
+              "filled": 4,
+              "quota": 4
+            },
+            "combined/malformed/reject": {
+              "certified_upper": 4,
+              "eligible": 102,
+              "filled": 4,
+              "quota": 4
+            },
+            "combined/out_of_model/model_mismatch": {
+              "certified_upper": 8,
+              "eligible": 128,
+              "filled": 8,
+              "quota": 8
+            },
+            "interface/clean/accept": {
+              "certified_upper": 3,
+              "eligible": 36,
+              "filled": 8,
+              "quota": 8
+            },
+            "interface/clean/reject": {
+              "certified_upper": 1,
+              "eligible": 92,
+              "filled": 16,
+              "quota": 16
+            },
+            "interface/malformed/accept": {
+              "certified_upper": 4,
+              "eligible": 43,
+              "filled": 4,
+              "quota": 4
+            },
+            "interface/malformed/reject": {
+              "certified_upper": 4,
+              "eligible": 85,
+              "filled": 4,
+              "quota": 4
+            },
+            "interface/out_of_model/model_mismatch": {
+              "certified_upper": 8,
+              "eligible": 128,
+              "filled": 8,
+              "quota": 8
+            },
+            "temporal/clean/accept": {
+              "certified_upper": 0,
+              "eligible": 32,
+              "filled": 8,
+              "quota": 8
+            },
+            "temporal/clean/reject": {
+              "certified_upper": 1,
+              "eligible": 96,
+              "filled": 16,
+              "quota": 16
+            },
+            "temporal/malformed/accept": {
+              "certified_upper": 1,
+              "eligible": 28,
+              "filled": 4,
+              "quota": 4
+            },
+            "temporal/malformed/reject": {
+              "certified_upper": 3,
+              "eligible": 100,
+              "filled": 4,
+              "quota": 4
+            },
+            "temporal/out_of_model/model_mismatch": {
+              "certified_upper": 8,
+              "eligible": 128,
+              "filled": 8,
+              "quota": 8
+            }
+          }
+        },
+        "h1_prices": {
+          "1": 23,
+          "2": 4,
+          "4": 93
+        },
+        "h2_outcomes_and_upper_bounds": {
+          "accept": [
+            48,
+            28
+          ],
+          "reject": [
+            80,
+            34
+          ],
+          "model_mismatch": [
+            32,
+            32
+          ]
+        },
+        "independent_checks": {
+          "reference_grades": 280,
+          "h1_gateway_and_separator": 120,
+          "h2_subset_search": 160,
+          "contradictory_public_domain_statements": 32
+        },
+        "tools": {
+          "python": "3.13.11",
+          "rustc": "1.99.0 (b940084d7 2026-09-28)"
+        },
+        "initial_attempts": {
+          "per_family_and_control": 128,
+          "local_only": {
+            "h1": 29,
+            "h2": 127
+          },
+          "structured": {
+            "h1": 69,
+            "h2": 160
+          }
+        },
+        "files": {
+          "generate_development.py": "58555c600fcff9ad5608fa8f6d89a6057c9feb5ba7d7cd2e8cd4784e66902ddc",
+          "generate_extension.py": "38f1d6dd5752de18f15ab7992984306968b1d32ad0abadddc0790e0695b20014",
+          "reference_check.py": "449a0f5847a0d0215fbf22849369eca1af92219c6cd8450adbfe351757ca7207",
+          "certificate_check.py": "a4522719828c03fb316af74c561dd76bfd118a33be68c710d59e43f0c1366f19",
+          "structured.rs": "573ef9b1302af3d94f2ea9abf34b597356951cb34b521fb093faaf8f924eea2d",
+          "development-inputs.jsonl": "26e094d5395509159f362e1403ed3bbb2905c2d650013257be538585989f66f2",
+          "extended-h1-inputs.jsonl": "a26eb9171e1c47a910b692f7e22a9f2659180cac81a95b4976f1023a92d7647a",
+          "expanded-selected.jsonl": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47",
+          "expanded-result.json": "0cfecb6acfa55a23dee89ab6298b93da90921bd259da9493932b00f6d5b1bea6"
+        },
+        "commands": [
+          [
+            "python -s -B generate_development.py",
+            0
+          ],
+          [
+            "python -s -B generate_extension.py",
+            0
+          ],
+          [
+            "rustc --edition=2021 -C opt-level=2 -C debuginfo=0 -L dependency=PATH_TO_DEPS --extern serde_json=PATH_TO_RLIB structured.rs -o structured.exe",
+            0
+          ],
+          [
+            "structured.exe development-inputs.jsonl expanded-selected.jsonl expanded-result.json extended-h1-inputs.jsonl",
+            0
+          ],
+          [
+            "python -s -B reference_check.py expanded-selected.jsonl",
+            0
+          ],
+          [
+            "python -s -B certificate_check.py expanded-selected.jsonl",
+            0
+          ]
+        ],
+        "remaining": "Freeze separate private cohorts. Show the same truthful public admission to each arm and check actual adapter behavior, isolation and scoring."
+      },
       "h2_historical_preflight": {
         "evidence_tag": "ran",
         "status": "VERIFIED_FINITE",

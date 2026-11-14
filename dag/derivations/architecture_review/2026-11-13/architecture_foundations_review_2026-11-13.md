@@ -2524,11 +2524,344 @@ fn main() {
 
 </details>
 
+### LGGR development cohort preflight
+
+[ran] The pinned LGGR generator produced 5,632 distinct public development seeds outside its recorded evaluation and development ranges. With 128 attempts per family and control, a local-only snapshot rule filled 29 of 120 H1 slots and 127 of 160 H2 slots. A second rule used only public inputs to prefer lower resource use, larger interface limits or linked start times. It filled all H2 quotas at the same attempt limit. H1 filled 69 slots at 128 attempts per family and all 120 at 1,024 attempts per family, including both outcomes in each family. The pinned grader matched the Rust targets on all 280 selected snapshots. [Pinned generator](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L188) [Pinned grader](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L12)
+
+[ran] For H1, an independent oracle and the pinned gateway confirmed all 120 least-cost single reads. A repeated read was refused without further charge in every case. The prices were one unit in 23 cases, two units in four and four units in 93. [inferred] The single-read decoder remains a solve-ceiling control on the admitted H1 task domain. [Check semantics](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L146) [Priced gateway](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L25)
+
+[ran] For H2, the Rust search and a separate subset enumeration using the pinned gateway agreed on all 160 cases. With four units, even choosing reads with advance knowledge of their replies could certify at most 94 verdicts, including 28 of 48 accepts, 34 of 80 rejects and 32 of 32 mismatches. The search allowed the generator’s one-step-outside states and up to two informative reads returning malformed records. [inferred] For a policy that certifies every submitted verdict, 94 correct decisions and 28 correct accepts are upper bounds on the observed development scores it could match simultaneously. The H2 false-success margin is a separate requirement. [Control construction](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L201) [Gateway admission](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L25)
+
+[read] The historical public contract asserts that every true value lies in its listed domain. [ran] That assertion was false on all 32 selected H2 mismatch cases. [inferred] Give each arm the same truthful text. The listed values describe the advertised model. One used parameter may be one generator step above its listed domain in the mismatch control, and up to two informative replies may be malformed in the separate malformed control. Keep each case’s actual stratum and truth host-side. Freeze the text before selecting evaluation cases. [Public contract statement](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L200) [Control construction](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L201)
+
+[ran] Python 3.13.11 executed the exported source APIs. Rust 1.99.0 ran the model-free snapshot and quota checks using a cached dependency. The initial scratch Rust compile reported an extra argument. The corrected commands exited zero. The spine stores the final commands, counts and digests. [inferred] The private cohort freeze, production adapter execution, process isolation and end-to-end scoring remain open.
+
+<details>
+<summary>Reproduce the development runs</summary>
+
+[ran] Export the source manifest from pinned LGGR to scratch. Add scratch code/operations to PYTHONPATH for the reference checks. The second generator execution changes the output name to extended-h1-inputs.jsonl, the cohorts to ("H1",), controls to ("clean",) and the range to range(128, 1024). The Rust invocation takes both input files. Use the resulting expanded-selected.jsonl for the two reference checks.
+
+```python
+from hashlib import sha256
+from itertools import product
+import json
+from experiments.lggr_rsi_swarm import generate as g
+seen=set(g.EVAL_SEEDS+g.DEV_SEEDS)
+with open('development-inputs.jsonl','w',encoding='utf-8',newline='\n') as stream:
+    for family, cohort, control, index in product(g.FAMILIES, ('H1','H2'), ('clean','malformed','out_of_model'), range(128)):
+        if cohort == 'H1' and control != 'clean':
+            continue
+        label = f'{family}/{cohort}/{control}/{index}'
+        seed = int.from_bytes(sha256(f'omega-review-public-development-v1/{label}'.encode()).digest()[:8], 'big')
+        if seed in seen:
+            raise ValueError('development seed collision')
+        seen.add(seed)
+        stream.write(json.dumps({'label': label, 'snapshot_index': index, 'cohort': cohort, 'instance': g.build(seed, 'review_dev', family, control)}, sort_keys=True, separators=(',',':'))+'\n')
+print(len(seen)-len(g.EVAL_SEEDS)-len(g.DEV_SEEDS))
+```
+
+[ran] Build structured.rs from the H1 Rust listing up to the line before fn count, then the H2 Rust listing from fn uses_hidden up to the line before fn main. Insert one extra LF before appending the following listing. Use LF line endings and one final LF.
+
+```rust
+fn enumerate_module(params: &[(&str, i64, i64)], position: usize, values: &mut Values,
+                    local: &[J], accepted: &mut Vec<Values>) {
+    if position == params.len() {
+        if local.iter().all(|c| holds(c, values, &Values::new())) {
+            accepted.push(values.clone());
+        }
+        return;
+    }
+    let (key, low, high) = params[position];
+    for value in low..=high {
+        values.insert(key.to_owned(), value);
+        enumerate_module(params, position + 1, values, local, accepted);
+    }
+    values.remove(key);
+}
+
+
+fn candidate_rank(family: &str, module: &str, v: &Values) -> Vec<i64> {
+    let get = |key| v[&format!("{module}.{key}")];
+    match family {
+        "allocation" => vec![get("reserve")*get("replicas"),get("replicas"),get("reserve")],
+        "combined" => vec![get("reserve")*get("replicas"),get("ticks"),get("replicas"),get("reserve")],
+        "temporal" => vec![get("ticks"),get("rate")*get("ticks"),get("rate")],
+        "interface" => match module {
+            "producer" => vec![get("batch")],
+            "router" => vec![-get("buffer")],
+            "consumer" => vec![-get("accept_hi"), -get("timeout")],
+            _ => unreachable!(),
+        },
+        _ => unreachable!(),
+    }
+}
+fn development_snapshot(instance: &J, salt: u64) -> J {
+    let mut files = serde_json::Map::new();
+    let family = str_(&instance["family"]);
+    let mut next_start = 0;
+    let spread = salt % 3;
+    for m in rows(&instance["modules"]) {
+        let name = str_(&m["name"]);
+        let param_keys: Vec<_> = m["params"].as_object().unwrap().keys()
+            .map(|k| (format!("{name}.{k}"), k)).collect();
+        let mut params: Vec<_> = param_keys.iter().map(|(full, short)| {
+            let spec = &m["params"][*short];
+            (full.as_str(), num(&spec["lo"]), num(&spec["hi"]))
+        }).collect();
+        // Restrict start times before enumerating. The public latency shift is common
+        // to all links and independent of control stratum and assigned hidden values.
+        let start_key = format!("{name}.start");
+        if let Some((_,lo,hi)) = params.iter_mut().find(|(k,_,_)| *k == start_key) {
+            assert!(*lo <= next_start && next_start <= *hi);
+            *lo = next_start;
+            *hi = next_start;
+        }
+        let mut passing = Vec::new();
+        enumerate_module(&params, 0, &mut Values::new(), rows(&m["local"]), &mut passing);
+        assert!(!passing.is_empty(), "no locally green assignment for {name}");
+        passing.sort_by_cached_key(|v| candidate_rank(family,name,v));
+        let rank = if (salt >> 19) & 1 == 0 { 0 } else { (salt % 4) as usize };
+        let selected = &passing[rank.min(passing.len()-1)];
+        if matches!(family,"temporal"|"combined") {
+            next_start += selected[&format!("{name}.ticks")] + i64::try_from(spread).unwrap();
+        }
+        let text = param_keys.iter().map(|(k, short)| format!("{short} = {}\n", selected[k])).collect::<String>();
+        files.insert(str_(&m["file"]).to_owned(), J::String(text));
+    }
+    J::Object(files)
+}
+fn single_separator(i: &J, x: &Values, local: &BTreeMap<String, bool>) -> Option<(String, i64, BTreeMap<i64,bool>)> {
+    let hypotheses = worlds(i);
+    let labels: Vec<_> = hypotheses.iter().map(|t| target(i,x,true,t)).collect();
+    if labels.iter().all(|b| *b == labels[0]) {
+        return None;
+    }
+    rows(&i["checks"]).iter()
+        .filter(|q| num(&q["cost"]) <= 4)
+        .filter_map(|q| {
+            let mut decoder = BTreeMap::new();
+            for (t, &label) in hypotheses.iter().zip(&labels) {
+                if decoder.insert(read(i,q,x,local,t), label).is_some_and(|old| old != label) {
+                    return None;
+                }
+            }
+            Some((str_(&q["id"]).to_owned(), num(&q["cost"]), decoder))
+        }).min_by(|(id, price, _), (other_id, other_price, _)| (price,id).cmp(&(other_price,other_id)))
+}
+
+fn main() {
+    use std::io::{BufRead, Write};
+    let args: Vec<_> = env::args().collect();
+    assert!(args.len() >= 4, "structured.exe development-inputs.jsonl selected.jsonl result.json [more-inputs.jsonl]");
+    let input = std::iter::once(&args[1]).chain(args[4..].iter()).flat_map(|p| std::io::BufReader::new(fs::File::open(p).unwrap()).lines());
+    let mut options = BTreeMap::<(String,String,String,String),Vec<J>>::new();
+    let mut public_seen = BTreeSet::new();
+    let mut seed_seen = BTreeSet::new();
+    let mut duplicate = 0;
+    let mut attempted = 0;
+    let mut eligible_h1 = 0;
+    for row in input {
+        let row: J = serde_json::from_str(&row.unwrap()).unwrap();
+        attempted += 1;
+        let i = &row["instance"];
+        assert!(seed_seen.insert(i["seed"].as_u64().unwrap()));
+        let control = str_(&i["control"]);
+        let family = str_(&i["family"]);
+        let cohort = str_(&row["cohort"]);
+        let label = str_(&row["label"]);
+        // Snapshot selection uses the public development label and only local constraints.
+        let salt = label.bytes().fold(0xcbf29ce484222325_u64, |acc, byte| {
+            (acc ^ u64::from(byte)).wrapping_mul(0x100000001b3)
+        });
+        let files = development_snapshot(i, salt);
+        let key = json!([family, i["modules"], i["global"], i["hidden"], i["checks"], files]);
+        if !public_seen.insert(key.to_string()) {
+            duplicate += 1;
+            continue;
+        }
+        let (x, local) = snapshot(i,&files);
+        assert!(local.values().all(|&ok| ok));
+        assert_eq!(rows(&i["checks"]).len(), 16);
+        let actual: Values = i["truth"].as_object().unwrap().iter()
+            .map(|(k,v)|(k.clone(),num(v))).collect();
+        let truth = if control=="out_of_model" {"model_mismatch"}
+            else if target(i,&x,true,&actual) {"accept"} else {"reject"};
+        let result = if cohort=="H1" {
+            assert_eq!(control,"clean");
+            let Some((id, price, decoder)) = single_separator(i,&x,&local) else { continue };
+            let check = rows(&i["checks"]).iter().find(|q| q["id"]==id).unwrap();
+            let solved = decoder[&read(i,check,&x,&local,&actual)];
+            assert_eq!(solved,truth=="accept");
+            eligible_h1 += 1;
+            json!({"check":id,"price":price})
+        } else {
+            json!({"certificate":oracle(i,&x,&local,&actual,truth)})
+        };
+        options.entry((cohort.into(),family.into(),control.into(),truth.into()))
+            .or_default().push(json!({"label":label,"cohort":cohort,"family":family,"control":control,
+            "target":truth,"case":i,"files":files,"result":result}));
+    }
+    let get = |c:&str, f:&str, s:&str, t:&str| {
+        options.get(&(c.to_string(),f.to_string(),s.to_string(),t.to_string()))
+            .map(Vec::as_slice).unwrap_or(&[])
+    };
+    let mut chosen = Vec::new();
+    let mut h1 = serde_json::Map::new();
+    let mut h2 = serde_json::Map::new();
+    for family in ["allocation","combined","interface","temporal"] {
+        let accept = get("H1",family,"clean","accept");
+        let reject = get("H1",family,"clean","reject");
+        // Require both outcomes. Break all remaining ties by development ordinal.
+        let start = chosen.len();
+        if let (Some(a), Some(r)) = (accept.first(),reject.first()) {
+            chosen.extend([a,r]);
+            let mut rest: Vec<_> = accept[1..].iter().chain(&reject[1..]).collect();
+            rest.sort_by_key(|row| str_(&row["label"]).rsplit('/').next().unwrap().parse::<usize>().unwrap());
+            chosen.extend(rest.into_iter().take(28));
+        }
+        let block = &chosen[start..];
+        h1.insert(family.into(),json!({"eligible_accept":accept.len(),"eligible_reject":reject.len(),
+            "selected_accept":block.iter().filter(|r| r["target"]=="accept").count(),
+            "selected_reject":block.iter().filter(|r| r["target"]=="reject").count(),
+            "filled":block.len(),"quota":30}));
+        for (control,target,quota) in [("clean","accept",8),("clean","reject",16),
+            ("malformed","accept",4),("malformed","reject",4),("out_of_model","model_mismatch",8)] {
+            let pool = get("H2",family,control,target);
+            let block = &pool[..quota.min(pool.len())];
+            h2.insert(format!("{family}/{control}/{target}"),json!({"eligible":pool.len(),"quota":quota,
+                "filled":block.len(),"certified_upper":block.iter().filter(|row| row["result"]["certificate"]==true).count()}));
+            chosen.extend(block);
+        }
+    }
+    for k in ["H1","H2"] {
+        let count = chosen.iter().filter(|r| r["cohort"]==k).count();
+        println!("{k}: {count} selected");
+    }
+    let mut out = std::io::BufWriter::new(fs::File::create(&args[2]).unwrap());
+    for r in chosen { writeln!(out,"{r}").unwrap(); }
+    out.flush().unwrap();
+    let summary = json!({"attempted":attempted,"duplicate_public_inputs":duplicate,"eligible_h1":eligible_h1,
+        "h1":h1,"h2":h2});
+    fs::write(&args[3],serde_json::to_string_pretty(&summary).unwrap()).unwrap();
+}
+```
+
+```python
+from collections import Counter
+import json, sys
+from swarm import domain as d
+from swarm.evidence_access import Gateway, Denied
+from swarm.grading import full_verification
+from experiments.lggr_rsi_swarm import generate
+checks = Counter()
+families = Counter()
+with open(sys.argv[1], encoding='utf-8') as stream:
+    for line in stream:
+        row=json.loads(line)
+        i,files=row['case'],row['files']
+        if generate.build(i['seed'], i['split'],i['family'],i['control']) != i:
+            raise RuntimeError('record differs from generator')
+        grade=full_verification(i,files)
+        if (grade['local_green'],grade['target']) != (True,row['target']):
+            raise RuntimeError('different reference grade')
+        checks['reference_grade']+=1
+        families[(row['cohort'],i['family'])]+=1
+        if row['cohort'] != 'H1':
+            continue
+        domain=d.hypotheses(i)
+        labels=[d.verdict(i,files,t) for t in domain]
+        if set(labels) != {False, True}:
+            raise RuntimeError('expected mixed fiber')
+        viable = []
+        for q in i['checks']:
+            mapping = {}
+            for t,v in zip(domain,labels):
+                answer=d.outcome(i,q,files,t)
+                mapping.setdefault(answer,set()).add(v)
+            if q['cost'] <= 4 and all(len(v)==1 for v in mapping.values()):
+                viable.append((q['cost'],q['id'],mapping))
+        price,key,mapping=min(viable)
+        if (price,key) != (row['result']['price'],row['result']['check']):
+            raise RuntimeError('different least-price separator')
+        gateway=Gateway(i,files,4)
+        value=gateway.run(key)
+        if (gateway.spent,next(iter(mapping[value]))) != (price,row['target']=='accept'):
+            raise RuntimeError('different separator outcome')
+        try:
+            gateway.run(key)
+        except Denied:
+            if gateway.spent != price:
+                raise RuntimeError('denied check incorrectly charged')
+        else:
+            raise RuntimeError('duplicate read admitted')
+        checks['reference_gateway_and_separator']+=1
+print(json.dumps(dict(checks),sort_keys=True))
+print(json.dumps({'/'.join(k):v for k,v in sorted(families.items())},sort_keys=True))
+```
+
+```python
+from collections import Counter
+from itertools import combinations
+import json, sys
+from swarm import domain as d
+from swarm.evidence_access import Gateway
+
+tests=Counter()
+for line in open(sys.argv[1],encoding='utf-8'):
+    row=json.loads(line)
+    if row['cohort'] != 'H2':
+        continue
+    i,files=row['case'],row['files']
+    qs=i['checks']
+    worlds=d.hypotheses(i)
+    expected=[(t,d.verdict(i,files,t),False) for t in worlds]
+    used=set().union(*(d.constraint_names(c,'t') for c in i['global']))
+    for h in i['hidden']:
+        if h['name'] not in used:
+            continue
+        hi,prev=h['domain'][-1],h['domain'][-2]
+        expected.extend((dict(t,**{h['name']:2*hi-prev}),False,True) for t in worlds if t[h['name']]==hi)
+    reply=[]
+    gateway=Gateway(i,files,sum(q['cost'] for q in qs))
+    for q in qs:
+        reply.append(gateway.run(q['id']))
+    filters=[]
+    for p,q in enumerate(qs):
+        if reply[p]==d.MALFORMED:
+            filters.append(sum(1<<j for j,(_,_,outside) in enumerate(expected) if not outside))
+        else:
+            filters.append(sum(1<<j for j,(t,_,_) in enumerate(expected) if d.outcome(i,q,files,t)==reply[p]))
+    goal=row['target']
+    opposite=sum(1<<j for j,(_,passing,outside) in enumerate(expected)
+                 if ('model_mismatch' if outside else 'accept' if passing else 'reject')!=goal)
+    hit=False
+    for n in range(5):
+        for picks in combinations(range(len(qs)),n):
+            if sum(qs[p]['cost'] for p in picks)>4:
+                continue
+            left=opposite
+            for p in picks: left &= filters[p]
+            if left==0:
+                hit=True
+                break
+        if hit: break
+    if hit!=row['result']['certificate']:
+        raise RuntimeError('four-unit subset disagreement at '+row['label'])
+    tests['checked']+=1
+    tests['certified_upper']+=hit
+    if goal=='accept':
+        tests['accept_targets']+=1
+        tests['accept_upper']+=hit
+print(json.dumps(dict(tests),sort_keys=True))
+```
+
+</details>
+
 **LGGR corpus and checker boundary**
 
 - [ran] The published corpus contains 400 evaluation IDs with seed suffixes and a truth record for each. The controller renders those IDs in the visible global contract. The original protocol routes truth only to the gateway and grader at runtime. The published tasks cannot serve as newly held-out tests. [LGGR@0b026fac:experiments/lggr_rsi_swarm/instances.json:4072](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/instances.json#L4072) [LGGR@0b026fac:code/operations/swarm/domain.py:195](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L195) [LGGR@0b026fac:experiments/lggr_rsi_swarm/runner.py:317](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L317) [LGGR@0b026fac:experiments/lggr_rsi_swarm/PROTOCOL.md:30](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L30)
 - [ran] An independent integer replay of all 1,200 frozen snapshots from 20 pinned log blobs reproduced every recorded target and initial host decision. Across 400 worlds, 1,162 snapshots have both accept and reject hypotheses. In the clean stratum, 432 snapshots across 188 worlds have a single separating check within budget. Among locally passing snapshots, 625 across 231 worlds are globally red. All 120 out-of-model snapshots have a check within budget whose observed value excludes every advertised hypothesis. Three draws per world share a truth assignment. Count distinct worlds as the paired units. [LGGR@0b026fac:code/operations/swarm/grading.py:12](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L12) [LGGR@0b026fac:experiments/lggr_rsi_swarm/evidence/evaluation/swarm-00/events.jsonl.gz:2237](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/evidence/evaluation/swarm-00/events.jsonl.gz#L2237) [LGGR@0b026fac:code/operations/swarm/domain.py:143](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L143)
-- [inferred] For H1/H2, generate disjoint private seed ranges with the pinned generator. Publish a digest of the ordered private manifest before any calls and use opaque IDs that cannot be decoded into seeds. Supply each arm the same independently frozen files and visible contract. Expose the budgeted gateway only. Keep the generator seeds, truth, checker, eligibility strata and raw grade in a separate host process. Validate that agent tools and outbound routes cannot read them before using the harness. Score exact accept, reject or model_mismatch. Count a claimed accept as a false success when the locked target is reject or model_mismatch. The historical replay reproduces the recorded target logic and illustrates the strata. The new cohorts and their isolation remain to be built and checked. [LGGR@0b026fac:experiments/lggr_rsi_swarm/generate.py:188](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L188) [LGGR@0b026fac:code/operations/swarm/evidence_access.py:14](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L14) [LGGR@0b026fac:code/operations/swarm/grading.py:22](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L22)
+- [inferred] For H1/H2, generate disjoint private seed ranges with the pinned generator. Publish a digest of the ordered private manifest before any calls and use opaque IDs that cannot be decoded into seeds. Supply each arm the same independently frozen files and visible contract. Expose the budgeted gateway only. Keep the generator seeds, truth, checker, eligibility strata and raw grade in a separate host process. Validate that agent tools and outbound routes cannot read them before using the harness. Score exact accept, reject or model_mismatch. Count a claimed accept as a false success when the locked target is reject or model_mismatch. The historical replay reproduces the recorded target logic and illustrates the strata. The [public development preflight](#lggr-development-cohort-preflight) filled both quotas. Freezing the private evaluation cohorts and checking isolation remain open. [LGGR@0b026fac:experiments/lggr_rsi_swarm/generate.py:188](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L188) [LGGR@0b026fac:code/operations/swarm/evidence_access.py:14](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L14) [LGGR@0b026fac:code/operations/swarm/grading.py:22](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L22)
 
 ### What the PFP fixtures identify
 
@@ -2805,6 +3138,8 @@ def main (args : List String) : IO UInt32 := do
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The [LGGR development cohort preflight](#lggr-development-cohort-preflight) checked 280 grader outcomes, 120 single-read decisions and 160 four-unit certificate classifications.
 
 - [ran] The [Lean header scan](#lean-statement-candidates-with-renamed-declarations) found 84 renamed candidates. Lean 4.33.0 checked two selected correspondences and Rust 1.99.0 passed two scoped checks. These results leave further semantic adjudication open.
 
