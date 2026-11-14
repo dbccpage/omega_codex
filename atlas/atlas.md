@@ -1519,6 +1519,8 @@ When an admitted successor changes the command and source, a passing recheck app
 
 Once the successor has its own replayed recheck, that result controls the verdict. A blocked or mismatched check stays open, as does a check of a stale manifest. A correctly bound check on the final manifest passes at exit zero and fails otherwise [DER-369].
 
+Woland selects the newest eligible recheck by replaying each candidate observation against its historical prefix and the continuations effective there. A blocked matching pair is eligible. A later continuation cannot rebind an earlier observation [DER-370].
+
 #### Machines, codes and replay binding
 
 The extension to machines is an operational specification with finite obstructions, and it disclaims Turing completeness, any halting or Rice statement and any P versus NP statement [DER-190]. A direct machine with a declared halt state halts in one step exactly when its configuration is in that state. A machine encoded as a halt token followed by one five-token frame per rule decodes back to itself, so the encoder is injective, with length
@@ -1606,7 +1608,7 @@ Nothing in these bands is forced in the spine's sense, because none of them is a
 
 Admitted throughout is the host [OWE-01]. The ledger band also uses the cost, retention, multiplicity, family and dynamics admissions [OWE-03, OWE-04]. The governance band supplies its no-decider premise and the ScopedSound hypothesis as inputs [DER-189, DER-123]. The analysis band admits the reading of integer statements as rational ones and treats continuum numbers as host values [DER-194, DER-179].
 
-Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 15 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
+Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 16 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
 
 ### Where these bands touch the ladder
 
@@ -2188,6 +2190,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-367 · Woland final-candidate verdict refinement](atlas_claim_ledger.md#der-367) | DERIVED | Authority and receipts | Yes |
 | [DER-368 · Woland acceptance-successor verdict refinement](atlas_claim_ledger.md#der-368) | DERIVED | Authority and receipts | Yes |
 | [DER-369 · Woland successor recheck verdict](atlas_claim_ledger.md#der-369) | DERIVED | Authority and receipts | Yes |
+| [DER-370 · Woland newest replay pair across successors](atlas_claim_ledger.md#der-370) | DERIVED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

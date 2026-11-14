@@ -3758,6 +3758,13 @@
         "WitnessedDifference.WolandAcceptanceSuccessor"
       ],
       "receipt": "dag/derivations/06_wdp/woland_successor_recheck/lean_receipts/woland_successor_recheck_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WolandNewestRecheck",
+      "namespace": "WitnessedDifference.WolandNewestRecheck.",
+      "allowed_axioms": ["propext"],
+      "imports": [],
+      "receipt": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json"
     }
   ]
 }
