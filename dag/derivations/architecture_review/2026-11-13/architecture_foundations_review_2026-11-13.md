@@ -2289,6 +2289,195 @@ fn main() {
 
 [ran] Lean 4.35.0 checked two axiom-free audit lemmas. An invalidation set containing the changes and closed under reverse dependency contains every node that reaches a change. A skipped deterministic reviewer has the same result before and after if it reads only its declared Boolean view and the changed set covers every changed reading. The proof source is embedded under WOLAND in the spine record. [inferred] For a frozen task, derive the graph from each reviewer’s actual input and compare the set of input changes against the supplied change set. Bind the checker, source, task and candidate to retained findings. Run selective and full review on the same input, including a changed transitive dependency outside the primary file scope. Equal normalized findings and equal host verdicts are prerequisites for attributing a cost saving.
 
+#### Minimum re-review at fixed input views
+
+[read] The pinned planner computes dependency invalidation over reported keys. The scope helpers return seats from the scopes carried by findings. [inferred] A comparison with full re-review needs the complete pre- and post-repair inputs seen by each seat, including any checker, candidate, task or policy changes that can affect the result. [Dependency planner](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs#L120) [Rust scope helper](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/teamwork/finding.rs#L176) [Python scope helper](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/finding.py#L199)
+
+[ran] Lean proves that two views permit reuse for every deterministic Boolean reviewer exactly when the views are equal, assuming decidable equality on views. For unequal views, the Boolean equality test against the old view distinguishes them. Applying the result per seat shows that reopening exactly the changed views is least by set inclusion. The same policy minimizes the sum of nonnegative natural-valued reopening weights over the supplied seat list among valid reopen masks. A separate theorem proves pointwise agreement with full review for each chosen deterministic Boolean reviewer.
+
+[ran] The equality and per-seat validity equivalences use no axioms. Validity of the changed-view policy, inclusion minimality and pointwise agreement use propext. The weighted minimum uses propext and Quot.sound. Rust independently checked 65,536 changes of three four-bit masked views against all 524,288 schedules and compared costs with weights 1, 3 and 7. The direct oracle checks equality predicates for all possible observed values at each skipped seat. Starting from all-zero inputs covers the equality patterns because XOR translation preserves equality under every mask. An omitted view bit makes the empty schedule appear valid in the declared fixture while the complete view rejects it.
+
+[inferred] For a run with supplied complete views, a seat count alone cannot certify selective re-review. First compare every retained result with the full-review result and require fresh evidence binding. The minimum concerns additive configured review weights and worst-case validity over deterministic Boolean reviewers. Live model determinism, reviewer input capture, host-verdict equivalence and the earlier pilot’s timings remain unverified.
+
+<details>
+<summary>Formal statement and finite replay</summary>
+
+```lean
+namespace ReviewAtFixedViews
+
+def UniversalReplay (before after : View) : Prop :=
+  ∀ check : View → Bool, check before = check after
+
+theorem universal_replay_iff_view_eq [DecidableEq View] (before after : View) :
+    UniversalReplay before after ↔ before = after := by
+  constructor
+  · intro h
+    have same := h (fun x => decide (before = x))
+    exact of_decide_eq_true (same.symm.trans (decide_eq_true rfl))
+  · intro same
+    subst after
+    intro check
+    rfl
+
+def SelectiveValid (reopen : Seat → Bool) (oldView newView : Seat → View) : Prop :=
+  ∀ seat, reopen seat = false → UniversalReplay (oldView seat) (newView seat)
+
+theorem selective_valid_iff_view_eq [DecidableEq View]
+    (reopen : Seat → Bool) (oldView newView : Seat → View) :
+    SelectiveValid reopen oldView newView ↔
+      ∀ seat, reopen seat = false → oldView seat = newView seat := by
+  constructor
+  · intro h seat skip
+    exact (universal_replay_iff_view_eq _ _).mp (h seat skip)
+  · intro h seat skip
+    exact (universal_replay_iff_view_eq _ _).mpr (h seat skip)
+
+def reopenChanged [DecidableEq View] (oldView newView : Seat → View) (seat : Seat) : Bool :=
+  decide (oldView seat ≠ newView seat)
+
+theorem reopenChanged_valid [DecidableEq View] (oldView newView : Seat → View) :
+    SelectiveValid (reopenChanged oldView newView) oldView newView := by
+  apply (selective_valid_iff_view_eq _ _ _).mpr
+  intro seat skip
+  by_cases h : oldView seat = newView seat
+  · exact h
+  · simp [reopenChanged, h] at skip
+
+theorem reopenChanged_least [DecidableEq View]
+    (reopen : Seat → Bool) (oldView newView : Seat → View)
+    (valid : SelectiveValid reopen oldView newView) (seat : Seat)
+    (changed : reopenChanged oldView newView seat = true) :
+    reopen seat = true := by
+  cases h : reopen seat with
+  | true => rfl
+  | false =>
+    have same := (selective_valid_iff_view_eq _ _ _).mp valid seat h
+    simp [reopenChanged, same] at changed
+
+theorem selective_matches_full [DecidableEq View]
+    (reopen : Seat → Bool) (oldView newView : Seat → View)
+    (valid : SelectiveValid reopen oldView newView)
+    (check : Seat → View → Bool) (seat : Seat) :
+    (if reopen seat then check seat (newView seat) else check seat (oldView seat)) =
+      check seat (newView seat) := by
+  cases h : reopen seat with
+  | true => rfl
+  | false =>
+    have same := (selective_valid_iff_view_eq _ _ _).mp valid seat h
+    simp [same]
+
+def reviewCost (seats : List Seat) (weight : Seat → Nat) (reopen : Seat → Bool) : Nat :=
+  (seats.map fun seat => if reopen seat then weight seat else 0).sum
+
+theorem reopenChanged_min_cost [DecidableEq View]
+    (seats : List Seat) (weight : Seat → Nat) (reopen : Seat → Bool)
+    (oldView newView : Seat → View) (valid : SelectiveValid reopen oldView newView) :
+    reviewCost seats weight (reopenChanged oldView newView) ≤
+      reviewCost seats weight reopen := by
+  induction seats with
+  | nil => exact Nat.le_refl 0
+  | cons seat rest ih =>
+    have step : (if reopenChanged oldView newView seat then weight seat else 0) ≤
+        (if reopen seat then weight seat else 0) := by
+      cases h : reopenChanged oldView newView seat with
+      | false => exact Nat.zero_le _
+      | true => simp [reopenChanged_least reopen oldView newView valid seat h]
+    exact Nat.add_le_add step ih
+
+#print axioms reopenChanged_min_cost
+#print axioms universal_replay_iff_view_eq
+#print axioms selective_valid_iff_view_eq
+#print axioms reopenChanged_valid
+#print axioms reopenChanged_least
+#print axioms selective_matches_full
+
+end ReviewAtFixedViews
+```
+
+```rust
+const SEATS: usize = 3;
+const WORLD_COUNT: u8 = 16;
+const WEIGHTS: [u16; SEATS] = [1, 3, 7];
+
+fn view(inputs: u8, mask: u8) -> u8 {
+    inputs & mask
+}
+
+fn schedule_cost(schedule: u8) -> u16 {
+    WEIGHTS.iter().enumerate()
+        .filter(|(i, _)| schedule & (1 << i) != 0)
+        .map(|(_, weight)| *weight)
+        .sum()
+}
+
+fn direct_valid_schedule(
+    before: u8,
+    after: u8,
+    masks: [u8; SEATS],
+    schedule: u8,
+) -> bool {
+    for (seat, mask) in masks.into_iter().enumerate() {
+        if schedule & (1 << seat) != 0 {
+            continue;
+        }
+        let before_view = view(before, mask);
+        let after_view = view(after, mask);
+        for recognized_view in 0..WORLD_COUNT {
+            let before_report = before_view == recognized_view;
+            let after_report = after_view == recognized_view;
+            if before_report != after_report {
+                return false;
+            }
+        }
+    }
+    true
+}
+
+fn main() {
+    let mut cases = 0;
+    let mut schedules = 0;
+    let mut skipped_weight = 0u64;
+    for mask0 in 0..WORLD_COUNT {
+        for mask1 in 0..WORLD_COUNT {
+            for mask2 in 0..WORLD_COUNT {
+                let masks = [mask0, mask1, mask2];
+                for change in 0..WORLD_COUNT {
+                    // XOR translates every pair having this change mask to the pair (0, change).
+                    let before = 0;
+                    let after = change;
+                    let mut choice = 0;
+                    for (seat, mask) in masks.into_iter().enumerate() {
+                        if view(before, mask) != view(after, mask) {
+                            choice |= 1 << seat;
+                        }
+                    }
+                    let expected_cost = schedule_cost(choice);
+                    let mut minimum = u16::MAX;
+                    for schedule in 0..(1 << SEATS) {
+                        let valid = direct_valid_schedule(before, after, masks, schedule);
+                        assert_eq!(valid, schedule & choice == choice);
+                        if valid {
+                            minimum = minimum.min(schedule_cost(schedule));
+                        }
+                        schedules += 1;
+                    }
+                    assert_eq!(minimum, expected_cost);
+                    skipped_weight += u64::from(schedule_cost(7) - minimum);
+                    cases += 1;
+                }
+            }
+        }
+    }
+    assert_eq!((cases, schedules), (65_536, 524_288));
+    assert!(!direct_valid_schedule(0, 4, [4, 0, 0], 0));
+    assert!(direct_valid_schedule(0, 4, [0, 0, 0], 0));
+    assert!(direct_valid_schedule(0, 4, [4, 0, 0], 1));
+    println!("{cases} view-change cases, {schedules} schedules, {skipped_weight} fixture cost units saved");
+}
+```
+
+</details>
+
 ### Gate summary and transition identity
 
 [read] The summary recomputes completion and all_pass for ordinary batches. For a selected edge it checks transition count and diagnostic_path_passed but does not verify each transition ID. A reference receipt returns its retained summary. The surrounding retained-wire validation checks ordered IDs, request and response bindings, scope and coverage. Native gate status can stop continuation under require_pass; the final verdict uses a separate replayed recheck of current acceptance and final artifacts. [Summary all-pass rule](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs#L171) [Reference handling](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs#L202) [Ordered identity check](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/domain/native_gate_check.py#L674) [Transition validation](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/domain/native_gate_check.py#L731) [Receipt boundary](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/domain/native_gate_check.py#L741) [Continuation policy](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/actions.py#L787) [Final verdict](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L126)
@@ -4217,6 +4406,8 @@ run_cmd do
 [ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records 511 Markdown path pairs with source dispositions and 2,240 awaiting them.
 
 ## Execution record
+
+- [ran] The [Minimum re-review](#minimum-re-review-at-fixed-input-views) audit checked six Lean statements and all 524,288 Rust fixture schedules. The replay uses complete supplied deterministic views and additive seat weights.
 
 - [ran] The [H3 statement-type replay](#minif2f-statement-type-replay) checked 244 matched types and rejected a cross-pairing in Lean 4.35.0 with reduced imports. The pinned 4.27.0 replay remains open.
 

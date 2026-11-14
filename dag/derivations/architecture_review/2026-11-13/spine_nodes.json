@@ -27495,6 +27495,96 @@
         }
       }
     },
+    "minimum_review_at_fixed_views": {
+      "status": "VERIFIED_FINITE",
+      "evidence_tag": "ran",
+      "pinned_planner_context": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+          "line": 120,
+          "blob": "68c29afcadc4ea4c9d43d0bfd8d18a9f76d6dd07",
+          "sha256": "a13b7064a8dd5676a5576e34fbb9d5742484491f8a8fa0a2b29ca14aaf17bf4b"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/teamwork/finding.rs",
+          "line": 176,
+          "blob": "e9895e0daa4610500dd476d19d25e0635c8786c9",
+          "sha256": "fb873ae12c2c56a4d58209d936efd15bd4dc1a13ae295aedd02c24ada2ca2daa"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/finding.py",
+          "line": 199,
+          "blob": "962d625bd1b719eb8f3fc16929457d0af3d7ba2d",
+          "sha256": "d436f4db8cc829fd3e71be430387f10ecf8ad21dc34ce30e2618ad0a8a4dfbe4"
+        }
+      ],
+      "formal_model": {
+        "source": "Review.lean",
+        "theorem_axioms": {
+          "ReviewAtFixedViews.reopenChanged_min_cost": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ReviewAtFixedViews.universal_replay_iff_view_eq": [],
+          "ReviewAtFixedViews.selective_valid_iff_view_eq": [],
+          "ReviewAtFixedViews.reopenChanged_valid": [
+            "propext"
+          ],
+          "ReviewAtFixedViews.reopenChanged_least": [
+            "propext"
+          ],
+          "ReviewAtFixedViews.selective_matches_full": [
+            "propext"
+          ]
+        },
+        "task": "Reproduce each deterministic Boolean review at the new complete input view",
+        "comparison": "Every fixed Boolean reopen mask that permits reuse for all deterministic Boolean reviewers on each declared decidably equal view",
+        "cost": "Sum of supplied natural-valued weights over reopened seats in the supplied list",
+        "missing_runtime_binding": "Actual complete input views, reviewer determinism, the fresh binding for reused evidence, and live cost or host verdict equivalence."
+      },
+      "rust_execution": {
+        "source": "review.rs",
+        "masks_per_seat": 16,
+        "world_change_masks": 16,
+        "seats": 3,
+        "weights": [
+          1,
+          3,
+          7
+        ],
+        "view_change_cases": 65536,
+        "schedules": 524288,
+        "fixture_cost_units_saved": 228096,
+        "stdout": "65536 view-change cases, 524288 schedules, 228096 fixture cost units saved"
+      },
+      "commands": [
+        "node source-refs.cjs",
+        "lean +leanprover/lean4:v4.33.0 Review.lean",
+        "rustc --edition=2021 -O -C debuginfo=0 review.rs -o review.exe",
+        "review.exe"
+      ],
+      "versions": {
+        "git": "2.54.0.windows.1",
+        "node": "v25.3.0",
+        "lean": "4.33.0",
+        "rust": "1.99.0"
+      },
+      "exit_code": 0,
+      "hashes": {
+        "source-refs.cjs": "4f2a07cacb571d3d9ed11a5e722f6196ac46aa68f7878131062b3bd67ecb087b",
+        "source-refs.json": "4abcb192fd1a6ac979a2a989e19bdc4d024cf1c8491424cb8b696222ce20a3d0",
+        "Review.lean": "6ba276d0566b88314203e618774f024598ed25206a313ac67b341b38da0808f4",
+        "review.rs": "7243c5847ed493e47d94c87f42eab8573a3b12b0261d0fbd660f5122b72abb0e",
+        "lean.txt": "82c62f68e0b7eb32f18d6a1a8d96fc89d0b1c8947eae2e1a366a0a62821e4b4e",
+        "rust.txt": "a749ed4f7eeb443a8c4b0ea078a4fe2bdd41db8f3fdb6bd813503bbdcdee6e38"
+      }
+    },
     "gate_summary_receipt_boundary": {
       "evidence_tag": "read",
       "statement": "The summary recomputes completion and all_pass for ordinary batches. For a selected edge it checks transition count and diagnostic_path_passed but does not verify each transition ID. A reference receipt returns its retained summary. The surrounding retained-wire validation checks ordered IDs, request and response bindings, scope and coverage. Native gate status can stop continuation under require_pass; the final verdict uses a separate replayed recheck of current acceptance and final artifacts.",
