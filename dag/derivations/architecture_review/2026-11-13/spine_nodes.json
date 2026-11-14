@@ -19225,6 +19225,132 @@
         "evidence_tag": "inferred",
         "statement": "A Woland-to-institution bridge still needs a consuming action that binds the candidate, evaluator, action and scope to an independently issued mandate. Identify the evaluation and mandate as separately verifiable inputs, and reject stale candidates, transferred testimony and mismatched action scopes. The report operation establishes a useful bound transition path on its own task."
       }
+    },
+    "resource_profile_and_run_cost_review": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "read",
+      "resource_predicate": {
+        "elapsed": "<= timeout_ms",
+        "memory": "< memory_limit_bytes",
+        "metric": "windows_job_peak_committed_bytes",
+        "authentication": "unsigned_host_capture",
+        "authority_effect": "None"
+      },
+      "lean": {
+        "evidence_tag": "ran",
+        "status": "PROVED",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "theorems": [
+          "resourceReport_cannot_determine_provider_charge",
+          "resource_equality_boundaries"
+        ],
+        "axioms": [],
+        "scope": "Local abstract checker-measurement report and exact boundary controls, via stdin."
+      },
+      "provider_join": {
+        "evidence_tag": "inferred",
+        "status": "OPEN",
+        "keys": [
+          "run scope",
+          "action id",
+          "provider attempt id",
+          "generation id when required"
+        ],
+        "missing": "Export a checked run join, unresolved liability and rated versus invoiced basis, token classes, and independent end-to-end wall interval."
+      },
+      "sources": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/primary_gates.rs",
+          "blob": "9954fd8e7f900733e3d5d2e349473faf84567ae1",
+          "line": 1481
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/primary_gates.rs",
+          "blob": "9954fd8e7f900733e3d5d2e349473faf84567ae1",
+          "line": 1587
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_adversary/src/primary_gates.rs",
+          "blob": "cba46d7ba0c94b25f7da9299cd6f59be56a4cbff",
+          "line": 1565
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/teamwork_resource_observation.py",
+          "blob": "6ecc1c57f5af407c142544aafe5d1d29064dc6c6",
+          "line": 90
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/teamwork_resource_observation.py",
+          "blob": "6ecc1c57f5af407c142544aafe5d1d29064dc6c6",
+          "line": 128
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/primary_gates.rs",
+          "blob": "9954fd8e7f900733e3d5d2e349473faf84567ae1",
+          "line": 1882
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_pfp/infrastructure/estimated_gateway.py",
+          "blob": "7d10fe22676ce2642bfdf5c2e11a3bd705df0f6f",
+          "line": 281
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_pfp/infrastructure/estimated_gateway.py",
+          "blob": "7d10fe22676ce2642bfdf5c2e11a3bd705df0f6f",
+          "line": 398
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_pfp/infrastructure/estimated_gateway.py",
+          "blob": "7d10fe22676ce2642bfdf5c2e11a3bd705df0f6f",
+          "line": 477
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_pfp/infrastructure/estimated_gateway.py",
+          "blob": "7d10fe22676ce2642bfdf5c2e11a3bd705df0f6f",
+          "line": 792
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_pfp/infrastructure/estimated_gateway.py",
+          "blob": "7d10fe22676ce2642bfdf5c2e11a3bd705df0f6f",
+          "line": 1066
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/entrypoints/teamwork_cli.py",
+          "blob": "f231499b8f7996b33ad86131546494d4ed0460dd",
+          "line": 754
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/entrypoints/teamwork_cli.py",
+          "blob": "f231499b8f7996b33ad86131546494d4ed0460dd",
+          "line": 1115
+        }
+      ]
     }
   },
   {
