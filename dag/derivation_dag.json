@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "ca31d568ea3cf52d46163a86b4c3704c8c68b35da5da2034d9e0e702b1d732a5"
+          "sha256": "1b5eab3223434484e39aeb966439e3901c81bae6aeb54199bca40c9babf807dd"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,24 +29,24 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "7a3bddf4cb39f6429178c46ec2890c3c4e27d7edf427533473e1481456df1627",
+          "sha256": "ca302d26b99f35e5bac0fb1e4e57178346ab760153db9195ca55aa7b9db4ed84",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "7343b24c36a1283302f715ef800c4513de01bdd015d9bf421cdc2fd9dbbd0123"
+          "uncompressed_sha256": "7e0ab2eb6b012bfe36206bedbadadce837c9e68118c4a6bcd1981b6ae470368c"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1458,
+        "inventory_records": 1459,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
         "unreviewed_blob_pairs": 0,
         "markdown_candidate_path_pairs": 2751,
-        "markdown_reviewed_path_pairs": 431,
-        "markdown_unreviewed_path_pairs": 2320,
-        "markdown_path_pairs_with_drift_measure_or_prior_review": 1419
+        "markdown_reviewed_path_pairs": 511,
+        "markdown_unreviewed_path_pairs": 2240,
+        "markdown_path_pairs_with_drift_measure_or_prior_review": 1499
       },
-      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 2,320 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 2,240 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
     }
   ],
   "claim_hygiene_scope": {
