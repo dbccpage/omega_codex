@@ -25,7 +25,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
-The [Atlas account](../../../atlas/claims/03_finite_obstruction/hidden_chord_square.md) states the result for DER-338 in the [DAG JSON](../../derivation_dag.json). The direct source is the DER-342 editable-edge module
+The [Atlas account](../../../atlas/atlas_claim_ledger.md#der-338) states the result for DER-338 in the [DAG JSON](../../derivation_dag.json). The direct source is the DER-342 editable-edge module
 and its source-bound receipt. DER-342 specializes DER-133 from Omega Codex
 revision `9297a5b31b0753e3445125f261b3ecadcf39946c`, with legacy provenance at
 19L57G1 revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`.

@@ -39,9 +39,9 @@ The project builds two small models, with the same two presentations in each. In
 | If an interface can decode, it must give equal answers whenever it gives equal observations. | PROVED | `decoding_requires_fiber_constancy`, same file |
 | With an extra observation (needs decidable equality on its values), decoding works exactly when the extra differs between the models. | PROVED | `extra_observation_completion`, `decodes_iff_fiber_constant`, same file |
 | A constant extra observation fails. Supplying the target answer itself works, as an oracle. | PROVED | `constant_extra_fails`, `target_bit_extra_suffices`, same file |
-| For the four yes/no extras, two separate the models. The finite enumeration agrees. | ARGUED | `scripts/mirror_models.py` (a Python enumeration, not a Lean proof) |
-| Decidable equality on observations, and the extra channel handed over as data, are taken on purpose. | ADMITTED | `docs/mirror_non_identification.md` |
-| What permitted interaction could supply the extra observation, and what would count as "obtained internally". | OWED | stated as the next discussion in `docs/mirror_non_identification.md`; no OWE id read |
+| For the four yes/no extras, two separate the models. The finite enumeration agrees. | ARGUED | [Rust enumeration](../../../code/rust/checks/checks_g10/src/mirror_models.rs) |
+| Decidable equality on observations, and the extra channel handed over as data, are taken on purpose. | ADMITTED | `dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md` |
+| What permitted interaction could supply the extra observation, and what would count as "obtained internally". | OWED | stated as the next discussion in `dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md`; no OWE id read |
 
 The source records 19 checked theorems in the Lean module. The core impossibility and non-descent results need no axioms. Five constructive completion proofs use Lean's standard `propext`.
 
@@ -72,9 +72,11 @@ The source records 19 checked theorems in the Lean module. The core impossibilit
 
 ## Where this lives
 
-- [Mirror non-identification](../../../docs/mirror_non_identification.md)
+Read the current [DER-04 entry](../../../atlas/atlas_claim_ledger.md#der-04) for the model, theorem and receipts.
+
+- [Mirror non-identification](../../../dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md)
 - [MirrorNonIdentification.lean](../../../lean4/MirrorNonIdentification.lean)
-- [Finite enumeration script](../../../scripts/mirror_models.py)
+- [Finite Rust enumeration](../../../code/rust/checks/checks_g10/src/mirror_models.rs)
 - [Receipt](../../../docs/mirror_non_identification_verification.json)
 - [Derivation graph (DER-04)](../../../dag/derivation_dag.json)
 - Previous page: [Two things, no names](02_two_things_no_names.md)

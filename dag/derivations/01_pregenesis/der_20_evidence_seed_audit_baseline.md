@@ -27,7 +27,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
-The [Atlas custody claim](../../../atlas/claims/01_pregenesis/genesis_seed_audit.md)
+The [Atlas custody claim](../../../atlas/atlas_claim_ledger.md#der-20)
 corresponds to `DER-20` in the [DAG JSON](../../derivation_dag.json).
 The 76 archived files match their first published Omega Codex record at
 `1864f8671706b0aa82db2dff8feeec29d440c2fc`. The Rust check verifies the exact
