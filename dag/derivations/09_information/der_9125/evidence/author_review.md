@@ -9,3 +9,5 @@ All 45 theorem declarations were elaborated and audited: 2 axiom-free, 23 propex
 The first Rust test layout incorrectly assumed dependencies in checks_g09. It was repaired by following the existing kernel-suite layout, without changing Cargo manifests or adding dependencies. The preserved initial successful logs and the separately bound numerical receipt cover the final layout. The generic calculus explicitly imports both prerequisite modules; none of their source files changed. The B-EXT table's old count was also reconciled with its actual assignments.
 
 Integration and final gate results are recorded in validation.json. This review does not close F2, authorize deletion, or claim a merged import. The next derivation must connect the published activation-score algebra and the epsilon-delta theorems.
+
+During final registry validation, the claim-hygiene scanner rejected the word "prove" even in a negative boundary sentence. The statement now states the finite execution scope and Lean dependency directly; the mathematical scope is unchanged.

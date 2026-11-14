@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 561 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 454 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 563 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 456 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 454 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 243 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 456 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 243 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 561,
-    "perfected_count": 454,
+    "total_nodes": 563,
+    "perfected_count": 456,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 101,
     "bucket_counts": {
-      "DERIVED": 471,
+      "DERIVED": 473,
       "OWED": 80,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 469,
+      "lean_verified": 471,
       "lean_partial": 3,
       "lean_missing": 89,
-      "checks_present": 472,
+      "checks_present": 474,
       "checks_missing": 89,
       "gated_nodes": 184,
       "gated_execution_verified": 40,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 243,
-      "prose_documented": 561,
+      "prose_documented": 563,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 471
+      "nodes_with_ungated_checks": 473
     },
-    "lean_formalized_total_theorems": 9880,
-    "lean_formalized_total_modules": 354,
-    "unique_rust_checks": 293,
-    "nodes_with_rust_checks_count": 472,
+    "lean_formalized_total_theorems": 9894,
+    "lean_formalized_total_modules": 356,
+    "unique_rust_checks": 295,
+    "nodes_with_rust_checks_count": 474,
     "rust_verified": true,
-    "rust_files_present": 764,
+    "rust_files_present": 766,
     "rust_mechanized_nodes_count": 243
   },
   "perfected_nodes": [
@@ -505,6 +505,8 @@
     "DER-9120",
     "DER-9121",
     "DER-9122",
+    "DER-370",
+    "DER-371",
     "DER-9123",
     "DER-9124"
   ],
@@ -58322,6 +58324,162 @@
             "N31",
             "N32",
             "N33"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-370",
+      "code": "WOLAND-NEWEST-RECHECK",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Woland newest replay pair across successors",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.WolandNewestRecheck",
+          "source_file": "lean4/WitnessedDifference/WolandNewestRecheck.lean",
+          "receipt_file": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "first_eligible_exact",
+            "none_iff_no_eligible",
+            "select_newest_iff",
+            "future_continuation_invisible",
+            "boundary_continuation_visible",
+            "replay_unchanged_by_future_continuation",
+            "blocked_matching_recheck_eligible"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/06_wdp/woland_newest_recheck/README.md",
+            "dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-371",
+      "code": "WOLAND-SELECTED-RECHECK-VERDICT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Woland verdict from the selected recheck",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.WolandSelectedRecheckVerdict",
+          "source_file": "lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
+          "receipt_file": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "newest_pair_determines_verdict",
+            "stale_precedes_blocking_and_receipt",
+            "current_blocked_precedes_receipt",
+            "current_completed_uses_selected_receipt",
+            "other_receipts_irrelevant",
+            "no_selected_pair_no_host_check",
+            "selected_completed_outcome"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/06_wdp/woland_selected_recheck_verdict/README.md",
+            "dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json"
+          ],
+          "research_map_refs": [
+            "N14"
           ],
           "all_docs_exist": true
         }

@@ -4,7 +4,7 @@ The existing constructive rational quotient Q of positive-denominator integer pa
 
 ## Reuse and dependency
 
-Current remote main 3a321bc8ac73828e20c49252af9baa6d4dfae227 already contains the constructive rational quotient in [FiniteHermitianization](../../../lean4/WitnessedDifference/FiniteHermitianization.lean) (TFQ-0617). Its raw bytes match this checkout: cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38. No existing definition or proof is changed. The new module installs the standard Lean core algebra/order interfaces using these checked operations and laws. Directly referenced Q declarations include `Q.ofInt`, `Q.mul_inv_cancel`, `Q.mul_zero`, `Q.inv_zero`, `Q.mul_one`, `Q.inv_mul_cancel`, `Q.mul_assoc`, `Q.one_mul`, `Q.add_assoc`, `Q.add_comm`, `Q.add_zero`, `Q.neg_add_cancel`, `Q.mul_comm`, `Q.mul_add`, `Q.add_mul`, `Q.zero_mul`, `Q.sub_eq_add_neg`, `Q.neg_mul`, `Q.div_def`, `Q.le_iff_sub_nonneg`, `Q.mul_sub`, `Q.mul_pos`, `Q.sub_mul`. The [custody manifest](der_9124/evidence/source_custody.json) binds the original module and published F2 leaf.
+Remote main checked at 3a321bc8ac73828e20c49252af9baa6d4dfae227 already contained the constructive rational quotient in [FiniteHermitianization](../../../lean4/WitnessedDifference/FiniteHermitianization.lean) (TFQ-0617). Its raw bytes match this checkout: cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38. No existing definition or proof is changed. The new module installs the standard Lean core algebra/order interfaces using these checked operations and laws. Directly referenced Q declarations include `Q.ofInt`, `Q.mul_inv_cancel`, `Q.mul_zero`, `Q.inv_zero`, `Q.mul_one`, `Q.inv_mul_cancel`, `Q.mul_assoc`, `Q.one_mul`, `Q.add_assoc`, `Q.add_comm`, `Q.add_zero`, `Q.neg_add_cancel`, `Q.mul_comm`, `Q.mul_add`, `Q.add_mul`, `Q.zero_mul`, `Q.sub_eq_add_neg`, `Q.neg_mul`, `Q.div_def`, `Q.le_iff_sub_nonneg`, `Q.mul_sub`, `Q.mul_pos`, `Q.sub_mul`. The [custody manifest](der_9124/evidence/source_custody.json) binds the original module and published F2 leaf.
 
 OWE-01 supplies Lean's Int, Nat and quotient host. TFQ-0617 supplies Q and its laws. These are the actual DAG dependencies. This module imports Init.Grind directly; it does not pretend to derive a field from the ordered-field support lemmas in DER-9123. Both prerequisites are intended for the later calculus module.
 
@@ -23,3 +23,7 @@ The [Lean oracle](der_9124/evidence/RationalHostOracle.lean) performs the actual
 ## Boundary
 
 This is an inhabited rational ordered field. Rationals are not identified with reals, and completeness is not asserted. No F2 derivative, extremum condition, sufficient-optimum claim or F3 result is proved here. The final F2 derivation must still reuse its source algebra and connect the calculus theorem, Atlas/DAG and evidence. All published papers and LGGR files remain preserved; deletion eligibility is false.
+
+## Current-main integration
+
+The branch was reconciled with main ba44810daa849e9c32de46ef3c2d0817cbcabc9a after the earlier LGGR stack and DER-9123 were merged externally. [The integration record](der_9124/evidence/remote_main_integration.json) records the fresh gates and unchanged original host proof/fixture/receipt hashes. The original validation remains historical evidence for its recorded head. This task does not merge the PR or complete F2.

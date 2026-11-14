@@ -1,0 +1,15 @@
+'UnnamedStructure.C1.local_iff_initial' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.arbitrary_collapse' does not depend on any axioms
+'UnnamedStructure.C1.interpretation_preorder' does not depend on any axioms
+'UnnamedStructure.C1.build_invariants' does not depend on any axioms
+'UnnamedStructure.C1.grammar_does_not_collapse' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.oneOcc_nontrivial' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.oneOcc_not_atom' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.spareBill_rehousing' does not depend on any axioms
+'UnnamedStructure.C1.oneOcc_no_container' does not depend on any axioms
+'UnnamedStructure.C1.injection_adds_unoccupied' does not depend on any axioms
+'UnnamedStructure.C1.oneOcc_local' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.beginningBill_not_local' does not depend on any axioms
+'UnnamedStructure.C1.oneOcc_not_noOrder' does not depend on any axioms
+'UnnamedStructure.C1.oneOcc_reflective_bool' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.u0_scope' does not depend on any axioms

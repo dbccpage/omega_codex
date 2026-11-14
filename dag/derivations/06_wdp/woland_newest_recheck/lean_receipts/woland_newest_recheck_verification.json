@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WolandNewestRecheck.lean",
+  "source_sha256": "7aab5a46d74189c20ac8debb3a01f54a650fc19ddeff201bcac7f70f92379150",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "first_eligible_exact": [],
+    "none_iff_no_eligible": [],
+    "select_newest_iff": [
+      "propext"
+    ],
+    "future_continuation_invisible": [
+      "propext"
+    ],
+    "boundary_continuation_visible": [
+      "propext"
+    ],
+    "replay_unchanged_by_future_continuation": [
+      "propext"
+    ],
+    "blocked_matching_recheck_eligible": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

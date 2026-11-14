@@ -2,9 +2,9 @@
   "schema": "omega_codex.ordered_field_calculus_validation/1",
   "status": "LOCAL_VALIDATION_IN_PROGRESS",
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
-  "omega_remote_main_commit": "3a321bc8ac73828e20c49252af9baa6d4dfae227",
-  "omega_parent_pr_commit": "85b203f6da877533763fafde222fbedf36db8d28",
-  "scope": "In an explicitly supplied linearly ordered field with decidable comparison, strict punctured two-sided epsilon-delta limits give the constant, identity, sum, negation, difference and product derivative rules and differentiability implies continuity. A differentiable two-sided local maximum or minimum has derivative zero; relative derivatives and extrema on [0,1] lift to these results only at strict interior points. The identity at endpoint 1 has a relative maximum and derivative 1, preserving the boundary. Horner polynomials have their recursively computed derivative at every host point, with the existing rational quotient supplying an inhabited example. Forty-five Lean theorems use only propext and Quot.sound (two use no axioms), without Classical.choice or sorryAx. Exact Rust checks cover 4356 polynomial differences, 13068 epsilon-radius samples, 6561 product-rule values and 26244 product differences. Actual Lean agrees on 2169 ordered rational records; thirteen corrupted tables and thirty-two altered Lean statements are rejected. Finite execution does not prove a quantified limit or an optimum. No real completion, mean-value theorem, sufficient optimum condition, final F2 import or LGGR deletion is asserted.",
+  "omega_remote_main_commit": "ba44810daa849e9c32de46ef3c2d0817cbcabc9a",
+  "omega_parent_pr_commit": "98bca733c0332e3a0674f9427ba6a7a4fb8ec7c4",
+  "scope": "In an explicitly supplied linearly ordered field with decidable comparison, strict punctured two-sided epsilon-delta limits give the constant, identity, sum, negation, difference and product derivative rules and differentiability implies continuity. A differentiable two-sided local maximum or minimum has derivative zero; relative derivatives and extrema on [0,1] lift to these results only at strict interior points. The identity at endpoint 1 has a relative maximum and derivative 1, preserving the boundary. Horner polynomials have their recursively computed derivative at every host point, with the existing rational quotient supplying an inhabited example. Forty-five Lean theorems use only propext and Quot.sound (two use no axioms), without Classical.choice or sorryAx. Exact Rust checks cover 4356 polynomial differences, 13068 epsilon-radius samples, 6561 product-rule values and 26244 product differences. Actual Lean agrees on 2169 ordered rational records; thirteen corrupted tables and thirty-two altered Lean statements are rejected. Finite execution covers the specified inputs; limit claims rely on Lean, and existence of an optimum remains unasserted. No real completion, mean-value theorem, sufficient optimum condition, final F2 import or LGGR deletion is asserted.",
   "results": {
     "lean_theorems": 45,
     "proof_tests": 4,
@@ -16,5 +16,13 @@
   "complete_f2_import": false,
   "lggr_deletion_eligible": false,
   "remote_main_import_verified": false,
-  "pr_merged": false
+  "pr_merged": false,
+  "latest_main_reviewed": "a3c4c56892c8181a71ac1aa2663c863445fc388b",
+  "base_integration": {
+    "original_implementation_commit": "e69b6a7cebd4ca5cb739bbc8a2056e76f0d0f081",
+    "initial_parent": "85b203f6da877533763fafde222fbedf36db8d28",
+    "repaired_host_head": "98bca733c0332e3a0674f9427ba6a7a4fb8ec7c4",
+    "source_inputs_unchanged": true,
+    "published_archive_changes": []
+  }
 }

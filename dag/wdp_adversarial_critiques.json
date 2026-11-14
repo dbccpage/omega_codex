@@ -4329,6 +4329,24 @@
       "missing_e2e": "End-to-End: Remote-main integration and whole-publication reconciliation remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs."
     },
+    "DER-370": {
+      "soundness": "Selection returns the newest eligible replay pair for any finite history and supplied deterministic prefix replay.",
+      "prose_vs_code": "Rust mirrors reverse scanning and prefix truncation across an original acceptance and two successors.",
+      "boundaries_assumptions": "The continuation markers are already admitted. The selector takes prefix replay as an input and precedes receipt validation.",
+      "missing_unit": "Unit: The fixture uses numeric action IDs and does not construct live action IDs.",
+      "missing_integration": "Integration: The model takes next_action as an input. Runtime verification remains open.",
+      "missing_e2e": "End-to-End: Live admission and Woland run replay remain outside this slice.",
+      "missing_mutation": "Mutation: No separate mutation run is recorded."
+    },
+    "DER-371": {
+      "soundness": "The newest eligible pair determines the verdict under the supplied replay and receipt data.",
+      "prose_vs_code": "Rust exercises one original acceptance and two successors, including stale and blocked status precedence.",
+      "boundaries_assumptions": "The model takes a producer, effective acceptance, receipt binding result and final manifest as inputs.",
+      "missing_unit": "Unit: Detailed binding mismatch field names are outside this fixture.",
+      "missing_integration": "Integration: The model takes live admission and replay as inputs.",
+      "missing_e2e": "End-to-End: Live Woland execution remains outside this slice.",
+      "missing_mutation": "Mutation: No separate mutation run is recorded."
+    },
     "DER-9123": {
       "soundness": "Author review; no independent reviewer asserted. Quantified theorem hypotheses include every field and order law plus decidable comparison. The full theorem and instance dependency audit excludes classical choice.",
       "prose_vs_code": "Generic algebraic prerequisite only; neither epsilon-delta differentiability nor the published F2 optimum is established by this node. The zero inverse convention is explicit.",
@@ -21666,6 +21684,70 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs."
+      ]
+    },
+    "DER-370": {
+      "id": "DER-370",
+      "code": "WOLAND-NEWEST-RECHECK",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Woland newest replay pair across successors",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "Pinned Woland prefix replay and replay-pair selection.",
+      "missing_unit_tests": [
+        "Live action ID construction is outside the numeric ID fixture."
+      ],
+      "missing_integration_tests": [
+        "The model supplies the replay function."
+      ],
+      "missing_end_to_end_tests": [
+        "Live Woland admission and replay remain outside this slice."
+      ],
+      "missing_mutation_tests": [
+        "No separate mutation run is recorded."
+      ]
+    },
+    "DER-371": {
+      "id": "DER-371",
+      "code": "WOLAND-SELECTED-RECHECK-VERDICT",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Woland verdict from the selected recheck",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "Pinned Woland replay-pair selection and verdict rules.",
+      "missing_unit_tests": [
+        "Field-specific binding diagnostics are outside the fixture."
+      ],
+      "missing_integration_tests": [
+        "A producer and admitted acceptance and replay data are premises."
+      ],
+      "missing_end_to_end_tests": [
+        "Live Woland runtime replay remains outside the slice."
+      ],
+      "missing_mutation_tests": [
+        "No separate mutation run is recorded."
       ]
     },
     "DER-9123": {
