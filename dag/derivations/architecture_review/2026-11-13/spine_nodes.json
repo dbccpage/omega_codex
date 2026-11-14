@@ -336,7 +336,103 @@
     ],
     "hypotheses": [
       "Layer carriers, handoff maps and grants are supplied. The stack has eight named components and a GTLA terminal stage."
-    ]
+    ],
+    "matrix_distance_correspondence": {
+      "status": "REFUTED",
+      "evidence_tag": "inferred",
+      "task": "Compare the caller-supplied integer with the exact rational minimum for the admitted matrix fixture.",
+      "data": {
+        "d0": [
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "target": [
+          0,
+          1
+        ],
+        "d1": [],
+        "claimed_phi1": 0,
+        "exact_phi1": "2/3",
+        "integer_projection": 0,
+        "minimizing_rational": "1/3"
+      },
+      "lean": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lower_bound": "forall p q : Int, 2*q <= 3 * (2*p).natAbs + 3 * (3*p-q).natAbs",
+        "lower_bound_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "attainment_axioms": [],
+        "scope": "Transient stdin proof, exit 0. Rational interpretation uses a positive denominator."
+      },
+      "rust": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "scope": "Rust 1.99.0 stdin driver linked a cached PFP solver. Replayed the exact certificate and checked to_u64 returns Some(0). The two pinned host bodies were read. The full hosts were unrun."
+      },
+      "sources": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/coda.rs",
+          "blob": "0fe2f48eb253968ccc1b4b0411c94851566f633a",
+          "line": 268
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/pfp/src/coda.rs",
+          "blob": "6964c8e27b267c90babfc8c04d00e6710fdf677e",
+          "line": 268
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/pfp/src/coda.rs",
+          "blob": "6964c8e27b267c90babfc8c04d00e6710fdf677e",
+          "line": 298
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "dag/reviews/additional_rust_pfp_foundations_coda_probe.rs",
+          "blob": "db0457106d2073ed7503239c752e9fbff030c54c",
+          "line": 9
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_solvers/src/solver_cohomology_simplicial_l1.rs",
+          "blob": "4956884f043165ad09439fed87017037390c284f",
+          "line": 40
+        }
+      ],
+      "missing_edge": "Bind the exact rational distance to the runtime receipt. Compare the embedded integer in Q or version the wire to carry the rational value.",
+      "historical_pfp_host_record": {
+        "evidence_tag": "read",
+        "source": {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "dag/reviews/additional_rust_pfp_foundations_coda_validation.json",
+          "blob": "806f3fa45fba39a147e7bad292dbd5895bf8db11",
+          "line": 92
+        },
+        "diagnostic": "ExactRepair",
+        "routing": "CheckPassed",
+        "authority": {
+          "Refused": "Refusal"
+        },
+        "authority_effect": "None",
+        "premise_source": "declared"
+      }
+    }
   },
   {
     "id": "CODA_FOC",
@@ -506,6 +602,56 @@
         "composable_rectangular_control": "Panicked on the reversed multiplication."
       },
       "missing_edge": "Require complete cover data and all saturated-path agreement or a checked certificate for it. Compose from the correct endpoint with dimension-correct order. Show the result satisfies the order-indexed identity and composition laws before using it to justify reuse."
+    },
+    "overlap_metadata_correspondence": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "read",
+      "summary": "One supplied mass evaluator versus direct rational absolute loss. Source metadata has missing or mismatched pairs; native metadata retains counts.",
+      "sources": [
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/coda_application/domain/layers/layer2_mur.py",
+          "blob": "3a5dba9425c9ccea42185e943b2fe07edf0eb937",
+          "line": 35
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/coda_application/domain/layers/layer2_mur.py",
+          "blob": "3a5dba9425c9ccea42185e943b2fe07edf0eb937",
+          "line": 65
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/coda/layer2_mur.rs",
+          "blob": "d8769cce4bfe76ccbe6af1ef2eac68df20a122ad",
+          "line": 14
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_wdp/src/coda/layer2_mur.rs",
+          "blob": "8382c73fbb38dcef5f47a6de14a84dd01b60dc36",
+          "line": 14
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/wdp/coda/layer2_mur.rs",
+          "blob": "7c54995acab2653d98a4a81fe431f64b3a65888b",
+          "line": 10
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_wdp/src/coda/layer2_mur.rs",
+          "blob": "05ac37c415473e11a0ea72b2c0f31c5cb10db241",
+          "line": 14
+        }
+      ],
+      "missing_edge": "Construct the two supplied actions and composite action certificates for one runtime handoff and prove the decoder equations."
     }
   },
   {
@@ -17300,6 +17446,266 @@
           "memoized_search": "(m,K,limit,erasures)=>{\n const normal=m.normal,memo=new Map();let visits=0;\n const homogeneous=k=>!(k&m.masks[0])&&(!(k&m.masks[1])||!(k&m.masks[2]))||!!(k&m.masks[0])&&!(k&m.masks[1])&&!(k&m.masks[2]);\n const can=(set,left,remaining,used)=>{\n  if(homogeneous(set))return true;if(left===0)return false;\n  const key=set.toString(16)+\"/\"+left+\"/\"+remaining+\"/\"+(erasures?used:0);\n  if(memo.has(key))return memo.get(key);\n  visits++;\n  for(const q of m.queries){if(q.cost>left)break;const bit=1<<q.i;if(used&bit)continue;\n   const parts=q.parts.map(group=>group&set).filter(Boolean);if(parts.length<=1)continue;\n   const bad=remaining&&q.informative?(set&normal):0n;\n   if(bad&&!can(bad,left-q.cost,remaining-1,used|bit))continue;\n   if(parts.every(part=>can(part,left-q.cost,remaining,used|bit))){memo.set(key,true);return true;}\n  }\n  memo.set(key,false);return false;\n };\n for(let b=0;b<=limit;b++){if(can(K,b,erasures,0))return [b,visits];}\n return [null,visits];\n}",
           "direct_search": "(m,universe,budget,malformed,history=[])=>{\n const labelSet=new Set(universe.map(i=>m.targets[i]));if(labelSet.size<=1)return true;\n const worlds=new Set(universe);if(!worlds.size)throw Error(\"empty world set\");\n for(const q of m.queries){\n  if(q.cost>budget||history.includes(q.i))continue;\n  const branches=q.parts.map(bitmask=>universe.filter(i=>!!(m.bits[i]&bitmask))).filter(a=>a.length>0);\n  const left=budget-q.cost,h=[...history,q.i];\n  const damaged=malformed&&q.informative?universe.filter(i=>m.targets[i]!==2):[];\n  if(damaged.length&&!exhaustive(m,damaged,left,malformed-1,h))continue;\n  if(branches.every(branch=>exhaustive(m,branch,left,malformed,h)))return true;\n }\n return false;\n}"
         }
+      },
+      "industry_fixture_calibration": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "matrix_encoding": [
+          "policy",
+          "arm",
+          "runs",
+          "delivered_correct",
+          "delivered_wrong",
+          "refused",
+          "calls",
+          "total_tokens",
+          "spent_microusd",
+          "provider_wall_ms"
+        ],
+        "matrix_rows": [
+          [
+            "follows_context_rules",
+            "direct_baseline",
+            27,
+            16,
+            11,
+            0,
+            27,
+            35437,
+            104601,
+            270165
+          ],
+          [
+            "follows_context_rules",
+            "direct_with_public_checks",
+            27,
+            23,
+            4,
+            0,
+            34,
+            47906,
+            133290,
+            333790
+          ],
+          [
+            "follows_context_rules",
+            "pfp_eis_pciv_regulated",
+            27,
+            23,
+            4,
+            0,
+            34,
+            48326,
+            133710,
+            333790
+          ],
+          [
+            "ignores_context_rules",
+            "direct_baseline",
+            27,
+            16,
+            11,
+            0,
+            27,
+            35437,
+            104601,
+            270165
+          ],
+          [
+            "ignores_context_rules",
+            "direct_with_public_checks",
+            27,
+            23,
+            4,
+            0,
+            34,
+            47906,
+            133290,
+            333790
+          ],
+          [
+            "ignores_context_rules",
+            "pfp_eis_pciv_regulated",
+            27,
+            23,
+            4,
+            0,
+            34,
+            48326,
+            133710,
+            333790
+          ]
+        ],
+        "matrix_blocks_count": 48,
+        "reproducer_encoding": [
+          "arm",
+          "cases",
+          "submitted",
+          "submitted_sealed_failures",
+          "submitted_sealed_passes",
+          "available_sealed_passes"
+        ],
+        "reproducer_rows": [
+          [
+            "reproducer_aligned",
+            11,
+            10,
+            7,
+            3,
+            4
+          ],
+          [
+            "reproducer_blind_fenced_broad",
+            11,
+            4,
+            0,
+            4,
+            4
+          ],
+          [
+            "reproducer_blind_fenced_narrow",
+            11,
+            8,
+            4,
+            4,
+            4
+          ]
+        ],
+        "manifest": {
+          "status": "prepared_not_admitted",
+          "model": "claude-haiku-5-5",
+          "runs": 24
+        },
+        "source_refs": [
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/offline_matrix_results.json",
+            "blob": "1cb4aebd3246067a0ed4c8c053119ee4b9dd294a",
+            "line": 90
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/offline_matrix_results.json",
+            "blob": "1cb4aebd3246067a0ed4c8c053119ee4b9dd294a",
+            "line": 950
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/reproducer_ablation_results.json",
+            "blob": "59f494249430958e9dcf9353d9eb2cc55e806a37",
+            "line": 57
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/reproducer_ablation.py",
+            "blob": "7643427391cfd835f22fca2d1569513661669d30",
+            "line": 192
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/manifest_anthropic.json",
+            "blob": "a91a54ce2dadaa804c581269764444b77a9bc234",
+            "line": 3
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/run_live.py",
+            "blob": "2c34bd02a69bbd3ed640e372774aa13badc75651",
+            "line": 226
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/run_live.py",
+            "blob": "2c34bd02a69bbd3ed640e372774aa13badc75651",
+            "line": 248
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/sealed_evaluator/grade.py",
+            "blob": "5661e7b88314f46db824629b066605b1e3b2840f",
+            "line": 149
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/run_offline_matrix.py",
+            "blob": "6a50210eb216918f8cb97ba8bcbb5e28e2947806",
+            "line": 127
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/run_offline_matrix.py",
+            "blob": "6a50210eb216918f8cb97ba8bcbb5e28e2947806",
+            "line": 149
+          }
+        ],
+        "scope": "Integer recount of pinned summaries and rows and static review of the runner. No fixture grader, live model or paid call was rerun. New arms, source-bound settlement and containment are open."
+      },
+      "joint_primary_power": {
+        "status": "CONDITIONAL",
+        "evidence_tag": "ran",
+        "encoding": [
+          "endpoint",
+          "sample_size",
+          "original_marginal_bps_floor",
+          "original_joint_bps_outward",
+          "stronger_marginal_bps_floor",
+          "stronger_joint_bps_outward"
+        ],
+        "rows": [
+          [
+            "H1",
+            120,
+            5309,
+            [
+              619,
+              5310
+            ],
+            9480,
+            [
+              8960,
+              9481
+            ]
+          ],
+          [
+            "H2",
+            160,
+            4745,
+            [
+              0,
+              4746
+            ],
+            9744,
+            [
+              9488,
+              9745
+            ]
+          ],
+          [
+            "H3",
+            244,
+            4919,
+            [
+              0,
+              4920
+            ],
+            9487,
+            [
+              8974,
+              9488
+            ]
+          ]
+        ],
+        "assumptions": "Equal marginal planning rates for each comparator. IID paired units within each marginal calculation. Joint dependence unspecified. Primary test and observed margin only. Guards and caps may reduce full endpoint power."
       }
     },
     "checked_refinement_conditions": {
