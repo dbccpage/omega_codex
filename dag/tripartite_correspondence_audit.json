@@ -52988,10 +52988,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/codex_spine.md",
-            "research/unnamed_structure/REGISTRATION.md"
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/owe_200/README.md"
           ],
           "research_map_refs": [
             "N03",

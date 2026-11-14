@@ -37015,7 +37015,7 @@
         "N03",
         "N05"
       ],
-      "statement": "OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Whether UniqueChoice implies BinarySelection, or a model separates them, remains open.",
+      "statement": "OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Jech’s second Cohen model separates the two principles in the choice-free set interpretation of Carneiro’s formal Lean 3 theory. The exact Lean 4.33.0 checks give an axiom-free equivalence with the family-of-pairs section schema and a converse using Classical.choice. Transferring the semantic separation to sound Lean 4 rules and resolving the other host-strength questions remain open.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -37028,7 +37028,8 @@
         "rust_checks": [],
         "doc_refs": [
           "docs/codex_spine.md",
-          "research/unnamed_structure/REGISTRATION.md"
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/owe_200/README.md"
         ]
       }
     },

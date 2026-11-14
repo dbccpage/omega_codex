@@ -28,7 +28,7 @@ The main floor results replay on the Bool presentation.
 
 ## Open statements
 
-- OWE-200 and OWE-201 still need host metatheorems or explicitly closed grammars. The implication from unique choice to binary selection is open here.
+- The [OWE-200 comparison](../owe_200/README.md) separates unique choice from binary selection in a choice-free set model. Transfer to sound Lean 4 rules remains open. OWE-201 still asks for a host-wide supply result.
 - OWE-350 still needs untruncated identity in a univalent host or a Codex-native interpretation.
 - The checker still needs a verified realization in its own language.
 - A physical regime selector, and a claim that anything occurred, each need further premises.

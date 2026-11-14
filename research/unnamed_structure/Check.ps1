@@ -1,4 +1,4 @@
-param()
+param([switch] $ChoiceComparison)
 
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $false
@@ -257,6 +257,17 @@ try {
     })
     if ($remaining.Count -ne 0) { throw "Unreplayed Lean source: $($remaining.Name -join ', ')" }
     Write-Output "PASS $mutants research theorems and false-statement controls, plus $($c1.Count) named C1 falsity certificates"
+
+    if ($ChoiceComparison) {
+        $source = Join-Path $repo 'research/owe_200/ChoiceComparison.lean'
+        $result = Invoke-Lean @("--root=$repo", $source)
+        $expected = Get-Content -LiteralPath ([IO.Path]::ChangeExtension($source, '.axioms.txt')) -Encoding UTF8
+        if ($result.Exit -ne 0 -or ($result.Lines -join "`n") -cne ($expected -join "`n")) {
+            throw "OWE-200 Lean check or axiom census failed:`n$($result.Lines -join "`n")"
+        }
+        Write-Output $result.Lines
+        Write-Output 'PASS OWE-200 fibre equivalence and classical control'
+    }
 } finally {
     $env:LEAN_PATH = $previousLeanPath
     if ($null -ne $lockHandle) {
