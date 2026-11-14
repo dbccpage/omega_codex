@@ -22,6 +22,7 @@ defaultTargets = [
   "OmegaCodexPresentation",
   "RequirementChannel",
   "AdmissionAcyclicity",
+  "NumberTheory",
   # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
   "LocalStrategyCapacity",
   "RuleCoverageBlindness",
@@ -560,4 +561,12 @@ srcDir = "lean4"
 roots = [
   "OmegaCodex.Presentation",
   "OmegaCodex.WitnessedPackageComposition"
+]
+
+# Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
+[[lean_lib]]
+name = "NumberTheory"
+srcDir = "lean4"
+roots = [
+  "NumberTheory.FermatPrimes"
 ]
