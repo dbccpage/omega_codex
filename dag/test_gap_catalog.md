@@ -19,12 +19,12 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 100 | 18.8% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2332 | N/A |
-| Total Missing Integration Test Prescriptions | 1859 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1829 | N/A |
-| Total Missing Mutation Test Prescriptions | 1941 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7961** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 16 | not missing |
+| Total Missing Unit Test Prescriptions | 2330 | N/A |
+| Total Missing Integration Test Prescriptions | 1857 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1827 | N/A |
+| Total Missing Mutation Test Prescriptions | 1939 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7953** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 30 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -2411,31 +2411,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
+- Formal limitation: Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom ...
+- Prose vs code gap: The copied count proofs are transported through definitional equalities, then Rat.ext supplies the four canonical rational values. Rust independently counts con...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: 
-- *Prose vs Code*: 
-- *Boundaries & Assumptions*: 
+- *Soundness*: Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom sets. The five supplied rows and the declared Boolean verdicts are inputs, not measured frequencies.
+- *Prose vs Code*: The copied count proofs are transported through definitional equalities, then Rat.ext supplies the four canonical rational values. Rust independently counts contingency cells and compares every row and rate with executable Lean.
+- *Boundaries & Assumptions*: Host logic, Bool, Int, List, Rat and the ordered five-row sample are admitted. No arbitrary weighted path, empirical, population or whole-publication migration result is asserted. Original sources remain unchanged.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] 
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] 
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] 
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] 
 
 **Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 - `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
@@ -2446,32 +2451,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Formal limitation: Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom ...
+- Prose vs code gap: The complete original leaf is retained byte for byte. Its two B1 declarations are registered to preserve the leaf whole; the active fixture adapter and independ...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: 
-- *Prose vs Code*: 
-- *Boundaries & Assumptions*: 
+- *Soundness*: Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom sets. The five supplied rows and the declared Boolean verdicts are inputs, not measured frequencies.
+- *Prose vs Code*: The complete original leaf is retained byte for byte. Its two B1 declarations are registered to preserve the leaf whole; the active fixture adapter and independent numerical comparison are owned by DER-364.
+- *Boundaries & Assumptions*: Host logic, Bool, Int, List, Rat and the ordered five-row sample are admitted. No arbitrary weighted path, empirical, population or whole-publication migration result is asserted. Original sources remain unchanged.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] 
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] 
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] 
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] 
 
 **Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 - `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
@@ -25131,8 +25140,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-120` | `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 3 | 2 | **9** |
 | `DER-363` | `COMP-FIXED-BASIS-FIT-EXACT-FIXTURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 0 | NO | 3 | 3 | 4 | 3 | **13** |
 | `OWE-119` | `COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 1 | 1 | 1 | 1 | **4** |
-| `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

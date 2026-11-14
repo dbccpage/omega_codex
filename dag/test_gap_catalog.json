@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 531 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T03:36:38.912392+00:00",
+  "generated_at": "2026-11-14T03:44:40.678122+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -139,12 +139,12 @@
     "non_perfected_nodes": 100,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2332,
-    "total_missing_integration_tests": 1859,
-    "total_missing_end_to_end_tests": 1829,
-    "total_missing_mutation_tests": 1941,
-    "total_missing_test_items": 7961,
-    "existing_tests_with_sufficient_execution_evidence": 16,
+    "total_missing_unit_tests": 2330,
+    "total_missing_integration_tests": 1857,
+    "total_missing_end_to_end_tests": 1827,
+    "total_missing_mutation_tests": 1939,
+    "total_missing_test_items": 7953,
+    "existing_tests_with_sufficient_execution_evidence": 30,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
@@ -33623,40 +33623,76 @@
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 0,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom sets. The five supplied rows and the declared Boolean verdicts are inputs, not measured frequencies.",
+        "prose_vs_code": "The copied count proofs are transported through definitional equalities, then Rat.ext supplies the four canonical rational values. Rust independently counts contingency cells and compares every row and rate with executable Lean.",
+        "boundaries_and_assumptions": "Host logic, Bool, Int, List, Rat and the ordered five-row sample are admitted. No arbitrary weighted path, empirical, population or whole-publication migration result is asserted. Original sources remain unchanged."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
+        "Formal limitation: Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom ...",
+        "Prose vs code gap: The copied count proofs are transported through definitional equalities, then Rat.ext supplies the four canonical rational values. Rust independently counts con...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "Gated suite execution evidence.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
@@ -33678,41 +33714,76 @@
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 0,
-        "outgoing_edge_count": 0
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom sets. The five supplied rows and the declared Boolean verdicts are inputs, not measured frequencies.",
+        "prose_vs_code": "The complete original leaf is retained byte for byte. Its two B1 declarations are registered to preserve the leaf whole; the active fixture adapter and independent numerical comparison are owned by DER-364.",
+        "boundaries_and_assumptions": "Host logic, Bool, Int, List, Rat and the ordered five-row sample are admitted. No arbitrary weighted path, empirical, population or whole-publication migration result is asserted. Original sources remain unchanged."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Formal limitation: Author review for the B2 import; no independent second review is asserted. The source leaf has seven declarations and the adapter fifteen, all with empty axiom ...",
+        "Prose vs code gap: The complete original leaf is retained byte for byte. Its two B1 declarations are registered to preserve the leaf whole; the active fixture adapter and independ...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "Gated suite execution evidence.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }

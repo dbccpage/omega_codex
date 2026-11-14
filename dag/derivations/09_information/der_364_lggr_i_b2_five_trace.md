@@ -75,6 +75,10 @@ conjunction. The source project's broad root imports are not needed.
 [Source receipt](der_364/evidence/lean_source.json) and
 [adapter receipt](der_364/evidence/lean_adapter.json) bind source and import
 hashes, pinned Lean 4.33.0 and the actual per-theorem axiom sets.
+The [full declaration types and axiom output](der_364/evidence/theorem_types.txt)
+make the imported statements inspectable without this chat.
+The [validation record](der_364/evidence/validation.json) records executed checks
+and the integration baseline.
 
 ## §4. Rust Correspondence and Checks
 
