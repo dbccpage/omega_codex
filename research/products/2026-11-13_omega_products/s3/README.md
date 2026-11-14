@@ -180,5 +180,6 @@ they are not an exhaustive equivalence proof or a performance benchmark.
 S3 provides a checked semantic reference and a falsifiable comparison route.
 It establishes no mathematical novelty, physical authority, speed advantage,
 or NVIDIA comparison. Hardware and swarm experiments remain later slices.
-S4 has not been implemented. Review these results before choosing its scope.
+S4 is implemented separately in PR #119 and has its own review and physical
+acceptance boundary.
 
