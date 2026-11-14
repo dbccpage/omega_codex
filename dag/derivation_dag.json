@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "7ca3c1e7c41dd652504e12cfe1f4483bbddf2335bf8d3a3e1c4ac55189687c08"
+          "sha256": "e1db2e3d8ed94acdba424ab94f2387bd8c0d280aa37d6e1ec2c3717c1653a6fb"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,23 +29,24 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "21ee180d9c91da9c45f6c3b9d4cdb973be50e577c0f18f99e702fc7c4593f536",
+          "sha256": "dce3a7e85019b91079ca6136da791426d147bf80a4433e391ac4b028711b7291",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "f3ab73d99c4a9db48c8515b8a3749f0d8872f316ad45f26dae28ae96aa0c5745"
+          "uncompressed_sha256": "45ffb72dd2606d0791ce231f11a0726dd1134f4b4a8c17c0722430f1c486cad1"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1455,
+        "inventory_records": 1456,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
         "unreviewed_blob_pairs": 0,
         "markdown_candidate_path_pairs": 2751,
-        "markdown_reviewed_path_pairs": 15,
-        "markdown_unreviewed_path_pairs": 2736
+        "markdown_reviewed_path_pairs": 231,
+        "markdown_unreviewed_path_pairs": 2520,
+        "markdown_path_pairs_with_drift_measure_or_prior_review": 1219
       },
-      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 2,736 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 2,520 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
     }
   ],
   "claim_hygiene_scope": {
