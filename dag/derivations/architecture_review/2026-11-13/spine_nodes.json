@@ -19328,6 +19328,78 @@
         "status": "OPEN",
         "evidence_tag": "inferred",
         "statement": "For a frozen task, derive the graph from each reviewer’s actual input and compare the set of input changes against the supplied change set. Bind the checker, source, task and candidate to retained findings. Run selective and full review on the same input, including a changed transitive dependency outside the primary file scope. Equal normalized findings and equal host verdicts are prerequisites for attributing a cost saving."
+      },
+      "scoped_finding_comparison": {
+        "evidence_tag": "ran",
+        "status": "VERIFIED_FINITE",
+        "comparison_class": "All 64 edge subsets of a fixed four-vertex topological order, all 15 nonempty direct edit sets, and one file-scoped prior finding per vertex. The baseline propagates a Boolean dependency view forward in topological order.",
+        "statement": "The pinned scope-only helper omitted at least one seat with a changed dependency view in 516 of 960 cases, totaling 697 omitted seat occurrences. The pinned transitive planner agreed with the baseline on all 960 supplied complete graphs. In a three-vertex control, dropping one true edge kept the declared graph closed but omitted two affected vertices.",
+        "open": "A complete runtime map from findings to their input views, binding revalidated views to the candidate, and comparison with full review remain open.",
+        "receipt": {
+          "inputs": [
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine/crates_rs/omega_woland/src/teamwork/finding.rs",
+              "blob": "e9895e0daa4610500dd476d19d25e0635c8786c9",
+              "line": 176
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+              "blob": "68c29afcadc4ea4c9d43d0bfd8d18a9f76d6dd07",
+              "line": 120
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/refusal.rs",
+              "blob": "10f9ef160f49295f994c3a5df6c482240b06a88e",
+              "line": 13
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine_woland/config/teamwork_finding_scope_cases_v1.json",
+              "blob": "c267f352d376046773d7697d44ae1f16b2b4608e",
+              "line": 2
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine/crates_rs/omega_woland/src/research_loop/mod.rs",
+              "blob": "b3af2f0c0ee69adeb613ee7c4ed4a83029e3ad2e",
+              "line": 29
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine/crates_rs/Cargo.lock",
+              "blob": "3970c8c8a13ade3bfad902bfe1be799ab2ac5cef",
+              "line": 3
+            }
+          ],
+          "command": [
+            "cargo",
+            "test",
+            "--offline",
+            "--",
+            "--nocapture"
+          ],
+          "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+          "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+          "exit_code": 0,
+          "manifest": "[package]\nname=\"omega_reopen_review\"\nversion=\"0.0.0\"\nedition=\"2021\"\n[dependencies]\nserde={version=\"=1.0.229\",features=[\"derive\"]}\nserde_json=\"=1.0.151\"\nunicode-normalization=\"=0.1.25\"\n",
+          "harness": "\nextern crate self as omega_symbol_game_runtime;\npub mod refusal;\npub mod stage { pub mod ports { pub use crate::refusal::Refusal; } }\nmod finding;\nmod dependency {\n    use crate::refusal::Refusal;\n    pub(crate) fn refuse(code: &str, message: impl Into<String>) -> Refusal {\n        let mut refusal = Refusal::new(code, message);\n        refusal.locus = \"omega_woland::research_loop\".into();\n        refusal\n    }\n    pub mod invalidation;\n}\n#[cfg(test)]\nmod comparison {\n    use super::dependency::invalidation::{plan_repair, ChangeScope, DependencyGraph, RepairRoute};\n    use super::finding::{reopened_seats, FindingScope, SeatFinding};\n    use std::collections::BTreeSet;\n\n    fn file(i: usize) -> FindingScope { FindingScope::File { path: format!(\"file-{i}.rs\") } }\n    fn key(i: usize) -> String { format!(\"file-{i}.rs\") }\n\n    #[test]\n    fn scope_and_transitive_reopening() {\n        let findings: Vec<_> = (0..4)\n            .map(|i| SeatFinding { seat: format!(\"seat-{i}\"), scope: file(i) })\n            .collect();\n        let edges = [(1, 0), (2, 0), (2, 1), (3, 0), (3, 1), (3, 2)];\n        let mut counts = [0usize; 3];\n        for graph_mask in 0..1 << edges.len() {\n            let mut graph: DependencyGraph = (0..4).map(|i| (key(i), Vec::new())).collect();\n            for (j, (parent, dep)) in edges.into_iter().enumerate() {\n                if graph_mask & (1 << j) != 0 { graph.get_mut(&key(parent)).unwrap().push(key(dep)); }\n            }\n            for mask in 1usize..16 {\n                let changed: BTreeSet<_> = (0..4).filter(|&i| mask & (1 << i) != 0).map(key).collect();\n                let touched: Vec<_> = (0..4).filter(|&i| mask & (1 << i) != 0).map(file).collect();\n                let scope_only = reopened_seats(&findings, &touched);\n                let plan = plan_repair(&graph, &changed, ChangeScope { local_patch: true, question_or_policy_changed: false }).unwrap();\n                assert_eq!(plan.route, RepairRoute::NewCandidateAndRecheck);\n                let mut after = [false; 4];\n                for i in 0..4 {\n                    after[i] = mask & (1 << i) != 0 || edges.iter().enumerate().any(|(j, &(parent, dep))|\n                        parent == i && graph_mask & (1 << j) != 0 && after[dep]);\n                }\n                let expected: BTreeSet<_> = (0..4).filter(|&i| after[i]).map(key).collect();\n                assert_eq!(plan.invalidated, expected);\n                assert_eq!(scope_only.len(), mask.count_ones() as usize);\n                counts[0] += 1;\n                counts[1] += usize::from(expected.len() > scope_only.len());\n                counts[2] += expected.len() - scope_only.len();\n            }\n        }\n        let actual_graph = DependencyGraph::from([(key(0), vec![]), (key(1), vec![key(0)]), (key(2), vec![key(1)])]);\n        let declared_graph = DependencyGraph::from([(key(0), vec![]), (key(1), vec![]), (key(2), vec![key(1)])]);\n        let changed = BTreeSet::from([key(0)]);\n        let actual = plan_repair(&actual_graph, &changed, ChangeScope::default()).unwrap();\n        let declared = plan_repair(&declared_graph, &changed, ChangeScope::default()).unwrap();\n        assert_eq!(actual.invalidated, BTreeSet::from([key(0), key(1), key(2)]));\n        assert_eq!(declared.invalidated, changed);\n        println!(\"cases={} scope_misses={} missed_seats={} closed_missing_edge_control=passed\", counts[0], counts[1], counts[2]);\n    }\n}\n",
+          "output": "running 8 tests\ntest dependency::invalidation::l4_boundary_tests_9cd5cd34::admits_within_capacity_and_refuses_overflow ... ok\ntest refusal::exact_witness_tests::exact_witness_holds ... ok\ntest finding::tests::a_repair_reopens_only_the_seats_whose_findings_it_meets ... ok\ntest finding::tests::order_and_meet_match_the_shared_cases ... ok\ntest finding::tests::a_string_finding_lifts_to_the_whole_task ... ok\ntest finding::tests::unsupported_scopes_and_findings_are_refused ... ok\ntest finding::tests::order_is_a_partial_order_on_the_case_scopes ... ok\ncases=960 scope_misses=516 missed_seats=697 closed_missing_edge_control=passed\ntest comparison::scope_and_transitive_reopening ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nwarn: could not canonicalize path C:\\Users\\a343o\n   Compiling proc-macro2 v1.0.107\n   Compiling quote v1.0.47\n   Compiling unicode-ident v1.0.24\n   Compiling serde_core v1.0.229\n   Compiling zmij v1.0.23\n   Compiling serde_json v1.0.151\n   Compiling serde v1.0.229\n   Compiling tinyvec v1.13.3\n   Compiling memchr v2.8.3\n   Compiling itoa v1.0.18\n   Compiling unicode-normalization v0.1.25\n   Compiling syn v3.0.5\n   Compiling serde_derive v1.0.229\n   Compiling omega_reopen_review v0.0.0 (<scratch>)\nwarning: constant `SCOPE_INVALID` is never used\n  --> src\\finding.rs:37:11\n   |\n37 | pub const SCOPE_INVALID: &str = \"FINDING_SCOPE_INVALID\";\n   |           ^^^^^^^^^^^^^\n   |\n   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default\n\nwarning: constant `FINDING_INVALID` is never used\n  --> src\\finding.rs:38:11\n   |\n38 | pub const FINDING_INVALID: &str = \"FINDING_INVALID\";\n   |           ^^^^^^^^^^^^^^^\n\nwarning: function `refuse` is never used\n  --> src\\finding.rs:40:4\n   |\n40 | fn refuse(code: &str, detail: impl std::fmt::Display) -> Refusal {\n   |    ^^^^^^\n\nwarning: enum `FindingScope` is never used\n  --> src\\finding.rs:48:10\n   |\n48 | pub enum FindingScope {\n   |          ^^^^^^^^^^^^\n\nwarning: struct `TeamworkFinding` is never constructed\n  --> src\\finding.rs:59:12\n   |\n59 | pub struct TeamworkFinding {\n   |            ^^^^^^^^^^^^^^^\n\nwarning: struct `SeatFinding` is never constructed\n  --> src\\finding.rs:69:12\n   |\n69 | pub struct SeatFinding {\n   |            ^^^^^^^^^^^\n\nwarning: function `blank` is never used\n  --> src\\finding.rs:74:4\n   |\n74 | fn blank(text: &str) -> bool {\n   |    ^^^^^\n\nwarning: function `valid_path` is never used\n  --> src\\finding.rs:80:4\n   |\n80 | fn valid_path(path: &str) -> bool {\n   |    ^^^^^^^^^^\n\nwarning: function `validate_scope` is never used\n  --> src\\finding.rs:87:8\n   |\n87 | pub fn validate_scope(scope: &FindingScope) -> Result<(), Refusal> {\n   |        ^^^^^^^^^^^^^^\n\nwarning: function `validate_finding` is never used\n   --> src\\finding.rs:103:8\n    |\n103 | pub fn validate_finding(finding: &TeamworkFinding) -> Result<(), Refusal> {\n    |        ^^^^^^^^^^^^^^^^\n\nwarning: function `parse_finding` is never used\n   --> src\\finding.rs:114:8\n    |\n114 | pub fn parse_finding(value: &serde_json::Value) -> Result<TeamworkFinding, Refusal> {\n    |        ^^^^^^^^^^^^^\n\nwarning: function `lift_legacy` is never used\n   --> src\\finding.rs:122:8\n    |\n122 | pub fn lift_legacy(text: &str) -> Result<TeamworkFinding, Refusal> {\n    |        ^^^^^^^^^^^\n\nwarning: function `file_family` is never used\n   --> src\\finding.rs:129:4\n    |\n129 | fn file_family(scope: &FindingScope) -> Option<(&str, u8, u32, u32)> {\n    |    ^^^^^^^^^^^\n\nwarning: function `test_family` is never used\n   --> src\\finding.rs:139:4\n    |\n139 | fn test_family(scope: &FindingScope) -> Option<(&str, Option<u32>)> {\n    |    ^^^^^^^^^^^\n\nwarning: function `within` is never used\n   --> src\\finding.rs:148:8\n    |\n148 | pub fn within(a: &FindingScope, b: &FindingScope) -> bool {\n    |        ^^^^^^\n\nwarning: function `meets` is never used\n   --> src\\finding.rs:162:8\n    |\n162 | pub fn meets(a: &FindingScope, b: &FindingScope) -> bool {\n    |        ^^^^^\n\nwarning: function `reopened_seats` is never used\n   --> src\\finding.rs:176:8\n    |\n176 | pub fn reopened_seats(findings: &[SeatFinding], repair: &[FindingScope]) -> BTreeSet<String> {\n    |        ^^^^^^^^^^^^^^\n\nwarning: function `refuse` is never used\n --> src\\lib.rs:8:19\n  |\n8 |     pub(crate) fn refuse(code: &str, message: impl Into<String>) -> Refusal {\n  |                   ^^^^^^\n\nwarning: type alias `DependencyGraph` is never used\n  --> src\\dependency\\invalidation.rs:18:10\n   |\n18 | pub type DependencyGraph = BTreeMap<String, Vec<String>>;\n   |          ^^^^^^^^^^^^^^^\n\nwarning: enum `RepairRoute` is never used\n  --> src\\dependency\\invalidation.rs:23:10\n   |\n23 | pub enum RepairRoute {\n   |          ^^^^^^^^^^^\n\nwarning: struct `RepairPlan` is never constructed\n  --> src\\dependency\\invalidation.rs:32:12\n   |\n32 | pub struct RepairPlan {\n   |            ^^^^^^^^^^\n\nwarning: struct `ChangeScope` is never constructed\n  --> src\\dependency\\invalidation.rs:38:12\n   |\n38 | pub struct ChangeScope {\n   |            ^^^^^^^^^^^\n\nwarning: function `closed` is never used\n  --> src\\dependency\\invalidation.rs:45:4\n   |\n45 | fn closed(graph: &DependencyGraph) -> bool {\n   |    ^^^^^^\n\nwarning: function `refuse_cycles` is never used\n  --> src\\dependency\\invalidation.rs:52:4\n   |\n52 | fn refuse_cycles(graph: &DependencyGraph) -> Result<(), Refusal> {\n   |    ^^^^^^^^^^^^^\n\nwarning: function `invalidated_nodes` is never used\n  --> src\\dependency\\invalidation.rs:91:8\n   |\n91 | pub fn invalidated_nodes(\n   |        ^^^^^^^^^^^^^^^^^\n\nwarning: function `plan_repair` is never used\n   --> src\\dependency\\invalidation.rs:120:8\n    |\n120 | pub fn plan_repair(\n    |        ^^^^^^^^^^^\n\nwarning: `omega_reopen_review` (lib) generated 26 warnings\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.88s\n     Running unittests src\\lib.rs (target\\debug\\deps\\omega_reopen_review-6448640278d89f18.exe)\n   Doc-tests omega_reopen_review",
+          "counts": [
+            960,
+            516,
+            697
+          ],
+          "adjustment": "Only the finding module’s test-fixture include path was rebased. The isolated wrapper supplies the parent refusal constructor and the original refusal type."
+        }
       }
     },
     "gate_summary_receipt_boundary": {
