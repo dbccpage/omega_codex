@@ -4022,6 +4022,18 @@
         "WitnessedDifference.LggrICountGap"
       ],
       "receipt": "dag/derivations/09_information/der_9122/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ConstructiveOrderedField",
+      "namespace": "WitnessedDifference.ConstructiveOrderedField.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Grind"
+      ],
+      "receipt": "dag/derivations/09_information/der_9123/evidence/lean.json"
     }
   ]
 }

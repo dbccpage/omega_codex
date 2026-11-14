@@ -1,0 +1,29 @@
+{
+  "schema": "omega_codex.constructive_ordered_field_validation/1",
+  "status": "INTEGRATION_CHECKS_PENDING",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "3a321bc8ac73828e20c49252af9baa6d4dfae227",
+  "omega_parent_pr_commit": "de9466c88113b91791d88842e933df2114133112",
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "initial_results": {
+    "lean_theorems": 22,
+    "additional_instances": 6,
+    "no_classical_choice_or_sorry": true,
+    "rust_tests_passed": 5,
+    "false_variants_rejected": 22,
+    "finite_domain": {
+      "pairs": 49,
+      "triples": 343,
+      "quadruples": 2401,
+      "quotient_cases": 16807
+    },
+    "lake_jobs": 428
+  },
+  "limitations": [
+    "Field and order are supplied structures.",
+    "This prerequisite does not prove F2.",
+    "No concrete Lean field host in this slice.",
+    "No independent reviewer."
+  ]
+}

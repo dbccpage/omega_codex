@@ -1,0 +1,81 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+  "source_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 22,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "le_of_not_le": [],
+    "lt_of_not_le": [],
+    "le_of_not_lt": [],
+    "lt_of_le_of_ne": [],
+    "not_lt_of_le": [],
+    "mul_nonneg": [
+      "propext"
+    ],
+    "sub_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_le_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_le_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_nonpos_of_nonneg_of_nonpos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_nonpos_of_nonpos_of_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_nonneg_of_nonpos_of_nonpos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inv_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_add_sub_cancel": [],
+    "add_sub_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_add": [
+      "propext"
+    ],
+    "quotient_product_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_nonpos": [],
+    "neg_lt_neg": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

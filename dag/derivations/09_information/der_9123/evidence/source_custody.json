@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.constructive_ordered_field_custody/1",
+  "source_claim": "LGGR-PI-F2 prerequisite only",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_main_reviewed": "3a321bc8ac73828e20c49252af9baa6d4dfae227",
+  "omega_parent_commit": "de9466c88113b91791d88842e933df2114133112",
+  "inputs": [
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
+      "sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776"
+    }
+  ],
+  "reuse": "Lean core field/order class laws; the archived F2 Int proofs and paper remain unchanged. This new generic support module does not yet reuse the F2 proof terms; that occurs in the final claim module.",
+  "host": "Universally quantified R with Lean.Grind.Field, LE, LT, lawful linear order, OrderedRing and explicitly supplied DecidableLE. None of these structures is constructed from the primitive mark.",
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "previous_omega_main_reviewed": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "remote_refresh": "The 19 new commits add Woland replay-pair selection and C1-C6 unnamed-structure research. None supplies the ordered-field calculus prerequisite or the published F2 derivative."
+}

@@ -1,0 +1,14 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 0.99s
+     Running tests\test_constructive_ordered_field.rs (code\rust\target\debug\deps\test_constructive_ordered_field-cc75ba9c482ecb4c.exe)
+
+running 5 tests
+test foundation_anchors ... ok
+test foundation_custody ... ok
+test foundation_exact_rational_laws ... ok
+test foundation_false_variants ... ok
+test foundation_original_and_instances ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 37.89s
+
