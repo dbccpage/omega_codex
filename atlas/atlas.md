@@ -2297,3 +2297,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E18: global-failure partition
 
 [DER-9122](atlas_claim_ledger.md#der-9122) connects the unchanged source count partition to existing Omega proofs through exact predicate/count adapters. Fourteen declarations and actual Rust/Lean checks on 37,449 ordered lists support the [derivation and evidence](../dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md). The empty-list theorem and the stricter historical report/helper API are recorded separately.
+
+## LGGR Volume I F1: open empirical assessment
+
+F1 remains **EMPIRICAL_OPEN**. Its published prospective protocol includes no benchmark run, and the assessed current remote Omega results do not establish held-out predictive improvement. The [source assessment](../dag/derivations/archive_review/lggr_volume_i_f1/assessment.md) preserves all eight protocol requirements, related finite results, missing evidence and the same-trace target-leakage boundary. The [DAG review checkpoint](../dag/derivation_dag.json) records this assessment without adding a DERIVED node. No Lean proof or Rust experiment result is claimed; LGGR deletion remains disabled.

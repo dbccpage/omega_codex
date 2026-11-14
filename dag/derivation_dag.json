@@ -43,6 +43,29 @@
         "unreviewed_blob_pairs": 1570
       },
       "open": "Semantic duplicate adjudication across the seven pinned repositories remains incomplete."
+    },
+    {
+      "id": "LGGR-I-F1-2026-11-14",
+      "status": "EMPIRICAL_OPEN",
+      "authority_effect": "None",
+      "source_claim": "LGGR-PI-F1",
+      "atlas": "atlas/atlas.md#lggr-volume-i-f1-open-empirical-assessment",
+      "atlas_ledger": "atlas/atlas_claim_ledger.md#lggr-volume-i-f1-open-empirical-assessment",
+      "pinned_sources": {
+        "local_green_global_red_lggr": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+        "omega_codex": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+      },
+      "artifacts": [
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_f1/assessment.md",
+          "sha256": "c87938caaaad010053dc6c982ea9f5b59bd2259d5fe26ac8ed4431f98c0eb514"
+        },
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_f1/assessment.json",
+          "sha256": "0423a29577a4e814ae715c742a7cc2e4137d373540e453ad1c9acc59ea6f05b1"
+        }
+      ],
+      "open": "Prospective held-out experiment with justified evaluators and frozen features remains absent from the assessed evidence. No F1 derivation or predictive improvement is asserted; no LGGR deletion is enabled."
     }
   ],
   "claim_hygiene_scope": {

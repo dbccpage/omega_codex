@@ -355,3 +355,7 @@ Added [DER-9121](atlas_claim_ledger.md#der-9121) on R2 with unchanged source pro
 ## 2026-11-14 — LGGR I E18 global-failure partition
 
 Added [DER-9122](atlas_claim_ledger.md#der-9122) with unchanged source proofs, existing Omega count-proof reuse, exact source transport, empty-list and legacy API boundaries, exhaustive Rust/Lean checks and source-bound evidence. Published papers and historical receipts remain unchanged; LGGR deletion remains disabled.
+
+## 2026-11-14 — LGGR I F1 empirical source assessment
+
+Recorded the [open F1 assessment](../dag/derivations/archive_review/lggr_volume_i_f1/assessment.md) and its DAG review checkpoint. Preserved the source hypothesis and protocol without promoting it to a theorem or benchmark result. Paper bytes, existing derived nodes and all deletion gates are unchanged.
