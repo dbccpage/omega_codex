@@ -6,7 +6,7 @@ The [inventory](evidence_relocation_inventory.tsv) classifies all 1,929 tracked 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `docs/` | 7 | 5 | 5 | 4 | 497 | 518 |
 | `research/` | 0 | 0 | 0 | 422 | 966 | 1,388 |
-| `audit/` | 0 | 0 | 0 | 0 | 23 | 23 |
+| `audit/` | 21 | 0 | 0 | 0 | 2 | 23 |
 
 Ownership comes from exact paths in DAG artifacts and module receipt registration. The consumer columns come from literal path searches and relative Markdown links in tracked text outside the frozen Atlas archive, plus the three active Atlas files. They include both runtime dependencies and prose mentions. Directory constants, computed paths, external links, and content inside binary files can escape this scan. An empty column does not establish that a move is safe.
 
@@ -26,7 +26,7 @@ For DER-345 and DER-346, the DAG identifies the owners of `docs/wdp_path_sum_ext
 | `research/route/` | Shared by DER-31, DER-32 and DER-33. Candidate home under `dag/derivations/06_wdp/` as one package. | The admission replay checker opens the source-custody JSON by its current path. Review relative paths and embedded hashes across the package. Update the checker and DAG references and replay the affected gate from the new layout. |
 | `research/integration/legacy_2026-11-09/` | Cross-derivation integration evidence | The registry builder uses a directory constant. Review its inputs and generated registry together. Splitting the package per node would require changing how that registry is built and verified. |
 | `research/recovered_sources/` and other research packages | Recovered source or multi-node evidence | Check package manifests and byte policies before relocating a complete package. Unmapped material needs a derivation owner or a shared archive destination. |
-| `audit/2026-11-05_minimal_chain/` | DER-19 records the audit. Its files are referenced by 38 DAG nodes. Candidate home is `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/`. | Keep the audit package intact. Update the live DAG, catalogs, and education links. Review retained replay instructions at their recorded revision and compare the moved files byte for byte. DER-20 is a separate audit with its own frozen inventory. |
+| `audit/2026-11-05_minimal_chain/` | DER-19 records the audit. Its files are referenced by 38 DAG nodes. Moved as one package to [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain](derivations/01_pregenesis/der_19/evidence/minimal_chain/0_README.md). | All 21 package files match their prior Git blobs. Live DAG artifacts, catalogs, and education links point to the new path. Pinned source URLs and historical integration records retain their original references. DER-20 is a separate audit with its own frozen inventory. |
 
 ## Acceptance for a move
 

@@ -124,3 +124,7 @@ Negative controls perturb sign conventions, boundary incidences, or admission ca
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `DER-16`, `DER-17`, `DER-18`
 - **Downstream Children**: `DER-28`
+
+## Archived audit package
+
+The [minimal-chain audit](der_19/evidence/minimal_chain/0_README.md) is preserved as one package. Its historical replay instructions refer to the checkout and revisions recorded in the audit.

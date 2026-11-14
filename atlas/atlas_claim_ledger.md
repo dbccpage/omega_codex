@@ -108,7 +108,7 @@ The dependent type theory of Lean 4.33.0 (types, functions, inductive types, equ
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs](../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [audit/2026-11-05_minimal_chain/1_admission_ledger.md](../audit/2026-11-05_minimal_chain/1_admission_ledger.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md)
 
 <a id="owe-02"></a>
 
@@ -125,8 +125,8 @@ To instantiate a concrete mark from the initial inscription '&lt;&gt;', one must
 - Lean declarations: `offdiag_nonempty_iff`
 - Verification receipt: [docs/torsor_and_operations_verification.json](../docs/torsor_and_operations_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/2_mark_checks.py](../audit/2026-11-05_minimal_chain/2_mark_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/1_admission_ledger.md](../audit/2026-11-05_minimal_chain/1_admission_ledger.md), [audit/2026-11-05_minimal_chain/2_mark_alone.md](../audit/2026-11-05_minimal_chain/2_mark_alone.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md)
 
 <a id="owe-03"></a>
 
@@ -141,8 +141,8 @@ Extending directed difference D2 to symmetric apartness S2 (S2), equipping endom
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/1_admission_ledger.md](../audit/2026-11-05_minimal_chain/1_admission_ledger.md), [audit/2026-11-05_minimal_chain/6_minimal_chain.md](../audit/2026-11-05_minimal_chain/6_minimal_chain.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
 
 <a id="owe-04"></a>
 
@@ -157,8 +157,8 @@ Because S2Bool has exactly two elements and C2 has one non-identity involution, 
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g07/src/bin/check_record_reading_lift.rs](../code/rust/checks/checks_g07/src/bin/check_record_reading_lift.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/4_frozen_checks.py](../audit/2026-11-05_minimal_chain/4_frozen_checks.py), [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/4_priced_containers.md](../audit/2026-11-05_minimal_chain/4_priced_containers.md), [audit/2026-11-05_minimal_chain/6_minimal_chain.md](../audit/2026-11-05_minimal_chain/6_minimal_chain.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md)
 
 <a id="der-01"></a>
 
@@ -174,8 +174,8 @@ Global pairwise soundness of a relation R (every related pair is non-identical) 
 - Lean declarations: `irrefl_witness_ne`, `irrefl_iff_soundness`, `universal_soundness_iff_entails_irrefl`, `local_pair_does_not_force_irrefl`, `S2_legacy_reading`, `S2_irrefl`, `counterpart_involution`, `counterpart_ne`, `counterpart_characterization`, `counterpart_unique`, `swap_preserves_relation`, `counterpart_equivariant`, `no_swap_fixed_participant`, `no_invariant_unary_separator`, `difference_correct`, `binary_difference_swap_invariant`, `binary_difference_nonconstant`, `nontrivial_output_action`, `identified_witness_violates_irrefl`, `reject_iff_identifies`, `reject_invariant_under_input_swap`, `reject_invariant_under_output_swap`, `registered_refusal_correct`, `registered_refusal_on_collapse`, `registered_acceptance_on_identity`, `static_relation_does_not_force_refusal`
 - Verification receipt: [docs/primitive_difference_verification.json](../docs/primitive_difference_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/2_mark_checks.py](../audit/2026-11-05_minimal_chain/2_mark_checks.py)
-- Document references: [dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md](../dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md), [audit/2026-11-05_minimal_chain/2_mark_alone.md](../audit/2026-11-05_minimal_chain/2_mark_alone.md), [dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md](../dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md](../dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md), [dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md](../dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
 
 <a id="der-02"></a>
 
@@ -192,8 +192,8 @@ Among the 16 binary relations on Bool, 4 are irreflexive (empty, D2, D2rev, S2Bo
 - Verification receipt: [docs/torsor_and_operations_verification.json](../docs/torsor_and_operations_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs)
 - Rust modules: [code/rust/src/spine/distinction.rs](../code/rust/src/spine/distinction.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/2_mark_checks.py](../audit/2026-11-05_minimal_chain/2_mark_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/2_mark_alone.md](../audit/2026-11-05_minimal_chain/2_mark_alone.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md](../dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md](../dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
 
 <a id="der-03"></a>
 
@@ -210,8 +210,8 @@ No subsingleton image admits an irreflexive witness; indexed pair admission requ
 - Verification receipt: [docs/torsor_and_operations_verification.json](../docs/torsor_and_operations_verification.json)
 - Rust checks: [code/rust/tests/spine/floor.rs](../code/rust/tests/spine/floor.rs)
 - Rust modules: [code/rust/src/spine/floor.rs](../code/rust/src/spine/floor.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py](../audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md](../dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md](../dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md)
 
 <a id="der-04"></a>
 
@@ -228,8 +228,8 @@ Under swap-equivariant access on S2Bool, internal observation-only procedures gi
 - Verification receipt: [docs/mirror_non_identification_verification.json](../docs/mirror_non_identification_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs)
 - Rust modules: [code/rust/src/spine/distinction.rs](../code/rust/src/spine/distinction.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/4_frozen_checks.py](../audit/2026-11-05_minimal_chain/4_frozen_checks.py)
-- Document references: [dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md](../dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md), [audit/2026-11-05_minimal_chain/4_priced_containers.md](../audit/2026-11-05_minimal_chain/4_priced_containers.md), [dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md](../dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md](../dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md), [dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md](../dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md)
 
 <a id="der-05"></a>
 
@@ -246,8 +246,8 @@ Every observation kernel K : alpha -&gt; beta induces an equivalence relation ze
 - Verification receipt: [docs/zero_equivalence_verification.json](../docs/zero_equivalence_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs)
 - Rust modules: [code/rust/src/spine/distinction.rs](../code/rust/src/spine/distinction.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/5_forcing_checks.py](../audit/2026-11-05_minimal_chain/5_forcing_checks.py)
-- Document references: [docs/zero_equivalence.md](../docs/zero_equivalence.md), [audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md](../audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md), [dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md](../dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py)
+- Document references: [docs/zero_equivalence.md](../docs/zero_equivalence.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md), [dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md](../dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md)
 
 <a id="der-06"></a>
 
@@ -263,8 +263,8 @@ Separability in the 6-tuple WDP regime is independent of rule lists and mention 
 - Lean declarations: `separable4_not_collapsed4`, `separableWithRules_implies_separable4`, `ctxKernel4_zeroRel_iff`, `collapsed4_iff_all_ctxKernel4_zero`, `collapsed4_equivalence`, `collapsed4_of_no_insts`, `no_insts_no_separation4`, `applyDelta4_pair`, `collapsed4_fresh_datum_imp`, `getD_append_left4`, `collapsed4_fresh_form_iff`, `separable4_perm_invariant`
 - Verification receipt: [docs/minimal_separation_verification.json](../docs/minimal_separation_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md](../dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md](../dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md)
 
 <a id="der-07"></a>
 
@@ -280,8 +280,8 @@ For any arity weight phi : Nat -&gt; Nat with phi(1) &gt;= 1 and phi(1) &lt; phi
 - Lean declarations: `cost1_insufficient_general`, `genesis_mark_not_separable4`, `mu2_unique_general`, `mu2_unique_F_general`, `phiLinear4_strict`, `pow_pos_of_pos4`, `phiSingleHole4_strict`, `pow_succ_gap4`, `phiMultiHole4_strict`, `rt01_zero_unary_weight_three_item_countermodel`
 - Verification receipt: [docs/minimal_separation_verification.json](../docs/minimal_separation_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py](../audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md](../dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md](../dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md)
 
 <a id="der-08"></a>
 
@@ -297,8 +297,8 @@ On a fixed finite carrier of size n (r.data = n fixed), any QuotRefRun sequence 
 - Lean declarations: `explicit_pair_round_bound`, `quotient_refinement_bound`, `quotient_refinement_from_one`, `strict_gap_for_n_ge_3`, `n3_unary_splits_two_pairs`, `rt09_unrequested_pair_recollapse_witness`, `rt09_fresh_form_strictly_refines_all_pairs`
 - Verification receipt: [docs/minimal_separation_verification.json](../docs/minimal_separation_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md](../dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md](../dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md)
 
 <a id="der-09"></a>
 
@@ -314,8 +314,8 @@ On duplicate inputs, silent refusal and external meta-markers leave data state u
 - Lean declarations: `silent_eq_metaMarker`, `nonreify_data_preserved_on_dup`, `fact_state_changes_on_dup`, `reifyUntagged_grows_carrier_on_dup`, `tag_separates_reified_modes`
 - Verification receipt: [docs/retention_and_refusal_verification.json](../docs/retention_and_refusal_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_09_wdp_ch02_five_mode_refusal_hierarchy.md](../dag/derivations/01_pregenesis/der_09_wdp_ch02_five_mode_refusal_hierarchy.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_09_wdp_ch02_five_mode_refusal_hierarchy.md](../dag/derivations/01_pregenesis/der_09_wdp_ch02_five_mode_refusal_hierarchy.md)
 
 <a id="der-10"></a>
 
@@ -331,8 +331,8 @@ Out of 2^10 = 1024 truth tables for (x', m') = F(x, m, e), 16 satisfy two-step r
 - Lean declarations: `oq03_retaining_count_eq_16`, `oq03_char_four_count_eq_16`, `oq03_retains_iff_four_conditions`, `oq03_drift_free_symmetric_count_eq_4`, `oq03_drift_free_implies_retains`, `oq03_factor_counts`, `oq03_condition_independence_witnesses`, `rt02_idle_drift_flips_on_two_steps`, `rt02_drift_free_all_idle_steps`
 - Verification receipt: [docs/retention_and_refusal_verification.json](../docs/retention_and_refusal_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py](../audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_10_oq_03_rt_02_memory_packet_16_of_1024.md](../dag/derivations/01_pregenesis/der_10_oq_03_rt_02_memory_packet_16_of_1024.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_10_oq_03_rt_02_memory_packet_16_of_1024.md](../dag/derivations/01_pregenesis/der_10_oq_03_rt_02_memory_packet_16_of_1024.md)
 
 <a id="der-11"></a>
 
@@ -348,8 +348,8 @@ Over any finite history list H : List Hist with DecidableEq V, state factors thr
 - Lean declarations: `decode_implies_fiber_const`, `fiber_const_implies_decodeFin_exact`, `oq06_history_report_criterion_fin`, `rt10_decodeFin_order_and_default_invariant_on_image`, `rt10_decodeFin_off_image_eq_default`, `rt05_unaryCongruent_iff_fiberConstant_all`, `rt05_fiberConstant_fixed_D_not_unaryCongruent`
 - Verification receipt: [docs/retention_and_refusal_verification.json](../docs/retention_and_refusal_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md](../dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md](../dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md)
 
 <a id="der-12"></a>
 
@@ -365,8 +365,8 @@ In a simplified horizon model (WDPWorld / HWorld) that omits Represented.World g
 - Lean declarations: `transpose_self_left`, `transpose_involutive`, `closure_failure_iff_internal_symmetry_break`, `common_refinement_closes_current_obstruction`, `oq08_refinement_commutes_at_zero_adm_ret_cost`, `oq08_trace_commutes_at_zero_adm_ret_cost`, `oq08_five_gate_strictly_finer_when_adm_priced`, `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost`
 - Verification receipt: [docs/retention_and_refusal_verification.json](../docs/retention_and_refusal_verification.json)
 - Rust checks: [code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs](../code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md](../dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md](../dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md)
 
 <a id="der-13"></a>
 
@@ -382,8 +382,8 @@ On a 3-cycle and 4-simplex (tetrahedron), unsigned incidence satisfies d^2 = 0 o
 - Lean declarations: `oq02_unsigned_f2_complex_holds`, `oq02_unsigned_int_complex_fails`, `oq02_signed_cyc_int_complex_holds`, `oq02_signed_flip_int_complex_fails`, `oq02_vortex_not_in_im_d0`, `oq02_vortex_l1_defect_pos`, `rt04_cyclic_to_simplicial_intertwines`, `boundary_cancellation_tet_signed`, `boundary_cancellation_tet_unsigned_fails`
 - Verification receipt: [docs/local_global_obstruction_verification.json](../docs/local_global_obstruction_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py](../audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_13_oq_02_rt_04_simplicial_coboundary_and_vortex.md](../dag/derivations/01_pregenesis/der_13_oq_02_rt_04_simplicial_coboundary_and_vortex.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_13_oq_02_rt_04_simplicial_coboundary_and_vortex.md](../dag/derivations/01_pregenesis/der_13_oq_02_rt_04_simplicial_coboundary_and_vortex.md)
 
 <a id="der-14"></a>
 
@@ -399,8 +399,8 @@ Positive edge weights w_i &gt; 0 on the 3-cycle are forced equal (w1 = w2 = w3) 
 - Lean declarations: `rotEdge_preserves_validRepair`, `oq07_weights_not_forced_without_symmetry`, `oq07_transitive_symmetry_forces_equal_weights`, `rt11_non_transitive_swap23_allows_unequal_weights`
 - Verification receipt: [docs/local_global_obstruction_verification.json](../docs/local_global_obstruction_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md](../dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md](../dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md)
 
 <a id="der-15"></a>
 
@@ -416,8 +416,8 @@ A natural section sec : Unit -&gt; alpha x alpha of AdmissiblePair obs under end
 - Lean declarations: `fixed_pair_of_natural_section`, `natural_section_exists_iff_fixed_pair`, `rt07_carrier_fixed_point_insufficient_fin3`, `selection_is_possible_naturality_is_not`, `untwisted_triangle_glues_uniquely`, `twisted_triangle_pairwise_solvable_no_global`, `faithful_network_descent_forces_trivial_loops`
 - Verification receipt: [docs/local_global_obstruction_verification.json](../docs/local_global_obstruction_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_15_rt_07_rt_08_natural_section_and_holonomy.md](../dag/derivations/01_pregenesis/der_15_rt_07_rt_08_natural_section_and_holonomy.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_15_rt_07_rt_08_natural_section_and_holonomy.md](../dag/derivations/01_pregenesis/der_15_rt_07_rt_08_natural_section_and_holonomy.md)
 
 <a id="der-16"></a>
 
@@ -433,8 +433,8 @@ Operational support supp determines single-step and multi-step replay; the 6-boo
 - Lean declarations: `support_determines`, `support_determines_replay`, `interp_describe`, `allDescs_length`, `allDescs_complete`, `d20_unique_compliant`, `guard_independence_six_countermodels`, `extension_retract_to_U0`
 - Verification receipt: [docs/internal_metatheory_verification.json](../docs/internal_metatheory_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_16_wdp_ch03_constitutional_initiality_and_retract.md](../dag/derivations/01_pregenesis/der_16_wdp_ch03_constitutional_initiality_and_retract.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_16_wdp_ch03_constitutional_initiality_and_retract.md](../dag/derivations/01_pregenesis/der_16_wdp_ch03_constitutional_initiality_and_retract.md)
 
 <a id="der-17"></a>
 
@@ -450,8 +450,8 @@ Worlds agreeing on operational support replay to identical support and identical
 - Lean declarations: `effectual_outside_dichotomy`, `panel_equiv`, `unapplied_outside_leaves_separable_unchanged`, `panel_reentry_preserves_counts`, `diagNeg_differs_at_self`, `diagonal_non_exhaustion`, `tower_persists_at_every_stage`, `lt_maxNote_of_mem`, `tower_persists`, `evalOpt_typed_refusal_and_embedding`
 - Verification receipt: [docs/internal_metatheory_verification.json](../docs/internal_metatheory_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md](../dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md](../dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md)
 
 <a id="der-18"></a>
 
@@ -468,8 +468,8 @@ Any append-only transition that strictly increases the cumulative regime measure
 - Verification receipt: [docs/internal_metatheory_verification.json](../docs/internal_metatheory_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/regime4_no_return.rs](../code/rust/src/spine/succession/regime4_no_return.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md](../dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md](../dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md)
 
 <a id="der-19"></a>
 
@@ -485,8 +485,8 @@ Exhibits 4 concrete regressions where legacy Represented.World refuses an addVie
 - Lean declarations: `oq08_singleton_discrepancy_regression`, `oq08_duplicate_view_regression`, `oq08_disabled_license_regression`, `oq08_no_new_separation_regression`, `oq08_full_guard_refinement_commutes_at_zero_adm_ret_cost`
 - Verification receipt: [docs/internal_metatheory_verification.json](../docs/internal_metatheory_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/2_mark_checks.py](../audit/2026-11-05_minimal_chain/2_mark_checks.py), [audit/2026-11-05_minimal_chain/3_regime_deletions.py](../audit/2026-11-05_minimal_chain/3_regime_deletions.py), [audit/2026-11-05_minimal_chain/4_frozen_checks.py](../audit/2026-11-05_minimal_chain/4_frozen_checks.py), [audit/2026-11-05_minimal_chain/5_forcing_checks.py](../audit/2026-11-05_minimal_chain/5_forcing_checks.py), [audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py](../audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py), [audit/2026-11-05_minimal_chain/10_post_seal_checks.py](../audit/2026-11-05_minimal_chain/10_post_seal_checks.py), [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/0_README.md](../audit/2026-11-05_minimal_chain/0_README.md), [audit/2026-11-05_minimal_chain/3_regime_fields.md](../audit/2026-11-05_minimal_chain/3_regime_fields.md), [audit/2026-11-05_minimal_chain/6_minimal_chain.md](../audit/2026-11-05_minimal_chain/6_minimal_chain.md), [audit/2026-11-05_minimal_chain/7_adversary.md](../audit/2026-11-05_minimal_chain/7_adversary.md), [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_19_audit_minimal_chain_campaigns_1_to_3.md](../dag/derivations/01_pregenesis/der_19_audit_minimal_chain_campaigns_1_to_3.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/0_README.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/0_README.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_19_audit_minimal_chain_campaigns_1_to_3.md](../dag/derivations/01_pregenesis/der_19_audit_minimal_chain_campaigns_1_to_3.md)
 
 <a id="der-20"></a>
 
@@ -583,8 +583,8 @@ Discharges the general Regime4 transition-to-class-count growth bridge (formerly
 - Lean declarations: `mem_foldr_append_iff`, `mem_allSlotOptions4_iff`, `mem_allSlotLists4_iff`, `mem_allWfCtxs4_iff`, `list_all_eq_true_iff4`, `list_all_eq_false_iff4`, `derivable4Bool_beq_eq_true_iff`, `derivable4Bool_beq_eq_false_iff`, `collapsed4_iff_collapsed4Bool`, `separable4_iff_collapsed4Bool_false`, `hasEarlierEquiv4_iff`, `hasEarlierEquiv4_eq_false_iff`, `isRep4_iff`, `isRep4_eq_false_iff`, `classCount4_le`, `classCount4_pos_of_pos`, `classCount4_mono_of_imp`, `classCount4_strict_mono_of_witness`, `collapsed4Bool_boolEquivOn4`, `exists_rep_of_equiv4_aux`, `exists_rep_of_equiv4`, `isRep4_imp_of_refines`, `exists_new_rep_of_strictRefinementOn4`, `strict_refinement_classCount4_inc`, `regimeClassCount4_le`, `regimeClassCount4_pos`, `strictRegimeTransition4_to_strictRefinementOn4`, `regime4_strict_class_count_growth`, `getD_append_last4`, `mem_insertNew4_iff`, `applyDelta4_freshUnaryDelta4`, `stepFreshUnary4_strict_transition`, `stepFreshUnary4_class_count_growth`, `regimeRefinementRun4_to_quotRefRun`, `regimeRefinementRun4_round_bound`, `rt09_class_count_comparison`
 - Verification receipt: [docs/minimal_separation_verification.json](../docs/minimal_separation_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md](../dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md](../dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md)
 
 <a id="der-25"></a>
 
@@ -633,8 +633,8 @@ On 3-edge cochains with validRepair (v1 + v2 + v3 = 1), invariance of weightedL1
 - Lean declarations: `swap23_invariant_iff_orbit_constant`, `swap23_invariant_cost_decomposition`, `swap12_invariant_iff_orbit_constant`, `three_edge_symmetry_weight_hierarchy`, `weightedL1Gen_unitCochain_Zero_of_ge`, `weightedL1Gen_unitCochain`, `symmetry_forces_step_equal_weights_general`, `symmetry_forces_orbit_equal_weights_general`, `uniform_weights_factor_l1_general`, `transitive_action_forces_uniform_weights_general`
 - Verification receipt: [docs/local_global_obstruction_verification.json](../docs/local_global_obstruction_verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs](../code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [docs/research_map.md](../docs/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md](../dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [docs/research_map.md](../docs/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md](../dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md)
 
 <a id="der-28"></a>
 
@@ -650,8 +650,8 @@ Establishes multi-step trace commutation between FullWDPWorld and pinned legacy 
 - Lean declarations: `oq08_full_guard_trace_commutes_at_zero_adm_ret_cost`, `singleton_view_bounded_eq`, `singleton_view_mem_map_iff`, `embedHWorld_commutes_admit_require_budget`, `embedHWorld_addView_commutes_of_novel_separating_licensed`, `embedHWorld_addView_accepted_iff`
 - Verification receipt: [docs/internal_metatheory_verification.json](../docs/internal_metatheory_verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs](../code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs), [code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs](../code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [docs/research_map.md](../docs/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/01_pregenesis/der_28_slice_xiii_singleton_view_embedding_and_full_replay_bridge.md](../dag/derivations/01_pregenesis/der_28_slice_xiii_singleton_view_embedding_and_full_replay_bridge.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [docs/research_map.md](../docs/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/01_pregenesis/der_28_slice_xiii_singleton_view_embedding_and_full_replay_bridge.md](../dag/derivations/01_pregenesis/der_28_slice_xiii_singleton_view_embedding_and_full_replay_bridge.md)
 
 <a id="der-29"></a>
 
@@ -668,7 +668,7 @@ Constructs the 4-element pair space Bool x Bool with diagonal S2Bool action diag
 - Verification receipt: [docs/torsor_and_operations_verification.json](../docs/torsor_and_operations_verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs](../code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/pair_quotient.rs](../code/rust/src/spine/succession/pair_quotient.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
 - Document references: [docs/research_map.md](../docs/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/01_pregenesis/der_29_slice_xiv_pair_quotient_multiplicity_and_symmetry_floor_bridge.md](../dag/derivations/01_pregenesis/der_29_slice_xiv_pair_quotient_multiplicity_and_symmetry_floor_bridge.md)
 
 <a id="der-30"></a>
@@ -685,8 +685,8 @@ Establishes exactness of the simplicial cochain complexes on the 2-simplex Delta
 - Lean declarations: `triangle_f2_exact_iff`, `triangle_int_exact_iff`, `tet_int_exact_iff`, `d1SignedCycInt_residual_invariant`, `triangle_l1_weak_duality_bound`, `triangle_l1_strong_duality_attained`
 - Verification receipt: [docs/local_global_obstruction_verification.json](../docs/local_global_obstruction_verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs](../code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md), [docs/research_map.md](../docs/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md](../dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [docs/research_map.md](../docs/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md](../dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md)
 
 <a id="der-31"></a>
 
@@ -1048,7 +1048,7 @@ OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), acr
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [docs/research_map.md](../docs/research_map.md), [audit/2026-11-05_minimal_chain/1_admission_ledger.md](../audit/2026-11-05_minimal_chain/1_admission_ledger.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md)
 
 <a id="owe-06"></a>
 
@@ -1063,8 +1063,8 @@ OWED: In lean4/TorsorAndOperations.lean (DER-29) and lean4/WitnessedDifference/B
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/4_frozen_checks.py](../audit/2026-11-05_minimal_chain/4_frozen_checks.py)
-- Document references: [docs/research_map.md](../docs/research_map.md), [audit/2026-11-05_minimal_chain/4_priced_containers.md](../audit/2026-11-05_minimal_chain/4_priced_containers.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md)
 
 <a id="owe-07"></a>
 
@@ -1079,7 +1079,7 @@ OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23) and lean4/WitnessedDiff
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [docs/research_map.md](../docs/research_map.md), [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
 
 <a id="owe-08"></a>
 
@@ -1094,8 +1094,8 @@ OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-21, DER-22, DER-25) and lea
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs](../code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/3_regime_deletions.py](../audit/2026-11-05_minimal_chain/3_regime_deletions.py)
-- Document references: [docs/research_map.md](../docs/research_map.md), [audit/2026-11-05_minimal_chain/3_regime_fields.md](../audit/2026-11-05_minimal_chain/3_regime_fields.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md)
 
 <a id="owe-09"></a>
 
@@ -1112,8 +1112,8 @@ OWED: In lean4/LocalGlobalObstruction.lean (DER-14 and DER-27) and lean4/Witness
 - Lean declarations: `oq07_weights_not_forced_without_symmetry`, `rt11_non_transitive_swap23_allows_unequal_weights`, `swap23_invariant_iff_orbit_constant`, `swap23_invariant_cost_decomposition`
 - Verification receipt: [docs/local_global_obstruction_verification.json](../docs/local_global_obstruction_verification.json)
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [docs/research_map.md](../docs/research_map.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md)
 
 <a id="owe-10"></a>
 
@@ -1128,8 +1128,8 @@ OWED: In lean4/LocalGlobalObstruction.lean (DER-13 and DER-30), lean4/WitnessedD
 - Derivation: [dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md](../dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/5_forcing_checks.py](../audit/2026-11-05_minimal_chain/5_forcing_checks.py)
-- Document references: [docs/research_map.md](../docs/research_map.md), [audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md](../audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md)
 
 <a id="owe-12"></a>
 
@@ -1144,8 +1144,8 @@ In lean4/InternalMetatheory.lean (DER-19 and DER-28), lean4/WitnessedDifference/
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs](../code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs)
-- Historical audit scripts: [audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py](../audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py)
-- Document references: [audit/2026-11-05_minimal_chain/8_open.md](../audit/2026-11-05_minimal_chain/8_open.md)
+- Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md)
 
 <a id="owe-13"></a>
 
@@ -1175,7 +1175,7 @@ Building on the verified Delta^2, Delta^3, dDelta^3 ~= S^2, and 4-simplex pentac
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md)
 
 <a id="img-02"></a>
 
@@ -1295,7 +1295,7 @@ Connect the 16/1024 memory retention laws, merger erasure (merger_erases), and s
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [docs/research_map.md](../docs/research_map.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md)
 
 <a id="img-10"></a>
 
@@ -1310,7 +1310,7 @@ Extend the internal metatheory slice (InternalMetatheory.lean) into a self-hosti
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [audit/2026-11-05_minimal_chain/10_post_seal_inventory.md](../audit/2026-11-05_minimal_chain/10_post_seal_inventory.md), [audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md](../audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md)
 
 <a id="der-57"></a>
 
@@ -4822,7 +4822,7 @@ In lean4/WitnessedDifference/GeneralBoundaryCancellation.lean: states the list-l
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Own language
 
-In lean4/RequirementChannel.lean, re-models the sealed reqs-channel result of 19L57G1@217130a:research/endogenous_demand/lean/EndogenousDemand.lean on Omega's InternalMetatheory.World (adaptation: Omega's writer event is require with a total step, the source's is impose with a partial step). States that every non-require event leaves w.reqs unchanged (step_reqs_of_not_require), require i j appends (i, j) exactly when reqOkB holds and is a no-op otherwise (step_require_appends_iff, step_require_fails_keeps, step_reqs_mem), and for every history h, p is in (replay h genesis).reqs iff a successful require p occurs in h, i.e. an occurrence reached in a world where reqOkB holds (replay_reqs_iff_successful_require); corollaries: reqs cannot grow at a step that is not a successful require, and a require-free history leaves reqs unchanged (reqs_cannot_grow_without_require, replay_reqs_of_no_require). Fixtures carry that out-of-range, duplicate and diagonal requires leave reqs unchanged and that bare occurrence of require in a history is not enough (failed_guard_leaves_reqs, occurrence_without_guard_not_required). OPEN: the instance channel (requirements read from instance-encoded data that never enter World.reqs) is not covered and stays OPEN; no theorem here addresses it. Audit suite [5] in audit/2026-11-05_minimal_chain/10_post_seal_checks.py hardcodes reqs_after = reqs_before as an assert rather than computing it; that check is not evidence for this node and is left unedited here.
+In lean4/RequirementChannel.lean, re-models the sealed reqs-channel result of 19L57G1@217130a:research/endogenous_demand/lean/EndogenousDemand.lean on Omega's InternalMetatheory.World (adaptation: Omega's writer event is require with a total step, the source's is impose with a partial step). States that every non-require event leaves w.reqs unchanged (step_reqs_of_not_require), require i j appends (i, j) exactly when reqOkB holds and is a no-op otherwise (step_require_appends_iff, step_require_fails_keeps, step_reqs_mem), and for every history h, p is in (replay h genesis).reqs iff a successful require p occurs in h, i.e. an occurrence reached in a world where reqOkB holds (replay_reqs_iff_successful_require); corollaries: reqs cannot grow at a step that is not a successful require, and a require-free history leaves reqs unchanged (reqs_cannot_grow_without_require, replay_reqs_of_no_require). Fixtures carry that out-of-range, duplicate and diagonal requires leave reqs unchanged and that bare occurrence of require in a history is not enough (failed_guard_leaves_reqs, occurrence_without_guard_not_required). OPEN: the instance channel (requirements read from instance-encoded data that never enter World.reqs) is not covered and stays OPEN; no theorem here addresses it. Audit suite [5] in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py hardcodes reqs_after = reqs_before as an assert rather than computing it; that check is not evidence for this node and is left unedited here.
 
 - Admissions: `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `M3_step_history_dynamics`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.

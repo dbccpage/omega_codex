@@ -546,11 +546,14 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
                 all_checks.push(check_rel.clone());
             }
         }
-        // legacy_audit_scripts: historical Python records under audit/, kept unchanged and
-        // never run. Optional; when present each entry must be an existing file under audit/.
+        // legacy_audit_scripts: historical Python records under audit/ or the DER-19 package, kept unchanged and
+        // never run. Optional; when present each entry must be an existing file at an allowed archive path.
         for rel in str_list(artifacts.g("legacy_audit_scripts")).unwrap_or_default() {
-            if !rel.starts_with("audit/") || !memo.is_file(&rel) {
-                return Err(format!("Node {nid} references a legacy_audit_script that is not a file under audit/: {rel}"));
+            let archived = rel
+                .strip_prefix("dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/")
+                .is_some_and(|name| name.ends_with(".py") && !name.contains(['/', '\\']));
+            if !(rel.starts_with("audit/") || archived) || !memo.is_file(&rel) {
+                return Err(format!("Node {nid} references a legacy_audit_script outside the permitted archive or missing: {rel}"));
             }
         }
         for doc_rel in str_list(artifacts.g("doc_refs")).unwrap_or_default() {

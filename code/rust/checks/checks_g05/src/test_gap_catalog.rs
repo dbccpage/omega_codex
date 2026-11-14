@@ -785,7 +785,7 @@ pub fn generate_markdown(catalog: &J) -> Result<String, String> {
         "To systematically address the test gap without premature test suites during Milestone 4, \
          the following execution phases are recommended for downstream engineering cycles:\n\n\
          1. **Phase 1: Zero-Assertion Script Hardening (Immediate Priority)**\n   \
-         - Refactor `audit/2026-11-05_minimal_chain/2_mark_checks.py`, `4_frozen_checks.py`, and `5_forcing_checks.py`.\n   \
+         - Refactor `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py`, `4_frozen_checks.py`, and `5_forcing_checks.py`.\n   \
          - Replace unasserted print statements with strict equality assertions and non-zero exits.\n\n\
          2. **Phase 2: Trotter Calculator Restoration (DER-49)**\n   \
          - Port `trotter_characteristic_polynomials.py` into `scripts/` or `code/`.\n   \

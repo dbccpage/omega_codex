@@ -21,6 +21,8 @@ The [Atlas](atlas.md) and [claim ledger](atlas_claim_ledger.md) are the current 
 
 Seven prose notes moved from `docs/` into their owning derivation folders. The [evidence relocation map](../dag/evidence_relocation.md) records the destinations. The claim ledger now links to the moved notes and to the receipts at their registered paths.
 
+The [minimal-chain audit](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/0_README.md) moved into DER-19 as a package of 21 files. The moved bytes match their original Git blobs.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.

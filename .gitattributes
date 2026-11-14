@@ -25,3 +25,6 @@ code/rust/** -text
 docs/*.json -text
 docs/**/*.json -text
 dag/derivation_dag.json -text
+
+# Retain the historical minimal-chain audit bytes at the DER-19 destination.
+dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/** -text -whitespace
