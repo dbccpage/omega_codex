@@ -1589,7 +1589,7 @@ Nothing in these bands is forced in the spine's sense, because none of them is a
 
 Admitted throughout is the host [OWE-01]. The ledger band also uses the cost, retention, multiplicity, family and dynamics admissions [OWE-03, OWE-04]. The governance band supplies its no-decider premise and the ScopedSound hypothesis as inputs [DER-189, DER-123]. The analysis band admits the reading of integer statements as rational ones and treats continuum numbers as host values [DER-194, DER-179].
 
-Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 12 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
+Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 13 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
 
 ### Where these bands touch the ladder
 
