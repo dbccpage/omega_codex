@@ -39,7 +39,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 28,
-    "receipt_pending": true
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_carrier_kernel.json",
+    "commit": "2a98133fca19e096072fa17f5410627d53a38c37"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrICarrierKernel.lean": "a77fbd7ea70f1c2eecd96ff67e174ef49411581725ab350629c88ef13ef8da87",

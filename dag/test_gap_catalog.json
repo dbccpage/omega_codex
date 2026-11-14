@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 557 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T17:54:31.638248+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 558 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T18:27:04.574682+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 557 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 558 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 557,
-    "perfected_nodes": 450,
+    "total_nodes_audited": 558,
+    "perfected_nodes": 451,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 101,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2346,
-    "total_missing_integration_tests": 1911,
-    "total_missing_end_to_end_tests": 1881,
+    "total_missing_integration_tests": 1913,
+    "total_missing_end_to_end_tests": 1883,
     "total_missing_mutation_tests": 1953,
-    "total_missing_test_items": 8091,
-    "existing_tests_with_sufficient_execution_evidence": 115,
+    "total_missing_test_items": 8095,
+    "existing_tests_with_sufficient_execution_evidence": 119,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
@@ -35627,6 +35627,80 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
+    "DER-9121": {
+      "id": "DER-9121",
+      "code": "LGGR-I-E17-CARRIER-KERNEL-QUOTIENT",
+      "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E17: exact carrier-kernel quotient and induced readout transport",
+      "current_coverage": {
+        "lean_theorems_count": 26,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Author review; no independent second review asserted. Exact carrier relation and both E17 roots are retained, with existing Omega quotient proofs supporting explicit inverse quotient maps, faithful keys and induced readout factors.",
+        "prose_vs_code": "The original compatibility alias denotes carrier collision, not verdict impossibility. The historical Python example checks induced verdict agreement only; the new Rust/Lean comparison checks actual quotient equality and maps as well.",
+        "boundaries_and_assumptions": "Arbitrary supplied types and total projections in Lean. Exhaustive finite Rust/Lean corpus uses sizes 0..4, with three additional Rust eight-point boundary maps. Empty quotients have no elements; unused codomain values do not become realized classes. No semantic witness detection or evaluator adequacy is inferred."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Author review; no independent second review asserted. Exact carrier relation and both E17 roots are retained, with existing Omega quotient proofs supporting exp...",
+        "Prose vs code gap: The original compatibility alias denotes carrier collision, not verdict impossibility. The historical Python example checks induced verdict agreement only; the ...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Verdict impossibility and the other I1-I7 claims remain separate source claims.",
+        "[Adversary 2 - Mechanization] Arbitrary-source verdict impossibility and remaining I1-I7 claims are not discharged by the E17 relation claim."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.",
+        "[Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
