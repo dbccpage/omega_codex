@@ -87,3 +87,6 @@ mod lggr_ngd_exposure;
 
 #[path = "../../src/spine/information/lggr_diagnostic_quotient.rs"]
 mod lggr_diagnostic_quotient;
+
+#[path = "../../src/spine/information/lggr_packet_insufficiency.rs"]
+mod lggr_packet_insufficiency;

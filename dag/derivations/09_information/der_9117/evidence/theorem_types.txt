@@ -1,0 +1,144 @@
+WitnessedDifference.LggrIPacketInsufficiency.Source.diagnostic_dashboard_zero_implies_defect_packet_eq
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple}
+  (hxy :
+    WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x y) :
+  Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+    (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y)
+'WitnessedDifference.LggrIPacketInsufficiency.Source.diagnostic_dashboard_zero_implies_defect_packet_eq' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.Source.defect_packet_eq_does_not_imply_diagnostic_dashboard_zero :
+  Exists.{1} fun x =>
+    Exists.{1} fun y =>
+      Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+          (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y) ∧
+        ¬WitnessedDifference.LggrILocalQuotient.OmegaCore.PrimitiveDifference.ZeroRel.{0, 0}
+            WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference x y
+'WitnessedDifference.LggrIPacketInsufficiency.Source.defect_packet_eq_does_not_imply_diagnostic_dashboard_zero' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.Source.same_defect_packet_can_have_different_local_and_global_verdicts :
+  Eq.{1}
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket
+        WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple)
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket
+        WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple) ∧
+    Ne.{1}
+        (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple
+          WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple)
+        (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple
+          WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple) ∧
+      Ne.{1}
+        (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple
+          WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple)
+        (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple
+          WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple)
+'WitnessedDifference.LggrIPacketInsufficiency.Source.same_defect_packet_can_have_different_local_and_global_verdicts' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.Source.defect_packet_does_not_determine_local_pass_count :
+  Exists.{1} fun x =>
+    Exists.{1} fun y =>
+      Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+          (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y) ∧
+        Ne.{1} (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x)
+          (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y)
+'WitnessedDifference.LggrIPacketInsufficiency.Source.defect_packet_does_not_determine_local_pass_count' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.Source.defect_packet_does_not_determine_global_verdict :
+  Exists.{1} fun x =>
+    Exists.{1} fun y =>
+      Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+          (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y) ∧
+        Ne.{1} (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x)
+          (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y)
+'WitnessedDifference.LggrIPacketInsufficiency.Source.defect_packet_does_not_determine_global_verdict' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.E13_defect_packet_non_sufficiency :
+  Eq.{1}
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket
+        WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple)
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket
+        WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple) ∧
+    Ne.{1}
+        (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple
+          WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple)
+        (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple
+          WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple) ∧
+      Ne.{1}
+        (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple
+          WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple)
+        (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple
+          WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple)
+'WitnessedDifference.LggrIPacketInsufficiency.E13_defect_packet_non_sufficiency' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.omega_packet_eq_iff_delta_eq
+  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x)
+      (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket y) ↔
+    Eq.{1} (WitnessedDifference.EvaluatorGluingDefect.delta x) (WitnessedDifference.EvaluatorGluingDefect.delta y)
+'WitnessedDifference.LggrIPacketInsufficiency.omega_packet_eq_iff_delta_eq' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.source_packet_eq_iff_omega_kind
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x)
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y) ↔
+    Eq.{1} (WitnessedDifference.EvaluatorGluingDefect.kindOf (WitnessedDifference.LggrIMetricDefinitions.toOmega x))
+      (WitnessedDifference.EvaluatorGluingDefect.kindOf (WitnessedDifference.LggrIMetricDefinitions.toOmega y))
+'WitnessedDifference.LggrIPacketInsufficiency.source_packet_eq_iff_omega_kind' depends on axioms: [propext]
+WitnessedDifference.LggrIPacketInsufficiency.omega_packet_not_determine_local :
+  Exists.{1} fun x =>
+    Exists.{1} fun y =>
+      Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x)
+          (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket y) ∧
+        Ne.{1} (WitnessedDifference.EvaluatorGluingDefect.loc x) (WitnessedDifference.EvaluatorGluingDefect.loc y)
+'WitnessedDifference.LggrIPacketInsufficiency.omega_packet_not_determine_local' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.omega_packet_not_determine_global :
+  Exists.{1} fun x =>
+    Exists.{1} fun y =>
+      Eq.{1} (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x)
+          (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket y) ∧
+        Ne.{1} x.eg y.eg
+'WitnessedDifference.LggrIPacketInsufficiency.omega_packet_not_determine_global' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.source_verdicts
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Eq.{1} (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x)
+      (WitnessedDifference.EvaluatorGluingDefect.loc (WitnessedDifference.LggrIMetricDefinitions.toOmega x)) ∧
+    Eq.{1} (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x)
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega x).eg
+'WitnessedDifference.LggrIPacketInsufficiency.source_verdicts' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.omega_exact_witness :
+  Eq.{1}
+      (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket
+        (WitnessedDifference.LggrIMetricDefinitions.toOmega
+          WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple))
+      (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket
+        (WitnessedDifference.LggrIMetricDefinitions.toOmega
+          WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple)) ∧
+    Ne.{1}
+        (WitnessedDifference.EvaluatorGluingDefect.loc
+          (WitnessedDifference.LggrIMetricDefinitions.toOmega
+            WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple))
+        (WitnessedDifference.EvaluatorGluingDefect.loc
+          (WitnessedDifference.LggrIMetricDefinitions.toOmega
+            WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple)) ∧
+      Ne.{1}
+        (WitnessedDifference.LggrIMetricDefinitions.toOmega
+            WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple).eg
+        (WitnessedDifference.LggrIMetricDefinitions.toOmega
+            WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple).eg
+'WitnessedDifference.LggrIPacketInsufficiency.omega_exact_witness' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.source_local_no_factor :
+  ¬Exists.{1} fun F =>
+      ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+        Eq.{1} (F (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x))
+          (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x)
+'WitnessedDifference.LggrIPacketInsufficiency.source_local_no_factor' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.source_global_no_factor :
+  ¬Exists.{1} fun F =>
+      ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+        Eq.{1} (F (WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x))
+          (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x)
+'WitnessedDifference.LggrIPacketInsufficiency.source_global_no_factor' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.omega_local_no_factor :
+  ¬Exists.{1} fun F =>
+      ∀ (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+        Eq.{1} (F (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x))
+          (WitnessedDifference.EvaluatorGluingDefect.loc x)
+'WitnessedDifference.LggrIPacketInsufficiency.omega_local_no_factor' does not depend on any axioms
+WitnessedDifference.LggrIPacketInsufficiency.omega_global_no_factor :
+  ¬Exists.{1} fun F =>
+      ∀ (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+        Eq.{1} (F (WitnessedDifference.LggrIDiagnosticQuotient.omegaPacket x)) x.eg
+'WitnessedDifference.LggrIPacketInsufficiency.omega_global_no_factor' does not depend on any axioms

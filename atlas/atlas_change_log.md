@@ -331,3 +331,7 @@ Registered [DER-9113](atlas_claim_ledger.md#der-9113): exact source lists and fi
 ## 2026-11-14 — E12 diagnostic quotient sufficiency
 
 Added [DER-9116](atlas_claim_ledger.md#der-9116): all five source claims, constructive finite proofs, exact full-packet quotient correspondence, Rust factor checks and preserved historical evidence. [Derivation](../dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md). The paper remains unchanged and LGGR deletion remains disabled.
+
+## 2026-11-14 — LGGR I E13 packet non-sufficiency
+
+Added [DER-9117](atlas_claim_ledger.md#der-9117), exact source witness, full packet/delta/kind bridges, both no-factor results, original proof replay, independent Rust checks and evidence links. Papers and earlier evidence remain unchanged; no LGGR deletion is authorized by this import.

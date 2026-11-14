@@ -2204,6 +2204,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9114 · LGGR I E10: exact defect moment reconstruction](atlas_claim_ledger.md#der-9114) | DERIVED | Information | Yes |
 | [DER-9115 · LGGR I E11: NGD exposure decomposition and local-pass bound](atlas_claim_ledger.md#der-9115) | DERIVED | Information | Yes |
 | [DER-9116 · LGGR I E12: full defect packet through the diagnostic quotient](atlas_claim_ledger.md#der-9116) | DERIVED | Information | Yes |
+| [DER-9117 · LGGR I E13: full defect packet does not determine either verdict](atlas_claim_ledger.md#der-9117) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2267,3 +2268,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E12: full packet through the diagnostic quotient
 
 [DER-9116](atlas_claim_ledger.md#der-9116) carries all five source claims and the full root through explicit source/Omega packet and quotient correspondence. The existing Omega classifier and generic descent/uniqueness proofs support actual full-packet factors and inverse quotient maps. All source definitions, the existential proof and root delegation are retained; four finite proofs keep their exact statements with constructive replacements, while the full original leaf is replayed historically. Twenty-one active declarations and actual Lean/Rust checks of eight packets, 64 pairs and 256 Boolean readouts are connected in the [derivation and evidence](../dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md). Factorability alone is distinct from truth on the traces, and packet equality is coarser than the four-class diagnostic dashboard.
+
+## LGGR Volume I E13: packet non-sufficiency
+
+[DER-9117](atlas_claim_ledger.md#der-9117) retains the exact 111/000 witness: all five packet fields agree while both absolute verdicts differ. Four source leaf proofs and the root are reused unchanged; one proof keeps its statement with a constructive replacement and historical replay. Full-packet bridges reuse current Omega delta witnesses and kind equivalence. Sixteen active declarations, exhaustive finite Rust checks and actual Lean execution support the [derivation and evidence](../dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md). The source local_pass_count name denotes a Boolean verdict here; no general list-count or empirical sufficiency claim is imported.

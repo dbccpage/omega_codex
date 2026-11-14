@@ -1,0 +1,81 @@
+{
+  "schema": "omega_codex.lggr_e13_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "2418ed826693896a3dd5a7aec5ee8d50972e0b5c",
+  "status": "FINITE_SLICE_VALIDATED_INTEGRATION_PENDING",
+  "scope": "E13 full defect-packet non-sufficiency: the exact source triples 111 and 000 have equal signed delta, NGD, PGD, ZDR and EGD fields, while both local and global verdicts differ. All five source leaf statements and the published root are retained; four leaf proof terms and the root are reused verbatim after LF normalization. One finite proof is adapted constructively; the complete original leaf and its E12 quotient prerequisites are preserved and replayed historically. Full-packet/delta/kind bridges reuse current Omega delta_not_determine_local, delta_not_determine_global and kind_eq_iff_delta_eq; named-witness transport keeps both inequalities. Source and Omega no-factor theorems exclude any packet-to-Bool readout recovering either verdict on all eight traces. Sixteen active declarations are checked: fifteen axiom-free and one using only propext. Rust checks all 64 ordered pairs, the six diagnostic collisions, all eight Boolean readouts on the three legal packet values, and rejects malformed packets. The source theorem named local_pass_count is an individual Boolean-verdict claim, not a general list-count or empirical sufficiency theorem. Published papers remain unchanged; no LGGR deletion or complete publication migration is certified.",
+  "results": {
+    "lean_census": {
+      "theorems": 16,
+      "axiom_free_theorems": 15,
+      "actual_axioms": [
+        "propext"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 5,
+      "leaf_proof_terms_reused_verbatim": 4,
+      "source_definitions_retained": true,
+      "root_delegation_retained": true,
+      "active_leaf_proof_terms_replaced": 1,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 6,
+      "axiom_free": 4,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9117/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "carrier_points": 8,
+      "ordered_pairs": 64,
+      "packet_equal_pairs": 26,
+      "diagnostic_collisions": 6,
+      "boolean_packet_readouts": 8,
+      "readouts_recovering_local": 0,
+      "readouts_recovering_global": 0,
+      "packet_admission_cases": 4096,
+      "legal_packets": 3,
+      "corrupted_tables_rejected": 18,
+      "actual_lean_execution": true,
+      "tests_passed": 4,
+      "record": "dag/derivations/09_information/der_9117/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 16,
+      "original_compiles": true,
+      "receipt": "PENDING"
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9117/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted GitHub Actions (repository uses local gates)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; local-gate launcher unavailable in this workspace.",
+  "remote_import_semantics": "Remote branch verification will be recorded in LGGR after publication; this validation does not assert main integration.",
+  "repaired_attempts": [
+    "Initial harness file extraction omitted the ignored actual Lean test; test registration was corrected before the successful four-test run with --include-ignored.",
+    "Initial mutation-test link failed because the chosen temporary directory did not exist. Created the exact ignored .lake/tmp directory and reran; all four tests passed.",
+    "Author review found three existential mutants were true alternative claims with incompatible proof witnesses. Replaced them with false universal claims (refuted by x=y), then reran the original and all sixteen mutation controls.",
+    "The reviewed mutation rerun encountered a transient disk-space error and left an incomplete log; it was not accepted. The already-built test binary was rerun to completion: four tests passed, including all sixteen reviewed mutants."
+  ],
+  "executed_commands": [],
+  "execution_log_sha256": {}
+}

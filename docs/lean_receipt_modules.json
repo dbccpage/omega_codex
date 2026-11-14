@@ -3950,6 +3950,18 @@
         "WitnessedDifference.LggrILocalQuotient"
       ],
       "receipt": "dag/derivations/09_information/der_9116/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIPacketInsufficiency",
+      "namespace": "WitnessedDifference.LggrIPacketInsufficiency.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIDiagnosticQuotient"
+      ],
+      "receipt": "dag/derivations/09_information/der_9117/evidence/lean.json"
     }
   ]
 }

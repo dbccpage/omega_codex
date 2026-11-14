@@ -1,0 +1,10 @@
+'E13LegacyProofAudit.diagnostic_dashboard_zero_implies_defect_packet_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E13LegacyProofAudit.defect_packet_eq_does_not_imply_diagnostic_dashboard_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E13LegacyProofAudit.same_defect_packet_can_have_different_local_and_global_verdicts' does not depend on any axioms
+'E13LegacyProofAudit.defect_packet_does_not_determine_local_pass_count' does not depend on any axioms
+'E13LegacyProofAudit.defect_packet_does_not_determine_global_verdict' does not depend on any axioms
+'E13LegacyProofAudit.E13_defect_packet_non_sufficiency' does not depend on any axioms

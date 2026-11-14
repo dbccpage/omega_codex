@@ -4274,6 +4274,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy remains outside the exact quotient statement.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs."
+    },
+    "DER-9117": {
+      "soundness": "Author review; no independent second review asserted. All source claims and the exact 111/000 witness retain full packet equality and both verdict inequalities.",
+      "prose_vs_code": "Four source leaf proof terms and the root are unchanged. One exact-statement proof is made constructive. Original proof context is replayed with its actual axiom census.",
+      "boundaries_assumptions": "Supplied Boolean verdicts; the misleading local_pass_count name denotes a single-triple Boolean, not general aggregate counts. No claim of evaluator adequacy or physical execution.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact obstruction.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21375,6 +21384,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs."
+      ]
+    },
+    "DER-9117": {
+      "id": "DER-9117",
+      "code": "LGGR-I-E13-PACKET-INSUFFICIENCY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E13: full defect packet does not determine either verdict",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 16,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_packet_insufficiency.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs."
       ]
     }
   }
