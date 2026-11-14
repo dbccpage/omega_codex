@@ -197,5 +197,24 @@
       "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g07 -p checks_g09 --test test_derivation_dag --test test_dag_scope_counts --test test_tripartite_correspondence_audit --test test_test_gap_catalog",
       "exit_code": 0
     }
-  ]
+  ],
+  "execution_log_sha256": {
+    "e11-numeric.log": "260ccfc3fb87c89b32851693e7db67fa15ffa8f17b488492540babedabea9657",
+    "e11-mutations.log": "ab1a1191435861fde0c21d03548efb3804db660d1e3cd4f0b88a6746fe567f4d",
+    "e11-historical-final.log": "dc8e1507781aee2fc2aeb2711b025a873e2569579d06eec0823e599bc5e7e2ff",
+    "e11-lake-full.log": "b2e0d7d01f47197523947c47cabc922e628ee4432c6bf9c80e406da00defdf11",
+    "e11-receipt-verify.log": "18eacfc795bdfd4231d164ba961fea1ce21839feda2864adc97366525af12138",
+    "e11-gated-execution.log": "4a7a54a399471443ef81d12e9f26b4f6b0c7ae7b5ac68720278c464578679442",
+    "e11-dag-validator.log": "f9647e2d616587326d76c8ddddfa42daa654129504ee0de57e63c81d9c357c28",
+    "e11-audit.log": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+    "e11-gap-catalog.log": "2e12186a842c3011bdbe4ea0db2bce443640c6e95ef00aeca10b70ade8225517",
+    "e11-final-regressions.log": "14a3c4fb227bc37a18923a0c00800b314d59ddc4b4fd10db401a1b7deb482fce",
+    "e11-atlas-check.log": "af2c90de7052aeda30b05b5ee8bf3b84c25ae9d85689956c855f2f8d1994acc6",
+    "e11-gate-rust_workspace_build.log": "cb9dc19a9e2a7da3fd7debaf9ffa7ebb7202d8a2cf4a0e8853e6c378d54900bc",
+    "e11-gate-fisher_compile.log": "63b0df78212c54435e7f7f30362d7aa47ef1f7eea86c288cd17300808e385b2f",
+    "e11-gate-autop_s1.log": "bef23dcd08a31e33174b63ce9626a465696474390dacfd60c454044487629f0a",
+    "e11-gate-autop_s2.log": "35d5cb80c3c325e67c249d89f13df0916523eab713cf729872b335e1c93cafa3",
+    "e11-gate-autop_s3.log": "4514888291e7220c6107978c29b2ea5929268f6b0defc6e91203d5a0749c9b13",
+    "e11-gate-atpu_s4.log": "64e6ca13d0cdbdfb2e1fc129957fd794e23372dd1909667736c7f70e7737404f"
+  }
 }
