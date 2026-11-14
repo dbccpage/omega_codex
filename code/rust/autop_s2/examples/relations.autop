@@ -1,0 +1,20 @@
+profile omega.finite.v1
+record Pair { x: Nat64, y: Nat64 }
+record X { x: Nat64 }
+record Joined { x: Nat64, left: Nat64, right: Nat64 }
+record Stats { count: Nat64, sum: Nat64, first: Option<Pair> }
+relation Keyed: Pair key(x);
+
+fn selection(a: Relation<Pair>) -> Relation<Pair> = from r in a where r.x == 1 select r;
+fn projection(a: Relation<Pair>) -> Relation<X> = from r in a select X { x: r.x };
+fn joined(a: Relation<Pair>, b: Relation<Pair>) -> Relation<Joined> =
+    from l in a join r in b on l.x == r.x select Joined { x: l.x, left: l.y, right: r.y };
+fn united(a: Relation<Pair>, b: Relation<Pair>) -> Relation<Pair> = union(a,b);
+fn stats(a: Relation<Pair>) -> Stats = Stats {
+    count: count(a), sum: sum r in a of r.y,
+    first: choose_min r in a by (r.y, r.x)
+};
+fn ambiguous(a: Relation<Pair>) -> Option<Pair> = choose_min r in a by (r.y);
+fn keyed(a: Keyed) -> Keyed = a;
+fn keyed_return(a: Relation<Pair>) -> Keyed = a;
+fn defaults(a: Relation<Pair>) -> Pair = unwrap_or(choose_min r in a by (r.y,r.x), Pair {x:0,y:0});
