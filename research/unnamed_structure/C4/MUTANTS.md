@@ -1,8 +1,8 @@
 # C4 statement mutations
 
-Lean 4.33.0 compiled all 18 refutations in [Mutants.lean](Mutants.lean).
+Lean 4.33.0 compiled all 19 refutations in [Mutants.lean](Mutants.lean).
 Assigning all the original theorems to the corresponding `Mnn` types in a scratch
-file returned exit 1 with exactly 18 type mismatches.
+file returned exit 1 with exactly 19 type mismatches.
 
 | Mutant | Original | False amendment and witness |
 |---|---|---|
@@ -24,3 +24,4 @@ file returned exit 1 with exactly 18 type mismatches.
 | M16 | two_pair_presheaf_glues | Add a second overlap with conflicting restriction. |
 | M17 | specker_no_section | Keep the triangle and replace every restriction with identity, then assert nonexistence again. |
 | M18 | specker_no_nonnegative_extension | Drop nonnegativity. DER-116 gives the signed extension. |
+| M19 | two_binary_tables_glue | Drop overlap-marginal agreement. The zero left table and all-one right table cannot be marginals of the same joint table. |
