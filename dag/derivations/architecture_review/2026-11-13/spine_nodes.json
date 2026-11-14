@@ -1327,6 +1327,108 @@
         }
       ],
       "remaining": "Bind the supplied transition, report and comparison to actual events. To use the quotient, prove equivalence and report constancy. To use linear sensing, bind both exact maps and their intended repair action."
+    },
+    "signed_projection_and_parity_review": {
+      "status": "VERIFIED_FINITE",
+      "evidence_tag": "ran",
+      "point_mass_projection": {
+        "output": [
+          "3/4",
+          "1/4",
+          "1/4",
+          "-1/4"
+        ],
+        "rust_inputs": 4,
+        "lean_axioms": [],
+        "status": "REFUTED",
+        "claim_refuted": "The signed four-state projection preserves the probability simplex."
+      },
+      "bell_noisy_pr": {
+        "noise_and_fraction": [
+          [
+            0,
+            1,
+            0,
+            16
+          ],
+          [
+            1,
+            4,
+            32,
+            64
+          ],
+          [
+            1,
+            2,
+            32,
+            32
+          ],
+          [
+            3,
+            4,
+            64,
+            64
+          ],
+          [
+            1,
+            1,
+            16,
+            16
+          ]
+        ],
+        "encoding": [
+          "noise_numerator",
+          "noise_denominator",
+          "fraction_numerator",
+          "fraction_denominator"
+        ],
+        "lean_parity_axioms": [],
+        "scope": "Exact weights and upper bounds checked for five rational noise values. No pinned LP suites were executed."
+      },
+      "sources": [
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "checks/independent/foc035_observer_presheaf.py",
+          "blob": "530d9dfcda31e41f36369afadc337c2440f2a7af",
+          "line": 54
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "checks/independent/foc035_observer_presheaf.py",
+          "blob": "530d9dfcda31e41f36369afadc337c2440f2a7af",
+          "line": 93
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_sheaf_theory/empirical_presheaf.rs",
+          "blob": "20c4f655cacfb478d45ab829ed8901a1125bb794",
+          "line": 302
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/tests/engine_sheaf_theory/empirical_presheaf.rs",
+          "blob": "b1601da80ea22ed80e1cf5bb0cf0678002882533",
+          "line": 302
+        },
+        {
+          "repo": "19L57G1",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/x300_observer_information/information.py",
+          "blob": "767c78e365e7d29156e5bb68f56626cbd5ada5fc",
+          "line": 247
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "code/rust/src/lib.rs",
+          "blob": "59fe865715427baa000b583351eba3d3bd193d3c",
+          "line": 382
+        }
+      ]
     }
   },
   {
@@ -1493,6 +1595,74 @@
         "line": 377
       },
       "remaining": "Formalize and bind the critical-cell transfer if a runtime claim uses it. Independently authenticate actual observations and distinguish model-input bounds from mathematical infeasibility."
+    },
+    "action_target_observation_review": {
+      "status": "VERIFIED_FINITE",
+      "evidence_tag": "ran",
+      "action_sets": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "c"
+        ]
+      ],
+      "root_costs": [
+        1,
+        10,
+        11,
+        11
+      ],
+      "identity_root_minimum": 11,
+      "lean_pairwise_obstruction_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "Direct enumeration of strictly refining binary trees for the three-state pinned fixture, with an exact allowed-action intersection at each leaf. Full native planner was read.",
+      "missing_edge": "The scalar target recurrence stops at target constancy. An action-sets version must use common allowed actions as its terminal predicate and prove its refinement to the host wire.",
+      "sources": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_cognitive_operations/tests/test_action_observation_native.py",
+          "blob": "5a4aba8e3be8ccb7b2d50056ba0b61dc44be7f64",
+          "line": 27
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_cognitive_operations/tests/test_action_observation_native.py",
+          "blob": "5a4aba8e3be8ccb7b2d50056ba0b61dc44be7f64",
+          "line": 91
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/action_observation.rs",
+          "blob": "587c81c931859f5b9575a49fa1fbaf62822661ce",
+          "line": 122
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/action_observation.rs",
+          "blob": "587c81c931859f5b9575a49fa1fbaf62822661ce",
+          "line": 149
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/action_observation.rs",
+          "blob": "587c81c931859f5b9575a49fa1fbaf62822661ce",
+          "line": 219
+        }
+      ]
     }
   },
   {
