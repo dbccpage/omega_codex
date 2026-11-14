@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 538 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T09:03:37.704959+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 539 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T20:18:19.445990+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 538 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 539 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,17 +133,17 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 538,
-    "perfected_nodes": 431,
+    "total_nodes_audited": 539,
+    "perfected_nodes": 432,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 101,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2348,
-    "total_missing_integration_tests": 1875,
-    "total_missing_end_to_end_tests": 1845,
-    "total_missing_mutation_tests": 1955,
-    "total_missing_test_items": 8023,
+    "total_missing_unit_tests": 2350,
+    "total_missing_integration_tests": 1877,
+    "total_missing_end_to_end_tests": 1847,
+    "total_missing_mutation_tests": 1957,
+    "total_missing_test_items": 8031,
     "existing_tests_with_sufficient_execution_evidence": 31,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
@@ -34181,6 +34181,60 @@
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Live admission and Woland run replay remain outside this slice.",
         "[Adversary 2 - Mechanization] Live Woland admission and replay remain outside this slice."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] No separate mutation run is recorded.",
+        "[Adversary 2 - Mechanization] No separate mutation run is recorded."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-371": {
+      "id": "DER-371",
+      "code": "WOLAND-SELECTED-RECHECK-VERDICT",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Woland verdict from the selected recheck",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The newest eligible pair determines the verdict under the supplied replay and receipt data.",
+        "prose_vs_code": "Rust exercises one original acceptance and two successors, including stale and blocked status precedence.",
+        "boundaries_and_assumptions": "The model takes a producer, effective acceptance, receipt binding result and final manifest as inputs."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The newest eligible pair determines the verdict under the supplied replay and receipt data....",
+        "Prose vs code gap: Rust exercises one original acceptance and two successors, including stale and blocked status precedence....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Detailed binding mismatch field names are outside this fixture.",
+        "[Adversary 2 - Mechanization] Field-specific binding diagnostics are outside the fixture."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] The model takes live admission and replay as inputs.",
+        "[Adversary 2 - Mechanization] A producer and admitted acceptance and replay data are premises."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Live Woland execution remains outside this slice.",
+        "[Adversary 2 - Mechanization] Live Woland runtime replay remains outside the slice."
       ],
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] No separate mutation run is recorded.",
