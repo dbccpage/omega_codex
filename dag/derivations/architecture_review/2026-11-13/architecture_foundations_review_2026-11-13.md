@@ -1736,6 +1736,109 @@ flowchart LR
 
 [read] The nearby stage receipt derives its progress flag from five supplied counters and replays scheduler transitions over the supplied records. [inferred] That replay checks consistency relative to those inputs. A claim that a concrete run made measured descent still needs checked evidence for the positive progress coordinate. [Python progress](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/domain/evaluation.py#L216) [Native progress](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/stage/run.rs#L33) [Scheduler replay](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/stage/receipt_replay.rs#L310)
 
+### Recorded rows and domain coverage
+
+[read] Woland has two WAL decision methods. The first groups canonical value strings by constant name and omits inconsistent names from the result map. The second groups target strings by report projection and omits mixed fibers. Constant claims carry layer and source-path strings. Query rows carry a state ID, report projection and target. These methods decide over the rows presented to them. At the pin, a Git search for calls to these methods in the Woland Python and Rust trees found the local Rust test call sites. [Constant records](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/gluing_wal.rs#L25) [Query records](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/gluing_wal.rs#L33) [Constant agreement](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/gluing_wal.rs#L367) [Report factorization](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/gluing_wal.rs#L405) [Existing caller fixture](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/gluing_wal.rs#L449)
+
+[ran] Rust 1.99.0 compiled the two unchanged method bodies with their record fields into a scratch test. It enumerated all 1,365 row sequences of length zero through five over two keys and two values. Four assertions per sequence compared both statuses and both output maps with set-based and pairwise oracles. A separate test saw Compatible and Factorable on an empty ledger. Adding a previously unrecorded state changed a factorable report into a collision and retained the uncontested report key. Both tests passed.
+
+[inferred] For factorization, the finite Rust readout represents the realized image of the recorded rows. To apply Codex’s decoder theorem to all task states, bind the report and target to the frozen task and establish either full coverage or a separate completeness argument. For constant gluing, first bind constant names to actual overlap elements and verify that each local report supplies a function on its declared part of the cover. This would establish agreement on that cover. A claim about the task still needs a sound target checker. The WAL test above isolates method semantics from persistence and from the teamwork route. [Realized-image decoder](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37) [Overlap compatibility](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L179)
+
+<details>
+<summary>Rust replay instructions</summary>
+
+[ran] Concatenate the import below, source lines 24–81 with only the Serde derives removed, the scratch ledger and an impl containing source lines 367–441, then the test listing. The resulting LF source SHA-256 is b3c1421285e11a3f3facf22c867ed55cc9264b2ad1f781369096f6ce97e77fa2. Run `rustc --edition=2021 --test wal_probe.rs -o wal_probe.exe` and `wal_probe.exe --nocapture`. Both commands exited zero. [Records and outcomes](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/gluing_wal.rs#L24) [Method bodies](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/gluing_wal.rs#L367)
+
+```rust
+use std::collections::{BTreeMap, BTreeSet};
+
+struct WalGluingLedger {
+    constant_claims: Vec<ConstantClaimRecord>,
+    query_observations: Vec<QueryObservationRecord>,
+}
+```
+
+```rust
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn ledger() -> WalGluingLedger {
+        WalGluingLedger { constant_claims: Vec::new(), query_observations: Vec::new() }
+    }
+
+    #[test]
+    fn compare_pinned_decisions_with_pairwise_oracles() {
+        let mut cases = 0;
+        for n in 0..=5 {
+            for code in 0..4usize.pow(n) {
+                let mut input = ledger();
+                let mut code = code;
+                for i in 0..n {
+                    let (key, val) = ((code % 4) / 2, code % 2);
+                    code /= 4;
+                    input.constant_claims.push(ConstantClaimRecord {
+                        layer: format!("layer-{i}"), constant_name: key.to_string(),
+                        canonical_value: val.to_string(), source_path: format!("source-{i}"),
+                    });
+                    input.query_observations.push(QueryObservationRecord {
+                        state_id: format!("state-{i}"),
+                        report_projection: key.to_string(), query_target: val.to_string(),
+                    });
+                }
+                let g = input.check_presheaf_gluing();
+                let q = input.check_report_query_factorization();
+                let mut expected_map = BTreeMap::new();
+                let mut conflict = false;
+                for key in ["0", "1"] {
+                    let values: BTreeSet<_> = input.constant_claims.iter()
+                        .filter(|c| c.constant_name == key)
+                        .map(|c| c.canonical_value.as_str()).collect();
+                    conflict |= values.len() > 1;
+                    if values.len() == 1 {
+                        expected_map.insert(key.to_owned(), values.into_iter().next().unwrap().to_owned());
+                    }
+                }
+                let collision = input.query_observations.iter().enumerate().any(|(i, a)|
+                    input.query_observations[i + 1..].iter().any(|b|
+                        a.report_projection == b.report_projection && a.query_target != b.query_target));
+                assert_eq!(g.status == GluingStatus::Obstruction, conflict);
+                assert_eq!(q.status == FactorizationStatus::Collision, collision);
+                assert_eq!(g.glued_constants, expected_map);
+                assert_eq!(q.readout_map, expected_map);
+                cases += 1;
+            }
+        }
+        assert_eq!(cases, 1_365);
+        println!("{cases} row sequences and 5460 status/map comparisons");
+    }
+
+    #[test]
+    fn append_unseen_state_and_retain_uncontested_key() {
+        let mut input = ledger();
+        assert_eq!(input.check_presheaf_gluing().status, GluingStatus::Compatible);
+        assert_eq!(input.check_report_query_factorization().status, FactorizationStatus::Factorable);
+        for (state, key, value) in [("x", "r", "pass"), ("y", "s", "pass")] {
+            input.query_observations.push(QueryObservationRecord {
+                state_id: state.into(), report_projection: key.into(), query_target: value.into(),
+            });
+        }
+        assert_eq!(input.check_report_query_factorization().status, FactorizationStatus::Factorable);
+        input.query_observations.push(QueryObservationRecord {
+            state_id: "z".into(), report_projection: "r".into(), query_target: "fail".into(),
+        });
+        let q = input.check_report_query_factorization();
+        assert_eq!(q.status, FactorizationStatus::Collision);
+        assert_eq!(q.readout_map, BTreeMap::from([(String::from("s"), String::from("pass"))]));
+        assert_eq!(q.collisions[0].first_state_id, "x");
+        assert_eq!(q.collisions[0].second_state_id, "z");
+    }
+}
+```
+
+</details>
+
 ## Appendix D. Falsifiable endpoints
 
 [read] The earlier review records 8/8 for both arms, about 14× output tokens and 40× wall time. The original paired run data were unavailable in this review. The PFP offline ablation uses a fixed repair map and shows a delivered-outcome benefit from public checks plus one repair. EIS and PCIV leave delivered correctness counts unchanged on those cases. Some token counts differ. The earlier RSI report finds all false accepts in its out-of-model stratum and no gain from letting an agent decide on the same evidence in its L-B comparison. These are baseline controls. H2's proposed improvement depends on a check that can detect an out-of-model or stale witness within the shared budget. Whether one exists in each chosen task is OPEN. Prior review, line 13. [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:63](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:91](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L91) [LGGR@0b026fac:experiments/lggr_rsi_swarm/REPORT.md:10](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L10)
@@ -1974,6 +2077,8 @@ fn main() {
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] Rust 1.99.0 passed two tests of the pinned WAL methods, including 5,460 comparisons and a missing-state collision control. See the [replay and coverage argument](#recorded-rows-and-domain-coverage).
 
 - [ran] The pinned overlapping-window source audit used Lean 4.35.0 and Rust 1.99.0 in scratch. Lean accepted five comparison declarations after correcting the marginal-statistics argument. Rust ran eight existing local-observation tests. The [crosswalk](#semantic-crosswalk-for-three-window-obstructions) records the exact commands, listings and scope.
 

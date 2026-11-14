@@ -22110,6 +22110,18 @@
         }
       ],
       "missing_edge": "Construct the seat cover and restrictions and check every required overlap on the current artifact. Show that the bound host predicate implies the target on its admitted domain. A separate verified grant is required for standing."
+    },
+    "wal_row_replay": {
+      "evidence_tag": "ran",
+      "status": "VERIFIED_FINITE",
+      "source": "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_woland/src/gluing_wal.rs:367",
+      "git_blob": "dbe1525563669c52ef3a46e4766cf9fafe24ff36",
+      "scratch_sha256": "b3c1421285e11a3f3facf22c867ed55cc9264b2ad1f781369096f6ce97e77fa2",
+      "row_sequences": 1365,
+      "status_and_map_comparisons": 5460,
+      "tests_passed": 2,
+      "scope": "Two extracted decision methods. WAL I/O and the runtime call path are outside this test.",
+      "missing_edge": "Bind carrier, report and target to the frozen task and prove coverage or completeness. Bind constant names to actual overlap elements and evaluate the joint target."
     }
   },
   {
