@@ -125,6 +125,8 @@ The [Woland retained gate batch audit](../dag/derivations/architecture_review/20
 
 The [fresh Woland predicate replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#fresh-replay-of-woland-gate-predicates) compares 123 catalogs, 1,517 predicates and 410 transition targets against two pinned Rust builds.
 
+The [scholarly metadata audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#scholarly-metadata-and-package-identity) adds a citation and package crosswalk with 20 cross-repository title groups.
+
 ## Woland verdict from the selected recheck
 
 [DER-371](atlas_claim_ledger.md#der-371) connects historical replay selection to the verdict for the effective acceptance. The seven Lean theorems and seven Rust tests have source-bound receipts. The Atlas and ledger cover 539 nodes.

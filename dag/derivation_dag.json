@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "7240148e4328ff5e77b1d25c7672bba02197b5f0e708c4dbd0db21931ebf5741"
+          "sha256": "38d8bc38017cb94a6a019e9c8671af91a1f26834b5fe205b26dda76b341912c8"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,9 +29,9 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "cb6bd953c22a0083cdb186dd5c4809b03470ed3f7b059149accad81d681ca228",
+          "sha256": "a434ddce7faa37caafd294756d5cfa9dcc4df106b9aaff01ad0793acb0707fe1",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "e51cd888fe8f48576618ab495a500d9b608c78e59cbd726aa938bf574518e50a"
+          "uncompressed_sha256": "31df7ff403f311e5bb2172ea0637596e5f81a12fc1b152ec44adb1919e3fa26c"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
@@ -57,12 +57,17 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_predicate_replay/receipt.json",
           "sha256": "b58b6dda109eab4654d2d3085582b64a7ca0817b52d282449d8649a8b0a5f178"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/scholarly_metadata/receipt.json",
+          "sha256": "09a5e04f1af15af4a274e623889e15be28b0017d1aa03ecde65e221e8acfa825"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1474,
+        "inventory_records": 1475,
+        "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
         "unreviewed_blob_pairs": 0,
