@@ -2195,6 +2195,65 @@ import Core
 
 [inferred] Codex owns its registered reconstruction, and TFQ owns its native claim and imports. Keep the archive source pins alongside the live links. Publish generated bindings only for checked theorem or contract correspondences.
 
+### Pointed initiality and TFQ claim aliases
+
+[read] The sealed Genesis theorem gives an edge-preserving map from Bool into any supplied relation with a witnessed pair (a, b), and every function taking the same endpoint values agrees with it pointwise. The bundled theorem uses a pointed relation morphism and proves uniqueness in that category. Codex DER-102 reconstructs the bundled theorem, including a one-point reflexive target where the unique map identifies both endpoints. Irreflexivity suffices for injectivity. For this map the exact condition is a ≠ b, so a target can have loops at other points and still receive an injective map. [Genesis pointwise theorem](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/lean4/Derivation/PrimDiff.lean#L123) [Genesis bundled theorem](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/lean4/Derivation/PrimitiveCats.lean#L156) [DER-102](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivations/01_pregenesis/der_102_pointed_initiality.md#L73) [Codex injectivity proof](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PointedInitiality.lean#L196)
+
+[ran] The Codex Genesis archive and PFP Paper 011 contain both exact Genesis blobs. TFQ adds a nine-line header to each file and rewrites PrimitiveCats' import to its local namespace. After removing that header, undoing the import rewrite and normalizing line endings, both ordered sources match Genesis. At each owning pin, Lean gave no axioms for irrefl_witness_ne and Quot.sound for bundled d2_initial and d2_initial_irrefl. PrimDiff.D2_initial_pointed uses no axioms under Lean 4.33.0 and uses propext under Lean 4.35.0. Running each source under the other toolchain reproduced the toolchain-specific result. [PFP bundled export](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PrimitiveCats.lean#L156) [Codex archive](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimDiff.lean#L123) [TFQ import](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean#L132)
+
+[ran] Lean 4.33.0 replayed DER-102's d2_initial and its one-point collapse fixture with Quot.sound, and d2_map_injective with no axioms. The same-capitalization declaration in Codex TorsorAndOperations carries propext. It assumes a Boolean irreflexive relation and gives an injective edge-preserving map. Its conclusion omits endpoint equalities and uniqueness. The corresponding DER-02 Rust check searches for an injective preserving map without filtering on the witnessed endpoint values. [Codex bundled theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PointedInitiality.lean#L160) [Collapse fixture](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PointedInitiality.lean#L190) [DER-02 theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/TorsorAndOperations.lean#L66) [DER-02 check](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/distinction.rs#L267)
+
+[ran] The DER-102 Rust driver enumerated every relation bitmask and designated asserted pair on carriers of one to three points. It checked the actual Codex morphism census against direct enumeration of both endpoint values for all 2,337 pointed targets. Every target received the unique map. It was injective in 1,552 cases, including 1,356 targets with a loop. The other 785 targets had coincident endpoints. The spine now links the code that enumerates the morphisms and the registered DER-102 test. [Rust enumeration](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/floor.rs#L270) [Registered Rust test](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/tests/spine/floor.rs#L1321)
+
+[read] TFQ-0455 and PGW-D2-INITIAL-POINTED cite the pointwise import and the endpoint-inequality lemma. The latter supplies the injectivity corollary once the Boolean cases are taken. TFQ's local evidence record counts no Rust test for this node. Its three incoming alias rows use the trunk claim respectively as an anchor for a directed cut, a symmetric link, and a two-element carrier. Those rows add topics beyond the imported theorem: the boundary sign identity, symmetry of the local S2 fixture, and a delta-support partition claim. The source notes distinguish those topics from what PGW-D2-INITIAL-POINTED establishes. The Institutions paper uses bundled initiality as a comparison for its proposed rigid-bridge statement. The matching Anomalon and PFP guidance describes the pointed theorem and a separate tagging procedure. [TFQ node and local evidence](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/docs/evidence/nodes/PGW-D2-INITIAL-POINTED.md#L16) [TFQ alias rows](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L338) [Third alias](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L470) [Institutions comparison](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/007_mathematics_without_a_human_container/README.md#L201) [Anomalon guidance](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/skills/techne-documentation-manager/references/rule_details/genesis/rl_genesis_and_sn_architecture_discipline_01.md#L36) [PFP guidance](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/skills/techne-documentation-manager/references/rule_details/genesis/rl_genesis_and_sn_architecture_discipline_01.md#L36)
+
+[ran] In the pinned TFQ registry, all 90 declared alias edges resolve to 71 targets. The 70 JSONL source IDs each resolve to one exact row. Of 20 Markdown entries, eight have an exact identifier token under the recorded scan. The remaining twelve are recorded with their corpus and target and need a section-level source match. Resolving an alias establishes ledger custody. The pointed family shows why checking shared mathematical statements also needs the source hypotheses and conclusion. [TFQ alias registry](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L274)
+
+[inferred] Keep the Genesis proof with its sealed source. Codex owns DER-102 and its finite executable mirror. PFP's historical proof export remains a citation source, while TFQ owns its checked import and its paper alias assignments. Pin any regenerated proof export to the source revision and Lean version so an axiom delta is explicit.
+
+<details>
+<summary>Scoped replay</summary>
+
+[ran] Node v25.3.0 used git show at the pins. Within separate scratch module roots, build the Genesis and TFQ PrimDiff and PrimitiveCats modules in that order with lean -o, then query the two theorem names and the two corollaries listed above with #print axioms. Use Lean 4.33.0 for Genesis and Codex and Lean 4.35.0 for TFQ. The two unbundled cross-toolchain probes append the axiom queries to each unchanged PrimDiff source. Codex compiled PrimitiveDifference, MirrorNonIdentification, TorsorAndOperations and PointedInitiality. All scoped Lean calls exited zero.
+
+[ran] Save the pinned Codex floor module as floor.rs and the listing as pointed.rs. Rust 1.99.0 built it with rustc --edition=2021 -O -A dead_code pointed.rs -o pointed.exe. The independent census corrected a hand-entered expected count after the first scratch execution. The final compile and execution exited zero.
+
+```rust
+mod floor;
+
+use floor::{der_102, homs, Ptd, Rel};
+
+fn main() {
+    let source = der_102::d2();
+    let mut total = 0;
+    let mut coalescing = 0;
+    let mut with_other_edges = 0;
+    for size in 1..=3 {
+        for mask in 0usize..(1 << (size * size)) {
+            let edges: Vec<_> = (0..size).flat_map(|a| (0..size).map(move |b| (a, b)))
+                .filter(|&(a, b)| mask & (1 << (a * size + b)) != 0).collect();
+            for &(a, b) in &edges {
+                let target = Ptd::new(Rel::from_pairs(size, &edges), a, b).unwrap();
+                let all_maps: Vec<_> = (0..size)
+                    .flat_map(|u| (0..size).map(move |v| (u, v)))
+                    .filter(|&(u, v)| u == a && v == b && edges.contains(&(u, v)))
+                    .map(|(u, v)| vec![u, v]).collect();
+                assert_eq!(homs(&source, &target), all_maps);
+                assert_eq!(der_102::d2_canonical_map(&target), all_maps[0]);
+                assert_eq!(all_maps.len(), 1);
+                total += 1;
+                coalescing += usize::from(a == b);
+                with_other_edges += usize::from(a != b && edges.iter().any(|&(x, y)| x == y));
+            }
+        }
+    }
+    assert_eq!((total, coalescing, with_other_edges), (2337, 785, 1552 - (2 * 2 + 6 * 32)));
+    println!("pointings={total} collapsed={coalescing} injective={} injective_with_target_loops={with_other_edges}", total-coalescing);
+}
+```
+
+</details>
+
 ### Scholarly metadata and package identity
 
 [ran] At the seven review pins, a filename census found 21 tracked `CITATION.cff` files and 109 tracked `.zenodo.json` or `zenodo_metadata.json` files. Twelve CFF files supplied eight distinct top-level DOI strings. Three DOI strings crossed repository boundaries. All corresponding CFF bytes matched within each group. The finite graph proposal and observer-relative control papers occur in PFP and LGGR. The conditional density-lift paper occurs in LGGR, Codex and TFQ. [Proposal citation](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/CITATION.cff#L10) [Observer citation](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/019_observer_robust_control_of_obstruction_diagnostics/CITATION.cff#L10) [Density lift citation](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/009_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff#L10)

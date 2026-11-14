@@ -147,7 +147,8 @@
       }
     ],
     "code_ref": [
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp_genesis_bridges/primitive_floor.rs:9"
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/floor.rs:270",
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/tests/spine/floor.rs:1321"
     ],
     "depends_on": [
       "PRIMITIVE_DIFFERENCE"
@@ -157,8 +158,31 @@
     "definition_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/codex/01_floor.md:87"
     ],
+    "pointed_initiality_aliases": {
+      "evidence_tag": "ran",
+      "report_anchor": "pointed-initiality-and-tfq-claim-aliases",
+      "genesis_source": "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:lean4/Derivation/PrimDiff.lean:123",
+      "tfq_import": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean:132",
+      "tfq_aliases": [
+        "FSP-DERIV-003",
+        "FSP-DERIV-004",
+        "MUB6-DERIV-006"
+      ],
+      "unbundled_axioms_by_toolchain": {
+        "4.33.0": [],
+        "4.35.0": [
+          "propext"
+        ]
+      },
+      "registered_rust_census": {
+        "pointed_targets": 2337,
+        "collapsed": 785,
+        "injective": 1552,
+        "injective_with_target_loops": 1356
+      }
+    },
     "hypotheses": [
-      "Supplied directed edge and pointed morphism class. Irreflexivity of a target is needed for its induced map to be injective."
+      "Supplied directed edge and pointed morphism class. The canonical map is injective exactly when the designated endpoints differ. Target irreflexivity suffices."
     ]
   },
   {
