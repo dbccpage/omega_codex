@@ -66,7 +66,66 @@
     ],
     "hypotheses": [
       "Host equality and a relation are supplied. Irreflexivity is a premise of the forward implication. Symmetry S2 is an independent admission."
-    ]
+    ],
+    "legacy_quotient_correspondence": {
+      "statement": "For the supplied PrimitiveDifference P, a factor on pairs of quotient classes reconstructs δ exactly iff P.DeltaCongruent.",
+      "scope": "Legacy quotient theorem beside the Omega Codex relation-soundness results.",
+      "shared_source": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "lean4/PrimitiveDifference.lean",
+          "blob": "3f4db9ff70f70f2647a0a43c7ceb0d0daaff4d3b",
+          "line": 102
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "lean4/PrimitiveDifference.lean",
+          "blob": "3f4db9ff70f70f2647a0a43c7ceb0d0daaff4d3b",
+          "line": 102
+        }
+      ],
+      "tfq_variant": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/PrimitiveDifference.lean",
+        "blob": "57f06fe7f7f68cc3dd4253d03c87cb8bb4a1b498",
+        "line": 96
+      },
+      "contract_references": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_governance/contracts/contract_canonical_definitions/math/primitive_difference.contract.yaml",
+          "blob": "400d334a7d90c2d4a395d4c3c6ec79d625f9a2da",
+          "line": 65
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/governance/contracts/contract_canonical_definitions/math/primitive_difference.contract.yaml",
+          "blob": "5043a61b79f70b1fa135c48d262122f17171ed31",
+          "line": 65
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_contracts/corpus/contract_canonical_definitions/math/primitive_difference.contract.yaml",
+          "blob": "400d334a7d90c2d4a395d4c3c6ec79d625f9a2da",
+          "line": 65
+        }
+      ],
+      "theorem_names": [
+        "OmegaCore.PrimitiveDifference.deltaFactor_exists_iff_deltaCongruent",
+        "ObstructionCore.PrimitiveDifference.deltaFactor_exists_iff_deltaCongruent"
+      ],
+      "axioms": [
+        "Quot.sound"
+      ],
+      "evidence_tag": "ran",
+      "finding": "The Anomalon and PFP Lean blobs are identical. Lean resolves OmegaCore.PrimitiveDifference in that source and rejects CoreCore.PrimitiveDifference there. The TFQ top-level variant resolves ObstructionCore.PrimitiveDifference. These probes load the named source files in isolation."
+    }
   },
   {
     "id": "POINTED_FLOOR",
