@@ -2738,6 +2738,204 @@
         }
       ],
       "remaining": "Bind the actual task to the encoded theory and goal, and bind the execution receipt to the checked module. These soundness implications do not establish task correspondence or confer authority."
+    },
+    "contract_corpus_export_review": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "ran",
+      "registry_rows": [
+        [
+          0,
+          83,
+          258,
+          341
+        ],
+        [
+          1,
+          83,
+          262,
+          345
+        ],
+        [
+          6,
+          83,
+          262,
+          345
+        ]
+      ],
+      "repo_index": [
+        "Anomalon",
+        "PFP",
+        "LGGR",
+        "Omega Codex",
+        "Institutions",
+        "Genesis",
+        "TFQ"
+      ],
+      "registry_encoding": [
+        "repo_index",
+        "reviewed",
+        "unreconciled",
+        "total"
+      ],
+      "cross_path_rows": [
+        [
+          0,
+          1,
+          333,
+          8,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          334,
+          7,
+          11,
+          334,
+          0
+        ],
+        [
+          1,
+          6,
+          344,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "cross_path_encoding": [
+        "left_repo",
+        "right_repo",
+        "shared_normalized",
+        "left_only",
+        "right_only",
+        "shared_exact_bytes",
+        "status_disagreements"
+      ],
+      "normalized_reviewed_id_overlap": {
+        "anomalon_pfp": 82,
+        "anomalon_tfq": 83
+      },
+      "raw_regime_values": [
+        "branch_u_undecidable",
+        "branch_o_observational",
+        "branch_q_opaque_normalizer",
+        "fence_only",
+        "code_change",
+        "research_claim",
+        "custom_bound",
+        "coda_l1",
+        "coda_regge_mc_4d",
+        "symbol_only",
+        "finite_library"
+      ],
+      "prompt_profile_names": [
+        "prose-regime",
+        "code-diff-regime",
+        "lean4-proof-regime",
+        "hybrid-regime"
+      ],
+      "ddc_golden_chain_rows": [
+        [
+          "broken_hash_chain_run",
+          2,
+          1,
+          1
+        ],
+        [
+          "exact_contraction_run",
+          5,
+          0,
+          0
+        ],
+        [
+          "non_monotonic_repair_run",
+          3,
+          0,
+          0
+        ],
+        [
+          "terminal_absorbing_violation_run",
+          3,
+          0,
+          0
+        ]
+      ],
+      "ddc_golden_encoding": [
+        "fixture",
+        "record_count",
+        "parent_link_differences",
+        "record_hash_differences"
+      ],
+      "sources": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_governance/contracts/documentation/omega_contracts.v1.json",
+          "blob": "cf1d7e12140c78f17827a9a8689e7ed79dc93308",
+          "line": 1
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/governance/contracts/documentation/core_contracts.v1.json",
+          "blob": "8c28e1f0fc8074b737b941888e10cb0c05536ddd",
+          "line": 1
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_contracts/corpus/documentation/engine_contracts.v1.json",
+          "blob": "1edcf85cfc03732ca06dcfcb48bf28fc7e52f96b",
+          "line": 1
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_contracts/build.rs",
+          "blob": "457ea8280c463a642dbd1519944bce819a7f0c84",
+          "line": 84
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_contracts/build.rs",
+          "blob": "fe55f5fdc158251a965b540124cadd4cee6b17df",
+          "line": 64
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_contracts/build.rs",
+          "blob": "804d184dbf154b3722dfca1615c22b22b48ccaf4",
+          "line": 64
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_operad_theory/fixtures/ddc_golden_cases.json",
+          "blob": "daf80b86754351b3a9d45a3e252ed95defd66861",
+          "line": 2
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_pfp/domain/shared_kernel/regime.py",
+          "blob": "2b4785361ad4be218067bcbaf050a1ca70642bf3",
+          "line": 12
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/prompt_artifact.rs",
+          "blob": "c95ce7cb65589006f289a1e08d1c8d898125c7d7",
+          "line": 364
+        }
+      ],
+      "scope": "Pinned populations, hashes and exact selected fixture values. The Rust build gates and protocol generators were read. Cross-repository semantic parity remains open."
     }
   },
   {
