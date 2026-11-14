@@ -275,7 +275,31 @@
     ],
     "hypotheses": [
       "OperatorSpace, pairing, chosen observable, residuals, indexed discrete trajectory and one-step bounds are supplied. Rational executable instances are a narrower carrier."
-    ]
+    ],
+    "weighted_l1_certificate_review": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "statement": "For the supplied finite integer DiscreteLinearSystem, an integer witness in the weight box that annihilates all gauge images and has equal primal and dual value certifies the chosen gauge against every integer gauge.",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:167",
+          "theorem": "ProjectionObstruction.DualWitness.ofBoxCocycle_optimal",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "tool": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+          "source_blob": "56114cce6f68d0731258b59af54ce7efe433098e"
+        }
+      ],
+      "code_ref": [
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp/obstruction.rs:447",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g03/src/cf_negative_mass.rs:523",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp/obstruction.rs:255"
+      ],
+      "scope": "The Rust quotient checker uses exact rationals. The theorem is on the declared integer carrier. The separate standard-LP verifier checks primal feasibility and objective recomputation.",
+      "missing_edge": "State and prove denominator clearing for the same finite rows, weights, transported witness and comparison class, then bind that map to one Rust quotient receipt."
+    }
   },
   {
     "id": "CODA",
@@ -331,9 +355,12 @@
           "propext",
           "Quot.sound"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/axiom_report.txt:52",
-        "signature_excerpt": "theorem repair_refl (R : Submodule K V) (x : V) : RepairEquivalent R x x"
+        "signature_excerpt": "theorem repair_refl (R : Submodule K V) (x : V) : RepairEquivalent R x x",
+        "axiom_output": "'Coda.FOC.repair_refl' depends on axioms: [propext, Quot.sound]",
+        "replay_scope": "Compatibility replay of exact archived source. Used Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. Archive pins Lean 4.34.0-rc1 and Mathlib de5ce8a9a66a4aa68a9bdbb35b63a06d34d9ca11. #check and #print axioms exited 0.",
+        "statement_match": "Matches reflexivity of the repair relation on a supplied submodule. The exact rational runtime correspondence remains open."
       }
     ],
     "code_ref": [
@@ -369,9 +396,12 @@
         "axioms": [
           "Quot.sound"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/axiom_report.txt:35",
-        "signature_excerpt": "theorem certificate_pasting_agrees_with_composite_action\n    {RepA : Type uA} {RepB : Type uB} {RepC : Type uC}\n    {CoreA : Type vA} {CoreB : Type vB} {CoreC : Type vC}\n    {D_A : RepA -> Option CoreA}\n    {D_B : RepB -> Option CoreB}\n    {D_C : RepC -> Option CoreC}\n    {F : RepA -> RepB} {G : RepB -> RepC}\n    (FAction : FiniteCoreAction D_A D_B F)\n    (GAction : FiniteCoreAction D_B D_C G)\n    (GFAction : FiniteCoreAction D_A D_C (fun x => G (F x))) :\n    GFAction.act = (GAction.comp FAction).act"
+        "signature_excerpt": "theorem certificate_pasting_agrees_with_composite_action\n    {RepA : Type uA} {RepB : Type uB} {RepC : Type uC}\n    {CoreA : Type vA} {CoreB : Type vB} {CoreC : Type vC}\n    {D_A : RepA -> Option CoreA}\n    {D_B : RepB -> Option CoreB}\n    {D_C : RepC -> Option CoreC}\n    {F : RepA -> RepB} {G : RepB -> RepC}\n    (FAction : FiniteCoreAction D_A D_B F)\n    (GAction : FiniteCoreAction D_B D_C G)\n    (GFAction : FiniteCoreAction D_A D_C (fun x => G (F x))) :\n    GFAction.act = (GAction.comp FAction).act",
+        "replay_scope": "leanprover/lean4:v4.34.1; 3 exact pinned modules compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
+        "axiom_output": "'CODA_MUR.certificate_pasting_agrees_with_composite_action' depends on axioms: [Quot.sound]",
+        "statement_match": "Matches equality of action maps for the supplied finite-core certificates. Construction or validity of the runtime handoff is a separate obligation."
       }
     ],
     "code_ref": [
@@ -389,7 +419,94 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| MUR | [read] `CODA_MUR.certificate_pasting_agrees_with_composite_action` `[Quot.sound]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/T01CertificatePasting.lean#L79) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/axiom_report.txt#L35) | [read] Composition of supplied finite-core action certificates agrees with the action of a separately supplied composite certificate. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer2_mur.rs#L14) | [inferred] Supply decoders and both transport actions. Prove commutation for one actual runtime handoff; overlap/loss summaries do not encode an arbitrary composite certificate. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/README.md#L1) |"
+    "correspondence_evidence": "| MUR | [read] `CODA_MUR.certificate_pasting_agrees_with_composite_action` `[Quot.sound]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/T01CertificatePasting.lean#L79) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/axiom_report.txt#L35) | [read] Composition of supplied finite-core action certificates agrees with the action of a separately supplied composite certificate. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer2_mur.rs#L14) | [inferred] Supply decoders and both transport actions. Prove commutation for one actual runtime handoff; overlap/loss summaries do not encode an arbitrary composite certificate. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/README.md#L1) |",
+    "strict_completion_boundary_review": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "statement": "The strict presheaf requires correctly ordered composition and agreement of paths with the same endpoints. A caller-selected chain is sufficient only under those hypotheses.",
+      "lean": [
+        {
+          "theorem": "ProjectionObstruction.Presheaf.strict_completion_from_covering_edges",
+          "source": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean",
+            "blob": "1d73f6705df179d1b068c890207f4bfd9dc4c807",
+            "line": 16
+          },
+          "status": "PROVED",
+          "evidence_tag": "ran",
+          "axioms": []
+        },
+        {
+          "theorem": "ProjectionObstruction.Presheaf.diamond_path_independence_of_common_completion",
+          "source": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean",
+            "blob": "1d73f6705df179d1b068c890207f4bfd9dc4c807",
+            "line": 39
+          },
+          "status": "PROVED",
+          "evidence_tag": "ran",
+          "axioms": []
+        }
+      ],
+      "native": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/covering_edge_descent.rs",
+          "blob": "2cd546bb40ddc47d309184b216bc5961702f771b",
+          "line": 273
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/wdp/covering_edge_descent.rs",
+          "blob": "594d9caca1e2734b2755c708842343ab6dd1271f",
+          "line": 211
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_homology/src/restriction_dga.rs",
+          "blob": "6225420060127ee5eee43bc24b24ee7d291bbe2e",
+          "line": 127
+        }
+      ],
+      "controls": {
+        "status": "REFUTED",
+        "evidence_tag": "ran",
+        "scope": "Generic strict completion for the extracted Path A body, using a local exact matrix stand-in.",
+        "expected_product": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "observed_product": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "diamond_path_products": [
+          2,
+          3
+        ],
+        "composable_rectangular_control": "Panicked on the reversed multiplication."
+      },
+      "missing_edge": "Require complete cover data and all saturated-path agreement or a checked certificate for it. Compose from the correct endpoint with dimension-correct order. Show the result satisfies the order-indexed identity and composition laws before using it to justify reuse."
+    }
   },
   {
     "id": "CODA_CS",
@@ -405,9 +522,12 @@
         "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean:31",
         "theorem": "Coda.factor_implies_constant",
         "axioms": [],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/axiom_report.txt:14",
-        "signature_excerpt": "theorem factor_implies_constant {X : Type u} {P : Type v} {Y : Type w}\n    {p : X → P} {q : X → Y} (h : Factors p q) : FiberConstant p q"
+        "signature_excerpt": "theorem factor_implies_constant {X : Type u} {P : Type v} {Y : Type w}\n    {p : X → P} {q : X → Y} (h : Factors p q) : FiberConstant p q",
+        "replay_scope": "leanprover/lean4:v4.34.1; 1 exact pinned module compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
+        "axiom_output": "'Coda.factor_implies_constant' does not depend on any axioms",
+        "statement_match": "Matches the necessary condition for a supplied factorization. No runtime map is constructed by this statement."
       }
     ],
     "code_ref": [
@@ -425,7 +545,59 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| CS | [read] `Coda.factor_implies_constant` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean#L31) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/axiom_report.txt#L14) | [read] A factorization forces query constancy on the report fibers. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer3_cs.rs#L78) | [inferred] Supply coarse/fine maps and a query. Instantiate the realized-image decoder criterion and include a positive fixture and a mixed fiber. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/README.md#L1) |"
+    "correspondence_evidence": "| CS | [read] `Coda.factor_implies_constant` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean#L31) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/axiom_report.txt#L14) | [read] A factorization forces query constancy on the report fibers. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer3_cs.rs#L78) | [inferred] Supply coarse/fine maps and a query. Instantiate the realized-image decoder criterion and include a positive fixture and a mixed fiber. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/README.md#L1) |",
+    "finite_witness_fiber_review": {
+      "evidence_tag": "ran",
+      "lean": [
+        {
+          "theorem": "WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ComponentReports.lean",
+            "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "line": 37
+          },
+          "axioms": []
+        },
+        {
+          "theorem": "WitnessedDifference.ComponentReports.not_fiber_constant_iff_collision",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ComponentReports.lean",
+            "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "line": 57
+          },
+          "axioms": []
+        }
+      ],
+      "rust": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/derivation_controls/wdp_p2a_residual.rs",
+          "blob": "0530234cfd6d476fcfff8eee59def8ce69e4d462",
+          "line": 9
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/wdp/derivation_controls/wdp_p2a_residual.rs",
+          "blob": "d9d6c12429186c26f7e534d75399d54ce9db2a5c",
+          "line": 9
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/tests/engine_wdp/derivation_controls/wdp_p2a_residual.rs",
+          "blob": "539750a886b5c14fbf72efb82873ecfcd35bf92e",
+          "line": 9
+        }
+      ],
+      "binary_tables_per_copy": 5460,
+      "scope": "The Lean decoder equivalence uses a section of the realized report image. Extracting a collision from failed fiber constancy assumes decidable output equality and decidable collision. Rust checks the collision predicate on supplied aligned tables. Runtime use needs to bind state, witness and query to the same carrier."
+    }
   },
   {
     "id": "CODA_CS_Q",
@@ -441,9 +613,12 @@
         "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/Algebra.lean:156",
         "theorem": "Coda.CSQ.lipschitz_access",
         "axioms": [],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/axiom_report.txt:26",
-        "signature_excerpt": "theorem lipschitz_access {X Y D : Type _} [LE D]\n    (distX : X → X → D) (distY : Y → Y → D)\n    (scale : D → D) (mono : ∀ {a b : D}, a ≤ b → scale a ≤ scale b)\n    (le_trans : ∀ {a b c : D}, a ≤ b → b ≤ c → a ≤ c)\n    (q : X → Y)\n    (lip : ∀ a b : X, distY (q a) (q b) ≤ scale (distX a b))\n    (x a : X) (epsilon : D) (h : distX x a ≤ epsilon) :\n    distY (q x) (q a) ≤ scale epsilon"
+        "signature_excerpt": "theorem lipschitz_access {X Y D : Type _} [LE D]\n    (distX : X → X → D) (distY : Y → Y → D)\n    (scale : D → D) (mono : ∀ {a b : D}, a ≤ b → scale a ≤ scale b)\n    (le_trans : ∀ {a b c : D}, a ≤ b → b ≤ c → a ≤ c)\n    (q : X → Y)\n    (lip : ∀ a b : X, distY (q a) (q b) ≤ scale (distX a b))\n    (x a : X) (epsilon : D) (h : distX x a ≤ epsilon) :\n    distY (q x) (q a) ≤ scale epsilon",
+        "replay_scope": "leanprover/lean4:v4.34.1; 1 exact pinned module compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
+        "axiom_output": "'Coda.CSQ.lipschitz_access' does not depend on any axioms",
+        "statement_match": "Matches the scaled error inequality under the supplied order, monotonicity, Lipschitz and sample hypotheses."
       }
     ],
     "code_ref": [
@@ -481,9 +656,12 @@
           "Classical.choice",
           "Quot.sound"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/axiom_report.txt:12",
-        "signature_excerpt": "theorem completion_complete (X : Type*) [MetricSpace X] : CompleteSpace (Completion X)"
+        "signature_excerpt": "theorem completion_complete (X : Type*) [MetricSpace X] : CompleteSpace (Completion X)",
+        "axiom_output": "'Coda.Q.completion_complete' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "replay_scope": "Compatibility replay of exact archived source. Used Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. Archive pins Lean 4.34.0-rc1 and Mathlib de5ce8a9a66a4aa68a9bdbb35b63a06d34d9ca11. #check and #print axioms exited 0.",
+        "statement_match": "Matches completeness of the Mathlib completion of the supplied metric space. Soundness of a runtime enclosure remains separate."
       }
     ],
     "code_ref": [
@@ -519,9 +697,12 @@
         "axioms": [
           "propext"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/axiom_report.txt:65",
-        "signature_excerpt": "theorem residual_zero_iff (C : LinearMap V V) (x : V) :\n    residual C x = 0 ↔ C x = x"
+        "signature_excerpt": "theorem residual_zero_iff (C : LinearMap V V) (x : V) :\n    residual C x = 0 ↔ C x = x",
+        "replay_scope": "leanprover/lean4:v4.34.1; 2 exact pinned modules compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
+        "axiom_output": "'Coda.A.residual_zero_iff' depends on axioms: [propext]",
+        "statement_match": "Matches the fixed-point criterion for the supplied map and group. The runtime projection correspondence remains open."
       }
     ],
     "code_ref": [
@@ -555,9 +736,12 @@
         "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:21",
         "theorem": "Coda.OR.gluing_requires_overlap",
         "axioms": [],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/axiom_report.txt:13",
-        "signature_excerpt": "theorem gluing_requires_overlap (left : A × B) (right : B × C)\n    (h : ∃ t : A × B × C, (t.1,t.2.1) = left ∧ (t.2.1,t.2.2) = right) :\n    Compatible left right"
+        "signature_excerpt": "theorem gluing_requires_overlap (left : A × B) (right : B × C)\n    (h : ∃ t : A × B × C, (t.1,t.2.1) = left ∧ (t.2.1,t.2.2) = right) :\n    Compatible left right",
+        "replay_scope": "leanprover/lean4:v4.34.1; 1 exact pinned module compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
+        "axiom_output": "'Coda.OR.gluing_requires_overlap' does not depend on any axioms",
+        "statement_match": "Matches necessity of agreement in the shared coordinate for a supplied gluing. The runtime cover remains to be specified."
       }
     ],
     "code_ref": [
@@ -593,9 +777,12 @@
         "axioms": [
           "propext"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/axiom_report.txt:16",
-        "signature_excerpt": "theorem terminal_has_history {P S X E T F : Type _} (R : Pipeline P S X E T F)\n    {p : P} {t : T} (h : R.run p = .ok t) :\n    ∃ s x e, R.route p = .ok s ∧ R.descend s p = .ok x ∧\n      R.verify s x = .ok e ∧ R.terminalize s x e = .ok t"
+        "signature_excerpt": "theorem terminal_has_history {P S X E T F : Type _} (R : Pipeline P S X E T F)\n    {p : P} {t : T} (h : R.run p = .ok t) :\n    ∃ s x e, R.route p = .ok s ∧ R.descend s p = .ok x ∧\n      R.verify s x = .ok e ∧ R.terminalize s x e = .ok t",
+        "replay_scope": "leanprover/lean4:v4.34.1; 2 exact pinned modules compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
+        "axiom_output": "'Coda.FDA.terminal_has_history' depends on axioms: [propext]",
+        "statement_match": "Matches the existence of successful pipeline intermediates. Checker soundness and permission are separate predicates."
       }
     ],
     "code_ref": [
@@ -613,7 +800,50 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| FDA | [read] `Coda.FDA.terminal_has_history` `[propext]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean#L74) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/axiom_report.txt#L16) | [read] If the specified pipeline returns a successful terminal, there exist successful route, descend, verify and terminalize intermediates. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer8_fda.rs#L37) | [inferred] Supply pipeline and grant relation. Define checker adequacy and a separate act permission for one host terminal. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/README.md#L1) |"
+    "correspondence_evidence": "| FDA | [read] `Coda.FDA.terminal_has_history` `[propext]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean#L74) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/axiom_report.txt#L16) | [read] If the specified pipeline returns a successful terminal, there exist successful route, descend, verify and terminalize intermediates. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer8_fda.rs#L37) | [inferred] Supply pipeline and grant relation. Define checker adequacy and a separate act permission for one host terminal. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/README.md#L1) |",
+    "fixture_scope_review": {
+      "evidence_tag": "read",
+      "layer8_flag_only": [
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/coda_application/tests/test_layers_1_to_9.py",
+          "blob": "a6897ce3841b1b56dc9882080ada8fc195a168d0",
+          "line": 170
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/test_coda_layers_1_to_9.rs",
+          "blob": "7d793e1d028bca13e7dda9fbbf9c6af1fde1f757",
+          "line": 228
+        }
+      ],
+      "nonzero_with_invalid_grant": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/test_coda_pipeline_flow.rs",
+          "blob": "6f7f256fc42316c97396ac9d46b2002250be1bd4",
+          "line": 104
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/test_coda_pipeline_flow.rs",
+          "blob": "6f7f256fc42316c97396ac9d46b2002250be1bd4",
+          "line": 107
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/test_coda_pipeline_flow.rs",
+          "blob": "6f7f256fc42316c97396ac9d46b2002250be1bd4",
+          "line": 113
+        }
+      ],
+      "missing_test": "Hold external-grant verification and other authorization premises fixed while varying the residual predicate. Record the terminal branch and token outcome."
+    }
   },
   {
     "id": "CODA_GTLA",
@@ -629,9 +859,12 @@
         "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/T01SpanPullback.lean:36",
         "theorem": "CodaGtla.eraseTrace_comp",
         "axioms": [],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/axiom_report.txt:24",
-        "signature_excerpt": "theorem eraseTrace_comp {P1 P2 P3 : Presentation}\n    (T1 : Trace P1 P2) (T2 : Trace P2 P3) :\n    eraseTrace (compTrace T1 T2) = compSpan (eraseTrace T1) (eraseTrace T2)"
+        "signature_excerpt": "theorem eraseTrace_comp {P1 P2 P3 : Presentation}\n    (T1 : Trace P1 P2) (T2 : Trace P2 P3) :\n    eraseTrace (compTrace T1 T2) = compSpan (eraseTrace T1) (eraseTrace T2)",
+        "replay_scope": "leanprover/lean4:v4.34.1; 2 exact pinned modules compiled into an isolated import tree. #check and #print axioms exited 0. Archive pin: leanprover/lean4:v4.34.0-rc1.",
+        "axiom_output": "'CodaGtla.eraseTrace_comp' does not depend on any axioms",
+        "statement_match": "Matches trace erasure commuting with the specified composition. A corresponding runtime trace representation is still needed."
       }
     ],
     "code_ref": [
@@ -692,7 +925,263 @@
     ],
     "hypotheses": [
       "Declared report family, maps, overlap agreement and selector. The square construction assumes the automorphism and its fixed-point-free action on nonzero pairs."
-    ]
+    ],
+    "relational_retention_review": {
+      "evidence_tag": "ran",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/RelationalRetention.lean:129",
+          "theorem": "WitnessedDifference.RelationalRetention.quotient_successor_representative_independence",
+          "axioms": [],
+          "evidence_tag": "ran",
+          "axiom_ref": null,
+          "replay_scope": "Lean 4.33.0, pinned self-contained RelationalRetention.lean. #check and #print axioms exited 0.",
+          "statement_match": "A labelled successor into a bisimilarity class exists from either representative exactly when it exists from the other."
+        },
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/RelationalRetention.lean:297",
+          "theorem": "WitnessedDifference.RelationalRetention.stabilized_approximation_iff_bisimilar",
+          "axioms": [],
+          "evidence_tag": "ran",
+          "axiom_ref": null,
+          "replay_scope": "Lean 4.33.0, pinned self-contained RelationalRetention.lean. #check and #print axioms exited 0.",
+          "statement_match": "Under stabilization of the actual descending approximation, the stable relation equals bisimilarity."
+        },
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/RelationalRetention.lean:318",
+          "theorem": "WitnessedDifference.RelationalRetention.reachability_strict_iff_acyclic",
+          "axioms": [],
+          "evidence_tag": "ran",
+          "axiom_ref": null,
+          "replay_scope": "Lean 4.33.0, pinned self-contained RelationalRetention.lean. #check and #print axioms exited 0.",
+          "statement_match": "The nonempty reachability relation is irreflexive and transitive exactly in the acyclic case."
+        }
+      ],
+      "code_ref": [
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/succession/relational_retention.rs:88",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_category_theory/src/finite_relational.rs:285",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_category_theory/src/finite_relational.rs:411"
+      ],
+      "scope": "Supplied transition relation, labels and exact report equality. Theorems cover quotient successors, stable refinement and nonempty reachability. The finite replay checks four Rust kernels on three states, one label and binary reports.",
+      "missing_edge": "A real observer needs a source-bound transition and report interpretation. These statements do not supply either map."
+    },
+    "deterministic_congruence_review": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "statement": "For a supplied deterministic update and readout, agreement after every finite word implies agreement now, is preserved by each update, and contains every readout-respecting relation preserved by updates.",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/FiniteDistinction.lean:234",
+          "theorem": "Wd2.poly_word_kernel_agreement",
+          "axioms": [],
+          "evidence_tag": "ran",
+          "tool": "Lean 4.35.0"
+        },
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/FiniteDistinction.lean:604",
+          "theorem": "Wd2.rInfinity_coarsest_congruence",
+          "axioms": [],
+          "evidence_tag": "ran",
+          "tool": "Lean 4.35.0"
+        }
+      ],
+      "code_ref": [
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/tests/omega_wdp/derivation_controls/rev_smrm_p1_quotient.rs:23"
+      ],
+      "finite_check": {
+        "status": "VERIFIED_FINITE",
+        "instances": 61440,
+        "state_pair_checks": 368640,
+        "source_body_sha256": "c7e2c5668643bfa8bf42fa8fcff967f052189d07be1d092643bca8fa0290420f",
+        "exit_code": 0
+      },
+      "scope": "A single deterministic action and readout pairing the initial observation block with the goal bit. The Python signature also carries per-action costs and sets of successor blocks.",
+      "missing_edge": "For a source-bound game or host observer, establish the admitted report, costs, transitions and correspondence to the wider Python signature. The deterministic replay does not establish that wider correspondence."
+    },
+    "group_holonomy_reversal_review": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "statement": "For a supplied group record and edge labelling U with U(v,u)=inv(U(u,v)), reversing the vertex list inverts pathHol.",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean:281",
+          "theorem": "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy.pathHol_reverse",
+          "axioms": [
+            "propext"
+          ],
+          "tool": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+          "source_blob": "4f19a99ab9a65545c5e2fa68d0362c669f156d2f"
+        }
+      ],
+      "code_ref": [
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_symbol_game_runtime/src/homology_holonomy.rs:120",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_symbol_game_runtime/src/homology_holonomy.rs:174",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_symbol_game/src/invoke/exact.rs:220"
+      ],
+      "finite_check": {
+        "status": "VERIFIED_FINITE",
+        "orthogonal_cases": 21824,
+        "nonorthogonal_control": 1,
+        "body_sha256": "4e4b3190e1e26c68c298b9c0b07b1f76dd5781803c7efd2e8b19254341611085",
+        "adapter": "Exact integer matrix API for the tested bounded entries"
+      },
+      "missing_edge": "Bind a host table family to an admitted group representation, verify transpose is inverse for each table, and bind indexed orientations to the formal vertex path and product order. The host route directly invokes the shape-checked product."
+    },
+    "finite_descent_and_self_reference_review": {
+      "evidence_tag": "ran",
+      "lean": {
+        "theorem": "WitnessedDifference.ComponentReports.glue_exists_unique",
+        "ref": {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/ComponentReports.lean",
+          "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+          "line": 188
+        },
+        "axioms": [
+          "Quot.sound"
+        ],
+        "toolchain": "4.35.0"
+      },
+      "descent": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_category_theory/src/finite_report_descent.rs",
+          "blob": "fa62d4bb06b60bc880a6ad492cff039bcb13994a",
+          "line": 308
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_category_theory/src/finite_report_descent.rs",
+          "blob": "4b80f456f091704f2fc74330d3868c7f05a5619f",
+          "line": 308
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_category_theory/src/finite_report_descent.rs",
+          "blob": "c3d341f2314d248f58b7cd4fb174e79262f75209",
+          "line": 308
+        }
+      ],
+      "self_reference": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_category_theory/src/finite_self_reference.rs",
+          "blob": "e7059844371630a0ba04db159b1897aa54117ee0",
+          "line": 128
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_category_theory/src/finite_self_reference.rs",
+          "blob": "cd6d89c3edec2a21c51e79ceb00454f34196bc86",
+          "line": 128
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_category_theory/src/finite_self_reference.rs",
+          "blob": "e562ff1376233e892cce2ef48aa25869dac7c3f9",
+          "line": 128
+        }
+      ],
+      "scope": "Lean glues compatible total functions on a supplied cover with a selector. The Rust presheaf enumerates admissible global reports and may have empty or non-singleton fibers. Self-reference realizability concerns supplied tables.",
+      "remaining": "Supply a correspondence from runtime seat evidence to the exact admitted cover, report sets, restriction maps and observation events."
+    },
+    "retention_and_sensing_review": {
+      "evidence_tag": "ran",
+      "retention": [
+        {
+          "theorem": "greatest_forward_relation",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
+            "line": 58
+          },
+          "axioms": [],
+          "toolchain": "4.35.0",
+          "input_sha256": "31e6a5deafa07ab09e387f4d27965512127926bfa25c02ea609eb9eb82cbb9aa"
+        },
+        {
+          "theorem": "stabilized_approximation_iff_word_compatible",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
+            "line": 164
+          },
+          "axioms": [],
+          "toolchain": "4.35.0",
+          "input_sha256": "31e6a5deafa07ab09e387f4d27965512127926bfa25c02ea609eb9eb82cbb9aa"
+        },
+        {
+          "theorem": "raw_readout_descends_iff",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
+            "line": 116
+          },
+          "axioms": [
+            "Quot.sound"
+          ],
+          "toolchain": "4.35.0",
+          "input_sha256": "31e6a5deafa07ab09e387f4d27965512127926bfa25c02ea609eb9eb82cbb9aa"
+        }
+      ],
+      "sensing": {
+        "theorem": "repair_invariance_iff_annihilates",
+        "ref": {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/LegacyObserverAdapters.lean",
+          "blob": "e4cf940ccec12d693866b9b16ac4f131441e7c09",
+          "line": 9
+        },
+        "axioms": [],
+        "toolchain": "4.35.0",
+        "input_sha256": "53e3802c3ce544337a69dcd5fb838781d90b92309f962f8995912a9f99078f9b"
+      },
+      "native_retention": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_category_theory/src/finite_retention_choices.rs",
+          "blob": "d3f34b977250019ebc0877eb312ce1f36a9e2db7",
+          "line": 189
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_category_theory/src/finite_retention_choices.rs",
+          "blob": "ebd53ca9c52ff02a8831f3a215a1e5c3f9ee81ce",
+          "line": 189
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_category_theory/src/finite_retention_choices.rs",
+          "blob": "16507bd89917718edcd4dc5a6f7e7b4d8876c9cc",
+          "line": 189
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "code/rust/src/spine/succession/retention_choices.rs",
+          "blob": "ef6da5718d44821885635446aaa7565830c78b6a",
+          "line": 101
+        }
+      ],
+      "remaining": "Bind the supplied transition, report and comparison to actual events. To use the quotient, prove equivalence and report constancy. To use linear sensing, bind both exact maps and their intended repair action."
+    }
   },
   {
     "id": "WITNESS_LICENCE",
@@ -833,11 +1322,36 @@
         "pull_request": "https://github.com/dbccpage/omega_codex/pull/97",
         "state": "open draft"
       }
+    },
+    "affine_joint_support_boundary": {
+      "evidence_tag": "read",
+      "math": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+        "blob": "1812a5a44b1b69218dc9793308cfad368413d090",
+        "line": 17487
+      },
+      "derivation_scope": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/wdp_appx_joint_support/derivation.md",
+        "blob": "b7c86ae5e608c05a2751062812d8d01cbdca8324",
+        "line": 96
+      },
+      "rust": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_wdp/src/joint_support_recovery.rs",
+        "blob": "2d85bb1059e939963f914d4f1756d583050dc7d9",
+        "line": 377
+      },
+      "remaining": "Formalize and bind the critical-cell transfer if a runtime claim uses it. Independently authenticate actual observations and distinguish model-input bounds from mathematical infeasibility."
     }
   },
   {
     "id": "LGGR",
-    "statement": "A deterministic report-only evaluator fails on at least one endpoint of a report collision. The fixed binary chord-square admits local repair of both faces but no shared global repair exactly in the specified masked unequal-defect case.",
+    "statement": "A deterministic report-only evaluator fails on at least one endpoint of a report collision. The fixed binary chord-square admits local repair of both faces but no shared global repair exactly in the specified masked unequal-defect case. In the Boolean boundary model, global recovery and both closure flags can coexist with failure of evaluator factorization. Given global recovery, product sufficiency is equivalent to evaluator factorization.",
     "owner_repo_now": [
       "local_green_global_red_lggr",
       "omega_codex",
@@ -858,9 +1372,12 @@
         "ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean:28",
         "theorem": "PaperAE005.weak_boundary_sufficiency_does_not_force_factorization",
         "axioms": [],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/lggr_ii_organizational_gluing/lean4/axiom_report.txt:10",
-        "signature_excerpt": "theorem weak_boundary_sufficiency_does_not_force_factorization :\n    ∃ b : BooleanBoundary,\n      weakBoundarySufficiency b ∧\n      b.gAuth = true ∧\n      b.gTime = true ∧\n      ¬ evaluatorFactorization b"
+        "signature_excerpt": "theorem weak_boundary_sufficiency_does_not_force_factorization :\n    ∃ b : BooleanBoundary,\n      weakBoundarySufficiency b ∧\n      b.gAuth = true ∧\n      b.gTime = true ∧\n      ¬ evaluatorFactorization b",
+        "replay_scope": "leanprover/lean4:v4.35.0; 1 exact pinned module compiled into an isolated import tree. #check and #print axioms exited 0.",
+        "axiom_output": "'PaperAE005.weak_boundary_sufficiency_does_not_force_factorization' does not depend on any axioms",
+        "statement_match": "Matches the Boolean counterexample. The representation recovers the global verdict with both closure flags true, while the local Boolean conjunction differs from it."
       },
       {
         "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/EditableChordSquare.lean:338",
@@ -872,6 +1389,17 @@
         "evidence_tag": "ran",
         "axiom_ref": null,
         "signature_excerpt": "theorem local_false_green_iff (mask w : EdgeBits) :\n    (LocallyRepairable mask w ∧ ¬ ∃ edit, Repairs mask w edit) ↔\n      ((available mask).first = false ∧ (available mask).second = false ∧\n        mask.e03 = true ∧ (faceDefect w).1 ≠ (faceDefect w).2)"
+      },
+      {
+        "ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean:41",
+        "theorem": "PaperAE005.product_sufficiency_iff_evaluator_factorization",
+        "axioms": [],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "signature_excerpt": "theorem product_sufficiency_iff_evaluator_factorization (b : BooleanBoundary)\n    (h_rec : weakBoundarySufficiency b) :\n    productSufficiency b ↔ evaluatorFactorization b",
+        "replay_scope": "leanprover/lean4:v4.35.0; 1 exact pinned module compiled into an isolated import tree. #check and #print axioms exited 0.",
+        "axiom_output": "'PaperAE005.product_sufficiency_iff_evaluator_factorization' does not depend on any axioms",
+        "statement_match": "Matches the Boolean equivalence under a supplied global recovery hypothesis. Product sufficiency equates the recovered global verdict with the conjunction of the two local verdicts."
       }
     ],
     "code_ref": [
@@ -884,14 +1412,15 @@
       "WDP_REPORT",
       "CODA_OR"
     ],
-    "missing_edge": "Prove a seat-cover representation and show a global test separates a collision for an actual admitted task. An empirical advantage needs the prevalence and cost of such collisions.",
+    "missing_edge": "Prove a seat-cover representation and show a global test separates a collision for an actual admitted task. An empirical advantage needs the prevalence and cost of such collisions. For a conjunction of seat verdicts, prove product sufficiency on the admitted runtime domain, or exhibit a task where it fails.",
     "evidence_tag": "ran",
     "definition_ref": [
       "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:README.md:35",
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/claims/03_finite_obstruction/editable_chord_square.md:22"
     ],
     "hypotheses": [
-      "Supplied local/global evaluators, explicit finite cover or compared input pair. Chord uses binary labels, permissions and one common edit."
+      "Supplied local/global evaluators, explicit finite cover or compared input pair. Chord uses binary labels, permissions and one common edit.",
+      "For the LGGR II audit, Boolean local and global evaluators, a supplied boundary representation and two Boolean closure flags. The positive equivalence assumes weak boundary sufficiency."
     ]
   },
   {
@@ -908,9 +1437,12 @@
           "propext",
           "Quot.sound"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/RECEIPT.md:69",
-        "signature_excerpt": "theorem knows_family_iff_joint (D : List Nat) (F : Institution) (q : Nat → Nat) :\n    Knows D F q ↔ Knows D [pQ D F] q"
+        "signature_excerpt": "theorem knows_family_iff_joint (D : List Nat) (F : Institution) (q : Nat → Nat) :\n    Knows D F q ↔ Knows D [pQ D F] q",
+        "replay_scope": "leanprover/lean4:v4.33.0; 25 exact pinned modules compiled into an isolated import tree. #check and #print axioms exited 0.",
+        "axiom_output": "'ResearchInstitutionForces.Joint.knows_family_iff_joint' depends on axioms: [propext, Quot.sound]",
+        "statement_match": "Matches the finite knowledge equivalence under the declared Knows predicate and exact joint presentation. It presupposes the finite list and seat maps."
       },
       {
         "ref": "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/lean/ResearchInstitutionForces/Ballot.lean:165",
@@ -919,9 +1451,12 @@
           "propext",
           "Quot.sound"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/RECEIPT.md:78",
-        "signature_excerpt": "theorem ballot_loses_exceeding :\n    ResearchActorInstitution.Inst.Exceeds [0, 1, 2, 3] [parity, half] xorPH ∧\n    (∀ x, x ∈ [0, 1, 2, 3] →\n      sincere [0, 1, 2, 3] xorPH parity x = 2 ∧ sincere [0, 1, 2, 3] xorPH half x = 2) ∧\n    ¬ Knows [0, 1, 2, 3] (ballots [fun _ => 2, fun _ => 2] [parity, half]) xorPH"
+        "signature_excerpt": "theorem ballot_loses_exceeding :\n    ResearchActorInstitution.Inst.Exceeds [0, 1, 2, 3] [parity, half] xorPH ∧\n    (∀ x, x ∈ [0, 1, 2, 3] →\n      sincere [0, 1, 2, 3] xorPH parity x = 2 ∧ sincere [0, 1, 2, 3] xorPH half x = 2) ∧\n    ¬ Knows [0, 1, 2, 3] (ballots [fun _ => 2, fun _ => 2] [parity, half]) xorPH",
+        "replay_scope": "leanprover/lean4:v4.33.0; 25 exact pinned modules compiled into an isolated import tree. #check and #print axioms exited 0.",
+        "axiom_output": "'ResearchInstitutionForces.Ballot.ballot_loses_exceeding' depends on axioms: [propext, Quot.sound]",
+        "statement_match": "Matches the concrete four-state case where joint knowledge survives pooling and is lost by the all-abstain ballot encoding. It says nothing about a chosen production quorum."
       }
     ],
     "code_ref": [
@@ -932,7 +1467,7 @@
       "LGGR"
     ],
     "missing_edge": "Prove that a runtime seat transcript induces the stipulated finite presentation and correspondence. Quorum ballots can erase target distinctions.",
-    "evidence_tag": "read",
+    "evidence_tag": "ran",
     "definition_ref": [
       "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/actor_institution/README.md:23",
       "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:documentation/programme/crosswalk_19l57g1.md:19"
@@ -964,6 +1499,69 @@
         ]
       ],
       "limit": "Confirms tracked source and dependency identity for the historical verifier run. It is not a fresh Lean run."
+    },
+    "seat_robustness_review": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "statement": "On the supplied D, Q, q and k, every family obtained by at most k seat replacements (respectively deletions) knows q iff every q-distinct pair in D is separated by at least k+1 member positions of Q.",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ObserverRedundancy.lean:369",
+          "theorem": "WitnessedDifference.ObserverRedundancy.robust_iff",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "status": "PROVED",
+          "evidence_tag": "ran"
+        },
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ObserverRedundancy.lean:459",
+          "theorem": "WitnessedDifference.ObserverRedundancy.deletion_robust_iff",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "status": "PROVED",
+          "evidence_tag": "ran"
+        }
+      ],
+      "code_ref": [
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/information/family_knowledge.rs:87"
+      ],
+      "finite_check": {
+        "status": "VERIFIED_FINITE",
+        "family_question_pairs": 4680,
+        "deletion_budget_cases": 18056,
+        "tool": "rustc 1.93.1 (01f6ddf75 2026-02-11)",
+        "exit_code": 0
+      },
+      "tool": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "source_blob": "3ef5e3ddd0688c116521b4ef35d4a969f0122915",
+      "missing_edge": "Show that the actual seat observation and omission policy is represented by these fixed presentations and their deletion relation, and that the hidden task property factors through their joint signature. The theorem supplies no scheduling or empirical advantage guarantee."
+    },
+    "pair_probe_acquisition_review": {
+      "lean": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+        "blob": "0b71f73992cc0f5e303dd92904c67955b36a3c70",
+        "line": 491
+      },
+      "rust": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/src/spine/information/probe_acquisition.rs",
+        "blob": "a5273e2b3d4c05cf62e09c359a62ebefb6bfcbce",
+        "line": 139
+      },
+      "lean_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "Exact worst-case unit-cost acquisition of every actor on n points by adaptive pair-equality probes with a readout. For the finite Rust test, every represented four-point family was checked.",
+      "remaining": "Woland correspondence of task, family, observable and price.",
+      "evidence_tag": "ran"
     }
   },
   {
@@ -1132,7 +1730,122 @@
     ],
     "hypotheses": [
       "Trusted checker, admitted proposal syntax and identity, scoped evaluation, separately granted authority and resource policy."
-    ]
+    ],
+    "host_receipt_boundary_review": {
+      "status": "OPEN",
+      "evidence_tag": "inferred",
+      "verified_finite_subproblem": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "cases": 700,
+        "scope": "Native receipt terminal and ordered obligation list on supplied facts.",
+        "source": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "blob": "4c1f3dd024433d35596d71d7f2c156f7233691da",
+          "line": 167
+        }
+      },
+      "source_refs": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "pfp/controllers/turn_driver_controller.py",
+          "blob": "a8ef4d76eb97d5fc59c9eeea7b2c8b935cc66434",
+          "line": 95
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/driver.rs",
+          "blob": "efbd8951523272ba2c06c9121a5206588e8de3f3",
+          "line": 264
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/pfp_runtime/src/driver.rs",
+          "blob": "f1ae4d19379cd75410701bf5ee51f9b14e81339b",
+          "line": 18
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "blob": "4c1f3dd024433d35596d71d7f2c156f7233691da",
+          "line": 126
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "blob": "4c1f3dd024433d35596d71d7f2c156f7233691da",
+          "line": 167
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "pfp/domain/stages/host_stages.py",
+          "blob": "4aaea023033c486f233e0ffa5cea67d4ea27bfa6",
+          "line": 141
+        }
+      ],
+      "missing_edge": "For every admitted transcript, exhibit one candidate and checker-input identity preserved from the issued artifact to replayed host facts. Show that the concrete host verdict and each reported obstruction come from the designated checker on that identity and current scope. Show that the consumer checks a separate current mandate before any action. The extracted stage rule consumes facts and cannot establish their provenance."
+    },
+    "finite_reasoning_certificate_boundary": {
+      "evidence_tag": "ran",
+      "lean": [
+        {
+          "theorem": "checkProof_sound",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
+            "line": 172
+          },
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "toolchain": "4.35.0",
+          "input_sha256": "11760eaa06c22ce852ba1813e9d8a6713bd24a9a221d99393ed774aa20f88595"
+        },
+        {
+          "theorem": "checkCountermodel_sound",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
+            "line": 212
+          },
+          "axioms": [
+            "propext"
+          ],
+          "toolchain": "4.35.0",
+          "input_sha256": "11760eaa06c22ce852ba1813e9d8a6713bd24a9a221d99393ed774aa20f88595"
+        }
+      ],
+      "emitters": [
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/reasoning_refinement.py",
+          "blob": "2d6b249a0a343ab0681edfa692f176763dd3d071",
+          "line": 70
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/witnessed_reasoning_replay.rs",
+          "blob": "29ffda0cf1513178f12da54578f4c61beebb1c8d",
+          "line": 55
+        }
+      ],
+      "remaining": "Bind the actual task to the encoded theory and goal, and bind the execution receipt to the checked module. These soundness implications do not establish task correspondence or confer authority."
+    }
   },
   {
     "id": "WOLAND",
@@ -16065,6 +16778,440 @@
         "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_woland/src/gluing_wal.rs:367",
         "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_woland/src/gluing_wal.rs:405"
       ]
+    },
+    "quorum_findings_review": {
+      "evidence_tag": "ran",
+      "status": "PROVED",
+      "scope": "Single sequential cohort of eligible until_quorum seats with fixed candidate and fixed hypothetical findings lists after normalization. Compare roster-order union to the visited prefix. The review model omits the other seat modes, cohort resets, repairs, and executor effects. The counterexample concerns finding retention. Host-check verdict and model performance are outside the comparison.",
+      "runtime_refs": [
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork_schedule.py:83",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/trace_v3.py:378",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/trace_v3.py:641",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/trace_v3.py:652",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/trace_v3.py:686",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/run.py:432",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/tests/test_teamwork_schedule.py:49"
+      ],
+      "lean": {
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "command": "lean +leanprover/lean4:v4.33.0 Quorum.lean",
+        "exit_code": 0,
+        "source": "namespace ReviewQuorum\n\ndef stopAt (quorum streak : Nat) (rows : List (List Nat)) : List Nat :=\n  if streak ≥ quorum then [] else\n    match rows with\n    | [] => []\n    | findings :: rest =>\n      findings ++ stopAt quorum (if findings.isEmpty then streak + 1 else 0) rest\n\ndef unseenTail (quorum streak : Nat) (rows : List (List Nat)) : List Nat :=\n  if streak ≥ quorum then rows.flatten else\n    match rows with\n    | [] => []\n    | findings :: rest =>\n      unseenTail quorum (if findings.isEmpty then streak + 1 else 0) rest\n\ntheorem findings_partition (quorum streak : Nat) (rows : List (List Nat)) :\n    stopAt quorum streak rows ++ unseenTail quorum streak rows = rows.flatten := by\n  induction rows generalizing streak with\n  | nil => simp [stopAt, unseenTail]\n  | cons findings rest ih =>\n      by_cases h : streak ≥ quorum\n      · simp [stopAt, unseenTail, h]\n      · simp only [stopAt, unseenTail, if_neg h, List.flatten_cons, List.append_assoc, ih]\n\ntheorem complete_iff_tail_covered (quorum streak : Nat) (rows : List (List Nat)) :\n    (∀ finding, finding ∈ rows.flatten → finding ∈ stopAt quorum streak rows) ↔\n      (∀ finding, finding ∈ unseenTail quorum streak rows → finding ∈ stopAt quorum streak rows) := by\n  have part := findings_partition quorum streak rows\n  constructor\n  · intro complete finding inTail\n    apply complete finding\n    rw [← part]\n    exact List.mem_append.mpr (Or.inr inTail)\n  · intro covered finding inFull\n    rw [← part] at inFull\n    exact (List.mem_append.mp inFull).elim id (covered finding)\n\ntheorem quorum_three_can_drop_a_finding :\n    stopAt 3 0 [[], [], [], [7]] = [] ∧ (7 : Nat) ∈ ([[], [], [], [7]] : List (List Nat)).flatten := by\n  decide\n\nend ReviewQuorum\n#print axioms ReviewQuorum.findings_partition\n#print axioms ReviewQuorum.complete_iff_tail_covered\n#print axioms ReviewQuorum.quorum_three_can_drop_a_finding\n",
+        "axiom_output": [
+          "'ReviewQuorum.findings_partition' depends on axioms: [propext]",
+          "'ReviewQuorum.complete_iff_tail_covered' depends on axioms: [propext]",
+          "'ReviewQuorum.quorum_three_can_drop_a_finding' depends on axioms: [propext, Quot.sound]"
+        ]
+      },
+      "rust": {
+        "status": "VERIFIED_FINITE",
+        "toolchain": "rustc 1.99.0",
+        "compile": "rustc --edition=2021 --test quorum.rs -o quorum.exe",
+        "command": "quorum.exe --nocapture",
+        "exit_code": 0,
+        "source": "fn sequential(rows: &[u8], quorum: usize) -> (usize, u8) {\n    let mut streak = 0;\n    let mut findings = 0;\n    for (index, &row) in rows.iter().enumerate() {\n        if streak >= quorum {\n            return (index, findings);\n        }\n        findings |= row;\n        streak = if row == 0 { streak + 1 } else { 0 };\n    }\n    (rows.len(), findings)\n}\n\n#[test]\nfn compare_with_direct_window_and_union() {\n    let mut checked = 0;\n    let mut shortened = [0; 4];\n    let mut lost = [0; 4];\n    for len in 0..=8 {\n        for code in 0usize..4usize.pow(len) {\n            let rows: Vec<u8> = (0..len).map(|i| ((code >> (2 * i)) & 3) as u8).collect();\n            let full = rows.iter().fold(0, |seen, &row| seen | row);\n            for quorum in 1..=4 {\n                let cut = rows.windows(quorum)\n                    .position(|window| window.iter().all(|&row| row == 0))\n                    .map_or(rows.len(), |start| start + quorum);\n                let (count, kept) = sequential(&rows, quorum);\n                assert_eq!(count, cut);\n                let direct_kept = rows[..cut].iter().fold(0, |seen, &row| seen | row);\n                assert_eq!(kept, direct_kept);\n                let tail = rows[cut..].iter().fold(0, |seen, &row| seen | row);\n                assert_eq!(kept == full, (tail & !kept) == 0);\n                shortened[quorum - 1] += usize::from(count < rows.len());\n                lost[quorum - 1] += usize::from(kept != full);\n                checked += 1;\n            }\n        }\n    }\n    println!(\"comparisons={checked} shortened={shortened:?} lost={lost:?}\");\n    assert_eq!(checked, 349_524);\n    assert_eq!(sequential(&[0, 0, 0, 1], 3), (3, 0));\n}\n",
+        "output": "comparisons=349524 shortened=[74260, 23424, 5108, 1024] lost=[35901, 9890, 2399, 548]",
+        "counts_by_quorum": [
+          {
+            "quorum": 1,
+            "shortened": 74260,
+            "lost": 35901
+          },
+          {
+            "quorum": 2,
+            "shortened": 23424,
+            "lost": 9890
+          },
+          {
+            "quorum": 3,
+            "shortened": 5108,
+            "lost": 2399
+          },
+          {
+            "quorum": 4,
+            "shortened": 1024,
+            "lost": 548
+          }
+        ]
+      },
+      "missing_edge": "Prove that any possible finding in the omitted seats appears in the retained prefix on the admitted task domain, or measure losses against a full cohort using frozen identical candidate inputs. A sound separate host check can decide the target without preserving every advisory finding."
+    },
+    "seat_redundancy_condition": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "depends_on": [
+        "ACTORS_POOL"
+      ],
+      "statement": "If the frozen seat roster realizes the stipulated presentations and the scheduler only deletes at most k seats, the deletion theorem reduces retention of the named question to at least k+1 separating seats on each q-distinct pair.",
+      "missing_edge": "Show that the actual seat observation and omission policy is represented by these fixed presentations and their deletion relation, and that the hidden task property factors through their joint signature. The theorem supplies no scheduling or empirical advantage guarantee."
+    },
+    "host_checker_claim_scope": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "statement": "A matching host exit status supports a named task claim when that exact checker is sound for the claim on the final artifact domain. The standard-LP feasibility fixture shows why binding and exit status alone cannot extend the checked proposition to optimality.",
+      "code_ref": [
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:158",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp/obstruction.rs:255",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g03/src/cf_negative_mass.rs:523"
+      ],
+      "missing_edge": "For a frozen task, specify the exact checker predicate, prove its implication to the hidden task property, and check the wrapper preserves evidence of each required witness."
+    },
+    "finite_horn_checker_review": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "statement": "If a host task is encoded as a finite Horn theory and its accepted proof or countermodel is mapped to the checked Lean certificate of the same theory and goal, the Lean acceptance theorems give derivability or non-derivability within that theory.",
+      "lean": [
+        {
+          "theorem": "WitnessedDifference.ExecutableReasoning.checkProof_sound",
+          "source": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
+            "line": 172
+          },
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "WitnessedDifference.ExecutableReasoning.checkCountermodel_sound",
+          "source": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
+            "line": 212
+          },
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "WitnessedDifference.ExecutableReasoning.checked_verdicts_exclusive",
+          "source": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
+            "line": 220
+          },
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "lean_probe": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "version": "4.35.0",
+        "source_input_sha256": "b748557441b0b4ab217da0c391581ee8b70c69b642aa79b58b1164aba9068016"
+      },
+      "native_probe": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "countermodel_cases": 12288,
+        "goal_cases": 1536,
+        "codex_ref": {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "code/rust/src/spine/distinction.rs",
+          "blob": "4facebc8093e700ad9b7ba22cb74e510872b4d63",
+          "line": 1660
+        },
+        "runtime_ref": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/witnessed_reasoning.rs",
+          "blob": "e0ceae87936a0f1cbdbc8b71c103588ecb4f5472",
+          "line": 47
+        }
+      },
+      "missing_edge": "Give the task-to-theory encoding, show that the declared target corresponds to the encoded goal, prove runtime acceptance implies acceptance of the corresponding Lean certificate, and bind the host decision to this task and checker. The finite test does not provide those refinements."
+    },
+    "context_reflection_boundary": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "lean": [
+        {
+          "theorem": "WitnessedDifference.ContextReflection.reflection_initial",
+          "source": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ContextReflection.lean",
+            "blob": "436a981b5b15ac88bd237aebfea285301d1c44cb",
+            "line": 99
+          },
+          "axioms": []
+        },
+        {
+          "theorem": "WitnessedDifference.ContextReflection.reflecting_unit_requires_congruence",
+          "source": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ContextReflection.lean",
+            "blob": "436a981b5b15ac88bd237aebfea285301d1c44cb",
+            "line": 137
+          },
+          "axioms": []
+        },
+        {
+          "theorem": "WitnessedDifference.ContextReflection.no_reflecting_completion",
+          "source": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ContextReflection.lean",
+            "blob": "436a981b5b15ac88bd237aebfea285301d1c44cb",
+            "line": 147
+          },
+          "axioms": []
+        }
+      ],
+      "lean_probe": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "version": "4.35.0",
+        "stdin_sha256": "c9611b9330dd6c9d7622896c2b86ac8fb19bd8673f20685a3187cd96e76d4a1c"
+      },
+      "native_probe": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "source": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_category_theory/src/context_reflection.rs",
+          "blob": "d763213bc8de5b444964dba7d379c3d9609634ec",
+          "line": 204
+        },
+        "systems": 3785,
+        "identity_carrier_factors": 5988
+      },
+      "missing_edge": "For a frozen Woland task, define a carrier of review states, total context transitions on that carrier, and the intended report equivalence. Prove that the runtime representation preserves the relation and commutes with those contexts. If the declared relation is noncongruent, a completion preserving all distinctions cannot also reflect that relation. Congruence closure may merge distinct reports, so show that the task target is invariant under each resulting merge before reusing its verdicts."
+    },
+    "primal_dual_scoring_review": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "lean": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "theorems": [
+          {
+            "name": "dual_certificate_lower_bound",
+            "source": {
+              "repo": "omega_codex",
+              "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+              "path": "lean4/WitnessedDifference/Obstruction.lean",
+              "blob": "da17d897ddfb88445e63efb36b1762030dfd33aa",
+              "line": 225
+            },
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "name": "matching_certificate_is_optimal",
+            "source": {
+              "repo": "omega_codex",
+              "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+              "path": "lean4/WitnessedDifference/Obstruction.lean",
+              "blob": "da17d897ddfb88445e63efb36b1762030dfd33aa",
+              "line": 248
+            },
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          }
+        ],
+        "version": "4.35.0"
+      },
+      "runtime": {
+        "evidence_tag": "read",
+        "scorer": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_scoring.rs",
+          "blob": "2cc3131b598caab1b9adc47f5f1d1c5c2ef628a9",
+          "line": 264
+        },
+        "dispatch": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/invoke/exact.rs",
+          "blob": "d42705726c9b7c2595b708d7ef2e875994520d2e",
+          "line": 167
+        },
+        "checker": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_functional/src/phi1.rs",
+          "blob": "0ba4f58f1fdec1abebfe9c5e7648ed37bc394584",
+          "line": 380
+        }
+      },
+      "statement": "An integer dual pairing lower-bounds every weighted residual cost when the dual annihilates all coboundaries and each dual coordinate lies between the negative and positive weight. If a candidate achieves that lower bound it is a minimum over the declared potential type.",
+      "missing_edge": "Prove the exact rational weighted matrix version or a denominator-clearing refinement on the admitted coordinate and potential domain. Prove the Woland carrier incidence and cochain represent the frozen task target, bind the verified result to the candidate and current scope, and separately establish the chain law for closure measured on a residual."
+    },
+    "benchmark_cost_receipt_review": {
+      "status": "OPEN",
+      "evidence_tag": "inferred",
+      "provider_quote": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_woland/src/providers/budget.rs",
+        "blob": "d7172622ccb12c163b02f26c770abdba467391c5",
+        "line": 207
+      },
+      "routing_quote": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_woland/src/routing.rs",
+        "blob": "3c6bd206ba23d14eba564a6bbc6be27c397891b4",
+        "line": 28
+      },
+      "accounting_path": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/entrypoints/teamwork_cli.py",
+        "blob": "f231499b8f7996b33ad86131546494d4ed0460dd",
+        "line": 746
+      },
+      "teamwork_export": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/entrypoints/teamwork_cli.py",
+        "blob": "f231499b8f7996b33ad86131546494d4ed0460dd",
+        "line": 1115
+      },
+      "arithmetic_probe": {
+        "evidence_tag": "ran",
+        "integer_fixture_grid": [
+          0,
+          10
+        ],
+        "cases": 14641,
+        "differing_cases": 10000,
+        "example": {
+          "input_tokens": 1,
+          "output_tokens": 1,
+          "input_microusd_per_mtok": 1,
+          "output_microusd_per_mtok": 1,
+          "per_class_microusd": 2,
+          "combined_microusd": 1
+        }
+      },
+      "missing_edge": "Join settled provider attempts and usage classes to every measured benchmark run. Record the price snapshot, rounding rule and exact per-attempt cost, then include retries, cache classes and wall time in the declared benchmark export."
+    },
+    "native_gate_projection_review": {
+      "evidence_tag": "read",
+      "native_projection": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs",
+        "blob": "689fe6a3b6a786637ce01eb771dc7a08fc04d560",
+        "line": 196
+      },
+      "host_dispatch": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+        "blob": "43bf98adf31aa74cbebef39293f5fb993c565067",
+        "line": 181
+      },
+      "native_action_policy": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+        "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+        "line": 787
+      },
+      "host_final_verdict": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/verdict.py",
+        "blob": "ffe233c74daa0f4dfa9fc0d182072cf4156af393",
+        "line": 126
+      },
+      "reference_replay": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/infrastructure/teamwork_native_gates.py",
+        "blob": "01e41864021e50ea24f6f9deae944fc44a07e421",
+        "line": 2144
+      },
+      "pfp_python_projection": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "ops/adversary/domain/native_gate_check.py",
+        "blob": "e93fb0d1b3b7228649f76ed6990b3b58335ccc16",
+        "line": 506
+      },
+      "finding_scope": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/finding.py",
+        "blob": "962d625bd1b719eb8f3fc16929457d0af3d7ba2d",
+        "line": 199
+      },
+      "missing_edge": "Fix the candidate, check and authorization context. Show each admitted gate observation implies its specified task predicate. Show retained findings survive the entire transitive repair dependency change. Gate coverage and scope intersection alone leave both proof obligations open."
+    },
+    "learning_admission_review": {
+      "evidence_tag": "read",
+      "proposal_only": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+        "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+        "line": 1006
+      },
+      "application_artifacts": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+        "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+        "line": 1039
+      },
+      "advisory_review": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+        "blob": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+        "line": 604
+      },
+      "final_manifest": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/verdict.py",
+        "blob": "ffe233c74daa0f4dfa9fc0d182072cf4156af393",
+        "line": 98
+      },
+      "checked_reuse": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/domain/checked_reuse.py",
+        "blob": "869b613d431339ea02904ba26a272cbad334fc03",
+        "line": 85
+      },
+      "legacy_pfp_immune": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/pfp_turn_loop.rs",
+        "blob": "734f27bea098ee4f779c64c44fe7ceb8f1fe23e8",
+        "line": 112
+      },
+      "newer_eis_rule": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/danger_gate.rs",
+        "blob": "27f4061b520abf0fc55a4d7045dcdce8f1e955ed",
+        "line": 55
+      },
+      "remaining": "Bind one learned change to actual evidence, independently check the new candidate on the same task and compare a same-budget no-learning arm. Validate any danger-signal provenance before claiming independent corroboration."
     }
   },
   {
@@ -16082,9 +17229,12 @@
           "Classical.choice",
           "Quot.sound"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:evidence/chsh_norm_admission/verification.json:16",
-        "signature_excerpt": "theorem chsh_le_two_sqrt_two (hP : Parallelogram X)\n    (f g : X →ₗ[ℝ] ℝ) (hf : UnitEffect f) (hg : UnitEffect g)\n    (u v : X) (hu : ‖u‖ ≤ 1) (hv : ‖v‖ ≤ 1) :\n    |chsh f g u v| ≤ 2 * Real.sqrt 2"
+        "signature_excerpt": "theorem chsh_le_two_sqrt_two (hP : Parallelogram X)\n    (f g : X →ₗ[ℝ] ℝ) (hf : UnitEffect f) (hg : UnitEffect g)\n    (u v : X) (hu : ‖u‖ ≤ 1) (hv : ‖v‖ ≤ 1) :\n    |chsh f g u v| ≤ 2 * Real.sqrt 2",
+        "axiom_output": "'CHSHNormAdmission.chsh_le_two_sqrt_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "replay_scope": "Lean 4.35.0 at the pinned TFQ toolchain, with cached Mathlib and package checkouts at the TFQ lockfile revisions. The exact CHSHNormAdmission source compiled and the isolated probe exited 0.",
+        "statement_match": "Matches the stated CHSH bound for the supplied real normed space, unit effects, norm-bounded states and parallelogram law."
       },
       {
         "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/CHSHNormAdmission.lean:173",
@@ -16094,9 +17244,12 @@
           "Classical.choice",
           "Quot.sound"
         ],
-        "evidence_tag": "read",
+        "evidence_tag": "ran",
         "axiom_ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:evidence/chsh_norm_admission/verification.json:16",
-        "signature_excerpt": "theorem l1_fails_parallelogram : ¬ Parallelogram (Plane 1)"
+        "signature_excerpt": "theorem l1_fails_parallelogram : ¬ Parallelogram (Plane 1)",
+        "axiom_output": "'CHSHNormAdmission.l1_fails_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "replay_scope": "Lean 4.35.0 at the pinned TFQ toolchain, with cached Mathlib and package checkouts at the TFQ lockfile revisions. The exact CHSHNormAdmission source compiled and the isolated probe exited 0.",
+        "statement_match": "Matches the failure of Parallelogram on the named l1 plane."
       }
     ],
     "code_ref": [
@@ -16107,13 +17260,67 @@
       "CODA_Q"
     ],
     "missing_edge": "There is no Genesis-to-Hilbert selection theorem here and no edge from CHSH to Woland.",
-    "evidence_tag": "read",
+    "evidence_tag": "ran",
     "definition_ref": [
       "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md:36"
     ],
     "hypotheses": [
       "Real vector/normed spaces and bounded effects, parallelogram or separately admitted sufficient law. Quantum interpretation needs state/measurement/probability admissions."
-    ]
+    ],
+    "finite_carrier_holonomy_review": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "statement": "The integer triangle sum a+b-c is invariant under adding vertex differences to its three directed edge labels. Modulo reduction of a verified integer equality preserves that equality. The native representation must preserve the exact edge identities used in the sum.",
+      "lean": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "theorem": "WitnessedDifference.RationalPhaseBoundary.triangular_holonomy_gauge_invariant",
+        "source": {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+          "blob": "350d58f7241bd1ee1158ebbf939d10b238ccdaff",
+          "line": 11
+        },
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "toolchain": "4.35.0"
+      },
+      "simple_graph_probe": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "source": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_quantum_physics/src/quantum_import_finite_maps.rs",
+          "blob": "1d313c9cc63d13d07069621f8b90127e58cfd685",
+          "line": 370
+        },
+        "graphs": 38,
+        "gauge_cases": 103518
+      },
+      "parallel_edge_claim": {
+        "status": "REFUTED",
+        "evidence_tag": "ran",
+        "source": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_quantum_physics/src/quantum_import_finite_maps.rs",
+          "blob": "1d313c9cc63d13d07069621f8b90127e58cfd685",
+          "line": 226
+        },
+        "edge_exponents": [
+          0,
+          1
+        ],
+        "conductor": 3,
+        "edge_indexed_sum": 1,
+        "observed": 0
+      },
+      "missing_edge": "State the native graph admission and prove that its walk-to-edge map preserves each oriented edge identity. With parallel edges, require edge IDs in the walk or use a separate verified constructor. This side branch supplies no inference about Woland."
+    }
   },
   {
     "id": "HIDDEN_CHORD",
@@ -16432,7 +17639,7 @@
   },
   {
     "id": "WDP_MULTIPLICITY_NORMALIZATION",
-    "statement": "The Codex integer sum_normalizedMultiplicity theorem requires a local Fintype with a sum_div law and nonzero total. Lean proves that Bool cannot carry that class. The linked Rust fraction check uses cleared denominators, and the TFQ import uses rational summation.",
+    "statement": "The Codex integer sum_normalizedMultiplicity theorem requires a local Fintype with a sum_div law and nonzero total. Lean proves that Bool cannot carry that class. The linked Rust fraction check uses cleared denominators, and the TFQ import uses rational summation. The pinned TFQ rational theorem can be instantiated on Bool for arbitrary natural counts with nonzero total.",
     "owner_repo_now": "omega_codex and theory_of_finite_quantum_mechanics",
     "owner_repo_target": "omega_codex for the Codex statement and correspondence; theory_of_finite_quantum_mechanics for its imported version",
     "status": "OPEN",
@@ -16456,25 +17663,51 @@
       {
         "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean:136",
         "theorem": "WitnessedDifference.sumUniv_div",
-        "axioms": null,
-        "evidence_tag": "read",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "evidence_tag": "ran",
         "axiom_ref": null,
-        "signature_excerpt": "theorem sumUniv_div {α : Type _} [Fintype α] (f : α → ℚ) (d : ℚ) :\n    sumUniv (fun x => f x / d) = (sumUniv f) / d"
+        "signature_excerpt": "theorem sumUniv_div {α : Type _} [Fintype α] (f : α → ℚ) (d : ℚ) :\n    sumUniv (fun x => f x / d) = (sumUniv f) / d",
+        "axiom_output": "'WitnessedDifference.sumUniv_div' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "replay_scope": "Lean 4.35.0 at the pinned TFQ toolchain. Exact pinned Init-only Core and Probability sources compiled in isolation. #check and #print axioms exited 0.",
+        "statement_match": "The rational division law is a projection from the supplied Fintype.sum_div field. It is applied to an inhabited Bool instance in the isolated review probe."
+      },
+      {
+        "ref": "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/Imported/WitnessedDifference/WitnessedDifference/Probability.lean:38",
+        "theorem": "WitnessedDifference.Probability.sum_normalizedMultiplicity",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "signature_excerpt": "theorem sum_normalizedMultiplicity\n    {Outcome : Type _} [Fintype Outcome]\n    (count : Outcome → Nat)\n    (hnonzero : totalMultiplicity count ≠ 0) :",
+        "replay_scope": "Lean 4.35.0 at the pinned TFQ toolchain. Exact pinned Init-only Core and Probability sources compiled in isolation. #check and #print axioms exited 0.",
+        "axiom_output": "'WitnessedDifference.Probability.sum_normalizedMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "statement_match": "Matches rational unit-sum normalization for the declared Fintype and nonzero total. The Bool instance and count-function result were checked in an isolated review probe."
       }
     ],
     "code_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/information/local_observation.rs:226",
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/succession/finite_carrier_core.rs:111"
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/succession/finite_carrier_core.rs:111",
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/information/local_observation.rs:81"
     ],
     "depends_on": [],
-    "missing_edge": "Provide a Lean normalization theorem over a viable finite multi-outcome carrier and prove correspondence with the fraction computation.",
+    "missing_edge": "Supply a viable rational finite carrier in the active Codex theorem and prove correspondence with Rust's reduced numerator and denominator for valid indices, positive total, and a sum representable in u64.",
     "evidence_tag": "ran",
     "definition_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Core.lean:117",
-      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Probability.lean:15"
+      "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Probability.lean:15",
+      "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean:125",
+      "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/Imported/WitnessedDifference/WitnessedDifference/Probability.lean:22"
     ],
     "hypotheses": [
-      "Local Fintype enumerates every element once and assumes integer division distributes over the whole sum. Nonzero total for the normalization theorem."
+      "Local Fintype enumerates every element once and assumes integer division distributes over the whole sum. Nonzero total for the normalization theorem.",
+      "The TFQ carrier uses rational division laws. The review Bool instance supplies the list [false, true] and proves the required laws using cached Mathlib."
     ],
     "verification_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:dag/derivation_dag.json:9842",
@@ -16482,6 +17715,18 @@
     ],
     "related_nodes": [
       "WDP_REPORT"
-    ]
+    ],
+    "review_model_replay": {
+      "evidence_tag": "ran",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "command": "lean +leanprover/lean4:v4.35.0 BoolProbe.lean",
+      "exit_code": 0,
+      "source": "import Imported.WitnessedDifference.WitnessedDifference.Probability\nimport Mathlib.Tactic\n\nnamespace ReviewNormalization\n\nprivate theorem listSumDiv {A : Type} (xs : List A) (f : A → Rat) (d : Rat) :\n    ((xs.map (fun x => f x / d)).foldr (· + ·) 0) =\n      ((xs.map f).foldr (· + ·) 0) / d := by\n  induction xs with\n  | nil => simp\n  | cons x xs ih => simp [List.map_cons, List.foldr_cons, ih, add_div]\n\nlocal instance boolCarrier : WitnessedDifference.Fintype Bool where\n  elems := [false, true]\n  complete x := by cases x <;> simp\n  nodup := by decide\n  sum_div := listSumDiv [false, true]\n  div_self _ h := div_self h\n  count_div_nonneg c x := by\n    change 0 ≤ (c x : Rat) / ((c false : Rat) + ((c true : Rat) + 0))\n    apply div_nonneg <;> positivity\n\ntheorem twoOutcomeNormalization (count : Bool → Nat)\n    (h : count false + count true ≠ 0) :\n    (count false : Rat) / ((count false : Rat) + (count true : Rat)) +\n    (count true : Rat) / ((count false : Rat) + (count true : Rat)) = 1 := by\n  have hRat : (count false : Rat) + (count true : Rat) ≠ 0 := by exact_mod_cast h\n  have ht : WitnessedDifference.Probability.totalMultiplicity count ≠ 0 := by\n    simpa [WitnessedDifference.Probability.totalMultiplicity,\n      WitnessedDifference.sumUniv, WitnessedDifference.Fintype.elems,\n      boolCarrier] using hRat\n  simpa [WitnessedDifference.Probability.normalizedMultiplicity,\n    WitnessedDifference.Probability.totalMultiplicity, WitnessedDifference.sumUniv,\n    WitnessedDifference.Fintype.elems, boolCarrier] using\n    WitnessedDifference.Probability.sum_normalizedMultiplicity count ht\n\nend ReviewNormalization\n#print axioms ReviewNormalization.boolCarrier\n#print axioms ReviewNormalization.twoOutcomeNormalization\n",
+      "axiom_output": [
+        "'ReviewNormalization.boolCarrier' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ReviewNormalization.twoOutcomeNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
   }
 ]
