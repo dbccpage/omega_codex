@@ -34,8 +34,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-01: Zero-Assertion and Superficial Check Scripts in Audit Suite
 
 - **Severity**: `CRITICAL`
-- **Affected Files**: `audit/2026-11-05_minimal_chain/2_mark_checks.py, audit/2026-11-05_minimal_chain/4_frozen_checks.py, audit/2026-11-05_minimal_chain/5_forcing_checks.py, audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py, audit/2026-11-05_minimal_chain/3_regime_deletions.py`
-- **Description**: Three of the seven audit check scripts in audit/2026-11-05_minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.
+- **Affected Files**: `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py, dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py, dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py, dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py, dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py`
+- **Description**: Three of the seven audit check scripts in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.
 - **Epistemic Impact**: Validation via scripts/validate_derivation_dag.py --run-checks reports false green success, masking runtime invariant breakages as successful runs.
 - **Remediation**: Convert all stdout print checks into explicit boolean assertions and structured exceptions that exit with non-zero status upon evaluation failure.
 
@@ -90,7 +90,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-08: Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)
 
 - **Severity**: `MEDIUM`
-- **Affected Files**: `lean4/AdmissionReplay.lean, lean4/WitnessedDifference/GuardedHistoryCoherence.lean, audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`
+- **Affected Files**: `lean4/AdmissionReplay.lean, lean4/WitnessedDifference/GuardedHistoryCoherence.lean, dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`
 - **Description**: Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.
 - **Epistemic Impact**: Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.
 - **Remediation**: Author property-based simulation suites sweeping across non-zero cost vectors and multi-locus configurations.
@@ -324,7 +324,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem evaluating coboundary on n-gon cycles for arbitrary n >= 3
 - [Adversary 1 - Formal Soundness] Python unit test verifying coboundary matrices across all 2^3 = 8 binary cochain configurations.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-13 in existing check script audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-13 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-02-RT-04-SIMPLICIAL-COBOUNDARY-AND-VORTEX.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -374,7 +374,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem demonstrating failure of weight symmetry on bipartite non-regular graphs
 - [Adversary 1 - Formal Soundness] Python unit test testing L1 weight allocations across complete vs Petersen graphs.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-14 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-14 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-07-RT-11-L1-WEIGHT-SYMMETRY.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -471,7 +471,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem establishing unique weight determination given k independent cycle cost equations
 - [Adversary 1 - Formal Soundness] Python unit test testing orbit decomposition across all small graphs with 4 to 6 vertices.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-27 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-27 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for SLICE-XII-ORBIT-DECOMPOSED-COCHAIN-WEIGHTS-GENERAL.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -519,7 +519,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem verifying strong duality on arbitrary finite acyclic cochain complexes
 - [Adversary 1 - Formal Soundness] Python unit test implementing an exact rational simplex solver checking duality receipts.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-30 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-30 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for SLICE-XV-SIMPLICIAL-COCHAIN-EXACTNESS-AND-PRIMAL-DUAL-L1-MIN.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -2625,7 +2625,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem verifying that campaign reconciliation fails upon record mutation
 - [Adversary 1 - Formal Soundness] Python unit test testing campaign record schema validation.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-19 in existing check script audit/2026-11-05_minimal_chain/2_mark_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-19 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for AUDIT-MINIMAL-CHAIN-CAMPAIGNS-1-TO-3.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -2724,7 +2724,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem evaluating view embedding failure when views overlap non-trivially
 - [Adversary 1 - Formal Soundness] Python unit test testing view reconstruction across multiple overlapping windows.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-28 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-28 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -3420,7 +3420,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem generalizing swap3_deterministic_vs_multi_offer to arbitrary odd cycles on Fin n
 - [Adversary 1 - Formal Soundness] Python property-based test generating random permutations and evaluating invariant offer stability.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-03 in existing check script audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-03 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -3518,7 +3518,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem establishing that no surjective map Bool x Bool -> Fin 4 exists preserving diagonal swap
 - [Adversary 1 - Formal Soundness] Python unit test verifying fiber sizes (2, 1, 1) and intertwining across all permutations.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-29 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-29 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -4530,7 +4530,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem evaluating arity cost bounds under sub-additive norm variants
 - [Adversary 1 - Formal Soundness] Python property-based test testing cost monotonicity across random arity vectors.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-07 in existing check script audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-07 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-04-RT-01-ARITY-COST-UNIQUENESS.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -4580,7 +4580,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem establishing finite stabilization of multi-round closure on finite carriers
 - [Adversary 1 - Formal Soundness] Python property-based test simulating 100 random multi-round addition steps.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-08 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-08 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-05-RT-09-MULTI-ROUND-CLOSURE.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -4680,7 +4680,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem establishing general formula for valid packet count as a function of packet width n
 - [Adversary 1 - Formal Soundness] Python test verifying all 1024 packets against retention predicates.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-10 in existing check script audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-10 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-03-RT-02-MEMORY-PACKET-16-OF-1024.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -4730,7 +4730,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem checking that choice-free factorization fails if congruence condition is relaxed
 - [Adversary 1 - Formal Soundness] Python unit test testing report factorization on non-congruent candidate functions.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-11 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-11 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -4779,7 +4779,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem showing failure of replay commutation when cAdm > 0 without budget compensation
 - [Adversary 1 - Formal Soundness] Python unit test checking cost accounting across non-zero admission events.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-12 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-12 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -4878,7 +4878,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem establishing that uninformative form additions leave class count unchanged
 - [Adversary 1 - Formal Soundness] Python property-based test generating all 256 possible form sequences to identify non-separating paths.
-- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-24 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
+- [Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-24 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).
 - [Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE.
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
@@ -24941,7 +24941,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 To systematically address the test gap without premature test suites during Milestone 4, the following execution phases are recommended for downstream engineering cycles:
 
 1. **Phase 1: Zero-Assertion Script Hardening (Immediate Priority)**
-   - Refactor `audit/2026-11-05_minimal_chain/2_mark_checks.py`, `4_frozen_checks.py`, and `5_forcing_checks.py`.
+   - Refactor `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py`, `4_frozen_checks.py`, and `5_forcing_checks.py`.
    - Replace unasserted print statements with strict equality assertions and non-zero exits.
 
 2. **Phase 2: Trotter Calculator Restoration (DER-49)**

@@ -1190,7 +1190,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/1_admission_ledger.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md"
           ],
           "research_map_refs": [
             "N00",
@@ -1261,8 +1261,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/1_admission_ledger.md",
-            "audit/2026-11-05_minimal_chain/2_mark_alone.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md"
           ],
           "research_map_refs": [
             "N00",
@@ -1330,8 +1330,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/1_admission_ledger.md",
-            "audit/2026-11-05_minimal_chain/6_minimal_chain.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
             "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
@@ -1411,8 +1411,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/4_priced_containers.md",
-            "audit/2026-11-05_minimal_chain/6_minimal_chain.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md"
           ],
           "research_map_refs": [
             "N12",
@@ -1524,7 +1524,7 @@
           "doc_files_count": 4,
           "doc_files": [
             "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
-            "audit/2026-11-05_minimal_chain/2_mark_alone.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
             "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
             "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
@@ -1632,8 +1632,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 4,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/2_mark_alone.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
             "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
@@ -1726,8 +1726,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md"
           ],
           "research_map_refs": [
@@ -1827,7 +1827,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
-            "audit/2026-11-05_minimal_chain/4_priced_containers.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
             "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md"
           ],
           "research_map_refs": [
@@ -1971,7 +1971,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "docs/zero_equivalence.md",
-            "audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md",
             "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md"
           ],
           "research_map_refs": [
@@ -2070,8 +2070,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md"
           ],
           "research_map_refs": [
@@ -2102,7 +2102,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
+        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
       ],
       "facets": {
         "lean_4": {
@@ -2162,8 +2162,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md"
           ],
           "research_map_refs": [
@@ -2194,7 +2194,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
+        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
       ],
       "facets": {
         "lean_4": {
@@ -2251,8 +2251,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md"
           ],
           "research_map_refs": [
@@ -2341,8 +2341,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_09_wdp_ch02_five_mode_refusal_hierarchy.md"
           ],
           "research_map_refs": [
@@ -2372,7 +2372,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
+        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
       ],
       "facets": {
         "lean_4": {
@@ -2431,8 +2431,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_10_oq_03_rt_02_memory_packet_16_of_1024.md"
           ],
           "research_map_refs": [
@@ -2465,7 +2465,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
+        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
       ],
       "facets": {
         "lean_4": {
@@ -2522,8 +2522,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md"
           ],
           "research_map_refs": [
@@ -2618,8 +2618,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md"
           ],
           "research_map_refs": [
@@ -2656,7 +2656,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
+        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
       ],
       "facets": {
         "lean_4": {
@@ -2715,8 +2715,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_13_oq_02_rt_04_simplicial_coboundary_and_vortex.md"
           ],
           "research_map_refs": [
@@ -2752,7 +2752,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
+        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
       ],
       "facets": {
         "lean_4": {
@@ -2806,8 +2806,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md"
           ],
           "research_map_refs": [
@@ -2898,8 +2898,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_15_rt_07_rt_08_natural_section_and_holonomy.md"
           ],
           "research_map_refs": [
@@ -2985,8 +2985,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_16_wdp_ch03_constitutional_initiality_and_retract.md"
           ],
           "research_map_refs": [
@@ -3069,8 +3069,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md"
           ],
           "research_map_refs": [
@@ -3154,8 +3154,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md"
           ],
           "research_map_refs": [
@@ -3185,7 +3185,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/2_mark_checks.py`, `audit/2026-11-05_minimal_chain/3_regime_deletions.py`, `audit/2026-11-05_minimal_chain/4_frozen_checks.py`, `audit/2026-11-05_minimal_chain/5_forcing_checks.py`, `audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`, `audit/2026-11-05_minimal_chain/10_post_seal_checks.py`, `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
+        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
       ],
       "facets": {
         "lean_4": {
@@ -3230,13 +3230,13 @@
           "status": "DOCUMENTED",
           "doc_files_count": 8,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/0_README.md",
-            "audit/2026-11-05_minimal_chain/3_regime_fields.md",
-            "audit/2026-11-05_minimal_chain/6_minimal_chain.md",
-            "audit/2026-11-05_minimal_chain/7_adversary.md",
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/0_README.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_19_audit_minimal_chain_campaigns_1_to_3.md"
           ],
           "research_map_refs": [
@@ -3695,7 +3695,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ (`audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
+        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
       ],
       "facets": {
         "lean_4": {
@@ -3781,8 +3781,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 4,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "docs/research_map.md",
             "dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md"
           ],
@@ -4054,8 +4054,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 5,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "docs/research_map.md",
             "dag/README.md",
             "dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md"
@@ -4139,8 +4139,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 5,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "docs/research_map.md",
             "dag/README.md",
             "dag/derivations/01_pregenesis/der_28_slice_xiii_singleton_view_embedding_and_full_replay_bridge.md"
@@ -4317,8 +4317,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 5,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "docs/research_map.md",
             "dag/README.md",
             "dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md"
@@ -6572,7 +6572,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/1_admission_ledger.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md"
           ],
           "research_map_refs": [
             "N00",
@@ -6642,7 +6642,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/4_priced_containers.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md"
           ],
           "research_map_refs": [
             "N10",
@@ -6711,7 +6711,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/8_open.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
             "research/conceptual/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
@@ -6784,7 +6784,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/3_regime_fields.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md"
           ],
           "research_map_refs": [
             "N19",
@@ -6860,7 +6860,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
           ],
           "research_map_refs": [
             "N24",
@@ -6931,7 +6931,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md"
           ],
           "research_map_refs": [
             "N23",
@@ -7003,7 +7003,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/8_open.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md"
           ],
           "research_map_refs": [
             "N17",
@@ -7141,8 +7141,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
           ],
           "research_map_refs": [
             "N27",
@@ -7688,7 +7688,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
           ],
           "research_map_refs": [
             "N16",
@@ -7757,8 +7757,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-            "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
           ],
           "research_map_refs": [
             "N12",

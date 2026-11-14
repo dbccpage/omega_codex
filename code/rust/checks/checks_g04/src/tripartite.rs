@@ -559,7 +559,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                     "Lacks Rust mechanization: no Rust check is registered.".to_string()
                 } else {
                     format!(
-                        "Lacks Rust mechanization: its checks are historical Python scripts under audit/ ({}), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet.",
+                        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive ({}), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet.",
                         ticked(&legacy)
                     )
                 });
