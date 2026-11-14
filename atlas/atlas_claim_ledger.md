@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 440 | 438 | 432 | 369 |
-| OWED | 79 | 3 | 9 | 24 |
+| DERIVED | 444 | 442 | 436 | 373 |
+| OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 440 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 444 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 <a id="der-52"></a>
 
@@ -8448,7 +8448,7 @@ The optimum agrees with the generic adaptive optimum of [DER-340](#der-340).
 
 **DERIVED** · `LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS` · Unassigned
 
-For a finite state set and finite shelf of deterministic state-preserving measurements with natural-number prices, a fixed suite suffices exactly when it hits the separating set of every equal-report, different-answer pair. The minimum fixed cost is the least sum of member prices over sufficient suites. On each free-report fiber the Bellman value is the minimum worst-case summed read price over correct finite deterministic trees and is attained when finite. The report-first adaptive optimum is the maximum of the fiber optima and is at most the fixed optimum. Both optima are finite exactly when no equal-report, different-answer pair is indistinguishable by the entire shelf. Positive common price scaling preserves the rational costs and optimal choices. Lean establishes these claims. Rust checks the source receipt, statement digests and proof mutations. An independent generic Rust family comparison remains owed under OBL-04.
+For a finite state set and finite shelf of deterministic state-preserving measurements with natural-number prices, a fixed suite suffices exactly when it hits the separating set of every equal-report, different-answer pair. The minimum fixed cost is the least sum of member prices over sufficient suites. On each free-report fiber the Bellman value is the minimum worst-case summed read price over correct finite deterministic trees and is attained when finite. The report-first adaptive optimum is the maximum of the fiber optima and is at most the fixed optimum. Both optima are finite exactly when no equal-report, different-answer pair is indistinguishable by the entire shelf. Positive common price scaling preserves the rational costs and optimal choices. Lean establishes these claims. Rust checks the source receipt, statement digests and proof mutations. An archived Anomalon execution reports agreement on 376,306 instances in the declared OBL-04 families. Acceptance of this external comparison for OBL-04 is open.
 
 - Admissions: `S0_lean_core_host`, `S5_additive_cost_target`
 - Derivation: [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md)
@@ -8456,7 +8456,7 @@ For a finite state set and finite shelf of deterministic state-preserving measur
 - Lean declarations: `fin_le_fin`, `le_inf`, `le_refl`, `le_trans`, `inf_le`, `natMax_le_iff`, `le_natMax`, `natMax_mem`, `maxList_le_iff`, `le_maxList`, `maxList_ne_inf`, `maxList_attained`, `minList_le`, `minList_attained`, `minList_eq_inf`, `exists_of_all_false`, `mem_states`, `mem_shelf`, `qconst_iff`, `not_qconst_ne_nil`, `mem_branch`, `splits_iff`, `branch_shorter`, `branch_eq_self`, `sufficient_iff_hits`, `sufficientB_iff`, `sufficient_congr`, `mem_members`, `members_members`, `cost_members`, `filter_mem_subsets`, `members_mem_subsets`, `fixed_infeasible_iff`, `badPair_iff_separators_nil`, `fixedRow_suff`, `fixedOpt_attained`, `fixedOpt_le`, `fixedOpt_eq_inf_iff`, `fixedOpt_spec`, `option_congr`, `Vf_stable`, `V_bellman`, `bellman_unique`, `V_of_qconst`, `V_of_not_qconst`, `natMax_map_add_ge`, `wc_ask`, `wc_branch_le`, `V_le_wc`, `correct_confuses`, `wc_leaf`, `optTree_spec`, `optimalTree_spec`, `V_eq_fin_iff`, `V_eq_inf_iff`, `mem_fiber`, `adaptiveOpt_empty`, `adaptiveOpt_le`, `optimalStrategy_spec`, `adaptiveOpt_spec`, `pathCost_seqTree`, `correct_seqTree`, `adaptiveOpt_le_fixedOpt`, `feasibility_iff`, `strategy_exists_iff`, `Cost.scale_addNat`, `maxList_scale`, `minList_scale`, `sumPrice_scale`, `cost_scale`, `sufficient_scale`, `fixedOpt_scale`, `maxList_map_scale`, `option_scale`, `Vf_scale`, `V_scale`, `pathCost_scale`, `natMax_map_mul`, `wc_scale`, `correct_scale`, `adaptiveOpt_scale`, `strategyCost_scale`, `Cost.scale_inj`, `optimalSuite_scale`, `cost_le_scale_iff`, `optimalStrategy_scale`, `pick_scale`, `optTree_scale`, `optimalTree_scale`, `same_rational_prices`, `fixedTable_complete`, `bellmanTable_complete`, `pick_spec`, `fourState_fixed`, `fourState_adaptive`, `fourState_first`, `fano_fixed`, `submitted_badPair`, `submitted_infeasible`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json)
 - Rust checks: [code/rust/checks/checks_g09/tests/priced_observation_digests.rs](../code/rust/checks/checks_g09/tests/priced_observation_digests.rs), [code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs)
-- Document references: [atlas/archive/claims/03_finite_obstruction/priced_observation.md](../atlas/archive/claims/03_finite_obstruction/priced_observation.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md), [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md), [docs/priced_observation_statement_digests.json](../docs/priced_observation_statement_digests.json)
+- Document references: [atlas/archive/claims/03_finite_obstruction/priced_observation.md](../atlas/archive/claims/03_finite_obstruction/priced_observation.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md), [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md), [docs/priced_observation_statement_digests.json](../docs/priced_observation_statement_digests.json), [dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json)
 
 ### Claim note
 
@@ -8483,7 +8483,8 @@ numerators and denominator preserves rational costs and optimal choices.
 
 - [DAG JSON, node DER-340](../dag/derivation_dag.json) and [written derivation](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md).
 - Lean [`PricedObservation`](../lean4/PricedObservation.lean), namespace `OmegaCodex.PricedObservation`. The principal declarations include `sufficient_iff_hits`, `fixedOpt_spec`, `V_bellman`, `adaptiveOpt_spec`, `feasibility_iff`, and `same_rational_prices`. The [receipt](../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json) records 99 theorems with axioms within `propext` and `Quot.sound`.
-- Rust [source receipt checker](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [statement digest check](../code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs), [digest coverage test](../code/rust/checks/checks_g09/tests/priced_observation_digests.rs), and [Lean mutation tests](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs) check the formal artifacts. The independent Rust comparison over the declared finite family remains owed as OBL-04. [DER-339](#der-339) has its own bounded Rust policy search.
+- Rust [source receipt checker](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [statement digest check](../code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs), [digest coverage test](../code/rust/checks/checks_g09/tests/priced_observation_digests.rs), and [Lean mutation tests](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs) check the formal artifacts. [DER-339](#der-339) has its own bounded Rust policy search.
+- The [archived execution record](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) reports agreement between the Lean evaluator and Rust solver on 376,306 declared instances. The Fano case covers fixed suites only. The [derivation](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md#external-obl-04-execution-record) gives the source pin, checks and coverage. Acceptance of this external run for OBL-04 is open.
 - [Archived WDP source, §14.6 and GEN-WDP-47](archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md) and [original formalization report](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md).
 
 <a id="der-341"></a>
@@ -8871,6 +8872,51 @@ OPEN: when a family of presentations of a problem is admitted, is the hardness o
 
 - Admissions: `presentation_family_search_hardness_open_question`
 - Document references: [dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md)
+
+<a id="der-364"></a>
+
+## DER-364 · LGGR I B2: exact five-trace fixture with reused source proofs and rational rates
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+For exactly the ordered Boolean triples (1,1,1), (1,1,0), (1,1,0), (1,0,0), (0,1,0), retaining both occurrences of (1,1,0), the length is 5, local passes are 3, global passes are 1, the signed defect sum is -2, and the negative-defect count is 2. With local verdict e1 &amp;&amp; e2 and defect eg - e1*e2, global count minus local count equals the defect sum. Dividing the four counts by the nonzero length 5 gives the exact Rat values LPR=3/5, GPR=1/5, mean defect=-2/5 and NGD=2/5. The standalone source leaf from LGGR commit 5a132051a6ca5f44eed0d3e72c964d524b04208f is copied byte for byte and its five count proofs are applied through checked definitional adapters to the DER-162 counters. Independent Rust computes the four local/global contingency cells and exact rational values, preserves the duplicate, refuses an empty denominator and checks explicit sign/denominator/NGD counterexamples. Formal distinction on one supplied fixture; no population estimate, performed benchmark, weighted path-composition claim or full Volume I import. Admissions: S0_lean_core_host, supplied Bool/List/Int/Rat data and verdicts; rates are explicit reduced Rat records with the sample length as denominator and certified coprimality. All source and adapter declarations have empty axiom sets. All LGGR sources remain in place.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md)
+- Lean: [lean4/WitnessedDifference/LggrIFiveTrace.lean](../lean4/WitnessedDifference/LggrIFiveTrace.lean) · `WitnessedDifference.LggrIFiveTrace`
+- Lean declarations: `fixture_length`, `local_count_source`, `global_count_source`, `delta_sum_source`, `ngd_count_source`, `B2_phone_identity`, `B2b_phone_local_passes`, `B2c_phone_global_passes`, `B2d_phone_delta_sum`, `B2e_phone_ngd_count`, `B2_local_pass_rate`, `B2_global_pass_rate`, `B2_mean_defect`, `B2_negative_defect_rate`, `B2_exact_rates`
+- Verification receipt: [dag/derivations/09_information/der_364/evidence/lean_adapter.json](../dag/derivations/09_information/der_364/evidence/lean_adapter.json)
+- Rust checks: [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs), [code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs](../code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs), [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
+- Rust modules: [code/rust/src/spine/information/lggr_five_trace.rs](../code/rust/src/spine/information/lggr_five_trace.rs)
+- Source custody: [dag/derivations/09_information/der_364/evidence/source_custody.json](../dag/derivations/09_information/der_364/evidence/source_custody.json)
+
+<a id="der-365"></a>
+
+## DER-365 · LGGR I source leaf: retained Boolean witness and exact five-trace count proofs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+The byte-preserved standalone LGGR I source leaf at source revision 5a132051a6ca5f44eed0d3e72c964d524b04208f contains seven declarations under PaperAE004: the local-green/global-red Boolean witness, the three-valued Boolean defect range, and five proofs for the supplied five-trace fixture (local sum 3, global sum 1, defect sum -2, global-minus-local identity, negative-defect count 2). Each declaration re-elaborates under Lean 4.33.0 with an empty axiom set. This node owns the existing source leaf and its seven declarations; DER-364 owns the checked adapters to Omega counters, canonical rational rates and independent exact Rust comparison. The shared leaf is retained whole, with its original namespace, comments and proof terms. Scope is this supplied finite data and the stated Boolean range, not population rates or other Volume I claims. Admission: S0_lean_core_host plus the supplied Bool and Int presentation. The custody manifest binds the copied bytes to the source Git revision and preserves the published B2 aliases. No LGGR deletion is certified.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/09_information/der_365_lggr_i_source_leaf.md](../dag/derivations/09_information/der_365_lggr_i_source_leaf.md)
+- Lean: [lean4/WitnessedDifference/LggrIFiveTraceSource.lean](../lean4/WitnessedDifference/LggrIFiveTraceSource.lean) · `WitnessedDifference.LggrIFiveTraceSource`
+- Lean declarations: `local_green_global_red_counterexample`, `deltaEval_range`, `phone_local_sum`, `phone_global_sum`, `phone_delta_sum`, `phone_identity_global_minus_local`, `phone_negative_defect_count`
+- Verification receipt: [dag/derivations/09_information/der_364/evidence/lean_source.json](../dag/derivations/09_information/der_364/evidence/lean_source.json)
+- Rust checks: [code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs](../code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs), [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
+
+<a id="der-366"></a>
+
+## DER-366 · Finite observer readouts and the external authorization gate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Lean checks the declared two-value, three-message table. Error, lie and honest delivery are pairwise disjoint on each claim row. The constant choice of m2 can agree with witness 0 when the sender retained 1. In the request table, pay executes exactly when it is proposed and the external grant matches. For any report and proposal map into {keep, pay}, the intact gate returns keep when the external grant is absent or mismatched. The three finite statements use no axioms. The general conditional gate uses propext through TFQ-0626. The Rust comparison checks all 288 claim rows and 12 request rows with the Lean toolchain enabled. The grant is supplied separately and its validity is an input.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [Finite observer readouts](../dag/derivations/06_wdp/observer_readout/README.md)
+- Lean: [lean4/WitnessedDifference/ObserverReadout.lean](../lean4/WitnessedDifference/ObserverReadout.lean) · [source-bound receipt](../dag/derivations/06_wdp/observer_readout/observer_readout_verification.json) · [census](../lean4/ObserverReadoutCensus.lean)
+- Rust checks: [receipt verifier](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [observer comparison](../code/rust/checks/checks_g08/tests/test_observer_readout.rs)
 
 <a id="der-349"></a>
 

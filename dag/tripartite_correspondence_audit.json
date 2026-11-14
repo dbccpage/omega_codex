@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 531 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 424 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 534 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 427 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 424 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 220 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 427 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 221 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 531,
-    "perfected_count": 424,
+    "total_nodes": 534,
+    "perfected_count": 427,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 101,
     "bucket_counts": {
-      "DERIVED": 441,
+      "DERIVED": 444,
       "OWED": 80,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 439,
+      "lean_verified": 442,
       "lean_partial": 3,
       "lean_missing": 89,
-      "checks_present": 442,
+      "checks_present": 445,
       "checks_missing": 89,
-      "gated_nodes": 158,
-      "gated_execution_verified": 14,
+      "gated_nodes": 160,
+      "gated_execution_verified": 16,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 220,
-      "prose_documented": 531,
+      "rust_mechanized": 221,
+      "prose_documented": 534,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 441
+      "nodes_with_ungated_checks": 444
     },
-    "lean_formalized_total_theorems": 9454,
-    "lean_formalized_total_modules": 324,
-    "unique_rust_checks": 264,
-    "nodes_with_rust_checks_count": 442,
+    "lean_formalized_total_theorems": 9480,
+    "lean_formalized_total_modules": 327,
+    "unique_rust_checks": 266,
+    "nodes_with_rust_checks_count": 445,
     "rust_verified": true,
-    "rust_files_present": 678,
-    "rust_mechanized_nodes_count": 220
+    "rust_files_present": 693,
+    "rust_mechanized_nodes_count": 221
   },
   "perfected_nodes": [
     "DER-52",
@@ -476,6 +476,9 @@
     "DER-361",
     "DER-362",
     "DER-348",
+    "DER-364",
+    "DER-365",
+    "DER-366",
     "DER-349"
   ],
   "conditionally_perfected_nodes": [
@@ -53863,12 +53866,13 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 5,
           "doc_files": [
             "atlas/archive/claims/03_finite_obstruction/priced_observation.md",
             "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
             "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
-            "docs/priced_observation_statement_digests.json"
+            "docs/priced_observation_statement_digests.json",
+            "dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json"
           ],
           "research_map_refs": [
             "N28",
@@ -55158,6 +55162,282 @@
         "defines_admissions": [
           "presentation_family_search_hardness_open_question"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-364",
+      "code": "LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I B2: exact five-trace fixture with reused source proofs and rational rates",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LggrIFiveTrace",
+          "source_file": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+          "receipt_file": "dag/derivations/09_information/der_364/evidence/lean_adapter.json",
+          "receipt_verified": true,
+          "theorems_count": 15,
+          "theorems": [
+            "fixture_length",
+            "local_count_source",
+            "global_count_source",
+            "delta_sum_source",
+            "ngd_count_source",
+            "B2_phone_identity",
+            "B2b_phone_local_passes",
+            "B2c_phone_global_passes",
+            "B2d_phone_delta_sum",
+            "B2e_phone_ngd_count",
+            "B2_local_pass_rate",
+            "B2_global_pass_rate",
+            "B2_mean_defect",
+            "B2_negative_defect_rate",
+            "B2_exact_rates"
+          ],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+              "commit": "d7c2964ef936a5a4d3e03c2bc0e0de2010e8cb5c",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_five_trace.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 4
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/lggr_five_trace.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md",
+            "dag/derivations/09_information/der_364/evidence/source_custody.json",
+            "dag/derivations/09_information/der_364/evidence/b2_comparison.tsv"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-365",
+      "code": "LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I source leaf: retained Boolean witness and exact five-trace count proofs",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LggrIFiveTraceSource",
+          "source_file": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+          "receipt_file": "dag/derivations/09_information/der_364/evidence/lean_source.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "local_green_global_red_counterexample",
+            "deltaEval_range",
+            "phone_local_sum",
+            "phone_global_sum",
+            "phone_delta_sum",
+            "phone_identity_global_minus_local",
+            "phone_negative_defect_count"
+          ],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+              "commit": "d7c2964ef936a5a4d3e03c2bc0e0de2010e8cb5c",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_five_trace.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 4
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/09_information/der_365_lggr_i_source_leaf.md",
+            "dag/derivations/09_information/der_364/evidence/source_custody.json"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-366",
+      "code": "WDP-OBSERVER-READOUT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Finite observer readouts and the external authorization gate",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ObserverReadout",
+          "source_file": "lean4/WitnessedDifference/ObserverReadout.lean",
+          "receipt_file": "dag/derivations/06_wdp/observer_readout/observer_readout_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "claim_labels_disjoint",
+            "bullshit_can_agree",
+            "request_gate_matches_grant",
+            "no_pay_without_grant"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g08/tests/test_observer_readout.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g08/tests/test_observer_readout.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/observer_readout/README.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     },

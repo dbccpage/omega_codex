@@ -174,9 +174,18 @@ fn handoff_outcome(f: &Value, case: &Value) -> Value {
             successor_listed: list.iter().any(|x| x["id"] == o["by_obligation"]),
         })
         .collect();
+    let summary = case["carried"].as_array().unwrap();
+    for (i, entry) in summary.iter().enumerate() {
+        if !list.iter().any(|o| o["id"] == entry["id"]) {
+            return json!({"expected": "reject", "reason": "unknown_obligation"});
+        }
+        if summary[..i].iter().any(|other| other["id"] == entry["id"]) {
+            return json!({"expected": "reject", "reason": "duplicate_obligation"});
+        }
+    }
     let carried: Vec<Option<Resolution>> = list
         .iter()
-        .map(|o| case["carried"].as_array().unwrap().iter().find(|c| c["id"] == o["id"]).map(|c| resolution(&c["state"])))
+        .map(|o| summary.iter().find(|c| c["id"] == o["id"]).map(|c| resolution(&c["state"])))
         .collect();
     match handoff(&owed, &carried) {
         Ok(()) => json!({"expected": "accept", "reason": null}),
@@ -185,6 +194,7 @@ fn handoff_outcome(f: &Value, case: &Value) -> Value {
             HandoffFault::StateChangedInSummary => "state_changed_in_summary",
             HandoffFault::WaiverWithoutMandate => "waiver_without_mandate",
             HandoffFault::SupersessionTargetMissing => "supersession_target_missing",
+            HandoffFault::UnknownObligation => "unknown_obligation",
         }}),
     }
 }
@@ -336,6 +346,19 @@ fn planted_handoff_outcomes_are_caught() {
         },
         "F14 H2",
     );
+    for id in ["unlisted", "duplicate"] {
+        refused(
+            |d| {
+                let carried = fixture(d, "F14")["handoff_cases"][1]["carried"].as_array_mut().unwrap();
+                let mut entry = carried[0].clone();
+                if id == "unlisted" {
+                    entry["id"] = json!("unlisted");
+                }
+                carried.push(entry);
+            },
+            "F14 H2",
+        );
+    }
 }
 
 /// F11: inside the admitted model the evaluation is supported; with one more admitted

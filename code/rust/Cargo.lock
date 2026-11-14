@@ -267,6 +267,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "omega_autop_s2"
+version = "0.1.0"
+dependencies = [
+ "omega_autop_s1",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "omega_codex_kernels"
 version = "0.1.0"
 dependencies = [

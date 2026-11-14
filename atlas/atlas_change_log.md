@@ -31,13 +31,19 @@ The 375-file [recovered-source package](../dag/derivations/integration/README.md
 
 OWE-120 adds one open obligation to the finite action chain. The Atlas now covers 527 DAG entries, including the existing 526.
 
-DER-349 and OWE-121 add the accountability instances of the fibre criterion and what they leave owed, in the band Authority and receipts. The Atlas now covers 531 DAG entries.
-
 Moved the 324 active Lean receipts next to their derivation stages or into the shared derivation archive. The [relocation map](../dag/derivations/lean_receipt_relocations.json) records the old and new paths. The verifier registry points to the new locations, and gated receipts still bind the original bytes at their recorded commits.
 
 ## Fixed-basis fit review and integration
 
 PR #94 adds DER-363 (two exact rational Rust fixtures, no Lean) and the open presentation-search question OWE-119. The [worked example](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md) lives beside DER-363's evidence and retains its original status table. Review corrected the rank-bound counterexample, the constrained/unconstrained normal-equation distinction and the interpretation of local fit values. The Atlas and ledger now cover 529 nodes, including OWE-120 and the receipt relocations through main at `a608dbcc`.
+
+## Finite observer checks
+
+[DER-366](atlas_claim_ledger.md#der-366) registers the four Lean observer declarations from PR #111 at main revision `c4e436bb`. The [receipt](../dag/derivations/06_wdp/observer_readout/observer_readout_verification.json) binds the module and its local import. The Atlas and ledger cover 532 nodes.
+
+## Accountability instances
+
+DER-349 registers the accountability instances of the fibre criterion. OWE-121 records the outstanding operational and institutional obligations. The Atlas and ledger cover 534 nodes.
 
 ## Papers and DOI inventory
 
@@ -221,3 +227,7 @@ These labels come from READMEs next to publication metadata. A DOI may describe 
 - [projection_obstruction/so_k_invariant_gauge_classification/scripts/paper_template.tex](archive/projection_obstruction/so_k_invariant_gauge_classification/scripts/paper_template.tex)
 - [projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.tex](archive/projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.tex)
 - [projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.tex](archive/projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.tex)
+
+## 2026-11-14 · LGGR I B2 exact fixture import
+
+Added [DER-364](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md): byte-identical standalone source proofs, explicit Omega counter adapters, exact rational wrappers, independent Rust fixture checks and direct Lean/Rust agreement. Source custody and actual axiom dependencies are recorded beside the derivation. The [Atlas](atlas.md) and [claim ledger](atlas_claim_ledger.md) include this bounded slice. No LGGR publication, historical evidence or source file was changed or deleted.

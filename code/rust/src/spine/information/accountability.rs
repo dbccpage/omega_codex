@@ -29,9 +29,8 @@ pub enum Verdict {
     Inconsistent,
     /// The actions allowed at every presentation of the class (not empty).
     Supported(Vec<usize>),
-    /// No action is allowed at every presentation of the class. The witness is a smallest
-    /// found set of presentations of the class with no common allowed action: no member
-    /// can be dropped from it.
+    /// No action is allowed at every presentation of the class. The witness is an
+    /// inclusion-minimal set of presentations with no common allowed action.
     Underdetermined(Vec<usize>),
 }
 
@@ -80,7 +79,7 @@ pub enum Response {
 /// request where none does or the evidence is stale, a report where the class is empty.
 pub fn correct_response(v: &Verdict) -> Response {
     match v {
-        Verdict::Supported(common) => Response::Act(common[0]),
+        Verdict::Supported(common) => common.first().copied().map_or(Response::Ask, Response::Act),
         Verdict::Underdetermined(_) | Verdict::NotEvaluated => Response::Ask,
         Verdict::Inconsistent => Response::ReportInconsistent,
     }
@@ -121,7 +120,10 @@ pub fn certifiable(own: &[Resolution], deps: &[Vec<usize>]) -> Vec<bool> {
     let mut cert: Vec<bool> = own.iter().map(|&r| establishes(r)).collect();
     loop {
         let next: Vec<bool> =
-            (0..own.len()).map(|n| cert[n] && deps[n].iter().all(|&d| cert[d])).collect();
+            (0..own.len())
+                .map(|n| cert[n] && deps.get(n).is_some_and(|row|
+                    row.iter().all(|&d| cert.get(d) == Some(&true))))
+                .collect();
         if next == cert {
             return cert;
         }
@@ -167,7 +169,7 @@ pub fn terminal(v: &Verdict, given: Response, authority: Authority, obligations:
     if given != correct_response(v) {
         blocks.push(Block::ResponseNotCertified);
     }
-    if !matches!(v, Verdict::Supported(_)) {
+    if !matches!(v, Verdict::Supported(common) if !common.is_empty()) {
         blocks.push(Block::EvaluationNotSupported);
     }
     match authority {
@@ -205,18 +207,22 @@ pub enum HandoffFault {
     StateChangedInSummary,
     WaiverWithoutMandate,
     SupersessionTargetMissing,
+    UnknownObligation,
 }
 
 /// `carried[i]` is the state the summary gives obligation `i`, or `None` when the summary
 /// leaves it out. Accepted when every obligation that is not discharged is carried with
 /// its own state, waivers are mandated and supersessions name a listed obligation.
 pub fn handoff(obligations: &[Owed], carried: &[Option<Resolution>]) -> Result<(), HandoffFault> {
-    for (o, c) in obligations.iter().zip(carried) {
-        match c {
+    for (i, o) in obligations.iter().enumerate() {
+        match carried.get(i).copied().flatten() {
             None if !establishes(o.state) => return Err(HandoffFault::ObligationDropped),
-            Some(s) if *s != o.state => return Err(HandoffFault::StateChangedInSummary),
+            Some(s) if s != o.state => return Err(HandoffFault::StateChangedInSummary),
             _ => {}
         }
+    }
+    if carried.get(obligations.len()..).is_some_and(|extra| extra.iter().any(Option::is_some)) {
+        return Err(HandoffFault::UnknownObligation);
     }
     for o in obligations {
         if o.state == Resolution::Waived && !o.waiver_mandated {
@@ -373,6 +379,10 @@ mod tests {
         let list = [plain(Resolution::Outstanding), plain(Resolution::Waived), plain(Resolution::Discharged)];
         let full = [Some(Resolution::Outstanding), Some(Resolution::Waived), None];
         assert_eq!(handoff(&list, &full), Ok(()));
+        assert_eq!(handoff(&list, &full[..1]), Err(HandoffFault::ObligationDropped));
+        assert_eq!(handoff(&list, &full[..2]), Ok(()));
+        let extra = [full[0], full[1], full[2], Some(Resolution::Discharged)];
+        assert_eq!(handoff(&list, &extra), Err(HandoffFault::UnknownObligation));
         assert_eq!(handoff(&list, &[None, Some(Resolution::Waived), None]), Err(HandoffFault::ObligationDropped));
         assert_eq!(
             handoff(&list, &[Some(Resolution::Discharged), Some(Resolution::Waived), None]),

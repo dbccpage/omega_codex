@@ -90,7 +90,7 @@
       "key": "B-GOV",
       "name": "Authority and receipts",
       "about": "Authorization boundaries, evaluators, policies.",
-      "note": "Carried from the governance repositories. Not part of the theory's spine. DER-349 and OWE-121 hold the accountability instances of the fibre criterion and what they leave owed."
+      "note": "Carried from the governance repositories. Not part of the theory's spine."
     },
     {
       "key": "B-AUDIT",
@@ -636,6 +636,9 @@
     "OWE-120": "R3",
     "DER-363": "R7",
     "OWE-119": "R7",
+    "DER-364": "R4",
+    "DER-365": "R4",
+    "DER-366": "B-GOV",
     "DER-349": "B-GOV",
     "OWE-121": "B-GOV"
   }
