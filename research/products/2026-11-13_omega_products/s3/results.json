@@ -1,0 +1,564 @@
+{
+  "schema": "omega.autop.s3.results.v1",
+  "recorded_at_utc": "2026-11-14T05:14:27.4445202Z",
+  "verified_code_commit": "6f61f9c84117dae29270bc352ad2e9f94b573e70",
+  "s2_source_baseline": "a7b2c3c1a69cd6ae1c8796f8457135af201d3839",
+  "integrated_main": "db728bc0f81674e8dd802fb38bfa2f45cac822ad",
+  "platform": "Windows x86_64",
+  "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+  "commands": [
+    {
+      "name": "rust_fmt",
+      "command": [
+        "cargo",
+        "fmt",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "--",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 835,
+      "log_bytes": 50,
+      "log_lf_sha256": "b9c230013c125d9413dedacd96fc1f93bd218c71fd3352e283ca7ef44a15617a",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "s3_record",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "--test",
+        "s3_conformance",
+        "--",
+        "--include-ignored",
+        "--test-threads=1",
+        "--nocapture"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 139798,
+      "log_bytes": 4465,
+      "log_lf_sha256": "5d7b6edbe133075a42da755fbc7d3bd2c82a072ca8efdca80876d8eefdf8e52c",
+      "test_counts": {
+        "passed": 3,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "rust_build",
+      "command": [
+        "cargo",
+        "build",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--workspace"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 31064,
+      "log_bytes": 720,
+      "log_lf_sha256": "24e8119af0322419fb611428bb8130e051bc792b72f23be30dae3fe2cae484ea",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "lean_build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 1397,
+      "log_bytes": 109369,
+      "log_lf_sha256": "858d5f824d9835eda5688c29f55d13039eefdaa71a69fb04e2cdeede758cdae9",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "rust_fisher_check_tests_build",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "-p",
+        "checks_g09",
+        "--test",
+        "test_check_discrete_fisher",
+        "--test",
+        "test_discrete_fisher_mutations",
+        "--no-run"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 4204,
+      "log_bytes": 882,
+      "log_lf_sha256": "27ef0d08fee1aace0b94a09f3c0accda84b63c47be58b84aca6f14c2627c6db3",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "rust_workspace",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--workspace",
+        "--no-fail-fast"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 577409,
+      "log_bytes": 300180,
+      "log_lf_sha256": "28f288ed647db0d675c6c191766e671693ba7ebee2da7d02737af7473d4005a3",
+      "test_counts": {
+        "passed": 3513,
+        "failed": 0,
+        "ignored": 10
+      },
+      "ignored_tests": [
+        "test gated_execution::test_audit_gate_state_matches_the_receipts_on_disk ... ignored, fails until the DAG check lists, the gated receipts and the audit are regenerated for the Rust checks",
+        "test mutations_fail_at_the_mutated_statement ... ignored, compiles 42 Lean mutants (several minutes); needs OMEGA_TEST_LEAN_MUTATIONS=1",
+        "test lean_classifier_matches_direct_baseline ... ignored, requires the scoped Lean build and lake on PATH",
+        "test lean_hidden_chord_minima_match_direct_baseline ... ignored, requires the scoped Lean build and lake on PATH",
+        "test lean_priced_hidden_chord_matches_adaptive_search ... ignored, requires the scoped Lean build and lake on PATH",
+        "test lean_matches_rust_on_every_observer_row ... ignored, requires the pinned Lake/Lean toolchain",
+        "test lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices ... ignored, requires pinned lake/Lean; the required autop_s1 gate enables this",
+        "test lean_core_conformance_and_boundary_corpus ... ignored, requires pinned Lean; required autop_s3 gate enables this and builds its scoped target",
+        "test spine::information::lggr_five_trace::tests::b2_exact_lean_rust_comparison ... ignored, explicit real-Lean comparison; requires pinned Lean toolchain",
+        "test information::lggr_five_trace::tests::b2_exact_lean_rust_comparison ... ignored, explicit real-Lean comparison; requires pinned Lean toolchain"
+      ]
+    },
+    {
+      "name": "autop_s1",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s1",
+        "--",
+        "--include-ignored"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 12445,
+      "log_bytes": 2451,
+      "log_lf_sha256": "d160989af794164daeab612e60e434f16cc7e1f04da19a053af5bf1a1da5beda",
+      "test_counts": {
+        "passed": 15,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "autop_s2",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 53009,
+      "log_bytes": 3800,
+      "log_lf_sha256": "5662d2eca6f48774f4c2dcbaf9ae3dda24e64f9e285de25e7e08d706fc86cc75",
+      "test_counts": {
+        "passed": 25,
+        "failed": 0,
+        "ignored": 1
+      },
+      "ignored_tests": [
+        "test lean_core_conformance_and_boundary_corpus ... ignored, requires pinned Lean; required autop_s3 gate enables this and builds its scoped target"
+      ]
+    },
+    {
+      "name": "autop_s3",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "--test",
+        "s3_conformance",
+        "--",
+        "--include-ignored",
+        "--test-threads=1",
+        "--nocapture"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 90542,
+      "log_bytes": 4366,
+      "log_lf_sha256": "22faffd43ce1286762aba0639222d596adab0addd7b1f4099d3685387d7a998b",
+      "test_counts": {
+        "passed": 3,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "c5_rust_lean",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g08",
+        "--test",
+        "test_editable_chord_square",
+        "--",
+        "--include-ignored"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 5165,
+      "log_bytes": 1026,
+      "log_lf_sha256": "d6818f0105ebaf72afce6f4df41e26519a345b95b1624b4317c517d3aa5542ec",
+      "test_counts": {
+        "passed": 10,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "receipt_EditableChordSquare",
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "WitnessedDifference.EditableChordSquare",
+        "--verify-receipt"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 6535,
+      "log_bytes": 2468,
+      "log_lf_sha256": "77ba24cfb4da02bdfdfc9e751a70dad4dfa243406a1d77f4a535428aa546cd00",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "receipt_HiddenChordSquare",
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "WitnessedDifference.HiddenChordSquare",
+        "--verify-receipt"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 5576,
+      "log_bytes": 2339,
+      "log_lf_sha256": "ee986f4b0ffe695cfa6a317b009d9094f2638dbe9f755d55678450023cc4f33f",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    },
+    {
+      "name": "receipt_PricedHiddenChordSquare",
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "WitnessedDifference.PricedHiddenChordSquare",
+        "--verify-receipt"
+      ],
+      "exit_code": 0,
+      "elapsed_ms": 5848,
+      "log_bytes": 3051,
+      "log_lf_sha256": "eebe0d868e5a589b41fe424c3c4a2b0f182c3ca7232f14484f01f7489e4b0b57",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": []
+    }
+  ],
+  "s3": {
+    "binding_mutations": 17,
+    "c5_subset_executions": 2048,
+    "elapsed_ms": 89300,
+    "false_accepts_on_corpus": 0,
+    "lean_requests": 4848,
+    "proof_audit": {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_elapsed_ms": 45472,
+      "lean_version_output": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "receipt_bytes": 28544,
+      "semantic_definition_mutations": [
+        {
+          "counterexample": "A nonempty input and constantly false predicate must select nothing.",
+          "diagnostic_bytes": 599,
+          "elapsed_ms": 3249,
+          "mutant_lf_sha256": "c1fe26353e6cb1452798ab773775ae2eef9569543e9e54827d15bc5de163c54e",
+          "name": "filter_removed",
+          "status": "rejected_at_target_theorem",
+          "target": "selection_membership"
+        },
+        {
+          "counterexample": "Two equal projected rows must coalesce.",
+          "diagnostic_bytes": 957,
+          "elapsed_ms": 2798,
+          "mutant_lf_sha256": "c9bee72550ab47f8194de9e325a434fa67009bcf0cbc2bae60e540b788f36a08",
+          "name": "projection_duplicates",
+          "status": "rejected_at_target_theorem",
+          "target": "canonical_nodup"
+        },
+        {
+          "counterexample": "Singleton inputs with a false join predicate must produce no output.",
+          "diagnostic_bytes": 1529,
+          "elapsed_ms": 3254,
+          "mutant_lf_sha256": "0b47473e7ba382ee55b722dd9c53cb449a62a4da0a9fad807ca500fc6b2f5f01",
+          "name": "join_condition_removed",
+          "status": "rejected_at_target_theorem",
+          "target": "equijoin_membership"
+        },
+        {
+          "counterexample": "A receiver literal 7 cannot lower to receiver literal 0.",
+          "diagnostic_bytes": 1561,
+          "elapsed_ms": 5958,
+          "mutant_lf_sha256": "6a8cfa4f30017fee27db8cdaa0306f1177205b8c40ec5e2f16ca9420345fb486",
+          "name": "receiver_replaced",
+          "status": "rejected_at_target_theorem",
+          "target": "receiver_lowering"
+        },
+        {
+          "counterexample": "Even a constant pure expression now reports one read and price 1.",
+          "diagnostic_bytes": 285,
+          "elapsed_ms": 4459,
+          "mutant_lf_sha256": "59d1b04c536d671b31ecb76540916a591b020d14c2e180fdd56ea1a4b734d67f",
+          "name": "pure_read_inserted",
+          "status": "rejected_at_target_theorem",
+          "target": "pure_has_no_observations"
+        },
+        {
+          "counterexample": "An altered request/source/input context is accepted while all remaining fields and ledger match.",
+          "diagnostic_bytes": 856,
+          "elapsed_ms": 3348,
+          "mutant_lf_sha256": "acf6f670efb7916162b61c7748e0e4ef489f3a2f731608d4b2863dd95f7a4bc1",
+          "name": "context_unbound",
+          "status": "rejected_at_target_theorem",
+          "target": "evidence_binding"
+        },
+        {
+          "counterexample": "An empty issued ledger cannot justify an accepted reading.",
+          "diagnostic_bytes": 1475,
+          "elapsed_ms": 3469,
+          "mutant_lf_sha256": "4670207d1e95887e387efc6b231831ed5b1ad44ccc911594ecde3708bb27232c",
+          "name": "ledger_unbound",
+          "status": "rejected_at_target_theorem",
+          "target": "evidence_binding"
+        },
+        {
+          "counterexample": "Board version 1 must remain version 1.",
+          "diagnostic_bytes": 406,
+          "elapsed_ms": 2660,
+          "mutant_lf_sha256": "b307f716add674152e3a1e0b5dfd75d40d69e65d5cccb247144c7d41c7943b7a",
+          "name": "version_reset",
+          "status": "rejected_at_target_theorem",
+          "target": "preparation_preserves"
+        },
+        {
+          "counterexample": "One valid passed offer must not become an empty request.",
+          "diagnostic_bytes": 310,
+          "elapsed_ms": 2789,
+          "mutant_lf_sha256": "86fbc7953b7a6886b677c98cb38db078fe9e84ae73f57b6f542f348479b51f00",
+          "name": "offer_subset_dropped",
+          "status": "rejected_at_target_theorem",
+          "target": "preparation_preserves"
+        },
+        {
+          "counterexample": "1 + 2 must be 3, not 1.",
+          "diagnostic_bytes": 348,
+          "elapsed_ms": 6523,
+          "mutant_lf_sha256": "fecdda7cbca222d017843b6800761e006ac71b9e7df5aed1498f8be221630c2f",
+          "name": "addition_operand_dropped",
+          "status": "rejected_at_target_theorem",
+          "target": "add_value"
+        }
+      ],
+      "source_files": 53,
+      "status": "passed",
+      "theorems": 49,
+      "transport_outside_proof_library": {
+        "AutoPFinite.Wire.line": {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "statement": "AutoPFinite.Wire.line : String → Lean.Json"
+        }
+      }
+    },
+    "receiver_inputs": 32,
+    "relation_pairs": 256,
+    "relations": 16,
+    "request_bytes": 4398336,
+    "response_bytes": 375466,
+    "schema": "omega.autop.s3.conformance.v1",
+    "semantic_mutations": 4,
+    "status": "passed",
+    "valid_cases_rejected_on_corpus": 0
+  },
+  "clean_build_and_replay": {
+    "schema": "omega.autop.s3.clean-build.v1",
+    "build": {
+      "exit_code": 0,
+      "elapsed_ms": 82969,
+      "directory_initially_absent": true,
+      "directory": ".lake/s3/clean-build-v2"
+    },
+    "replay_exit_code": 0,
+    "responses": 4848,
+    "replay_elapsed_ms": 36515,
+    "response_lf_sha256": "ed3f17e7b30528d34b0ff88639a86a3122fab0e5d5a5f95459656ae62b83fa93",
+    "matches_previous_full_corpus": true
+  },
+  "authored_theorem_dependency_counts": [
+    {
+      "dependencies": "none",
+      "theorems": 12
+    },
+    {
+      "dependencies": "propext",
+      "theorems": 18
+    },
+    {
+      "dependencies": "Quot.sound, propext",
+      "theorems": 19
+    }
+  ],
+  "source_files_lf_sha256": {
+    ".gitattributes": "5addbb5d3c2b6a0cfc6de8d32cf431931f91bab7161c8801e4bab72e41d2199c",
+    "ci/gates.toml": "af224f9af6056433a7d98b10cb41c95935a2977a11d67b655884ce0b993f09c3",
+    "code/rust/autop_s2/lean/AutoPFinite/Boundary.lean": "71dcb619a7987f2a184b572f87045060b7a62d6fb0f77a235d37c82a25f66c17",
+    "code/rust/autop_s2/lean/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
+    "code/rust/autop_s2/lean/AutoPFinite/Relations.lean": "a325278f76757753753f767eba28f805f4955e88889ba6e9ee0bce8623d454e6",
+    "code/rust/autop_s2/lean/AutoPFinite/Semantics.lean": "60db99dd5b7f3e1ee02d8e0c8d2da3f8276aada1c4c33542de2286651b91c961",
+    "code/rust/autop_s2/lean/AutoPFinite/Values.lean": "a36d25d0161c21ef305d165533b3156c2bce586b4087c255f4ca53019047ef01",
+    "code/rust/autop_s2/lean/AutoPFinite/Wire.lean": "785ffcf064c3cc139a2f19b3e2cba964cfcae5f07876b9cf9cbca9a11e0aba4a",
+    "code/rust/autop_s2/lean/AutoPFiniteCensus.lean": "1d1d0106b42d6b75687d31a05eef11a155165688f47cbd3ebf17b81d5f623f86",
+    "code/rust/autop_s2/lean/AutoPFiniteCore.lean": "6d79a489f284700eb4fd72f882b449ce0cf95ea1a742325b8ebfa8157bffdad4",
+    "code/rust/autop_s2/src/formal.rs": "b773f0bb5308e7bffd44057309801baa0b8aa36612c7e38399f01b2a7bdebfd3",
+    "code/rust/autop_s2/src/lib.rs": "ca146c4b87a3d018d34897b1050eeb457950d4f761c7357e50ddf22322326989",
+    "code/rust/autop_s2/tests/s3_conformance.rs": "95e8f1f1a94827bf0e7b5853ff65af9bced8f4614c246eefc739f34fb0f6e793",
+    "code/rust/autop_s2/tests/s3_support/mod.rs": "fa2caa404aeaf8260e745f647deebbeded16ee8fa49d59af6d6f8c87685f704e",
+    "code/rust/checks/checks_g06/tests/test_local_ci.rs": "250d5538c3cd035bec43381e22fc4cf0a4452c0fbf7538994978753d06440edf",
+    "code/rust/checks/checks_g07/src/check_environment_axiom_census.rs": "218f9f51a2eda95b26580cc4234c9ee95e18a06c949d8812784697f01d949ab8",
+    "code/rust/checks/checks_g07/tests/test_check_environment_axiom_census.rs": "2c82b9bacc4481605e905964f79b2fd76f4a5b2fa2a39028c17dfe900a0dc62b",
+    "lakefile.toml": "b0fa205c809f61bfa6fe2de8ca3526ce333939a4160172dfe43f4d216b02a82f",
+    "research/products/2026-11-13_omega_products/s3/coverage.json": "b77c785182b923a8388e72f0ebb1f1df024141901384642efc05f6d767e6b33f"
+  },
+  "live_environment_census": {
+    "command": "OMEGA_TEST_AXIOM_CENSUS=1 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --test test_check_environment_axiom_census -- --nocapture",
+    "test_counts": {
+      "passed": 14,
+      "failed": 0,
+      "ignored": 0
+    },
+    "log_lf_sha256": "50d8d025b9c77f6e60016dc69507006c70092215dbf9288a085aa40dea5d0c6b",
+    "status": "passed"
+  },
+  "custody_regression": {
+    "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_five_trace",
+    "test_counts": {
+      "passed": 4,
+      "failed": 0,
+      "ignored": 0
+    },
+    "log_lf_sha256": "4f113e846686650d9673981184a000e8254dcd92989a4e8b9df9d6373b8a8c9f",
+    "restored_license_sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+    "status": "passed"
+  },
+  "retained_c5_corpus": {
+    "carrier_mask_cases": 1024,
+    "lowered_executions": 50176,
+    "outside_domain_residuals": 120
+  },
+  "notes": [
+    "The final code bytes are bound above; this evidence is committed after the code commit.",
+    "Workspace tests passed after the checkout-attribute repair. The final delta moved test transport into its Lake-owned executable module and adjusted the audit import; the affected S3 target and full Lean build were rerun, with an empty-directory build and complete comparison-stream replay. Other workspace code was unchanged.",
+    "Cargo counts test functions. Workspace default-environment opt-in suites may return early; only explicitly listed Lean execution/mutation suites were enabled.",
+    "Required gate commands ran locally; this record does not assert a hosted CI run.",
+    "Core proof dependencies exclude Classical.choice. The standard JSON transport dependency is separately recorded in the Lean receipt.",
+    "Elapsed times and evidence sizes are local check measurements, not speed or hardware comparisons.",
+    "No DAG/Atlas content or historical manifest was changed; the LGGR license worktree bytes were restored to the identical Git blob.",
+    "S4 has not been implemented."
+  ]
+}
