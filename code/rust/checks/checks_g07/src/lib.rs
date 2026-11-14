@@ -19,6 +19,8 @@ pub mod check_certificate_refusal;
 #[cfg(feature = "grp_b")]
 pub mod check_complexity_small_instances;
 #[cfg(feature = "grp_b")]
+pub mod check_fixed_basis_fit;
+#[cfg(feature = "grp_b")]
 pub mod check_leibnizian_graph;
 #[cfg(feature = "grp_b")]
 pub mod check_record_reading_lift;

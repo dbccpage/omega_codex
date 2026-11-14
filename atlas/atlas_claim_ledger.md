@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 439 | 438 | 431 | 368 |
-| OWED | 78 | 3 | 9 | 23 |
+| DERIVED | 440 | 438 | 432 | 369 |
+| OWED | 79 | 3 | 9 | 24 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 439 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and has no Lean source in the DAG.
+Among the 440 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 <a id="der-52"></a>
 
@@ -8848,3 +8848,26 @@ OWED: give a bridge from the finite action chain to a continuum amplitude over a
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
 - Document references: [docs/wdp_action_continuum_owed.md](../docs/wdp_action_continuum_owed.md)
+
+<a id="der-363"></a>
+
+## DER-363 · Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point
+
+**DERIVED** · `RUST_VERIFIED` · Own language
+
+FINITE_COMPUTATION, Rust only, no Lean. In code/rust/checks/checks_g07/src/check_fixed_basis_fit.rs (new, from the worked example dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md, entered 2026-11-13 from the proposal of that date; no legacy source; layer formal distinction on finite instances, no complexity or physical reading): for unit vectors u_b in Q^n with P_b = u_b u_b^T and weights w of shape B x C, the model is sum_c X_c (x) X_c with X_c = sum_b w[b][c] P_b, and M(G) = sum over b, d of G[b][d] P_b (x) P_d. Checked in exact rational arithmetic on two synthetic instances, A (n = 4, B = 5, C = 2, two blocks, unit vectors from products of rational Givens rotations, integer weights from a fixed generator with seed 20261113) and B (n = 2, B = 4, C = 2, with P_0 + P_1 = P_2 + P_3): every basis vector has norm exactly 1; the model equals M(w w^T) on every block of A and on B; M(a G1 + b G2) = a M(G1) + b M(G2) for three coefficient pairs and symmetric integer G1, G2 that need not be positive semidefinite; in the weights the model is quadratic (doubling w multiplies it by 4) and not additive; with K[b][d] = (u_b . u_d)^2 the matrix A of inner products of the tensors P_b (x) P_d equals K (x) K, is symmetric, and half the gradient of the squared residual read off the residual tensor equals A g - c at every tried G, with c the vector of inner products of the tensors P_b (x) P_d with the target, so the normal equations are A g = c with A independent of G; t f(G1) + (1 - t) f(G2) - f(t G1 + (1 - t) G2) = t (1 - t) |M(G1 - G2)|^2 and is nonnegative for the five tried t in [0, 1]; the true G = w w^T of each block of A is symmetric, positive semidefinite by exact elimination, of rank C, has zero residual and solves the normal equations; on A, rank K = 5 and rank A = 25, and exact elimination returns the true G as the only solution; a target built on A from weights with C + 1 columns has its only zero-residual G at rank C + 1, so no B x C weights have zero residual on that target; w and w R, for the rotation R with cosine 3/5 and sine 4/5 of the two columns, differ and give the same G and the same tensor; on B, rank K = 3, k = (1, 1, -1, -1) has sum_b k[b] P_b = 0, N = k k^T is positive semidefinite with M(N) = 0, and for t in {1/2, 1, 7} the matrix G + t N is positive semidefinite, has zero residual, differs from G and has rank C + 1 while G has rank C. Three refusal controls: a true G with one diagonal entry raised by 1 is refused, a Gram matrix missing the last column of the weights fails the expansion, and the semidefiniteness test refuses an indefinite matrix, a zero pivot with a nonzero row and an unsymmetric matrix while accepting two singular semidefinite ones. The tests (code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs) add values worked by hand and broken helpers that the checks must refuse. Scope: two instances, not a statement for all n, B, C; the general identities (linearity of M, convexity of the squared residual over the semidefinite cone, non-convexity of the rank bound) are written arguments in the atlas entry and are not checked in Lean; no semidefinite program is solved; no minimum or lower bound is claimed for any task; nothing is stated about the cost of searching for a basis; the cited hardness of general tensor rank and low-rank approximation (Hastad 1990; Hillar and Lim 2013) is not used and not re-derived, and no reduction to this structured family is given; the float64 measurements copied into the atlas entry are not reproduced by this node; no competition data or factorisation derived from it is in the fixture. Fixing the basis changes the problem, so no instance of the free-basis problem is solved, and the node has no bearing on the question of OWE-51. Admissions: the Lean core host is listed because the DAG requires it of every derived node, though no Lean is used; the Rust toolchain and the num-bigint and num-rational crates are trusted as the exact-arithmetic host. OPEN: the question of OWE-119.
+
+- Admissions: `S0_lean_core_host`
+- Rust checks: [code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs](../code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs), [code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs](../code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs)
+- Document references: [dag/derivations/07_computation/der_363_fixed_basis_fit_fixture.md](../dag/derivations/07_computation/der_363_fixed_basis_fit_fixture.md), [dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md)
+
+<a id="owe-119"></a>
+
+## OWE-119 · Hardness of the search over an admitted family of presentations against the unpresented problem: open
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Own language
+
+OPEN: when a family of presentations of a problem is admitted, is the hardness of the search over the family ever lower than the hardness of the unpresented problem? Neither derived nor refuted here, and no node of this DAG depends on its answer. The question is not yet a mathematical statement: answering it needs a declared problem, a declared family of presentations, a cost model and a comparison class, and none of these is fixed. One worked case is recorded in dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md: for a tensor fit with an admitted basis U the remaining fit is linear in G = w w^T with a convex relaxation (instances checked exactly in DER-363), and the reported float64 measurements show a loss of fit quality after one quantisation of U, without measuring its search cost. That is one example with one model family; it is not evidence for a general law in either direction, and the cost of finding U in that case is named and not measured. Separate from OWE-51: fixing a presentation changes the problem, so an answer here in either direction would not by itself bear on P versus NP. Source: the proposal of 2026-11-13, section 6 item 4, as entered in the atlas page, section 8. Discharge: a stated instance of the question (problem, family, cost model, comparison class) together with a derivation or a refutation for that instance; a general answer is not expected.
+
+- Admissions: `presentation_family_search_hardness_open_question`
+- Document references: [dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md)

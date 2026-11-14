@@ -119,6 +119,16 @@ path = "tests/test_complexity_small_instances.rs"
 required-features = ["grp_b"]
 
 [[bin]]
+name = "check_fixed_basis_fit"
+path = "src/bin/check_fixed_basis_fit.rs"
+required-features = ["grp_b"]
+
+[[test]]
+name = "test_fixed_basis_fit"
+path = "tests/test_fixed_basis_fit.rs"
+required-features = ["grp_b"]
+
+[[bin]]
 name = "check_minimum_hitting_set_retraction"
 path = "src/bin/check_minimum_hitting_set_retraction.rs"
 required-features = ["grp_c"]
