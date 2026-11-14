@@ -107,7 +107,7 @@ The checkpoint now classifies 2,524 of 3,360 candidate blob pairs across 2,816 p
 
 The checkpoint now classifies 2,536 of 3,360 candidate blob pairs across 2,828 path pairs. The remaining 824 await adjudication. The [latest batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#scoped-re-review-and-transitive-evidence-change) covers scoped re-review, transitive evidence change, and receipt custody.
 
-The checkpoint now classifies 3,218 of 3,360 candidate blob pairs across 3,573 path pairs. The remaining 142 await adjudication. The [latest checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#exact-checker-and-certificate-custody) records the scoped exact comparison and retained coefficient evidence.
+The checkpoint now classifies 3,249 of 3,360 candidate blob pairs across 3,606 path pairs. The remaining 111 await adjudication. The [latest checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#finite-fixture-production-and-host-admission) records native fixture checks and their producer and consumer boundaries.
 
 The benchmark review now records the [miniF2F template census and H3 sensitivity calculation](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-grouping-and-h3-sensitivity).
 
