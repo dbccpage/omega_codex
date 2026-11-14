@@ -10,6 +10,7 @@ The ordered floor theorems replay. Claims about every host, quantum selection an
 | The recovered Bool presentation is pointed-initial by the C2 proof | `d2_initial_rebuilt` | Quot.sound | FORCED |
 | At a chosen end, C1's local bill is equivalent to existence of carrier equality decisions | `oriented_local_iff_decidable_eq` | propext, Quot.sound | PRICED |
 | Binary selection gives an oriented model of the local bill | `selection_rebuilds_local` | propext, Quot.sound | PRICED |
+| Existence in Prop of a locally characterized orientation for each single orbit is equivalent to unique choice into Bool | `per_object_orientation_iff_unique_choice_bool` | propext, Quot.sound | PRICED |
 | The pointed irreflexivity bill forces distinct designated ends | `ne_forced_rebuilt` | none | FORCED |
 | Starting from an arbitrary C2 object, the bill allows a reverse pair and, in a separate extension, a third place | `bill_leaves_open_from_pair` | none | FORCED |
 | The supply is equivalent to an embedding of a supplied decidable single orbit | `floor_supply_iff_pair_embeds` | none | PRICED |
@@ -41,14 +42,17 @@ The ordered floor theorems replay. Claims about every host, quantum selection an
 1. **Host.** Lean 4.33 core supplies `Type`, `Prop`, equality, functions and
    inductives. The scoped proofs use `propext` and `Quot.sound` where listed.
 2. **One supplied orbit.** Supply a carrier and one fixed-point-free involution
-   with propositional single-orbit coverage. The orbit quotient recovers the
+   with propositional single-orbit coverage. Freeness and coverage force the
+   involution law. The orbit quotient recovers the
    one occurrence; every end is supported. The Bool implementation borrows
    constructor disjointness and its native equality decisions.
 3. **Orientation for the ordered comparison.** Supply one end. The other is
    its partner. With equality decisions the result has the local bill and is
    pointed-initial. Uniform extraction from a proposition-valued pair is
    equivalent to `BinarySelection`, which also yields equality decisions
-   through unique choice for a label. It is a price for the uniform problem.
+   through unique choice for a label. The uniform problem returns a function.
+   Existence in Prop of an orientation for each supplied object costs exactly
+   unique choice into Bool.
 4. **Interpret the established comparisons.** The chosen Bool presentation
    oriented at false supplies `d2`. A symmetric comparison uses the same
    orbit. The third-place comparison adds an Option constructor solely for
@@ -63,3 +67,5 @@ declared comparison classes. C6 uses the local bill from C1, C2's own
 initiality proof and generic fixtures on the same orbit. DER-401's
 `ne_iff_bool_embeds` is reused in the forward supply proof.
 The C3–C5 routes and their separate inputs are in the [proposal](../PROPOSAL.md).
+
+The [prompt review](PROMPT_REVIEW.md) records the follow-up against the five merged PRs.
