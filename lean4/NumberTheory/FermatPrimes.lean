@@ -710,4 +710,3 @@ end OmegaCodex.NumberTheory.FermatPrimes
 #print axioms OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_lucas
 #print axioms OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_lucas_mod
 #print axioms OmegaCodex.NumberTheory.FermatPrimes.lucas_641_mod_128
-
