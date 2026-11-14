@@ -26,7 +26,7 @@ The [foundations-first review](../dag/derivations/architecture_review/2026-11-13
 
 ## The story in brief
 
-**1. The Floor.** Two-ness is still supplied. Within three explicitly declared comparison classes, maps and the listed host type formers do not create the required supply [DER-401]; a host-wide assertion remains open [OWE-201]. Extracting the pointing of a single-edge relation as data has a unique-choice price, while a one-occurrence quiver or enumerated Boolean table supplies it directly [DER-402]. The unordered symmetric-pair version remains open [OWE-202]. See [Chapter 1](#chapter-1).
+**1. The Floor.** R1 starts with the supplied free single orbit U0 [OWE-203, DER-800]. Selecting an end and supplying equality decisions gives the oriented floor comparison [DER-802]. The fixed-carrier unordered extraction price is binary selection [OWE-202]. See [Chapter 1](#chapter-1).
 
 **2. Distinction.** Each of the four cells into the located reading is now related in Lean to Boolean comprehension, and the locatedness schema is related to the weak law plus unique choice into Bool [DER-400]. This prices the principles; it does not establish their provability, refutability or independence in Lean core without choice [OWE-200, OWE-44]. The above-point Horn converse is now carried on every carrier without decidable equality [DER-403]; the older obligation [OWE-45] remains in the ledger without an automatic bucket promotion. The rung status is met with the price of excluded middle stated, not a claim that all these principles hold in the constructive host. See [Chapter 2](#chapter-2).
 
@@ -107,9 +107,9 @@ The external-witness side branch [DER-337, OWE-117] studies an admitted licence 
 
 ### Where the story starts
 
-Every story of a cosmos has to choose its first sentence, and the choice is never free. This one begins with a mark, written `<>` in the repository, and with a plain question: what is the least that must be put on the table before that mark can be said to carry a difference? The first rung of the Codex spine is called the Floor because nothing lies under it except what is supplied. There is no earlier rung to inherit from. What stands in the place of an inheritance is a bill: a list of the things that were handed in from outside and not derived.
+R1 starts with U0, a supplied host carrier with a free partner map and one propositionally inhabited orbit [OWE-01, OWE-203]. Freeness and coverage force the involution law. The point of the bill is to account for this supply and for the extra inputs used by each comparison [DER-800, DER-801]. The original inscription `<>` belongs to the historical account of the oriented floor.
 
-The exit test for the rung is stated in one sentence. The beginning is to be stated as one object, with a bill of what was supplied, and no smaller bill is to be known. The spine records the verdict as met, with two-ness borrowed from the host. The second half of that verdict matters as much as the first, and this chapter will keep returning to it. The object exists, it is characterised up to isomorphism by a universal property [DER-102, DER-333], and its bill is short. The two-ness of its two ends is not derived, though. It is the inequality $\mathsf{false} \neq \mathsf{true}$ of the host logic, used and acknowledged [DER-331, DER-333].
+Pair labels modulo exchange give one occurrence. With a supplied end and the stated equality decisions, the label quotient and full-support symmetric relation give presentations of U0. Equivariant map classes are unique modulo target swap with source equality decisions. The raw maps retain the swap obstruction [DER-800, DER-801].
 
 Two cautions apply to the whole chapter. First, the central results here are formal distinctions: statements proved in a supplied formal setting about relations, points and maps. None is an operational specification, and none is a performed witnessing. The central nodes say so in their own statements [DER-102, DER-331, DER-333, DER-335], and two of them add that a token is a term of a supplied sort and that nothing states that anything occurred [DER-331, DER-333]. Second, the word "beginning" names the first position in an order of dependence and not a moment [DER-333]. Nothing in this chapter is a claim about the physical world.
 
@@ -119,9 +119,9 @@ The first line of the bill is the host. All statements in the Codex are written 
 
 The host is not a neutral page. It comes with an inductive type $\mathsf{Bool}$ that has two distinct constructors, and with $\mathsf{Unit}$, products, $\mathbb{N}$ and the finite types $\mathsf{Fin}\,n$ [DER-331, DER-333]. The fact that $\mathsf{false} \neq \mathsf{true}$ is therefore available before the story has said a word. What the host admission buys is a language in which the rest can be stated and checked. What it costs is that a two-element type is already on the table. The chapter is written so that this cost stays visible.
 
-### The mark needs two places
+### The oriented comparison and its two places
 
-The second line of the bill is the mark itself, taken as a difference. To instantiate a concrete mark from the inscription `<>` one must supply a type $\alpha$, a binary relation $R$ on it, and an inhabited off-diagonal witness: a pair $(a, b)$ with
+The original oriented construction instantiates a mark from the inscription `<>` by supplying a type $\alpha$, a binary relation $R$ on it, and an inhabited off-diagonal witness: a pair $(a, b)$ with
 
 $$R\,a\,b \quad\text{and}\quad a \neq b.$$
 
@@ -213,21 +213,21 @@ The language of occurrences invites a slide from "a token of the occurrence sort
 
 ### What is forced, what is admitted, what is missing
 
-**Forced, given the supplied pair.** The least relation on the pair, and the coincidence of its irreflexivity, its one-way-ness and $a \neq b$ [DER-331]. The initiality of the oriented two-point object among pointed witnessed relations, with the carrier of any initial object in bijection with $\mathsf{Bool}$ [DER-102]. The identification of that object with one occurrence whose ends are unglued, the failure of uniqueness with two occurrences, and the exact content of the irreflexivity bill [DER-333]. The classification of which of 32 classes of maps keep a two-point candidate initial [DER-335]. Around these: the equivalence of soundness and irreflexivity [DER-01], the refusal of subsingleton carriers [DER-03, DER-45, TFQ-0630], the independence of the pointed distinction from global laws [TFQ-0537], and the loop made by merging the ends of an asserted pair [DER-87].
+**Oriented comparison, given a selected end.** The least relation on the pair, and the coincidence of its irreflexivity, its one-way-ness and $a \neq b$ [DER-331]. The initiality of the oriented two-point object among pointed witnessed relations, with the carrier of any initial object in bijection with $\mathsf{Bool}$ [DER-102]. The identification of that object with one occurrence whose ends are unglued, the failure of uniqueness with two occurrences, and the exact content of the irreflexivity bill [DER-333]. The classification of which of 32 classes of maps keep a two-point candidate initial [DER-335]. Around these: the equivalence of soundness and irreflexivity [DER-01], the refusal of subsingleton carriers [DER-03, DER-45, TFQ-0630], the independence of the pointed distinction from global laws [TFQ-0537], and the loop made by merging the ends of an asserted pair [DER-87]. The reconstruction from U0 prices pointed initiality by decidable carrier equality [DER-802].
 
-**Admitted.** The host logic, with $\mathsf{Bool}$ and its two distinct constructors [OWE-01]. The off-diagonal mark: a type, a relation and an inhabited pair with $a \neq b$ [OWE-02]. In the one-occurrence formulation the pair and the relation are no longer separate items, but the occurrence sort with one token is a parameter, the representation $\mathrm{Oc} \times \mathsf{Bool}$ is a chosen definition, and the class of pointed witnessed relations is a named admitted signature [DER-331, DER-333, DER-102]. Two-ness comes from the host's $\mathsf{false} \neq \mathsf{true}$. It is borrowed and not derived, and both central nodes list "a derivation of two-ness" among the things they do not claim [DER-331, DER-333].
+**Admitted.** The Lean host and the free single orbit [OWE-01, OWE-203]. A selected end and decidable equality suffice for the oriented local bill [DER-802]. The original oriented route supplies an off-diagonal relation witness [OWE-02]. In its one-occurrence formulation the occurrence sort with one token is a parameter and the class of pointed witnessed relations is a supplied signature [DER-331, DER-333, DER-102].
 
-**Missing.** A derivation of two-ness or a host-wide impossibility result remains open [OWE-201]; the new no-go results have three explicitly stated comparison classes [DER-401]. Extraction of pointing as data is now priced by unique choice, with supplied one-occurrence and enumerated Boolean cases carried separately [DER-402]. The unordered symmetric-pair version remains open [OWE-202]. The bridge from a single undivided mark to the two-ended root remains open [OWE-05]. No unrestricted minimum for the beginning is asserted without a comparison class and cost measure [DER-333].
+**Prices and open questions.** For each supplied U0, existence in Prop of a locally characterized orientation is equivalent to unique choice into Bool [DER-803]. The uniform unordered extraction schema over fixed carriers is equivalent to binary selection [DER-800, OWE-202]. The ordered extraction has the separate unique-choice price [DER-402]. The reverse implication from unique choice to binary selection, or a separation, remains open [OWE-200]. So do a host-wide supply theorem, the bridge from a single undivided mark to the two-ended root, and a common bill grammar [DER-401, OWE-201, OWE-05, DER-804].
 
-**Verdict.** The exit test asks for one object with a bill and no smaller bill known. The object is $\mathrm{oneOcc}$, initial in the class of [DER-102] and isomorphic to $d_2$ [DER-333]. The bill is the host and the mark [OWE-01, OWE-02]. The test is met in the form the spine records: met, with two-ness borrowed. "No smaller bill is known" is a statement about the present state of the graph and is not a theorem of minimality.
+**Verdict.** The floor exhibits one supplied orbit with its bill. The two-ness is borrowed. The C1 grammar refutes atomhood of both oriented bills in its declared comparison class [DER-804].
 
 ### Toward the next rung
 
-The Floor ends with a one-way pair and a deliberately open question about its symmetric sibling. The bill leaves the symmetric pair open as a model [DER-333]; the half-occurrence description produces it as the symmetric closure of the one-way relation and loses direction in doing so [DER-331]; and passing from $D_2$ to $S_2$ is itself listed as a structural admission [OWE-03]. The next chapter, "2. Distinction", takes up what can be said once the pair is read in more than one way: the nine readings of one primitive difference and their implication matrix [DER-103], whose four open cells into the located reading are a recorded debt [OWE-44]; the prices of apartness schemas [DER-90]; the recovery of Boolean logic from the two-slot carrier [DER-183]; and the two characters of the exchange [DER-330]. The exit test there asks for Boolean logic recovered from the difference with the price of excluded middle stated. The Floor has already met a price of that kind: cotransitivity for the identity readout on propositions is equivalent to weak excluded middle [DER-86].
+The partner law gives symmetry for U0. The original directed route lists the extension from D2 to S2 as an admission [OWE-03]; DER-331 also carries the symmetric half-occurrence comparison. The next chapter takes up the readings of primitive difference [DER-103], the price of observer apartness [DER-90], Boolean logic on the selected two-slot carrier [DER-183] and the exchange characters [DER-330].
 
-### Integrated rung results (2026-11-13)
+### Comparisons registered with U0
 
-Two-ness is still supplied. Within three explicitly declared comparison classes, maps and the listed host type formers do not create the required supply [DER-401]; a host-wide assertion remains open [OWE-201]. Extracting the pointing of a single-edge relation as data has a unique-choice price, while a one-occurrence quiver or enumerated Boolean table supplies it directly [DER-402]. The unordered symmetric-pair version remains open [OWE-202].
+DER-401 compares three ways of trying to obtain the required supply. The registration adds the apartness-first and higher-universe comparisons, with tightness and the declared catalogue where used [DER-805, DER-806]. The carrier comparisons treat half-exchange and diagonal coherence [DER-807, DER-808]. The supplied covers give the local difference and contextual gluing results [DER-809, DER-810]. The reflection branch uses supplied host presentations and the actual verdict image of the Reach checker [DER-811, DER-812]. The [registration record](../research/unnamed_structure/REGISTRATION.md) states each comparison’s scope.
 
 <a id="chapter-2"></a>
 
@@ -237,7 +237,7 @@ Two-ness is still supplied. Within three explicitly declared comparison classes,
 
 ### Where we stand
 
-The first chapter ended with very little: one occurrence with two unglued ends [DER-333], and the oriented two-point object, which has exactly one map into every pointed witnessed relation [DER-102]. That object is a pair with one asserted edge from the first point to the second. Nothing in it says that the edge can be read backwards, that the two points are "the same kind of thing", or that "different" has a complement called "same".
+The floor supplies one free orbit U0 [OWE-203, DER-800]. Its partner relation is symmetric. Selecting an end gives the oriented comparison, including the one occurrence with two unglued ends and the pointed-initial two-point object [DER-802, DER-333, DER-102].
 
 This chapter is the second rung of the spine. Its subject is what can be said about a difference once it is there: when two things count as apart, what sameness is when it is defined as the failure of apartness, what changes when the edge is allowed to run both ways, how the both-ways pair becomes a bit, and how much logic the bit carries. The exit test of the rung is stated in one line: Boolean logic recovered from the difference, with the price of excluded middle stated. The integrated verdict is met with priced excluded middle; the host-status obligations remain open.
 
@@ -309,7 +309,7 @@ Finally, a syntactic check on the starting definition. Over one chosen two-varia
 
 ### The both-ways pair
 
-The floor's edge is oriented. To read it in both directions is an admission, not a consequence: extending the directed difference $D_2$ to the symmetric apartness $S_2$ is the admission S2, listed with composition of endomorphisms (S3), a retention bit (S4) and an additive cost target (S5) as explicit structural admissions [OWE-03]. The nine readings already showed why it cannot be otherwise, since $A$ does not imply $B_s$ and the oriented object itself is the countermodel [DER-103].
+The original oriented comparison extends $D_2$ to symmetric apartness $S_2$ through the S2 admission [OWE-03]. The oriented object refutes the implication from $A$ to $B_s$ [DER-103]. In U0, symmetry follows directly from the partner law [DER-800]. Composition, retention and cost remain separate admissions inside OWE-03.
 
 With S2 admitted, the two-position census is complete and short. Of the $16$ binary relations on $\mathrm{Bool}$, exactly $4$ are irreflexive: the empty relation, $D_2$, its reverse, and $S_2$. The oriented relation $D_2$ has trivial automorphism group. The symmetric relation $S_2$ has automorphism group $C_2 = \{\mathrm{id}, \mathrm{flip}\}$, acting freely and transitively, so the two-slot carrier is a $C_2$-torsor: any two slots are related by a unique displacement. Neither slot is marked as an origin (reading, no node). Idempotent closure and diagonal merger collapse the difference [DER-02]. The same module records, on a three-point carrier, that irreflexivity and symmetry do not force cotransitivity (`cotrans_not_forced_by_irrefl_symm`), in agreement with the matrix above.
 
@@ -357,7 +357,7 @@ For regimes whose forms all have arity two, separability is exactly visibility: 
 
 **Forced.** Four results carry the rung. The nine readings and their implication matrix, with 17 implications, 51 countermodels and 4 OPEN cells [DER-103]. The apartness schema prices: cotransitivity is $\mathrm{WLEM}$, stability is $\mathrm{DNE}$, locatedness implies $\mathrm{WLEM}$ [DER-90]. Boole from the two-slot carrier, with the two inexpressibility obstructions, Shannon expansion and NAND completeness within the stated budget [DER-183]. And exactly two characters of the exchange, with the sign following only from supplied nontriviality [DER-330]. Each is checked in Lean over the supplied host [OWE-01].
 
-**Admitted.** The step from the oriented pair to the both-ways pair is the symmetry extension S2, an explicit structural admission [OWE-03]; the torsor, the mirror result and the characters all stand on it [DER-02, DER-04, DER-330]. Conjunction is admitted, not derived, and the obstruction that makes this necessary is itself proved [DER-183]. Wherever a located reading is used, a locating Boolean function for the relation is supplied per use; such a function gives excluded middle at each pair of points [OWE-44]. Nontriviality of the exchange character and a basepoint value enter only as hypotheses [DER-330].
+**Admitted.** The original oriented comparison supplies the symmetry extension S2 [OWE-03]; the torsor, the mirror result and the characters all stand on it [DER-02, DER-04, DER-330]. Conjunction is admitted, not derived, and the obstruction that makes this necessary is itself proved [DER-183]. Wherever a located reading is used, a locating Boolean function for the relation is supplied per use; such a function gives excluded middle at each pair of points [OWE-44]. Nontriviality of the exchange character and a basepoint value enter only as hypotheses [DER-330].
 
 Each of the four cells into the located reading is now related in Lean to Boolean comprehension, and the locatedness schema is related to the weak law plus unique choice into Bool [DER-400]. This prices the principles; it does not establish their provability, refutability or independence in Lean core without choice [OWE-200, OWE-44]. The above-point Horn converse is now carried on every carrier without decidable equality [DER-403]; the older obligation [OWE-45] remains in the ledger without an automatic bucket promotion. The rung status is met with the price of excluded middle stated, not a claim that all these principles hold in the constructive host. The operational choice of exchange character and the unrestricted graph rephasing criterion remain open [OWE-110, OWE-20].
 
@@ -1632,7 +1632,7 @@ The integration adds the following 19 nodes, without converting their open oblig
 - [DER-403] (DERIVED): Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality.
 - [OWE-200] (OWED): Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice.
 - [OWE-201] (OWED): Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points.
-- [OWE-202] (OWED): Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data.
+- [OWE-202] (OWED, discharged by DER-800): The fixed-carrier unordered pointing schema has the binary-selection price.
 - [DER-600] (DERIVED): One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced.
 - [DER-500] (DERIVED): Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences.
 - [DER-501] (DERIVED): Kraft's Inequality for Prefix-Free Binary Codes, Its Converse by the Canonical Code, and Unique Decoding.
@@ -1663,7 +1663,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-55 · Hollow-Tetrahedron H^2(S^2; Z) Monopole Obstruction and Primal-Dual L1 Duality, 4-Simplex Pentachoron Exactness, and Discrete Cayley Orthogonality](atlas_claim_ledger.md#der-55) | DERIVED | Obstruction geometry | Yes |
 | [DER-56 · Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13](atlas_claim_ledger.md#der-56) | DERIVED | Replay, ledgers and syntheses | Yes |
 | [OWE-01 · Constructive Type-Theoretic Host Substrate (S0)](atlas_claim_ledger.md#owe-01) | OWED | Floor | Yes |
-| [OWE-02 · Inhabited Off-Diagonal Mark Witness (S1)](atlas_claim_ledger.md#owe-02) | OWED | Floor | Yes |
+| [OWE-02 · Oriented Off-Diagonal Mark Witness (S1)](atlas_claim_ledger.md#owe-02) | OWED | Floor | Yes |
 | [OWE-03 · Symmetry Extension, Composition Law, Retention Axis, and Cost Target Admissions (S2-S5)](atlas_claim_ledger.md#owe-03) | OWED | Distinction | Yes |
 | [OWE-04 · Post-Seal Unfreezing Mechanisms: Multiplicity, Indexed Family, or Dynamics (M1-M3)](atlas_claim_ledger.md#owe-04) | OWED | Succession | Yes |
 | [DER-01 · Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution](atlas_claim_ledger.md#der-01) | DERIVED | Floor | Yes |
@@ -2162,7 +2162,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-403 · Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality](atlas_claim_ledger.md#der-403) | DERIVED | Distinction | Yes |
 | [OWE-200 · Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice](atlas_claim_ledger.md#owe-200) | OWED | Distinction | Yes |
 | [OWE-201 · Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points](atlas_claim_ledger.md#owe-201) | OWED | Floor | Yes |
-| [OWE-202 · Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data](atlas_claim_ledger.md#owe-202) | OWED | Floor | Yes |
+| [OWE-202 · Pointing Extraction for an Unordered Single Pair](atlas_claim_ledger.md#owe-202) | OWED | Floor | Yes |
 | [DER-700 · Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record](atlas_claim_ledger.md#der-700) | DERIVED | Identity of presentations | Yes |
 | [DER-701 · Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity](atlas_claim_ledger.md#der-701) | DERIVED | Identity of presentations | Yes |
 | [OWE-350 · Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises from the Codex Itself](atlas_claim_ledger.md#owe-350) | OWED | Identity of presentations | Yes |
@@ -2221,6 +2221,20 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9123 · Constructive ordered-field support: explicit comparison and exact product differences](atlas_claim_ledger.md#der-9123) | DERIVED | Outside models and analysis | Yes |
 | [DER-9124 · Constructive rational host: existing quotient with checked field and order instances](atlas_claim_ledger.md#der-9124) | DERIVED | Outside models and analysis | Yes |
 | [DER-372 · Woland first mismatched binding field](atlas_claim_ledger.md#der-372) | DERIVED | Authority and receipts | Yes |
+| [DER-800 · A Free Single Orbit and the Price of Unordered Pointing](atlas_claim_ledger.md#der-800) | DERIVED | Floor | Yes |
+| [DER-801 · Presentations of U0 and Equivariant Map Classes](atlas_claim_ledger.md#der-801) | DERIVED | Floor | Yes |
+| [DER-802 · The Oriented Floor from a Selected End of U0](atlas_claim_ledger.md#der-802) | DERIVED | Floor | Yes |
+| [DER-803 · The Price of Per-Object Orientation in Prop](atlas_claim_ledger.md#der-803) | DERIVED | Floor | Yes |
+| [DER-804 · The Oriented Atom Test in the Declared Build Grammar](atlas_claim_ledger.md#der-804) | DERIVED | Roads tried and not needed | Yes |
+| [DER-805 · Apartness-First Orbit, Tightness and Restricted Forcing](atlas_claim_ledger.md#der-805) | DERIVED | Roads tried and not needed | Yes |
+| [DER-806 · A Cotransitive Apartness Pair Can Fail Tightness](atlas_claim_ledger.md#der-806) | DERIVED | Roads tried and not needed | Yes |
+| [DER-807 · Half-Exchange and Coherence in Declared Carrier Models](atlas_claim_ledger.md#der-807) | DERIVED | Physics and quantum comparisons | Yes |
+| [DER-808 · Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence](atlas_claim_ledger.md#der-808) | DERIVED | Physics and quantum comparisons | Yes |
+| [DER-809 · Local Difference, Specker Obstruction and Two-Table Gluing](atlas_claim_ledger.md#der-809) | DERIVED | Physics and quantum comparisons | Yes |
+| [DER-810 · PR Support and Uniform Matching Marginals](atlas_claim_ledger.md#der-810) | DERIVED | Physics and quantum comparisons | Yes |
+| [DER-811 · Host Presentations of U0 and the Reach Verdict Pair](atlas_claim_ledger.md#der-811) | DERIVED | Roads tried and not needed | Yes |
+| [DER-812 · The Proposition Readout Price and the Actual Reach Image](atlas_claim_ledger.md#der-812) | DERIVED | Roads tried and not needed | Yes |
+| [OWE-203 · Supplied U0 Carrier and Free Single Orbit](atlas_claim_ledger.md#owe-203) | OWED | Floor | Yes |
 | [DER-9125 · Local epsilon-delta calculus over an ordered field](atlas_claim_ledger.md#der-9125) | DERIVED | Outside models and analysis | Yes |
 | [DER-9126 · LGGR F2: derivative and necessary interior condition](atlas_claim_ledger.md#der-9126) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->

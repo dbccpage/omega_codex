@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 566 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T22:26:47.464939+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 580 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T22:55:02.055409+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 566 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 580 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,17 +133,17 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 566,
+    "total_nodes_audited": 580,
     "perfected_nodes": 459,
     "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 101,
+    "non_perfected_nodes": 115,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2356,
-    "total_missing_integration_tests": 1929,
-    "total_missing_end_to_end_tests": 1899,
-    "total_missing_mutation_tests": 1963,
-    "total_missing_test_items": 8147,
+    "total_missing_unit_tests": 2384,
+    "total_missing_integration_tests": 1957,
+    "total_missing_end_to_end_tests": 1927,
+    "total_missing_mutation_tests": 1991,
+    "total_missing_test_items": 8259,
     "existing_tests_with_sufficient_execution_evidence": 133,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
@@ -550,7 +550,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "SUPPLIED_HOST_ADMISSION",
-      "title": "Inhabited Off-Diagonal Mark Witness (S1)",
+      "title": "Oriented Off-Diagonal Mark Witness (S1)",
       "current_coverage": {
         "lean_theorems_count": 1,
         "rust_checks": [],
@@ -32248,8 +32248,8 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "Pointing Extraction for an Unordered Single Pair",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -32266,15 +32266,13 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "The checked discharge carries the relevant mechanization.",
         "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Open obligation, no Lean statement. DER-402 prices the ordered case only. For a relation holding exactly at (a, b) and (b, a) the pair is fixed up to exchange, ...",
-        "Prose vs code gap: Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. direction_not_recovered of DER-331 bears on it and does n...",
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+        "Prose vs code gap: Statement in dag/derivation_dag.json and scripts/register_spine_r12_nodes.py; no module exists for it. direction_not_recovered of DER-331 bears on it and does n..."
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] (1) A definition of the unordered single-pair relation and of extraction into the two-element quotient.",
@@ -36085,6 +36083,733 @@
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] No separate mutation run is recorded.",
         "[Adversary 2 - Mechanization] No separate mutation run is recorded."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-800": {
+      "id": "DER-800",
+      "code": "U0-UNNAMED-STRUCTURE",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "A Free Single Orbit and the Price of Unordered Pointing",
+      "current_coverage": {
+        "lean_theorems_count": 15,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 9
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns distinctness and one-orbit coverage.",
+        "prose_vs_code": "Raw equivariant maps retain the swap ambiguity.",
+        "boundaries_and_assumptions": "Unordered extraction is uniform over inputs on each fixed carrier."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 9.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns distinctness and one-orbit coverage....",
+        "Prose vs code gap: Raw equivariant maps retain the swap ambiguity....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of distinctness and one-orbit coverage.",
+        "[Adversary 2 - Mechanization] Compare the two equivariant maps of the Boolean orbit and their single class."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-800 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. Unordered extraction is uniform over inputs on each fixed carrier.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-801": {
+      "id": "DER-801",
+      "code": "U0-PRESENTATIONS",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Presentations of U0 and Equivariant Map Classes",
+      "current_coverage": {
+        "lean_theorems_count": 5,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns decidable carrier equality and the full-support hypothesis.",
+        "prose_vs_code": "A round trip with an explicit end uses source equality decisions.",
+        "boundaries_and_assumptions": "Necessity of equality decisions for map classes uses the Boolean target."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns decidable carrier equality and the full-support hypothesis....",
+        "Prose vs code gap: A round trip with an explicit end uses source equality decisions....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of decidable carrier equality and the full-support hypothesis.",
+        "[Adversary 2 - Mechanization] Check the quotient and full-support relation presentations on relabelled finite carriers."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-801 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. Necessity of equality decisions for map classes uses the Boolean target.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-802": {
+      "id": "DER-802",
+      "code": "U0-REBUILD",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The Oriented Floor from a Selected End of U0",
+      "current_coverage": {
+        "lean_theorems_count": 8,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 7,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns the explicitly selected end and decidable equality.",
+        "prose_vs_code": "The equality price applies to the local bill of a chosen orientation.",
+        "boundaries_and_assumptions": "The added third place uses a separate Option extension."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns the explicitly selected end and decidable equality....",
+        "Prose vs code gap: The equality price applies to the local bill of a chosen orientation....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of the explicitly selected end and decidable equality.",
+        "[Adversary 2 - Mechanization] Compare each selected Boolean end with the corresponding oriented relation."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-802 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. The added third place uses a separate Option extension.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-803": {
+      "id": "DER-803",
+      "code": "U0-ORIENTATION-PRICE",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The Price of Per-Object Orientation in Prop",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns existence of a locally characterized orientation in Prop.",
+        "prose_vs_code": "Uniform edge selection and per-object existence are different schemas.",
+        "boundaries_and_assumptions": "The necessity argument uses the two-proposition presentation."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns existence of a locally characterized orientation in Prop....",
+        "Prose vs code gap: Uniform edge selection and per-object existence are different schemas....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of existence of a locally characterized orientation in Prop.",
+        "[Adversary 2 - Mechanization] Check that clients preserve the distinction between the two orientation schemas."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-803 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. The necessity argument uses the two-proposition presentation.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-804": {
+      "id": "DER-804",
+      "code": "U0-YARDSTICK",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The Oriented Atom Test in the Declared Build Grammar",
+      "current_coverage": {
+        "lean_theorems_count": 15,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns the eight declared productions and all predicates on PtdRel.",
+        "prose_vs_code": "The spare-place obstruction refutes the atom condition for both tested bills.",
+        "boundaries_and_assumptions": "A common grammar spanning pointed and unpointed bills has not been specified."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns the eight declared productions and all predicates on PtdRel....",
+        "Prose vs code gap: The spare-place obstruction refutes the atom condition for both tested bills....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of the eight declared productions and all predicates on PtdRel.",
+        "[Adversary 2 - Mechanization] Compare the spare-place obstruction and support of bijective re-housing."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-804 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. A common grammar spanning pointed and unpointed bills has not been specified.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-805": {
+      "id": "DER-805",
+      "code": "U0-APART-FIRST",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Apartness-First Orbit, Tightness and Restricted Forcing",
+      "current_coverage": {
+        "lean_theorems_count": 8,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 2
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns cotransitivity and the tightness hypothesis for reflecting host equality.",
+        "prose_vs_code": "The observer cotransitivity schema has a separate WLEM price.",
+        "boundaries_and_assumptions": "Catalogue-relative forcing depends on the chosen list of models."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 2.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns cotransitivity and the tightness hypothesis for reflecting host equality....",
+        "Prose vs code gap: The observer cotransitivity schema has a separate WLEM price....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of cotransitivity and the tightness hypothesis for reflecting host equality.",
+        "[Adversary 2 - Mechanization] Compare forcing in the singleton catalogue and the unrestricted model class."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-805 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. Catalogue-relative forcing depends on the chosen list of models.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-806": {
+      "id": "DER-806",
+      "code": "U0-APARTNESS-FIBRES",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "A Cotransitive Apartness Pair Can Fail Tightness",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns the first-coordinate apartness on the declared four-point carrier.",
+        "prose_vs_code": "Cotransitivity is compatible with failure of tightness in this presentation.",
+        "boundaries_and_assumptions": "The second coordinate is visible to host equality and invisible to apartness."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns the first-coordinate apartness on the declared four-point carrier....",
+        "Prose vs code gap: Cotransitivity is compatible with failure of tightness in this presentation....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of the first-coordinate apartness on the declared four-point carrier.",
+        "[Adversary 2 - Mechanization] Enumerate the equal and apart pairs of the four-point fixture."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-806 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. The second coordinate is visible to host equality and invisible to apartness.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-807": {
+      "id": "DER-807",
+      "code": "U0-QUANTUM-FORK",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Half-Exchange and Coherence in Declared Carrier Models",
+      "current_coverage": {
+        "lean_theorems_count": 12,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns a supplied pair extension or a field with invertible two, according to the task.",
+        "prose_vs_code": "The number-of-places bound applies to the set-map extension.",
+        "boundaries_and_assumptions": "The scalar matrix existence condition concerns a root of minus one."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns a supplied pair extension or a field with invertible two, according to the task....",
+        "Prose vs code gap: The number-of-places bound applies to the set-map extension....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of a supplied pair extension or a field with invertible two, according to the task.",
+        "[Adversary 2 - Mechanization] Compare the square of a set map and that of a scalar matrix in their respective models."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-807 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. The scalar matrix existence condition concerns a root of minus one.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-808": {
+      "id": "DER-808",
+      "code": "U0-HALF-EXCHANGE-EXTENSION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence",
+      "current_coverage": {
+        "lean_theorems_count": 2,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns an injective copy of the supplied orbit or the fixed diagonal inclusion.",
+        "prose_vs_code": "The four-place extension attains the cardinality bound in its class.",
+        "boundaries_and_assumptions": "The retraction obstruction fixes the finite state space and the diagonal target."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns an injective copy of the supplied orbit or the fixed diagonal inclusion....",
+        "Prose vs code gap: The four-place extension attains the cardinality bound in its class....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of an injective copy of the supplied orbit or the fixed diagonal inclusion.",
+        "[Adversary 2 - Mechanization] Check the four-place witness and the collision produced by diagonal readout."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-808 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. The retraction obstruction fixes the finite state space and the diagonal target.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-809": {
+      "id": "DER-809",
+      "code": "U0-LOCAL-DIFFERENCE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Local Difference, Specker Obstruction and Two-Table Gluing",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns the supplied cover, overlaps and matching singleton marginals.",
+        "prose_vs_code": "The Specker support obstruction is separate from integer table gluing.",
+        "boundaries_and_assumptions": "The gluing construction takes two binary tables on the declared overlap."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns the supplied cover, overlaps and matching singleton marginals....",
+        "Prose vs code gap: The Specker support obstruction is separate from integer table gluing....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of the supplied cover, overlaps and matching singleton marginals.",
+        "[Adversary 2 - Mechanization] Compare matching and mismatched marginal tables against the declared gluing condition."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-809 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. The gluing construction takes two binary tables on the declared overlap.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-810": {
+      "id": "DER-810",
+      "code": "U0-CONTEXTUAL-MODELS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "PR Support and Uniform Matching Marginals",
+      "current_coverage": {
+        "lean_theorems_count": 5,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns the prescribed PR supports and restriction maps.",
+        "prose_vs_code": "The actual overlap marginals match and the global support section type is empty.",
+        "boundaries_and_assumptions": "The general weighted-model translation has no positivity-preserving bridge here."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns the prescribed PR supports and restriction maps....",
+        "Prose vs code gap: The actual overlap marginals match and the global support section type is empty....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of the prescribed PR supports and restriction maps.",
+        "[Adversary 2 - Mechanization] Compare the four specified supports and the actual singleton overlaps."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-810 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. The general weighted-model translation has no positivity-preserving bridge here.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-811": {
+      "id": "DER-811",
+      "code": "U0-REFLECTIVE",
+      "layer": "5_INTERNAL_METATHEORY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Host Presentations of U0 and the Reach Verdict Pair",
+      "current_coverage": {
+        "lean_theorems_count": 6,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns the stated constructor distinctions and the specified Reach input model.",
+        "prose_vs_code": "The Boolean readout mediates the two-proposition orbit isomorphism.",
+        "boundaries_and_assumptions": "The Reach realization uses supplied input fixtures."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns the stated constructor distinctions and the specified Reach input model....",
+        "Prose vs code gap: The Boolean readout mediates the two-proposition orbit isomorphism....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of the stated constructor distinctions and the specified Reach input model.",
+        "[Adversary 2 - Mechanization] Inspect both verdict fibres and the fixed host presentations."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-811 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. The Reach realization uses supplied input fixtures.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-812": {
+      "id": "DER-812",
+      "code": "U0-REFLECTION-BRIDGES",
+      "layer": "5_INTERNAL_METATHEORY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The Proposition Readout Price and the Actual Reach Image",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns the actual Reach verdict image and well-formed encoded fixtures.",
+        "prose_vs_code": "UniqueChoiceBool is the price of the proposition readout.",
+        "boundaries_and_assumptions": "Self-verification of the checker in its own rules remains open."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records Lean verification. No independent Rust mechanization is registered.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns the actual Reach verdict image and well-formed encoded fixtures....",
+        "Prose vs code gap: UniqueChoiceBool is the price of the proposition readout....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A separate fixture could expose the role of the actual Reach verdict image and well-formed encoded fixtures.",
+        "[Adversary 2 - Mechanization] Check the encoded acceptance and refusal through the declared word interface."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Trace DER-812 through the DAG to its specific hypotheses and theorem receipt.",
+        "[Adversary 2 - Mechanization] Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the registration against the declared scope. Self-verification of the checker in its own rules remains open.",
+        "[Adversary 2 - Mechanization] Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check receipt validation when the registered source or a transitive import changes.",
+        "[Adversary 2 - Mechanization] A mismatched receipt or theorem binding should be refused at registration."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "OWE-203": {
+      "id": "OWE-203",
+      "code": "R1-SUPPLIED-FREE-SINGLE-ORBIT",
+      "layer": "0_HOST_AND_ADMISSIONS",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "title": "Supplied U0 Carrier and Free Single Orbit",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 10
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The checked or supplied scope concerns a supplied carrier, a free partner and one orbit in Prop.",
+        "prose_vs_code": "The admission states the input to the directionless floor.",
+        "boundaries_and_assumptions": "A constructor for the carrier from a smaller bill is outside this result."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "The node records a supplied admission. Executable checks apply to the results that consume it.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 10.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'U0_free_single_orbit']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The checked or supplied scope concerns a supplied carrier, a free partner and one orbit in Prop....",
+        "Prose vs code gap: The admission states the input to the directionless floor....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'U0_free_single_orbit']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A fixture consumer can show which fields of the orbit it supplies.",
+        "[Adversary 2 - Mechanization] Check that excluding a selected end leaves the U0 admission intact."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Check the admission edge at each registered consumer.",
+        "[Adversary 2 - Mechanization] Check the distinction between the supplied U0 admission and the historical oriented witness."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Replay the DAG admission accounting from the floor through its comparisons.",
+        "[Adversary 2 - Mechanization] Check that the generated spine reports U0 as a supplied orbit."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Check rejection of a graph missing the orbit admission edge.",
+        "[Adversary 2 - Mechanization] A replacement of the supplied admission with a derived claim should require evidence."
       ],
       "existing_tests_execution_evidence": []
     },

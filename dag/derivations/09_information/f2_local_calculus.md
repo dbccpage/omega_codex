@@ -95,3 +95,13 @@ conditions, uniqueness, F3/single crossing and empirical meanings of C,D are
 not supplied. Thus `complete_f2_import:false` and `lggr_deletion_eligible:false`
 remain literal. This slice neither resumes the compiler/hardware programme nor
 claims an Omega Engine performance advantage.
+
+## PR #165 review and current-main integration
+
+The [fresh review record](der_9126/evidence/pr165_review.json) covers the unchanged
+F2 proofs, actual gated replay and required local gates. Main advanced to
+`9262b75c23ce3fd12315f6fb8117e0bebab42ca9` with the U0 registration during the
+review. The integration preserves both U0 and F2, and regenerates the combined
+census (580 nodes, 10,048 theorems, 372 modules). Original proof, custody and
+validation receipts remain historical records; the new review supplements them.
+The real-valued specialization remains open. No next F2 slice is implemented.
