@@ -24767,6 +24767,16 @@
           "'historicalMarginHeadroom' does not depend on any axioms"
         ]
       },
+      "woland_retained_gate_batch_audit": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "receipt": "dag/derivations/architecture_review/2026-11-13/evidence/woland_retained_gate_batches/receipt.json",
+        "sha256": "2692e36d64bb5b0995faa01a2f153d87b0434afb20c4eaa046ef3cb15b3ff36d",
+        "retained_batches": 123,
+        "complete_coverage": 123,
+        "all_pass": 0,
+        "scope": "Retained wire and native summary replay over historical captures. Fresh predicate execution remains open."
+      },
       "woland_native_intake_replay": {
         "status": "VERIFIED_FINITE",
         "evidence_tag": "ran",

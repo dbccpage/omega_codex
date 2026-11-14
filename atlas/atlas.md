@@ -28,6 +28,8 @@ The [foundations-first review](../dag/derivations/architecture_review/2026-11-13
 
 [The Woland native-intake replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-operation-validation-and-the-v4-intake-gate) passed Hella’s bound operation check on the v4 run and identified the ensuing native gate action. The receipt preserves the narrow host and pinned source boundaries.
 
+[The Woland retained gate batch audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-retained-native-gate-batches) revalidated 123 batch receipts. The pinned Rust summary reported full coverage in all 123 batches and at least one HOLD in each.
+
 ## The story in brief
 
 **1. The Floor.** Two-ness is still supplied. Within three explicitly declared comparison classes, maps and the listed host type formers do not create the required supply [DER-401]; a host-wide assertion remains open [OWE-201]. Extracting the pointing of a single-edge relation as data has a unique-choice price, while a one-occurrence quiver or enumerated Boolean table supplies it directly [DER-402]. The unordered symmetric-pair version remains open [OWE-202]. See [Chapter 1](#chapter-1).

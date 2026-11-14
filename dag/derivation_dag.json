@@ -21,11 +21,11 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "62df73062d0b7c77db6ff0f3a0d61e83c179d876e3000776aa4cc4c30f990ad0"
+          "sha256": "4afbc16ea3b162b1d45c071776b80e710aba6b118da271b3b33163d5e9400986"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "2543ca7f6ba1ff13b1256ef5451d32279ca6af276fa902319f33b508708d4e22"
+          "sha256": "d67fdc883d642eee3f913f765ab8fcf0863e7df6cfb42c00aa2d33db588c39d9"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
@@ -49,6 +49,10 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_native_intake/receipt.json",
           "sha256": "8b18bf3ab32bf2cf808641b966dcfbee78eee675190ffb14a817f3ae01063bcb"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_retained_gate_batches/receipt.json",
+          "sha256": "2692e36d64bb5b0995faa01a2f153d87b0434afb20c4eaa046ef3cb15b3ff36d"
         }
       ],
       "coverage": {
@@ -65,7 +69,7 @@
         "lggr_reference_graded_development_cases": 280,
         "markdown_path_pairs_with_drift_measure_or_prior_review": 2751
       },
-      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has source dispositions for all 2,751 indexed pairs and leaves paraphrased claims outside its scope. Scripted LGGR delivery and host scoring passed for the public development fixtures. Woland v4 reached the native intake gate with a narrow one-shot fixture. The full gate batch, production adapters, operating-system isolation and exact evaluation preflights remain open."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has source dispositions for all 2,751 indexed pairs and leaves paraphrased claims outside its scope. Scripted LGGR delivery and host scoring passed for the public development fixtures. Woland v4 reached the native intake gate with a narrow one-shot fixture. Retained gate receipts and native summaries replayed for 123 historical batches. Fresh predicate execution, production adapters, operating-system isolation and exact evaluation preflights remain open."
     },
     {
       "id": "LGGR-I-F1-2026-11-14",
