@@ -1,30 +1,30 @@
-# Two-Person Adversarial Test Gap Catalog across 529 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 531 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 529 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 531 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 529 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 531 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 529 | 100.0% |
-| Unconditionally Perfected Nodes | 423 | 80.0% |
+| Total Derivation DAG Nodes Audited | 531 | 100.0% |
+| Unconditionally Perfected Nodes | 424 | 79.8% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.1% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 100 | 18.9% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 101 | 19.0% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2330 | N/A |
-| Total Missing Integration Test Prescriptions | 1857 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1827 | N/A |
-| Total Missing Mutation Test Prescriptions | 1939 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7953** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 14 | not missing |
+| Total Missing Unit Test Prescriptions | 2338 | N/A |
+| Total Missing Integration Test Prescriptions | 1865 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1835 | N/A |
+| Total Missing Mutation Test Prescriptions | 1945 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7983** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 15 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (49 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (50 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -2402,6 +2402,55 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) Remove one original edge tag correspondence and verify that the resulting incidence constraints can underestimate the original budget.
 - [Adversary 2 - Mechanization] Remove one original-edge incidence and check the difference on a clique whose chromatic number then drops.
+
+---
+
+#### `DER-349` — ACCOUNTABILITY-FIBRE-INSTANCES: Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs', 'code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs', 'code/rust/tests/spine/information.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 27 Lean theorems in WitnessedDifference.AccountabilityInstances (18 with no axiom, 5 with propext, 4 with Quot.sound; no Classical.choice). Ever...
+- Prose vs code gap: Node statement follows the module docstring and dag/derivations/integration/der_349_accountability_instances.md. The names of the source repositories' concepts ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 27 Lean theorems in WitnessedDifference.AccountabilityInstances (18 with no axiom, 5 with propext, 4 with Quot.sound; no Classical.choice). Every statement is an instance of the fibre criterion of TFQ-0626 and none is a new criterion. Vulnerability: Correct and CertRule are definitions chosen for this node; the uniqueness of the correct responder is uniqueness relative to Correct, and a different reading of the justified no-change (for example one with a cost for requesting) would give different statements.
+- *Prose vs Code*: Node statement follows the module docstring and dag/derivations/integration/der_349_accountability_instances.md. The names of the source repositories' concepts are kept in the prose only; the Lean identifiers lggr_* and spt_fixture_* carry two of them as prefixes. The Rust mirror adds three rules with no Lean statement (an empty report class, stale evidence, handoff) and the page says so.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Supplied: presentations, reports, verdicts, the correct action, ledgers, the dependency relation and the certification predicate. Not carried: any statement about a running system, about authority beyond supplied labels, about time, about dependent sensors with rates, or about whether the admitted presentations contain the actual situation (OWE-121). The fifteen fixtures are a stipulated simulated plant.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A Lean statement of the empty-class kind beside the two kinds stated here
+- [Adversary 1 - Formal Soundness] a Lean statement of the response on an empty report class and on stale evidence, which the Rust check decides by rule.
+- [Adversary 2 - Mechanization] A Lean statement of the empty-class kind beside the two kinds stated here.
+- [Adversary 2 - Mechanization] A Lean statement of the response on an empty report class and on stale evidence.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] No statement joining Correct to the authorization split of DER-189 in one model
+- [Adversary 1 - Formal Soundness] the handoff rule of the Rust check (waiver mandate, supersession target) has no Lean counterpart beyond handoff_no_decoder.
+- [Adversary 2 - Mechanization] A statement joining Correct to the authorization split of DER-189 in one model.
+- [Adversary 2 - Mechanization] A Lean counterpart of the handoff rule of the Rust check.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] No run against a proposal type of any engine
+- [Adversary 1 - Formal Soundness] the fixtures are recomputed by the same rule that generated them, so they test the rule's implementation and the planted errors, not the rule's adequacy.
+- [Adversary 2 - Mechanization] A run against a proposal type of an engine.
+- [Adversary 2 - Mechanization] Fixtures produced by a rule other than the one that checks them.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] The 24 statement mutants do not mutate Reaches or the definition of report
+- [Adversary 1 - Formal Soundness] no mutant of the Rust rule order in terminal.
+- [Adversary 2 - Mechanization] Mutants of Reaches and of the definition of report.
+- [Adversary 2 - Mechanization] A mutant of the rule order in the Rust function terminal.
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -6544,7 +6593,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (73 Nodes)
+### Layer: 6_OWED_BRIDGES (74 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -9849,6 +9898,51 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) Reclassify OWE-119 as DERIVED without Lean theorems or Rust checks; verify DAG validation fails closed.
 - [Adversary 2 - Mechanization] Extend the new direct-edge and premise guard to any future indirect route linking the open presentation question to OWE-51.
+
+---
+
+#### `OWE-121` — ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER: The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement of its own. DER-349 decides what the fibre criterion says about a justified no-change, the kinds of local green and global re...
+- Prose vs code gap: Statement in dag/derivation_dag.json and dag/derivations/integration/der_349_accountability_instances.md. The finding that no audited proposal type has a no-cha...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['accountability_operational_binding_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement of its own. DER-349 decides what the fibre criterion says about a justified no-change, the kinds of local green and global red and obligations over supplied models; it does not decide anything about a running system, an institution or the world outside the admitted model.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and dag/derivations/integration/der_349_accountability_instances.md. The finding that no audited proposal type has a no-change variant comes from a reading of the source repositories at fixed commits on 2026-11-14 and is not bound to a hash in this repository.
+- *Boundaries & Assumptions*: Admission: accountability_operational_binding_admission. Citing DER-349, a passing fixture run, or a signature by a labelled role does not discharge any item. Item (5), model membership, cannot be discharged by replay inside the model.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['accountability_operational_binding_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A formal statement of authority that does not reduce to equality of supplied labels
+- [Adversary 1 - Formal Soundness] a statement of what stale evidence supports under a declared validity window.
+- [Adversary 2 - Mechanization] A formal statement of authority that does not reduce to equality of supplied labels.
+- [Adversary 2 - Mechanization] A statement of what stale evidence supports under a declared validity window.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] A proposal type with a no-change variant in an engine and a check of Correct on it
+- [Adversary 1 - Formal Soundness] a dependence model for sensors with a count of independent observations.
+- [Adversary 2 - Mechanization] A proposal type with a no-change variant in an engine and a check of Correct on it.
+- [Adversary 2 - Mechanization] A dependence model for sensors with a count of independent observations.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] A run on records of a real handoff
+- [Adversary 1 - Formal Soundness] a stated form for an attestation from outside the model.
+- [Adversary 2 - Mechanization] A run on records of a real handoff.
+- [Adversary 2 - Mechanization] A stated form for an attestation from outside the model.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) None applies before a statement exists.
+- [Adversary 2 - Mechanization] None applies before a statement exists.
 
 ---
 
@@ -25060,6 +25154,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-120` | `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 3 | 2 | **9** |
 | `DER-363` | `COMP-FIXED-BASIS-FIT-EXACT-FIXTURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 0 | NO | 3 | 3 | 4 | 3 | **13** |
 | `OWE-119` | `COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-349` | `ACCOUNTABILITY-FIBRE-INSTANCES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 4 | 4 | 4 | 4 | **16** |
+| `OWE-121` | `ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 4 | 4 | 4 | 2 | **14** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
