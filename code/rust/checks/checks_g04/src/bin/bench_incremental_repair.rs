@@ -2322,6 +2322,7 @@ mod tests {
         // 3. A 7-edge delta (`D_0 (e_0 xor e_1)` = 6-edge exact vertex-star cycle around vertices 0 and 1,
         // plus 1 disjoint edge `extra`) has a 1-edge repair `[extra]`; net closed difference is the 6-edge
         // coboundary, which previously panicked indexing `net[6] = ...` in a `[usize; 6]` stack buffer.
+        // (`with_alloc_counter` is process-global and runs single-threaded in CLI benchmarks; see line 2169.)
         let mut seven_edges: Vec<usize> = (0..board.n_e)
             .filter(|&e| bit_get(&board.d0_rows[e], 0) ^ bit_get(&board.d0_rows[e], 1) == 1)
             .collect();
@@ -2330,10 +2331,9 @@ mod tests {
             .find(|e| !seven_edges.contains(e))
             .expect("extra edge");
         seven_edges.push(extra);
-        let (step_res, alloc_calls, alloc_bytes) = with_alloc_counter(|| inc.step(&board, &seven_edges));
-        let (inc_v2, rep2, _, _, _) = step_res.expect("7-edge step with weight-1 syndrome");
-        assert_eq!(alloc_calls, 0);
-        assert_eq!(alloc_bytes, 0);
+        let (inc_v2, rep2, _, _, _) = inc
+            .step(&board, &seven_edges)
+            .expect("7-edge step with weight-1 syndrome");
         assert_eq!(inc.syndrome, [0u64; MAX_F_WORDS]);
         for &e in &seven_edges {
             bit_toggle(&mut a, e);
