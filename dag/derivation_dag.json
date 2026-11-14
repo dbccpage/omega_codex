@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "65ecc6a3e7469e603ed8526af72f6aaf55504270ff89b32058405e40f2a1c169"
+          "sha256": "7ca3c1e7c41dd652504e12cfe1f4483bbddf2335bf8d3a3e1c4ac55189687c08"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,20 +29,23 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "a8a954aefe7c932bd98ba9cd4aca6eb086ddb9a2209974b4de72023db76549ea",
+          "sha256": "21ee180d9c91da9c45f6c3b9d4cdb973be50e577c0f18f99e702fc7c4593f536",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "2197ed874f485ddf4f50f3ed2cdc9931038b3660e339b5209fc7b3918c3357c4"
+          "uncompressed_sha256": "f3ab73d99c4a9db48c8515b8a3749f0d8872f316ad45f26dae28ae96aa0c5745"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1443,
+        "inventory_records": 1455,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
-        "unreviewed_blob_pairs": 0
+        "unreviewed_blob_pairs": 0,
+        "markdown_candidate_path_pairs": 2751,
+        "markdown_reviewed_path_pairs": 15,
+        "markdown_unreviewed_path_pairs": 2736
       },
-      "open": "Semantic duplicate discovery outside the adjudicated lexical index remains open across the seven pinned repositories. Offline benchmark adapter, isolation and scoring preflights remain open."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 2,736 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
     }
   ],
   "claim_hygiene_scope": {
