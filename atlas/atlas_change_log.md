@@ -57,6 +57,10 @@ The next source comparison batch adds 26 classifications across the pinned sourc
 
 Reviewed the next 28 candidate blob pairs across 32 pinned path pairs, bringing the checkpoint to 578 of 3,360. [Source comparisons](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#source-comparisons-for-the-next-28-pairs)
 
+## Woland final-candidate verdict
+
+[DER-367](atlas_claim_ledger.md#der-367) registers the two-state Woland result from [PR #120](https://github.com/dbccpage/omega_codex/pull/120). Its Lean and Rust receipts bind the four axiom-free theorems and the four fixture cases. The Atlas and ledger cover 535 nodes.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
