@@ -67,3 +67,5 @@ pub mod lggr_one_bit_reconstruction;
 pub mod lggr_defect_kind;
 
 pub mod lggr_bool_key;
+
+pub mod lggr_carrier_kernel;

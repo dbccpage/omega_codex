@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 467 derived results (checked by 9807 constructive Lean 4.33.0 theorems across 350 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 468 derived results (checked by 9833 constructive Lean 4.33.0 theorems across 351 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 557-node derivation DAG is explicitly typed as DERIVED (467), OWED (80), or IMAGINED (10), all 9807 theorems across 350 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 558-node derivation DAG is explicitly typed as DERIVED (468), OWED (80), or IMAGINED (10), all 9833 theorems across 351 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 467,
+      "count": 468,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3572,6 +3572,16 @@
       "source": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
       "receipt": "dag/derivations/09_information/der_9120/evidence/lean.json",
       "theorems_checked": 19,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrICarrierKernel",
+      "source": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+      "receipt": "dag/derivations/09_information/der_9121/evidence/lean.json",
+      "theorems_checked": 26,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -39288,6 +39298,74 @@
           "dag/derivations/09_information/der_9120/evidence/claim_correction.json"
         ]
       }
+    },
+    {
+      "id": "DER-9121",
+      "code": "LGGR-I-E17-CARRIER-KERNEL-QUOTIENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+      "title": "LGGR I E17: exact carrier-kernel quotient and induced readout transport",
+      "statement": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29",
+        "N30",
+        "N31",
+        "N32",
+        "N33"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+        "lean_module": "WitnessedDifference.LggrICarrierKernel",
+        "receipt_json": "dag/derivations/09_information/der_9121/evidence/lean.json",
+        "lean_theorems": [
+          "carrierKernelPD_zeroRel",
+          "kernel_constancy",
+          "E17_carrier_collision_induces_zero_relation",
+          "E17_carrier_cannot_separate_witness",
+          "omega_relation",
+          "relation_correspondence",
+          "to_omega_mk",
+          "from_omega_mk",
+          "quotient_left_inverse",
+          "quotient_right_inverse",
+          "source_class_eq_iff_carrier",
+          "collision_classes",
+          "separation_classes",
+          "source_key_mk",
+          "omega_key_mk",
+          "key_correspondence",
+          "source_key_injective",
+          "source_key_realized",
+          "source_readout_mk",
+          "omega_readout_mk",
+          "readout_correspondence",
+          "source_readout_unique",
+          "source_readout_from_key",
+          "empty_source_quotient",
+          "empty_omega_quotient",
+          "source_quotient_subsingleton_iff"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_carrier_kernel.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md",
+          "dag/derivations/09_information/der_9121/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -49988,6 +50066,24 @@
       "kind": "derives",
       "note": "Preserved source prerequisite context; separates three defect-kind classes from four diagnostic classes.",
       "to": "DER-9120"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, types, carrier projection and Boolean readout.",
+      "to": "DER-9121"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing quotient class equality, unary factors, uniqueness and subsingleton criterion.",
+      "to": "DER-9121"
+    },
+    {
+      "from": "DER-9108",
+      "kind": "derives",
+      "note": "Exact preserved source PrimitiveDifference construction and quotient declarations.",
+      "to": "DER-9121"
     }
   ],
   "admissions_catalog": {

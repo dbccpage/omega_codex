@@ -1,0 +1,111 @@
+{
+  "schema": "omega_codex.lggr_e17_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "ebe4d9d5aab1e299f72753921dfb80a0da710e3d",
+  "status": "LOCAL_SLICE_CHECKED_INTEGRATION_GATES_PENDING",
+  "scope": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled.",
+  "results": {
+    "lean_census": {
+      "theorems": 26,
+      "axiom_free_theorems": 13,
+      "quot_sound_only": 8,
+      "propext_and_quot_sound": 5,
+      "actual_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 2,
+      "leaf_proof_terms_reused_verbatim": 2,
+      "source_carrier_and_evaluator_definitions_retained": true,
+      "root_delegation_retained": true,
+      "compatibility_alias_retained": true,
+      "active_leaf_proof_terms_replaced": 0,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 4,
+      "axiom_free": 4,
+      "axioms": [],
+      "record": "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "projection_maps": 499,
+      "ordered_pairs": 6694,
+      "evaluator_maps": 6559,
+      "empty_carrier_projections": 5,
+      "singleton_carrier_projections": 10,
+      "rust_additional_eight_point_maps": 3,
+      "rust_additional_boundary_pairs": 192,
+      "rust_additional_evaluators": 768,
+      "corrupted_tables_rejected": 32,
+      "actual_lean_execution": true,
+      "actual_quotient_equality_decisions": true,
+      "actual_source_and_omega_quotient_maps_keys_and_readouts": true,
+      "exact_legacy_checker_fixture": true,
+      "tests_passed": 3,
+      "record": "dag/derivations/09_information/der_9121/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 28,
+      "original_compiles": true,
+      "receipt_pending": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 426
+    },
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 558,
+      "bucket_counts": {
+        "DERIVED": 468,
+        "OWED": 80,
+        "IMAGINED": 10
+      },
+      "total_edges": 1786,
+      "requires_admission_edges": 682,
+      "lean_modules_verified": 351,
+      "total_lean_theorems": 9833,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 558,
+      "check_mode_passed": true
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9121/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted GitHub Actions (repository uses local gates)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; local-gate launcher unavailable in this workspace.",
+  "remote_import_semantics": "Remote branch verification will be recorded in LGGR after publication; this validation does not assert main integration.",
+  "repaired_attempts": [
+    "The initial oracle opened both E4 and E17 quotient namespaces, making an inverse lemma ambiguous, and automatic decision synthesis did not unfold the relation structures. Removed the extra open and supplied explicit proof-backed equality decisions; the complete Rust/Lean comparison and all 32 corruption controls then passed.",
+    "Author review added three eight-point Rust boundary maps and 768 evaluator checks to cover the public API upper bound. The complete three-test numerical suite was rerun successfully after that addition; the earlier successful run is retained separately.",
+    "Atlas validation required the exact R2 display label Distinction; corrected the ledger label while retaining the R2 zero-equivalence placement."
+  ]
+}

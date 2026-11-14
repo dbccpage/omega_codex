@@ -1,0 +1,109 @@
+@WitnessedDifference.LggrICarrierKernel.Source.carrierKernelPD_zeroRel : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (a b : Ω), (WitnessedDifference.LggrICarrierKernel.Source.carrierKernelPD π).ZeroRel a b ↔ π a = π b
+'WitnessedDifference.LggrICarrierKernel.Source.carrierKernelPD_zeroRel' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.Source.kernel_constancy : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (e : P → Bool) {γ γ' : Ω},
+  π γ = π γ' →
+    WitnessedDifference.LggrICarrierKernel.Source.inducedEvaluator π e γ =
+      WitnessedDifference.LggrICarrierKernel.Source.inducedEvaluator π e γ'
+'WitnessedDifference.LggrICarrierKernel.Source.kernel_constancy' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.E17_carrier_collision_induces_zero_relation : ∀ {Ω P : Type} (π : Ω → P)
+  (x y : Ω), π x = π y → (WitnessedDifference.LggrICarrierKernel.Source.carrierKernelPD π).ZeroRel x y
+'WitnessedDifference.LggrICarrierKernel.E17_carrier_collision_induces_zero_relation' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.E17_carrier_cannot_separate_witness : ∀ {Ω P : Type} (π : Ω → P) (x y : Ω),
+  π x = π y → (WitnessedDifference.LggrICarrierKernel.Source.carrierKernelPD π).ZeroRel x y
+'WitnessedDifference.LggrICarrierKernel.E17_carrier_cannot_separate_witness' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.omega_relation : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (x y : Ω),
+  OmegaCodex.ZeroEquivalence.ZeroRel (WitnessedDifference.LggrICarrierKernel.omegaCarrierKernel π) x y ↔ π x = π y
+'WitnessedDifference.LggrICarrierKernel.omega_relation' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.relation_correspondence : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (x y : Ω),
+  (WitnessedDifference.LggrICarrierKernel.Source.carrierKernelPD π).ZeroRel x y ↔
+    OmegaCodex.ZeroEquivalence.ZeroRel (WitnessedDifference.LggrICarrierKernel.omegaCarrierKernel π) x y
+'WitnessedDifference.LggrICarrierKernel.relation_correspondence' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.to_omega_mk : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (x : Ω),
+  WitnessedDifference.LggrICarrierKernel.toOmegaQuotient π (WitnessedDifference.LggrICarrierKernel.sourceClass π x) =
+    WitnessedDifference.LggrICarrierKernel.omegaClass π x
+'WitnessedDifference.LggrICarrierKernel.to_omega_mk' depends on axioms: [Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.from_omega_mk : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (x : Ω),
+  WitnessedDifference.LggrICarrierKernel.fromOmegaQuotient π (WitnessedDifference.LggrICarrierKernel.omegaClass π x) =
+    WitnessedDifference.LggrICarrierKernel.sourceClass π x
+'WitnessedDifference.LggrICarrierKernel.from_omega_mk' depends on axioms: [Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.quotient_left_inverse : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (q : WitnessedDifference.LggrICarrierKernel.SourceQuotient π),
+  WitnessedDifference.LggrICarrierKernel.fromOmegaQuotient π
+      (WitnessedDifference.LggrICarrierKernel.toOmegaQuotient π q) =
+    q
+'WitnessedDifference.LggrICarrierKernel.quotient_left_inverse' depends on axioms: [Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.quotient_right_inverse : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (q : WitnessedDifference.LggrICarrierKernel.OmegaQuotient π),
+  WitnessedDifference.LggrICarrierKernel.toOmegaQuotient π
+      (WitnessedDifference.LggrICarrierKernel.fromOmegaQuotient π q) =
+    q
+'WitnessedDifference.LggrICarrierKernel.quotient_right_inverse' depends on axioms: [Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.source_class_eq_iff_carrier : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (x y : Ω),
+  WitnessedDifference.LggrICarrierKernel.sourceClass π x = WitnessedDifference.LggrICarrierKernel.sourceClass π y ↔
+    π x = π y
+'WitnessedDifference.LggrICarrierKernel.source_class_eq_iff_carrier' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.collision_classes : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (x y : Ω),
+  π x = π y →
+    WitnessedDifference.LggrICarrierKernel.sourceClass π x = WitnessedDifference.LggrICarrierKernel.sourceClass π y
+'WitnessedDifference.LggrICarrierKernel.collision_classes' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.separation_classes : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (x y : Ω),
+  π x ≠ π y →
+    WitnessedDifference.LggrICarrierKernel.sourceClass π x ≠ WitnessedDifference.LggrICarrierKernel.sourceClass π y
+'WitnessedDifference.LggrICarrierKernel.separation_classes' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.source_key_mk : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (x : Ω),
+  WitnessedDifference.LggrICarrierKernel.sourceKey π (WitnessedDifference.LggrICarrierKernel.sourceClass π x) = π x
+'WitnessedDifference.LggrICarrierKernel.source_key_mk' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.omega_key_mk : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (x : Ω),
+  WitnessedDifference.LggrICarrierKernel.omegaKey π (WitnessedDifference.LggrICarrierKernel.omegaClass π x) = π x
+'WitnessedDifference.LggrICarrierKernel.omega_key_mk' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.key_correspondence : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (q : WitnessedDifference.LggrICarrierKernel.SourceQuotient π),
+  WitnessedDifference.LggrICarrierKernel.sourceKey π q =
+    WitnessedDifference.LggrICarrierKernel.omegaKey π (WitnessedDifference.LggrICarrierKernel.toOmegaQuotient π q)
+'WitnessedDifference.LggrICarrierKernel.key_correspondence' depends on axioms: [Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.source_key_injective : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (q r : WitnessedDifference.LggrICarrierKernel.SourceQuotient π),
+  WitnessedDifference.LggrICarrierKernel.sourceKey π q = WitnessedDifference.LggrICarrierKernel.sourceKey π r ↔ q = r
+'WitnessedDifference.LggrICarrierKernel.source_key_injective' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.source_key_realized : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (q : WitnessedDifference.LggrICarrierKernel.SourceQuotient π),
+  ∃ x, π x = WitnessedDifference.LggrICarrierKernel.sourceKey π q
+'WitnessedDifference.LggrICarrierKernel.source_key_realized' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.source_readout_mk : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (e : P → Bool)
+  (x : Ω),
+  WitnessedDifference.LggrICarrierKernel.sourceReadout π e (WitnessedDifference.LggrICarrierKernel.sourceClass π x) =
+    WitnessedDifference.LggrICarrierKernel.Source.inducedEvaluator π e x
+'WitnessedDifference.LggrICarrierKernel.source_readout_mk' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.omega_readout_mk : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (e : P → Bool)
+  (x : Ω),
+  WitnessedDifference.LggrICarrierKernel.omegaReadout π e (WitnessedDifference.LggrICarrierKernel.omegaClass π x) =
+    WitnessedDifference.LggrICarrierKernel.Source.inducedEvaluator π e x
+'WitnessedDifference.LggrICarrierKernel.omega_readout_mk' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.readout_correspondence : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (e : P → Bool) (q : WitnessedDifference.LggrICarrierKernel.SourceQuotient π),
+  WitnessedDifference.LggrICarrierKernel.sourceReadout π e q =
+    WitnessedDifference.LggrICarrierKernel.omegaReadout π e (WitnessedDifference.LggrICarrierKernel.toOmegaQuotient π q)
+'WitnessedDifference.LggrICarrierKernel.readout_correspondence' depends on axioms: [Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.source_readout_unique : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (e : P → Bool) (F : WitnessedDifference.LggrICarrierKernel.SourceQuotient π → Bool),
+  (∀ (x : Ω),
+      F (WitnessedDifference.LggrICarrierKernel.sourceClass π x) =
+        WitnessedDifference.LggrICarrierKernel.Source.inducedEvaluator π e x) →
+    F = WitnessedDifference.LggrICarrierKernel.sourceReadout π e
+'WitnessedDifference.LggrICarrierKernel.source_readout_unique' depends on axioms: [Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.source_readout_from_key : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P)
+  (e : P → Bool) (q : WitnessedDifference.LggrICarrierKernel.SourceQuotient π),
+  WitnessedDifference.LggrICarrierKernel.sourceReadout π e q = e (WitnessedDifference.LggrICarrierKernel.sourceKey π q)
+'WitnessedDifference.LggrICarrierKernel.source_readout_from_key' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.empty_source_quotient : ∀ {P : Type u_1} (π : Empty → P),
+  ¬Nonempty (WitnessedDifference.LggrICarrierKernel.SourceQuotient π)
+'WitnessedDifference.LggrICarrierKernel.empty_source_quotient' does not depend on any axioms
+@WitnessedDifference.LggrICarrierKernel.empty_omega_quotient : ∀ {P : Type u_1} (π : Empty → P),
+  ¬Nonempty (WitnessedDifference.LggrICarrierKernel.OmegaQuotient π)
+'WitnessedDifference.LggrICarrierKernel.empty_omega_quotient' depends on axioms: [Quot.sound]
+@WitnessedDifference.LggrICarrierKernel.source_quotient_subsingleton_iff : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P),
+  Subsingleton (WitnessedDifference.LggrICarrierKernel.SourceQuotient π) ↔ ∀ (x y : Ω), π x = π y
+'WitnessedDifference.LggrICarrierKernel.source_quotient_subsingleton_iff' depends on axioms: [propext, Quot.sound]

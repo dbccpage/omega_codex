@@ -1,0 +1,4 @@
+'WitnessedDifference.LggrICarrierKernel.Source.carrierKernelPD_zeroRel' does not depend on any axioms
+'WitnessedDifference.LggrICarrierKernel.Source.kernel_constancy' does not depend on any axioms
+'WitnessedDifference.LggrICarrierKernel.E17_carrier_collision_induces_zero_relation' does not depend on any axioms
+'WitnessedDifference.LggrICarrierKernel.E17_carrier_cannot_separate_witness' does not depend on any axioms

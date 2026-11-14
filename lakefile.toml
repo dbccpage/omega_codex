@@ -375,6 +375,7 @@ roots = [
   "WitnessedDifference.LggrIOneBitReconstruction",
   "WitnessedDifference.LggrIDefectKindNormalForm",
   "WitnessedDifference.LggrIBoolKeyMinimality",
+  "WitnessedDifference.LggrICarrierKernel",
   "WitnessedDifference.CompletionRelativeObstruction",
   "WitnessedDifference.CfNegativeMassFixtures",
   # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.

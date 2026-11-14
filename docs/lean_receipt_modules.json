@@ -3998,6 +3998,18 @@
         "WitnessedDifference.LggrIDefectKindNormalForm"
       ],
       "receipt": "dag/derivations/09_information/der_9120/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrICarrierKernel",
+      "namespace": "WitnessedDifference.LggrICarrierKernel.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrILocalQuotient"
+      ],
+      "receipt": "dag/derivations/09_information/der_9121/evidence/lean.json"
     }
   ]
 }

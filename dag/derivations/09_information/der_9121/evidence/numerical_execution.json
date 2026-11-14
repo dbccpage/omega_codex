@@ -1,0 +1,59 @@
+{
+  "schema": "omega_codex.lggr_e17_numerical_execution/1",
+  "date": "2026-11-14",
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e17_ -- --include-ignored --test-threads=1",
+  "environment": {
+    "CARGO_BUILD_JOBS": "1"
+  },
+  "exit_code": 0,
+  "tests_passed": 3,
+  "tests_ignored": 0,
+  "cases": {
+    "projection_maps": 499,
+    "ordered_pairs": 6694,
+    "evaluator_maps": 6559,
+    "empty_carrier_projections": 5,
+    "singleton_carrier_projections": 10,
+    "rust_additional_eight_point_maps": 3,
+    "rust_additional_boundary_pairs": 192,
+    "rust_additional_evaluators": 768,
+    "corrupted_tables_rejected": 32,
+    "actual_lean_execution": true,
+    "actual_quotient_equality_decisions": true,
+    "actual_source_and_omega_quotient_maps_keys_and_readouts": true,
+    "exact_legacy_checker_fixture": true
+  },
+  "comparison_fixtures": [
+    {
+      "path": "dag/derivations/09_information/der_9121/evidence/comparison.tsv",
+      "sha256_raw": "6add53f6154f879754c605043c809b8a0961cbf5d2c45d50ee5bd8c1f15702e5",
+      "rows": 13752,
+      "projection_maps": 499,
+      "ordered_pairs": 6694,
+      "evaluator_maps": 6559,
+      "empty_carrier_projections": 5,
+      "singleton_carrier_projections": 10,
+      "scope": "Every map Fin n -> Fin m for n,m=0..4, every ordered input pair and every Bool evaluator on Fin m. Actual Lean executes source/Omega quotient maps, proof-backed quotient equality decisions, faithful keys and readout factors."
+    }
+  ],
+  "separate_lean_mutation_tests": {
+    "tests_passed": 4,
+    "false_variants_rejected": 28,
+    "receipt_pending": true
+  },
+  "source_sha256_lf": {
+    "lean4/WitnessedDifference/LggrICarrierKernel.lean": "a77fbd7ea70f1c2eecd96ff67e174ef49411581725ab350629c88ef13ef8da87",
+    "code/rust/src/spine/information/lggr_carrier_kernel.rs": "134b9b19defb58dd197e9f1f6b0568dcd21dcfd98ff9f09e1ae14965e63050f7",
+    "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs": "7d27747a042b912a10eb70fa14c5fed86b41a3a8320ac99de4a62cad42ddf04c",
+    "dag/derivations/09_information/der_9121/evidence/E17Oracle.lean": "7cf2580328023776170073e21454c335c104bac15d9d97e7527ea851af228b7e",
+    "dag/derivations/09_information/der_9121/evidence/theorem_types.txt": "00c56fe4f69722f8276a994288a87b33dcb482ae03f576a7e452ba38d1de1d9d",
+    "dag/derivations/09_information/der_9121/evidence/LegacyProofAudit.lean": "12dbbb51ba542064d7751498efce3f85d1b8661c444a0770a5f10f4a01f7f0f2",
+    "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt": "e6be672a9395155be64a6070e967a5972967b3cec0a8a1b5e9009da0edfff692",
+    "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json": "5222030820959763d70357632ce31bf20ad5afe037af2c6df8623a04b130a976",
+    "lean4/WitnessedDifference/LggrILocalQuotient.lean": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
+    "code/rust/src/spine/distinction.rs": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+  },
+  "raw_execution_log": "dag/derivations/09_information/der_9121/evidence/numerical_execution.txt",
+  "scope": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled."
+}

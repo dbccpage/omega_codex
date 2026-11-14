@@ -99,3 +99,6 @@ mod lggr_defect_kind;
 
 #[path = "../../src/spine/information/lggr_bool_key.rs"]
 mod lggr_bool_key;
+
+#[path = "../../src/spine/information/lggr_carrier_kernel.rs"]
+mod lggr_carrier_kernel;
