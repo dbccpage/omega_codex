@@ -61,6 +61,10 @@ Reviewed the next 28 candidate blob pairs across 32 pinned path pairs, bringing 
 
 [DER-367](atlas_claim_ledger.md#der-367) registers the two-state Woland result from [PR #120](https://github.com/dbccpage/omega_codex/pull/120). Its Lean and Rust receipts bind the four axiom-free theorems and the four fixture cases. The Atlas and ledger cover 535 nodes.
 
+## Woland acceptance-successor verdict
+
+[DER-368](atlas_claim_ledger.md#der-368) makes current acceptance and the final manifest separate premises for a passing recheck. It records four axiom-free Lean theorems and four Rust cases with source-bound receipts. The Atlas and ledger cover 536 nodes.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
