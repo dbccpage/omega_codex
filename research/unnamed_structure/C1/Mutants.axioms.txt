@@ -1,0 +1,15 @@
+'UnnamedStructure.C1.Mutants.refutesM01' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM02' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM03' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM04' depends on axioms: [Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM05' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM06' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM07' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM08' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM09' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM10' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM11' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM12' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM13' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM14' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM15' does not depend on any axioms
