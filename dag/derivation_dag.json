@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "7fb65fb489f536bc8c84ef42a679b4bb3f77e55ffe5b71be09d0bfc3ef8829cc"
+          "sha256": "6ad14756a448d83d294cafd7a95d161336ca6911693d4668fa1289a676fca4f5"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,15 +29,15 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "427ce94a7b2fcfc648c0d2c159a6b7e6cc156ffd240f0a5937ab2872ed7d9b03",
+          "sha256": "398d26ddf17df83d5b5f0762cd8a06f46346ae4c9a9cd497664b1bd6a70a43ae",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "1372c9c9efd8685f896265ad0fc681a4810447a5cd3d577734ef5cb09644db93"
+          "uncompressed_sha256": "b3d753051ebffff4967a3499245a1184c846b5ab667f9140810c6c553b49bb76"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1404,
+        "inventory_records": 1407,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
         "unreviewed_blob_pairs": 0

@@ -1275,6 +1275,102 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [ran] Every pair in the pinned cross-language candidate index now has a source classification. The release contains 3,360 blob pairs at 3,721 path pairs. [inferred] Semantic discovery outside the lexical index remains an open obligation. The next search should pair ownership and derivation names with source references, normalized statements and contract argument shapes, then inspect matches with unrelated identifiers or independently written prose.
 
+### Semantic crosswalk for report decoders
+
+[read] This first pass beyond the lexical index starts from the report-fiber obstruction shared by Codex, Institutions, LGGR and TFQ. The crosswalk compares the decoder domain, the observed equality, the target codomain and the premises for selecting representatives. The inventory stores three statement-level records and nonblank-line differences for their source files.
+
+[ran] Codex and Institutions define the same realized-image recovery predicate and fiber-constancy condition. The Codex existence theorem takes a section and its right-inverse law and uses no axioms. The Institutions proof uses Classical.choice. Its deterministic postprocessing corollary inherits that axiom. [Codex section premise](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37) [Institutions recovery theorem](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/002_institutions_that_can_know/lean4/Core.lean#L31) [Institutional postprocessing](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/InquiryBoundary.lean#L66)
+
+[ran] The two Codex Boolean decider propositions, TFQ Core and LGGR agree definitionally. LGGR uses the whole report codomain. For the empty source, a decoder on the realized image exists even with an empty target. For a unit-valued report, a decoder on the whole codomain would have to produce an inhabitant of the empty target. Decidable membership in the realized image and a supplied fallback suffice to extend an image decoder. [ran] The five named TFQ source-module blobs recorded by Codex match at the historical import and architecture-review pins. Statement correspondence was checked for the Core report decider. [Codex projection formulation](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean#L18) [TFQ import note](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/Computation/AuthorizationBoundary.lean#L6) [TFQ obstruction](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/AuthIncompleteness/Core.lean#L53) [LGGR report codomain](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lean4/LggrVII.lean#L25)
+
+[ran] The Institutions sum example becomes an LGGR instance on the subtype of admitted pairs. A complete report and a true evaluation coexist with a false authorization when the mandate is absent. The nine comparison declarations in the probe use no axioms. [inferred] Put the shared mathematical statement in Codex and preserve the reference implementations and their distinct premises. Applications must specify whether they need a realized-image decoder, a total report decider or an independently issued mandate. [Institutional sum example](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/Institution.lean#L12) [Mandate conjunction](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/Institution.lean#L27)
+
+<details>
+<summary>Lean comparison and axiom checks</summary>
+
+[ran] Compile the referenced pinned sources using the import aliases in the listing. Use Codex PrimitiveDifference and ZeroEquivalence for the Codex authorization import. Compile with Lean 4.35.0. The machine inventory records the exact tested scratch digest, the normalized listing digest and captured axiom output.
+
+```lean
+import ComponentReports
+import FactorizationAuthorization
+import CodexAuthorization
+import Core
+import Institution
+import InquiryBoundary
+import LggrVII
+import TfqCore
+
+open WitnessedDifference.ComponentReports InstitutionalReasoning
+
+theorem imageDecoderSame {X A B : Type} (p : X → A) (q : X → B) :
+    (∃ d, IsDecoder p q d) ↔ Recoverable p q := Iff.rfl
+
+theorem fiberPredicateSame {X A B : Type} (p : X → A) (q : X → B) :
+    WitnessedDifference.ComponentReports.FiberConstant p q ↔
+    InstitutionalReasoning.FiberConstant p q := Iff.rfl
+
+theorem booleanCollisionSame {X M : Type} (p : X → M) (v : X → Bool) :
+    (∃ d, ProjectionObstruction.Factorization.FactorsThrough p v d) ↔
+    (∃ d, OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough p v d) := Iff.rfl
+
+theorem tfqReportDeciderSame {X M : Type} (p : X → M) (v : X → Bool) :
+    (∃ d, AuthorizationIncompleteness.FactorsThrough p v d) ↔
+    (∃ d, OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough p v d) := Iff.rfl
+
+theorem lggrBooleanSame {X M : Type} (p : X → M) (v : X → Bool) :
+    LggrVII.FactorsThrough p v ↔
+    (∃ d, OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough p v d) := Iff.rfl
+
+theorem institutionalSumObstruction :
+    ¬ LggrVII.FactorsThrough
+      (fun s : {x : Int × Int // Institution.Domain x.1 x.2} => s.val.1 + s.val.2)
+      (fun s => Institution.Target s.val.1 s.val.2) := by
+  rintro ⟨d, h⟩
+  apply Institution.no_total_readout
+  exact ⟨d, fun a b hd => h ⟨(a, b), hd⟩⟩
+
+theorem imageDecoderWithoutTotalExtension :
+    (∃ d, IsDecoder (fun _ : Empty => ()) (fun x : Empty => x) d) ∧
+    ¬ LggrVII.FactorsThrough (fun _ : Empty => ()) (fun x : Empty => x) := by
+  refine ⟨WitnessedDifference.ComponentReports.empty_source_has_decoder _ _, ?_⟩
+  rintro ⟨d, _⟩
+  exact (d ()).elim
+
+theorem extendImageDecoder {X A B : Type} (p : X → A) (q : X → B) (fallback : B)
+    [DecidablePred (fun a : A => ∃ x, p x = a)]
+    (D : WitnessedDifference.ComponentReports.Image p → B) (hD : IsDecoder p q D) :
+    LggrVII.FactorsThrough p q := by
+  refine ⟨fun a => if h : ∃ x, p x = a then D (show WitnessedDifference.ComponentReports.Image p from ⟨a, h⟩) else fallback, ?_⟩
+  intro x
+  have h : ∃ y, p y = p x := ⟨x, rfl⟩
+  simp only [dite_eq_left h]
+  exact hD x
+
+theorem decisionDoesNotSupplyMandate :
+    LggrVII.FactorsThrough (fun x : Bool => x) (fun x => x) ∧
+    Institution.authorized ⟨true, false⟩ = false :=
+  ⟨⟨id, fun _ => rfl⟩, rfl⟩
+
+#print axioms extendImageDecoder
+#print axioms decisionDoesNotSupplyMandate
+#print axioms decoder_exists_iff_fiber_constant
+#print axioms recoverable_iff_fiber_constant
+#print axioms ProjectionObstruction.Factorization.no_report_decision
+#print axioms OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization
+#print axioms AuthorizationIncompleteness.split_fiber_blocks_total_authorization
+#print axioms LggrVII.collision_blocks_factorization
+#print axioms InquiryBoundary.postprocess_cannot_repair_collision
+#print axioms imageDecoderSame
+#print axioms fiberPredicateSame
+#print axioms booleanCollisionSame
+#print axioms tfqReportDeciderSame
+#print axioms lggrBooleanSame
+#print axioms institutionalSumObstruction
+#print axioms imageDecoderWithoutTotalExtension
+```
+
+</details>
+
 ## Appendix B. Mathematical spine
 
 [read] The sealed Genesis experiment fixes its authorized source order. Codex distinguishes the opaque `<>` inscription, the admitted relation witness, a structural obstruction and a performed witness. S0 supplies host logic, equality and representation. S1 supplies an off-diagonal pair, S2 symmetry, S3 composition, S4 retention and S5 additive cost where used. Enlarging the carrier, indexing presentations or supplying transition steps are named admissions. Indexed stages, geometry or metric, probability, Hilbert space and an external checker enter only with their stated assumptions. [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) [Codex@368ce91b:docs/research_map.md:7](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/docs/research_map.md#L7) [Codex@368ce91b:lean4/MinimalSeparation.lean:29](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/MinimalSeparation.lean#L29)
@@ -1671,6 +1767,8 @@ flowchart LR
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] Lean 4.35.0 compiled ten pinned modules in scratch space using lean -o MODULE.olean MODULE.lean, then checked Bridge.lean with the scratch directory on LEAN_PATH. The final probe exited zero and printed nine axiom-free comparison declarations and seven source declaration axiom sets. Earlier attempts corrected empty-type elimination and the dependent conditional proof. The final script contains no sorry. This run establishes the listed statement correspondences and countermodels.
 
 - [ran] Cargo and rustc 1.99.0, cargo test --offline --quiet --manifest-path MANIFEST, exit zero. The standalone KMX manifest, source and test bytes were read from the TFQ pin into scratch space. All 31 unit tests and five CLI tests passed. The Python parity driver, contest scoring and hardware were outside this execution.
 
