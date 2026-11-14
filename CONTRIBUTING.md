@@ -59,6 +59,25 @@ stale against the current DAG; use `build_dag --check`. `migrate_dag_to_rust_che
 confirms the DAG names only Rust checks. Archive verification requires the first-publication
 commit in Git history; a shallow checkout must obtain that history first.
 
+## Approved S3 AutoP core
+
+The selected flat core and its proof/evidence boundary are described in
+[the S3 report](research/products/2026-11-13_omega_products/s3/README.md).
+Run its required gate from the repository root:
+
+```powershell
+cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1
+```
+
+This builds the scoped Lean target, runs the independent executable comparison,
+checks the source-bound theorem receipt, and rejects semantic definition mutants.
+The ordinary workspace test run deliberately ignores the Lean integration test;
+the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
+Normal checks leave the committed receipt unchanged. Explicitly setting
+`OMEGA_S3_RECORD_RECEIPT=1` records a new S3 receipt after an intentional source
+change; it is not a substitute for reviewing that change. S4 needs a separate
+discussion and agreement.
+
 ## The discussion loop
 
 1. Codex presents one proposed slice with concrete statements and examples, source provenance, assumptions, dependencies, checks, and limits.

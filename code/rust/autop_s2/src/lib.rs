@@ -6,6 +6,7 @@
 //! ```
 mod bridge;
 mod eval;
+pub mod formal;
 mod syntax;
 mod types;
 mod value;
