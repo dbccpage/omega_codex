@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 457 derived results (checked by 9648 constructive Lean 4.33.0 theorems across 340 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 458 derived results (checked by 9659 constructive Lean 4.33.0 theorems across 341 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 547-node derivation DAG is explicitly typed as DERIVED (457), OWED (80), or IMAGINED (10), all 9648 theorems across 340 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 548-node derivation DAG is explicitly typed as DERIVED (458), OWED (80), or IMAGINED (10), all 9659 theorems across 341 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 457,
+      "count": 458,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3475,6 +3475,16 @@
       "source": "lean4/WitnessedDifference/LggrIZeroGate.lean",
       "receipt": "dag/derivations/09_information/der_9110/evidence/lean.json",
       "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIDecomposition",
+      "source": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "receipt": "dag/derivations/09_information/der_9111/evidence/lean.json",
+      "theorems_checked": 11,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -38661,6 +38671,54 @@
           "dag/derivations/09_information/der_9110/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9111",
+      "code": "LGGR-I-E7-ADDITIVE-DECOMPOSITION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E7: exact arbitrary-list EGD decomposition",
+      "statement": "For every finite list of supplied Boolean evaluation triples, the exact source counts satisfy EGD = NGD + PGD and EGD + ZDR = length, including empty lists and repeated occurrences. The source pointwise and subtraction proof terms and complete root delegation are retained after LF normalization. Two original count inductions elaborate with Classical.choice; all four original leaf proofs remain archived and replayed separately, while the two active proof terms derive the unchanged statements from existing Omega split and partition identities through exact E1/E6 adapters. Existing Omega subtraction is also reused. Eleven active Lean declarations are checked: three axiom-free and eight using only propext and Quot.sound. The additive equations give count bounds and the guarded complement; natural subtraction alone admits inconsistent supplied counts. Rust independently computes signed occurrence counts and checks arithmetic overflow and both identities. Actual Lean source/Omega calculations agree on the reused E6 table of all 37449 ordered lists of lengths zero through five; twelve corrupted tables and twelve false Lean variants are rejected. Balanced but false count records are rejected by trace comparison. The finite census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+        "lean_module": "WitnessedDifference.LggrIDecomposition",
+        "receipt_json": "dag/derivations/09_information/der_9111/evidence/lean.json",
+        "lean_theorems": [
+          "omega_egd_zdr_partition",
+          "source_decomposition_from_omega",
+          "source_subtraction_from_omega",
+          "source_count_bounds",
+          "empty_decomposition",
+          "truncated_subtraction_is_insufficient",
+          "pointwise_egd_iff_ngd_or_pgd",
+          "egd_count_eq_ngd_plus_pgd",
+          "egd_zdr_count_partition",
+          "egd_count_eq_length_minus_zdr_count",
+          "E7_egd_decomposition"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_decomposition.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md",
+          "dag/derivations/09_information/der_9111/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -48989,6 +49047,30 @@
       "kind": "derives",
       "note": "Exact source signed-sum definition and checked Rust signed-defect implementation.",
       "to": "DER-9110"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean evaluator domain and finite occurrence lists.",
+      "to": "DER-9111"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list split, three-class partition and subtraction identities.",
+      "to": "DER-9111"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source class-count and predicate correspondence for NGD, PGD and ZDR.",
+      "to": "DER-9111"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Exact source EGD count transport and independent Rust signed occurrence counts; reuses its comparison fixture.",
+      "to": "DER-9111"
     }
   ],
   "admissions_catalog": {

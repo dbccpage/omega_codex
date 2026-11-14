@@ -1,0 +1,96 @@
+{
+  "schema": "omega_codex.lggr_e7_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+  "status": "INTEGRATION_CHECKS_PENDING",
+  "scope": "Both exact E7 additive identities for every finite list of Boolean evaluation triples, including empty lists and repeated occurrences. All four original leaf proofs are preserved and replayed for historical dependency audit. Two active proof terms are replaced without changing their statements; two source proof terms and the complete root delegation are retained. Current Omega count/partition/subtraction proofs and exact source adapters derive the full claim. Numerical checks cover lengths zero through five separately from the arbitrary-list theorem. Count identities alone do not identify a trace. No empirical evaluator adequacy, nonbinary generalization or publication-migration closure.",
+  "results": {
+    "lean_census": {
+      "theorems": 11,
+      "axiom_free_theorems": 3,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 4,
+      "axiom_free": 1,
+      "other_three_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9111/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 4,
+      "ordered_lists": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "corrupted_tables_rejected": 12,
+      "actual_lean_execution": true,
+      "record": "dag/derivations/09_information/der_9111/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 12,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 416
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 548,
+      "edges": 1725,
+      "modules": 341,
+      "theorems": 9659
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 548
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9111/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [
+    {
+      "check": "Exact-copy axiom census",
+      "detail": "Original source count inductions and their subtraction corollary compile with Classical.choice. Preserve the full original leaf and audit; replace two active proof terms with the same statements derived through current Omega.",
+      "log": "e7-census.log"
+    },
+    {
+      "check": "Constructive count bounds",
+      "detail": "Passing the unsplit conjunction to omega introduced Classical.choice. Destructuring its two conjuncts before arithmetic removes that dependency without changing the statement.",
+      "log": "e7-census-bounds.log"
+    },
+    {
+      "check": "DAG aggregate count",
+      "detail": "Updated the declared DERIVED bucket count to match the new node. Validator now agrees on all nodes, edges and theorem counts.",
+      "log": "e7-dag-validator.log"
+    }
+  ],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence."
+}

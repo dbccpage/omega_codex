@@ -69,3 +69,6 @@ mod lggr_normal_forms;
 
 #[path = "../../src/spine/information/lggr_zero_gate.rs"]
 mod lggr_zero_gate;
+
+#[path = "../../src/spine/information/lggr_decomposition.rs"]
+mod lggr_decomposition;

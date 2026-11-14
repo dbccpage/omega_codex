@@ -2198,6 +2198,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9108 · LGGR I E4: the local-only quotient cannot carry global verdict or signed defect](atlas_claim_ledger.md#der-9108) | DERIVED | Information | Yes |
 | [DER-9109 · LGGR I E5: exact arithmetic and Boolean defect normal forms](atlas_claim_ledger.md#der-9109) | DERIVED | Information | Yes |
 | [DER-9110 · LGGR I E6: exact arbitrary-list EGD zero gate](atlas_claim_ledger.md#der-9110) | DERIVED | Information | Yes |
+| [DER-9111 · LGGR I E7: exact arbitrary-list EGD decomposition](atlas_claim_ledger.md#der-9111) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2237,3 +2238,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR I E6: arbitrary-list zero gate
 
 [DER-9110](atlas_claim_ledger.md#der-9110) derives the exact source zero-count iff all-ZDR condition through current Omega for every finite list, including empty and repeated inputs. The source classical proof is preserved and separately audited; its active statement is derived constructively, with four other source proofs and the root delegation reused. Actual Lean/Rust agreement on 37,449 lists and mutation checks remain distinct from the arbitrary-list theorem. [Derivation and limits](../dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md).
+
+## LGGR I E7: arbitrary-list decomposition
+
+[DER-9111](atlas_claim_ledger.md#der-9111) derives both exact source additive count identities through current Omega for every finite list, including empty and repeated inputs. All original proofs remain preserved and audited; two active proof terms reuse the constructive Omega identities. Checked Rust arithmetic and actual Lean comparison reuse the E6 fixture of 37,449 lists. The guarded complement and count bounds are distinct from a truncated-subtraction check on arbitrary supplied counts. [Derivation and limits](../dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md).

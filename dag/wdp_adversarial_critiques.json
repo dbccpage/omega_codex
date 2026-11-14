@@ -4220,6 +4220,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact list theorem.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs."
+    },
+    "DER-9111": {
+      "soundness": "Author review; no independent second review asserted. Both arbitrary-list source identities are retained and derived through existing Omega split and partition proofs. Two original inductions use Classical.choice and remain preserved outside the active registry.",
+      "prose_vs_code": "Two leaf proof terms and root delegation are unchanged. Eleven active declarations have three empty axiom sets and eight using propext and Quot.sound. Full historical leaf audit retains all four proofs; the original subtraction proof loses its transitive classical dependency in the active context.",
+      "boundaries_assumptions": "Boolean verdicts and finite occurrence lists, including empty lists and duplicates. Natural subtraction alone and balanced supplied counts do not identify valid source evidence. Bounded comparison is not the arbitrary-list proof.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact count theorem.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21111,6 +21120,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs."
+      ]
+    },
+    "DER-9111": {
+      "id": "DER-9111",
+      "code": "LGGR-I-E7-ADDITIVE-DECOMPOSITION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E7: exact arbitrary-list EGD decomposition",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 11,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_decomposition.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs."
       ]
     }
   }

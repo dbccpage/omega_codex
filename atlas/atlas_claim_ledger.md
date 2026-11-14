@@ -9152,3 +9152,16 @@ For every finite list of supplied Boolean evaluation triples, the exact source E
 - [Derivation](../dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md) and [DAG](../dag/derivation_dag.json).
 - [Lean source](../lean4/WitnessedDifference/LggrIZeroGate.lean), [receipt](../dag/derivations/09_information/der_9110/evidence/lean.json), [full types](../dag/derivations/09_information/der_9110/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9110/evidence/source_custody.json).
 - [Rust checks](../code/rust/src/spine/information/lggr_zero_gate.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs), [comparison](../dag/derivations/09_information/der_9110/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9110/evidence/validation.json).
+
+<a id="der-9111"></a>
+
+## DER-9111 · LGGR I E7: exact arbitrary-list EGD decomposition
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+For every finite list of supplied Boolean evaluation triples, the exact source counts satisfy EGD = NGD + PGD and EGD + ZDR = length, including empty lists and repeated occurrences. The source pointwise and subtraction proof terms and complete root delegation are retained after LF normalization. Two original count inductions elaborate with Classical.choice; all four original leaf proofs remain archived and replayed separately, while the two active proof terms derive the unchanged statements from existing Omega split and partition identities through exact E1/E6 adapters. Existing Omega subtraction is also reused. Eleven active Lean declarations are checked: three axiom-free and eight using only propext and Quot.sound. The additive equations give count bounds and the guarded complement; natural subtraction alone admits inconsistent supplied counts. Rust independently computes signed occurrence counts and checks arithmetic overflow and both identities. Actual Lean source/Omega calculations agree on the reused E6 table of all 37449 ordered lists of lengths zero through five; twelve corrupted tables and twelve false Lean variants are rejected. Balanced but false count records are rejected by trace comparison. The finite census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.
+
+- Admission: S0_lean_core_host.
+- [Derivation](../dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md) and [DAG](../dag/derivation_dag.json).
+- [Lean source](../lean4/WitnessedDifference/LggrIDecomposition.lean), [receipt](../dag/derivations/09_information/der_9111/evidence/lean.json), [full types](../dag/derivations/09_information/der_9111/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9111/evidence/source_custody.json).
+- [Rust checks](../code/rust/src/spine/information/lggr_decomposition.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs), [reused comparison](../dag/derivations/09_information/der_9110/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9111/evidence/validation.json).

@@ -47,3 +47,5 @@ pub mod lggr_local_quotient;
 pub mod lggr_normal_forms;
 
 pub mod lggr_zero_gate;
+
+pub mod lggr_decomposition;

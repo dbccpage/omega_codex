@@ -1,0 +1,12 @@
+'E7LegacyProofAudit.pointwise_egd_iff_ngd_or_pgd' does not depend on any axioms
+E7LegacyProofAudit.pointwise_egd_iff_ngd_or_pgd (t : EvalTriple) :
+  isEGDTriple t = true ↔ isNGDTriple t = true ∨ isPGDTriple t = true
+'E7LegacyProofAudit.egd_count_eq_ngd_plus_pgd' depends on axioms: [propext, Classical.choice, Quot.sound]
+E7LegacyProofAudit.egd_count_eq_ngd_plus_pgd (samples : List EvalTriple) :
+  egdCount samples = classCount isNGDTriple samples + classCount isPGDTriple samples
+'E7LegacyProofAudit.egd_zdr_count_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+E7LegacyProofAudit.egd_zdr_count_partition (samples : List EvalTriple) :
+  egdCount samples + classCount isZDRTriple samples = samples.length
+'E7LegacyProofAudit.egd_count_eq_length_minus_zdr_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+E7LegacyProofAudit.egd_count_eq_length_minus_zdr_count (samples : List EvalTriple) :
+  egdCount samples = samples.length - classCount isZDRTriple samples
