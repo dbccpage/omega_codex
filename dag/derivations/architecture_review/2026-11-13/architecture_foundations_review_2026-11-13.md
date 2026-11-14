@@ -1516,6 +1516,101 @@ import ReportGroundedImprovement
 
 </details>
 
+### Lean statement candidates with renamed declarations
+
+[ran] A name-neutral header scan at the seven pins covered 4,289 tracked Lean paths after excluding directories named vendor, atlas, frozen, archived, archive, historical, .lake, lake-packages and packages. It read one representative path per blob in each repository and hash-checked 4,016 repo–blob entries. It extracted 38,795 headers from line-starting theorem and lemma declarations by removing comments, reading through the first assignment token and preserving the order of the remaining tokens. It skipped headers under 16 tokens and unrecognized layouts. It found 3,701 groups across repositories. Of those, 84 include cross-repository entries with different final declaration names and different blobs. The machine inventory stores those 84 candidate groups. The check excludes inferred context and name resolution. Two groups are examined below.
+
+[ran] **DER-163.** The LGGR source and Codex both define x(0)=0 and x(n+1)=x(n)−(−2)^n. The Lean probe proves the two functions equal for every natural stage and transfers `3*x(n)+1=(−2)^n` from LGGR. The equality uses propext and the identity uses propext and Quot.sound. The pinned Rust function agrees with the closed form on stages 0 through 120 and refuses stage 121. This comparison validates the shared recurrence and identity. The stagewise descent and global lift results have separate premises and proofs. [LGGR theorem](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean#L181) [Codex theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/CompletionRelativeObstruction.lean#L92) [Rust implementation](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/presentation/completions/component.rs#L445) [DAG entry](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L28335)
+
+[ran] **DER-104.** The Genesis and Codex definitions of separation, reading and behavior are definitionally equal at the Boolean level. All three equalities and both named uncovered-context theorems use no axioms. The pinned Rust functions checked all 128 reading tables and input combinations. [inferred] A runtime report with an analogous coverage bit would need a proof that the bit means the same thing on the new carrier. [Genesis theorem](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/limit_and_observer/lean/LimitObserver.lean#L56) [Codex theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/RuleCoverageBlindness.lean#L199) [Rust implementation](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/distinction.rs#L2609) [DAG entry](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L24229)
+
+<details>
+<summary>Lean comparison and Rust finite controls</summary>
+
+[ran] Export the two source files above under LggrCompletion.lean and GenesisLimitObserver.lean and preserve relative module paths for Codex. With Lean 4.33.0, compile the following modules in order using `lean -o MODULE.olean MODULE.lean`, then run `lean Bridge.lean` with the scratch directory on LEAN_PATH. The commands exited zero. Genesis emitted two unused-simp warnings.
+
+```text
+LggrCompletion
+GenesisLimitObserver
+PrimitiveDifference
+MirrorNonIdentification
+TorsorAndOperations
+ZeroEquivalence
+MinimalSeparation
+RuleCoverageBlindness
+WitnessedDifference/CompletionRelativeObstruction
+```
+
+```lean
+import LggrCompletion
+import GenesisLimitObserver
+import RuleCoverageBlindness
+import WitnessedDifference.CompletionRelativeObstruction
+
+open WitnessedDifference.CompletionRelativeObstruction
+
+theorem sameThread (n : Nat) : x n = LggrIV.x n := by
+  induction n with
+  | zero => rfl
+  | succ n ih => simp only [x, LggrIV.x, ih]
+
+theorem threadFromLggr (n : Nat) : 3 * x n + 1 = (-2 : Int) ^ n := by
+  rw [sameThread]
+  exact LggrIV.finite_stage_identity n
+
+theorem separationSame (b : Bool → Bool → Bool) (c i j : Bool) :
+    OmegaCodex.RuleCoverageBlindness.separatesAt b c i j = LimitObserver.separatesAt b c i j := rfl
+
+theorem readingSame (b : Bool → Bool → Bool) (c : Bool) :
+    OmegaCodex.RuleCoverageBlindness.readsAt b c = LimitObserver.readsAt b c := rfl
+
+theorem behaviourSame (b : Bool → Bool → Bool) :
+    OmegaCodex.RuleCoverageBlindness.behaviour b = LimitObserver.behaviour b := rfl
+
+#print axioms LggrIV.finite_stage_identity
+#print axioms WitnessedDifference.CompletionRelativeObstruction.thread_identity
+#print axioms LimitObserver.sealed_reads_admission_where_uncovered
+#print axioms OmegaCodex.RuleCoverageBlindness.sealed_reads_admission_bool
+#print axioms sameThread
+#print axioms threadFromLggr
+#print axioms separationSame
+#print axioms readingSame
+#print axioms behaviourSame
+```
+
+[ran] For `checks.rs`, concatenate lines 405–447 of the pinned completion Rust source and 2598–2628 of the pinned distinction Rust source, add one blank line and append the following listing. Run Rust 1.99.0 `rustc --edition=2021 --test checks.rs -o checks.exe` then `checks.exe`. Both commands exited zero. Rust warns about the unused extracted helper two_pow.
+
+```rust
+#[test]
+fn check_finite_stage_identity() {
+    for n in 0..=MAX_STAGE {
+        assert_eq!(thread_x(n), Ok(((-2i128).pow(n) - 1) / 3));
+        assert_eq!(thread_identity_holds(n), Ok(true));
+    }
+    assert!(thread_identity_holds(MAX_STAGE + 1).is_err());
+}
+
+#[test]
+fn check_all_boolean_readings() {
+    for mask in 0..16 {
+        let bits = core::array::from_fn(|i| mask & (1 << i) != 0);
+        let b = reading4(bits);
+        for coverage in [false, true] {
+            for bi in [false, true] {
+                for bj in [false, true] {
+                    assert_eq!(
+                        separates_at(&b, coverage, bi, bj),
+                        reads_at(&b, coverage) && bi != bj
+                    );
+                }
+            }
+        }
+    }
+}
+```
+
+</details>
+
 ## Appendix B. Mathematical spine
 
 [read] The sealed Genesis experiment fixes its authorized source order. Codex distinguishes the opaque `<>` inscription, the admitted relation witness, a structural obstruction and a performed witness. S0 supplies host logic, equality and representation. S1 supplies an off-diagonal pair, S2 symmetry, S3 composition, S4 retention and S5 additive cost where used. Enlarging the carrier, indexing presentations or supplying transition steps are named admissions. Indexed stages, geometry or metric, probability, Hilbert space and an external checker enter only with their stated assumptions. [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) [Codex@368ce91b:docs/research_map.md:7](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/docs/research_map.md#L7) [Codex@368ce91b:lean4/MinimalSeparation.lean:29](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/MinimalSeparation.lean#L29)
@@ -2660,6 +2755,8 @@ def main (args : List String) : IO UInt32 := do
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The [Lean header scan](#lean-statement-candidates-with-renamed-declarations) found 84 renamed candidates. Lean 4.33.0 checked two selected correspondences and Rust 1.99.0 passed two scoped checks. These results leave further semantic adjudication open.
 
 - [ran] Lean 4.33.0 returned the expected decisions on 16 core declaration-admission fixtures. The [H3 fixture matrix](#h3-lean-statement-and-axiom-admission) records the commands, final return values and the statement-equivalence control.
 
