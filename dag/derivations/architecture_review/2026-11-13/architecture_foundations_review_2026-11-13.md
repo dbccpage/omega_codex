@@ -1684,6 +1684,115 @@ flowchart LR
 
 [ran] The prepared Anthropic manifest has 24 unique task–arm assignments, four tasks × six arms. [read] It names claude-haiku-5-5 and the runner dispatches through ProviderSolver. Neither of the proposed Woland and budget-matched Claude Code arms appears. Live grading follows a freeze keyed by run ID. The grader sends operations to the post-freeze candidate execution and keeps expected observations in the comparator. The offline freeze digest binds the sorted set of unique delivered-text hashes. Offline grading separately keys grades by task and delivery hash. [inferred] A benchmark needs a frozen assignment-to-submission mapping as well as containment and fixture checks for each added arm. The committed manifest establishes preparation status for this artifact. Historical dispatch and spend across environments remain unverified. [Prepared manifest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/manifest_anthropic.json#L3) [Stale runner header](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L1) [Actual provider dispatch](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L226) [Live freeze and grading](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L248) [Grader inputs and comparison](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/sealed_evaluator/grade.py#L149) [Task-bound grade cache](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_offline_matrix.py#L127) [Offline delivery digest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_offline_matrix.py#L149)
 
+### Benchmark grader visibility and execution boundaries
+
+[read] The historical LGGR controller can request checks through workspace tooling. Its gateway prices each permitted check and refuses unknown, repeated or unaffordable requests without charging. The host verifies the frozen files separately. The RSI learn phase has a different disclosure rule. Its second-wave prompt sends local and global grading results and every v1 hidden value. The protocol specifies this disclosure. The host then starts fresh sessions with retained team memory. The generator reuses the seed and applies family-specific changes to build v2. The v2 grade comes after the final use wave. [Workspace permissions](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/tool_host.py#L43) [Check gateway](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L25) [Controller verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L366) [RSI learning protocol](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L155) [V1 disclosure](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L479) [V2 generator](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L234) [V2 verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L507)
+
+[ran] In all 400 evaluation rows the task ID embeds the exact generator seed. All rows have 16 unique positively priced check offers, for 6,400 offers. The 40 out-of-model rows each have a hidden value outside its advertised domain. All 360 other rows have their hidden assignment inside the advertised domains. Forty of those rows designate one or two malformed check IDs from the advertised menu. The scratch Rust projection passed 3,200 private-field mutation checks and 400 public-menu text controls. It accepted only the listed fixture fields and a supplied fixture ID, so the measured equality concerns its serialized output. [Historical public task header](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L195) [Historical check catalogue](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L216) [Pinned evaluation data](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/instances.json#L4072)
+
+[read] PFP requires the isolated sandbox on the CLI provider path and grades after freezing deliveries. The submitted candidate runs against operations from the scenarios. The grader retains their expected outcomes for comparison in the parent process. The Docker command uses a read-only root, a read-only candidate-input mount, and no network. These controls cover post-freeze candidate-code execution on the specified PFP path. [Sandbox gate](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L209) [Delivery freeze](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L252) [Grader input and comparison](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/sealed_evaluator/grade.py#L149) [Container command](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/tasks/sandbox.py#L254)
+
+[inferred] H1 and H2 need newly generated cohorts with arm-facing IDs independent of generator seeds and cohort order. Freezing the fixture and replacing the ID alone leaves the original corpus available for content matching. If an experiment uses RSI-style postmortems, its frozen protocol must name the phase, permitted fields, recipients and carryover. H3 needs its own verifier and axiom-admission path for each arm. The preflight for each endpoint should run three actual adapters with canned replies, the same public payload and applicable observation budget, and an injected private sentinel. Capture requests, tool arguments and outputs, model-visible messages, files, and carryover. Require zero appearances of the sentinel in those channels and a positive control that detects an intentionally exposed sentinel. Keep the scorer on the host side of the final delivery freeze. The Rust projection below exercises data serialization. Adapter, sandbox and cross-arm scoring tests remain open.
+
+<details>
+<summary>Scratch Rust projection and fixture checks</summary>
+
+[ran] Rust 1.99.0 with the cached serde_json dependency compiled and ran the listing against the pinned instances Git blob c6f7940923e16b5bc0ec44058ae1410abb7cdc89. The fixture SHA-256 is 9fc295051b95a7567ba01a560a33827f92442fa82a4b799c0068396793eab00e. The listing uses fixed sequential fixture identifiers to exercise serialization. A new cohort needs an independently generated identifier mapping kept outside the arm-facing payload.
+
+```rust
+use serde_json::{Value, json};
+use std::collections::{BTreeMap, BTreeSet};
+use std::{env, fs};
+
+fn projection(record: &Value, task: &str) -> Value {
+    fn each(rows: &Value, fields: &[&str]) -> Vec<Value> {
+        rows.as_array().unwrap().iter().map(|row| {
+            Value::Object(fields.iter().map(|&key| {
+                (key.to_owned(), row.get(key).unwrap().clone())
+            }).collect())
+        }).collect()
+    }
+
+    json!({
+        "task": task,
+        "family": record["family"],
+        "modules": each(&record["modules"], &["name", "owner", "file", "params", "local"]),
+        "global": record["global"],
+        "hidden_domains": each(&record["hidden"], &["name", "domain", "text"]),
+        "check_menu": each(&record["checks"], &["id", "cost", "text"]),
+    })
+}
+
+fn main() {
+    let filename = env::args().nth(1).expect("pinned instances.json path");
+    let data: Value = serde_json::from_slice(&fs::read(filename).unwrap()).unwrap();
+    let rows = data["evaluation"].as_array().unwrap();
+    let mut historical_ids = BTreeSet::new();
+    let mut opaque_ids = BTreeSet::new();
+    let mut strata = BTreeMap::new();
+    let mut requests = 0;
+    let mut probes = 0;
+    for (index, row) in rows.iter().enumerate() {
+        let id = row["id"].as_str().unwrap();
+        assert!(historical_ids.insert(id));
+        assert_eq!(id, format!("eva-{}", row["seed"].as_u64().unwrap()));
+        let task = format!("fixture-{index:04x}");
+        assert!(opaque_ids.insert(task.clone()));
+        let control = row["control"].as_str().unwrap();
+        *strata.entry(control).or_insert(0) += 1;
+        let hidden = row["hidden"].as_array().unwrap();
+        assert_eq!(row["truth"].as_object().unwrap().len(), hidden.len());
+        let outside = hidden.iter().any(|h| {
+            let truth = row["truth"].get(h["name"].as_str().unwrap()).unwrap();
+            !h["domain"].as_array().unwrap().contains(truth)
+        });
+        assert_eq!(outside, control == "out_of_model");
+        let malformed = row["malformed"].as_array().unwrap();
+        if control == "malformed" {
+            assert!((1..=2).contains(&malformed.len()));
+        } else {
+            assert!(malformed.is_empty());
+        }
+
+        let expected = projection(row, &task);
+        let menu = expected["check_menu"].as_array().unwrap();
+        let ids: BTreeSet<_> = menu.iter().map(|check| {
+            assert!(check["cost"].as_u64().unwrap() > 0);
+            check["id"].as_str().unwrap()
+        }).collect();
+        assert_eq!(ids.len(), 16);
+        assert_eq!(ids.len(), menu.len());
+        assert!(malformed.iter().all(|v| ids.contains(v.as_str().unwrap())));
+        requests += menu.len();
+
+        for key in ["id", "seed", "arm_seed", "truth", "malformed", "control", "params", "distractor"] {
+            let mut changed = row.clone();
+            changed[key] = json!("PRIVATE_SENTINEL");
+            let actual = projection(&changed, &task);
+            assert_eq!(expected, actual, "{id}: {key}");
+            assert!(!actual.to_string().contains("PRIVATE_SENTINEL"));
+            probes += 1;
+        }
+
+        let mut changed = row.clone();
+        changed["checks"][0]["text"] = json!("PUBLIC_SENTINEL");
+        let actual = projection(&changed, &task);
+        assert_ne!(expected, actual);
+        assert_eq!(actual["check_menu"][0]["text"], "PUBLIC_SENTINEL");
+    }
+    assert_eq!(historical_ids.len(), 400);
+    assert_eq!(opaque_ids.len(), 400);
+    assert_eq!(strata, BTreeMap::from([
+        ("clean", 320), ("malformed", 40), ("out_of_model", 40),
+    ]));
+    assert_eq!((requests, probes), (6_400, 3_200));
+    println!("400 seed-bearing IDs, 400 fixture IDs, 6400 check offers");
+    println!("3200 private-field mutations, 400 public text controls, 320/40/40 strata");
+}
+```
+
+</details>
+
 ### Power against both comparators
 
 [ran] Recomputed the exact multinomial acceptance probabilities for the primary sign test plus observed margin. With equal marginal planning rates against A and C, write p for either one-comparator pass probability. Without assuming dependence between comparisons, the joint primary pass probability lies between max(0, 2p − 1) and p. At the original alternatives, outward-rounded bounds are 6.19–53.10% for H1, 0–47.46% for H2 and 0–49.20% for H3. At the stronger alternatives above, they are 89.60–94.81%, 94.88–97.45% and 89.74–94.88%, respectively. These bounds cover the primary criterion alone. Adding guards or caps can lower the full endpoint probability.
@@ -1767,6 +1876,8 @@ flowchart LR
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] A Rust projection exercised 400 pinned LGGR evaluation records, 3,200 mutations of omitted fields and 400 public text controls. The run checked all 6,400 check offers and the 320/40/40 labels. A deliberately altered projection that serialized the private truth failed on the first record. See the [benchmark visibility audit](#benchmark-grader-visibility-and-execution-boundaries) for the source digest, program and scope.
 
 - [ran] Lean 4.35.0 compiled ten pinned modules in scratch space using lean -o MODULE.olean MODULE.lean, then checked Bridge.lean with the scratch directory on LEAN_PATH. The final probe exited zero and printed nine axiom-free comparison declarations and seven source declaration axiom sets. Earlier attempts corrected empty-type elimination and the dependent conditional proof. The final script contains no sorry. This run establishes the listed statement correspondences and countermodels.
 

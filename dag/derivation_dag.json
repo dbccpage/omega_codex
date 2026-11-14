@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "6ad14756a448d83d294cafd7a95d161336ca6911693d4668fa1289a676fca4f5"
+          "sha256": "6b19a5432387e34681772d45f2648491abdc3fc42435baf91fcbe03c34570501"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -42,7 +42,7 @@
         "source_classified_blob_pairs": 3360,
         "unreviewed_blob_pairs": 0
       },
-      "open": "Semantic duplicate discovery outside the adjudicated lexical index remains open across the seven pinned repositories."
+      "open": "Semantic duplicate discovery outside the adjudicated lexical index remains open across the seven pinned repositories. Offline benchmark adapter, isolation and scoring preflights remain open."
     }
   ],
   "claim_hygiene_scope": {
