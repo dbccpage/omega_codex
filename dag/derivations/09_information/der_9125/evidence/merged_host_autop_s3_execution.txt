@@ -1,0 +1,10 @@
+    Finished `test` profile [unoptimized] target(s) in 0.09s
+     Running tests\s3_conformance.rs (code\rust\target\debug\deps\s3_conformance-4888896e11814780.exe)
+
+running 3 tests
+test adapter_bounds_expansion_and_does_not_observe ... ok
+test lean_core_conformance_and_boundary_corpus ... ok
+test unsupported_shapes_are_explicit_and_do_not_change_s2 ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 49.76s
+

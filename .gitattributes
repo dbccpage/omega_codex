@@ -95,6 +95,7 @@ dag/derivations/09_information/der_9121/evidence/lean.json -text -whitespace
 dag/derivations/09_information/der_9122/evidence/lean.json -text -whitespace
 
 dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json -text
+dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json -text
 
 # Raw-byte-bound LGGR comparison fixtures.
 dag/derivations/09_information/der_9106/evidence/comparison.tsv -text -whitespace
@@ -113,6 +114,7 @@ dag/derivations/09_information/der_9124/evidence/** -text
 dag/derivations/09_information/der_9124/evidence/initial_execution.txt -whitespace
 
 dag/derivations/09_information/der_9124/evidence/main_integration_*execution.txt -whitespace
+dag/derivations/09_information/der_9124/evidence/*.txt -whitespace
 
 # Preserve calculus execution evidence exactly.
 dag/derivations/09_information/der_9125/evidence/** -text

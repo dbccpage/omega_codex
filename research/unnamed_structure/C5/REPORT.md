@@ -12,6 +12,10 @@ The Reach checker attains both verdicts on specific inputs. A check of its own r
 | Unique choice into Bool suffices for the proposition readout | `prop_readout_of_unique_choice` | none | PRICED |
 | The verdict pair has the C2 bill and both fibres over words are inhabited | `checker_realizes_pair` | propext | FORCED |
 | A particular accepted word and malformed word have different verdicts | `checker_distinguishes_inputs` | propext | FORCED |
+| The proposition-pair readout is equivalent to unique choice into Bool | `prop_readout_iff_unique_choice` | propext | PRICED |
+| The checker’s image with the verdict swap is equivariantly isomorphic to Bool | `checker_image_iso` | propext | FORCED |
+| Every member of the image has an input preimage | `checker_image_receives` | propext | FORCED |
+| The checker accepts and refuses concrete encoded inputs | `checker_encoded_verdicts` | propext, Quot.sound | FORCED |
 
 ## What is owed
 
@@ -23,15 +27,18 @@ The Reach checker attains both verdicts on specific inputs. A check of its own r
   a branch in a function returning a Boolean. `PropReadout` is the exact
   extra requirement for isomorphism in C2's equivariant class. OPEN is a
   derivation of `PropReadout` from the allowed host axioms alone or a separation
-  result for that principle. The price is narrower than requiring a readout of
-  every proposition.
+  result for that principle. The exact price is `UniqueChoiceBool`, via DER-400’s decided-proposition
+  readout. A readout of all propositions is a larger task.
 - Every carrier and operation is supplied by a Lean presentation. For this
   experiment reflection means representation of the host distinction by the
   same bill, with equivariant isomorphism where proved. OPEN is a host-general
   theorem relating an independently specified first distinction to the bill.
 - DER-702 proves soundness and completeness for `check`. DER-703 proves the
   encoded-input interface for `checkWord`. C5 borrows those definitions and
-  fixtures. In the new theorem the verdict **type** carries the swap. No
+  fixtures. The image consists of those verdicts with an inhabited input fibre. The
+  accepted and refused fixtures define its swap and isomorphism. Both verdicts
+  also occur on encoded inputs. The negative case supplies valid moves and a
+  different requested target. No
   symmetry on input words is asserted. OPEN is a verified encoding of the
   checker as an object-language rule system, an interpretation of those rules,
   and a theorem that, for every well-formed input, running the encoded checker
@@ -50,3 +57,5 @@ and C2 at `58951621`. DER-401 supplies `sum_two`, `prop_two`, `propSetting_a`,
 `bool_two` and `option_two`. DER-400 supplies `UniqueChoiceBool`. C5 tests
 the three presentations in C2's equivariant class. The checker witnesses come
 from `Computation.ReachCertificate`.
+
+The [review statement mutations](../C6/REVIEW_MUTANTS.md) cover the additional theorems in this slice.

@@ -15,3 +15,11 @@ During final registry validation, the claim-hygiene scanner rejected the word "p
 The test-catalog scanner also rejected "proved" in the new integration-review sentence. It now says "checked"; the underlying derivation, evidence and validator rules remain unchanged.
 
 The shared kernel initially made its Lean comparison optional under OMEGA_TEST_LEAN_MUTATIONS. The module-closure scanner therefore classified shared numerical runners as gated without receipts. The comparison now runs unconditionally, consistent with the other LGGR kernel tests; the scanner and its rules are unchanged. The earlier receipt and custody bytes are preserved with their binding commit. The numerical tests and proof/custody receipt must be replayed for this repaired layout.
+
+## Current-main completion review
+
+The shared-kernel gate repair was replayed successfully: four proof/custody tests and four unconditional numerical tests, without skips, bind the unchanged inputs at db449e0f6f9a3fc724e8dc599bc2ce8e6df723db. The later main dd695718a5c3a7323b4d7e0705e6c3ba151ad706 merged the host review fixes and DER-372. All eight proof-bound and fifteen numerical-bound files still match exactly, and the Lean receipt was verified freshly.
+
+The integrated branch passes the full Lake build (433 jobs), all six applicable Cargo gates and 246 graph, critique, audit, gap and spine tests across ten targets. The broad run exposed three stale test counts and one stale README count paragraph; the actual inventory and regenerated audit determined their corrected values. Both failed runs are preserved in merged_host_integration.json alongside the successful results. No validator or assertion was disabled. Separate S3/S4 receipts retain the earlier records.
+
+Same-author review found no remaining issue within DER-9125 scope. This is readiness for the user to review and merge a separate PR, not independent review, F2 closure or a merged import. Full workspace tests and hosted Actions were not run; the repository uses the recorded local gates.

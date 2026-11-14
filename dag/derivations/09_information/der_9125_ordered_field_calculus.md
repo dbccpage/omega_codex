@@ -33,3 +33,7 @@ Initial remote main was checked at 3a321bc8ac73828e20c49252af9baa6d4dfae227; its
 DER-9126 must still connect the activation score C(1-D), the preserved source algebra, the product rule and strict-interior stationarity, with its own Rust checks and evidence. This node neither completes F2 nor derives F3's sign-crossing or mean-value claim. Published papers stay intact and LGGR deletion eligibility remains false.
 
 The final branch incorporates the refreshed host at 98bca733c0332e3a0674f9427ba6a7a4fb8ec7c4 and the merged main ba44810daa849e9c32de46ef3c2d0817cbcabc9a. The subsequent main a3c4c56892c8181a71ac1aa2663c863445fc388b changes separate unnamed-structure research only. The generic calculus, independent kernel, oracle, fixture and their recorded inputs remain unchanged across this base update. Current integration checks are reported in validation.json; initial execution logs remain preserved.
+
+## Current remote-main integration
+
+The publication branch incorporates main dd695718a5c3a7323b4d7e0705e6c3ba151ad706, including the externally merged rational-host review and DER-372. The eight proof-bound and fifteen numerical-bound inputs are byte-identical to the successful calculus replay. Fresh full-Lake, receipt and six Cargo gate checks, plus 246 affected regressions, are recorded with preserved raw output in [the integration evidence](der_9125/evidence/merged_host_integration.json). This supersedes the earlier base-integration status above while preserving its evidence.

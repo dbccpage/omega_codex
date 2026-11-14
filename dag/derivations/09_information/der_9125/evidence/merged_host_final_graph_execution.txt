@@ -1,0 +1,24 @@
+    Finished `test` profile [unoptimized] target(s) in 0.14s
+     Running tests\test_dag_scope_counts.rs (code\rust\target\debug\deps\test_dag_scope_counts-fbbbfaa242032f4a.exe)
+
+running 5 tests
+test buckets_block ... ok
+test claim_hygiene_scope ... ok
+test readme_conditional_bridges ... ok
+test readme_conditional_list ... ok
+test readme_summary ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests\test_tripartite_correspondence_audit.rs (code\rust\target\debug\deps\test_tripartite_correspondence_audit-b8bff4f92ab9f549.exe)
+
+running 6 tests
+test claim_hygiene_zero_forbidden_words ... ok
+test conditional_nodes_exact_enumeration ... ok
+test node_set_parity_with_dag ... ok
+test non_perfected_derived_baseline ... ok
+test perfected_nodes_have_all_facets_and_zero_bridge_dependencies ... ok
+test schema_and_summary_totals ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+

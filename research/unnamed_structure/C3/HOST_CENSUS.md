@@ -169,3 +169,13 @@ presence of a type former or of a negative proposition need not add a kernel axi
 | `rehouse_partner` | E P T U | The map's injectivity recovers the two original equations. |
 | `iso_bool` | E N B P T U | Cases on the Bool presentation and the coverage proof in Prop. |
 | `selection_orients` | E N B F Q P T U | Uses selected labels to decide host equality and invokes orient_initial. |
+
+## C2 Presentations
+
+| Theorem | Features | Proof use |
+|---|---|---|
+| `bool_graph_iff_s2` | E B P | Four Boolean cases, with constructor separation in the false cells. |
+| `free_single_orbit_is_involutive` | E N P T | Coverage of the second iterate and freeness at the partner force a return. |
+| `occurrence_independent` | E N Q P T | Coverage identifies the two selected ends either directly or after exchange. |
+| `occurrence_roundtrips` | E N F Q P T | Quotient induction and soundness. Decided equality evaluates the partner on each end and funext compares the functions. |
+| `maps_to_bool_iff_decidable` | E N B Q P T U | Quotient induction extracts a representative in Prop. An equivariant map into Bool separates the ends, so Boolean equality decides source equality. |
