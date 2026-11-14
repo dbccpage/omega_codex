@@ -119,3 +119,5 @@ dag/derivations/09_information/der_9124/evidence/*.txt -whitespace
 # Preserve the new F2 local-calculus evidence bytes.
 dag/derivations/09_information/der_9125/evidence/** -text
 dag/derivations/09_information/der_9126/evidence/** -text
+dag/derivations/09_information/der_9125/evidence/theorem_types.txt whitespace=cr-at-eol
+dag/derivations/09_information/der_9126/evidence/theorem_types.txt whitespace=cr-at-eol
