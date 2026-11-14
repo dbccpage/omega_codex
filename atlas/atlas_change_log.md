@@ -415,3 +415,7 @@ Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rationa
 ### 2026-11-14 — DER-9124 refreshed main integration
 
 [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md) is reconciled with main ba44810daa849e9c32de46ef3c2d0817cbcabc9a. Original host proof and execution evidence are preserved; current integration gates have a separate record and separate S3/S4 receipts. F2 remains incomplete and no deletion is enabled.
+
+## 2026-11-14 — F2 local-calculus reconstruction
+
+Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits, derivative product rule and necessary interior activation balance, with rational examples and counterexamples. The archived F2 source and previous evidence remain unchanged. Complete real-valued F2 import and LGGR deletion eligibility remain false. See the [slice report](../dag/derivations/09_information/f2_local_calculus.md).

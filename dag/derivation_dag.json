@@ -80,7 +80,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 473,
+      "count": 475,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3657,6 +3657,26 @@
       "source": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
       "receipt": "dag/derivations/09_information/der_9124/evidence/lean.json",
       "theorems_checked": 11,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LocalCalculus",
+      "source": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "receipt": "dag/derivations/09_information/der_9125/evidence/lean.json",
+      "theorems_checked": 44,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ActivationScore",
+      "source": "lean4/WitnessedDifference/ActivationScore.lean",
+      "receipt": "dag/derivations/09_information/der_9126/evidence/lean.json",
+      "theorems_checked": 15,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -39673,6 +39693,125 @@
           "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean"
         ]
       }
+    },
+    {
+      "id": "DER-9125",
+      "code": "LOCAL-ORDERED-FIELD-CALCULUS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Local epsilon-delta calculus over an ordered field",
+      "statement": "Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0<a<1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LocalCalculus.lean",
+        "lean_module": "WitnessedDifference.LocalCalculus",
+        "receipt_json": "dag/derivations/09_information/der_9125/evidence/lean.json",
+        "lean_theorems": [
+          "meet_pos",
+          "meet_le_left",
+          "meet_le_right",
+          "mag_nonneg",
+          "le_mag",
+          "neg_le_mag",
+          "mag_le",
+          "mag_zero",
+          "mag_of_nonneg",
+          "mag_neg",
+          "mag_add",
+          "mag_sub_swap",
+          "mag_sub_bound",
+          "mag_mul",
+          "mag_lt_iff",
+          "mag_pos",
+          "two_pos",
+          "half_pos",
+          "half_add",
+          "half_lt",
+          "positive_div",
+          "bounded_mul",
+          "limit_congr",
+          "limit_const",
+          "limit_id",
+          "limit_add",
+          "limit_neg",
+          "limit_sub",
+          "mag_plus_one_pos",
+          "mag_le_plus_one",
+          "limit_mul",
+          "limit_unique",
+          "deriv_unique",
+          "deriv_const",
+          "deriv_id",
+          "deriv_add",
+          "deriv_neg",
+          "deriv_sub",
+          "deriv_continuous",
+          "deriv_mul",
+          "inv_neg_of_neg",
+          "local_max_deriv_zero",
+          "interior_local_max",
+          "interior_max_deriv_zero"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/f2_local_calculus.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9126",
+      "code": "LGGR-F2-ACTIVATION-SCORE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "LGGR F2: derivative and necessary interior condition",
+      "statement": "For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples prove a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ActivationScore.lean",
+        "lean_module": "WitnessedDifference.ActivationScore",
+        "receipt_json": "dag/derivations/09_information/der_9126/evidence/lean.json",
+        "lean_theorems": [
+          "activation_derivative",
+          "activation_interior_condition",
+          "SourceAlgebra.activation_derivative_formula",
+          "SourceAlgebra.activation_first_order_condition",
+          "mid_interior",
+          "peak_derivative",
+          "peak_gap",
+          "peak_maximum",
+          "peak_stationary",
+          "peak_balance",
+          "boundary_control",
+          "bowl_stationary",
+          "bowl_not_maximum",
+          "cusp_maximum",
+          "cusp_no_derivative"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/f2_local_calculus.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -50463,6 +50602,36 @@
       "to": "DER-9124",
       "kind": "derives",
       "note": "Reuses the unchanged constructive Q quotient, arithmetic and inverse laws, order and decidable comparisons. Adds standard core field/order interfaces without reimplementing or modifying Q."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9125",
+      "kind": "requires_admission",
+      "note": "Supplied Lean host and decidably ordered field; no real completeness."
+    },
+    {
+      "from": "DER-9123",
+      "to": "DER-9125",
+      "kind": "derives",
+      "note": "Imports the checked algebra or local-calculus laws; limits and derivatives are proved from their definitions."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9126",
+      "kind": "requires_admission",
+      "note": "Supplied Lean host and decidably ordered field; no real completeness."
+    },
+    {
+      "from": "DER-9125",
+      "to": "DER-9126",
+      "kind": "derives",
+      "note": "Imports the checked algebra or local-calculus laws; limits and derivatives are proved from their definitions."
+    },
+    {
+      "from": "DER-9124",
+      "to": "DER-9126",
+      "kind": "derives",
+      "note": "Constructive rational field for inhabited examples and counterexamples."
     }
   ],
   "admissions_catalog": {

@@ -114,3 +114,7 @@ dag/derivations/09_information/der_9124/evidence/initial_execution.txt -whitespa
 
 dag/derivations/09_information/der_9124/evidence/main_integration_*execution.txt -whitespace
 dag/derivations/09_information/der_9124/evidence/*.txt -whitespace
+
+# Preserve the new F2 local-calculus evidence bytes.
+dag/derivations/09_information/der_9125/evidence/** -text
+dag/derivations/09_information/der_9126/evidence/** -text

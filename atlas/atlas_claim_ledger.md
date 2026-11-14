@@ -9360,3 +9360,21 @@ The existing constructive rational quotient Q of positive-denominator integer pa
 - Admission: S0_lean_core_host. Existing rational quotient and proofs: TFQ-0617.
 - [Derivation](../dag/derivations/09_information/der_9124_constructive_rational_host.md), [DAG](../dag/derivation_dag.json), [Lean](../lean4/WitnessedDifference/ConstructiveRationalHost.lean), [receipt](../dag/derivations/09_information/der_9124/evidence/lean.json), [full types](../dag/derivations/09_information/der_9124/evidence/theorem_types.txt).
 - [Rust checks](../code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs), [Lean comparison](../dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean), [fixture](../dag/derivations/09_information/der_9124/evidence/comparison.tsv), [custody](../dag/derivations/09_information/der_9124/evidence/source_custody.json), [execution](../dag/derivations/09_information/der_9124/evidence/numerical_execution.json), [validation](../dag/derivations/09_information/der_9124/evidence/validation.json). F2 remains incomplete.
+
+<a id="der-9125"></a>
+
+## DER-9125 · Local epsilon-delta calculus over an ordered field
+
+Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0<a<1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.
+
+- [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/LocalCalculus.lean), [receipt](../dag/derivations/09_information/der_9125/evidence/lean.json).
+- Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
+
+<a id="der-9126"></a>
+
+## DER-9126 · LGGR F2: derivative and necessary interior condition
+
+For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples prove a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.
+
+- [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/ActivationScore.lean), [receipt](../dag/derivations/09_information/der_9126/evidence/lean.json).
+- Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.

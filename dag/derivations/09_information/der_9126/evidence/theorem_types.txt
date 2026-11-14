@@ -1,0 +1,70 @@
+WitnessedDifference.ActivationScore.activation_derivative.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {C D : R → R} {a c d : R}
+  (hC : WitnessedDifference.LocalCalculus.HasDerivAt C a c) (hD : WitnessedDifference.LocalCalculus.HasDerivAt D a d) :
+  WitnessedDifference.LocalCalculus.HasDerivAt (WitnessedDifference.ActivationScore.score C D) a
+    (WitnessedDifference.ActivationScore.slope C D a c d)
+'WitnessedDifference.ActivationScore.activation_derivative' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.activation_interior_condition.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {C D : R → R} {a c d : R}
+  (ha : 0 < a) (ha1 : a < 1) (hC : WitnessedDifference.LocalCalculus.HasDerivAt C a c)
+  (hD : WitnessedDifference.LocalCalculus.HasDerivAt D a d)
+  (hm : WitnessedDifference.LocalCalculus.UnitLocalMax (WitnessedDifference.ActivationScore.score C D) a) :
+  c * (1 - D a) = C a * d
+'WitnessedDifference.ActivationScore.activation_interior_condition' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.SourceAlgebra.activation_derivative_formula
+  (capability capabilityDeriv defect defectDeriv : Int) :
+  WitnessedDifference.ActivationScore.SourceAlgebra.activationDerivativeExpression capability capabilityDeriv defect
+      defectDeriv =
+    capabilityDeriv * (1 - defect) - capability * defectDeriv
+'WitnessedDifference.ActivationScore.SourceAlgebra.activation_derivative_formula' does not depend on any axioms
+WitnessedDifference.ActivationScore.SourceAlgebra.activation_first_order_condition
+  (capability capabilityDeriv defect defectDeriv : Int)
+  (h :
+    WitnessedDifference.ActivationScore.SourceAlgebra.activationDerivativeExpression capability capabilityDeriv defect
+        defectDeriv =
+      0) :
+  capabilityDeriv * (1 - defect) = capability * defectDeriv
+'WitnessedDifference.ActivationScore.SourceAlgebra.activation_first_order_condition' depends on axioms: [propext]
+WitnessedDifference.ActivationScore.mid_interior :
+  0 < WitnessedDifference.ActivationScore.mid ∧ WitnessedDifference.ActivationScore.mid < 1
+'WitnessedDifference.ActivationScore.mid_interior' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.peak_derivative (a : Rat) :
+  WitnessedDifference.LocalCalculus.HasDerivAt WitnessedDifference.ActivationScore.peak a (1 - a - a)
+'WitnessedDifference.ActivationScore.peak_derivative' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.peak_gap (x : Rat) :
+  WitnessedDifference.ActivationScore.peak WitnessedDifference.ActivationScore.mid -
+      WitnessedDifference.ActivationScore.peak x =
+    (x - WitnessedDifference.ActivationScore.mid) * (x - WitnessedDifference.ActivationScore.mid)
+'WitnessedDifference.ActivationScore.peak_gap' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.peak_maximum :
+  WitnessedDifference.LocalCalculus.UnitLocalMax WitnessedDifference.ActivationScore.peak
+    WitnessedDifference.ActivationScore.mid
+'WitnessedDifference.ActivationScore.peak_maximum' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.peak_stationary :
+  WitnessedDifference.LocalCalculus.HasDerivAt WitnessedDifference.ActivationScore.peak
+    WitnessedDifference.ActivationScore.mid 0
+'WitnessedDifference.ActivationScore.peak_stationary' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.peak_balance :
+  1 * (1 - WitnessedDifference.ActivationScore.mid) = WitnessedDifference.ActivationScore.mid * 1
+'WitnessedDifference.ActivationScore.peak_balance' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.boundary_control :
+  WitnessedDifference.LocalCalculus.UnitLocalMax (fun x => x) 1 ∧
+    WitnessedDifference.LocalCalculus.HasDerivAt (fun x => x) 1 1 ∧ 1 ≠ 0
+'WitnessedDifference.ActivationScore.boundary_control' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.bowl_stationary :
+  WitnessedDifference.LocalCalculus.HasDerivAt WitnessedDifference.ActivationScore.bowl
+    WitnessedDifference.ActivationScore.mid 0
+'WitnessedDifference.ActivationScore.bowl_stationary' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.bowl_not_maximum :
+  ¬WitnessedDifference.LocalCalculus.UnitLocalMax WitnessedDifference.ActivationScore.bowl
+      WitnessedDifference.ActivationScore.mid
+'WitnessedDifference.ActivationScore.bowl_not_maximum' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.cusp_maximum :
+  WitnessedDifference.LocalCalculus.UnitLocalMax WitnessedDifference.ActivationScore.cusp
+    WitnessedDifference.ActivationScore.mid
+'WitnessedDifference.ActivationScore.cusp_maximum' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ActivationScore.cusp_no_derivative :
+  ¬∃ v,
+      WitnessedDifference.LocalCalculus.HasDerivAt WitnessedDifference.ActivationScore.cusp
+        WitnessedDifference.ActivationScore.mid v
+'WitnessedDifference.ActivationScore.cusp_no_derivative' depends on axioms: [propext, Quot.sound]
