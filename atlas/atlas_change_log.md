@@ -423,3 +423,7 @@ Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rationa
 ## U0 registration
 
 R1 starts with the supplied free single orbit in [OWE-203](atlas_claim_ledger.md#owe-203). [DER-800 through DER-812](atlas_claim_ledger.md#der-800) register the checked presentations, the oriented comparison and the side branches. [OWE-202](atlas_claim_ledger.md#owe-202) records its checked discharge. The Atlas and ledger cover 578 DAG nodes.
+
+## 2026-11-14 — F2 local-calculus reconstruction
+
+Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits, derivative product rule and necessary interior activation balance, with rational examples and counterexamples. The archived F2 source and previous evidence remain unchanged. Complete real-valued F2 import and LGGR deletion eligibility remain false. See the [slice report](../dag/derivations/09_information/f2_local_calculus.md).

@@ -9512,3 +9512,25 @@ The Boolean readout of the two-proposition presentation is equivalent to UniqueC
 R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.
 
 - [Registration](../research/unnamed_structure/REGISTRATION.md).
+
+<a id="der-9125"></a>
+
+## DER-9125 · Local epsilon-delta calculus over an ordered field
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0&lt;a&lt;1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.
+
+- [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/LocalCalculus.lean), [receipt](../dag/derivations/09_information/der_9125/evidence/lean.json).
+- Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
+
+<a id="der-9126"></a>
+
+## DER-9126 · LGGR F2: derivative and necessary interior condition
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.
+
+- [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/ActivationScore.lean), [receipt](../dag/derivations/09_information/der_9126/evidence/lean.json).
+- Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.

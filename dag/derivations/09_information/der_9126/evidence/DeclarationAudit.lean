@@ -1,0 +1,31 @@
+import WitnessedDifference.ActivationScore
+#check WitnessedDifference.ActivationScore.activation_derivative
+#print axioms WitnessedDifference.ActivationScore.activation_derivative
+#check WitnessedDifference.ActivationScore.activation_interior_condition
+#print axioms WitnessedDifference.ActivationScore.activation_interior_condition
+#check WitnessedDifference.ActivationScore.SourceAlgebra.activation_derivative_formula
+#print axioms WitnessedDifference.ActivationScore.SourceAlgebra.activation_derivative_formula
+#check WitnessedDifference.ActivationScore.SourceAlgebra.activation_first_order_condition
+#print axioms WitnessedDifference.ActivationScore.SourceAlgebra.activation_first_order_condition
+#check WitnessedDifference.ActivationScore.mid_interior
+#print axioms WitnessedDifference.ActivationScore.mid_interior
+#check WitnessedDifference.ActivationScore.peak_derivative
+#print axioms WitnessedDifference.ActivationScore.peak_derivative
+#check WitnessedDifference.ActivationScore.peak_gap
+#print axioms WitnessedDifference.ActivationScore.peak_gap
+#check WitnessedDifference.ActivationScore.peak_maximum
+#print axioms WitnessedDifference.ActivationScore.peak_maximum
+#check WitnessedDifference.ActivationScore.peak_stationary
+#print axioms WitnessedDifference.ActivationScore.peak_stationary
+#check WitnessedDifference.ActivationScore.peak_balance
+#print axioms WitnessedDifference.ActivationScore.peak_balance
+#check WitnessedDifference.ActivationScore.boundary_control
+#print axioms WitnessedDifference.ActivationScore.boundary_control
+#check WitnessedDifference.ActivationScore.bowl_stationary
+#print axioms WitnessedDifference.ActivationScore.bowl_stationary
+#check WitnessedDifference.ActivationScore.bowl_not_maximum
+#print axioms WitnessedDifference.ActivationScore.bowl_not_maximum
+#check WitnessedDifference.ActivationScore.cusp_maximum
+#print axioms WitnessedDifference.ActivationScore.cusp_maximum
+#check WitnessedDifference.ActivationScore.cusp_no_derivative
+#print axioms WitnessedDifference.ActivationScore.cusp_no_derivative

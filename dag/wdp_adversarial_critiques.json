@@ -4499,6 +4499,24 @@
       "missing_integration": "Integration: Check the admission edge at each registered consumer.",
       "missing_e2e": "End-to-End: Replay the DAG admission accounting from the floor through its comparisons.",
       "missing_mutation": "Mutation: Check rejection of a graph missing the orbit admission edge."
+    },
+    "DER-9125": {
+      "soundness": "Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0<a<1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.",
+      "prose_vs_code": "Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof.",
+      "boundaries_assumptions": "Supplied decidable linear order and field; no completeness or real specialization. An interior maximum and differentiability are hypotheses, not existence conclusions.",
+      "missing_unit": "Finite rational fixtures supplement the general Lean statements; they are not quantified limit evidence.",
+      "missing_integration": "Real host compatibility remains open.",
+      "missing_e2e": "No empirical curve identification or performance advantage is established.",
+      "missing_mutation": "Ten targeted definition/statement mutants; mutation rejection is elaboration evidence, not a new theorem."
+    },
+    "DER-9126": {
+      "soundness": "For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.",
+      "prose_vs_code": "Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof.",
+      "boundaries_assumptions": "Supplied decidable linear order and field; no completeness or real specialization. An interior maximum and differentiability are hypotheses, not existence conclusions.",
+      "missing_unit": "Finite rational fixtures supplement the general Lean statements; they are not quantified limit evidence.",
+      "missing_integration": "Real host compatibility remains open.",
+      "missing_e2e": "No empirical curve identification or performance advantage is established.",
+      "missing_mutation": "Ten targeted definition/statement mutants; mutation rejection is elaboration evidence, not a new theorem."
     }
   },
   "ADV2_WDP_NODES": {
@@ -22376,6 +22394,70 @@
       ],
       "missing_mutation_tests": [
         "A replacement of the supplied admission with a derived claim should require evidence."
+      ]
+    },
+    "DER-9125": {
+      "id": "DER-9125",
+      "code": "LOCAL-ORDERED-FIELD-CALCULUS",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Local epsilon-delta calculus over an ordered field",
+      "review_provenance": "Implementation author; no independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 44,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Run test_f2_calculus with OMEGA_TEST_LEAN_MUTATIONS=1."
+      ],
+      "missing_integration_tests": [
+        "Literal real-valued specialization remains open."
+      ],
+      "missing_end_to_end_tests": [
+        "Arbitrary maximum existence, uniqueness and empirical curve identification are not established."
+      ],
+      "missing_mutation_tests": [
+        "The suite covers ten targeted mutations, not every possible weakening."
+      ]
+    },
+    "DER-9126": {
+      "id": "DER-9126",
+      "code": "LGGR-F2-ACTIVATION-SCORE",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR F2: derivative and necessary interior condition",
+      "review_provenance": "Implementation author; no independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 15,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run test_f2_calculus with OMEGA_TEST_LEAN_MUTATIONS=1."
+      ],
+      "missing_integration_tests": [
+        "Literal real-valued specialization remains open."
+      ],
+      "missing_end_to_end_tests": [
+        "Arbitrary maximum existence, uniqueness and empirical curve identification are not established."
+      ],
+      "missing_mutation_tests": [
+        "The suite covers ten targeted mutations, not every possible weakening."
       ]
     }
   }

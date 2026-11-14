@@ -84,7 +84,7 @@ The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
 Normal checks leave committed receipts unchanged. The S4 capability extension
 changes the verified Rust source closure. The current S3 gate explicitly checks
-`s4/review/pr161_review/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
+`s4/review/f2_local_calculus/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
 historical evidence. `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
 the separate PR stack integration regression/circuit receipts after a source review. Do not use it
 to refresh historical receipts or to conceal a failing comparison.
@@ -206,3 +206,7 @@ The Lean slice records the OBL-03 work. The
 [DER-340 correspondence record](dag/derivations/03_finite_obstruction/der_340_priced_observation.md#external-obl-04-execution-record)
 records the separate OBL-04 closure for the declared finite scope.
 Report monotonicity, the LP bound and approximate decoding are outside both closures.
+
+## F2 local-calculus slice
+
+[The source comparison and claim boundary](dag/derivations/09_information/f2_local_calculus.md) cover DER-9125 and DER-9126. Run `lake build`, both registered receipt verifications for `WitnessedDifference.LocalCalculus` and `WitnessedDifference.ActivationScore`, and `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_calculus -- --test-threads=1` with `OMEGA_TEST_LEAN_MUTATIONS=1`. This exercises the actual Lean proofs and exact rational executable comparison. The literal real-valued specialization remains open; review this result before choosing that next slice.

@@ -684,6 +684,8 @@
     "DER-810": "B-PHYS",
     "DER-811": "B-BRANCH",
     "DER-812": "B-BRANCH",
-    "OWE-203": "R1"
+    "OWE-203": "R1",
+    "DER-9125": "B-EXT",
+    "DER-9126": "B-EXT"
   }
 }

@@ -1,0 +1,55 @@
+{
+  "schema": "omega_codex.f2_local_calculus_custody/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_parent_commit": "4c7f1d441f7a7188138e6c79a8073c6ac3d3e472",
+  "source_claim": "LGGR-PI-F2 local-calculus reconstruction over a supplied decidably ordered field",
+  "inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/evidence/CalculusOracle.lean",
+      "sha256": "bdaf2681fc86b9914d9f35f3d17380e2b05a4523df513e1a7844e4682017487d"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/evidence/comparison.tsv",
+      "sha256": "b80c619a78fe41a13824c55d9c050badd5337646b471a30cc15b6d5fe9b94eef"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    }
+  ],
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "remaining": [
+    "Literal real-valued host specialization and derivative compatibility",
+    "No arbitrary maximum existence, uniqueness, sufficient condition or single-crossing theorem",
+    "No empirical C/D curve identification"
+  ]
+}

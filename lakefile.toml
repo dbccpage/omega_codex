@@ -382,6 +382,8 @@ roots = [
     "WitnessedDifference.LggrIGlobalFailure",
   "WitnessedDifference.ConstructiveOrderedField",
   "WitnessedDifference.ConstructiveRationalHost",
+  "WitnessedDifference.LocalCalculus",
+  "WitnessedDifference.ActivationScore",
   "WitnessedDifference.CompletionRelativeObstruction",
   "WitnessedDifference.CfNegativeMassFixtures",
   # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.

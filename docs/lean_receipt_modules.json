@@ -4077,6 +4077,31 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/06_wdp/woland_first_binding_mismatch/lean_receipts/woland_first_binding_mismatch_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.LocalCalculus",
+      "namespace": "WitnessedDifference.LocalCalculus.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveOrderedField"
+      ],
+      "receipt": "dag/derivations/09_information/der_9125/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ActivationScore",
+      "namespace": "WitnessedDifference.ActivationScore.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LocalCalculus",
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/09_information/der_9126/evidence/lean.json"
     }
   ]
 }

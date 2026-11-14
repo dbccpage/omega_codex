@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 578 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T22:26:58.717681+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 580 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T22:55:02.055409+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 578 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 580 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 578,
-    "perfected_nodes": 457,
+    "total_nodes_audited": 580,
+    "perfected_nodes": 459,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 115,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2380,
-    "total_missing_integration_tests": 1953,
-    "total_missing_end_to_end_tests": 1923,
-    "total_missing_mutation_tests": 1987,
-    "total_missing_test_items": 8243,
-    "existing_tests_with_sufficient_execution_evidence": 131,
+    "total_missing_unit_tests": 2384,
+    "total_missing_integration_tests": 1957,
+    "total_missing_end_to_end_tests": 1927,
+    "total_missing_mutation_tests": 1991,
+    "total_missing_test_items": 8259,
+    "existing_tests_with_sufficient_execution_evidence": 133,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
@@ -36812,6 +36812,128 @@
         "[Adversary 2 - Mechanization] A replacement of the supplied admission with a derived claim should require evidence."
       ],
       "existing_tests_execution_evidence": []
+    },
+    "DER-9125": {
+      "id": "DER-9125",
+      "code": "LOCAL-ORDERED-FIELD-CALCULUS",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Local epsilon-delta calculus over an ordered field",
+      "current_coverage": {
+        "lean_theorems_count": 44,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0<a<1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.",
+        "prose_vs_code": "Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof.",
+        "boundaries_and_assumptions": "Supplied decidable linear order and field; no completeness or real specialization. An interior maximum and differentiability are hypotheses, not existence conclusions."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual dif...",
+        "Prose vs code gap: Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Finite rational fixtures supplement the general Lean statements; they are not quantified limit evidence.",
+        "[Adversary 2 - Mechanization] Run test_f2_calculus with OMEGA_TEST_LEAN_MUTATIONS=1."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Real host compatibility remains open.",
+        "[Adversary 2 - Mechanization] Literal real-valued specialization remains open."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] No empirical curve identification or performance advantage is established.",
+        "[Adversary 2 - Mechanization] Arbitrary maximum existence, uniqueness and empirical curve identification are not established."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Ten targeted definition/statement mutants; mutation rejection is elaboration evidence, not a new theorem.",
+        "[Adversary 2 - Mechanization] The suite covers ten targeted mutations, not every possible weakening."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
+    "DER-9126": {
+      "id": "DER-9126",
+      "code": "LGGR-F2-ACTIVATION-SCORE",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR F2: derivative and necessary interior condition",
+      "current_coverage": {
+        "lean_theorems_count": 15,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.",
+        "prose_vs_code": "Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof.",
+        "boundaries_and_assumptions": "Supplied decidable linear order and field; no completeness or real specialization. An interior maximum and differentiability are hypotheses, not existence conclusions."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximu...",
+        "Prose vs code gap: Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Finite rational fixtures supplement the general Lean statements; they are not quantified limit evidence.",
+        "[Adversary 2 - Mechanization] Run test_f2_calculus with OMEGA_TEST_LEAN_MUTATIONS=1."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Real host compatibility remains open.",
+        "[Adversary 2 - Mechanization] Literal real-valued specialization remains open."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] No empirical curve identification or performance advantage is established.",
+        "[Adversary 2 - Mechanization] Arbitrary maximum existence, uniqueness and empirical curve identification are not established."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Ten targeted definition/statement mutants; mutation rejection is elaboration evidence, not a new theorem.",
+        "[Adversary 2 - Mechanization] The suite covers ten targeted mutations, not every possible weakening."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     }
   }
 }

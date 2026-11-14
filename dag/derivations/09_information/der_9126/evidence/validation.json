@@ -1,0 +1,123 @@
+{
+  "schema": "omega_codex.f2_local_calculus_validation/1",
+  "recorded_at": "2026-11-14T22:29:32.519Z",
+  "integrated_main": "dd695718a5c3a7323b4d7e0705e6c3ba151ad706",
+  "implementation_commit": "7a69118c08e18dc1db24ee461f1f2702bc7011dc",
+  "review_provenance": "Implementation author; no independent reviewer asserted",
+  "result": "PASS",
+  "theorems": {
+    "LocalCalculus": 44,
+    "ActivationScore": 15,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forbidden_axioms_found": [],
+    "actual_types_and_dependencies": [
+      "dag/derivations/09_information/der_9125/evidence/theorem_types.txt",
+      "dag/derivations/09_information/der_9126/evidence/theorem_types.txt"
+    ]
+  },
+  "checks": [
+    {
+      "name": "lake build",
+      "result": "PASS",
+      "jobs": 434
+    },
+    {
+      "name": "cargo build --offline --locked --workspace",
+      "result": "PASS",
+      "manifest": "code/rust/Cargo.toml"
+    },
+    {
+      "name": "F2 registered source-bound Lean receipt verification",
+      "modules": 2,
+      "result": "PASS"
+    },
+    {
+      "name": "F2 gated Rust/Lean suite",
+      "result": "PASS",
+      "tests": 5,
+      "skipped": 0,
+      "semantic_mutants_rejected": 10,
+      "comparison_rows": 48,
+      "corrupt_tables_rejected": 16,
+      "receipt": "docs/gated_execution_receipts/test_f2_calculus.json"
+    },
+    {
+      "name": "graph",
+      "scope": "Ten DAG/critique/gap/audit/spine regression targets",
+      "passed": 246,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "axioms",
+      "scope": "OMEGA_TEST_AXIOM_CENSUS=1; live census and failure controls",
+      "passed": 14,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "s1",
+      "scope": "Required existing maintenance gate; includes Lean comparison",
+      "passed": 15,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "s2",
+      "scope": "Required maintenance gate; the one ignored Lean integration test is enabled separately by s3",
+      "passed": 25,
+      "failed": 0,
+      "ignored": 1
+    },
+    {
+      "name": "s3",
+      "scope": "Required maintenance gate; include-ignored; rerun without receipt recording",
+      "passed": 3,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "s4",
+      "scope": "Required maintenance gate; include-ignored; synthetic software only; rerun without receipt recording",
+      "passed": 16,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "Fisher test compilation",
+      "result": "PASS",
+      "targets": 2,
+      "scope": "Compilation only; no Fisher execution claimed"
+    },
+    {
+      "name": "DAG validator",
+      "result": "PASS",
+      "nodes": 566,
+      "edges": 1805,
+      "admission_edges": 690,
+      "registered_theorems": 9959,
+      "registered_modules": 359,
+      "scope": "Metadata validation; this command does not execute every registered Rust check"
+    },
+    {
+      "name": "Audit, gap catalog and spine generators",
+      "result": "PASS"
+    },
+    {
+      "name": "Atlas receipts",
+      "result": "PASS",
+      "nodes": 566
+    }
+  ],
+  "scope_limits": [
+    "Full Rust workspace test suite was not rerun; workspace build and the listed targeted suites were run.",
+    "Hosted Actions are not configured; required local gate commands were executed directly.",
+    "No device firmware source or protocol changed; the device cross-build gate is not triggered. No physical test was run.",
+    "Real host specialization, arbitrary extremum existence and uniqueness, F3/single crossing and empirical curve identification remain outside the result."
+  ],
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false
+}
