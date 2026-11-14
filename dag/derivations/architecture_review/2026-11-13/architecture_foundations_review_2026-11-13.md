@@ -3096,6 +3096,198 @@ print(json.dumps(report,indent=2))
 
 </details>
 
+### Woland offline transport replay
+
+[ran] The pinned Woland v3 public executor processed canned Anthropic Messages bytes through the real PFP request preparation, reply admission and durable accounting gateway. The objective used the public projection of development case combined/H2/clean/17. One response passed immediately. A misbound first envelope required one retry and the corrected envelope passed. A different run ID on the ledger was refused before the injected sender saw a request. The synthetic tariff rated the immediate case at six micro-USD and the two-attempt case at twelve. The fixture used claude-haiku-5-5 and high effort, with no provider calls. [Public executor](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_remote.py#L137) [Reply admission](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork_pfp.py#L467) [Transport injection seam](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L42)
+
+[ran] The dummy private marker was absent from all three requests in the normal and repair fixtures. Deliberately putting it in the public objective made it appear in the positive control. [inferred] This covers the captured request text for these v3 actions. Actual process containment, tool outputs, inter-arm parity and final scoring require separate checks.
+
+[ran] The v4 plan reached operation-binding validation before its build action and returned HOST_BINARY_NOT_FOUND. The v3 replay reached the build action without that binding. [inferred] The v4 preflight must supply the matching native Symbol Game host and record its digest. Preserve its intake and gate decisions when substituting canned provider replies. The Claude Code comparison arms still require their own transport replay. [Native validation call](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/operad_binding.py#L100) [Deterministic intake](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_retinue.py#L168)
+
+<details>
+<summary>Source-bound replay</summary>
+
+[ran] In scratch, generate tracked.json as a relative-path-to-blob map from git ls-tree -rz at the pinned Anomalon commit. In overlay/ export the pinned copies of changed tracked package files from that tree. The loader compiles Python sources after checking them against the map, with an LF fallback for Windows checkouts. It also verifies the retinue YAML. The spine records the 287 verified module and instrumented resource blobs. External Python libraries come from the installed virtual environment. Use the public development corpus from the preceding LGGR preflight. Python 3.13.11 ran python -I -B replay.py with process-local socket audit denial and exited zero, with the v4 intake refusal recorded in the output.
+
+```python
+
+import hashlib
+from pathlib import Path
+import importlib.machinery
+import json
+import os
+import sys
+
+ROOT=Path("C:/Users/a343o/source/repos/anomalon").resolve()
+SCRATCH=Path.cwd()
+TRACKED=json.loads(Path("tracked.json").read_text(encoding="utf-8"))
+OVERLAY=SCRATCH/"overlay"
+read_files={}
+def assert_pinned(p):
+    p=Path(p).resolve()
+    try: rel=p.relative_to(OVERLAY).as_posix()
+    except ValueError: rel=p.relative_to(ROOT).as_posix()
+    data=p.read_bytes()
+    oid=hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()
+    # Git stores LF in the object when the Windows checkout stores CRLF.
+    if oid != TRACKED.get(rel):
+        lf=data.replace(b"\r\n",b"\n")
+        oid=hashlib.sha1(f"blob {len(lf)}\0".encode()+lf).hexdigest()
+        if oid != TRACKED.get(rel):
+            raise RuntimeError(f"pinned file mismatch: {rel}")
+        data=lf
+    read_files[rel]=oid
+    return data
+
+TOPS=("omega_engine_",)
+class CheckedLoader(importlib.machinery.SourceFileLoader):
+    def get_code(self,fullname):
+        code_path=self.get_filename(fullname)
+        return self.source_to_code(assert_pinned(code_path),code_path)
+    def get_data(self,path):
+        try:
+            return assert_pinned(path)
+        except ValueError:
+            raise RuntimeError("unexpected package loader location")
+
+class CheckedFinder:
+    def find_spec(self,fullname,path=None,target=None):
+        if not fullname.startswith(TOPS):
+            return None
+        frag=Path(*fullname.split("."))
+        for base in (OVERLAY,ROOT):
+            pack=base/frag/"__init__.py"
+            mod=(base/frag).with_suffix(".py")
+            for p in (pack,mod):
+                if p.exists() and p.relative_to(base).as_posix() in TRACKED:
+                    folder=[str(ROOT/frag)] if p==pack else None
+                    return importlib.util.spec_from_file_location(fullname,p,
+                        loader=CheckedLoader(fullname,str(p)),submodule_search_locations=folder)
+        return None
+
+sys.meta_path.insert(0,CheckedFinder())
+sys.path.insert(0,str(ROOT))
+import socket
+def disable_network(event,args):
+    if event.startswith("socket.") and event not in ("socket.__new__",):
+        raise RuntimeError("offline probe refused an external operation: "+event)
+sys.addaudithook(disable_network)
+
+from omega_engine_woland.infrastructure.teamwork_anthropic import AnthropicTeamworkExecutor
+from omega_engine_pfp.infrastructure.estimated_gateway import EstimatedBudgetGateway
+from omega_engine_woland.infrastructure.providers.gateway import unbudgeted_gateway
+from omega_engine_woland.domain.providers.types import Provider
+from omega_engine_pfp.tests.test_anthropic_accounted_turn import snapshot
+from omega_engine_pfp.infrastructure.estimated_gateway import anthropic_price
+
+
+from omega_engine_woland.infrastructure.teamwork_intelligence_host import bind_acceptance
+from omega_engine_woland.infrastructure.teamwork_retinue import load_retinue_plan, run_hella_check
+from omega_engine_woland.use_cases.teamwork import start_teamwork,next_action,observe
+from omega_engine_woland.use_cases.teamwork_pfp import prepare_teamwork_turn,check_teamwork_reply
+from tempfile import TemporaryDirectory
+from collections import Counter
+
+MODEL="claude-haiku-5-5"
+MARKER="PRIVATE_LGGR_TRUTH__public_negative_control__7fd250c1"
+
+def pending_build(objective, run_id, *, v4):
+    assert_pinned(ROOT/"omega_engine_woland/the_master_and_margarita/wolands_retinue.yaml")
+    from omega_engine_woland.infrastructure.operad_binding import bind_retinue_plan
+    plan=load_retinue_plan()
+    if v4:
+        plan=bind_retinue_plan(plan)
+    run=start_teamwork(objective, run_id=run_id, retinue_plan=plan, executor="anthropic",
+         acceptance_check=bind_acceptance("provider.offline.h2", (sys.executable,"-c","raise SystemExit(0)")))
+    run=observe(run,run_hella_check(next_action(run)))
+    while (pending:=next_action(run)) is not None:
+        if pending.kind=="build":
+            return pending
+        turn=prepare_teamwork_turn(pending)
+        raw=json.dumps({k:turn.binding[k] for k in ("task_id","attempt_id","input_sha256")}|
+                       {"answer":{"summary":"Public fixture review","findings":[]}}).encode()
+        run=observe(run,check_teamwork_reply(pending,turn,raw,worker="offline fixture"))
+    raise AssertionError("fixture did not reach a build action")
+
+def experiment(tmp, case, public, repair=False, wrong_scope=False, v4=False):
+    objective=json.dumps(public,sort_keys=True,separators=(",",":"))
+    run_id="offline-"+case
+    pending=pending_build(objective,run_id,v4=v4)
+    requests=[]
+    def send(provider, selected, request):
+        assert (provider,selected)==(Provider.ANTHROPIC,MODEL)
+        header,_=json.JSONDecoder().raw_decode(request.user)
+        requests.append({"system":request.system,"user":request.user,"decoding_effort":request.decoding.effort})
+        response={k:header[k] for k in ("task_id","attempt_id","input_sha256")}
+        response["answer"]='{"decision":"reject"}'
+        if repair and len(requests)==1:
+            response["task_id"]="misbound-first-attempt"
+        wire={"type":"message","id":f"offline-{case}-{len(requests)}","model":selected,
+              "content":[{"type":"text","text":json.dumps(response)}],
+              "stop_reason":"end_turn","usage":{"input_tokens":12,"output_tokens":8}}
+        return json.dumps(wire).encode()
+    low=unbudgeted_gateway(provider=Provider.ANTHROPIC,model=MODEL,transport=send,max_output_tokens=512)
+    bound=EstimatedBudgetGateway(low,provider=Provider.ANTHROPIC,model=MODEL,price=anthropic_price(snapshot(),MODEL),
+        limit_microusd=250000,max_calls=4,accounting_path=Path(tmp)/(case+".sqlite3"),
+        run_id="different-run" if wrong_scope else run_id,
+        objective_sha256=hashlib.sha256(objective.encode()).hexdigest(),max_output_tokens=512)
+    executor=AnthropicTeamworkExecutor(bound,MODEL,effort="high")
+    if wrong_scope:
+        try: executor(pending)
+        except ValueError as error:
+            assert str(error).startswith("DURABLE_RUN_SCOPE_MISMATCH"),str(error)
+        else: raise AssertionError("bad scope passed")
+        assert not requests
+        return {"dispatches":0,"scope_refused":True,"workflow":pending.workflow_version}
+    obs=executor(pending)
+    assert not obs.blocked,obs.metadata.get("failure_code")
+    assert obs.content=='{"decision":"reject"}'
+    assert len(requests)==(2 if repair else 1)
+    assert all(req["decoding_effort"]=="high" for req in requests)
+    assert any(public["id"] in req["user"] for req in requests)
+    assert obs.metadata["cost_usd"] is None
+    with bound.ledger.transaction(bound.limit) as state:
+        spent=state["spent"]
+    assert spent>0
+    matched=sum(MARKER in req["system"] or MARKER in req["user"] for req in requests)
+    return {"dispatches":len(requests),"marker_visible_requests":matched,
+            "rated_spend_microusd":spent,"workflow":pending.workflow_version}
+
+def main():
+    private=json.loads(Path("../fresh-lggr-cohorts/expanded-selected.jsonl").read_text(encoding="utf-8").splitlines()[120])
+    private["benchmark_secret_marker"]=MARKER
+    instance=private["case"]
+    task={"id":"offline-development-case","family":private["family"],"candidate":private["files"],
+          "modules":instance["modules"],"global":instance["global"],"hidden_domains":instance["hidden"],
+          "checks":instance["checks"],"observation_budget":4}
+    results={}
+    with TemporaryDirectory(dir=SCRATCH) as d:
+        for v4 in (False,True):
+            variant="v4" if v4 else "v3"
+            for tag, public, flags in [("normal",task,{}),("repair",task,{"repair":True}),
+                    ("wrong_scope",task,{"wrong_scope":True}),
+                    ("positive_marker",task|{"test_only_private_field":private["benchmark_secret_marker"]},{})]:
+                name=f"{variant}-{tag}"
+                try:
+                    results[name]=experiment(d,name,public,v4=v4,**flags)
+                except Exception as error:
+                    from omega_engine_operads.skill_operad.resolver.native_runtime import NativeOperadRefusal
+                    if not v4 or not isinstance(error,NativeOperadRefusal) or error.code!="HOST_BINARY_NOT_FOUND":
+                        raise
+                    results["v4_intake"]={"status":"unavailable","failure_code":error.code,"fixture":tag}
+                    break
+                if tag!="wrong_scope":
+                    seen=results[name]["marker_visible_requests"]
+                    assert seen==(1 if tag=="positive_marker" else 0),results[name]
+    print(json.dumps(results,indent=2))
+
+if __name__=="__main__":
+    try: main()
+    finally: Path("modules-read.json").write_text(json.dumps(read_files,sort_keys=True,indent=2))
+```
+
+</details>
+
 ### Power against both comparators
 
 [ran] Recomputed the exact multinomial acceptance probabilities for the primary sign test plus observed margin. With equal marginal planning rates against A and C, write p for either one-comparator pass probability. Without assuming dependence between comparisons, the joint primary pass probability lies between max(0, 2p − 1) and p. At the original alternatives, outward-rounded bounds are 6.19–53.10% for H1, 0–47.46% for H2 and 0–49.20% for H3. At the stronger alternatives above, they are 89.60–94.81%, 94.88–97.45% and 89.74–94.88%, respectively. These bounds cover the primary criterion alone. Adding guards or caps can lower the full endpoint probability.
@@ -3254,6 +3446,8 @@ def main (args : List String) : IO UInt32 := do
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The [Woland transport replay](#woland-offline-transport-replay) covered four v3 controls through the public executor and accounted gateway. It recorded the v4 native intake refusal.
 
 - [ran] The [adapter admission preflight](#benchmark-adapter-cost-and-checker-boundaries) exercised two source budget boundaries, the configured checker child and vendor CLI help. Cross-arm adapter and isolation integration remain open.
 
