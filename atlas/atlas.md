@@ -20,6 +20,10 @@ Three habits run through every chapter, and they are the point of the exercise.
 2. A minimum or a lower bound is stated with its task, its comparison class and its cost measure, as the node states it.
 3. Where the story needs a gloss that no node states, the text marks it as a reading.
 
+## Architecture review checkpoint
+
+The [foundations-first review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md) traces 33 mathematical spine nodes across seven pinned repositories and records gaps between those results and Woland’s runtime mechanisms. The [claim ledger](atlas_claim_ledger.md#architecture-review-checkpoint) records the checkpoint’s scope and links its evidence. Semantic duplicate adjudication remains in progress.
+
 ## The story in brief
 
 **1. The Floor.** Two-ness is still supplied. Within three explicitly declared comparison classes, maps and the listed host type formers do not create the required supply [DER-401]; a host-wide assertion remains open [OWE-201]. Extracting the pointing of a single-edge relation as data has a unique-choice price, while a one-occurrence quiver or enumerated Boolean table supplies it directly [DER-402]. The unordered symmetric-pair version remains open [OWE-202]. See [Chapter 1](#chapter-1).
