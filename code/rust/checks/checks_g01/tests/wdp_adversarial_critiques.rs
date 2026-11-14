@@ -16,24 +16,22 @@ fn data_file_has_documented_shape() {
 
 #[test]
 fn entry_counts_match_the_catalog() {
-    // Both review tables cover the same 449 nodes.
+    // Both review tables cover the same 451 nodes.
     let c = data();
-    assert_eq!(c.adv1.len(), 449);
-    assert_eq!(c.adv2.len(), 449);
+    assert_eq!(c.adv1.len(), 451);
+    assert_eq!(c.adv2.len(), 451);
     assert_eq!(c.adv1.keys().collect::<Vec<_>>(), c.adv2.keys().collect::<Vec<_>>());
 }
 
 #[test]
 fn data_file_bytes_match_the_conversion() {
-    // LF-normalized bytes of the reviewed table. PR #106 relocated receipt
-    // links after the last pin update: applying its 144 path mappings to the
-    // 53b5e882 table reproduces current main's bytes exactly. Review additions
-    // or link rewrites before updating this pin; do not regenerate the data.
+    // SHA-256 of the file written from the Python dictionaries, with LF line endings. Update
+    // this together with the data file when entries are added.
     let bytes = std::fs::read(codex_check_common::repo_path(DATA_PATH)).unwrap();
     let lf: Vec<u8> = bytes.iter().copied().filter(|b| *b != b'\r').collect();
     assert_eq!(
         codex_check_common::sha256_hex(&lf),
-        "7639cfec6ce303855b8686344cecb051bafcd66943dcc4c01c2de507af23b4ea"
+        "82078b8a17902a6beb586fbd59e718bb11fe1c13c737e6e0d7486afa7da05df5"
     );
 }
 

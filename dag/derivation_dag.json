@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 439 derived results (checked by 9427 constructive Lean 4.33.0 theorems across 323 modules with 100% theorem coverage and Rust check programs), 78 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 67 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 527-node derivation DAG is explicitly typed as DERIVED (439), OWED (78), or IMAGINED (10), all 9427 theorems across 323 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 440 derived results (checked by 9427 constructive Lean 4.33.0 theorems across 323 modules with 100% theorem coverage and Rust check programs), 79 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 68 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 529-node derivation DAG is explicitly typed as DERIVED (440), OWED (79), or IMAGINED (10), all 9427 theorems across 323 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 439,
+      "count": 440,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 78,
+      "count": 79,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -37541,6 +37541,66 @@
           "docs/wdp_action_continuum_owed.md"
         ]
       }
+    },
+    {
+      "id": "DER-363",
+      "code": "COMP-FIXED-BASIS-FIT-EXACT-FIXTURE",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point",
+      "statement": "FINITE_COMPUTATION, Rust only, no Lean. In code/rust/checks/checks_g07/src/check_fixed_basis_fit.rs (new, from the worked example dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md, entered 2026-11-13 from the proposal of that date; no legacy source; layer formal distinction on finite instances, no complexity or physical reading): for unit vectors u_b in Q^n with P_b = u_b u_b^T and weights w of shape B x C, the model is sum_c X_c (x) X_c with X_c = sum_b w[b][c] P_b, and M(G) = sum over b, d of G[b][d] P_b (x) P_d. Checked in exact rational arithmetic on two synthetic instances, A (n = 4, B = 5, C = 2, two blocks, unit vectors from products of rational Givens rotations, integer weights from a fixed generator with seed 20261113) and B (n = 2, B = 4, C = 2, with P_0 + P_1 = P_2 + P_3): every basis vector has norm exactly 1; the model equals M(w w^T) on every block of A and on B; M(a G1 + b G2) = a M(G1) + b M(G2) for three coefficient pairs and symmetric integer G1, G2 that need not be positive semidefinite; in the weights the model is quadratic (doubling w multiplies it by 4) and not additive; with K[b][d] = (u_b . u_d)^2 the matrix A of inner products of the tensors P_b (x) P_d equals K (x) K, is symmetric, and half the gradient of the squared residual read off the residual tensor equals A g - c at every tried G, with c the vector of inner products of the tensors P_b (x) P_d with the target, so the normal equations are A g = c with A independent of G; t f(G1) + (1 - t) f(G2) - f(t G1 + (1 - t) G2) = t (1 - t) |M(G1 - G2)|^2 and is nonnegative for the five tried t in [0, 1]; the true G = w w^T of each block of A is symmetric, positive semidefinite by exact elimination, of rank C, has zero residual and solves the normal equations; on A, rank K = 5 and rank A = 25, and exact elimination returns the true G as the only solution; a target built on A from weights with C + 1 columns has its only zero-residual G at rank C + 1, so no B x C weights have zero residual on that target; w and w R, for the rotation R with cosine 3/5 and sine 4/5 of the two columns, differ and give the same G and the same tensor; on B, rank K = 3, k = (1, 1, -1, -1) has sum_b k[b] P_b = 0, N = k k^T is positive semidefinite with M(N) = 0, and for t in {1/2, 1, 7} the matrix G + t N is positive semidefinite, has zero residual, differs from G and has rank C + 1 while G has rank C. Three refusal controls: a true G with one diagonal entry raised by 1 is refused, a Gram matrix missing the last column of the weights fails the expansion, and the semidefiniteness test refuses an indefinite matrix, a zero pivot with a nonzero row and an unsymmetric matrix while accepting two singular semidefinite ones. The tests (code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs) add values worked by hand and broken helpers that the checks must refuse. Scope: two instances, not a statement for all n, B, C; the general identities (linearity of M, convexity of the squared residual over the semidefinite cone, non-convexity of the rank bound) are written arguments in the atlas entry and are not checked in Lean; no semidefinite program is solved; no minimum or lower bound is claimed for any task; nothing is stated about the cost of searching for a basis; the cited hardness of general tensor rank and low-rank approximation (Hastad 1990; Hillar and Lim 2013) is not used and not re-derived, and no reduction to this structured family is given; the float64 measurements copied into the atlas entry are not reproduced by this node; no competition data or factorisation derived from it is in the fixture. Fixing the basis changes the problem, so no instance of the free-basis problem is solved, and the node has no bearing on the question of OWE-51. Admissions: the Lean core host is listed because the DAG requires it of every derived node, though no Lean is used; the Rust toolchain and the num-bigint and num-rational crates are trusted as the exact-arithmetic host. OPEN: the question of OWE-119.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs",
+          "code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_363_fixed_basis_fit_fixture.md",
+          "dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-119",
+      "code": "COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Hardness of the search over an admitted family of presentations against the unpresented problem: open",
+      "statement": "OPEN: when a family of presentations of a problem is admitted, is the hardness of the search over the family ever lower than the hardness of the unpresented problem? Neither derived nor refuted here, and no node of this DAG depends on its answer. The question is not yet a mathematical statement: answering it needs a declared problem, a declared family of presentations, a cost model and a comparison class, and none of these is fixed. One worked case is recorded in dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md: for a tensor fit with an admitted basis U the remaining fit is linear in G = w w^T with a convex relaxation (instances checked exactly in DER-363), and the reported float64 measurements show a loss of fit quality after one quantisation of U, without measuring its search cost. That is one example with one model family; it is not evidence for a general law in either direction, and the cost of finding U in that case is named and not measured. Separate from OWE-51: fixing a presentation changes the problem, so an answer here in either direction would not by itself bear on P versus NP. Source: the proposal of 2026-11-13, section 6 item 4, as entered in the atlas page, section 8. Discharge: a stated instance of the question (problem, family, cost model, comparison class) together with a derivation or a refutation for that instance; a general answer is not expected.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "presentation_family_search_hardness_open_question"
+      ],
+      "defines_admissions": [
+        "presentation_family_search_hardness_open_question"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -47515,6 +47575,18 @@
       "to": "OWE-48",
       "kind": "motivates_bridge",
       "note": "the circle and the integral of its characters are the target of the phase for a real action."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-363",
+      "kind": "requires_admission",
+      "note": "DER-363 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-363",
+      "to": "OWE-119",
+      "kind": "motivates_bridge",
+      "note": "The fixture is the exact part of the one worked case behind the open question; it does not answer it."
     }
   ],
   "admissions_catalog": {
@@ -47606,6 +47678,7 @@
     "univalent_identity_host_admission": "OWE-350",
     "external_witness_selD": "OWE-117",
     "path_amplitude_carrier": "OWE-118",
-    "action_continuum_bridge_admission": "OWE-120"
+    "action_continuum_bridge_admission": "OWE-120",
+    "presentation_family_search_hardness_open_question": "OWE-119"
   }
 }

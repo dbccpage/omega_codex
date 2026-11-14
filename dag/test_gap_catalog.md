@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 527 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 529 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 527 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 529 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 527 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 529 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 527 | 100.0% |
-| Unconditionally Perfected Nodes | 423 | 80.3% |
+| Total Derivation DAG Nodes Audited | 529 | 100.0% |
+| Unconditionally Perfected Nodes | 423 | 80.0% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.1% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 98 | 18.6% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 100 | 18.9% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2325 | N/A |
-| Total Missing Integration Test Prescriptions | 1852 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1821 | N/A |
-| Total Missing Mutation Test Prescriptions | 1934 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7932** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2330 | N/A |
+| Total Missing Integration Test Prescriptions | 1857 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1827 | N/A |
+| Total Missing Mutation Test Prescriptions | 1939 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7953** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 14 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
@@ -6511,7 +6511,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 66 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/tests/presentation/observers.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt docs/omega_codex_presentation_verifi...
+- Formal limitation: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp_presentation/...
 - Prose vs code gap: code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a d...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
@@ -6544,7 +6544,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (72 Nodes)
+### Layer: 6_OWED_BRIDGES (73 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -9810,6 +9810,45 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) The DAG validator checks the node and its edges; no mutation removes one of the four incoming edges to test that each cited finite theorem is bound to its item.
 - [Adversary 2 - Mechanization] An edge-removal case for each of the four incoming edges.
+
+---
+
+#### `OWE-119` — COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN: Hardness of the search over an admitted family of presentations against the unpresented problem: open
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author's own gap list, 2026-11-13; no independent adversarial review has been held for this node. Open item (0 Lean theorems, no Rust check). The node states a ...
+- Prose vs code gap: Prose names the source proposal, the one worked case and the discharge. Code tracks the node as OWED with one motivates_bridge edge from DER-363 and no edge to ...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['presentation_family_search_hardness_open_question'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author's own gap list, 2026-11-13; no independent adversarial review has been held for this node. Open item (0 Lean theorems, no Rust check). The node states a question and claims no result. Vulnerability: the question has no declared problem, family, cost model or comparison class, so it cannot yet be answered or refuted, and one worked case could be over-read as support. Independent implementation review on 2026-11-13 confirmed that the open question supplies no result. A regression now checks its OWED status, absence as a derived premise and absence of an edge between the new nodes and OWE-51.
+- *Prose vs Code*: Prose names the source proposal, the one worked case and the discharge. Code tracks the node as OWED with one motivates_bridge edge from DER-363 and no edge to or from OWE-51.
+- *Boundaries & Assumptions*: Admissions: presentation_family_search_hardness_open_question. Kept separate from OWE-51: fixing a presentation changes the problem. Discharge as stated in the node, for a stated instance only.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['presentation_family_search_hardness_open_question'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) One stated instance of the question with a declared problem, family of presentations, cost model and comparison class.
+- [Adversary 2 - Mechanization] Author's own list; no independent review yet. A smallest stated instance of the question with every parameter declared.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Define an explicit problem, family, cost model and comparison class before connecting this question to a derived result.
+- [Adversary 2 - Mechanization] A validator case in which a derived node names the open question as a premise without being marked conditional.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
+- [Adversary 2 - Mechanization] A measured search cost for the basis in the worked case, in declared units, to replace the named and unmeasured price.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Reclassify OWE-119 as DERIVED without Lean theorems or Rust checks; verify DAG validation fails closed.
+- [Adversary 2 - Mechanization] Extend the new direct-edge and premise guard to any future indirect route linking the open presentation question to OWE-51.
 
 ---
 
@@ -23518,7 +23557,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 9_COMPUTATION_AND_COMPLEXITY (19 Nodes)
+### Layer: 9_COMPUTATION_AND_COMPLEXITY (20 Nodes)
 
 #### `DER-182` — COMP-WORD-REWRITING-BASE: Word Rewriting over Admitted Marks: One Step, Reach, Contexts
 
@@ -24445,6 +24484,49 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-363` — COMP-FIXED-BASIS-FIT-EXACT-FIXTURE: Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs', 'code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Author's own gap list, 2026-11-13; no independent adversarial review has been held for this node. The node is a finite computation in exact rational arithmetic ...
+- Prose vs code gap: The node statement lists the fourteen checks of check_fixed_basis_fit.rs. The general arguments (linearity, convexity over the semidefinite cone, non-convexity ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Author's own gap list, 2026-11-13; no independent adversarial review has been held for this node. The node is a finite computation in exact rational arithmetic on two instances (0 Lean theorems). Linearity of M in G holds by construction of model_from_gram, so that check tests the code more than the mathematics; the content sits in the expansion check, which compares two differently written models, and in the rank and semidefiniteness results, which rest on the elimination routines of the same file. Independent implementation review on 2026-11-13 corrected the hardness and optimiser overclaims, the general rank-bound counterexample, the real versus rational factorisation scope, and the unconstrained normal-equation and half-gradient wording. Added exhaustive comparison of rank and positive semidefiniteness against all minors on 729 symmetric 3x3 matrices, a rational-weight witness and constrained boundary controls. No Lean theorem is added.
+- *Prose vs Code*: The node statement lists the fourteen checks of check_fixed_basis_fit.rs. The general arguments (linearity, convexity over the semidefinite cone, non-convexity of the rank bound) are written in the atlas entry and the DAG paper and have no machine check. The cited hardness results and the copied float64 table are outside the code.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host, listed because the DAG requires it; the exact-arithmetic host is the Rust toolchain with num-bigint and num-rational. Two instances with n at most 4, integer weights in -3..3 from one seed. Each block is fitted to its own target. No semidefinite program is solved and no search cost is measured.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Extend the independent minors oracle beyond 3x3 matrices.
+- [Adversary 1 - Formal Soundness] More rational bases beyond the recorded non-orthogonal two-vector witness.
+- [Adversary 2 - Mechanization] A third instance with n = 6 and B above n(n+1)/2, where dependence of the projectors is forced by dimension. Independent implementation review added the non-orthogonal Gram calculation and 729-matrix minors comparison.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] A Lean statement of the expansion identity for lists of rational vectors, so that the instance checks have a general theorem to be instances of.
+- [Adversary 1 - Formal Soundness] A reading of the fixture against the block convention of the source format, which is not recorded.
+- [Adversary 2 - Mechanization] A comparison of the instance checks with a Lean statement of the expansion identity once one exists.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] A recorded run of the binary bound to the bytes of its source, in the manner of the gated execution receipts.
+- [Adversary 1 - Formal Soundness] An exact semidefinite feasibility certificate for a target outside the model's range.
+- [Adversary 2 - Mechanization] A gated execution receipt for the binary.
+- [Adversary 2 - Mechanization] An exact projection of a rank C + 1 optimum to rank C with the residual it leaves, to show the cost of truncation on one instance.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Seeds other than 20261113, with the rank conditions rechecked.
+- [Adversary 1 - Formal Soundness] A basis with one vector of norm other than 1 passed through every check, to see which checks depend on unit norm.
+- [Adversary 2 - Mechanization] Exercise larger dependent bases and multiple seeds; the review added a refusal of the plain Gram matrix in place of its Hadamard square.
+
+---
+
 ## 4. Master Cross-Facet Synthesis Matrix
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
@@ -24976,6 +25058,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-362` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 2 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-348` | `ACT-RELABEL-NOETHER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | NO | 4 | 4 | 4 | 4 | **16** |
 | `OWE-120` | `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 3 | 2 | **9** |
+| `DER-363` | `COMP-FIXED-BASIS-FIT-EXACT-FIXTURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 0 | NO | 3 | 3 | 4 | 3 | **13** |
+| `OWE-119` | `COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

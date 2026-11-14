@@ -531,6 +531,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                             .map(|sources| sources.join(", ")).unwrap_or_default();
                         Some((format!("Historical proof obligation. Checked discharge: {sources}."), false))
                     }
+                    "RUST_VERIFIED" => Some((format!("Rust-only evidence ({nid}); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose."), false)),
                     "UNFREEZING_CHOICE" => Some((format!("Post-seal unfreezing mechanism choice ({nid}). Represents an extrinsic operational selection rather than a derived theorem."), false)),
                     "OPEN_PROOF_OBLIGATION" => Some((format!("Open bridge proof obligation ({nid}). Awaiting constructive discharge or minimal-premise reduction."), true)),
                     "PLANNED_STAGE" => Some((
@@ -772,6 +773,13 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     blocks.insert("@BLOCK10".into(), rows);
 
     let mut v: BTreeMap<&str, String> = BTreeMap::new();
+    let derived_without_lean: Vec<String> = audited
+        .iter()
+        .filter(|n| bucket_is(n, "DERIVED") && thm_count(n) == 0)
+        .map(|n| f(n, "id"))
+        .collect();
+    v.insert("derived_without_lean_count", derived_without_lean.len().to_string());
+    v.insert("derived_without_lean_ids", or_none(derived_without_lean));
     v.insert("n_nodes", total.to_string());
     v.insert("n_perfected", perfected.len().to_string());
     v.insert("n_cond", cond_perfected.len().to_string());

@@ -33,6 +33,10 @@ OWE-120 adds one open obligation to the finite action chain. The Atlas now cover
 
 Moved the 324 active Lean receipts next to their derivation stages or into the shared derivation archive. The [relocation map](../dag/derivations/lean_receipt_relocations.json) records the old and new paths. The verifier registry points to the new locations, and gated receipts still bind the original bytes at their recorded commits.
 
+## Fixed-basis fit review and integration
+
+PR #94 adds DER-363 (two exact rational Rust fixtures, no Lean) and the open presentation-search question OWE-119. The [worked example](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md) lives beside DER-363's evidence and retains its original status table. Review corrected the rank-bound counterexample, the constrained/unconstrained normal-equation distinction and the interpretation of local fit values. The Atlas and ledger now cover 529 nodes, including OWE-120 and the receipt relocations through main at `a608dbcc`.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
