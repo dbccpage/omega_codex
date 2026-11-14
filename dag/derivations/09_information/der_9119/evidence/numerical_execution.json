@@ -45,8 +45,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 22,
-    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_defect_kind -- --test-threads=1",
-    "gated_execution_record_pending": true
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_defect_kind.json",
+    "commit": "59bc2aa299669fcd26d117050d843aa9a9c81fca"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIDefectKindNormalForm.lean": "1ed7e0aeabb23990ef8745c982b976f106ac20292a1d557f46e5cfff01949226",
