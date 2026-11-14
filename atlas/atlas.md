@@ -8,7 +8,7 @@ This book follows the seven rungs of the [Codex spine](../docs/codex_spine.md), 
 
 Bracketed IDs refer to nodes in the [derivation DAG](../dag/derivation_dag.json). The [claim ledger](atlas_claim_ledger.md) gives the recorded statement, status, evidence, and admissions for each node. The chapter prose includes known differences between DAG descriptions and their evidence. The [change log](atlas_change_log.md) records this consolidation and the repository revision it uses.
 
-The integrated graph sorts its 526 nodes into three buckets: 439 DERIVED, 77 OWED and 10 IMAGINED.
+The integrated graph sorts its 527 nodes into three buckets: 439 DERIVED, 78 OWED and 10 IMAGINED.
 
 - **DERIVED** nodes are statements checked in constructive Lean 4 (no `sorry`, no `Classical.choice`) or by finite checks, in a model the node declares. The finite checks are now Rust; some older nodes were first checked by Python scripts, and those historical runs are not counted as Rust runs. Some are **conditional**: checked, but with a premise that is an owed node, which the chapter then names.
 - **OWED** nodes are debts. Some are admissions supplied on purpose and priced, such as the host logic itself [OWE-01]. The rest are open obligations: statements the Codex needs and does not yet have.
@@ -514,6 +514,8 @@ A supplied pointed-step structure is characterised by injectivity, a fresh origi
 ### Toward the next rung
 
 What the rung does deliver is a vocabulary in which a question about a history has a definite cost. Some word separates two distinct states, and the shortest such word has a length. A report that forgets the signs collides. A memory of bounded size falls short of full history by a counted amount. These are statements about how many distinctions a record can carry and how many probes it takes to read them. The next chapter, "4. Information", takes that up directly, with the debts of this one still on the books: the composition law admitted, the step rule supplied, and the numbers borrowed from the host.
+
+The continuum bridge remains owed. It calls for a real action and compatible phases, a normalized path-sum limit, a nonstationary cancellation estimate and a derivative under a declared class of variations [OWE-120].
 
 <a id="chapter-4"></a>
 
@@ -2126,6 +2128,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-361 · Unique componentwise gluing and a weak excluded middle lower bound](atlas_claim_ledger.md#der-361) | DERIVED | Identity of presentations | Yes |
 | [DER-362 · Graph colouring reduces to incidence budgets, with exact clique budgets](atlas_claim_ledger.md#der-362) | DERIVED | Identity of presentations | Yes |
 | [DER-348 · A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step](atlas_claim_ledger.md#der-348) | DERIVED | Succession | Yes |
+| [OWE-120 · The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation](atlas_claim_ledger.md#owe-120) | OWED | Succession | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

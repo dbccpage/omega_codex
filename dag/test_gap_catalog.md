@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 526 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 527 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 526 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 527 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 526 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 527 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 526 | 100.0% |
-| Unconditionally Perfected Nodes | 423 | 80.4% |
+| Total Derivation DAG Nodes Audited | 527 | 100.0% |
+| Unconditionally Perfected Nodes | 423 | 80.3% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.1% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 97 | 18.4% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 98 | 18.6% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2323 | N/A |
-| Total Missing Integration Test Prescriptions | 1850 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1818 | N/A |
-| Total Missing Mutation Test Prescriptions | 1932 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7923** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2325 | N/A |
+| Total Missing Integration Test Prescriptions | 1852 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1821 | N/A |
+| Total Missing Mutation Test Prescriptions | 1934 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7932** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 14 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
@@ -6544,7 +6544,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (71 Nodes)
+### Layer: 6_OWED_BRIDGES (72 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -9770,6 +9770,46 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) None until the track exists.
 - [Adversary 2 - Mechanization] None until the track exists.
+
+---
+
+#### `OWE-120` — ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN: The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: No theorem is attached. The node lists five obligations and, for each, the finite theorem on main that a continuum statement would have as its finite instances....
+- Prose vs code gap: The carried statements named in the node (phase, iph, amp, amp_compose, the quadratic middle sum, StationaryAt, stationary_iff_variation) are declared in the ci...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['action_continuum_bridge_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: No theorem is attached. The node lists five obligations and, for each, the finite theorem on main that a continuum statement would have as its finite instances. Vulnerability: the pairing of each owed item with a finite theorem is a judgement about what the limit should be, and no check in the repository tests that pairing.
+- *Prose vs Code*: The carried statements named in the node (phase, iph, amp, amp_compose, the quadratic middle sum, StationaryAt, stationary_iff_variation) are declared in the cited Lean modules. The readings of hbar as a count of units to the turn and of the end-free factor as a normalisation are marked as readings and have no Lean statement.
+- *Boundaries & Assumptions*: Nothing is discharged. Items (1) to (4) need a host with real numbers and limits (real_analysis_host_admission of OWE-46). OWE-46, OWE-48 and OWE-49 keep their own statements; this node cites them. The list of five items is not claimed to be complete.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['action_continuum_bridge_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A core-only finite statement toward item (3), for one cost that is not quadratic, would show whether any exact finite form of stationary phase exists beyond DER-347.
+- [Adversary 2 - Mechanization] A finite statement toward stationary phase for one cost that is not quadratic.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A statement joining the dyadic tower of OWE-49 to the integer phase iph of DER-347 at every level would connect item (1) to the existing bridge nodes.
+- [Adversary 2 - Mechanization] A statement joining the dyadic root tower of OWE-49 to the integer phase of DER-347 at every level.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] No worked evaluation is attached; a table of the end-free factor of DER-347 for small n in the cyclotomic integers would give item
+- [Adversary 1 - Formal Soundness] a finite quantity to compare a normalisation with.
+- [Adversary 2 - Mechanization] A table of the end-free factor of DER-347 for small n in the cyclotomic integers.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) The DAG validator checks the node and its edges; no mutation removes one of the four incoming edges to test that each cited finite theorem is bound to its item.
+- [Adversary 2 - Mechanization] An edge-removal case for each of the four incoming edges.
 
 ---
 
@@ -24935,6 +24975,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-361` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-362` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 2 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-348` | `ACT-RELABEL-NOETHER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | NO | 4 | 4 | 4 | 4 | **16** |
+| `OWE-120` | `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 3 | 2 | **9** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

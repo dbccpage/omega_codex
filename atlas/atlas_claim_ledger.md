@@ -9,7 +9,7 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
 | DERIVED | 439 | 438 | 431 | 368 |
-| OWED | 77 | 3 | 9 | 23 |
+| OWED | 78 | 3 | 9 | 23 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
 Among the 439 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and has no Lean source in the DAG.
@@ -8833,3 +8833,18 @@ No phase, no derivative and no limit is used or stated here.
 - Lean [`WitnessedDifference.RelabelNoether`](../lean4/WitnessedDifference/RelabelNoether.lean): `action_kept`, `odd_variation`, `stationary_iff_charge_kept`, `charge_conserved`, `involution_charge_zero`, `quad_charge`, `quad_stationary_has_equal_steps`, `needs_symmetry`, with axioms within `propext` and `Quot.sound` in the [receipt](../docs/wdp_relabel_noether_verification.json).
 - Rust [`spine_succession` tests of `relabel_noether`](../code/rust/src/spine/succession/relabel_noether.rs) check the statements on every cost table on three and four residues that a rotation keeps, and the quadratic fixture on a range of integers.
 - Page with sources, readings and limits: [docs/wdp_relabel_noether.md](../docs/wdp_relabel_noether.md).
+
+<a id="owe-120"></a>
+
+## OWE-120 · The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Succession
+
+OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_admission.
+
+- Admissions: `action_continuum_bridge_admission`
+- Defines admissions: `action_continuum_bridge_admission`
+- Derivation: No path mapped.
+- Lean: No Lean source recorded.
+- Rust checks: No Rust check recorded.
+- Document references: [docs/wdp_action_continuum_owed.md](../docs/wdp_action_continuum_owed.md)
