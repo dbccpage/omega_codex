@@ -14,7 +14,7 @@ checks independent finite outputs and rejected mutations. Use `--report PATH`
 and `--walk PATH` to save fresh evidence. On Windows hosts with a restricted
 default temporary directory, point `TEMP` and `TMP` at a writable directory
 under `.lake/` before invoking the checker. See
-[the implementation report](research/route/2026-11-06-admission-replay-report.md).
+[the admission replay package](dag/derivations/06_wdp/route/README.md).
 
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
 - Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
