@@ -60,3 +60,6 @@ dag/derivations/architecture_review/2026-11-13/** -text
 dag/derivations/06_wdp/woland_final_candidate/rust_verification.json -text
 dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json -text
 dag/derivations/06_wdp/woland_successor_recheck/rust_verification.json -text
+
+# Preserve the recorded C1 numerical execution output verbatim.
+dag/derivations/09_information/der_9101/evidence/numerical_execution.txt -text -whitespace
