@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 522 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T22:43:18.995242+00:00",
+  "generated_at": "2026-11-14T00:10:14.801970+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1820,
     "total_missing_mutation_tests": 1934,
     "total_missing_test_items": 7937,
-    "existing_tests_with_sufficient_execution_evidence": 10,
-    "existing_tests_with_insufficient_execution_evidence": 147
+    "existing_tests_with_sufficient_execution_evidence": 13,
+    "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
     "DER-52": {
@@ -2009,8 +2009,8 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -32793,14 +32793,14 @@
         {
           "check": "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -32933,7 +32933,7 @@
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "Verified across 29 Lean theorems in WitnessedDifference.PathAction (14 with no axiom, 12 with propext, 3 with propext and Quot.sound; no Classical.choice). The general statements (pairing_invariant, additive_is_action, pathPhase_eq_pow_action, phase_of_action_mod) hold for every step relation, every additive monoid of values and every phase carrier; the fixtures are decided on two points. Vulnerability: pairing_invariant and total_kept are close to definitional once pull is defined, so the content of the pairing lies in the control unmoved_value_changes and in the use made of total_kept later, not in depth of argument.",
-        "prose_vs_code": "Node statement follows the module docstring and docs/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a turn, covariant and contravariant) are marked as readings in the page and have no Lean statement. The study's working picture was supplied as a brief; no outside text is quoted.",
+        "prose_vs_code": "Node statement follows the module docstring and dag/derivations/08_succession/der_343/evidence/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a turn, covariant and contravariant) are marked as readings in the page and have no Lean statement. The study's working picture was supplied as a brief; no outside text is quoted.",
         "boundaries_and_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. The step relation, the per-step cost, the phase carrier and the unit phase are inputs of the statements and nothing selects them. Phase statements take costs in Nat. Not carried: any sum over paths, signed actions, a root of one other than -1, stationarity, conservation, every limit."
       },
       "adversary_2_findings": {
@@ -32944,7 +32944,7 @@
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 29 Lean theorems in WitnessedDifference.PathAction (14 with no axiom, 12 with propext, 3 with propext and Quot.sound; no Classical.choice). The ...",
-        "Prose vs code gap: Node statement follows the module docstring and docs/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a t...",
+        "Prose vs code gap: Node statement follows the module docstring and dag/derivations/08_succession/der_343/evidence/wdp_path_action.md. The readings (the per-step cost as a Lagrangi...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -33124,7 +33124,7 @@
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_general holds for every carrier with the stated laws and every element with a full turn at n; the product is not assumed commutative and z is not assumed primitive. The proof is a shift of the summation variable by v (x2 - x0) plus three integer identities checked by normalising products and linear arithmetic. Vulnerability: when z is not primitive, or the carrier has zero divisors, the second factor may be zero and the law then says only that both sides vanish; the fixture at three units shows it is not zero there.",
-        "prose_vs_code": "Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.",
+        "prose_vs_code": "Node statement follows the module docstring and dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.",
         "boundaries_and_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target, path_amplitude_carrier. The cost is quadratic with integer coefficient a and integer ends; the sum runs over the residues 0 to n - 1. Not carried: a primitive root for general n (OWE-49), the converse of the hypothesis, the vanishing by parity when the hypothesis fails, the size of the second factor, stationarity, conservation, every limit."
       },
       "adversary_2_findings": {
@@ -33135,7 +33135,7 @@
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_gener...",
-        "Prose vs code gap: Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path throug...",
+        "Prose vs code gap: Node statement follows the module docstring and dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md. The reading of the factor in front as ...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'path_amplitude_carrier']."
       ],
       "missing_unit_tests": [

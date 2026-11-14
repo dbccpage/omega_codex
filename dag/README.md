@@ -6,6 +6,8 @@ This directory contains the machine-auditable directed acyclic graph ([`derivati
 2. **`OWED` (77 nodes, including 71 open proof obligations)**: The original twelve are described here; later ones are described in their own node text. Explicit host substrate admissions (`S0`–`S5`), post-seal unfreezing mechanism choices (`M1`–`M3`), and open bridge obligations (`OWE-05` through `OWE-10` and `OWE-12` through `OWE-13`, covering `PG-R-GAP`, `N21` endogenous internal witness acquisition/invocation, `N19`–`N20` endogenous sheet-flip holonomy forcing and `n = 10` vs minimal `n = 3` carrier selection, `L1-R-RESIDUAL-TO-WEIGHTS` per-orbit weight selection and continuous $\mathbb{Q}/\mathbb{R}$ cochain extensions, `N23`/`N25`/`N26` infinite/continuum completion, `OQ-08` prose `WDP-CH01-D03` to pinned legacy `Represented`/`Horizon` bridge, and `N22` endogenous state-mutation repair under fixed-radius observation or bounded memory $|M| < 2^k$).
 3. **`IMAGINED` (10 nodes)**: Planned downstream Cosmos extensions still to come (`IMG-01` through `IMG-10`): higher $k$-simplex WDP cohomology, causal-diamond observer functors, $\ell_1$-to-$\ell_2$ Parseval phase bridge, finite quantum mechanics (Born rule, finite Gleason frame functions, CPTP channels), MUBs and entanglement, discrete Noether currents, finite lattice gauge sectors, simplicial Regge gravity, finite constructor theory, and self-hosting Cosmos metatheory.
 
+The [evidence relocation map](evidence_relocation.md) identifies candidates and dependencies for moving material from `docs/`, `research/`, and `audit/` into derivation folders.
+
 ## Conceptual provenance beside the DAG
 
 [Mark I, Mark II, and witness before identification](../research/conceptual/mark_i_mark_ii_witness/README.md)

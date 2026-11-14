@@ -1,0 +1,37 @@
+# Evidence relocation map
+
+The [inventory](evidence_relocation_inventory.tsv) classifies all 1,929 tracked files under `docs/`, `research/`, and `audit/` in the Atlas consolidation worktree based on `e7aef57f`. Each row gives the explicit DAG owners, proposed destination where one was identified, and observed consumers.
+
+| Directory | Moved | Destination review | Shared evidence | Owner review | Path or evidence review | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `docs/` | 7 | 5 | 5 | 4 | 497 | 518 |
+| `research/` | 0 | 0 | 0 | 422 | 966 | 1,388 |
+| `audit/` | 0 | 0 | 0 | 0 | 23 | 23 |
+
+Ownership comes from exact paths in DAG artifacts and module receipt registration. The consumer columns come from literal path searches and relative Markdown links in tracked text outside the frozen Atlas archive, plus the three active Atlas files. They include both runtime dependencies and prose mentions. Directory constants, computed paths, external links, and content inside binary files can escape this scan. An empty column does not establish that a move is safe.
+
+## Completed prose moves
+
+The seven single-owner prose notes now live at their derivation destinations in the inventory. The DER-83 and DER-85 notes retain their place in the One Way of Seeing reading sequence through updated links. The Lean receipts remain at their registered paths.
+
+For DER-345 and DER-346, the DAG identifies the owners of `docs/wdp_path_sum_extensions.md` and `docs/incidence_budgets.md`, respectively. Confirm a destination for each alongside its derivation before changing the paths.
+
+## Shared and path-sensitive evidence
+
+| Source | Derivation or destination | What must be checked |
+| --- | --- | --- |
+| Active Lean receipts under `docs/` | Their registered module and all nodes that use it | Move each receipt once per module. Update the verifier registry, DAG `lean_inventory` and node artifact paths, correspondence audit, and Atlas ledger together. Preserve bytes and carry over applicable Git attributes. Verify each affected receipt against its source and import hashes. |
+| `docs/gated_execution_receipts/` | The nodes named in each receipt | The Rust gate reads the directory as a unit. Keep it in place until the reader, writer, and tests support the proposed layout. Preserve the bytes and the Git commits and files each receipt binds. |
+| Receipt history directories under `docs/` | Historical receipt custody | Review each historical manifest and pinned path before moving the collection. The original records remain evidence for the revision at which they were written. |
+| `research/route/` | Shared by DER-31, DER-32 and DER-33. Candidate home under `dag/derivations/06_wdp/` as one package. | The admission replay checker opens the source-custody JSON by its current path. Review relative paths and embedded hashes across the package. Update the checker and DAG references and replay the affected gate from the new layout. |
+| `research/integration/legacy_2026-11-09/` | Cross-derivation integration evidence | The registry builder uses a directory constant. Review its inputs and generated registry together. Splitting the package per node would require changing how that registry is built and verified. |
+| `research/recovered_sources/` and other research packages | Recovered source or multi-node evidence | Check package manifests and byte policies before relocating a complete package. Unmapped material needs a derivation owner or a shared archive destination. |
+| `audit/2026-11-05_minimal_chain/` | DER-19 records the audit. Its files are referenced by 38 DAG nodes. Candidate home is `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/`. | Keep the audit package intact. Update the live DAG, catalogs, and education links. Review retained replay instructions at their recorded revision and compare the moved files byte for byte. DER-20 is a separate audit with its own frozen inventory. |
+
+## Acceptance for a move
+
+1. Verify the destination and all consumers of the old file and its containing directory. Preserve relative paths inside frozen packages or document how to replay them at their original revision.
+2. Move the file or package, update live links and registrations, and compare the evidence bytes before and after. Apply the existing byte-preservation attributes to the new path where required.
+3. Check local links, validate the DAG, run `atlas_receipts --check`, and run the affected receipt or registry check. A prose move needs only the applicable link and graph checks.
+
+All three source directories still contain evidence that needs this work before they can be emptied.

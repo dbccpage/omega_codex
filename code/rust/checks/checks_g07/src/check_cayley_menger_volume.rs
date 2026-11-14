@@ -54,7 +54,7 @@ use std::collections::BTreeMap;
 pub const LABEL: &str = "FINITE_COMPUTATION";
 pub const SOURCE: &str = "PFP@8050c66900899771766f33e8f5fdd200b7dd9120";
 pub const ATLAS_LEAN: &str =
-    "atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/MssnSimplicialGauge.lean";
+    "atlas/archive/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/MssnSimplicialGauge.lean";
 pub const ATLAS_DEFS: [(&str, &str); 3] = [
     ("regularUnit4Simplex", "regular"),
     ("orthogonalEuclidean4Simplex", "orthogonal"),

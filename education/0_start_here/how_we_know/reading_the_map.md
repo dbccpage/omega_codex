@@ -10,16 +10,15 @@ The toy stops matching in one place. A real family tree records who was born fro
 
 ## Play with it
 
-1. Open `dag/derivation_dag.json` in any text viewer. Find the entry with id `DER-01`. Read its title and its one-sentence statement. Look for the fields `bucket`, `status_detail` and `artifacts`. That is a person with a birth certificate.
-2. Find `OWE-01`. Its bucket is `OWED`. Instead of a theorem list, its statement says what is supplied from outside (here: the Lean system itself). That is an owed entry that is honest about being owed.
-3. Find `IMG-01`. Its bucket is `IMAGINED`. It points at checked results it would build on, but it has no receipt of its own.
-4. Find `DER-12`. It has a receipt, but its `status_detail` is `DERIVED_CONDITIONALLY`. The obvious thing, "has a receipt, so it is finished", fails here: its checked statements are only as good as the owed entries it depends on.
-5. Now read the first paragraph of `dag/README.md`, which gives totals. Compare them with a count you make yourself (see the note under the table below). The two do not agree. Printed numbers can go stale; a count you can redo cannot.
-6. Open `docs/primitive_difference_verification.json`. Read the top-level names only: `source_sha256`, `toolchain`, `theorems_checked`, `allowed_axioms`, `dependencies`. That is the birth certificate.
+1. Open the [Atlas index](../../../atlas/atlas.md#dag-index) and follow DER-01 to the ledger. Find its statement, Lean source, and receipt.
+2. Open [OWE-01](../../../atlas/atlas_claim_ledger.md#owe-01). Find what the project supplies from outside: the Lean host.
+3. Open [IMG-01](../../../atlas/atlas_claim_ledger.md#img-01). Find what the project plans to build.
+4. Compare [DER-12](../../../atlas/atlas_claim_ledger.md#der-12) with DER-01. What does the conditional result still need? Follow its `requires_admission` edges in the [DAG JSON](../../../dag/derivation_dag.json).
+5. Open the [DER-01 receipt](../../../docs/primitive_difference_verification.json). Find the source fingerprint, toolchain, declarations, and allowed axioms.
 
 ## What you just noticed
 
-The graph sorts every entry into three **buckets**. **DERIVED** means a checker accepted it. **OWED** means the project has written down an assumption or open obligation. **IMAGINED** means planned and not yet built. Inside a bucket the field **status_detail** says more, for example "checked by Lean and by a Python script" or "derived conditionally".
+The graph sorts every entry into three **buckets**. **DERIVED** marks a result or evidence record. Read the entry to see what was checked. **OWED** means the project has written down an assumption or open obligation. **IMAGINED** means planned and not yet built. Inside a bucket the field **status_detail** says more, for example "checked by Lean and Rust" or "derived conditionally".
 
 A **Lean theorem** is a statement that a strict proof-checking program accepted. Lean does not accept "it looks right"; it accepts a statement only when every step can be mechanically followed.
 
@@ -27,25 +26,20 @@ Even Lean starts from a few built-in assumptions, called **axioms**. The project
 
 A **receipt** is a small JSON file recording what was checked: the hash (a fingerprint) of the source file, the Lean version, the theorem names and how many there are, which axioms each used, and (in newer receipts) fingerprints of every file the module imports. Change one letter of the source and the fingerprint no longer matches.
 
-A **mutation test** changes a theorem on purpose, by weakening it or dropping an assumption, and demands that the changed version fails to compile. If it still compiles, the original did not carry the content it claimed.
+A **mutation test** makes a deliberate change, such as dropping an assumption while keeping the proof. The check expects that version to fail. If it compiles, investigate what the change actually tested.
 
 ## What the project actually establishes
 
-Counts below are from a read-only Python pass over `dag/derivation_dag.json` at main `9e98e60` with wave T1 (DER-250..256) merged (2026-11-11): `collections.Counter(n["bucket"] for n in d["nodes"])`, likewise for `status_detail`, `layer` and edge `kind`.
+At this Atlas revision, the DAG has 522 nodes: 435 DERIVED, 77 OWED and 10 IMAGINED. The 77 owed entries include 71 open proof obligations. The graph records 1,637 edges, including 645 edges for required admissions. The Lean inventory lists 319 modules and 9,405 theorems.
 
-| Fact | Status | Where |
-|---|---|---|
-| The graph has 471 nodes: 399 DERIVED, 62 OWED, 10 IMAGINED | ARGUED (a count, not a theorem); matches the `buckets` block of the same file | `dag/derivation_dag.json` |
-| `status_detail` splits as: LEAN4_AND_PYTHON_VERIFIED 392, PYTHON_STDLIB_VERIFIED 1, DERIVED_CONDITIONALLY 6, OPEN_PROOF_OBLIGATION 57, SUPPLIED_HOST_ADMISSION 4, UNFREEZING_CHOICE 1, PLANNED_STAGE 10 | ARGUED (a count) | same file |
-| The six conditional nodes are DER-12, DER-22, DER-23, DER-82, DER-188, DER-191 | ARGUED (a count) | same file |
-| There are 14 layers, from `0_HOST_AND_ADMISSIONS` through `6_*`, `7_IMAGINED_COSMOS_EXTENSION`, `8_ONE_WAY_OF_SEEING_SEAM` to `9_COMPUTATION_AND_COMPLEXITY` | ARGUED (a count) | same file |
-| There are 1472 edges: 592 `requires_admission`, 553 `derives`, 224 `extends_to`, 103 `motivates_bridge` | ARGUED (a count) | same file |
-| A validator checks the graph is acyclic, receipts match sources, and every admission has a provider | ARGUED (script check, not Lean) | `scripts/validate_derivation_dag.py`, described in `dag/README.md` |
-| Receipt of `PrimitiveDifference`: 26 theorems, allowed axiom `propext`, toolchain `leanprover/lean4:v4.33.0` | ARGUED (recorded by the checker script; Lean accepted the theorems when it ran) | `docs/primitive_difference_verification.json` |
-| Every Lean-backed node needs a theorem list and receipt that agree | ARGUED (script-enforced, not Lean) | `dag/README.md` |
-| Test and audit catalogues: the gap catalog audits all 471 nodes for missing tests; the tripartite audit grades Lean, code and prose facets | ARGUED (catalogues of gaps, not new proofs) | `dag/test_gap_catalog.md`, `dag/tripartite_correspondence_audit.md` |
+The [claim ledger](../../../atlas/atlas_claim_ledger.md) maps each node to its recorded evidence. Lean checks statements under their stated assumptions. Rust checks can compute finite instances, compare a mirror against an independent baseline, or verify an evidence file. Check which job the linked Rust source performs.
 
-The summary text in `dag/README.md` and in the `claim_hygiene_scope` block of the JSON was brought up to these counts on 2026-11-11 at main `2deba4b` (it had said 75 derived, 12 owed, 97 nodes, which was true earlier), and a test, `tests/test_dag_scope_counts.py`, now fails when the summary text and the JSON disagree. The inventory table in `dag/README.md` is an older partial list of 57 Lean modules; the `lean_inventory` block of the JSON lists all 286, with 8115 theorems.
+From the repository root, reproduce the structural checks with these commands.
+
+```text
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
+cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check
+```
 
 ### The discussion loop
 
@@ -72,7 +66,7 @@ Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge t
 
 ## Words used here
 
-- **DERIVED:** checked by Lean and/or a standard-library Python script, with a receipt.
+- **DERIVED:** a result or evidence record classified as derived in the DAG. Follow its artifacts to see what was checked.
 - **OWED:** an assumption or open obligation the project has written down, with an id like `OWE-05`.
 - **IMAGINED:** a planned extension, id like `IMG-03`, with no checked result yet.
 - **status_detail:** the finer label inside a bucket, such as `DERIVED_CONDITIONALLY`.
@@ -87,8 +81,8 @@ Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge t
 - [Test gap catalog](../../../dag/test_gap_catalog.md)
 - [Tripartite correspondence audit](../../../dag/tripartite_correspondence_audit.md)
 - [CONTRIBUTING.md](../../../CONTRIBUTING.md) and [AGENTS.md](../../../AGENTS.md)
-- [Receipt checker script](../../../scripts/check_primitive_difference.py)
+- [Lean receipt checker](../../../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
 - [Example receipt](../../../docs/primitive_difference_verification.json)
 - [Import-closure receipt](../../../docs/zero_equivalence_verification.json)
-- [Graph validator](../../../scripts/validate_derivation_dag.py)
-- [Example mutation test](../../../tests/test_occurrence_ladder_mutations.py)
+- [Graph validator](../../../code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs)
+- [Example mutation test](../../../code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs)

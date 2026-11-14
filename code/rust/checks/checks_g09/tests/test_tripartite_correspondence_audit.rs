@@ -60,6 +60,7 @@ fn schema_and_summary_totals() {
     assert_eq!(summary["lean_formalized_total_modules"], 319);
     assert_eq!(summary["unique_rust_checks"], 259);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 156);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 12);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
@@ -107,7 +108,8 @@ fn non_perfected_derived_baseline() {
         .filter(|n| n["bucket"] == "DERIVED" && n["classification"] == "NON_PERFECTED")
         .map(|n| n["id"].as_str().unwrap())
         .collect();
-    // DER-20 is the custody record and DER-340 has Lean-artifact checks.
+    // DER-20 and DER-340 have execution receipts for their narrower checks.
+    // Neither has the combination of Lean and Rust mechanization required here.
     // The other nodes still lack a Rust check.
     assert_eq!(
         derived_non_perfected,

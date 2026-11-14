@@ -20,13 +20,13 @@ The [zero-equivalence report](docs/zero_equivalence.md) records the new 62-theor
 
 ## Approved mirror investigation
 
-The [mirror non-identification slice](docs/mirror_non_identification.md) now constructs two models with identical accessible presentation relations and different referent assignments. It proves that an observation-only decoder cannot answer both identity targets correctly, and characterizes when a supplied additional observation suffices. Its 19 Lean theorems and finite code example keep the availability of that extra observation explicit. The result is ready for our next review; it does not authorize a further reconstruction slice.
+The [mirror non-identification slice](dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md) now constructs two models with identical accessible presentation relations and different referent assignments. It proves that an observation-only decoder cannot answer both identity targets correctly, and characterizes when a supplied additional observation suffices. Its 19 Lean theorems and finite code example keep the availability of that extra observation explicit. The result is ready for our next review; it does not authorize a further reconstruction slice.
 
 ## Start here
 
 Our current focus is **whether difference can be primary while the identities of its participants remain secondary**.
 
-The [symmetric primitive difference investigation](docs/symmetric_primitive_difference.md) now proves that a symmetric two-position relation has a nonconstant, swap-invariant binary distinction while lacking an invariant unary side-labeling into a trivially acted-on Boolean output. Its unique counterpart operation does not privilege either participant. The generic equivalence between irreflexivity and universal relational soundness is checked directly.
+The [symmetric primitive difference investigation](dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md) now proves that a symmetric two-position relation has a nonconstant, swap-invariant binary distinction while lacking an invariant unary side-labeling into a trivially acted-on Boolean output. Its unique counterpart operation does not privilege either participant. The generic equivalence between irreflexivity and universal relational soundness is checked directly.
 
 The [Lean module](lean4/PrimitiveDifference.lean) contains 26 checked theorems and uses Lean core only. A separately admitted transition records a refusal bit; the static relation does not force that behavior. Whether structural obstruction itself deserves the name witnessing remains open.
 
@@ -34,9 +34,9 @@ The earlier [discussion of questions and judgment](docs/genesis_discussion.md) p
 
 ## Existing evidence
 
-[Atlas claim ledger](atlas/claims/README.md).
+[Atlas](atlas/atlas.md) · [Claim ledger](atlas/atlas_claim_ledger.md) · [Change log and paper inventory](atlas/atlas_change_log.md).
 
-The [Atlas seed audit claim](atlas/claims/01_pregenesis/genesis_seed_audit.md) describes DER-20 and links to the exact 25-prompt protocol, nine independent conversation histories, model answers, raw requests and responses, source-development transcript, and a response-by-response audit. The run used GPT-6.1 Sol through OpenRouter. Its results concern that finite run and its explicit constructions; no global minimum or physical-universe claim follows.
+The [Atlas seed audit claim](atlas/atlas_claim_ledger.md#der-20) describes DER-20 and links to the exact 25-prompt protocol, nine independent conversation histories, model answers, raw requests and responses, source-development transcript, and a response-by-response audit. The run used GPT-6.1 Sol through OpenRouter. Its results concern that finite run and its explicit constructions; no global minimum or physical-universe claim follows.
 
 The [DER-20 migration record](dag/derivations/01_pregenesis/der_20_seed_audit/migration.md) describes source custody, the frozen archive, and the offline verification command.
 

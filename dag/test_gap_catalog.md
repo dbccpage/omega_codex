@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1820 | N/A |
 | Total Missing Mutation Test Prescriptions | 1934 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **7937** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 10 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 147 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 13 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
@@ -2210,8 +2210,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] An independent generic oracle should exercise infeasibility as well as finite optima.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/priced_observation_digests.rs`: `GATED_NO_RECEIPT` (insufficient)
-- `code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs`: `GATED_NO_RECEIPT` (insufficient)
+- `code/rust/checks/checks_g09/tests/priced_observation_digests.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -2583,7 +2583,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-20 causes check failure).
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs`: `GATED_NO_RECEIPT` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -13190,12 +13190,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 29 Lean theorems in WitnessedDifference.PathAction (14 with no axiom, 12 with propext, 3 with propext and Quot.sound; no Classical.choice). The ...
-- Prose vs code gap: Node statement follows the module docstring and docs/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a t...
+- Prose vs code gap: Node statement follows the module docstring and dag/derivations/08_succession/der_343/evidence/wdp_path_action.md. The readings (the per-step cost as a Lagrangi...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Verified across 29 Lean theorems in WitnessedDifference.PathAction (14 with no axiom, 12 with propext, 3 with propext and Quot.sound; no Classical.choice). The general statements (pairing_invariant, additive_is_action, pathPhase_eq_pow_action, phase_of_action_mod) hold for every step relation, every additive monoid of values and every phase carrier; the fixtures are decided on two points. Vulnerability: pairing_invariant and total_kept are close to definitional once pull is defined, so the content of the pairing lies in the control unmoved_value_changes and in the use made of total_kept later, not in depth of argument.
-- *Prose vs Code*: Node statement follows the module docstring and docs/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a turn, covariant and contravariant) are marked as readings in the page and have no Lean statement. The study's working picture was supplied as a brief; no outside text is quoted.
+- *Prose vs Code*: Node statement follows the module docstring and dag/derivations/08_succession/der_343/evidence/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a turn, covariant and contravariant) are marked as readings in the page and have no Lean statement. The study's working picture was supplied as a brief; no outside text is quoted.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host, S5_additive_cost_target. The step relation, the per-step cost, the phase carrier and the unit phase are inputs of the statements and nothing selects them. Phase statements take costs in Nat. Not carried: any sum over paths, signed actions, a root of one other than -1, stationarity, conservation, every limit.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -13326,12 +13326,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_gener...
-- Prose vs code gap: Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path throug...
+- Prose vs code gap: Node statement follows the module docstring and dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md. The reading of the factor in front as ...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'path_amplitude_carrier'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_general holds for every carrier with the stated laws and every element with a full turn at n; the product is not assumed commutative and z is not assumed primitive. The proof is a shift of the summation variable by v (x2 - x0) plus three integer identities checked by normalising products and linear arithmetic. Vulnerability: when z is not primitive, or the carrier has zero divisors, the second factor may be zero and the law then says only that both sides vanish; the fixture at three units shows it is not zero there.
-- *Prose vs Code*: Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.
+- *Prose vs Code*: Node statement follows the module docstring and dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host, S5_additive_cost_target, path_amplitude_carrier. The cost is quadratic with integer coefficient a and integer ends; the sum runs over the residues 0 to n - 1. Not carried: a primitive root for general n (OWE-49), the converse of the hypothesis, the vanishing by parity when the hypothesis fails, the size of the second factor, stationarity, conservation, every limit.
 
 **Adversary 2 Findings (Mechanization & Integration)**:

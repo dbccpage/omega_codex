@@ -96,7 +96,7 @@ Before implementation, the discussion should settle whether this is the right ne
 
 ## Approved mirror slice
 
-The user approved the two-model mirror proposal: identical accessible observations, an exact non-identification theorem, and an extra-observation completion criterion. See [the implementation report](docs/mirror_non_identification.md). The four-step lift and the older one-position reconstruction remain deferred. This approval covers that slice only; review its result before choosing the next one.
+The user approved the two-model mirror proposal: identical accessible observations, an exact non-identification theorem, and an extra-observation completion criterion. See [the implementation report](dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md). The four-step lift and the older one-position reconstruction remain deferred. This approval covers that slice only; review its result before choosing the next one.
 
 After `lake build`, run the existing census and also `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module MirrorNonIdentification`. The finite example is `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g10 --bin mirror_models --`; the full test command includes its five tests alongside archive, finite-quotient and receipt regressions.
 
@@ -148,7 +148,7 @@ mutations in the Lean job; the offline archive job does not require Lean.
 
 Agreed by the user on 2026-11-10 as ticket OBL-03 (decisions CODEX-C option A and
 CODEX-C-SLICE): Lean for GEN-WDP-47, section 14.6 of the WDP text at `2362584`. See
-[docs/priced_observation.md](docs/priced_observation.md). It adds
+[dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md). It adds
 `lean4/PricedObservation.lean` (no imports; axioms within `propext`, `Quot.sound`), its
 receipt, a statement-digest table and a statement-mutation test. Run
 `lake build PricedObservation`,

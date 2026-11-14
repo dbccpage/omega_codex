@@ -37,7 +37,7 @@
       "checks_present": 436,
       "checks_missing": 86,
       "gated_nodes": 156,
-      "gated_execution_verified": 10,
+      "gated_execution_verified": 12,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 218,
       "prose_documented": 522,
@@ -1519,7 +1519,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 4,
           "doc_files": [
-            "docs/symmetric_primitive_difference.md",
+            "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
             "audit/2026-11-05_minimal_chain/2_mark_alone.md",
             "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
             "research/conceptual/mark_i_mark_ii_witness/README.md"
@@ -1822,7 +1822,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "docs/mirror_non_identification.md",
+            "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
             "audit/2026-11-05_minimal_chain/4_priced_containers.md",
             "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md"
           ],
@@ -3279,7 +3279,6 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence.",
         "Lacks Lean 4 formalization. Serves as empirical seed-record audit baseline checked solely by the Rust check code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs."
       ],
       "facets": {
@@ -3308,15 +3307,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs",
+              "commit": "e7aef57f3b25144b4cfecd794fad9956c490c558",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "docs/gated_execution_receipts/test_verify_genesis_record.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 8
             }
           ],
           "ungated_checks": [
@@ -3329,7 +3336,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 7,
           "doc_files": [
-            "atlas/claims/01_pregenesis/genesis_seed_audit.md",
+            "atlas/archive/claims/01_pregenesis/genesis_seed_audit.md",
             "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
             "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
             "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
@@ -9821,7 +9828,7 @@
             "docs/one_way_of_seeing/02_glossary.md",
             "docs/one_way_of_seeing/seam_slices.md",
             "docs/one_way_of_seeing/03_master_chain.md",
-            "docs/one_way_of_seeing/04_module_map.md",
+            "dag/derivations/06_wdp/der_83/evidence/04_module_map.md",
             "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md"
           ],
           "research_map_refs": [
@@ -10069,7 +10076,7 @@
             "docs/one_way_of_seeing/02_glossary.md",
             "docs/one_way_of_seeing/seam_slices.md",
             "docs/one_way_of_seeing/03_master_chain.md",
-            "docs/one_way_of_seeing/06_upstream_map.md",
+            "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
             "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md"
           ],
           "research_map_refs": [
@@ -11078,7 +11085,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "atlas/claims/06_wdp/pointed_relations.md",
+            "atlas/archive/claims/06_wdp/pointed_relations.md",
             "docs/research_map.md",
             "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
           ],
@@ -13427,7 +13434,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "atlas/claims/06_wdp/failed_sameness.md",
+            "atlas/archive/claims/06_wdp/failed_sameness.md",
             "docs/research_map.md",
             "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
           ],
@@ -53568,7 +53575,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "atlas/claims/03_finite_obstruction/hidden_chord_square.md",
+            "atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md",
             "dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md"
           ],
           "research_map_refs": [
@@ -53649,7 +53656,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "atlas/claims/03_finite_obstruction/priced_hidden_chord_square.md",
+            "atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md",
             "dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md",
             "dag/derivations/03_finite_obstruction/der_340_priced_observation.md"
           ],
@@ -53680,7 +53687,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/priced_observation_digests.rs (GATED_NO_RECEIPT), code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
+        "Rust checks cover the Lean artifacts. An independent Rust mechanization of the stated result is not registered."
       ],
       "facets": {
         "lean_4": {
@@ -53811,22 +53818,38 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
+              "commit": "e7aef57f3b25144b4cfecd794fad9956c490c558",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "docs/gated_execution_receipts/priced_observation_digests.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             },
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs",
+              "commit": "e7aef57f3b25144b4cfecd794fad9956c490c558",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "docs/gated_execution_receipts/test_priced_observation_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [],
@@ -53837,9 +53860,9 @@
           "status": "DOCUMENTED",
           "doc_files_count": 4,
           "doc_files": [
-            "atlas/claims/03_finite_obstruction/priced_observation.md",
+            "atlas/archive/claims/03_finite_obstruction/priced_observation.md",
             "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
-            "docs/priced_observation.md",
+            "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
             "docs/priced_observation_statement_digests.json"
           ],
           "research_map_refs": [
@@ -53917,10 +53940,10 @@
           "status": "DOCUMENTED",
           "doc_files_count": 4,
           "doc_files": [
-            "atlas/claims/06_wdp/witness_role_adapter_gate.md",
+            "atlas/archive/claims/06_wdp/witness_role_adapter_gate.md",
             "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
-            "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
-            "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
+            "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+            "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
           ],
           "research_map_refs": [
             "N14",
@@ -53999,7 +54022,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "atlas/claims/03_finite_obstruction/editable_chord_square.md",
+            "atlas/archive/claims/03_finite_obstruction/editable_chord_square.md",
             "dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md"
           ],
           "research_map_refs": [
@@ -54124,9 +54147,9 @@
           "doc_files_count": 4,
           "doc_files": [
             "docs/research_map.md",
-            "docs/wdp_path_action.md",
+            "dag/derivations/08_succession/der_343/evidence/wdp_path_action.md",
             "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md",
-            "atlas/claims/08_succession/path_action.md"
+            "atlas/archive/claims/08_succession/path_action.md"
           ],
           "research_map_refs": [
             "N14",
@@ -54238,7 +54261,7 @@
             "docs/research_map.md",
             "docs/wdp_path_sum.md",
             "dag/derivations/08_succession/der_344_path_sum_composition.md",
-            "atlas/claims/08_succession/path_sum.md"
+            "atlas/archive/claims/08_succession/path_sum.md"
           ],
           "research_map_refs": [
             "N14",
@@ -54307,7 +54330,7 @@
           "doc_files": [
             "docs/wdp_path_sum.md",
             "dag/derivations/08_succession/der_344_path_sum_composition.md",
-            "atlas/claims/08_succession/path_sum.md"
+            "atlas/archive/claims/08_succession/path_sum.md"
           ],
           "research_map_refs": [
             "N14",
@@ -54421,9 +54444,9 @@
           "doc_files_count": 4,
           "doc_files": [
             "docs/research_map.md",
-            "docs/wdp_quadratic_path_sum.md",
+            "dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md",
             "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
-            "atlas/claims/08_succession/quadratic_path_sum.md"
+            "atlas/archive/claims/08_succession/quadratic_path_sum.md"
           ],
           "research_map_refs": [
             "N14",
