@@ -1,0 +1,7 @@
+'Unnamed.LocalDifference.classical_iff_glues' does not depend on any axioms
+'Unnamed.LocalDifference.one_context_recovers' depends on axioms: [Quot.sound]
+'Unnamed.LocalDifference.two_contexts_glue' does not depend on any axioms
+'Unnamed.LocalDifference.two_pair_presheaf_glues' does not depend on any axioms
+'Unnamed.LocalDifference.specker_no_section' does not depend on any axioms
+'Unnamed.LocalDifference.specker_no_nonnegative_extension' depends on axioms: [propext, Quot.sound]
+'Unnamed.LocalDifference.two_binary_tables_glue' depends on axioms: [propext, Quot.sound]
