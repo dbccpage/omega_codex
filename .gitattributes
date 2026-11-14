@@ -66,3 +66,7 @@ dag/derivations/09_information/der_9101/evidence/numerical_execution.txt -text -
 
 # Preserve the exact LGGR D4 source edition; the older archive remains unchanged.
 dag/derivations/09_information/der_9104/evidence/source/*.lean -text -whitespace
+
+# Preserve the rational-host fixture, proof receipts and recorded execution bytes.
+dag/derivations/09_information/der_9124/evidence/** -text
+dag/derivations/09_information/der_9124/evidence/initial_execution.txt -whitespace

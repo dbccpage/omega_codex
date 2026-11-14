@@ -1,0 +1,19 @@
+{
+  "schema": "omega_codex.constructive_rational_host_validation/1",
+  "status": "INTEGRATION_CHECKS_PENDING",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "3a321bc8ac73828e20c49252af9baa6d4dfae227",
+  "omega_parent_pr_commit": "7f41d321acc0d6bad8eba9635c06268039b609ae",
+  "scope": "The existing constructive rational quotient Q of positive-denominator integer pairs carries Lean core Field, lawful linear order, ordered addition and OrderedRing instances, with an explicit decidable non-strict order. Eleven new theorems and six named instances reuse the unchanged arithmetic, inverse, quotient and order proofs from FiniteHermitianization. All 17 declarations use only propext and Quot.sound, with no Classical.choice or sorryAx. Rust and executable Lean agree on 805 ordered rows: 21 raw rational inputs, 42 scaled representatives, 441 pairs, 343 triples, 105 natural powers and 147 integer powers. Nineteen corrupted tables are rejected; seventeen altered proofs or instance operations fail Lean elaboration with a compiling original. Exact arithmetic checks include zero inverse, negative powers, noncanonical representatives, casts and signed scalar action. This constructs an inhabited rational ordered-field host for the later F2 analysis, not the real numbers, real completeness, a derivative or an extremum theorem. Standard field totalization sets the inverse of zero to zero; no nonzero cancellation is asserted there. Published LGGR sources remain intact and complete F2 import and deletion eligibility remain false.",
+  "initial_results": {
+    "theorems": 11,
+    "additional_instances": 6,
+    "rust_tests": 6,
+    "lean_mutations_rejected": 17,
+    "corrupted_tables_rejected": 19,
+    "actual_lean_comparison": true,
+    "comparison_rows": 805
+  },
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false
+}

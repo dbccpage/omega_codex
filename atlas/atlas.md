@@ -2211,6 +2211,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9121 · LGGR I E17: exact carrier-kernel quotient and induced readout transport](atlas_claim_ledger.md#der-9121) | DERIVED | Distinction | Yes |
 | [DER-9122 · LGGR I E18: global-failure partition and exact source count transport](atlas_claim_ledger.md#der-9122) | DERIVED | Information | Yes |
 | [DER-9123 · Constructive ordered-field support: explicit comparison and exact product differences](atlas_claim_ledger.md#der-9123) | DERIVED | Outside models and analysis | Yes |
+| [DER-9124 · Constructive rational host: existing quotient with checked field and order instances](atlas_claim_ledger.md#der-9124) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2304,3 +2305,5 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 F1 remains **EMPIRICAL_OPEN**. Its published prospective protocol includes no benchmark run, and the assessed current remote Omega results do not establish held-out predictive improvement. The [source assessment](../dag/derivations/archive_review/lggr_volume_i_f1/assessment.md) preserves all eight protocol requirements, related finite results, missing evidence and the same-trace target-leakage boundary. The [DAG review checkpoint](../dag/derivation_dag.json) records this assessment without adding a DERIVED node. No Lean proof or Rust experiment result is claimed; LGGR deletion remains disabled.
 
 The ordered-field support for LGGR Volume I F2 is a generic analysis prerequisite [DER-9123]. Its 22 lemmas and six instances use explicitly supplied field/order laws and decidable comparison, without classical choice. Exact rational Rust checks and source-bound proof receipts accompany it. It belongs to Outside models and analysis; the derivative and interior-optimum claim remain pending separate derivations. See [the derivation](../dag/derivations/09_information/der_9123_constructive_ordered_field.md).
+
+Omega's existing rational quotient now carries the standard constructive field and lawful order instances [DER-9124]. Its unchanged Q proofs supply the algebra; 11 new supporting proofs and six instances connect them to Lean's interfaces. Actual Lean and independent Rust agree on 805 records, including scaled representatives, zero inverse and signed powers. This supplies an inhabited rational host for the later F2 calculus without identifying rationals with reals. See [the derivation](../dag/derivations/09_information/der_9124_constructive_rational_host.md).

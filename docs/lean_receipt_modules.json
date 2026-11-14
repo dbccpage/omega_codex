@@ -4034,6 +4034,19 @@
         "Init.Grind"
       ],
       "receipt": "dag/derivations/09_information/der_9123/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ConstructiveRationalHost",
+      "namespace": "WitnessedDifference.ConstructiveRationalHost.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Grind",
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/09_information/der_9124/evidence/lean.json"
     }
   ]
 }

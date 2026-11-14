@@ -363,3 +363,7 @@ Recorded the [open F1 assessment](../dag/derivations/archive_review/lggr_volume_
 ## 2026-11-14 · F2 ordered-field prerequisite
 
 Added [DER-9123](../dag/derivations/09_information/der_9123_constructive_ordered_field.md), a generic supplied-host algebra module with 22 Lean theorems, six audited instances and exact rational Rust checks. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG and Outside models and analysis band. This prerequisite does not complete F2. Published artifacts and all LGGR files remain unchanged.
+
+## 2026-11-14 · F2 rational-host prerequisite
+
+Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md), reusing the unchanged current Omega rational quotient and proof terms through standard field/order instances. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG, source custody and exact executable comparison. F2 remains incomplete; published artifacts and all LGGR files remain preserved.

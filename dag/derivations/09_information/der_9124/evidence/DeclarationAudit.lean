@@ -1,0 +1,36 @@
+import WitnessedDifference.ConstructiveRationalHost
+set_option pp.universes true
+#check WitnessedDifference.ConstructiveRationalHost.ofInt_add
+#print axioms WitnessedDifference.ConstructiveRationalHost.ofInt_add
+#check WitnessedDifference.ConstructiveRationalHost.ofInt_neg
+#print axioms WitnessedDifference.ConstructiveRationalHost.ofInt_neg
+#check WitnessedDifference.ConstructiveRationalHost.zero_ne_one
+#print axioms WitnessedDifference.ConstructiveRationalHost.zero_ne_one
+#check WitnessedDifference.ConstructiveRationalHost.inv_ne_zero
+#print axioms WitnessedDifference.ConstructiveRationalHost.inv_ne_zero
+#check WitnessedDifference.ConstructiveRationalHost.inv_inv
+#print axioms WitnessedDifference.ConstructiveRationalHost.inv_inv
+#check WitnessedDifference.ConstructiveRationalHost.zpow_neg
+#print axioms WitnessedDifference.ConstructiveRationalHost.zpow_neg
+#check WitnessedDifference.ConstructiveRationalHost.le_refl
+#print axioms WitnessedDifference.ConstructiveRationalHost.le_refl
+#check WitnessedDifference.ConstructiveRationalHost.le_antisymm
+#print axioms WitnessedDifference.ConstructiveRationalHost.le_antisymm
+#check WitnessedDifference.ConstructiveRationalHost.le_total
+#print axioms WitnessedDifference.ConstructiveRationalHost.le_total
+#check WitnessedDifference.ConstructiveRationalHost.le_trans
+#print axioms WitnessedDifference.ConstructiveRationalHost.le_trans
+#check WitnessedDifference.ConstructiveRationalHost.lt_iff_sub_pos
+#print axioms WitnessedDifference.ConstructiveRationalHost.lt_iff_sub_pos
+#check WitnessedDifference.ConstructiveRationalHost.field
+#print axioms WitnessedDifference.ConstructiveRationalHost.field
+#check WitnessedDifference.ConstructiveRationalHost.linearOrder
+#print axioms WitnessedDifference.ConstructiveRationalHost.linearOrder
+#check WitnessedDifference.ConstructiveRationalHost.lawfulLT
+#print axioms WitnessedDifference.ConstructiveRationalHost.lawfulLT
+#check WitnessedDifference.ConstructiveRationalHost.orderedAdd
+#print axioms WitnessedDifference.ConstructiveRationalHost.orderedAdd
+#check WitnessedDifference.ConstructiveRationalHost.orderedRing
+#print axioms WitnessedDifference.ConstructiveRationalHost.orderedRing
+#check WitnessedDifference.ConstructiveRationalHost.decidableLE
+#print axioms WitnessedDifference.ConstructiveRationalHost.decidableLE

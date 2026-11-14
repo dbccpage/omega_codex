@@ -1,0 +1,44 @@
+WitnessedDifference.ConstructiveRationalHost.ofInt_add (a b : Int) :
+  Eq.{1} (WitnessedDifference.FiniteHermitianization.Q.ofInt (HAdd.hAdd.{0, 0, 0} a b))
+    (HAdd.hAdd.{0, 0, 0} (WitnessedDifference.FiniteHermitianization.Q.ofInt a)
+      (WitnessedDifference.FiniteHermitianization.Q.ofInt b))
+'WitnessedDifference.ConstructiveRationalHost.ofInt_add' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.ofInt_neg (a : Int) :
+  Eq.{1} (WitnessedDifference.FiniteHermitianization.Q.ofInt (Neg.neg.{0} a))
+    (Neg.neg.{0} (WitnessedDifference.FiniteHermitianization.Q.ofInt a))
+'WitnessedDifference.ConstructiveRationalHost.ofInt_neg' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.zero_ne_one : Ne.{1} 0 1
+'WitnessedDifference.ConstructiveRationalHost.zero_ne_one' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.inv_ne_zero {a : Rat} (ha : Ne.{1} a 0) : Ne.{1} (Inv.inv.{0} a) 0
+'WitnessedDifference.ConstructiveRationalHost.inv_ne_zero' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.inv_inv (a : Rat) : Eq.{1} (Inv.inv.{0} (Inv.inv.{0} a)) a
+'WitnessedDifference.ConstructiveRationalHost.inv_inv' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.zpow_neg (a : Rat) (n : Int) :
+  Eq.{1} (WitnessedDifference.ConstructiveRationalHost.zpow a (Neg.neg.{0} n))
+    (Inv.inv.{0} (WitnessedDifference.ConstructiveRationalHost.zpow a n))
+'WitnessedDifference.ConstructiveRationalHost.zpow_neg' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.le_refl (a : Rat) : LE.le.{0} a a
+'WitnessedDifference.ConstructiveRationalHost.le_refl' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.le_antisymm {a b : Rat} (hab : LE.le.{0} a b) (hba : LE.le.{0} b a) :
+  Eq.{1} a b
+'WitnessedDifference.ConstructiveRationalHost.le_antisymm' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.le_total (a b : Rat) : LE.le.{0} a b ∨ LE.le.{0} b a
+'WitnessedDifference.ConstructiveRationalHost.le_total' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.le_trans {a b c : Rat} (hab : LE.le.{0} a b) (hbc : LE.le.{0} b c) :
+  LE.le.{0} a c
+'WitnessedDifference.ConstructiveRationalHost.le_trans' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.lt_iff_sub_pos (a b : Rat) :
+  LT.lt.{0} a b ↔ LT.lt.{0} 0 (HSub.hSub.{0, 0, 0} b a)
+'WitnessedDifference.ConstructiveRationalHost.lt_iff_sub_pos' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.field : Lean.Grind.Field.{0} Rat
+'WitnessedDifference.ConstructiveRationalHost.field' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.linearOrder : Std.IsLinearOrder.{0} Rat
+'WitnessedDifference.ConstructiveRationalHost.linearOrder' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.lawfulLT : Std.LawfulOrderLT.{0} Rat
+'WitnessedDifference.ConstructiveRationalHost.lawfulLT' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.orderedAdd : Lean.Grind.OrderedAdd.{0} Rat
+'WitnessedDifference.ConstructiveRationalHost.orderedAdd' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.orderedRing : Lean.Grind.OrderedRing.{0} Rat
+'WitnessedDifference.ConstructiveRationalHost.orderedRing' depends on axioms: [propext, Quot.sound.{u}]
+WitnessedDifference.ConstructiveRationalHost.decidableLE : DecidableLE.{0} Rat
+'WitnessedDifference.ConstructiveRationalHost.decidableLE' depends on axioms: [propext, Quot.sound.{u}]
