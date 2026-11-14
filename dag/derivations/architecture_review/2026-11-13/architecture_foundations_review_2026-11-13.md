@@ -1371,6 +1371,104 @@ theorem decisionDoesNotSupplyMandate :
 
 </details>
 
+### Semantic crosswalk for three-window obstructions
+
+[read] LGGR VIII theorem 46 proves an integer marginal identity for eight cells and computes a separate contradiction on constants. [ran] Lean connects the identity to Codex DER-116. Total mass two, one-unit singleton marginals and zero pairwise (1, 1) masses force the sum of the all-zero and all-one cells to be −1. Nonnegativity of those two cells gives False. The three Codex marginal predicates supply all seven statistics used by the bridge. Codex also gives a signed table satisfying all three marginal predicates. The two source obstruction declarations and the three arithmetic probe declarations use propext and Quot.sound. The signed-table declaration uses no axioms. [LGGR identity](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lean4/LggrVIII.lean#L1287) [Codex marginal obstruction](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ContextParityCertificates.lean#L355) [Signed-table control](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ContextParityCertificates.lean#L373) [DER-116 DAG entry](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L25069)
+
+[ran] DER-52 uses Boolean assignments. Complementing the middle bit sends the two equalities and one inequality to three inequalities. Lean checks this equivalence and exhibits one joint assignment for every pair of windows. Both declarations and the pinned three-window obstruction use no axioms. The pinned Rust module passed eight tests, including direct enumeration of the three-bit assignments for each single window, each pair and all three windows. The enumeration checks assignments. DER-116 ranges over integer tables. [Codex Boolean theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/LocalCompatibility.lean#L168) [Rust enumeration](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/local_observation.rs#L203) [DER-52 DAG entry](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L3244) [DER-52 derivation](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md#L99)
+
+[read] ComponentReports requires a fixed local function for each index and equality of those functions on every overlap. Its unique-gluing theorem takes a selector for the cover and uses Quot.sound. [inferred] Three pairwise satisfiability receipts may each use a different witness. When Woland has only those receipts, the structural cases support refusing a global success claim until it binds one compatible family or checks a candidate against the joint target. The seat-to-report map, compatibility evidence and checker soundness for the proposed task remain open. A finite obstruction supplies a falsification case for a verdict rule. A performance comparison still needs the frozen corpus and both baselines. [Compatibility premise](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L179) [Unique gluing](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L188)
+
+[read] The pinned PFP runner enumerates six arms. The Anomalon tests exercise a common bound reply gate under the Claude Code IDE label and a verdict fixture where seat approvals coexist with a failed check. [inferred] These sources supply fixtures for the B-side adapter. The vendor one-session and budget-matched retry adapters still need to share a public-evidence budget and submit to the same host scorer. [PFP arm list](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/arms.py#L35) [IDE reply gate fixture](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/tests/test_teamwork_ide_gate.py#L78) [Woland failed-check fixture](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/tests/test_teamwork_verdict.py#L65)
+
+<details>
+<summary>Lean comparison and pinned Rust test wrapper</summary>
+
+[ran] Export the four cited Lean modules from their pinned blobs as LggrVIII.lean, ContextParityCertificates.lean, LocalCompatibility.lean and ComponentReports.lean. With Lean 4.35.0, compile them with `lean -o MODULE.olean MODULE.lean` in scratch. Put that directory on LEAN_PATH and run `lean OverlapProbe.lean` on the listing below. The final command exited zero. The machine inventory binds the listing and axiom output.
+
+```lean
+import LggrVIII
+import ContextParityCertificates
+import LocalCompatibility
+import ComponentReports
+
+open WitnessedDifference.ContextParityCertificates
+
+/-- A nonnegative diagonal contradicts the six given marginal statistics. -/
+theorem lggrNoTableFromStatistics
+    (a b c d e f g h : Int) (ha : 0 ≤ a) (hh : 0 ≤ h)
+    (mass : a + b + c + d + e + f + g + h = 2)
+    (pa : e + f + g + h = 1) (pb : c + d + g + h = 1) (pc : b + d + f + h = 1)
+    (qab : g + h = 0) (qbc : d + h = 0) (qca : f + h = 0) : False := by
+  have hi := (LggrVIII.pairwise_compatible_three_cycle_contextual_obstruction
+    a b c d e f g h).1
+  dsimp at hi
+  rw [mass, pa, pb, pc, qab, qbc, qca] at hi
+  omega
+
+theorem codexMarginalsSupplyStatistics
+    (a b c d e f g h : Int)
+    (ab : MargAB a b c d e f g h) (bc : MargBC a b c d e f g h)
+    (ca : MargCA a b c d e f g h) :
+    a + b + c + d + e + f + g + h = 2 ∧
+    e + f + g + h = 1 ∧ c + d + g + h = 1 ∧ b + d + f + h = 1 ∧
+    g + h = 0 ∧ d + h = 0 ∧ f + h = 0 := by
+  rcases ab with ⟨ab00, ab01, ab10, ab11⟩
+  rcases bc with ⟨bc00, bc01, bc10, bc11⟩
+  rcases ca with ⟨ca00, ca01, ca10, ca11⟩
+  exact ⟨by omega, by omega, by omega, by omega, ab11, bc11, ca11⟩
+
+theorem codexNoTableViaLggr
+    (a b c d e f g h : Int) (ha : 0 ≤ a) (hh : 0 ≤ h)
+    (ab : MargAB a b c d e f g h) (bc : MargBC a b c d e f g h)
+    (ca : MargCA a b c d e f g h) : False := by
+  obtain ⟨mass, pa, pb, pc, qab, qbc, qca⟩ :=
+    codexMarginalsSupplyStatistics a b c d e f g h ab bc ca
+  exact lggrNoTableFromStatistics a b c d e f g h ha hh mass pa pb pc qab qbc qca
+
+/-- Complementing the middle bit identifies the two incompatible patterns. -/
+theorem middleBitComplement (a b c : Bool) :
+    (a = b ∧ b = c ∧ c ≠ a) ↔ (a ≠ !b ∧ !b ≠ c ∧ c ≠ a) := by
+  cases a <;> cases b <;> cases c <;> decide
+
+theorem everyWindowPairHasJointAssignment :
+    (∃ a b c : Bool, a = b ∧ b = c) ∧
+    (∃ a b c : Bool, b = c ∧ c ≠ a) ∧
+    (∃ a b c : Bool, a = b ∧ c ≠ a) :=
+  ⟨⟨false, false, false, rfl, rfl⟩,
+   ⟨false, true, true, rfl, by decide⟩,
+   ⟨false, false, true, rfl, by decide⟩⟩
+
+#print axioms LggrVIII.pairwise_compatible_three_cycle_contextual_obstruction
+#print axioms WitnessedDifference.ContextParityCertificates.specker_no_global_table
+#print axioms WitnessedDifference.ContextParityCertificates.specker_needs_nonneg
+#print axioms WitnessedDifference.LocalCompatibility.three_window_frustrated_parity_obstruction
+#print axioms WitnessedDifference.ComponentReports.glue_exists_unique
+#print axioms lggrNoTableFromStatistics
+#print axioms codexMarginalsSupplyStatistics
+#print axioms codexNoTableViaLggr
+#print axioms middleBitComplement
+#print axioms everyWindowPairHasJointAssignment
+```
+
+[ran] Export the pinned local_observation.rs alongside the wrapper below. The wrapper uses the pinned crate-root helper. Rust 1.99.0 `rustc --edition=2021 --test -A dead_code rust_probe.rs -o rust_probe.exe` and `rust_probe.exe` exited zero. Eight tests passed. [Crate-root helper](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/lib.rs#L10)
+
+```rust
+#[path = "local_observation.rs"]
+mod local_observation;
+
+pub const fn gcd_u128(mut a: u128, mut b: u128) -> u128 {
+    while b != 0 {
+        let r = a % b;
+        a = b;
+        b = r;
+    }
+    if a == 0 { 1 } else { a }
+}
+```
+
+</details>
+
 ## Appendix B. Mathematical spine
 
 [read] The sealed Genesis experiment fixes its authorized source order. Codex distinguishes the opaque `<>` inscription, the admitted relation witness, a structural obstruction and a performed witness. S0 supplies host logic, equality and representation. S1 supplies an off-diagonal pair, S2 symmetry, S3 composition, S4 retention and S5 additive cost where used. Enlarging the carrier, indexing presentations or supplying transition steps are named admissions. Indexed stages, geometry or metric, probability, Hilbert space and an external checker enter only with their stated assumptions. [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) [Codex@368ce91b:docs/research_map.md:7](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/docs/research_map.md#L7) [Codex@368ce91b:lean4/MinimalSeparation.lean:29](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/MinimalSeparation.lean#L29)
@@ -1876,6 +1974,8 @@ fn main() {
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The pinned overlapping-window source audit used Lean 4.35.0 and Rust 1.99.0 in scratch. Lean accepted five comparison declarations after correcting the marginal-statistics argument. Rust ran eight existing local-observation tests. The [crosswalk](#semantic-crosswalk-for-three-window-obstructions) records the exact commands, listings and scope.
 
 - [ran] A Rust projection exercised 400 pinned LGGR evaluation records, 3,200 mutations of omitted fields and 400 public text controls. The run checked all 6,400 check offers and the 320/40/40 labels. A deliberately altered projection that serialized the private truth failed on the first record. See the [benchmark visibility audit](#benchmark-grader-visibility-and-execution-boundaries) for the source digest, program and scope.
 
