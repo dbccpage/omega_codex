@@ -1,0 +1,4 @@
+'Unnamed.Reflective.prop_readout_iff_unique_choice' depends on axioms: [propext]
+'Unnamed.Reflective.checker_image_iso' depends on axioms: [propext]
+'Unnamed.Reflective.checker_image_receives' depends on axioms: [propext]
+'Unnamed.Reflective.checker_encoded_verdicts' depends on axioms: [propext, Quot.sound]

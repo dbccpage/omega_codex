@@ -3,13 +3,13 @@
 The directionless floor is one supplied orbit of a fixed-point-free involution.
 Quotienting equivariant maps by exchange gives uniqueness with source equality decisions.
 Orientation requires a selected end. Equality decisions give the pointed universal property.
-Binary selection prices uniform extraction and supplies the decisions for that rebuild.
+Binary selection prices uniform extraction. Per-object existence of a pointed-initial orientation costs unique choice into Bool.
 The main floor results replay on the Bool presentation.
 
 ## Admissions in order
 
 1. Lean core with its types, propositions, equality, inductives and named axioms.
-2. A carrier with one nonempty orbit and a free partner map. The concrete Bool model supplies two distinct constructors.
+2. A carrier with one nonempty orbit and a free partner map. This forces the involution law. The Bool model supplies two distinct constructors.
 3. A selected end for the oriented comparison and decidable equality for its pointed universal property. Uniform binary selection suffices for both.
 4. A separate Option extension for the third-place countermodel. It is outside the floor bill.
 
@@ -35,4 +35,17 @@ The main floor results replay on the Bool presentation.
 
 Proposed names for Jeremy's choice are **pair** and **exchange**.
 
-[Registration proposal](PROPOSAL.md) · [Branch reconciliation](C6/RECONCILE.md)
+## Replay
+
+Run the file-by-file proof, axiom and mutation checks from the repository root in PowerShell 7.
+
+```powershell
+./research/unnamed_structure/Check.ps1
+```
+
+The check compiles the required project imports with the pinned Lean toolchain
+and writes products under the ignored Lake directory. It leaves the checked-in
+axiom reports and historical receipts intact. Each amended statement has a
+compiled refutation and a separate type-check rejection.
+
+[Registration proposal](PROPOSAL.md) · [Branch reconciliation](C6/RECONCILE.md) · [Prompt review](C6/PROMPT_REVIEW.md)

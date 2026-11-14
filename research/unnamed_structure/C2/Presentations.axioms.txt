@@ -1,0 +1,5 @@
+'Unnamed.Presentations.bool_graph_iff_s2' does not depend on any axioms
+'Unnamed.Presentations.free_single_orbit_is_involutive' does not depend on any axioms
+'Unnamed.Presentations.occurrence_independent' depends on axioms: [Quot.sound]
+'Unnamed.Presentations.occurrence_roundtrips' depends on axioms: [propext, Quot.sound]
+'Unnamed.Presentations.maps_to_bool_iff_decidable' depends on axioms: [Quot.sound]
