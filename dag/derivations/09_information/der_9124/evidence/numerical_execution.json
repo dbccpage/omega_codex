@@ -26,5 +26,11 @@
   },
   "log": "dag/derivations/09_information/der_9124/evidence/initial_execution.txt",
   "log_sha256": "8db5ec144dfdc91305281abb4593ac7b0e40fdd7e1d805e3a85d01dac11a8c68",
-  "scope": "Fixed exact comparison domain and actual Lean execution, separate from the general rational field/order proofs; no derivative, real completion or complete F2 import."
+  "scope": "Fixed exact comparison domain and actual Lean execution, separate from the general rational field/order proofs; no derivative, real completion or complete F2 import.",
+  "direct_lean_replay": {
+    "command": "lake env lean --run dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean dag/derivations/09_information/der_9124/evidence/comparison.tsv",
+    "exit_code": 0,
+    "output": "dag/derivations/09_information/der_9124/evidence/oracle_execution.txt",
+    "output_sha256": "a55698fdb8cc060a6c23d47660dafe17229876adddb89d90d33db2c1ad9efb27"
+  }
 }

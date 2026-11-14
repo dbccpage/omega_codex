@@ -9,4 +9,4 @@ Implementation author only; no independent reviewer asserted.
 - The first oracle attempt used the reserved word prefix as a parameter and lacked an Inhabited Q instance for checked array/list access. The reader was repaired, the first generated table was preserved, and all six tests then passed. The mathematical module was unchanged by these reader repairs.
 - Generic field facts are separate from real completeness and F2 differentiation. Published artifacts are unchanged; whole-claim and deletion gates remain closed.
 
-Integration results will be recorded in validation.json after the required gates finish.
+Integration passed: full Lake build (429 jobs), Rust workspace build, Fisher compilation, S1-S4 maintenance gates, source receipt and DAG/Atlas/audit/catalog checks, and all 46 graph regressions. Seven LGGR preservation tests also passed. See validation.json for exact commands, results and limits. Remote branch verification is recorded separately in LGGR; no main import is asserted.
