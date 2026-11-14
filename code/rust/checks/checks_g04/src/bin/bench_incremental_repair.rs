@@ -845,6 +845,8 @@ impl IncrementalDualBasis {
             if e >= board.n_e {
                 return coded("EdgeIndexOutOfBounds", format!("edge {e} >= {}", board.n_e));
             }
+        }
+        for &e in delta_edges {
             let fdeg = board.edge_face_deg[e] as usize;
             for fi in 0..fdeg {
                 let f = board.edge_faces[e][fi];
@@ -854,7 +856,20 @@ impl IncrementalDualBasis {
         }
 
         let (af_cnt, max_hops) = measure_syndrome_footprint(board, &self.syndrome);
-        let repair = canonical_min_repair(board, &self.syndrome, &mut ops)?;
+        let repair = match canonical_min_repair(board, &self.syndrome, &mut ops) {
+            Ok(r) => r,
+            Err(err) => {
+                // Roll back delta_edges toggles so a refused step never poisons `self.syndrome`.
+                for &e in delta_edges {
+                    let fdeg = board.edge_face_deg[e] as usize;
+                    for fi in 0..fdeg {
+                        let f = board.edge_faces[e][fi];
+                        bit_toggle(&mut self.syndrome, f);
+                    }
+                }
+                return Err(err);
+            }
+        };
 
         // Toggle repaired faces off to restore `self.syndrome == 0`.
         for i in 0..repair.len {
@@ -870,29 +885,37 @@ impl IncrementalDualBasis {
         // Update `(lambda_hat, h_mask)` over closed symmetric difference `delta_edges xor repair`.
         let mut net = [0usize; 6];
         let mut net_len = 0usize;
-        for &e in delta_edges {
+        let g_cols = &self.g_cols;
+        let edge_h_mask = &self.edge_h_mask;
+        let lambda_hat = &mut self.lambda_hat;
+        let h_mask = &mut self.h_mask;
+        let mut push_edge = |e: usize, ops: &mut u64| {
             if let Some(pos) = net[..net_len].iter().position(|&x| x == e) {
                 net[pos] = net[net_len - 1];
                 net_len -= 1;
             } else {
+                if net_len == net.len() {
+                    for &prev in &net {
+                        xor_words(lambda_hat, &g_cols[prev], board.v_words, ops);
+                        *h_mask ^= edge_h_mask[prev];
+                        *ops += 1;
+                    }
+                    net_len = 0;
+                }
                 net[net_len] = e;
                 net_len += 1;
             }
+        };
+        for &e in delta_edges {
+            push_edge(e, &mut ops);
         }
         for i in 0..repair.len {
-            let e = repair.edges[i];
-            if let Some(pos) = net[..net_len].iter().position(|&x| x == e) {
-                net[pos] = net[net_len - 1];
-                net_len -= 1;
-            } else {
-                net[net_len] = e;
-                net_len += 1;
-            }
+            push_edge(repair.edges[i], &mut ops);
         }
 
         for &e in net.iter().take(net_len) {
-            xor_words(&mut self.lambda_hat, &self.g_cols[e], board.v_words, &mut ops);
-            self.h_mask ^= self.edge_h_mask[e];
+            xor_words(lambda_hat, &g_cols[e], board.v_words, &mut ops);
+            *h_mask ^= edge_h_mask[e];
             ops += 1;
         }
 
@@ -930,6 +953,9 @@ struct IncrementalD0Basis {
 
 impl IncrementalD0Basis {
     fn setup_from_d0(n_e: usize, n_v: usize, d0_rows: &[[u64; MAX_V_WORDS]]) -> Self {
+        assert_eq!(d0_rows.len(), n_e, "d0_rows.len() must equal n_e");
+        assert!(n_v <= MAX_V_WORDS * 64, "n_v exceeds MAX_V_WORDS * 64");
+        assert!(n_e <= MAX_E_WORDS * 64, "n_e exceeds MAX_E_WORDS * 64");
         let v_words = n_v.div_ceil(64);
         let e_words = n_e.div_ceil(64);
         let mut left = d0_rows.to_vec();
@@ -2186,10 +2212,10 @@ mod tests {
         let n = 12usize;
         let mut rng = SplitMix64(0xDEAD_BEEF_CAFE_BABEu64);
         let mut d0 = vec![[0u64; MAX_V_WORDS]; m];
-        for r in 0..m {
+        for d0_row in d0.iter_mut().take(m) {
             for c in 0..n {
-                if rng.next_u64() % 4 == 0 {
-                    bit_toggle(&mut d0[r], c);
+                if rng.next_u64().is_multiple_of(4) {
+                    bit_toggle(d0_row, c);
                 }
             }
         }
@@ -2260,5 +2286,64 @@ mod tests {
         // Prior basis state must remain intact and valid after refused updates.
         inc.verify_rref_invariant().expect("rref intact after refused updates");
         assert_eq!(inc.rank(), rank_before);
+    }
+
+    #[test]
+    fn test_step_rejects_bad_inputs_cleanly_and_handles_large_cycles() {
+        let board = ComplexBoard::torus(4, 4);
+        let mut inc = IncrementalDualBasis::setup(&board).expect("setup torus(4,4)");
+        let mut scr = ScratchWorkspace::new(board.n_e, board.n_v);
+        let mut a = [0u64; MAX_E_WORDS];
+
+        // 1. Partial slice containing a valid edge followed by an out-of-bounds edge
+        // must fail cleanly with EdgeIndexOutOfBounds and leave inc.syndrome uncorrupted.
+        let err_oob = inc.step(&board, &[0, board.n_e]).unwrap_err();
+        assert_eq!(err_oob.code(), "EdgeIndexOutOfBounds");
+        assert_eq!(inc.syndrome, [0u64; MAX_F_WORDS]);
+
+        // 2. Out-of-radius weight-4 perturbation (8 distinct faces) must fail cleanly
+        // and roll back inc.syndrome so subsequent valid steps still match scratch.
+        let far_apart = [0usize, 4, 16, 20]; // h(0,0), h(2,0), h(0,2), h(2,2)
+        let err_rad = inc.step(&board, &far_apart).unwrap_err();
+        assert_eq!(err_rad.code(), "LocalRepairExceedsRadius");
+        assert_eq!(inc.syndrome, [0u64; MAX_F_WORDS]);
+
+        // Valid step after refused calls must agree with scratch.
+        bit_toggle(&mut a, 2);
+        let (inc_v1, rep1, _, _, _) = inc.step(&board, &[2]).expect("valid step after refusals");
+        for i in 0..rep1.len {
+            bit_toggle(&mut a, rep1.edges[i]);
+        }
+        let (scr_v1, scr_a1, _, _) = scr.step(&board, &a).expect("scratch step 1");
+        assert_eq!(scr_a1, a);
+        assert_eq!(inc_v1.sector_name(), scr_v1.sector_name());
+        assert!(verify_flat_verdict(&board, &a, &inc_v1).is_ok());
+
+        // 3. A 7-edge delta (`D_0 (e_0 xor e_1)` = 6-edge exact vertex-star cycle around vertices 0 and 1,
+        // plus 1 disjoint edge `extra`) has a 1-edge repair `[extra]`; net closed difference is the 6-edge
+        // coboundary, which previously panicked indexing `net[6] = ...` in a `[usize; 6]` stack buffer.
+        let mut seven_edges: Vec<usize> = (0..board.n_e)
+            .filter(|&e| bit_get(&board.d0_rows[e], 0) ^ bit_get(&board.d0_rows[e], 1) == 1)
+            .collect();
+        assert_eq!(seven_edges.len(), 6);
+        let extra = (0..board.n_e)
+            .find(|e| !seven_edges.contains(e))
+            .expect("extra edge");
+        seven_edges.push(extra);
+        let (step_res, alloc_calls, alloc_bytes) = with_alloc_counter(|| inc.step(&board, &seven_edges));
+        let (inc_v2, rep2, _, _, _) = step_res.expect("7-edge step with weight-1 syndrome");
+        assert_eq!(alloc_calls, 0);
+        assert_eq!(alloc_bytes, 0);
+        assert_eq!(inc.syndrome, [0u64; MAX_F_WORDS]);
+        for &e in &seven_edges {
+            bit_toggle(&mut a, e);
+        }
+        for i in 0..rep2.len {
+            bit_toggle(&mut a, rep2.edges[i]);
+        }
+        let (scr_v2, scr_a2, _, _) = scr.step(&board, &a).expect("scratch step 2");
+        assert_eq!(scr_a2, a);
+        assert_eq!(inc_v2.sector_name(), scr_v2.sector_name());
+        assert!(verify_flat_verdict(&board, &a, &inc_v2).is_ok());
     }
 }

@@ -185,8 +185,58 @@ fn strip_lean_comments(src: &str) -> String {
     out
 }
 
+fn is_lean_ident_char(c: char) -> bool {
+    c.is_alphanumeric() || c == '_' || c == '\''
+}
+
+fn contains_lean_anchor(haystack: &str, needle: &str) -> bool {
+    let mut offset = 0usize;
+    while let Some(rel) = haystack[offset..].find(needle) {
+        let start = offset + rel;
+        let end = start + needle.len();
+        let left_ok = haystack[..start]
+            .chars()
+            .next_back()
+            .is_none_or(|c| !is_lean_ident_char(c));
+        let right_ok = haystack[end..]
+            .chars()
+            .next()
+            .is_none_or(|c| !is_lean_ident_char(c));
+        if left_ok && right_ok {
+            return true;
+        }
+        let step = haystack[start..].chars().next().map_or(1, char::len_utf8);
+        offset = start + step;
+    }
+    false
+}
+
+fn has_forbidden_lean_axiom_or_unsafe(code: &str) -> bool {
+    code.lines().any(|line| {
+        let mut tokens = line.split_whitespace();
+        let Some(first) = tokens.next() else {
+            return false;
+        };
+        if matches!(first, "axiom" | "unsafe") {
+            return true;
+        }
+        matches!(first, "private" | "protected" | "noncomputable")
+            && matches!(tokens.next(), Some("axiom" | "unsafe"))
+    })
+}
+
 #[test]
 fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
+    let probe = strip_lean_comments("theorem u : ∀ n, n → n := by /- sorry -/ admit -- c\n");
+    assert!(probe.contains("∀") && probe.contains("→"));
+    assert!(!contains_lean_anchor(&probe, "sorry"));
+    assert!(contains_lean_anchor(&probe, "admit"));
+    assert!(!contains_lean_anchor(
+        "theorem syndrome_vadd_fake : True",
+        "theorem syndrome_vadd"
+    ));
+    assert!(has_forbidden_lean_axiom_or_unsafe("private axiom foo : False"));
+
     let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
     let src = std::fs::read_to_string(
         root.join("lean4/WitnessedDifference/IncrementalF2Repair.lean"),
@@ -195,12 +245,20 @@ fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
     let code = strip_lean_comments(&src);
 
     assert!(
-        !code.contains("sorry"),
+        !contains_lean_anchor(&code, "sorry"),
         "IncrementalF2Repair.lean must remain sorry-free"
     );
     assert!(
-        !code.contains("admit"),
+        !contains_lean_anchor(&code, "admit"),
         "IncrementalF2Repair.lean must remain admit-free"
+    );
+    assert!(
+        !code.contains("sorryAx"),
+        "IncrementalF2Repair.lean must not reference sorryAx"
+    );
+    assert!(
+        !code.contains("@[implemented_by") && !code.contains("@[extern"),
+        "IncrementalF2Repair.lean must not override definitions via @[implemented_by] or @[extern]"
     );
     assert!(
         !code.contains("Mathlib"),
@@ -211,11 +269,11 @@ fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
         "IncrementalF2Repair.lean must remain constructive (no Classical.choice)"
     );
     assert!(
-        !code.lines().any(|line| line.trim_start().starts_with("axiom ")),
-        "IncrementalF2Repair.lean must introduce no custom axioms"
+        !has_forbidden_lean_axiom_or_unsafe(&code),
+        "IncrementalF2Repair.lean must introduce no custom axioms or unsafe declarations"
     );
     assert!(
-        code.contains("import WitnessedDifference.F2WitnessTrichotomy"),
+        contains_lean_anchor(&code, "import WitnessedDifference.F2WitnessTrichotomy"),
         "IncrementalF2Repair.lean must import WitnessedDifference.F2WitnessTrichotomy"
     );
 
@@ -250,7 +308,7 @@ fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
         "theorem diamond_toggle_vadd_repaired",
     ] {
         assert!(
-            code.contains(decl),
+            contains_lean_anchor(&code, decl),
             "IncrementalF2Repair.lean missing expected declaration anchor: {decl}"
         );
     }

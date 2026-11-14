@@ -300,7 +300,7 @@ theorem swapComposed_reach :
 theorem swapComposed_cost : swapComposed.workCost = 3 ∧ swapComposed.cert.length = 2 :=
   ⟨rfl, rfl⟩
 
-/-! ## Part 3: Cost Monotonicity and Obstruction Witness Transport -/
+/-! ### Part 5: Cost Monotonicity and Obstruction Witness Transport -/
 
 theorem workCost_mono_left {Context : Type u} {Readout : Type v} {Adm Eff : Type}
     {p : Pointed.{u, v, w₁} Context Readout}

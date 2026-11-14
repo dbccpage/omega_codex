@@ -192,51 +192,105 @@ fn negative_controls_corrupted_factors_and_euler_only_candidates_are_refused() {
 }
 
 fn strip_lean_comments(src: &str) -> String {
-    let bytes = src.as_bytes();
+    let chars: Vec<char> = src.chars().collect();
     let mut out = String::with_capacity(src.len());
-    let mut i = 0;
+    let mut i = 0usize;
     let mut block_depth: usize = 0;
-    while i < bytes.len() {
+    while i < chars.len() {
         if block_depth > 0 {
-            if i + 1 < bytes.len() && bytes[i] == b'/' && bytes[i + 1] == b'-' {
+            if i + 1 < chars.len() && chars[i] == '/' && chars[i + 1] == '-' {
                 block_depth += 1;
                 i += 2;
-            } else if i + 1 < bytes.len() && bytes[i] == b'-' && bytes[i + 1] == b'/' {
+            } else if i + 1 < chars.len() && chars[i] == '-' && chars[i + 1] == '/' {
                 block_depth -= 1;
                 i += 2;
             } else {
-                if bytes[i] == b'\n' {
+                if chars[i] == '\n' {
                     out.push('\n');
                 }
                 i += 1;
             }
-        } else if i + 1 < bytes.len() && bytes[i] == b'/' && bytes[i + 1] == b'-' {
+        } else if i + 1 < chars.len() && chars[i] == '/' && chars[i + 1] == '-' {
             block_depth = 1;
             i += 2;
-        } else if i + 1 < bytes.len() && bytes[i] == b'-' && bytes[i + 1] == b'-' {
-            while i < bytes.len() && bytes[i] != b'\n' {
+        } else if i + 1 < chars.len() && chars[i] == '-' && chars[i + 1] == '-' {
+            while i < chars.len() && chars[i] != '\n' {
+                i += 1;
+            }
+            if i < chars.len() {
+                out.push('\n');
                 i += 1;
             }
         } else {
-            out.push(bytes[i] as char);
+            out.push(chars[i]);
             i += 1;
         }
     }
     out
 }
 
+fn is_lean_ident_char(c: char) -> bool {
+    c.is_alphanumeric() || c == '_' || c == '\''
+}
+
+fn contains_lean_anchor(haystack: &str, needle: &str) -> bool {
+    let mut offset = 0usize;
+    while let Some(rel) = haystack[offset..].find(needle) {
+        let start = offset + rel;
+        let end = start + needle.len();
+        let left_ok = haystack[..start]
+            .chars()
+            .next_back()
+            .is_none_or(|c| !is_lean_ident_char(c));
+        let right_ok = haystack[end..]
+            .chars()
+            .next()
+            .is_none_or(|c| !is_lean_ident_char(c));
+        if left_ok && right_ok {
+            return true;
+        }
+        let step = haystack[start..].chars().next().map_or(1, char::len_utf8);
+        offset = start + step;
+    }
+    false
+}
+
+fn has_forbidden_lean_axiom_or_unsafe(code: &str) -> bool {
+    code.lines().any(|line| {
+        let mut tokens = line.split_whitespace();
+        let Some(first) = tokens.next() else {
+            return false;
+        };
+        if matches!(first, "axiom" | "unsafe") {
+            return true;
+        }
+        matches!(first, "private" | "protected" | "noncomputable")
+            && matches!(tokens.next(), Some("axiom" | "unsafe"))
+    })
+}
+
 #[test]
 fn watched_fermat_primes_lean_source_anchors_and_hygiene() {
+    let probe = strip_lean_comments("theorem u : ∀ n, n → n := by /- nested /- comment -/ sorry -/ admit -- trailing\n");
+    assert!(probe.contains("∀") && probe.contains("→"));
+    assert!(!contains_lean_anchor(&probe, "sorry"));
+    assert!(contains_lean_anchor(&probe, "admit"));
+    assert!(!contains_lean_anchor("theorem pepin_iff_fake : True", "theorem pepin_iff"));
+
     let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../../..");
     let src = std::fs::read_to_string(root.join("lean4/NumberTheory/FermatPrimes.lean"))
         .expect("read lean4/NumberTheory/FermatPrimes.lean");
     let code = strip_lean_comments(&src);
-    assert!(!code.contains("sorry"), "FermatPrimes.lean must be sorry-free");
+    assert!(!contains_lean_anchor(&code, "sorry"), "FermatPrimes.lean must be sorry-free");
+    assert!(!contains_lean_anchor(&code, "admit"), "FermatPrimes.lean must be admit-free");
+    assert!(!code.contains("sorryAx"), "FermatPrimes.lean must not reference sorryAx");
+    assert!(!code.contains("@[implemented_by"), "FermatPrimes.lean must not use @[implemented_by]");
+    assert!(!code.contains("@[extern"), "FermatPrimes.lean must not use @[extern]");
     assert!(!code.contains("Mathlib"), "FermatPrimes.lean must be core-only (no Mathlib)");
     assert!(!code.contains("Classical.choice"), "FermatPrimes.lean must avoid Classical.choice");
     assert!(
-        !code.lines().any(|l| l.trim_start().starts_with("axiom ")),
-        "FermatPrimes.lean must introduce no custom axioms"
+        !has_forbidden_lean_axiom_or_unsafe(&code),
+        "FermatPrimes.lean must introduce no custom axioms or unsafe declarations"
     );
     for required in [
         "theorem fermat_coprime",
@@ -251,7 +305,7 @@ fn watched_fermat_primes_lean_source_anchors_and_hygiene() {
         "theorem pepin_iff",
     ] {
         assert!(
-            code.contains(required),
+            contains_lean_anchor(&code, required),
             "FermatPrimes.lean missing required theorem `{required}`"
         );
     }
