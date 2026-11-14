@@ -56,7 +56,7 @@ const NOT_DECLARATIONS: [(&str, &str); 12] = [
 const SAID_TO_OCCUR_IN: [(&str, &str); 3] = [
     ("Occurred", "lean4/OccurrenceLadder.lean"),
     ("require", "lean4/RequirementChannel.lean"),
-    ("two_arises", "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Breaking.lean"),
+    ("two_arises", "atlas/archive/finite_obstruction_calculus/genesis/lean4/Derivation/Breaking.lean"),
 ];
 /// Lean names the note cites from the Genesis repository that this repository does not hold.
 const OUTSIDE_REPOSITORY: [&str; 0] = [];

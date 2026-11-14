@@ -31,7 +31,7 @@ fn data_file_bytes_match_the_conversion() {
     let lf: Vec<u8> = bytes.iter().copied().filter(|b| *b != b'\r').collect();
     assert_eq!(
         codex_check_common::sha256_hex(&lf),
-        "3f001997668706f52242b4df4e6ff6fb66fe221bb9f7799e3e4c83d450aa9f30"
+        "ee4c7ee674b7d292ef05b0a41cce61bf9127c307c321850a9300c4cf1483bfca"
     );
 }
 

@@ -2,7 +2,7 @@
 name = "atlas_receipts"
 version = "0.1.0"
 edition = "2021"
-description = "Receipts tables for the Atlas story (atlas/GENESIS.md, atlas/codex/*.md), generated from dag/derivation_dag.json"
+description = "Atlas index and claim ledger verification against the derivation DAG"
 publish = false
 
 [dependencies]

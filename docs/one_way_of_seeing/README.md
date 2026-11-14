@@ -4,8 +4,12 @@ This folder records the phase work behind `lean4/OmegaCodex/{Core,Recovery,Bridg
 (145 theorems after the c38a5ff review repairs, core only, axioms restricted to `propext` and `Quot.sound`) and its
 standard-library check `scripts/check_omega_codex_seam.py`.
 
-Files `01`–`06` and `seam_slices.md` are phase records (audit, glossary, slices, chain,
-module map, DAG plan, upstream map). Their "planned" and "scheduled" tags describe the state
+The phase records follow this reading order: [audit](01_audit.md), [glossary](02_glossary.md),
+[slices](seam_slices.md), [master chain](03_master_chain.md),
+[module map](../../dag/derivations/06_wdp/der_83/evidence/04_module_map.md),
+[DAG plan](05_dag_changes.md), and
+[upstream map](../../dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md).
+Their "planned" and "scheduled" tags describe the state
 at the time each phase was written; the receipts in `docs/omega_codex_*_verification.json`
 and the DAG are the current record.
 

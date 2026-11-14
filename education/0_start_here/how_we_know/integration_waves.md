@@ -27,7 +27,7 @@ Source repositories. Facts from the Library file `repo_catalog_README_START_HERE
 
 | Key | What it is | State of integration |
 |---|---|---|
-| 19L57G1 | "Genesis". Archival copy kept at `atlas/finite_obstruction_calculus/genesis` (never edited). Pin 217130a | Done: legacy waves 1 to 4 (PRs #25, #31, #37, #38) |
+| 19L57G1 | "Genesis". Archival copy kept at `atlas/archive/finite_obstruction_calculus/genesis` (never edited). Pin 217130a | Done: legacy waves 1 to 4 (PRs #25, #31, #37, #38) |
 | H3V7N5QF | "Genesis ongoing". Pin e38945d | Done, with 19L57G1 |
 | LGGR | `local_green_global_red_lggr`, pin 0b026fa | Partly done: waves A (#35) and B (#36) merged; C and D have no prompt yet |
 | PFP | `proposal_fidelity_protocol_pfp`, pin 8050c66; about 2% is mathematics | Same waves as LGGR |

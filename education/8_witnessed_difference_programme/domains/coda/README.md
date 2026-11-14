@@ -24,7 +24,7 @@ last_verified: 2026-09-29
 
 **AuthorityEffect:** None.  
 **Author:** Jeremy H. Carroll  
-**Primary Source:** [`atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/`](/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages)
+**Primary Source:** [`atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages)
 
 ---
 
@@ -100,7 +100,7 @@ All levels possess architectural diagrams in [`_images`](_images/):
 
 ## Source Atlas Packages
 
-The CODA research estate is organized into separate packages under [`atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/`](/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages):
+The CODA research estate is organized into separate packages under [`atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages):
 
 | Package | Directory | Primary Monograph |
 |---|---|---|

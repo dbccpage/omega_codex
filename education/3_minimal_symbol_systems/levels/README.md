@@ -17,7 +17,7 @@ source_paths:
 
 **AuthorityEffect:** None.\
 **Framework:** Minimal Symbol System (MSS-N) Normative Architecture\
-**Active combined manuscript:** [From Pre-Genesis to MSS-N](/atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md)\
+**Active combined manuscript:** [From Pre-Genesis to MSS-N](/atlas/archive/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md)\
 **Total Stages:** 101 Stages ($N=0 \dots 100$)
 
 ---

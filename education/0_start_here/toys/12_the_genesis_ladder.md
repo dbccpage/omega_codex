@@ -57,6 +57,8 @@ Build the tower again with three bricks and ask for every pair to be told apart.
 
 ## Where this lives
 
+Start with the current [Atlas Floor](../../../atlas/atlas.md#chapter-1). [DER-401](../../../atlas/atlas_claim_ledger.md#der-401) treats two-ness as supplied in its declared comparison classes. [DER-500](../../../atlas/atlas_claim_ledger.md#der-500) uses a supplied pointed step to recover composition and counting under its stated clauses. The question of supplying a step internally is [OWE-07](../../../atlas/atlas_claim_ledger.md#owe-07).
+
 The five folders at a glance.
 
 **Folder 4, the levels** (a reference import). The [README](../../4_genesis_primitives/README.md), the [curriculum](../../4_genesis_primitives/curriculum.md), the [reading guide](../../4_genesis_primitives/reading_guide.md) and the [account of Genesis](../../4_genesis_primitives/genesis.md). The [levels index](../../4_genesis_primitives/levels/README.md) lists 33 levels. A guided tour, grouped by theme:
@@ -81,4 +83,4 @@ The five folders at a glance.
 
 **Folder 999, external publications.** Two sub-folders, each answering one public paper or post: one about a claimed proof of the Aaronson-Ambainis conjecture, one about a holographic brain paper and a social-media post. Each has a README, a plan graph, a plain-language dissection and checking scripts. They show the project's habit of checking a claim on its record. See the [Aaronson-Ambainis README](../../999_external_publications_general_media/aaronson_ambainis_proof_claim/1_README.md) and the [holographic brain README](../../999_external_publications_general_media/threads_simulation_and_consciousness/1_README.md).
 
-Also: the [education README](../../README.md) for the import limits, and the [archival copy of Genesis](../../../atlas/finite_obstruction_calculus/genesis/README.md) (read-only).
+Also: the [education README](../../README.md) for the import limits, and the [archival copy of Genesis](../../../atlas/archive/finite_obstruction_calculus/genesis/README.md) (read-only).

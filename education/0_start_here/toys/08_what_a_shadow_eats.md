@@ -54,10 +54,12 @@ flattens to one picture.
 | Flattening twice equals flattening once (on a two-switch toy: one switch is "the picture", one is "the leftover") | PROVED, theorem `retract_idempotent` | `lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean` |
 | A motion can write the leftover and leave the flattened picture unchanged | PROVED, theorem `leftover_with_still_picture` | same file |
 | Seeing a leftover does not by itself entitle you to act: a toy engine has a positive leftover and still does not authorize | PROVED, theorem `residual_does_not_entail_authorization` | same file |
-| In the paper's finite setting, the error of a differentiable approximate density trajectory is bounded by the time integral of its actual dynamical defect, times the observable's operator norm (plus an initial mismatch term) | ARGUED in the paper's classical derivation (claim PO033-C1) | `atlas/projection_obstruction/certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md` and its claim ledger |
+| In the paper's finite setting, the error of a differentiable approximate density trajectory is bounded by the time integral of its actual dynamical defect, times the observable's operator norm (plus an initial mismatch term) | ARGUED in the paper's classical derivation (claim PO033-C1) | [Archived paper](../../../atlas/archive/projection_obstruction/certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md) and its claim ledger |
 | A Lean analogue: if the Hölder inequality and contractive propagation are assumed, a summed-residual certificate bounds the observable error. `certificate_honesty`, `certified_tolerance_satisfaction` | PROVED (as a conditional statement over an abstract carrier with natural-number norms) | `lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean`, `.../CAQD/ErrorBound.lean` |
 | The numerical program that plans with residuals is only a heuristic | ADMITTED: its status in the paper is `HEURISTIC_UNCERTIFIED` | the paper README in the same folder |
 | A certified numerical trajectory (validated integration, quadrature control, floating-point enclosures) | OWED, listed under "Outstanding work" in the claim ledger (no OWE id verified) | claim ledger of the same paper |
+
+For the current Codex entry, open [TFQ-0606](../../../atlas/atlas_claim_ledger.md#tfq-0606). Its registered Lean declarations concern zero norms. The paper and the separate Lean analogues in the table have their own scope.
 
 The paper's own sentence for the planning idea is: the bound uses the actual defect of the
 trajectory, "multiplied by the observable operator norm". That is: the larger the part of the
@@ -139,8 +141,8 @@ branch.
 - [Lean root for the topic](../../../lean4/ProjectionObstruction.lean)
 - [Adaptive dynamics: Lean error bound](../../../lean4/ProjectionObstruction/CAQD/ErrorBound.lean)
 - [Adaptive dynamics: certificate honesty](../../../lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean)
-- [Adaptive dynamics paper](../../../atlas/projection_obstruction/certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md)
-- [Its claim ledger](../../../atlas/projection_obstruction/certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_claim_ledger.md)
-- [Main projection obstruction paper README](../../../atlas/projection_obstruction/projection_obstruction_paper/README.md)
+- [Adaptive dynamics paper](../../../atlas/archive/projection_obstruction/certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md)
+- [Its claim ledger](../../../atlas/archive/projection_obstruction/certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_claim_ledger.md)
+- [Main projection obstruction paper README](../../../atlas/archive/projection_obstruction/projection_obstruction_paper/README.md)
 - [Derivation graph](../../../dag/derivation_dag.json) (nodes TFQ-0600 and TFQ-0606)
 - [Status words](../how_we_know/status_words.md)
