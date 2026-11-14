@@ -19259,6 +19259,108 @@
         "statement": "The pinned Anomalon lookup selects the unique exact recipe or returns the typed fallback or refusal. Six isolated fixtures cover selection, fresh-workflow fallback, clarification, stale premises, changed contract and ambiguity.",
         "source_difference": "The PFP module retains named recipe application and dispatch readback. The corresponding module at its pin has no lookup_checked_ddc_reuse function.",
         "open": "Bind a learning output to an approved recipe registration and demonstrate fresh target checks and a measured benefit against a same-budget no-learning arm. The lookup evidence does not establish this connection."
+      },
+      "intelligence_lifecycle_custody": {
+        "evidence_tag": "ran",
+        "status": "VERIFIED_FINITE",
+        "counts": {
+          "retention_cases": 896,
+          "cold_eligible": 64,
+          "disposal_eligible": 4,
+          "manifest_pairs": 1,
+          "lifecycle_cases": 10,
+          "different_certificate_pairs": 5,
+          "existing_tests": 46
+        },
+        "source": [
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_intelligence/src/lib.rs",
+            "blob": "98a98f9ff99ee3298af97158545c85d1c1e21cb0",
+            "line": 1
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_intelligence/src/lifecycle.rs",
+            "blob": "b6b70ed74114555eea8b23bec9894f6108acb03a",
+            "line": 1
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_intelligence/src/manifest.rs",
+            "blob": "7483bf4de9e893733246db279153b61043c05e62",
+            "line": 1
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_intelligence/src/port.rs",
+            "blob": "d76a4ba2d6efaf08a00aab4da63a3ebbdbb2bd3c",
+            "line": 1
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_intelligence/src/refusal.rs",
+            "blob": "474a8ebe401460b445a5485a9b09005549c41dab",
+            "line": 1
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_intelligence/src/retention.rs",
+            "blob": "9fa5fc2b8577f43ea4f764a19326f273a4937060",
+            "line": 1
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_intelligence/src/lib.rs",
+            "blob": "cef5cb40f57a79eee96a2bf80fdd45e48001979f",
+            "line": 1
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_intelligence/src/lifecycle.rs",
+            "blob": "bd279c6b72207018b10b91744c081b62995c1c64",
+            "line": 1
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_intelligence/src/manifest.rs",
+            "blob": "6112b3c04e89b55a0662f6c26eab5806683779a4",
+            "line": 1
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_intelligence/src/port.rs",
+            "blob": "88b244e44ed3f9cc484e4473a81609345dc0228e",
+            "line": 1
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_intelligence/src/refusal.rs",
+            "blob": "76af60d0e5753a4caba92a7a09bce3eb72e3df8f",
+            "line": 1
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_intelligence/src/retention.rs",
+            "blob": "77745be267c24addb97327d318a0e063ca5c9b27",
+            "line": 1
+          }
+        ],
+        "inventory_record": "Candidate receipt readback and certificate domains",
+        "observed": "Retention decisions agreed on the tested inputs. The lifecycle projection agreed after excluding the versioned schema and certificate identities. The tested manifest and certificate identities differ.",
+        "missing_edge": "Transfer and retention decisions consume supplied receipt fields. An end-to-end learning claim requires a checked binding to receiving evidence, a justified closure predicate, and identity correspondence across the two domains."
       }
     },
     "joint_kernel_evidence_path": {
