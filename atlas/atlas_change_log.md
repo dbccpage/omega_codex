@@ -61,6 +61,8 @@ The checkpoint now classifies 804 of 3,360 candidate blob pairs. The report, spi
 
 The checkpoint now classifies 1,110 of 3,360 candidate blob pairs across 1,284 path pairs. The remaining 2,250 await adjudication. The [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#custody-records-review-checks-and-ordered-transport) and the compressed inventory preserve the overlapping PR #118 records.
 
+The checkpoint now classifies 1,389 of 3,360 candidate blob pairs across 1,595 path pairs. The remaining 1,971 await adjudication. The [latest source comparison batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#finite-probe-acquisition-certification-panels-and-genesis-replay) records the scoped four-point probe acquisition and primitive passage checks.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
