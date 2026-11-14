@@ -3913,6 +3913,18 @@
         "WitnessedDifference.LggrISignedBalance"
       ],
       "receipt": "dag/derivations/09_information/der_9113/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIDefectMoments",
+      "namespace": "WitnessedDifference.LggrIDefectMoments.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrITwoRateDashboard"
+      ],
+      "receipt": "dag/derivations/09_information/der_9114/evidence/lean.json"
     }
   ]
 }

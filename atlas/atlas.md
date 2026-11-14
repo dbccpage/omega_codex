@@ -2201,6 +2201,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9111 · LGGR I E7: exact arbitrary-list EGD decomposition](atlas_claim_ledger.md#der-9111) | DERIVED | Information | Yes |
 | [DER-9112 · LGGR I E8: exact arbitrary-list signed defect balance](atlas_claim_ledger.md#der-9112) | DERIVED | Information | Yes |
 | [DER-9113 · LGGR I E9: exact two-rate dashboard counterexample](atlas_claim_ledger.md#der-9113) | DERIVED | Information | Yes |
+| [DER-9114 · LGGR I E10: exact defect moment reconstruction](atlas_claim_ledger.md#der-9114) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2252,3 +2253,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR I E9: exact two-rate dashboard counterexample
 
 [DER-9113](atlas_claim_ledger.md#der-9113) retains the exact ordered clean/cancelling lists and all eight published conclusions. Nine axiom-free declarations reuse the full source proofs and Omega's identical witness in reversed order. Actual Lean/Rust checks compare eight numerical fields for 73 lists before all eight conclusions on 5,329 pairs. Equal normalized rates are asserted at the common positive length-two source witness; empty-list checks concern counts. [Derivation and limits](../dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md).
+
+## LGGR Volume I E10: defect moment reconstruction
+
+[DER-9114](atlas_claim_ledger.md#der-9114) retains the two signed moment identities and both source uniqueness statements for arbitrary finite lists. All four leaf proof terms and the complete root delegation are reused unchanged with constructive E7/E8 dependencies; current Omega moment identities are also explicitly transported. Nine active declarations use only propext and Quot.sound. Guarded Rust recovery is checked against 822 independent partition packets and actual Lean source/Omega execution on 37,449 lists, using the preserved E6 occurrence table. Sample length is required for ZDR; parity and signed bounds are explicit. [Derivation and evidence](../dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md).

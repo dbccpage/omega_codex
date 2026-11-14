@@ -1,0 +1,108 @@
+{
+  "schema": "omega_codex.lggr_e10_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+  "status": "INTEGRATION_CHECKS_PENDING",
+  "scope": "Complete E10 moment reconstruction for arbitrary finite occurrence lists: EGD plus signed sum equals twice PGD, and EGD minus signed sum equals twice NGD. The four original leaf proof terms and complete root delegation are reused unchanged after LF normalization with constructive E7/E8 dependencies; original proofs with their historical dependencies are preserved and replayed separately. A second bridge reuses both current Omega moment identities through exact E1/E2/E6 adapters. Half recovery, source bounds/parity and guarded partition reconstruction are explicit. All nine active declarations use only propext and Quot.sound. Rust rejects length, signed-range and parity violations, handles signed and machine-boundary values, and independently checks 822 integer packets against partition enumeration. Actual Lean source/Omega replay reuses the exact E6 occurrence table on all 37449 lists through length five, preserving multiplicity and both uniqueness conclusions. The bounded census and machine implementation remain separate from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
+  "results": {
+    "lean_census": {
+      "theorems": 9,
+      "axiom_free_theorems": 0,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 4,
+      "whole_leaf_proofs_retained": true,
+      "root_delegation_retained": true,
+      "active_proof_terms_replaced": 0,
+      "earlier_constructive_dependencies_reused": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 5,
+      "axiom_free": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9114/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 5,
+      "ordered_lists": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "signed_moment_classes": 21,
+      "full_partition_classes": 56,
+      "independent_integer_packets": 822,
+      "corrupted_tables_rejected": 14,
+      "actual_lean_execution": true,
+      "shared_fixture_unchanged": true,
+      "record": "dag/derivations/09_information/der_9114/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 16,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 419
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 551,
+      "edges": 1744,
+      "modules": 344,
+      "theorems": 9690
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 551
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9114/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [
+    {
+      "check": "Constructive guard proof census",
+      "detail": "The initial use of automatic arithmetic introduced Classical.choice through division/subtraction preprocessing. Explicit integer division and natural complement lemmas retained the same statements with only propext and Quot.sound.",
+      "log": "e10-census.log"
+    },
+    {
+      "check": "Theorem type export",
+      "detail": "The initial dump used unavailable option pp.width. Replaced it with format.width and enabled pp.all; complete types were exported successfully.",
+      "log": "e10-signatures-initial.log"
+    },
+    {
+      "check": "Atlas ledger completeness",
+      "detail": "The first Atlas validation found the new summary lacked a structured DER-9114 ledger entry. Added the exact DAG statement and complete evidence links before rerunning validation.",
+      "log": "e10-atlas-generate.log"
+    }
+  ],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence."
+}

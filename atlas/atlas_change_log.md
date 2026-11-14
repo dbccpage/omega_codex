@@ -319,3 +319,7 @@ Registered [DER-9112](atlas_claim_ledger.md#der-9112): exact signed balance, ret
 ## 2026-11-14 — LGGR I E9
 
 Registered [DER-9113](atlas_claim_ledger.md#der-9113): exact source lists and five unchanged proofs, full root delegation, complete Omega correspondence, independent Rust profiles and actual Lean pair checks. [Atlas](atlas.md), [ledger](atlas_claim_ledger.md) and [derivation](../dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md) are connected. Publication and previous evidence remain unchanged; no LGGR deletion or remote-main migration closure.
+
+## LGGR Volume I E10: defect moment reconstruction
+
+[DER-9114](atlas_claim_ledger.md#der-9114) retains the two signed moment identities and both source uniqueness statements for arbitrary finite lists. All four leaf proof terms and the complete root delegation are reused unchanged with constructive E7/E8 dependencies; current Omega moment identities are also explicitly transported. Nine active declarations use only propext and Quot.sound. Guarded Rust recovery is checked against 822 independent partition packets and actual Lean source/Omega execution on 37,449 lists, using the preserved E6 occurrence table. Sample length is required for ZDR; parity and signed bounds are explicit. [Derivation and evidence](../dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md).

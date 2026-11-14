@@ -78,3 +78,6 @@ mod lggr_signed_balance;
 
 #[path = "../../src/spine/information/lggr_two_rate_dashboard.rs"]
 mod lggr_two_rate_dashboard;
+
+#[path = "../../src/spine/information/lggr_defect_moments.rs"]
+mod lggr_defect_moments;

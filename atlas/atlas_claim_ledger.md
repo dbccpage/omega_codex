@@ -9191,3 +9191,16 @@ The exact published ordered clean and cancelling lists each have length two, loc
 - [Derivation](../dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md) and [DAG](../dag/derivation_dag.json).
 - [Lean source](../lean4/WitnessedDifference/LggrITwoRateDashboard.lean), [receipt](../dag/derivations/09_information/der_9113/evidence/lean.json), [full types](../dag/derivations/09_information/der_9113/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9113/evidence/source_custody.json).
 - [Exact fixture](../dag/derivations/09_information/der_9113/evidence/fixture.tsv), [Rust checks](../code/rust/src/spine/information/lggr_two_rate_dashboard.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs), [comparison](../dag/derivations/09_information/der_9113/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9113/evidence/validation.json).
+
+<a id="der-9114"></a>
+
+## DER-9114 · LGGR I E10: exact defect moment reconstruction
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+Complete E10 moment reconstruction for arbitrary finite occurrence lists: EGD plus signed sum equals twice PGD, and EGD minus signed sum equals twice NGD. The four original leaf proof terms and complete root delegation are reused unchanged after LF normalization with constructive E7/E8 dependencies; original proofs with their historical dependencies are preserved and replayed separately. A second bridge reuses both current Omega moment identities through exact E1/E2/E6 adapters. Half recovery, source bounds/parity and guarded partition reconstruction are explicit. All nine active declarations use only propext and Quot.sound. Rust rejects length, signed-range and parity violations, handles signed and machine-boundary values, and independently checks 822 integer packets against partition enumeration. Actual Lean source/Omega replay reuses the exact E6 occurrence table on all 37449 lists through length five, preserving multiplicity and both uniqueness conclusions. The bounded census and machine implementation remain separate from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.
+
+- Admission: S0_lean_core_host.
+- [Derivation](../dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md) and [DAG](../dag/derivation_dag.json).
+- [Lean source](../lean4/WitnessedDifference/LggrIDefectMoments.lean), [receipt](../dag/derivations/09_information/der_9114/evidence/lean.json), [full types](../dag/derivations/09_information/der_9114/evidence/theorem_types.txt), [historical replay](../dag/derivations/09_information/der_9114/evidence/LegacyProofAudit.lean) and [custody](../dag/derivations/09_information/der_9114/evidence/source_custody.json).
+- [Rust recovery](../code/rust/src/spine/information/lggr_defect_moments.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs), [shared comparison](../dag/derivations/09_information/der_9110/evidence/comparison.tsv), [execution](../dag/derivations/09_information/der_9114/evidence/numerical_execution.json) and [validation](../dag/derivations/09_information/der_9114/evidence/validation.json).
