@@ -3447,6 +3447,517 @@
     "hypotheses": [
       "Supplied roster, evaluator, scope order, schedule, resource envelope, model and provider. Re-review and evidence identity must be supplied by implementation."
     ],
+    "prior_review_exact_pin_followup": {
+      "evidence_tag": "ran",
+      "scope": "Source audit at the earlier Anomalon pin, with PFP evidence at its unchanged pin. Fresh terminalizer execution uses the three exact Rust files and cached dependencies.",
+      "source_note": "Morning review inputs read from the user attachment. The source line numbers are one-based and anchored in Appendix E.",
+      "attachment_sha256": "4350a4ab2c66064830f42008eb0c8c74d98e5174275fe4e5e055562904f807d6",
+      "git_tool": "git 2.54.0.windows.1",
+      "node_tool": "Node.js 25.3.0",
+      "census": {
+        "pins": {
+          "anomalon": "1a6fad47e632a8e2017834494664c87c485e5d86",
+          "pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "codex": "580fe8588dc1fadb775b9b5ad1c1b2f0d58951a7",
+          "genesis": "217130a61a1c591d42f746f7508ffa27b6f7b03b"
+        },
+        "audit_pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "morning_to_review": [
+          "A\tomega_engine/crates_rs/omega_woland/src/teamwork/finding.rs",
+          "M\tomega_engine/crates_rs/omega_woland/src/teamwork/mod.rs",
+          "M\tomega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md",
+          "A\tomega_engine_woland/config/teamwork_finding_scope_cases_v1.json",
+          "A\tomega_engine_woland/tests/test_teamwork_typed_findings.py",
+          "M\tomega_engine_woland/use_cases/teamwork/brief.py",
+          "A\tomega_engine_woland/use_cases/teamwork/finding.py",
+          "M\tomega_engine_woland/use_cases/teamwork_pfp.py",
+          "M\tomega_engine_woland/use_cases/teamwork_reports.py"
+        ],
+        "prior_teamwork_paths": [
+          "omega_engine/crates_rs/omega_woland/src/teamwork/mod.rs",
+          "omega_engine/crates_rs/omega_woland/src/teamwork/mt19937.rs",
+          "omega_engine/crates_rs/omega_woland/src/teamwork/yardstick.rs"
+        ],
+        "review_teamwork_paths": [
+          "omega_engine/crates_rs/omega_woland/src/teamwork/finding.rs",
+          "omega_engine/crates_rs/omega_woland/src/teamwork/mod.rs",
+          "omega_engine/crates_rs/omega_woland/src/teamwork/mt19937.rs",
+          "omega_engine/crates_rs/omega_woland/src/teamwork/yardstick.rs"
+        ],
+        "gate_rows": [
+          {
+            "id": "PFP-01-HELLA",
+            "index": 1,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/01_hella_cold_syntax.yaml",
+            "line": 57,
+            "blob": "8bf3656eb8feef2f26b620790800241cabb6180e"
+          },
+          {
+            "id": "PFP-02-KOROVIEV",
+            "index": 2,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/02_koroviev_nocebo_plunge.yaml",
+            "line": 58,
+            "blob": "6ca471af61909e9ce90de0534484e9c58cc2cb44"
+          },
+          {
+            "id": "PFP-03-BEGEMOT",
+            "index": 3,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/03_begemot_gauge_break.yaml",
+            "line": 59,
+            "blob": "4d05b5dd92f48488baa38dca687670eaea95f042"
+          },
+          {
+            "id": "PFP-04-AZAZELLO",
+            "index": 4,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/04_azazello_scope_assassin.yaml",
+            "line": 60,
+            "blob": "685df26f872d996dbe86bdb29bb83c14ae7acff9"
+          },
+          {
+            "id": "PFP-05-ABADONNA",
+            "index": 5,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/05_abadonna_terminal_gaze.yaml",
+            "line": 61,
+            "blob": "6a77316188fde7c1670d2bd2516f5ce69d7f8e61"
+          },
+          {
+            "id": "PFP-06-MARGARITA",
+            "index": 6,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/06_margarita_primal_dual.yaml",
+            "line": 62,
+            "blob": "15fb09af6816ab238f1e7af27f22b58e240b5bbd"
+          },
+          {
+            "id": "PFP-07-THE-MASTER",
+            "index": 7,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/07_the_master_manuscript_truth.yaml",
+            "line": 63,
+            "blob": "50a000b1589d3c8e23e85e4ee56afabbcb99093c"
+          },
+          {
+            "id": "PFP-08-BEZDOMNY",
+            "index": 8,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/08_bezdomny_scar_chronicler.yaml",
+            "line": 64,
+            "blob": "acae340570f3027ab8c45916e8ebd7f8f31e1fd9"
+          },
+          {
+            "id": "PFP-09-BENGALSKY",
+            "index": 9,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/09_bengalsky_anti_hype.yaml",
+            "line": 65,
+            "blob": "e8bf0f12cdeefe8af9b7c91d9d079457472fc492"
+          },
+          {
+            "id": "PFP-10-ANNUSHKA",
+            "index": 10,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/10_annushka_oil_spill.yaml",
+            "line": 66,
+            "blob": "502a70b5960b7c57cecee27be37f5c3747a0ddef"
+          },
+          {
+            "id": "PFP-11-STRAVINSKY",
+            "index": 11,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/11_stravinsky_quarantine.yaml",
+            "line": 67,
+            "blob": "2354d4e322353eeb25d42beccd155803cd86c446"
+          },
+          {
+            "id": "PFP-12-PILATE",
+            "index": 12,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/12_pilate_anti_cowardice.yaml",
+            "line": 68,
+            "blob": "a09b521e72e5d03b577380bc186a6d2e37b80c53"
+          },
+          {
+            "id": "PFP-13-WOLAND",
+            "index": 13,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/13_woland_terminal_reality.yaml",
+            "line": 69,
+            "blob": "5a795812cb18ac09642121bbccfaa4ffe38d5772"
+          },
+          {
+            "id": "PFP-14-NATASHA",
+            "index": 14,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/14_natasha_context_transport.yaml",
+            "line": 70,
+            "blob": "a0cdbf76b9e26ac4ce02fb846e026f75ae8ba36b"
+          },
+          {
+            "id": "PFP-15-JEREMY",
+            "index": 15,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/15_jeremy_ground_reality.yaml",
+            "line": 71,
+            "blob": "2d4cf9c75a6702cbc26611e4c05a20aaa8c0b682"
+          },
+          {
+            "id": "PFP-16-LIUDMILA",
+            "index": 16,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/16_liudmila_resilience.yaml",
+            "line": 72,
+            "blob": "990d0084715ef0b359819ed392d135f007cbb3ca"
+          },
+          {
+            "id": "PFP-17-POLINA",
+            "index": 17,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/17_polina_gauge_breaker.yaml",
+            "line": 73,
+            "blob": "bf11fef6ae502f096da1b2ab9fc58f3b100bfdee"
+          },
+          {
+            "id": "PFP-18-YAROSLAVA",
+            "index": 18,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/18_yaroslava_discipline.yaml",
+            "line": 74,
+            "blob": "d93cf3087bcee804f39666efa8babe69ecda4614"
+          },
+          {
+            "id": "PFP-19-LEVY-MATVEI",
+            "index": 19,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/19_levy_matvei_custody.yaml",
+            "line": 75,
+            "blob": "a14a38b5233330086fdbcf0d521fc819172649fb"
+          },
+          {
+            "id": "PFP-20-APHRANIUS",
+            "index": 20,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/20_aphranius_covert_verification.yaml",
+            "line": 76,
+            "blob": "0b4afc44646ca4f7515ddf43e188521ea080c5dc"
+          },
+          {
+            "id": "PFP-21-YESHUA",
+            "index": 21,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/21_yeshua_truth_repair.yaml",
+            "line": 77,
+            "blob": "8b847eab6852ec18ee106651bb4aa7cab7bb9955"
+          },
+          {
+            "id": "PFP-22-RATSLAYER",
+            "index": 22,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/22_ratslayer_hardware_constraint.yaml",
+            "line": 78,
+            "blob": "b5f662567a47c5e29feb9f00bb59ff8e0291b82f"
+          },
+          {
+            "id": "PFP-EMP-GATE-001",
+            "index": 23,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/01_token_amortization_gate.yaml",
+            "line": 79,
+            "blob": "84707dc9c850ecd6de309d6ea9ef013513ec7352"
+          },
+          {
+            "id": "PFP-EMP-GATE-002",
+            "index": 24,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/02_injection_containment_gate.yaml",
+            "line": 80,
+            "blob": "e1ab1402095e86a9951837ee32bfe8ebcd2f88ba"
+          },
+          {
+            "id": "PFP-EMP-GATE-003",
+            "index": 25,
+            "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/03_egraph_preservation_gate.yaml",
+            "line": 81,
+            "blob": "9dc831340eb3e4039d571c571ae7b75f6aa5ec94"
+          }
+        ],
+        "references": {
+          "gates": {
+            "repo": "anomalon",
+            "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+            "path": "omega_engine/crates_rs/omega_woland/src/primary_gates.rs",
+            "line": 57,
+            "blob": "9954fd8e7f900733e3d5d2e349473faf84567ae1"
+          },
+          "dispatch": {
+            "repo": "anomalon",
+            "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+            "path": "omega_engine_woland/use_cases/teamwork/verdict.py",
+            "line": 160,
+            "blob": "ffe233c74daa0f4dfa9fc0d182072cf4156af393"
+          },
+          "relay": {
+            "repo": "anomalon",
+            "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+            "path": "omega_engine_pfp/documentation/pfp_workflows.md",
+            "line": 119,
+            "blob": "01f8f6a617cb2989363c274de7ea183ad633ca5a"
+          },
+          "relayStates": [
+            {
+              "repo": "anomalon",
+              "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+              "path": "omega_engine_pfp/documentation/pfp_workflows.md",
+              "line": 103,
+              "blob": "01f8f6a617cb2989363c274de7ea183ad633ca5a"
+            },
+            {
+              "repo": "anomalon",
+              "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+              "path": "omega_engine_pfp/documentation/pfp_workflows.md",
+              "line": 104,
+              "blob": "01f8f6a617cb2989363c274de7ea183ad633ca5a"
+            },
+            {
+              "repo": "anomalon",
+              "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+              "path": "omega_engine_pfp/documentation/pfp_workflows.md",
+              "line": 105,
+              "blob": "01f8f6a617cb2989363c274de7ea183ad633ca5a"
+            },
+            {
+              "repo": "anomalon",
+              "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+              "path": "omega_engine_pfp/documentation/pfp_workflows.md",
+              "line": 106,
+              "blob": "01f8f6a617cb2989363c274de7ea183ad633ca5a"
+            },
+            {
+              "repo": "anomalon",
+              "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+              "path": "omega_engine_pfp/documentation/pfp_workflows.md",
+              "line": 107,
+              "blob": "01f8f6a617cb2989363c274de7ea183ad633ca5a"
+            }
+          ],
+          "relayReport": {
+            "repo": "anomalon",
+            "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+            "path": "omega_engine_pfp/documentation/pfp_workflows.md",
+            "line": 154,
+            "blob": "01f8f6a617cb2989363c274de7ea183ad633ca5a"
+          },
+          "journal": {
+            "repo": "anomalon",
+            "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+            "path": "omega_engine/crates_rs/omega_prompt_civilization/src/record.rs",
+            "line": 909,
+            "blob": "fa8e6cd07e30b4ab395ab3d4d855eb18ae0ae071"
+          },
+          "host": {
+            "repo": "anomalon",
+            "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+            "path": "omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md",
+            "line": 71,
+            "blob": "3d9c9aae06d2ae0b006ce7d10e6b2a5605be93ff"
+          },
+          "manifest": {
+            "repo": "pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/README.md",
+            "line": 112,
+            "blob": "1ea96b6347b3d8236db5d3e498809fe06f810158"
+          },
+          "repeats": {
+            "repo": "pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/README.md",
+            "line": 113,
+            "blob": "1ea96b6347b3d8236db5d3e498809fe06f810158"
+          },
+          "zero": {
+            "repo": "pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/README.md",
+            "line": 49,
+            "blob": "1ea96b6347b3d8236db5d3e498809fe06f810158"
+          },
+          "rustTerminalizer": {
+            "repo": "anomalon",
+            "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+            "path": "omega_engine/crates_rs/omega_terminalizers/src/pointed_classifier.rs",
+            "line": 27,
+            "blob": "bf0dab3f13915790ba770dcc4fde3ec76d294521"
+          }
+        },
+        "history": [
+          {
+            "topic": "typed_workflow_and_relay",
+            "rev": "29db3b20124edcb6184355d1b7fbd83675939941",
+            "subject": "Type WF1-WF5 end to end and run them live through the relay (#1637)",
+            "ancestor_at_morning_pin": true
+          },
+          {
+            "topic": "typed_check_gate",
+            "rev": "de61bbcdba78184d544fbd018ace95eb0325a648",
+            "subject": "Woland: host check decides from a typed receipt and may run an hour; three main reds fixed (#1635)",
+            "ancestor_at_morning_pin": true
+          },
+          {
+            "topic": "host_decides",
+            "rev": "dd141a42399878efd1ca3a932607692bdccfd0e4",
+            "subject": "Woland teamwork: the checker decides the verdict, seat association, CHECK_PASSED rename, handed-over fixes (#1628)",
+            "ancestor_at_morning_pin": true
+          },
+          {
+            "topic": "journal_anchor",
+            "rev": "cdbd787a9f011d6e3391db12a04d3c9e5436e8a5",
+            "subject": "feat(pciv): independently anchored journal head detects deleted tail records (#1627)",
+            "ancestor_at_morning_pin": true
+          }
+        ],
+        "wf_dated_report": {
+          "relay_admitted": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "task_accepted": [
+            1,
+            4,
+            5
+          ],
+          "task_refused": [
+            2,
+            3
+          ]
+        },
+        "exact_case_git_grep_omega_codex": [
+          "omega_engine/crates_rs/omega_contracts/evidence/EvidenceExport.lean",
+          "omega_engine/crates_rs/omega_contracts/evidence/injections.md",
+          "omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md",
+          "omega_engine/crates_rs/omega_symbol_game/context/observation_cost.codex_pin.json",
+          "omega_engine/crates_rs/tests/omega_contracts/source_bindings.rs",
+          "omega_engine/crates_rs/tests/omega_number_theory/fixtures/README.md",
+          "omega_engine/crates_rs/tests/omega_wdp/primitives/fixtures/README.md",
+          "omega_engine/evidence/observation_cost_pilot.obl04_record.json",
+          "omega_engine/evidence/priced_observation_lean/Obl04Eval.lean",
+          "omega_engine/evidence/priced_observation_lean/PricedObservation.lean",
+          "omega_engine/evidence/priced_observation_lean/lakefile.toml",
+          "omega_engine/evidence/priced_observation_lean/priced_observation.lean_pin.json",
+          "omega_engine/ideas/obstruction_transfer_ideas.md",
+          "omega_engine_applications/anomalon_web/lib/context/fixtures/codex_pin.json",
+          "omega_engine_applications/anomalon_web/lib/context/fixtures/obl04_record.json",
+          "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/context_observation_cost.contract.yaml",
+          "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_symbol_game/wdp_observation.contract.yaml",
+          "omega_engine_governance/contracts/contract_canonical_definitions/rust/omega_wdp/observation_cost.contract.yaml",
+          "omega_engine_library/library_master.yaml",
+          "omega_engine_pfp/tests/test_finite_gauge_workbench.py",
+          "omega_engine_ppo/architecture_review/19_review_toc_and_grade.md",
+          "omega_engine_ppo/architecture_review/21_normal_form_inventory_and_quotient_laws.md",
+          "omega_engine_ppo/architecture_review/23_cross_language_conformance.md",
+          "omega_engine_ppo/architecture_review/25_system_mathematical_synthesis.md",
+          "omega_engine_ppo/architecture_review/51_pfp_runtime_and_prompt_review.md",
+          "omega_engine_ppo/architecture_review/architecture_summary.md",
+          "omega_engine_ppo/architecture_review/ontology_and_provenance.md",
+          "omega_engine_ppo/architecture_review/review_2026_11_02/01_core_rust.md",
+          "omega_engine_ppo/architecture_review/review_2026_11_02/02_pfp.md",
+          "omega_engine_ppo/architecture_review/review_2026_11_02/07_formal_mathematics.md",
+          "omega_engine_ppo/architecture_review/review_2026_11_02/08_library_research.md",
+          "omega_engine_ppo/architecture_review/review_2026_11_02/10_planning_evidence.md",
+          "omega_engine_ppo/architecture_review/review_2026_11_02/13_documentation_prose.md",
+          "omega_engine_ppo/architecture_review/review_2026_11_02/review_scope.json",
+          "omega_engine_ppo/plans/budgeted_solve/observation_cost_pilot.md",
+          "omega_engine_ppo/plans/delivery_ops/retirements.md",
+          "omega_engine_ppo/plans/epics/epic_relevance_5_prior_art.yaml",
+          "omega_engine_ppo/plans/epics/oeanomalon/epic_oe_anomalon_005_destranding_and_retirement_plan.md",
+          "omega_engine_ppo/plans/epics/plan_anomalon_councils_engine_integration.md",
+          "omega_engine_ppo/plans/germane_plans_index.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/BRIEF.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/adversarial_pass.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/all_rows.json",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/batch_01.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/batch_07.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/batch_08.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/batch_10.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/checkpoint.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/codex_slice_c_observation_cost.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/codex_slice_proposals.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/critique.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/decisions.json",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/decisions.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/schedule.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/sprint_plan.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/synthesis.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/tickets.json",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/tickets.md",
+          "omega_engine_ppo/plans/germane_review_2026_11_10/traceability_baseline.json",
+          "omega_engine_ppo/plans/papers_codex/codex_bound.md"
+        ],
+        "literal_pilot_paths": [],
+        "terminalizer": {
+          "scope": [
+            "omega_engine/crates_rs/omega_terminalizers/src/lib.rs",
+            "omega_engine/crates_rs/omega_terminalizers/src/pointed_classifier.rs"
+          ],
+          "classifier_lines": 203,
+          "classifier_nonblank": 180,
+          "classifier_test_attributes": 6
+        }
+      },
+      "rust": {
+        "tool": "rustc 1.99.0 (b940084d7 2026-09-28)",
+        "sources": [
+          {
+            "path": "omega_engine/crates_rs/omega_terminalizers/src/lib.rs",
+            "blob": "773e84a8baa7c393bc5f9522e7d50ac9c0fd7fe9",
+            "sha256": "579fec331a451c7f4c2c5b31a3c367ab0870d88ed43aad888c087fe179a42788",
+            "lines": 96,
+            "nonblank": 81,
+            "tests": 2
+          },
+          {
+            "path": "omega_engine/crates_rs/omega_terminalizers/src/pointed_classifier.rs",
+            "blob": "bf0dab3f13915790ba770dcc4fde3ec76d294521",
+            "sha256": "367598a9d44f8527756bb58ec325a6128484d27b4123dd4c3e3b7f357369b1b9",
+            "lines": 203,
+            "nonblank": 180,
+            "tests": 6
+          },
+          {
+            "path": "omega_engine/crates_rs/tests/omega_terminalizers/descent_integration.rs",
+            "blob": "44b6307c3ea94f419a8d42a3885d1df10b6097ad",
+            "sha256": "e8a979a7e61d8aac7f36ab18e0954098498304aea6fc25f0339ff872cc4dab17",
+            "lines": 122,
+            "nonblank": 109,
+            "tests": 2
+          }
+        ],
+        "unit_tests_passed": 8,
+        "integration_tests_passed": 2,
+        "output": [
+          "",
+          "running 8 tests",
+          "........",
+          "test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "",
+          "",
+          "running 2 tests",
+          "..",
+          "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ],
+        "commands": [
+          [
+            "rustc --edition=2021 --test --crate-name omega_terminalizers -C debuginfo=0 -L dependency=DEPS --extern serde=SERDE --extern thiserror=THISERROR lib.rs -o terminalizer_unit.exe",
+            0
+          ],
+          [
+            "rustc --edition=2021 --crate-type rlib --crate-name omega_terminalizers -C debuginfo=0 -L dependency=DEPS --extern serde=SERDE --extern thiserror=THISERROR lib.rs -o libomega_terminalizers.rlib",
+            0
+          ],
+          [
+            "rustc --edition=2021 --test -C debuginfo=0 -L dependency=DEPS --extern omega_terminalizers=libomega_terminalizers.rlib descent_integration.rs -o terminalizer_integration.exe",
+            0
+          ],
+          [
+            "terminalizer_unit.exe --quiet",
+            0
+          ],
+          [
+            "terminalizer_integration.exe --quiet",
+            0
+          ]
+        ],
+        "cached_dependency_names": [
+          "libserde-77e67feaf63b7b3d.rlib",
+          "libthiserror-7e3ec5fce9cee4b5.rlib"
+        ]
+      },
+      "exact_phrase_search": "git grep -I -l -F -z omega_codex 1a6fad47e632a8e2017834494664c87c485e5d86 --",
+      "remaining": "The five relay outcomes are preserved statements in dated repository documentation. The current review did not replay a provider call. The original paired pilot logs were not located by the bounded tracked-path search."
+    },
     "preregistration_planning": {
       "alpha": "1/80",
       "threshold_note": "One exact sign test and observed margin. Other guards, cost and joint comparisons are excluded.",
