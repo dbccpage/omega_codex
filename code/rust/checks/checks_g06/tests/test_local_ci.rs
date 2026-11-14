@@ -649,14 +649,14 @@ fn list_of(gate: &[(String, Toml)], key: &str) -> Vec<String> {
     }
 }
 
-/// Required gates cover workspace builds, Fisher compilation, and S1/S2 execution.
+/// Required gates cover workspace builds, Fisher compilation, and S1/S2/S3 execution.
 #[test]
 fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let gates = load_gates();
     let required: Vec<&Vec<(String, Toml)>> = gates.iter().filter(|g| text_of(g, "disposition") == "REQUIRED").collect();
     let mut ids: Vec<String> = required.iter().map(|g| text_of(g, "id")).collect();
     ids.sort();
-    assert_eq!(ids, ["autop_s1", "autop_s2", "lean_build", "rust_build", "rust_fisher_check_tests_build"]);
+    assert_eq!(ids, ["atpu_s4", "atpu_s4_firmware", "autop_s1", "autop_s2", "autop_s3", "lean_build", "rust_build", "rust_fisher_check_tests_build"]);
     let by_id = |id: &str| *required.iter().find(|g| text_of(g, "id") == id).unwrap();
     assert_eq!(
         list_of(by_id("rust_build"), "run").join(" "),
@@ -686,6 +686,16 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     for path in ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "ci/gates.toml"] {
         assert!(list_of(s2, "paths").contains(&path.to_string()), "unwatched S2 dependency: {path}");
     }
+    let s3 = by_id("autop_s3");
+    assert_eq!(list_of(s3, "run").join(" "),
+        "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1");
+    for path in ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "ci/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "research/products/2026-11-13_omega_products/s3/**"] {
+        assert!(list_of(s3, "paths").contains(&path.to_string()), "unwatched S3 dependency: {path}");
+    }
+    assert!(list_of(by_id("lean_build"), "paths").contains(&"code/rust/autop_s2/lean/**".to_string()));
+    assert!(list_of(by_id("lean_build"), "paths").contains(&"code/rust/atpu_c5/lean/**".to_string()));
+    assert_eq!(list_of(by_id("atpu_s4"), "run").join(" "), "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1");
+    assert_eq!(list_of(by_id("atpu_s4_firmware"), "run").join(" "), "cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release");
 }
 
 #[test]

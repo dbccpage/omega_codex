@@ -31,6 +31,8 @@ defaultTargets = [
   "PricedObservation",
   # AutoP S1: compile the finite executable census in the normal Lean gate.
   "AutoPHiddenChordCensus",
+  "AutoPFiniteCore",
+  "AtpuC5Circuit",
   # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
   "InterpreterVerdict",
   # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
@@ -50,6 +52,27 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "AutoPHiddenChordCensus"
 srcDir = "lean4"
+
+[[lean_lib]]
+name = "AutoPFiniteCore"
+srcDir = "code/rust/autop_s2/lean"
+roots = ["AutoPFinite.Values", "AutoPFinite.Relations", "AutoPFinite.Core", "AutoPFinite.Boundary", "AutoPFinite.Semantics", "AutoPFiniteCore"]
+
+[[lean_lib]]
+name = "AtpuC5Circuit"
+srcDir = "code/rust/atpu_c5/lean"
+
+[[lean_exe]]
+name = "AtpuC5Census"
+root = "AtpuC5Census"
+srcDir = "code/rust/atpu_c5/lean"
+
+# Test transport uses Lean's JSON implementation; it is outside the proof library.
+# The S3 gate builds +AutoPFiniteCensus:olean and runs it with `lean --run`.
+[[lean_exe]]
+name = "AutoPFiniteCensus"
+root = "AutoPFiniteCensus"
+srcDir = "code/rust/autop_s2/lean"
 
 [[lean_lib]]
 name = "MirrorNonIdentification"
@@ -319,6 +342,8 @@ roots = [
   "WitnessedDifference.ObserverCoverage",
   "WitnessedDifference.AdaptiveQueryBudget",
   "WitnessedDifference.FiberMinimaxAcceptor",
+  "WitnessedDifference.WolandFinalCandidate",
+  "WitnessedDifference.WolandAcceptanceSuccessor",
   "WitnessedDifference.SignedGraphBalance",
   "WitnessedDifference.InvolutionCancellation",
   "WitnessedDifference.DetectorAdmissionLemmas",

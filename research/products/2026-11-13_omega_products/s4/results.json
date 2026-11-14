@@ -1,0 +1,796 @@
+{
+  "schema": "omega.atpu.s4.results.v1",
+  "recorded_utc": "2026-11-14T06:32:22.6701331+00:00",
+  "verified_code_commit": "2582f905610963b49b5b377adfa6905de4a457df",
+  "base_commit": "3a876b9ec4842614933755db68495a88b5dbe8f2",
+  "status": "software verified; physical acceptance pending",
+  "platform": "Windows x86_64",
+  "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "lean": "4.33.0",
+  "commands": [
+    {
+      "name": "rust_fmt",
+      "executable": "cargo",
+      "arguments": [
+        "fmt",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "-p",
+        "omega_atpu_c5_protocol",
+        "-p",
+        "omega_atpu_c5_firmware",
+        "-p",
+        "omega_autop_s2",
+        "--",
+        "--check"
+      ],
+      "started_utc": "2026-11-14T01:29:31.1586709-05:00",
+      "completed_utc": "2026-11-14T01:29:31.6453475-05:00",
+      "elapsed_seconds": 0.488,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "70969028f4c72ed04f5b75546f916740f72834dd4950ef5d7cd1da2ed32d316a",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/rust_fmt.log",
+      "log_bytes": 50,
+      "environment": {}
+    },
+    {
+      "name": "rust_build",
+      "executable": "cargo",
+      "arguments": [
+        "build",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--workspace"
+      ],
+      "started_utc": "2026-11-14T01:20:50.5498034-05:00",
+      "completed_utc": "2026-11-14T01:20:54.2765501-05:00",
+      "elapsed_seconds": 3.731,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "5e7394162d68b0b3b6e573f66f168396a2de638f9cba5eed0dc2e4ad0e5b87c2",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/rust_build.log",
+      "log_bytes": 714,
+      "environment": {}
+    },
+    {
+      "name": "rust_workspace",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--workspace",
+        "--no-fail-fast"
+      ],
+      "started_utc": "2026-11-14T01:20:54.4375901-05:00",
+      "completed_utc": "2026-11-14T01:27:39.9239564-05:00",
+      "elapsed_seconds": 405.486,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "05703891805991eae3662abe76634626ef9ae1893f698385bfcd70b8bd1a1be4",
+      "test_counts": {
+        "passed": 3524,
+        "failed": 0,
+        "ignored": 11
+      },
+      "ignored_tests": [
+        "test gated_execution::test_audit_gate_state_matches_the_receipts_on_disk ... ignored, fails until the DAG check lists, the gated receipts and the audit are regenerated for the Rust checks",
+        "test mutations_fail_at_the_mutated_statement ... ignored, compiles 42 Lean mutants (several minutes); needs OMEGA_TEST_LEAN_MUTATIONS=1",
+        "test lean_classifier_matches_direct_baseline ... ignored, requires the scoped Lean build and lake on PATH",
+        "test lean_hidden_chord_minima_match_direct_baseline ... ignored, requires the scoped Lean build and lake on PATH",
+        "test lean_priced_hidden_chord_matches_adaptive_search ... ignored, requires the scoped Lean build and lake on PATH",
+        "test lean_matches_rust_on_every_observer_row ... ignored, requires the pinned Lake/Lean toolchain",
+        "test real_lean_circuit_census_and_source_bound_theorems ... ignored, requires pinned Lean; required atpu_s4 gate explicitly enables this",
+        "test lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices ... ignored, requires pinned lake/Lean; the required autop_s1 gate enables this",
+        "test lean_core_conformance_and_boundary_corpus ... ignored, requires pinned Lean; required autop_s3 gate enables this and builds its scoped target",
+        "test spine::information::lggr_five_trace::tests::b2_exact_lean_rust_comparison ... ignored, explicit real-Lean comparison; requires pinned Lean toolchain",
+        "test information::lggr_five_trace::tests::b2_exact_lean_rust_comparison ... ignored, explicit real-Lean comparison; requires pinned Lean toolchain"
+      ],
+      "log_path": ".lake/s4/final/rust_workspace.log",
+      "log_bytes": 302997,
+      "environment": {}
+    },
+    {
+      "name": "lean_full",
+      "executable": "lake",
+      "arguments": [
+        "build"
+      ],
+      "started_utc": "2026-11-14T01:19:18.5027282-05:00",
+      "completed_utc": "2026-11-14T01:19:19.7928053-05:00",
+      "elapsed_seconds": 1.296,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "929adb71a444af2fa11b8710a581151fb1f6133057dae809f9f653e3e5f20186",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/lean_full.log",
+      "log_bytes": 109373,
+      "environment": {}
+    },
+    {
+      "name": "autop_s1",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s1",
+        "--",
+        "--include-ignored"
+      ],
+      "started_utc": "2026-11-14T01:24:12.4783047-05:00",
+      "completed_utc": "2026-11-14T01:24:27.6319401-05:00",
+      "elapsed_seconds": 15.159,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "0a27cf185738d26b254ac49d8a4d87cee8357931c453744f728118c6b6ceaeb1",
+      "test_counts": {
+        "passed": 15,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/autop_s1.log",
+      "log_bytes": 2480,
+      "environment": {}
+    },
+    {
+      "name": "autop_s2",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2"
+      ],
+      "started_utc": "2026-11-14T01:24:27.77711-05:00",
+      "completed_utc": "2026-11-14T01:25:23.1257123-05:00",
+      "elapsed_seconds": 55.349,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "c869f34a9f47888aa2d3e4adb594e874972d43523ef6f728bfabe292d429004a",
+      "test_counts": {
+        "passed": 25,
+        "failed": 0,
+        "ignored": 1
+      },
+      "ignored_tests": [
+        "test lean_core_conformance_and_boundary_corpus ... ignored, requires pinned Lean; required autop_s3 gate enables this and builds its scoped target"
+      ],
+      "log_path": ".lake/s4/final/autop_s2.log",
+      "log_bytes": 3800,
+      "environment": {}
+    },
+    {
+      "name": "autop_s3",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "--test",
+        "s3_conformance",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T01:25:23.1657107-05:00",
+      "completed_utc": "2026-11-14T01:26:13.032018-05:00",
+      "elapsed_seconds": 49.866,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "61ea080bd62604e0424ccf3f022fbe0906eaa118a452aa00b827b251adfcdca2",
+      "test_counts": {
+        "passed": 3,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/autop_s3.log",
+      "log_bytes": 515,
+      "environment": {}
+    },
+    {
+      "name": "atpu_s4_final",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T01:28:16.7462657-05:00",
+      "completed_utc": "2026-11-14T01:28:23.145566-05:00",
+      "elapsed_seconds": 6.399,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "3f5cb58bce24654fd255cdaad57ecd68a4bd8c7f85c34ef5144970f5fe8141c1",
+      "test_counts": {
+        "passed": 12,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/atpu_s4_final.log",
+      "log_bytes": 2374,
+      "environment": {}
+    },
+    {
+      "name": "firmware_fresh",
+      "executable": "cargo",
+      "arguments": [
+        "build",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5_firmware",
+        "--features",
+        "device",
+        "--target",
+        "thumbv8m.main-none-eabihf",
+        "--release",
+        "--target-dir",
+        ".lake/s4/firmware-target"
+      ],
+      "started_utc": "2026-11-14T01:17:34.6433752-05:00",
+      "completed_utc": "2026-11-14T01:19:13.242577-05:00",
+      "elapsed_seconds": 98.618,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "43098d979558247c0ce7459f04250fb257632276f66be292b667b213cd0ee52d",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/firmware_fresh.log",
+      "log_bytes": 4122,
+      "environment": {}
+    },
+    {
+      "name": "fisher_compile",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "-p",
+        "checks_g09",
+        "--test",
+        "test_check_discrete_fisher",
+        "--test",
+        "test_discrete_fisher_mutations",
+        "--no-run"
+      ],
+      "started_utc": "2026-11-14T01:28:23.1525025-05:00",
+      "completed_utc": "2026-11-14T01:28:23.7753112-05:00",
+      "elapsed_seconds": 0.623,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "6374649a6fc494dc7555ce9a2508ffe2733c37e964c1af0556a01b4091451d99",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/fisher_compile.log",
+      "log_bytes": 780,
+      "environment": {}
+    },
+    {
+      "name": "c5_rust_lean",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g08",
+        "--test",
+        "test_editable_chord_square",
+        "--",
+        "--include-ignored"
+      ],
+      "started_utc": "2026-11-14T01:28:23.7798034-05:00",
+      "completed_utc": "2026-11-14T01:28:28.7241248-05:00",
+      "elapsed_seconds": 4.944,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "f8c872e694c1dbf6a0533ec627fe3bef16f802ff4af865da91eae290cab4a7b1",
+      "test_counts": {
+        "passed": 10,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/c5_rust_lean.log",
+      "log_bytes": 1026,
+      "environment": {}
+    },
+    {
+      "name": "live_axiom_census",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "--test",
+        "test_check_environment_axiom_census"
+      ],
+      "started_utc": "2026-11-14T01:25:02.7544087-05:00",
+      "completed_utc": "2026-11-14T01:25:31.1895662-05:00",
+      "elapsed_seconds": 28.439,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "e88509f595104ea6973af0c09a0957d076c1a7e7764f2ddb7c2cb4e5a3be1aac",
+      "test_counts": {
+        "passed": 14,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/live_axiom_census.log",
+      "log_bytes": 1377,
+      "environment": {
+        "OMEGA_TEST_AXIOM_CENSUS": "1"
+      }
+    },
+    {
+      "name": "receipt_EditableChordSquare",
+      "executable": "cargo",
+      "arguments": [
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "WitnessedDifference.EditableChordSquare",
+        "--verify-receipt"
+      ],
+      "started_utc": "2026-11-14T01:25:50.5235505-05:00",
+      "completed_utc": "2026-11-14T01:25:56.5140689-05:00",
+      "elapsed_seconds": 5.996,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "ec03f1e548c973993e2fa75d5b50876d992ea0b0f7612964be955c47483a6358",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/receipt_EditableChordSquare.log",
+      "log_bytes": 2468,
+      "environment": {}
+    },
+    {
+      "name": "receipt_HiddenChordSquare",
+      "executable": "cargo",
+      "arguments": [
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "WitnessedDifference.HiddenChordSquare",
+        "--verify-receipt"
+      ],
+      "started_utc": "2026-11-14T01:25:56.6447336-05:00",
+      "completed_utc": "2026-11-14T01:25:59.5976595-05:00",
+      "elapsed_seconds": 2.953,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "d92206d62e11c2ef38c5d9f694f600a5527b991b7e3ba50f241878ace568f37d",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/receipt_HiddenChordSquare.log",
+      "log_bytes": 2339,
+      "environment": {}
+    },
+    {
+      "name": "receipt_PricedHiddenChordSquare",
+      "executable": "cargo",
+      "arguments": [
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "WitnessedDifference.PricedHiddenChordSquare",
+        "--verify-receipt"
+      ],
+      "started_utc": "2026-11-14T01:25:59.6147442-05:00",
+      "completed_utc": "2026-11-14T01:26:02.1304624-05:00",
+      "elapsed_seconds": 2.516,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "2b40b554fa51e1e26c4484603f0d1bfbae3fa32991d26ce0638d82e7d86d916e",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/receipt_PricedHiddenChordSquare.log",
+      "log_bytes": 3051,
+      "environment": {}
+    },
+    {
+      "name": "lean_fresh_scoped",
+      "executable": "lake",
+      "arguments": [
+        "-f",
+        ".lake/s4/lean-fresh/lakefile.toml",
+        "--no-cache",
+        "build",
+        "+AtpuC5Circuit:olean",
+        "+AtpuC5Census:olean"
+      ],
+      "started_utc": "2026-11-14T01:20:50.4107979-05:00",
+      "completed_utc": "2026-11-14T01:21:28.7881111-05:00",
+      "elapsed_seconds": 38.38,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "5b8a0576b2d4c7d529c34f8876c7932d3223833788caabb4e3328ba6658d08d8",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/lean_fresh_scoped.log",
+      "log_bytes": 381,
+      "environment": {}
+    },
+    {
+      "name": "lean_fresh_census",
+      "executable": "lake",
+      "arguments": [
+        "-f",
+        ".lake/s4/lean-fresh/lakefile.toml",
+        "env",
+        "lean",
+        "--run",
+        "code/rust/atpu_c5/lean/AtpuC5Census.lean"
+      ],
+      "started_utc": "2026-11-14T01:23:00.26969-05:00",
+      "completed_utc": "2026-11-14T01:23:04.3158703-05:00",
+      "elapsed_seconds": 4.05,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "a17c48b55b666afb5c16b729748a0cfa2c08b4d24d2933cfd383eca6519613aa",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/lean_fresh_census.log",
+      "log_bytes": 4992,
+      "environment": {}
+    },
+    {
+      "name": "uf2_convert",
+      "executable": ".lake/s4/picotool-2.3.1/picotool/picotool.exe",
+      "arguments": [
+        "uf2",
+        "convert",
+        ".lake/s4/firmware-target/thumbv8m.main-none-eabihf/release/atpu-c5-firmware",
+        "-t",
+        "elf",
+        "research/products/2026-11-13_omega_products/s4/firmware/atpu-c5.uf2",
+        "-t",
+        "uf2"
+      ],
+      "started_utc": "2026-11-14T01:21:37.2225731-05:00",
+      "completed_utc": "2026-11-14T01:21:37.4554718-05:00",
+      "elapsed_seconds": 0.237,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/uf2_convert.log",
+      "log_bytes": 0,
+      "environment": {}
+    },
+    {
+      "name": "uf2_info",
+      "executable": ".lake/s4/picotool-2.3.1/picotool/picotool.exe",
+      "arguments": [
+        "info",
+        "-a",
+        "research/products/2026-11-13_omega_products/s4/firmware/atpu-c5.uf2",
+        "-t",
+        "uf2"
+      ],
+      "started_utc": "2026-11-14T01:21:37.6208188-05:00",
+      "completed_utc": "2026-11-14T01:21:37.7400227-05:00",
+      "elapsed_seconds": 0.119,
+      "exit_code": 0,
+      "record_receipts": false,
+      "log_sha256": "740f2cfa7146449e2ec01523998fa3e6f1a5febb9b77beb1463a3fad3cd80e43",
+      "test_counts": {
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/uf2_info.log",
+      "log_bytes": 467,
+      "environment": {}
+    }
+  ],
+  "receipt_recording": [
+    {
+      "name": "s3_regression_record",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "--test",
+        "s3_conformance",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T01:19:18.6400157-05:00",
+      "completed_utc": "2026-11-14T01:20:30.7511421-05:00",
+      "elapsed_seconds": 72.115,
+      "exit_code": 0,
+      "record_receipts": true,
+      "log_sha256": "d3dbcb4a441b3f892975ee2ebe2a6e829b11fbbb7b72785f4b976042ce32f388",
+      "test_counts": {
+        "passed": 3,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/s3_regression_record.log",
+      "log_bytes": 612,
+      "environment": {
+        "OMEGA_S4_RECORD_RECEIPTS": "1"
+      }
+    },
+    {
+      "name": "s4_record_stable",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T01:28:07.1732482-05:00",
+      "completed_utc": "2026-11-14T01:28:16.6765875-05:00",
+      "elapsed_seconds": 9.505,
+      "exit_code": 0,
+      "record_receipts": true,
+      "log_sha256": "5f649aa92cb9bcec1961cb2c15edfec9383823691ecc30d93b7333a850fae708",
+      "test_counts": {
+        "passed": 12,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/s4_record_stable.log",
+      "log_bytes": 2469,
+      "environment": {
+        "OMEGA_S4_RECORD_RECEIPTS": "1"
+      }
+    }
+  ],
+  "development_attempts": [
+    {
+      "name": "s4_record",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T01:17:29.9945846-05:00",
+      "completed_utc": "2026-11-14T01:18:21.811702-05:00",
+      "elapsed_seconds": 51.833,
+      "exit_code": 0,
+      "record_receipts": true,
+      "log_sha256": "bd28882b1a21613dfc8e319866a750dd804f36a3e7eeb2efad3a6c113474b8de",
+      "test_counts": {
+        "passed": 12,
+        "failed": 0,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/s4_record.log",
+      "log_bytes": 2470,
+      "environment": {
+        "OMEGA_S4_RECORD_RECEIPTS": "1"
+      }
+    },
+    {
+      "name": "atpu_s4",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T01:26:13.0447635-05:00",
+      "completed_utc": "2026-11-14T01:26:19.3731066-05:00",
+      "elapsed_seconds": 6.328,
+      "exit_code": 101,
+      "record_receipts": false,
+      "log_sha256": "09934af09d1c906f077093eb59c6d6771637f7c2347fbec551ed382d1874d472",
+      "test_counts": {
+        "passed": 7,
+        "failed": 1,
+        "ignored": 0
+      },
+      "ignored_tests": [],
+      "log_path": ".lake/s4/final/atpu_s4.log",
+      "log_bytes": 17768,
+      "environment": {}
+    }
+  ],
+  "correction": "The first normal S4 receipt comparison included a temporary path from an unused-NC Lean warning. Exact declaration extraction is now delimited by markers; a new S4 receipt and normal no-record gate both pass. No historical receipt was changed.",
+  "workspace_validation_note": "The full workspace run preceded the final correction confined to the ignored Lean audit test. The complete S4 gate subsequently recompiled and executed the final test source, with and without receipt recording. Production software and firmware were unchanged by that correction.",
+  "workspace_test_counts": {
+    "passed": 3524,
+    "failed": 0,
+    "ignored": 11
+  },
+  "optional_checks_note": "Cargo counts include default-environment opt-in tests that return early. The explicitly enabled Lean comparisons and live census are listed separately; other optional mutation suites were not enabled.",
+  "circuit": {
+    "census_rows": 512,
+    "authored_theorems": 7,
+    "generated_netlist_theorems": 1,
+    "semantic_netlist_mutants": 3,
+    "authored_axioms": {
+      "propext_only": 1,
+      "propext_and_Quot_sound": 1,
+      "none": 5
+    },
+    "generated_theorem_axioms": []
+  },
+  "protocol_host": {
+    "synthetic_bench_trials": 1024,
+    "unique_inputs_per_sweep": 512,
+    "zero_residual_pairs_per_sweep": 16,
+    "flat_face_pairs_per_sweep": 128,
+    "synthetic_manual_cases": 2,
+    "reply_fault_variants": 16,
+    "pre_observation_context_mutations": 7,
+    "single_bit_frame_corruptions": 1024,
+    "packet_split_positions": 127,
+    "malformed_cross_mode_command_cases": 7,
+    "physical_measurements": 0
+  },
+  "firmware": {
+    "uf2_sha256": "d14c8d7ac9e363da45e5931ffcefe1d1ec2ad16f8931de6748e30f6791e27a23",
+    "uf2_bytes": 69632,
+    "fingerprint": "cfc95c2a405f279e1b6552cd2f0c8ee47dbfea9bc88f8da1026881677737ebec",
+    "fresh_cross_build": true,
+    "picotool_file_recognition": "RP2350 ARM Secure; extra security not enabled",
+    "flashed": false
+  },
+  "proof_receipts": [
+    "circuit_lean_receipt.json",
+    "s3_regression_lean_receipt.json"
+  ],
+  "physical_testing": {
+    "status": "pending",
+    "purchases": 0,
+    "assembly_performed": false,
+    "bench_trials": 0,
+    "manual_trials": 0,
+    "planned_total_usd": 220,
+    "hard_budget_usd": 300
+  },
+  "effort_note": "Command durations are measured wall-clock check times, sometimes overlapping. They are not human time sheets. No human assembly/testing effort occurred in this software delivery.",
+  "raw_logs_directory": ".lake/s4/final"
+}

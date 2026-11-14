@@ -1,0 +1,49 @@
+{
+  "schema": "omega.atpu.c5.firmware-artifact.v1",
+  "physical_execution": "not performed",
+  "source_base_commit": "3a876b9ec4842614933755db68495a88b5dbe8f2",
+  "fingerprint": "cfc95c2a405f279e1b6552cd2f0c8ee47dbfea9bc88f8da1026881677737ebec",
+  "wiring_revision": 1,
+  "compiler_stdout": "rustc 1.99.0 (b940084d7 2026-09-28)\n",
+  "build_environment": {
+    "TARGET": "thumbv8m.main-none-eabihf",
+    "PROFILE": "release",
+    "OPT_LEVEL": "3",
+    "CARGO_ENCODED_RUSTFLAGS": ""
+  },
+  "fingerprint_input_order": [
+    "src/main.rs",
+    "memory.x",
+    "build.rs",
+    "Cargo.toml",
+    "../atpu_c5_protocol/src/lib.rs",
+    "../atpu_c5_protocol/Cargo.toml",
+    "../Cargo.toml",
+    "../Cargo.lock"
+  ],
+  "source_hashes_lf_sha256": {
+    "src/main.rs": "09893f6ebacda479a85ad97ea6360e49c82ce99a4108b92fa59b945f748a5068",
+    "memory.x": "f20b24037da8a2b0a12c4b50dc7b41e062382dd086185d83ecd11d903d078545",
+    "build.rs": "205c06927d5becf831a677eb2ee1049c2f9d5ef565166c2e5e29938e3647cc58",
+    "Cargo.toml": "1d71d9109c4ed0ef4d75f1ac34e224be64151810a00c7bb7eca43dd20e4cdb99",
+    "../atpu_c5_protocol/src/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
+    "../atpu_c5_protocol/Cargo.toml": "b9b784823ac5e8958f9183fd1349940cc4d0ba9e6ab0c62321195480d08e0608",
+    "../Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "../Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4"
+  },
+  "elf_sha256": "15b3e2490556c0f5db6d25b8c3517a7195b92b64968946541c683d78794074a0",
+  "elf_bytes": 66048,
+  "uf2_sha256": "d14c8d7ac9e363da45e5931ffcefe1d1ec2ad16f8931de6748e30f6791e27a23",
+  "uf2_bytes": 69632,
+  "identity_sha256": "c751cd1882a06a15942190497c1561087a02d0399c413e42bc55ee89b9455a05",
+  "converter": {
+    "version": "picotool 2.3.1",
+    "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.3.1-0/picotool-2.3.1-x64-win.zip",
+    "archive_sha256": "68730be0813f8f35be2cca147cf7f1572662d5dcf0f5ba468e02a6dd9e85db2b"
+  },
+  "build_command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release --target-dir .lake/s4/firmware-target",
+  "conversion_command": "picotool uf2 convert ELF -t elf atpu-c5.uf2 -t uf2",
+  "file_inspection": "picotool info -a atpu-c5.uf2 -t uf2: RP2350, ARM Secure, extra security not enabled",
+  "fingerprint_recomputed_from_sources": true,
+  "generated_utc": "2026-11-14T06:23:43.5409479+00:00"
+}

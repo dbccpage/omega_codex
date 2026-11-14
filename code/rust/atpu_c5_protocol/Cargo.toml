@@ -1,0 +1,7 @@
+[package]
+name = "omega_atpu_c5_protocol"
+version = "0.1.0"
+edition = "2021"
+description = "Bounded no-std C5 device framing and GPIO sampling state machine"
+
+[dependencies]

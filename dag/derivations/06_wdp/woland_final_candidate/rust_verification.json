@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.woland_final_candidate_rust_verification/1",
+  "source_commit": "aa341da18964a541efe9cb4bba1c9fbdc65e4f77",
+  "check": "code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs",
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g08",
+    "--test",
+    "test_woland_final_candidate"
+  ],
+  "toolchains": {
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)"
+  },
+  "exit_status": 0,
+  "tests": {
+    "passed": [
+      "grant_passes_the_checked_candidate",
+      "grant_rejects_stale_success_after_a_change",
+      "withheld_grant_leaves_the_changed_candidate_open",
+      "withheld_grant_leaves_the_checked_candidate_open"
+    ],
+    "failed": 0,
+    "ignored": 0
+  },
+  "file_sha256": {
+    "code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs": "956b1c76e6d50a63bc63aed79bf3399b4a733aa9bd63885fab0285bb9a242b10",
+    "code/rust/Cargo.toml": "3ee1bbfd916217972a2db47b38fb0535c9faf747a6b8bf88d3aa83d16956782f",
+    "code/rust/Cargo.lock": "32ac91dc963851d71e968db2979c1eddd1a901c151d6480e31fb42dce8ad841d",
+    "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be"
+  },
+  "scope": "One fixed, correctly bound, completed passing recheck and two final manifests. The tests exercise both endings with the manifest comparison granted and withheld."
+}

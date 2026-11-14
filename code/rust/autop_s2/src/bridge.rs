@@ -23,6 +23,40 @@ pub struct BoardSnapshot {
     pub outer: u8,
     pub editable: u8,
 }
+/// Public invocation binding; it contains no hidden state or capability constructor.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct CapabilityContext {
+    pub contract_sha256: String,
+    pub source_sha256: String,
+    pub input_sha256: String,
+    pub entry: String,
+    pub request_id: u64,
+    pub fuel: u64,
+}
+impl CapabilityContext {
+    pub fn for_invocation(module: &Module, inv: Invocation<'_>) -> Self {
+        Self {
+            contract_sha256: contract_digest(),
+            source_sha256: module.source_hash.clone(),
+            input_sha256: s1::digest(inv.input_json.as_bytes()),
+            entry: inv.entry.into(),
+            request_id: inv.request_id,
+            fuel: inv.fuel,
+        }
+    }
+}
+/// Trusted host boundary. Implementations own their board and issuing ledger.
+/// Passing this interface does not certify physical origin or truthful hardware.
+pub trait BoardCapability {
+    fn board(&self) -> &BoardSnapshot;
+    fn accepts_context(&self, context: &CapabilityContext) -> bool;
+    fn observe(
+        &mut self,
+        request: &s1::ReadRequest,
+    ) -> std::result::Result<s1::Reading, s1::ObservationError>;
+    fn evidence_is_issued(&self, reading: &s1::Reading) -> bool;
+}
 impl BoardSnapshot {
     fn check(&self) -> Result<()> {
         if self.outer > 15 || self.editable > 31 {
@@ -55,8 +89,36 @@ impl FixtureCapability {
         self.issued.len()
     }
 }
+impl BoardCapability for FixtureCapability {
+    fn board(&self) -> &BoardSnapshot {
+        &self.board
+    }
+    fn accepts_context(&self, _: &CapabilityContext) -> bool {
+        true
+    }
+    fn observe(
+        &mut self,
+        r: &s1::ReadRequest,
+    ) -> std::result::Result<s1::Reading, s1::ObservationError> {
+        if self.issued.contains_key(&r.binding.request_id) {
+            return Err(s1::ObservationError::ReplayedRequest);
+        }
+        if self.issued.len() >= crate::MAX_ROWS {
+            return Err(s1::ObservationError::Unavailable);
+        }
+        let reading = s1::Reading {
+            request: r.clone(),
+            value: r.offer.instrument.read(self.board.bits(), self.chord),
+        };
+        self.issued.insert(r.binding.request_id, reading.clone());
+        Ok(reading)
+    }
+    fn evidence_is_issued(&self, r: &s1::Reading) -> bool {
+        self.issued.get(&r.request.binding.request_id) == Some(r)
+    }
+}
 struct Issuer<'a> {
-    cap: &'a mut FixtureCapability,
+    cap: &'a mut dyn BoardCapability,
     program: &'a s1::Program,
 }
 impl ObservationAuthority for Issuer<'_> {
@@ -70,29 +132,13 @@ impl ObservationAuthority for Issuer<'_> {
         if !self.program.offers().contains(&r.offer) {
             return Err(s1::ObservationError::OfferNotAdmitted);
         }
-        if self.cap.issued.contains_key(&r.binding.request_id) {
-            return Err(s1::ObservationError::ReplayedRequest);
-        }
-        if self.cap.issued.len() >= crate::MAX_ROWS {
-            return Err(s1::ObservationError::Unavailable);
-        }
-        let reading = s1::Reading {
-            request: r.clone(),
-            value: r
-                .offer
-                .instrument
-                .read(self.cap.board.bits(), self.cap.chord),
-        };
-        self.cap
-            .issued
-            .insert(r.binding.request_id, reading.clone());
-        Ok(reading)
+        self.cap.observe(r)
     }
     fn evidence_is_issued(&self, r: &s1::Reading) -> bool {
-        self.cap.issued.get(&r.request.binding.request_id) == Some(r)
+        self.cap.evidence_is_issued(r)
     }
 }
-struct Ledger<'a>(&'a FixtureCapability);
+struct Ledger<'a>(&'a dyn BoardCapability);
 impl ObservationAuthority for Ledger<'_> {
     fn observe(
         &mut self,
@@ -101,7 +147,7 @@ impl ObservationAuthority for Ledger<'_> {
         Err(s1::ObservationError::Unavailable)
     }
     fn evidence_is_issued(&self, r: &s1::Reading) -> bool {
-        self.0.issued.get(&r.request.binding.request_id) == Some(r)
+        self.0.evidence_is_issued(r)
     }
 }
 
@@ -261,7 +307,7 @@ impl<'de> Deserialize<'de> for RunOutcome {
         d.deserialize_map(OutcomeVisitor)
     }
 }
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum Verification {
     EvaluationReplayed,
     AnswerChecked,
@@ -460,6 +506,14 @@ pub fn invoke(
     inv: Invocation<'_>,
     cap: Option<&mut FixtureCapability>,
 ) -> Result<Receipt> {
+    invoke_with_capability(module, inv, cap.map(|c| c as &mut dyn BoardCapability))
+}
+
+pub fn invoke_with_capability(
+    module: &Module,
+    inv: Invocation<'_>,
+    cap: Option<&mut dyn BoardCapability>,
+) -> Result<Receipt> {
     let mut m = Meter::new(inv.fuel)?;
     let prepared = prepare(module, inv, &mut m).map_err(|mut e| {
         e.work = m.work.clone();
@@ -479,7 +533,9 @@ pub fn invoke(
                 e.work = m.work.clone();
                 e
             })?;
-            if cap.board != board {
+            if cap.board() != &board
+                || !cap.accepts_context(&CapabilityContext::for_invocation(module, inv))
+            {
                 let mut e = Problem::refused("capability board/version/state mismatch");
                 e.work = m.work.clone();
                 return Err(e);
@@ -494,10 +550,11 @@ pub fn invoke(
             );
             // S1's checker is independent of its parity planner. A bug here must
             // remain visible rather than inventing a new checked outcome.
-            assert!(
-                s1::verify(&program, inv.request_id, &record, &Ledger(cap)).is_ok(),
-                "internal S1 result failed its independent checker"
-            );
+            if s1::verify(&program, inv.request_id, &record, &Ledger(cap)).is_err() {
+                let mut e = Problem::refused("S1 result failed independent checker");
+                e.work = m.work.clone();
+                return Err(e);
+            }
             RunOutcome::C5 {
                 lowered_source: source,
                 record,
@@ -525,6 +582,15 @@ pub fn verify(
     inv: Invocation<'_>,
     receipt: &Receipt,
     cap: Option<&FixtureCapability>,
+) -> Result<Verification> {
+    verify_with_capability(module, inv, receipt, cap.map(|c| c as &dyn BoardCapability))
+}
+
+pub fn verify_with_capability(
+    module: &Module,
+    inv: Invocation<'_>,
+    receipt: &Receipt,
+    cap: Option<&dyn BoardCapability>,
 ) -> Result<Verification> {
     // Even callers constructing a Receipt directly must satisfy the byte bound.
     encoded(receipt)?;
@@ -570,7 +636,9 @@ pub fn verify(
                 ));
             }
             let cap = cap.ok_or_else(|| Problem::refused("issued-evidence authority required"))?;
-            if cap.board != board {
+            if cap.board() != &board
+                || !cap.accepts_context(&CapabilityContext::for_invocation(module, inv))
+            {
                 return Err(Problem::refused("capability board/version/state mismatch"));
             }
             match s1::verify(&program, inv.request_id, record, &Ledger(cap))

@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 444 derived results (checked by 9480 constructive Lean 4.33.0 theorems across 327 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 446 derived results (checked by 9488 constructive Lean 4.33.0 theorems across 329 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 534-node derivation DAG is explicitly typed as DERIVED (444), OWED (80), or IMAGINED (10), all 9480 theorems across 327 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 536-node derivation DAG is explicitly typed as DERIVED (446), OWED (80), or IMAGINED (10), all 9488 theorems across 329 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 444,
+      "count": 446,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3363,6 +3363,20 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.WolandFinalCandidate",
+      "source": "lean4/WitnessedDifference/WolandFinalCandidate.lean",
+      "receipt": "dag/derivations/06_wdp/woland_final_candidate/lean_receipts/woland_final_candidate_verification.json",
+      "theorems_checked": 4,
+      "allowed_axioms": []
+    },
+    {
+      "module": "WitnessedDifference.WolandAcceptanceSuccessor",
+      "source": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+      "receipt": "dag/derivations/06_wdp/woland_acceptance_successor/lean_receipts/woland_acceptance_successor_verification.json",
+      "theorems_checked": 4,
+      "allowed_axioms": []
     }
   ],
   "nodes": [
@@ -37908,6 +37922,78 @@
           "dag/derivations/integration/der_349_accountability_instances.md"
         ]
       }
+    },
+    {
+      "id": "DER-367",
+      "code": "WOLAND-FINAL-CANDIDATE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Woland final-candidate verdict refinement",
+      "statement": "Fix a completed, correctly bound host recheck that exited zero on one checked manifest. Two endings expose the same recheck report. One retains that manifest and the other has a different final manifest. No deterministic decoder of the recheck report is exact on both endings. Any report-only decoder that avoids a false pass must withhold CHECK_PASSED on both. A host-custodied observation of manifest equality makes the verdict exact: matching manifests give CHECK_PASSED and differing manifests give OPEN_RESIDUAL with CHECK_NOT_ON_FINAL_CANDIDATE. With the observation withheld, the model leaves both endings open with the comparison unobserved. All four Lean theorems have empty axiom dependencies. The Rust fixture passes all four combinations.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/WolandFinalCandidate.lean",
+        "lean_module": "WitnessedDifference.WolandFinalCandidate",
+        "receipt_json": "dag/derivations/06_wdp/woland_final_candidate/lean_receipts/woland_final_candidate_verification.json",
+        "lean_theorems": [
+          "no_exact_recheck_decoder",
+          "sound_recheck_decoder_cannot_pass",
+          "decode_granted",
+          "decode_withheld"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/woland_final_candidate/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/woland_final_candidate/README.md",
+          "dag/derivations/06_wdp/woland_final_candidate/rust_verification.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-368",
+      "code": "WOLAND-ACCEPTANCE-SUCCESSOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Woland acceptance-successor verdict refinement",
+      "statement": "Fix a completed, correctly bound, exit-zero host recheck as the last recheck. An admitted successor keeps the checker and prior source paths, binds the parent state, and changes the command and source ID. Across the four combinations of current acceptance and final manifest, CHECK_PASSED holds exactly when the original acceptance remains current and the checked manifest remains final. The successor gives OPEN_RESIDUAL with CURRENT_ACCEPTANCE_UNCHECKED and mismatch COMMAND, even when the final manifest also differs. Either comparison alone loses a verdict distinction. All four Lean theorems have empty axiom dependencies. Rust checks all four combinations.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+        "lean_module": "WitnessedDifference.WolandAcceptanceSuccessor",
+        "receipt_json": "dag/derivations/06_wdp/woland_acceptance_successor/lean_receipts/woland_acceptance_successor_verification.json",
+        "lean_theorems": [
+          "pass_iff_current_and_final",
+          "successor_precedes_manifest",
+          "no_exact_acceptance_only_decoder",
+          "no_exact_manifest_only_decoder"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/woland_acceptance_successor/README.md",
+          "dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -47960,6 +48046,30 @@
       "to": "OWE-121",
       "kind": "motivates_bridge",
       "note": "the statements are over supplied models; a running proposal type, authority beyond labels, time, dependent sensors and model membership stay owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-367",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-367",
+      "kind": "derives",
+      "note": "The Woland proof applies no_exact_evaluator_of_collision to two endings with one passing recheck report and different final-manifest verdicts."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-368",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-367",
+      "to": "DER-368",
+      "kind": "derives",
+      "note": "Reuse the finite checked/changed manifest space and extend its verdict analysis to a fixed recheck under an admitted acceptance successor."
     }
   ],
   "admissions_catalog": {

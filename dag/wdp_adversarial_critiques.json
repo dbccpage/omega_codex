@@ -4103,6 +4103,24 @@
       "missing_integration": "Integration: (1) A proposal type with a no-change variant in an engine and a check of Correct on it; (2) a dependence model for sensors with a count of independent observations.",
       "missing_e2e": "End-to-End: (1) A run on records of a real handoff; (2) a stated form for an attestation from outside the model.",
       "missing_mutation": "Mutation: (1) None applies before a statement exists."
+    },
+    "DER-367": {
+      "soundness": "The collision concerns one completed passing recheck and two final manifests. A trusted observation of manifest equality separates the two endings.",
+      "prose_vs_code": "Rust checks the four grant and manifest combinations on one reported file, with the same passing recheck in every fixture.",
+      "boundaries_assumptions": "The task and acceptance bindings are fixed, the host is trusted for manifest custody, and the result is a host check verdict.",
+      "missing_unit": "Unit: A multi-file manifest is outside the one-file fixture.",
+      "missing_integration": "Integration: Host custody of the observation is a premise of the model.",
+      "missing_e2e": "End-to-End: Live replay from Woland's run history is outside the slice.",
+      "missing_mutation": "Mutation: The four cases exercise stale-pass refusal. A separate check of a dishonest observation is outside the trusted-bit model."
+    },
+    "DER-368": {
+      "soundness": "A fixed exit-zero recheck passes exactly when both the effective acceptance and the final manifest match.",
+      "prose_vs_code": "Rust checks the four combinations and checks command-mismatch precedence for the admitted successor.",
+      "boundaries_assumptions": "The current checker is fixed, host custody and successor admission are supplied, and the original recheck is still last.",
+      "missing_unit": "Unit: Checker replacement and source-only changes are outside the selected fixture.",
+      "missing_integration": "Integration: The model begins with an admitted successor and does not implement admission.",
+      "missing_e2e": "End-to-End: The successor recheck and live Woland replay are outside this slice.",
+      "missing_mutation": "Mutation: No separate mutation run is recorded."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20548,6 +20566,70 @@
       ],
       "missing_mutation_tests": [
         "None applies before a statement exists."
+      ]
+    },
+    "DER-367": {
+      "id": "DER-367",
+      "code": "WOLAND-FINAL-CANDIDATE",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Woland final-candidate verdict refinement",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "Registration of the merged PR #120 proof and Rust fixture. The limits describe the admitted model.",
+      "missing_unit_tests": [
+        "Multiple artifact paths and changes in key sets are outside this finite fixture."
+      ],
+      "missing_integration_tests": [
+        "The live observation and grant interface is outside the checked source model."
+      ],
+      "missing_end_to_end_tests": [
+        "The Rust receipt covers the four model cases. Live Woland replay is outside its scope."
+      ],
+      "missing_mutation_tests": [
+        "The model takes the comparison bit from the admitted host. Observation authenticity is a separate operational premise."
+      ]
+    },
+    "DER-368": {
+      "id": "DER-368",
+      "code": "WOLAND-ACCEPTANCE-SUCCESSOR",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Woland acceptance-successor verdict refinement",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "Reconstruction of the pinned Anomalon verdict rule under the admitted successor fixture.",
+      "missing_unit_tests": [
+        "The fixture keeps the checker fixed and changes command and source together."
+      ],
+      "missing_integration_tests": [
+        "Admission of the successor is a premise of the model."
+      ],
+      "missing_end_to_end_tests": [
+        "Replay after a recheck under the successor is outside the four-case fixture."
+      ],
+      "missing_mutation_tests": [
+        "No separate mutation run is recorded."
       ]
     }
   }

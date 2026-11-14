@@ -191,6 +191,12 @@ S1 gate retains its Rust/Lean comparison. `lake build` checks the pinned
 existing mathematics; this slice adds **no new Lean theorem or axiom**.
 The general S2 typing/preservation/lowering proof is still a later slice.
 
+The subsequent [S3 report](../../../research/products/2026-11-13_omega_products/s3/README.md)
+adds a selected flat Lean core, source-bound theorem audit, and independent
+execution comparison through `formal::export_entry` / `export_preparation`.
+It preserves the S2 contract. Its coverage manifest lists the remaining
+parser/compiler bridges; it is not a proof of the full nested S2 language.
+
 The [PR #107 review report](../../../research/products/2026-11-13_omega_products/s2/review/REPORT.md)
 records the saved ordinary-receipt decoder repair and compiler resource fixes.
 The original S2 evidence remains unchanged at its recorded contract digest;

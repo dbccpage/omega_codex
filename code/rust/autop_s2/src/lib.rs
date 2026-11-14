@@ -6,11 +6,13 @@
 //! ```
 mod bridge;
 mod eval;
+pub mod formal;
 mod syntax;
 mod types;
 mod value;
 pub use bridge::{
-    invoke, verify, BoardSnapshot, FixtureCapability, Invocation, Receipt, ReceiptBody, RunOutcome,
+    invoke, invoke_with_capability, verify, verify_with_capability, BoardCapability, BoardSnapshot,
+    CapabilityContext, FixtureCapability, Invocation, Receipt, ReceiptBody, RunOutcome,
     Verification,
 };
 use serde::{Deserialize, Serialize};
