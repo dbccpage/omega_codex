@@ -51,13 +51,13 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 564);
+    assert_eq!(summary["total_nodes"], 578);
     assert_eq!(summary["perfected_count"], 457);
     assert_eq!(summary["conditionally_perfected_count"], 6);
-    assert_eq!(summary["non_perfected_count"], 101);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 474, "OWED": 80, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 9900);
-    assert_eq!(summary["lean_formalized_total_modules"], 357);
+    assert_eq!(summary["non_perfected_count"], 115);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 487, "OWED": 81, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 9989);
+    assert_eq!(summary["lean_formalized_total_modules"], 370);
     assert_eq!(summary["unique_rust_checks"], 296);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 184);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 40);
@@ -83,7 +83,7 @@ fn node_set_parity_with_dag() {
 
     assert_eq!(perfected.len(), 457);
     assert_eq!(cond_perfected.len(), 6);
-    assert_eq!(non_perfected.len(), 101);
+    assert_eq!(non_perfected.len(), 115);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -109,10 +109,12 @@ fn non_perfected_derived_baseline() {
         .map(|n| n["id"].as_str().unwrap())
         .collect();
     // DER-20 is the custody record and DER-340 has Lean-artifact checks.
-    // DER-363 is a Rust-only finite fixture with no Lean. The other nodes still lack a Rust check.
+    // DER-363 is a Rust-only finite fixture. DER-800 through DER-812 have scoped Lean replay.
     assert_eq!(
         derived_non_perfected,
-        ["DER-07","DER-08","DER-10","DER-11","DER-13","DER-14","DER-19","DER-20","DER-24","DER-340","DER-363"]
+        ["DER-07","DER-08","DER-10","DER-11","DER-13","DER-14","DER-19","DER-20","DER-24","DER-340","DER-363",
+            "DER-800","DER-801","DER-802","DER-803","DER-804","DER-805","DER-806",
+            "DER-807","DER-808","DER-809","DER-810","DER-811","DER-812"]
     );
 }
 

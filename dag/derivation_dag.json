@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
-  "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
+  "description": "Directed acyclic graph recording the initial mark '<>' with R1 led by the supplied U0 orbit and the oriented floor retained for comparison, classifying each node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "review_checkpoints": [
     {
       "id": "ARCH-REVIEW-2026-11-13",
@@ -73,18 +73,18 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 474 derived results (checked by 9900 constructive Lean 4.33.0 theorems across 357 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 564-node derivation DAG is explicitly typed as DERIVED (474), OWED (80), or IMAGINED (10), all 9900 theorems across 357 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
-    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 487 derived results (checked by 9989 constructive Lean 4.33.0 theorems across 370 modules with 100% theorem coverage and Rust check programs), 81 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 68 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 578-node derivation DAG is explicitly typed as DERIVED (487), OWED (81), or IMAGINED (10), all 9989 theorems across 370 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root."
   },
   "buckets": {
     "DERIVED": {
-      "count": 474,
+      "count": 487,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 80,
+      "count": 81,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -3670,6 +3670,128 @@
       "allowed_axioms": [
         "propext"
       ]
+    },
+    {
+      "module": "research.unnamed_structure.C2.UnnamedStructure",
+      "source": "research/unnamed_structure/C2/UnnamedStructure.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C2.Presentations",
+      "source": "research/unnamed_structure/C2/Presentations.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C6.Rebuild",
+      "source": "research/unnamed_structure/C6/Rebuild.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C6.OrientationPrice",
+      "source": "research/unnamed_structure/C6/OrientationPrice.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json",
+      "theorems_checked": 1,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C1.Yardstick",
+      "source": "research/unnamed_structure/C1/Yardstick.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C3.ApartFirst",
+      "source": "research/unnamed_structure/C3/ApartFirst.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C3.ApartnessFibres",
+      "source": "research/unnamed_structure/C3/ApartnessFibres.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json",
+      "theorems_checked": 1,
+      "allowed_axioms": []
+    },
+    {
+      "module": "research.unnamed_structure.C4.QuantumFork",
+      "source": "research/unnamed_structure/C4/QuantumFork.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C4.HalfExchangeExtension",
+      "source": "research/unnamed_structure/C4/HalfExchangeExtension.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C4.LocalDifference",
+      "source": "research/unnamed_structure/C4/LocalDifference.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C4.ContextualModels",
+      "source": "research/unnamed_structure/C4/ContextualModels.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json",
+      "theorems_checked": 5,
+      "allowed_axioms": []
+    },
+    {
+      "module": "research.unnamed_structure.C5.Reflective",
+      "source": "research/unnamed_structure/C5/Reflective.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "research.unnamed_structure.C5.ReflectionBridges",
+      "source": "research/unnamed_structure/C5/ReflectionBridges.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -4041,7 +4163,7 @@
     {
       "id": "OWE-02",
       "code": "S1-INHABITED-OFFDIAGONAL-PAIR",
-      "title": "Inhabited Off-Diagonal Mark Witness (S1)",
+      "title": "Oriented Off-Diagonal Mark Witness (S1)",
       "bucket": "OWED",
       "status_detail": "SUPPLIED_HOST_ADMISSION",
       "layer": "0_HOST_AND_ADMISSIONS",
@@ -4050,7 +4172,7 @@
         "N03",
         "N05"
       ],
-      "statement": "To instantiate a concrete mark from the initial inscription '<>', one must supply a type alpha, a binary relation R, and an inhabited off-diagonal witness (a, b) with R a b and a != b. An empty or singleton carrier admits no such witness.",
+      "statement": "The original oriented construction from the inscription '<>' supplies a type alpha, a relation R and an off-diagonal related witness (a, b) with a != b. An empty or singleton carrier admits no such witness. The oriented comparison applies after selection in the U0 route (OWE-203, DER-802).",
       "artifacts": {
         "lean_file": "lean4/TorsorAndOperations.lean",
         "lean_module": "TorsorAndOperations",
@@ -4087,7 +4209,7 @@
         "N16",
         "N29"
       ],
-      "statement": "Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions.",
+      "statement": "Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions. The symmetry extension is specific to the oriented comparison. For R1’s U0, symmetry follows from the partner law (DER-800). The composition, retention and cost admissions concern later rungs.",
       "artifacts": {
         "rust_checks": [],
         "legacy_audit_scripts": [
@@ -6996,7 +7118,7 @@
         "N01",
         "N02"
       ],
-      "statement": "OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the 1-element pre-bipartite carrier Unit (representing a single undifferentiated mark '<>'), no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission.",
+      "statement": "OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the 1-element pre-bipartite carrier Unit (representing a single undifferentiated mark '<>'), no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection.",
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md",
@@ -36873,7 +36995,7 @@
         "N03",
         "N05"
       ],
-      "statement": "OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more.",
+      "statement": "OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Whether UniqueChoice implies BinarySelection, or a model separates them, remains open.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -36885,7 +37007,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/codex_spine.md"
+          "docs/codex_spine.md",
+          "research/unnamed_structure/REGISTRATION.md"
         ]
       }
     },
@@ -36919,15 +37042,15 @@
     {
       "id": "OWE-202",
       "code": "SPINE-R1-UNORDERED-POINTING-EXTRACTION",
-      "title": "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
+      "title": "Pointing Extraction for an Unordered Single Pair",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "research_map_refs": [
         "N03",
         "N05"
       ],
-      "statement": "OWED: DER-402 prices the ordered case: producing the pointing (a, b) of a Prop-valued relation that holds exactly at (a, b) with a != b is equivalent to UniqueChoice, and costs nothing from a one-occurrence quiver or a Boolean table on an enumerated carrier. Not carried: the unordered case, where the relation holds exactly at (a, b) and (b, a); there the pair is determined only up to the exchange, and producing an ordered pair is a selection, not a unique choice. Discharge: a Lean statement of the price of the unordered extraction (for example as unique choice into the two-element quotient together with a selection principle), or a recorded obstruction.",
+      "statement": "Discharged by DER-800 (extraction_iff_binary_selection). For each fixed carrier X, supplying a symmetric single-pair relation to a uniform extractor returns an ordered edge through the existence in Prop of a function from PairInput X to X × X. The schema over X is equivalent to BinarySelection. DER-402 retains the ordered UniqueChoice comparison. BinarySelection implies UniqueChoice, and OWE-200 records the open converse or separation question.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -36939,7 +37062,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/codex_spine.md"
+          "docs/codex_spine.md",
+          "research/unnamed_structure/REGISTRATION.md"
         ]
       }
     },
@@ -39718,6 +39842,523 @@
         "doc_refs": [
           "dag/derivations/06_wdp/woland_first_binding_mismatch/README.md",
           "dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-800",
+      "code": "U0-UNNAMED-STRUCTURE",
+      "title": "A Free Single Orbit and the Price of Unordered Pointing",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "N03",
+        "N05",
+        "N06"
+      ],
+      "statement": "U0 supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C2/UnnamedStructure.lean",
+        "lean_module": "research.unnamed_structure.C2.UnnamedStructure",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json",
+        "lean_theorems": [
+          "Unnamed.occurrence_forgets_labels",
+          "Unnamed.occurrence_iff_ends",
+          "Unnamed.relation_iff_ends",
+          "Unnamed.unique_occurrence",
+          "Unnamed.raw_maps_not_unique",
+          "Unnamed.unique_map_class",
+          "Unnamed.no_invariant_selection",
+          "Unnamed.orient_initial",
+          "Unnamed.oriented_iso_oneOcc",
+          "Unnamed.extraction_iff_binary_selection",
+          "Unnamed.binary_selection_implies_unique_choice",
+          "Unnamed.partner_supported",
+          "Unnamed.rehouse_partner",
+          "Unnamed.iso_bool",
+          "Unnamed.selection_orients"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C2/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-801",
+      "code": "U0-PRESENTATIONS",
+      "title": "Presentations of U0 and Equivariant Map Classes",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "N05",
+        "N06",
+        "N15"
+      ],
+      "statement": "Freeness and coverage force the involution law. A supplied end and decidable carrier equality give explicit round trips between the orbit, the pair-label quotient and the full-support symmetric one-edge relation. Equivariant maps modulo postcomposition by the target partner form a singleton with decidable equality on the source. When the target class includes the Boolean orbit, existence of such a map class into it implies decidable equality of the source in Prop.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C2/Presentations.lean",
+        "lean_module": "research.unnamed_structure.C2.Presentations",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json",
+        "lean_theorems": [
+          "Unnamed.Presentations.bool_graph_iff_s2",
+          "Unnamed.Presentations.free_single_orbit_is_involutive",
+          "Unnamed.Presentations.occurrence_independent",
+          "Unnamed.Presentations.occurrence_roundtrips",
+          "Unnamed.Presentations.maps_to_bool_iff_decidable"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C2/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-802",
+      "code": "U0-REBUILD",
+      "title": "The Oriented Floor from a Selected End of U0",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "N03",
+        "N04",
+        "N05"
+      ],
+      "statement": "Selecting an end gives the oriented relation from U0. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C6/Rebuild.lean",
+        "lean_module": "research.unnamed_structure.C6.Rebuild",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json",
+        "lean_theorems": [
+          "Unnamed.Rebuild.bool_orientation_is_d2",
+          "Unnamed.Rebuild.d2_initial_rebuilt",
+          "Unnamed.Rebuild.oriented_local_iff_decidable_eq",
+          "Unnamed.Rebuild.selection_rebuilds_local",
+          "Unnamed.Rebuild.ne_forced_rebuilt",
+          "Unnamed.Rebuild.bill_leaves_open_from_pair",
+          "Unnamed.Rebuild.floor_supply_iff_pair_embeds",
+          "Unnamed.Rebuild.floor_supply_iff_bool_embeds_rebuilt"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C6/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-803",
+      "code": "U0-ORIENTATION-PRICE",
+      "title": "The Price of Per-Object Orientation in Prop",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "N03",
+        "N05",
+        "N06"
+      ],
+      "statement": "The proposition that each supplied U0 has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C6/OrientationPrice.lean",
+        "lean_module": "research.unnamed_structure.C6.OrientationPrice",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json",
+        "lean_theorems": [
+          "Unnamed.Rebuild.per_object_orientation_iff_unique_choice_bool"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C6/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-804",
+      "code": "U0-YARDSTICK",
+      "title": "The Oriented Atom Test in the Declared Build Grammar",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "N03",
+        "N04",
+        "N05"
+      ],
+      "statement": "The eight-production Build grammar gives a non-collapsing interpretation preorder. In the comparison class of all predicates on PtdRel, the spare-place counterbill refutes atomhood for both tested oriented bills. A Boolean readout is part of the local bill equivalent to pointed initiality. Full support survives bijective re-housing, and injective enlargement can add an unoccupied place. A common grammar for comparing bills across signatures remains open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C1/Yardstick.lean",
+        "lean_module": "research.unnamed_structure.C1.Yardstick",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json",
+        "lean_theorems": [
+          "UnnamedStructure.C1.local_iff_initial",
+          "UnnamedStructure.C1.arbitrary_collapse",
+          "UnnamedStructure.C1.interpretation_preorder",
+          "UnnamedStructure.C1.build_invariants",
+          "UnnamedStructure.C1.grammar_does_not_collapse",
+          "UnnamedStructure.C1.oneOcc_nontrivial",
+          "UnnamedStructure.C1.oneOcc_not_atom",
+          "UnnamedStructure.C1.spareBill_rehousing",
+          "UnnamedStructure.C1.oneOcc_no_container",
+          "UnnamedStructure.C1.injection_adds_unoccupied",
+          "UnnamedStructure.C1.oneOcc_local",
+          "UnnamedStructure.C1.beginningBill_not_local",
+          "UnnamedStructure.C1.oneOcc_not_noOrder",
+          "UnnamedStructure.C1.oneOcc_reflective_bool",
+          "UnnamedStructure.C1.u0_scope"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C1/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-805",
+      "code": "U0-APART-FIRST",
+      "title": "Apartness-First Orbit, Tightness and Restricted Forcing",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N05",
+        "N06",
+        "N15"
+      ],
+      "statement": "Cotransitivity gives transitivity of sameness defined as absence of apartness. Tightness supplies the bridge into host equality for recovering a partner presentation. The DER-90 observer cotransitivity schema has the WLEM price. A declared catalogue can strengthen what its listed models force, and the map-class result restricts to a catalogue. Unit and Empty also supply a pair of types at the next universe level. The host-former inventory remains open under OWE-201.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C3/ApartFirst.lean",
+        "lean_module": "research.unnamed_structure.C3.ApartFirst",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json",
+        "lean_theorems": [
+          "Unnamed.ApartFirst.same_equivalence",
+          "Unnamed.ApartFirst.same_can_fail_transitivity",
+          "Unnamed.ApartFirst.tight_pair_gives_ends",
+          "Unnamed.ApartFirst.single_orbit_apart",
+          "Unnamed.ApartFirst.observer_cotransitivity_price",
+          "Unnamed.ApartFirst.restricted_forcing_can_be_stronger",
+          "Unnamed.ApartFirst.relative_unique_map_class",
+          "Unnamed.ApartFirst.distinction_at_type_level"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C3/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-806",
+      "code": "U0-APARTNESS-FIBRES",
+      "title": "A Cotransitive Apartness Pair Can Fail Tightness",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N05",
+        "N06"
+      ],
+      "statement": "A cotransitive apartness presentation of a single pair can have two host-distinct elements that are not apart, so the complement of apartness can identify more than host equality.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C3/ApartnessFibres.lean",
+        "lean_module": "research.unnamed_structure.C3.ApartnessFibres",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json",
+        "lean_theorems": [
+          "Unnamed.ApartFirst.cotransitive_pair_can_fail_tightness"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C3/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-807",
+      "code": "U0-QUANTUM-FORK",
+      "title": "Half-Exchange and Coherence in Declared Carrier Models",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N05",
+        "N20",
+        "N23"
+      ],
+      "statement": "For the set-map square-root task, the carrier contains the two specified ends and the cost is its number of places. Four places are necessary. For two-by-two scalar matrices over a field in which 2 is invertible, a square root of the swap exists exactly when the field has a square root of minus one. The declared finite Hermitian model exhibits a distinction erased by diagonal readout. A physical regime selector remains open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C4/QuantumFork.lean",
+        "lean_module": "research.unnamed_structure.C4.QuantumFork",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json",
+        "lean_theorems": [
+          "Unnamed.QuantumFork.no_internal_half_exchange",
+          "Unnamed.QuantumFork.four_point_half_exchange",
+          "Unnamed.QuantumFork.half_exchange_needs_four",
+          "Unnamed.QuantumFork.antisymmetric_square",
+          "Unnamed.QuantumFork.scalar_half_exchange_requires_root",
+          "Unnamed.QuantumFork.scalar_half_exchange_of_root",
+          "Unnamed.QuantumFork.field_half_exchange_iff",
+          "Unnamed.QuantumFork.gaussian_half_exchange",
+          "Unnamed.QuantumFork.diagonal_retract",
+          "Unnamed.QuantumFork.sign_average_gives_retraction",
+          "Unnamed.QuantumFork.phase_lost",
+          "Unnamed.QuantumFork.no_full_recovery_from_retraction"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C4/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-808",
+      "code": "U0-HALF-EXCHANGE-EXTENSION",
+      "title": "Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N05",
+        "N20",
+        "N23"
+      ],
+      "statement": "Every supplied U0 admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C4/HalfExchangeExtension.lean",
+        "lean_module": "research.unnamed_structure.C4.HalfExchangeExtension",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json",
+        "lean_theorems": [
+          "Unnamed.QuantumFork.half_exchange_on_four",
+          "Unnamed.QuantumFork.retraction_loses_imaginary_coherence"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C4/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-809",
+      "code": "U0-LOCAL-DIFFERENCE",
+      "title": "Local Difference, Specker Obstruction and Two-Table Gluing",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "statement": "The presentation supplies a cover, restrictions to overlaps and compatible local supports. The declared Specker support model has no global section and its uniform tables lack a nonnegative global extension. Two nonnegative integer binary tables agreeing on their common singleton marginal admit an integer gluing.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C4/LocalDifference.lean",
+        "lean_module": "research.unnamed_structure.C4.LocalDifference",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json",
+        "lean_theorems": [
+          "Unnamed.LocalDifference.classical_iff_glues",
+          "Unnamed.LocalDifference.one_context_recovers",
+          "Unnamed.LocalDifference.two_contexts_glue",
+          "Unnamed.LocalDifference.two_pair_presheaf_glues",
+          "Unnamed.LocalDifference.specker_no_section",
+          "Unnamed.LocalDifference.specker_no_nonnegative_extension",
+          "Unnamed.LocalDifference.two_binary_tables_glue"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C4/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-810",
+      "code": "U0-CONTEXTUAL-MODELS",
+      "title": "PR Support and Uniform Matching Marginals",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "statement": "The declared PR support model has no global section. The uniform two-cell tables induce matching singleton marginals on the actual overlaps. A general positivity-preserving translation from the Codex weighted models remains open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C4/ContextualModels.lean",
+        "lean_module": "research.unnamed_structure.C4.ContextualModels",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json",
+        "lean_theorems": [
+          "Unnamed.LocalDifference.pr_table_support",
+          "Unnamed.LocalDifference.pr_table_matching_overlap",
+          "Unnamed.LocalDifference.pr_no_section",
+          "Unnamed.LocalDifference.triangle_can_glue",
+          "Unnamed.LocalDifference.pr_overlap_is_shared"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C4/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-811",
+      "code": "U0-REFLECTIVE",
+      "title": "Host Presentations of U0 and the Reach Verdict Pair",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N06",
+        "N31"
+      ],
+      "statement": "The sum and option presentations use supplied constructor distinctions. The two-proposition presentation uses the supplied proposition subtype and its partner by negation. A separating Boolean readout exactly supplies the relevant equivariant isomorphism. The Reach checker realizes a verdict pair on its declared input words.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C5/Reflective.lean",
+        "lean_module": "research.unnamed_structure.C5.Reflective",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json",
+        "lean_theorems": [
+          "Unnamed.Reflective.sum_models_pair",
+          "Unnamed.Reflective.inductive_models_pair",
+          "Unnamed.Reflective.prop_iso_iff_readout",
+          "Unnamed.Reflective.prop_readout_of_unique_choice",
+          "Unnamed.Reflective.checker_realizes_pair",
+          "Unnamed.Reflective.checker_distinguishes_inputs"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C5/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-812",
+      "code": "U0-REFLECTION-BRIDGES",
+      "title": "The Proposition Readout Price and the Actual Reach Image",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N06",
+        "N31"
+      ],
+      "statement": "The Boolean readout of the two-proposition presentation is equivalent to UniqueChoiceBool. The actual verdict image of the Reach checker is equivariantly isomorphic to Bool, with explicit accepted and refused encoded inputs. Encoding and verifying the checker in its own rules and a host-general reflection theorem remain open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "research/unnamed_structure/C5/ReflectionBridges.lean",
+        "lean_module": "research.unnamed_structure.C5.ReflectionBridges",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json",
+        "lean_theorems": [
+          "Unnamed.Reflective.prop_readout_iff_unique_choice",
+          "Unnamed.Reflective.checker_image_iso",
+          "Unnamed.Reflective.checker_image_receives",
+          "Unnamed.Reflective.checker_encoded_verdicts"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md",
+          "research/unnamed_structure/C5/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-203",
+      "code": "R1-SUPPLIED-FREE-SINGLE-ORBIT",
+      "title": "Supplied U0 Carrier and Free Single Orbit",
+      "bucket": "OWED",
+      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "layer": "0_HOST_AND_ADMISSIONS",
+      "research_map_refs": [
+        "N03",
+        "N05",
+        "N06"
+      ],
+      "statement": "R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [
+        "U0_free_single_orbit"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "research/unnamed_structure/REGISTRATION.md"
         ]
       }
     }
@@ -50522,9 +51163,316 @@
       "to": "DER-372",
       "kind": "derives",
       "note": "Refines the selected verdict model with the exact field order and the optional source rules."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-800",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-800",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-801",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-801",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-802",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-802",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-803",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-803",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-804",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-804",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-805",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-805",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-806",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-807",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-807",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-808",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-808",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-809",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-810",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-811",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-811",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-812",
+      "kind": "requires_admission",
+      "note": "The checked statements use the Lean core host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-812",
+      "kind": "requires_admission",
+      "note": "The single-orbit presentation is supplied as data where used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-203",
+      "kind": "requires_admission",
+      "note": "The supplied carrier and orbit are expressed in the Lean core host."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-801",
+      "kind": "derives",
+      "note": "The presentation and map-class statements use the supplied orbit and its equivariant maps."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-804",
+      "kind": "derives",
+      "note": "The grammar audit uses U0 for the unpointed bill signature."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-805",
+      "kind": "derives",
+      "note": "The apartness-first comparison recovers the partner presentation under tightness."
+    },
+    {
+      "from": "DER-805",
+      "to": "DER-806",
+      "kind": "extends_to",
+      "note": "The countermodel shows why the bridge to host equality needs tightness."
+    },
+    {
+      "from": "DER-401",
+      "to": "DER-805",
+      "kind": "derives",
+      "note": "The construction uses the Unit/Empty distinction from the existing host supply comparison."
+    },
+    {
+      "from": "DER-805",
+      "to": "OWE-201",
+      "kind": "motivates_bridge",
+      "note": "The additional pair uses a higher universe and leaves the general two-ness supply question open."
+    },
+    {
+      "from": "DER-90",
+      "to": "DER-805",
+      "kind": "derives",
+      "note": "The observer part uses the observer cotransitivity equivalence."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-807",
+      "kind": "derives",
+      "note": "The half-exchange task starts with the two ends of the supplied orbit."
+    },
+    {
+      "from": "DER-807",
+      "to": "DER-808",
+      "kind": "derives",
+      "note": "The four-place extension attains the lower bound for the declared half-exchange task."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-809",
+      "kind": "extends_to",
+      "note": "The contextual branch places local differences on a supplied cover."
+    },
+    {
+      "from": "DER-809",
+      "to": "DER-810",
+      "kind": "derives",
+      "note": "The PR and Specker instances use the cover and overlap model."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-811",
+      "kind": "derives",
+      "note": "The supplied host distinctions are presented using the U0 signature."
+    },
+    {
+      "from": "DER-401",
+      "to": "DER-811",
+      "kind": "derives",
+      "note": "The host doors use supplied distinctions already compared in the supply study."
+    },
+    {
+      "from": "DER-702",
+      "to": "DER-811",
+      "kind": "derives",
+      "note": "The verdict pair uses the checked Reach checker and its word fixtures."
+    },
+    {
+      "from": "DER-811",
+      "to": "DER-812",
+      "kind": "derives",
+      "note": "The exact readout price and the verdict image refine the reflection comparison."
+    },
+    {
+      "from": "DER-703",
+      "to": "DER-812",
+      "kind": "derives",
+      "note": "The encoded acceptance and refusal use the checked Reach word interface."
+    },
+    {
+      "from": "DER-400",
+      "to": "DER-812",
+      "kind": "derives",
+      "note": "The exact proposition readout price uses the decided-proposition reading."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-802",
+      "kind": "derives",
+      "note": "Selecting one end recovers the oriented relation from the orbit."
+    },
+    {
+      "from": "DER-804",
+      "to": "DER-802",
+      "kind": "derives",
+      "note": "The oriented rebuild reuses the characterization of the C1 local bill."
+    },
+    {
+      "from": "DER-102",
+      "to": "DER-802",
+      "kind": "derives",
+      "note": "The rebuild recovers the earlier pointed-initial comparison and its Boolean object."
+    },
+    {
+      "from": "DER-333",
+      "to": "DER-802",
+      "kind": "derives",
+      "note": "The rebuild restates the inequality and local bill results for the selected orientation."
+    },
+    {
+      "from": "DER-401",
+      "to": "DER-802",
+      "kind": "derives",
+      "note": "The oriented reconstruction replays the floor supply comparison."
+    },
+    {
+      "from": "DER-801",
+      "to": "DER-803",
+      "kind": "derives",
+      "note": "The per-object price uses the equivalence to Bool through a separating readout."
+    },
+    {
+      "from": "DER-802",
+      "to": "DER-803",
+      "kind": "derives",
+      "note": "The per-object result uses the equality-decision price of the selected orientation."
+    },
+    {
+      "from": "DER-812",
+      "to": "DER-803",
+      "kind": "derives",
+      "note": "The proposition door detects the UniqueChoiceBool price."
+    },
+    {
+      "from": "DER-800",
+      "to": "OWE-202",
+      "kind": "extends_to",
+      "note": "The fixed-carrier equivalence to BinarySelection discharges the unordered pointing price."
+    },
+    {
+      "from": "DER-800",
+      "to": "OWE-200",
+      "kind": "motivates_bridge",
+      "note": "The reverse implication from UniqueChoice to BinarySelection or a separation remains open."
     }
   ],
   "admissions_catalog": {
+    "U0_free_single_orbit": "OWE-203",
     "S0_lean_core_host": "OWE-01",
     "S1_off_diagonal_pair_witness": "OWE-02",
     "S2_symmetric_closure": "OWE-03",

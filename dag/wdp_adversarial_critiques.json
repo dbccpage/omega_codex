@@ -4373,6 +4373,132 @@
       "missing_integration": "Integration: Live replay and binding construction are supplied.",
       "missing_e2e": "End-to-End: The diagnostic is checked in isolation from live Woland.",
       "missing_mutation": "Mutation: No separate mutation run is recorded."
+    },
+    "DER-800": {
+      "soundness": "The checked or supplied scope concerns distinctness and one-orbit coverage.",
+      "prose_vs_code": "Raw equivariant maps retain the swap ambiguity.",
+      "boundaries_assumptions": "Unordered extraction is uniform over inputs on each fixed carrier.",
+      "missing_unit": "Unit: A separate fixture could expose the role of distinctness and one-orbit coverage.",
+      "missing_integration": "Integration: Trace DER-800 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. Unordered extraction is uniform over inputs on each fixed carrier.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-801": {
+      "soundness": "The checked or supplied scope concerns decidable carrier equality and the full-support hypothesis.",
+      "prose_vs_code": "A round trip with an explicit end uses source equality decisions.",
+      "boundaries_assumptions": "Necessity of equality decisions for map classes uses the Boolean target.",
+      "missing_unit": "Unit: A separate fixture could expose the role of decidable carrier equality and the full-support hypothesis.",
+      "missing_integration": "Integration: Trace DER-801 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. Necessity of equality decisions for map classes uses the Boolean target.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-802": {
+      "soundness": "The checked or supplied scope concerns the explicitly selected end and decidable equality.",
+      "prose_vs_code": "The equality price applies to the local bill of a chosen orientation.",
+      "boundaries_assumptions": "The added third place uses a separate Option extension.",
+      "missing_unit": "Unit: A separate fixture could expose the role of the explicitly selected end and decidable equality.",
+      "missing_integration": "Integration: Trace DER-802 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. The added third place uses a separate Option extension.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-803": {
+      "soundness": "The checked or supplied scope concerns existence of a locally characterized orientation in Prop.",
+      "prose_vs_code": "Uniform edge selection and per-object existence are different schemas.",
+      "boundaries_assumptions": "The necessity argument uses the two-proposition presentation.",
+      "missing_unit": "Unit: A separate fixture could expose the role of existence of a locally characterized orientation in Prop.",
+      "missing_integration": "Integration: Trace DER-803 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. The necessity argument uses the two-proposition presentation.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-804": {
+      "soundness": "The checked or supplied scope concerns the eight declared productions and all predicates on PtdRel.",
+      "prose_vs_code": "The spare-place obstruction refutes the atom condition for both tested bills.",
+      "boundaries_assumptions": "A common grammar spanning pointed and unpointed bills has not been specified.",
+      "missing_unit": "Unit: A separate fixture could expose the role of the eight declared productions and all predicates on PtdRel.",
+      "missing_integration": "Integration: Trace DER-804 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. A common grammar spanning pointed and unpointed bills has not been specified.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-805": {
+      "soundness": "The checked or supplied scope concerns cotransitivity and the tightness hypothesis for reflecting host equality.",
+      "prose_vs_code": "The observer cotransitivity schema has a separate WLEM price.",
+      "boundaries_assumptions": "Catalogue-relative forcing depends on the chosen list of models.",
+      "missing_unit": "Unit: A separate fixture could expose the role of cotransitivity and the tightness hypothesis for reflecting host equality.",
+      "missing_integration": "Integration: Trace DER-805 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. Catalogue-relative forcing depends on the chosen list of models.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-806": {
+      "soundness": "The checked or supplied scope concerns the first-coordinate apartness on the declared four-point carrier.",
+      "prose_vs_code": "Cotransitivity is compatible with failure of tightness in this presentation.",
+      "boundaries_assumptions": "The second coordinate is visible to host equality and invisible to apartness.",
+      "missing_unit": "Unit: A separate fixture could expose the role of the first-coordinate apartness on the declared four-point carrier.",
+      "missing_integration": "Integration: Trace DER-806 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. The second coordinate is visible to host equality and invisible to apartness.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-807": {
+      "soundness": "The checked or supplied scope concerns a supplied pair extension or a field with invertible two, according to the task.",
+      "prose_vs_code": "The number-of-places bound applies to the set-map extension.",
+      "boundaries_assumptions": "The scalar matrix existence condition concerns a root of minus one.",
+      "missing_unit": "Unit: A separate fixture could expose the role of a supplied pair extension or a field with invertible two, according to the task.",
+      "missing_integration": "Integration: Trace DER-807 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. The scalar matrix existence condition concerns a root of minus one.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-808": {
+      "soundness": "The checked or supplied scope concerns an injective copy of the supplied orbit or the fixed diagonal inclusion.",
+      "prose_vs_code": "The four-place extension attains the cardinality bound in its class.",
+      "boundaries_assumptions": "The retraction obstruction fixes the finite state space and the diagonal target.",
+      "missing_unit": "Unit: A separate fixture could expose the role of an injective copy of the supplied orbit or the fixed diagonal inclusion.",
+      "missing_integration": "Integration: Trace DER-808 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. The retraction obstruction fixes the finite state space and the diagonal target.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-809": {
+      "soundness": "The checked or supplied scope concerns the supplied cover, overlaps and matching singleton marginals.",
+      "prose_vs_code": "The Specker support obstruction is separate from integer table gluing.",
+      "boundaries_assumptions": "The gluing construction takes two binary tables on the declared overlap.",
+      "missing_unit": "Unit: A separate fixture could expose the role of the supplied cover, overlaps and matching singleton marginals.",
+      "missing_integration": "Integration: Trace DER-809 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. The gluing construction takes two binary tables on the declared overlap.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-810": {
+      "soundness": "The checked or supplied scope concerns the prescribed PR supports and restriction maps.",
+      "prose_vs_code": "The actual overlap marginals match and the global support section type is empty.",
+      "boundaries_assumptions": "The general weighted-model translation has no positivity-preserving bridge here.",
+      "missing_unit": "Unit: A separate fixture could expose the role of the prescribed PR supports and restriction maps.",
+      "missing_integration": "Integration: Trace DER-810 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. The general weighted-model translation has no positivity-preserving bridge here.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-811": {
+      "soundness": "The checked or supplied scope concerns the stated constructor distinctions and the specified Reach input model.",
+      "prose_vs_code": "The Boolean readout mediates the two-proposition orbit isomorphism.",
+      "boundaries_assumptions": "The Reach realization uses supplied input fixtures.",
+      "missing_unit": "Unit: A separate fixture could expose the role of the stated constructor distinctions and the specified Reach input model.",
+      "missing_integration": "Integration: Trace DER-811 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. The Reach realization uses supplied input fixtures.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "DER-812": {
+      "soundness": "The checked or supplied scope concerns the actual Reach verdict image and well-formed encoded fixtures.",
+      "prose_vs_code": "UniqueChoiceBool is the price of the proposition readout.",
+      "boundaries_assumptions": "Self-verification of the checker in its own rules remains open.",
+      "missing_unit": "Unit: A separate fixture could expose the role of the actual Reach verdict image and well-formed encoded fixtures.",
+      "missing_integration": "Integration: Trace DER-812 through the DAG to its specific hypotheses and theorem receipt.",
+      "missing_e2e": "End-to-End: Replay the registration against the declared scope. Self-verification of the checker in its own rules remains open.",
+      "missing_mutation": "Mutation: Check receipt validation when the registered source or a transitive import changes."
+    },
+    "OWE-203": {
+      "soundness": "The checked or supplied scope concerns a supplied carrier, a free partner and one orbit in Prop.",
+      "prose_vs_code": "The admission states the input to the directionless floor.",
+      "boundaries_assumptions": "A constructor for the carrier from a smaller bill is outside this result.",
+      "missing_unit": "Unit: A fixture consumer can show which fields of the orbit it supplies.",
+      "missing_integration": "Integration: Check the admission edge at each registered consumer.",
+      "missing_e2e": "End-to-End: Replay the DAG admission accounting from the floor through its comparisons.",
+      "missing_mutation": "Mutation: Check rejection of a graph missing the orbit admission edge."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21844,6 +21970,412 @@
       ],
       "missing_mutation_tests": [
         "No separate mutation run is recorded."
+      ]
+    },
+    "DER-800": {
+      "id": "DER-800",
+      "code": "U0-UNNAMED-STRUCTURE",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "A Free Single Orbit and the Price of Unordered Pointing",
+      "current_coverage": {
+        "lean_theorems_count": 15,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 9
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Compare the two equivariant maps of the Boolean orbit and their single class."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-801": {
+      "id": "DER-801",
+      "code": "U0-PRESENTATIONS",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Presentations of U0 and Equivariant Map Classes",
+      "current_coverage": {
+        "lean_theorems_count": 5,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Check the quotient and full-support relation presentations on relabelled finite carriers."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-802": {
+      "id": "DER-802",
+      "code": "U0-REBUILD",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The Oriented Floor from a Selected End of U0",
+      "current_coverage": {
+        "lean_theorems_count": 8,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 7,
+        "outgoing_edge_count": 1
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Compare each selected Boolean end with the corresponding oriented relation."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-803": {
+      "id": "DER-803",
+      "code": "U0-ORIENTATION-PRICE",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The Price of Per-Object Orientation in Prop",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Check that clients preserve the distinction between the two orientation schemas."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-804": {
+      "id": "DER-804",
+      "code": "U0-YARDSTICK",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The Oriented Atom Test in the Declared Build Grammar",
+      "current_coverage": {
+        "lean_theorems_count": 15,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Compare the spare-place obstruction and support of bijective re-housing."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-805": {
+      "id": "DER-805",
+      "code": "U0-APART-FIRST",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Apartness-First Orbit, Tightness and Restricted Forcing",
+      "current_coverage": {
+        "lean_theorems_count": 8,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 2
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Compare forcing in the singleton catalogue and the unrestricted model class."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-806": {
+      "id": "DER-806",
+      "code": "U0-APARTNESS-FIBRES",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "A Cotransitive Apartness Pair Can Fail Tightness",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Enumerate the equal and apart pairs of the four-point fixture."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-807": {
+      "id": "DER-807",
+      "code": "U0-QUANTUM-FORK",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Half-Exchange and Coherence in Declared Carrier Models",
+      "current_coverage": {
+        "lean_theorems_count": 12,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Compare the square of a set map and that of a scalar matrix in their respective models."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-808": {
+      "id": "DER-808",
+      "code": "U0-HALF-EXCHANGE-EXTENSION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence",
+      "current_coverage": {
+        "lean_theorems_count": 2,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Check the four-place witness and the collision produced by diagonal readout."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-809": {
+      "id": "DER-809",
+      "code": "U0-LOCAL-DIFFERENCE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Local Difference, Specker Obstruction and Two-Table Gluing",
+      "current_coverage": {
+        "lean_theorems_count": 7,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Compare matching and mismatched marginal tables against the declared gluing condition."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-810": {
+      "id": "DER-810",
+      "code": "U0-CONTEXTUAL-MODELS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "PR Support and Uniform Matching Marginals",
+      "current_coverage": {
+        "lean_theorems_count": 5,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Compare the four specified supports and the actual singleton overlaps."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-811": {
+      "id": "DER-811",
+      "code": "U0-REFLECTIVE",
+      "layer": "5_INTERNAL_METATHEORY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Host Presentations of U0 and the Reach Verdict Pair",
+      "current_coverage": {
+        "lean_theorems_count": 6,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 1
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Inspect both verdict fibres and the fixed host presentations."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "DER-812": {
+      "id": "DER-812",
+      "code": "U0-REFLECTION-BRIDGES",
+      "layer": "5_INTERNAL_METATHEORY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The Proposition Readout Price and the Actual Reach Image",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 1
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Check the encoded acceptance and refusal through the declared word interface."
+      ],
+      "missing_integration_tests": [
+        "Check the research-module receipt path alongside its registered imports."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine and audit report the evidence at the registered scope."
+      ],
+      "missing_mutation_tests": [
+        "A mismatched receipt or theorem binding should be refused at registration."
+      ]
+    },
+    "OWE-203": {
+      "id": "OWE-203",
+      "code": "R1-SUPPLIED-FREE-SINGLE-ORBIT",
+      "layer": "0_HOST_AND_ADMISSIONS",
+      "bucket": "OWED",
+      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "title": "Supplied U0 Carrier and Free Single Orbit",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 10
+      },
+      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "missing_unit_tests": [
+        "Check that excluding a selected end leaves the U0 admission intact."
+      ],
+      "missing_integration_tests": [
+        "Check the distinction between the supplied U0 admission and the historical oriented witness."
+      ],
+      "missing_end_to_end_tests": [
+        "Check that the generated spine reports U0 as a supplied orbit."
+      ],
+      "missing_mutation_tests": [
+        "A replacement of the supplied admission with a derived claim should require evidence."
       ]
     }
   }
