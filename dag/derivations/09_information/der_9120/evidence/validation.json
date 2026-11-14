@@ -1,0 +1,98 @@
+{
+  "schema": "omega_codex.lggr_e16_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "3233c54d1f6a32bb462b137bf2d9dc2571df58aa",
+  "status": "LOCAL_SLICE_CHECKED_INTEGRATION_GATES_PENDING",
+  "scope": "E16: no Boolean key exactly represents diagnostic equivalence on the eight supplied-verdict traces. All three source leaf statements and the published root are retained; one leaf proof term and the root are reused unchanged after LF normalization, and two leaf proofs are constructively adapted with originals replayed separately. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 results transfer across the source/target equivalence. Actual diagnostic quotient functions have checked inverse laws with Fin 4, unique on representatives and compatible with the Omega quotient. The published ledger says three-class diagnostic quotient; only the claim that three distinct classes suffice to rule out Bool is valid. The actual quotient has four classes, with fibers 3,3,1,1; this discrepancy is recorded without changing the publication. Nineteen active theorems: eight axiom-free, six using propext and five using propext plus Quot.sound. Rust enumerates all 72,353 two-, three- and four-valued trace keys. Actual Lean checks all 256 Boolean trace keys and 353 quotient readouts, with 33 corrupted tables rejected. The cost is the number of key values for exact diagnostic equality; no physical bit, evaluator adequacy or complete publication migration claim. LGGR deletion remains disabled.",
+  "results": {
+    "lean_census": {
+      "theorems": 19,
+      "axiom_free_theorems": 8,
+      "propext_only": 6,
+      "propext_and_quot_sound": 5,
+      "actual_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": false
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 3,
+      "leaf_proof_terms_reused_verbatim": 1,
+      "root_delegation_retained": true,
+      "active_leaf_proof_terms_replaced": 2,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 4,
+      "axiom_free": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9120/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "carrier_points": 8,
+      "ordered_pairs": 64,
+      "diagnostic_classes": 4,
+      "diagnostic_fibers": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "rust_full_trace_keys": 72353,
+      "lean_boolean_trace_keys": 256,
+      "lean_quotient_readouts": 353,
+      "exact_key_counts": [
+        0,
+        0,
+        24
+      ],
+      "congruent_key_counts": [
+        16,
+        81,
+        256
+      ],
+      "corrupted_tables_rejected": 33,
+      "actual_lean_execution": true,
+      "actual_source_and_omega_quotient_factors": true,
+      "tests_passed": 3,
+      "record": "dag/derivations/09_information/der_9120/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 19,
+      "original_compiles": true,
+      "receipt_pending": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 425
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "claim_correction": "dag/derivations/09_information/der_9120/evidence/claim_correction.json",
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9120/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted GitHub Actions (repository uses local gates)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; local-gate launcher unavailable in this workspace.",
+  "remote_import_semantics": "Remote branch verification will be recorded in LGGR after publication; this validation does not assert main integration.",
+  "repaired_attempts": [
+    "The initial oracle projected Rust field names from the Lean source type. Changed only the oracle projection to source e1/e2/eg and then passed all three Rust tests, actual Lean and all 33 corrupted tables.",
+    "DAG claim-hygiene validation rejected the word proved in narrative text. Rephrased it as checked inverse laws without changing any theorem or scope."
+  ]
+}

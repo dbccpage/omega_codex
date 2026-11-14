@@ -343,3 +343,7 @@ Added [DER-9118](atlas_claim_ledger.md#der-9118), both reconstruction directions
 ## 2026-11-14 — LGGR I E15 defect-kind normal form
 
 Added [DER-9119](atlas_claim_ledger.md#der-9119): exact source claims, inverse enum transport, both verdict reconstructions, actual quotient factors, guarded packet classification and evidence links. Published papers and earlier receipts remain unchanged; LGGR deletion stays disabled.
+
+## 2026-11-14 — LGGR I E16 Boolean key obstruction
+
+Added [DER-9120](atlas_claim_ledger.md#der-9120): all source statements, exact proof custody, current Omega no-Bool/no-Fin-3/exact-Fin-4 transport, quotient inverse laws, exhaustive Rust key checks and a source-bound correction of the three-class wording. Published papers and historical receipts remain unchanged; LGGR deletion stays disabled.

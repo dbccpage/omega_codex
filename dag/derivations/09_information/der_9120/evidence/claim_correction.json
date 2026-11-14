@@ -1,0 +1,81 @@
+{
+  "schema": "omega_codex.lggr_e16_claim_correction/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "source_ledger": {
+    "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+    "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+    "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+    "bytes": 14519
+  },
+  "source_line": 65,
+  "published_statement": "No Boolean key exactly represents the three-class diagnostic quotient.",
+  "valid_claim": "No Boolean key is exact for the diagnostic quotient. Three named pairwise distinct classes already suffice for this impossibility proof.",
+  "unsupported_reading": "Exactly three diagnostic classes: false for this eight-trace carrier.",
+  "corrected_claim": "The diagnostic quotient is in bijection with Fin 4. No Fin 3 key is exact; a Fin 4 key is exact.",
+  "task": "For every pair of supplied traces, key equality iff equal local and global Boolean verdicts.",
+  "comparison_class": "Keys with Bool, Fin 3 or Fin 4 values; actual quotient maps also checked.",
+  "cost_measure": "Number of available key values, with no physical storage interpretation.",
+  "diagnostic_classes": [
+    {
+      "key": 0,
+      "local": false,
+      "global": false,
+      "representative": "000",
+      "fiber": 3
+    },
+    {
+      "key": 1,
+      "local": false,
+      "global": true,
+      "representative": "001",
+      "fiber": 3
+    },
+    {
+      "key": 2,
+      "local": true,
+      "global": false,
+      "representative": "110",
+      "fiber": 1
+    },
+    {
+      "key": 3,
+      "local": true,
+      "global": true,
+      "representative": "111",
+      "fiber": 1
+    }
+  ],
+  "distinct_from": "Three full-packet/defect-kind classes proved in E15.",
+  "lean_theorems": [
+    "WitnessedDifference.LggrIBoolKeyMinimality.source_no_bool_key_via_omega",
+    "WitnessedDifference.LggrIBoolKeyMinimality.source_no_three_key_via_omega",
+    "WitnessedDifference.LggrIBoolKeyMinimality.source_key4_exact",
+    "WitnessedDifference.LggrIBoolKeyMinimality.key_factor_left_inverse",
+    "WitnessedDifference.LggrIBoolKeyMinimality.key_factor_right_inverse",
+    "WitnessedDifference.LggrIBoolKeyMinimality.representatives_distinct",
+    "WitnessedDifference.LggrIBoolKeyMinimality.quotient_no_bool_key",
+    "WitnessedDifference.LggrIBoolKeyMinimality.quotient_no_three_key"
+  ],
+  "rust_census": [
+    {
+      "values": 2,
+      "total": 256,
+      "congruent": 16,
+      "exact": 0
+    },
+    {
+      "values": 3,
+      "total": 6561,
+      "congruent": 81,
+      "exact": 0
+    },
+    {
+      "values": 4,
+      "total": 65536,
+      "congruent": 256,
+      "exact": 24
+    }
+  ],
+  "publication_edited": false,
+  "lggr_deletion_eligible": false
+}

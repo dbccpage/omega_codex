@@ -3986,6 +3986,18 @@
         "WitnessedDifference.LggrIOneBitReconstruction"
       ],
       "receipt": "dag/derivations/09_information/der_9119/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIBoolKeyMinimality",
+      "namespace": "WitnessedDifference.LggrIBoolKeyMinimality.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIDefectKindNormalForm"
+      ],
+      "receipt": "dag/derivations/09_information/der_9120/evidence/lean.json"
     }
   ]
 }

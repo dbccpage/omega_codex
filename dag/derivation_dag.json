@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 466 derived results (checked by 9788 constructive Lean 4.33.0 theorems across 349 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 467 derived results (checked by 9807 constructive Lean 4.33.0 theorems across 350 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 556-node derivation DAG is explicitly typed as DERIVED (466), OWED (80), or IMAGINED (10), all 9788 theorems across 349 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 557-node derivation DAG is explicitly typed as DERIVED (467), OWED (80), or IMAGINED (10), all 9807 theorems across 350 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 466,
+      "count": 467,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3562,6 +3562,16 @@
       "source": "lean4/WitnessedDifference/LggrIDefectKindNormalForm.lean",
       "receipt": "dag/derivations/09_information/der_9119/evidence/lean.json",
       "theorems_checked": 29,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIBoolKeyMinimality",
+      "source": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+      "receipt": "dag/derivations/09_information/der_9120/evidence/lean.json",
+      "theorems_checked": 19,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -39221,6 +39231,63 @@
           "dag/derivations/09_information/der_9119/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9120",
+      "code": "LGGR-I-E16-BOOL-KEY-MINIMALITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E16: no Boolean key and the exact four-class diagnostic quotient",
+      "statement": "E16: no Boolean key exactly represents diagnostic equivalence on the eight supplied-verdict traces. All three source leaf statements and the published root are retained; one leaf proof term and the root are reused unchanged after LF normalization, and two leaf proofs are constructively adapted with originals replayed separately. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 results transfer across the source/target equivalence. Actual diagnostic quotient functions have checked inverse laws with Fin 4, unique on representatives and compatible with the Omega quotient. The published ledger says three-class diagnostic quotient; only the claim that three distinct classes suffice to rule out Bool is valid. The actual quotient has four classes, with fibers 3,3,1,1; this discrepancy is recorded without changing the publication. Nineteen active theorems: eight axiom-free, six using propext and five using propext plus Quot.sound. Rust enumerates all 72,353 two-, three- and four-valued trace keys. Actual Lean checks all 256 Boolean trace keys and 353 quotient readouts, with 33 corrupted tables rejected. The cost is the number of key values for exact diagnostic equality; no physical bit, evaluator adequacy or complete publication migration claim. LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+        "lean_module": "WitnessedDifference.LggrIBoolKeyMinimality",
+        "receipt_json": "dag/derivations/09_information/der_9120/evidence/lean.json",
+        "lean_theorems": [
+          "three_pairwise_distinct_diagnostic_classes",
+          "bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+          "exact_diagnostic_dashboard_needs_non_bool_key",
+          "E16_bool_dashboard_cannot_be_exact",
+          "named_witness_correspondence",
+          "three_classes_via_omega",
+          "source_no_bool_key_via_omega",
+          "source_no_three_key_via_omega",
+          "source_key4_exact",
+          "key_representative_roundtrip",
+          "key_factor_mk",
+          "key_factor_right_inverse",
+          "key_factor_left_inverse",
+          "representatives_distinct",
+          "source_key_factor_unique",
+          "omega_key_factor_mk",
+          "key_factor_correspondence",
+          "quotient_no_bool_key",
+          "quotient_no_three_key"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_bool_key.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md",
+          "dag/derivations/09_information/der_9120/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9120/evidence/claim_correction.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -49873,6 +49940,54 @@
       "kind": "derives",
       "note": "Preserved source prerequisite and guarded Rust reconstruction from complete normal-form packets.",
       "to": "DER-9119"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean verdict carrier.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing unary factor construction and uniqueness.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing no-Bool, no-Fin-3 and exact-Fin-4 diagnostic key proofs.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source carrier and source/Omega adapter.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9108",
+      "kind": "derives",
+      "note": "Inverse trace transport for exact key impossibility and reversed Rust enumeration.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9116",
+      "kind": "derives",
+      "note": "Actual diagnostic quotient maps and relation correspondence.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9117",
+      "kind": "derives",
+      "note": "Exact named source witness triples.",
+      "to": "DER-9120"
+    },
+    {
+      "from": "DER-9119",
+      "kind": "derives",
+      "note": "Preserved source prerequisite context; separates three defect-kind classes from four diagnostic classes.",
+      "to": "DER-9120"
     }
   ],
   "admissions_catalog": {

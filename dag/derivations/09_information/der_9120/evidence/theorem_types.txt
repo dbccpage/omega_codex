@@ -1,0 +1,111 @@
+WitnessedDifference.LggrIBoolKeyMinimality.Source.three_pairwise_distinct_diagnostic_classes : ¬WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel
+      WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple
+      WitnessedDifference.LggrILocalQuotient.Source.lggrTriple ∧
+  ¬WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel
+        WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple
+        WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple ∧
+    ¬WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel
+        WitnessedDifference.LggrILocalQuotient.Source.lggrTriple
+        WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple
+'WitnessedDifference.LggrIBoolKeyMinimality.Source.three_pairwise_distinct_diagnostic_classes' does not depend on any axioms
+WitnessedDifference.LggrIBoolKeyMinimality.Source.bool_dashboard_cannot_be_exact_diagnostic_dashboard : ¬∃ f,
+    ∀ (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      f x = f y ↔ WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'WitnessedDifference.LggrIBoolKeyMinimality.Source.bool_dashboard_cannot_be_exact_diagnostic_dashboard' does not depend on any axioms
+WitnessedDifference.LggrIBoolKeyMinimality.Source.exact_diagnostic_dashboard_needs_non_bool_key : ∀
+  (f : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple → Bool),
+  ¬∀ (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      f x = f y ↔ WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'WitnessedDifference.LggrIBoolKeyMinimality.Source.exact_diagnostic_dashboard_needs_non_bool_key' does not depend on any axioms
+WitnessedDifference.LggrIBoolKeyMinimality.E16_bool_dashboard_cannot_be_exact : ¬∃ key,
+    ∀ (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      key x = key y ↔
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'WitnessedDifference.LggrIBoolKeyMinimality.E16_bool_dashboard_cannot_be_exact' does not depend on any axioms
+WitnessedDifference.LggrIBoolKeyMinimality.named_witness_correspondence : WitnessedDifference.LggrIMetricDefinitions.toOmega
+      WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple =
+    WitnessedDifference.EvaluatorGluingDefect.tAllGreen ∧
+  WitnessedDifference.LggrIMetricDefinitions.toOmega WitnessedDifference.LggrILocalQuotient.Source.lggrTriple =
+      WitnessedDifference.EvaluatorGluingDefect.tLggr ∧
+    WitnessedDifference.LggrIMetricDefinitions.toOmega
+        WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple =
+      WitnessedDifference.EvaluatorGluingDefect.tRed
+'WitnessedDifference.LggrIBoolKeyMinimality.named_witness_correspondence' does not depend on any axioms
+WitnessedDifference.LggrIBoolKeyMinimality.three_classes_via_omega : ¬WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel
+      WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple
+      WitnessedDifference.LggrILocalQuotient.Source.lggrTriple ∧
+  ¬WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel
+        WitnessedDifference.LggrILocalQuotient.Source.allGreenTriple
+        WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple ∧
+    ¬WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel
+        WitnessedDifference.LggrILocalQuotient.Source.lggrTriple
+        WitnessedDifference.LggrIPacketInsufficiency.Source.localRedGlobalRedTriple
+'WitnessedDifference.LggrIBoolKeyMinimality.three_classes_via_omega' does not depend on any axioms
+WitnessedDifference.LggrIBoolKeyMinimality.source_no_bool_key_via_omega : ¬∃ key,
+    ∀ (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      key x = key y ↔
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'WitnessedDifference.LggrIBoolKeyMinimality.source_no_bool_key_via_omega' does not depend on any axioms
+WitnessedDifference.LggrIBoolKeyMinimality.source_no_three_key_via_omega : ¬∃ key,
+    ∀ (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      key x = key y ↔
+        WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'WitnessedDifference.LggrIBoolKeyMinimality.source_no_three_key_via_omega' does not depend on any axioms
+WitnessedDifference.LggrIBoolKeyMinimality.source_key4_exact : ∀
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIBoolKeyMinimality.sourceKey4 x = WitnessedDifference.LggrIBoolKeyMinimality.sourceKey4 y ↔
+    WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'WitnessedDifference.LggrIBoolKeyMinimality.source_key4_exact' depends on axioms: [propext]
+WitnessedDifference.LggrIBoolKeyMinimality.key_representative_roundtrip : ∀ (k : Fin 4),
+  WitnessedDifference.LggrIBoolKeyMinimality.sourceKey4
+      (WitnessedDifference.LggrIBoolKeyMinimality.keyRepresentative k) =
+    k
+'WitnessedDifference.LggrIBoolKeyMinimality.key_representative_roundtrip' depends on axioms: [propext]
+WitnessedDifference.LggrIBoolKeyMinimality.key_factor_mk : ∀
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIBoolKeyMinimality.sourceKeyFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+    WitnessedDifference.LggrIBoolKeyMinimality.sourceKey4 x
+'WitnessedDifference.LggrIBoolKeyMinimality.key_factor_mk' depends on axioms: [propext]
+WitnessedDifference.LggrIBoolKeyMinimality.key_factor_right_inverse : ∀ (k : Fin 4),
+  WitnessedDifference.LggrIBoolKeyMinimality.sourceKeyFactor
+      (WitnessedDifference.LggrIBoolKeyMinimality.classForKey k) =
+    k
+'WitnessedDifference.LggrIBoolKeyMinimality.key_factor_right_inverse' depends on axioms: [propext]
+WitnessedDifference.LggrIBoolKeyMinimality.key_factor_left_inverse : ∀
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient),
+  WitnessedDifference.LggrIBoolKeyMinimality.classForKey
+      (WitnessedDifference.LggrIBoolKeyMinimality.sourceKeyFactor q) =
+    q
+'WitnessedDifference.LggrIBoolKeyMinimality.key_factor_left_inverse' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIBoolKeyMinimality.representatives_distinct : ∀ (k l : Fin 4),
+  k ≠ l →
+    ¬WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel
+        (WitnessedDifference.LggrIBoolKeyMinimality.keyRepresentative k)
+        (WitnessedDifference.LggrIBoolKeyMinimality.keyRepresentative l)
+'WitnessedDifference.LggrIBoolKeyMinimality.representatives_distinct' depends on axioms: [propext]
+WitnessedDifference.LggrIBoolKeyMinimality.source_key_factor_unique : ∀
+  (F : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient → Fin 4),
+  (∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      F (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+        WitnessedDifference.LggrIBoolKeyMinimality.sourceKey4 x) →
+    F = WitnessedDifference.LggrIBoolKeyMinimality.sourceKeyFactor
+'WitnessedDifference.LggrIBoolKeyMinimality.source_key_factor_unique' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIBoolKeyMinimality.omega_key_factor_mk : ∀
+  (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.LggrIBoolKeyMinimality.omegaKeyFactor
+      (Quotient.mk WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid x) =
+    WitnessedDifference.EvaluatorGluingDefect.key4 x
+'WitnessedDifference.LggrIBoolKeyMinimality.omega_key_factor_mk' depends on axioms: [propext]
+WitnessedDifference.LggrIBoolKeyMinimality.key_factor_correspondence : ∀
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient),
+  WitnessedDifference.LggrIBoolKeyMinimality.sourceKeyFactor q =
+    WitnessedDifference.LggrIBoolKeyMinimality.omegaKeyFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient q)
+'WitnessedDifference.LggrIBoolKeyMinimality.key_factor_correspondence' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIBoolKeyMinimality.quotient_no_bool_key : ¬∃ f,
+    ∀ (q r : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient), f q = f r ↔ q = r
+'WitnessedDifference.LggrIBoolKeyMinimality.quotient_no_bool_key' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIBoolKeyMinimality.quotient_no_three_key : ¬∃ f,
+    ∀ (q r : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient), f q = f r ↔ q = r
+'WitnessedDifference.LggrIBoolKeyMinimality.quotient_no_three_key' depends on axioms: [propext, Quot.sound]

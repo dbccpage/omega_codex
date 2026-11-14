@@ -4301,6 +4301,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy remains outside this supplied finite classification.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs."
+    },
+    "DER-9120": {
+      "soundness": "Author review; no independent second review asserted. The three source leaf statements and root are retained. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 proofs are transported; actual quotient functions are inverse to Fin 4.",
+      "prose_vs_code": "The published three-class wording is preserved but explicitly corrected: three named distinct classes suffice to exclude Bool, while the actual diagnostic quotient has four classes. One leaf proof and the root are unchanged; two leaf proof terms are constructively replaced and their originals replayed.",
+      "boundaries_assumptions": "Supplied Boolean verdicts. Task: key equality iff diagnostic equivalence. Comparison class: finite keys with two, three or four values. Cost: number of key values. No evaluator adequacy, physical memory or complete migration inference.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside this finite key problem.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21507,6 +21516,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs."
+      ]
+    },
+    "DER-9120": {
+      "id": "DER-9120",
+      "code": "LGGR-I-E16-BOOL-KEY-MINIMALITY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E16: no Boolean key and the exact four-class diagnostic quotient",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 19,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_bool_key.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 8,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs."
       ]
     }
   }

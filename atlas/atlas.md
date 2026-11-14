@@ -2207,6 +2207,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9117 · LGGR I E13: full defect packet does not determine either verdict](atlas_claim_ledger.md#der-9117) | DERIVED | Information | Yes |
 | [DER-9118 · LGGR I E14: full packet plus either verdict reconstructs the dashboard](atlas_claim_ledger.md#der-9118) | DERIVED | Information | Yes |
 | [DER-9119 · LGGR I E15: exact defect-kind normal form and verdict reconstruction](atlas_claim_ledger.md#der-9119) | DERIVED | Information | Yes |
+| [DER-9120 · LGGR I E16: no Boolean key and the exact four-class diagnostic quotient](atlas_claim_ledger.md#der-9120) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2282,3 +2283,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E15: defect-kind normal form
 
 [DER-9119](atlas_claim_ledger.md#der-9119) retains the full packet/kind equivalence, both kind/verdict diagnostic equivalences, both reconstruction directions and both quotient factors, plus the root. Four leaf proofs and the root are unchanged; three finite proofs are adapted constructively with original replay. Explicit inverse enum maps, existing Omega proofs and actual quotient factors connect all source claims. Twenty-nine active declarations and independent Rust/Lean checks support the [derivation and evidence](../dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md). The three packet classes remain distinct from four absolute diagnostic classes.
+
+## LGGR Volume I E16: Boolean key obstruction
+
+[DER-9120](atlas_claim_ledger.md#der-9120) retains all three source statements and the root, reuses existing Omega key impossibility and exactness proofs, and gives inverse functions between the actual diagnostic quotient and Fin 4. Nineteen active declarations, exhaustive Rust key checks and actual Lean quotient execution support the [derivation and evidence](../dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md). The unchanged published ledger’s “three-class” wording is explicitly corrected: three distinct witnesses suffice to rule out Bool, while the diagnostic quotient has four classes.

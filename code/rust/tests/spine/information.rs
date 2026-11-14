@@ -96,3 +96,6 @@ mod lggr_one_bit_reconstruction;
 
 #[path = "../../src/spine/information/lggr_defect_kind.rs"]
 mod lggr_defect_kind;
+
+#[path = "../../src/spine/information/lggr_bool_key.rs"]
+mod lggr_bool_key;
