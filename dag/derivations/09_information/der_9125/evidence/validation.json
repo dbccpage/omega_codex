@@ -325,5 +325,22 @@
     "The full Rust workspace test suite and hosted Actions were not run; required local gates and scoped tests passed."
   ],
   "latest_main_integration": "dag/derivations/09_information/der_9125/evidence/merged_host_integration.json",
-  "prior_validation": "dag/derivations/09_information/der_9125/evidence/validation_before_latest_main.json"
+  "prior_validation": "dag/derivations/09_information/der_9125/evidence/validation_before_latest_main.json",
+  "final_format_repair": {
+    "reason": "Retained the destination main line endings for the two generated gap-catalog files to avoid an unrelated whole-file diff.",
+    "files": [
+      {
+        "path": "dag/test_gap_catalog.json",
+        "main_line_ending": "LF",
+        "logical_sha256": "c4c9ee1c3c11783b902bd3a78a0c78cb84babea6ce3f422cbf6a1b67d2aa3b1d",
+        "logical_text_unchanged": true
+      },
+      {
+        "path": "dag/test_gap_catalog.md",
+        "main_line_ending": "LF",
+        "logical_sha256": "f3b5f8ce4cdf07f1fe770491817252ecb21c527b098a8b798f3bab3b905e2edf",
+        "logical_text_unchanged": true
+      }
+    ]
+  }
 }
