@@ -84,6 +84,8 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [ran] The one-sided exact sign test at 0.05 can first reject with five of five favorable discordant pairs. Six of seven gives 1/16, and seven of eight gives 9/256. The review's conservative 1/80 threshold first permits seven of seven. The assumed single-comparison 80% planning counts are 98, 135 and 196 for H1, H2 and H3 respectively. At the proposed sample sizes, including the observed practical margin lowers the estimated success probability to about 53%, 47% and 49% under the original planning rates. [inferred] Freeze the unit and multiplicity rule before any calls. Repeated seeds in the same task do not increase the distinct-task count. An interval wholly below the claimed margin refutes it. Insufficient precision is inconclusive. [Exact planning and cohorts](#appendix-d-falsifiable-endpoints) [Paired margin analysis](#paired-effect-margins-and-unresolved-grades)
 
+[ran] The independent-strata mean test has one-comparator support probabilities of 1.86%, 4.99% and 2.39% at the assigned sizes under the stronger planning rates. [inferred] Treat the directional test and fixed-cohort effect as the planned readout. Use a separately specified independent sampling design for population margin certification. [Mean margin and sizing](#testing-a-mean-margin-across-independent-strata)
+
 [ran] Historical LGGR replay found 432 eligible clean snapshots from 188 worlds. A no-model separator baseline matched all 432 targets. On the expanded domain with one-step-outside states, no historical snapshot admitted a uniformly correct four-unit tree. [inferred] H1 tests policy recovery against the vendor arms and uses the exact solver as a ceiling control. H2 is a partial-classification experiment with solve and recall guards. A uniformly decisive variant needs a different menu or cap. [H1 control and historical headroom](#h1-solve-ceiling-and-historical-headroom)
 
 [read] The Woland CLI can exit zero with an IDE action pending. A bound successful checker can also record a typed clarification with `NOT_SOLVED`. [inferred] Use the same frozen outcome adapter for every arm. Count a submitted candidate with a hidden pass as solved, including silent correct submissions. Count an explicit success claim with a hidden failure as false success. Score missing output and checked clarification as unsolved. An unavailable hidden grade leaves the pair unresolved. [ran] A temporary scoring probe passed 60 combinations. [IDE output](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/entrypoints/teamwork_cli.py#L720) [Checked clarification](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L195) [Scoring evidence](#appendix-d-falsifiable-endpoints)
@@ -6320,6 +6322,174 @@ run_cmd do
 [ran] Exact integer summation gives support probabilities below 0.01% for every original planning alternative, where each true benefit equals its claimed margin. The table rounds reported probabilities down to one basis point and fixes zero-effect discordance at each original planning rate. The calculations are marginal to one comparator and exclude the guards and caps. An independent implementation checked 84 binomial boundary inequalities and verified the interval envelope for every completion pattern with up to five unresolved pairs across 295,497 count cells.
 
 [inferred] Check whether the observed margin is even attainable on the locked cohort. H1 needs at least 24 additional solves, so a comparator above 96 of 120 solves leaves too little headroom. H3 needs 25 additional solves and has the same problem above 219 of 244. H2 needs at least 20 fewer false successes, so a comparator with fewer than 20 false successes leaves too little room. These are arithmetic feasibility limits. They also explain why the reported 8/8 ceiling pilot and the PFP public-check control matter when choosing the cohort and matched comparator.
+
+### Testing a mean margin across independent strata
+
+[inferred] For a population claim, take the paired score X_i to be +1 for a favorable outcome against one comparator, −1 for an unfavorable outcome, and 0 for a tie. For independently sampled task-level pairs with fixed quotas, the target is the average of their expectations under the declared sampling plan. The expectations can differ by family and stratum. Fix the number of assigned task units and the rule before seeing outcomes. Within-task repeats require an aggregation rule and remain within the same task unit.
+
+[inferred] The directional sign test is exact when the discordant signs are independent and fair under its conditional null. Pooled zero mean alone does not give that conditional law. For example, take one certain win and two independent units that are each an equally likely loss or tie. Their average expectation is zero. Conditional on exactly one discordance, its sign is favorable with probability one. Use the sign test for its declared directional hypothesis and the following separate rule for the effect margin.
+
+[inferred] To support a margin m, take the null that the average of E[X_i] is at most m. For each of four fixed multipliers s in {1,2,4,6}, set λ_s = s / (8(1+m)) and compute the product of 1 + λ_s(X_i − m) over the assigned units. All factors are nonnegative because −1 < m < 1 and λ_s < 1/(1+m). Independence makes the expectation of the product the product of the factor expectations. Their arithmetic mean is at most one under the null, so the arithmetic–geometric mean inequality bounds the expected product by one. The equal-weight average of the four products therefore also has expectation at most one. Markov’s inequality bounds a crossing of 240 by 1/240. To refute the margin, apply the rule to −X_i and −m. Across three endpoints, two comparators and two directions, a union bound controls the probability of any false crossing by 12/240. It permits dependence between comparator results. Support for an endpoint requires both comparator crossings. Refutation needs an upper-side crossing against at least one. Guard metrics and costs remain separate.
+
+[inferred] Each product is increasing in the paired outcomes. For support sensitivity, replace ungraded pairs by losses. For refutation sensitivity, replace them by wins before the sign reversal. These are worst completions for the respective claims. Keep the frozen-cohort completeness condition and report the observed finite-cohort effects separately. For clustered draws, the argument needs a predeclared independent cluster unit and its bounded score. The pooled task table alone gives no such guarantee.
+
+| Endpoint and margin | Assigned n | Support at stronger planning rates, one comparator | Refutation at zero mean, one comparator | First tested larger n with ≥90% one-comparator support | Joint support lower bound at that n |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| H1 · 20 points | 120 | 1.86% | 40.02% | 1,440 · 94.98% | 89.96% |
+| H2 · 12 points | 160 | 4.99% | 34.99% | 1,280 · 97.72% | 95.44% |
+| H3 · 10 points | 244 | 2.39% | 38.77% | 2,928 · 97.52% | 95.04% |
+
+[ran] Rust exactly summed the trinomial mass of the crossing region under the planning distributions and rounded probabilities down to a basis point. At the original rates, with the true effect exactly on its stated margin, support is between 0.01% and 0.02% at each assigned n. The stronger win/loss/tie weights per 100 are (34,6,60), (25,5,70) and (20,5,75). The zero-mean weights are (20,20,60), (10,10,80) and (10,10,80). The large-cohort joint lower bounds use the union bound on failures with the same marginal planning rates against A and C. The larger sizes are grid points at 2, 4, 8 or 12 times the assigned count. They give conditional sizing examples. They are neither estimated model effects nor a minimum sample-size theorem. [Exact calculation receipt](evidence/woland_endpoint_mean_bound/receipt.json)
+
+[ran] The Rust frontier matched direct crossing decisions on all 50,557 count cells at the three assigned sizes. A separate Node BigInt enumeration matched the nine locked-size probabilities and the product-expectation identity on 7,776 four-unit heterogeneous distribution fixtures, with 3,888 under the respective mean null. The analysis makes no model calls. [Replay counts and inputs](evidence/woland_endpoint_mean_bound/receipt.json)
+
+[inferred] Keep the fixed-cohort direction and observed-margin results as the primary planned readout at the current sizes. Treat population margin certification as separate and specify its independent unit and sampling plan before using it. In particular, repeated seeds on the 244 pinned H3 statements do not supply 2,928 independent statements. Guard metrics, hidden-grader isolation, and actual price settlement still need their own evidence. [Original endpoint plan](#appendix-d-falsifiable-endpoints)
+
+<details>
+<summary>Exact Rust planning replay</summary>
+
+[ran] Rust and Cargo 1.99.0 used num-bigint 0.4.8 with cargo run --offline --quiet --manifest-path SCRATCH/Cargo.toml, exit zero. Use a Rust 2021 scratch crate with that exact dependency and save the listing as src/main.rs. The independent Node v25.3.0 check sums the direct multinomial weights over every count cell instead of using the Rust crossing frontier. For the finite expectation verification it enumerates all outcomes on each ordered four-unit tuple of the six distributions recorded in the receipt.
+
+```rust
+use num_bigint::BigUint;
+
+const BETS: [i64; 4] = [1, 2, 4, 6];
+const MAX_NUM: i64 = 8;
+const CROSSING: u32 = 240;
+
+fn powers(value: u32, n: usize) -> Vec<BigUint> {
+    let mut result = vec![BigUint::from(1u32)];
+    for j in 0..n {
+        result.push(&result[j] * value);
+    }
+    result
+}
+
+struct MarginTest {
+    n: usize,
+    powers: Vec<[Vec<BigUint>; 3]>,
+    crossing: BigUint,
+}
+
+impl MarginTest {
+    fn new(n: usize, a: i64, b: i64) -> Self {
+        assert!(b > 0 && a.abs() < b);
+        let denominator = MAX_NUM * (b + a);
+        let powers = BETS.into_iter()
+            .map(|s| [1, -1, 0].map(|x| powers((denominator + s * (b * x - a)) as u32, n)))
+            .collect();
+        let crossing = BigUint::from(denominator as u32).pow(n as u32) * CROSSING * BETS.len();
+        Self { n, powers, crossing }
+    }
+
+    fn clears(&self, wins: usize, losses: usize) -> bool {
+        assert!(wins + losses <= self.n);
+        let ties = self.n - wins - losses;
+        let sum: BigUint = self.powers.iter()
+            .map(|p| &p[0][wins] * &p[1][losses] * &p[2][ties]).sum();
+        sum >= self.crossing
+    }
+
+    fn frontier(&self) -> Vec<usize> {
+        let mut first_win = 0;
+        let mut boundary = Vec::with_capacity(self.n + 1);
+        for losses in 0..=self.n {
+            let max_wins = self.n - losses;
+            while first_win <= max_wins && !self.clears(first_win, losses) {
+                first_win += 1;
+            }
+            if first_win > max_wins {
+                boundary.resize(self.n + 1, self.n + 1);
+                break;
+            }
+            boundary.push(first_win);
+        }
+        boundary
+    }
+}
+
+fn binomial_above(n: usize, wins: usize, win_weight: u32, tie_weight: u32,
+                  win_powers: &[BigUint], tie_powers: &[BigUint], totals: &[BigUint]) -> BigUint {
+    if wins == 0 {
+        return totals[n].clone();
+    }
+    if wins > n {
+        return BigUint::default();
+    }
+    if n - wins < wins {
+        let mut term = win_powers[n].clone();
+        let mut total = term.clone();
+        for w in ((wins + 1)..=n).rev() {
+            term = term * w * tie_weight / ((n - w + 1) * win_weight as usize);
+            total += &term;
+        }
+        total
+    } else {
+        let mut term = tie_powers[n].clone();
+        let mut excluded = term.clone();
+        for w in 0..wins - 1 {
+            term = term * (n - w) * win_weight / ((w + 1) * tie_weight as usize);
+            excluded += &term;
+        }
+        &totals[n] - excluded
+    }
+}
+
+fn mass(test: &MarginTest, [win, loss, tie]: [u32; 3]) -> (BigUint,BigUint) {
+    assert!(win > 0 && tie > 0 && loss > 0);
+    let n = test.n;
+    let win_powers = powers(win,n);
+    let tie_powers = powers(tie,n);
+    let loss_powers = powers(loss,n);
+    let totals = powers(win+tie,n);
+    let frontier = test.frontier();
+    let mut choose = BigUint::from(1u32);
+    let mut accepted = BigUint::default();
+    for (l,&w) in frontier.iter().enumerate() {
+        let r = n - l;
+        if w > r {
+            break;
+        }
+        accepted += &choose * &loss_powers[l] * binomial_above(r,w,win,tie,&win_powers,&tie_powers,&totals);
+        choose = choose * (n-l) / (l+1);
+    }
+    (accepted, BigUint::from(win+loss+tie).pow(n as u32))
+}
+
+fn main() {
+    let families = [
+        ("H1", 120, 1, 5, [30,10,60], [34,6,60], [20,20,60]),
+        ("H2", 160, 3, 25, [16,4,80], [25,5,70], [10,10,80]),
+        ("H3", 244, 1, 10, [15,5,80], [20,5,75], [10,10,80]),
+    ];
+    let mut cells_checked = 0;
+    for (id,n,a,b,original,strong,zero) in families {
+        let test = MarginTest::new(n,a,b);
+        let front = test.frontier();
+        for (l,&threshold) in front.iter().enumerate() {
+            for w in 0..=n-l {
+                assert_eq!(test.clears(w,l),w>=threshold);
+                cells_checked+=1;
+            }
+        }
+        for (label,rates) in [("boundary",original),("strong",strong)] {
+            let (k,d) = mass(&test,rates);
+            println!("{id}\t{label}\t{n}\t{}",k*10_000u32/d);
+        }
+        let (k,d) = mass(&MarginTest::new(n,-a,b),zero);
+        println!("{id}\trefute-zero\t{n}\t{}",k*10_000u32/d);
+        for multiplier in [2,4,8,12] {
+            let size = n * multiplier;
+            let (k,d) = mass(&MarginTest::new(size,a,b),strong);
+            println!("{id}\tstrong\t{size}\t{}", &k*10_000u32/&d);
+            if &k * 10u32 >= &d * 9u32 { break; }
+        }
+    }
+    println!("checked_count_cells\t{cells_checked}");
+}
+```
+
+</details>
 
 ## Appendix E. Audit of the earlier review
 

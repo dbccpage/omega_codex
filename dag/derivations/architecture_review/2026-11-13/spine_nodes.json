@@ -26441,6 +26441,33 @@
         ]
       }
     },
+    "stratified_margin_review": {
+      "status": "VERIFIED_FINITE",
+      "evidence_tag": "ran",
+      "report_anchor": "testing-a-mean-margin-across-independent-strata",
+      "receipt": "dag/derivations/architecture_review/2026-11-13/evidence/woland_endpoint_mean_bound/receipt.json",
+      "locked_sizes": [
+        120,
+        160,
+        244
+      ],
+      "strong_one_comparator_support_basis_points": [
+        186,
+        499,
+        239
+      ],
+      "higher_grid_sizes": [
+        1440,
+        1280,
+        2928
+      ],
+      "one_comparator_higher_basis_points": [
+        9498,
+        9772,
+        9752
+      ],
+      "scope": "Exact planning arithmetic under hypothetical rates. Statistical validity of the mean test is conditional on independent fixed-horizon units."
+    },
     "checked_refinement_conditions": {
       "status": "PROVED",
       "scope": "Review-only Lean examples over supplied types. Runtime instantiation remains open.",
