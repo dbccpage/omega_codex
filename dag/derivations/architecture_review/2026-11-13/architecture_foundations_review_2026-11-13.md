@@ -3224,6 +3224,157 @@ print(json.dumps(dict(tests),sort_keys=True))
 
 [ran] The prepared Anthropic manifest has 24 unique task–arm assignments, four tasks × six arms. [read] It names claude-haiku-5-5 and the runner dispatches through ProviderSolver. Neither of the proposed Woland and budget-matched Claude Code arms appears. Live grading follows a freeze keyed by run ID. The grader sends operations to the post-freeze candidate execution and keeps expected observations in the comparator. The offline freeze digest binds the sorted set of unique delivered-text hashes. Offline grading separately keys grades by task and delivery hash. [inferred] A benchmark needs a frozen assignment-to-submission mapping as well as containment and fixture checks for each added arm. The committed manifest establishes preparation status for this artifact. Historical dispatch and spend across environments remain unverified. [Prepared manifest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/manifest_anthropic.json#L3) [Stale runner header](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L1) [Actual provider dispatch](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L226) [Live freeze and grading](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L248) [Grader inputs and comparison](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/sealed_evaluator/grade.py#L149) [Task-bound grade cache](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_offline_matrix.py#L127) [Offline delivery digest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_offline_matrix.py#L149)
 
+#### What the offline ablation can measure
+
+[read] The two checked arms call the same host checker and the same immunity decision function. The direct checked control supplies an empty detector list. Both deliver on every disposition other than HOLD. Both suppress rule hits in repair feedback. PFP screening can change detector diagnostics and the stated decision basis. An admitted host danger produces HOLD with or without a detector match, including the branch where the independence check refuses the corroboration. The four task modules use four allowlisted observer IDs at nine direct danger-construction sites. [Checked arms](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/arms.py#L184) [Delivery decision](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/arms.py#L204) [Repair feedback](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/arms.py#L214) [Allowlist and decision table](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp_core/immunity.py#L95)
+
+[ran] A finite Lean transcription proves that HOLD is equivalent to admitted host danger, and that replacing the Boolean detector match preserves HOLD at a fixed signal. A separate Lean example shows that a diagnostic can change. Rust checked all 12 table rows and 24 before-and-after match comparisons. Eight comparisons changed the diagnostic or pass label and none changed HOLD. The four Lean results use no axioms. These checks concern a fixed candidate and host observation in this benchmark adapter.
+
+[ran] All eight task-policy cells choose host_only. Each has six unmeasured nonempty genome entries, totaling 48 entries. Six screened-rule removals are recorded across the two policies. The regulated and direct-with-checks arms agree in 40 comparisons of run, correct, wrong, call and refusal counts. Only task three records extra simulated cost for the regulated arm, 420 tokens and 420 micro-USD per policy. [read] Nonempty genomes are declared unmeasured. The fixture solver uses the same public repair map at every nondraft call and the checked arm changes both repair opportunity and feedback compared with the direct draft. [Fixture repair rule](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_offline_matrix.py#L56) [Genome calibration](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_offline_matrix.py#L101) [First recorded selection](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/offline_matrix_results.json#L250) [Direct draft path](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/arms.py#L173) [Conditional repair path](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/arms.py#L209)
+
+[ran] The fourth Lean result gives two possible response tables that agree on draft-only and public-check-plus-repair outcomes, yet differ on the unobserved repair-without-feedback outcome. [inferred] The observed improvement identifies the combined fixture policy. A feedback-specific comparison needs the same second-call opportunity and budget with feedback masked in the control. A PCIV comparison needs a frozen, nonempty skill treatment under matched context and budget. A delivery-level EIS comparison needs a versioned route where a detector can change delivery for a fixed host result. The pinned route can separately measure diagnostic or provenance effects.
+
+<details>
+<summary>Lean and Rust replay</summary>
+
+[ran] The Lean invocation explicitly used the Codex pin, lean +leanprover/lean4:v4.33.0 Ablation.lean. Rust 1.99.0 used rustc --edition=2021 -C debuginfo=0 ablation.rs -o ablation.exe. Both completed with exit code zero. The Rust executable also exited zero. Node v25.3.0 verified pinned blob hashes and recomputed the matrix counts.
+
+```lean
+namespace PfpOfflineAblation
+
+inductive HostSignal where
+  | absent
+  | admitted
+  | unadmitted
+  deriving DecidableEq
+
+inductive Disposition where
+  | deliver
+  | diagnostic
+  | hold
+  deriving DecidableEq
+
+inductive Basis where
+  | noAdmittedSignal
+  | matchOnly
+  | hostRefusal
+  | hostRefusalWithFailedIndependence
+  | corroborated
+  deriving DecidableEq
+
+def basis (signal1 independent : Bool) (signal2 : HostSignal) : Basis :=
+  match signal2 with
+  | .admitted =>
+    if signal1 then
+      if independent then .corroborated else .hostRefusalWithFailedIndependence
+    else .hostRefusal
+  | .absent | .unadmitted =>
+    if signal1 then .matchOnly else .noAdmittedSignal
+
+def disposition (signal1 independent : Bool) (signal2 : HostSignal) : Disposition :=
+  match basis signal1 independent signal2 with
+  | .noAdmittedSignal => .deliver
+  | .matchOnly => .diagnostic
+  | .hostRefusal | .hostRefusalWithFailedIndependence | .corroborated => .hold
+
+theorem hold_iff_admitted (matchFound independent : Bool) (danger : HostSignal) :
+    disposition matchFound independent danger = .hold ↔ danger = .admitted := by
+  cases matchFound <;> cases independent <;> cases danger <;> decide
+
+theorem screening_cannot_change_hold (before after independent : Bool) (danger : HostSignal) :
+    (disposition before independent danger = .hold) ↔
+    (disposition after independent danger = .hold) :=
+  (hold_iff_admitted before independent danger).trans
+    (hold_iff_admitted after independent danger).symm
+
+theorem screening_can_change_diagnostic :
+    disposition true false .absent = .diagnostic ∧
+    disposition false false .absent = .deliver := by decide
+
+inductive Regime where
+  | draftOnly
+  | checkOnly
+  | repairWithoutFeedback
+  | checkAndRepair
+  deriving DecidableEq
+
+def checkedDelivery (passesPublic draftCorrect repairedCorrect : Bool) : Bool :=
+  if passesPublic then draftCorrect else repairedCorrect
+
+def completion (repairWithoutFeedback : Bool) (regime : Regime) : Bool :=
+  match regime with
+  | .draftOnly | .checkOnly => false
+  | .repairWithoutFeedback => repairWithoutFeedback
+  | .checkAndRepair => checkedDelivery false false true
+
+theorem observed_arms_do_not_identify_feedback_effect :
+    completion true .draftOnly = completion false .draftOnly ∧
+    completion true .checkAndRepair = completion false .checkAndRepair ∧
+    completion true .repairWithoutFeedback ≠ completion false .repairWithoutFeedback := by
+  decide
+
+#print axioms hold_iff_admitted
+#print axioms screening_cannot_change_hold
+#print axioms screening_can_change_diagnostic
+#print axioms observed_arms_do_not_identify_feedback_effect
+end PfpOfflineAblation
+```
+
+```rust
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum HostSignal {
+    Absent,
+    Admitted,
+    Unadmitted,
+}
+
+#[derive(Debug, PartialEq, Eq)]
+enum Disposition {
+    Deliver,
+    Diagnostic,
+    Hold,
+}
+
+fn source_disposition(rule_match: bool, independent: bool, danger: HostSignal) -> Disposition {
+    match (rule_match, independent, danger) {
+        (false, _, HostSignal::Admitted) => Disposition::Hold,
+        (true, false, HostSignal::Admitted) => Disposition::Hold,
+        (true, true, HostSignal::Admitted) => Disposition::Hold,
+        (true, _, HostSignal::Absent | HostSignal::Unadmitted) => Disposition::Diagnostic,
+        (false, _, HostSignal::Absent | HostSignal::Unadmitted) => Disposition::Deliver,
+    }
+}
+
+fn direct_expected_hold(danger: HostSignal) -> bool {
+    danger == HostSignal::Admitted
+}
+
+fn main() {
+    let mut outcomes = 0;
+    let mut comparisons = 0;
+    let mut diagnostics = 0;
+    for danger in [HostSignal::Absent, HostSignal::Admitted, HostSignal::Unadmitted] {
+        for independent in [false, true] {
+            for before in [false, true] {
+                let disposition = source_disposition(before, independent, danger);
+                assert_eq!(disposition == Disposition::Hold, direct_expected_hold(danger));
+                outcomes += 1;
+                for after in [false, true] {
+                    let next = source_disposition(after, independent, danger);
+                    assert_eq!(disposition == Disposition::Hold, next == Disposition::Hold);
+                    diagnostics += usize::from(disposition != next);
+                    comparisons += 1;
+                }
+            }
+        }
+    }
+    assert_eq!((outcomes, comparisons, diagnostics), (12, 24, 8));
+    println!("12 source outcomes, 24 screening comparisons, 8 diagnostic changes");
+}
+```
+
+</details>
+
 ### Benchmark grader visibility and execution boundaries
 
 [read] The historical LGGR controller can request checks through workspace tooling. Its gateway prices each permitted check and refuses unknown, repeated or unaffordable requests without charging. The host verifies the frozen files separately. The RSI learn phase has a different disclosure rule. Its second-wave prompt sends local and global grading results and every v1 hidden value. The protocol specifies this disclosure. The host then starts fresh sessions with retained team memory. The generator reuses the seed and applies family-specific changes to build v2. The v2 grade comes after the final use wave. [Workspace permissions](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/tool_host.py#L43) [Check gateway](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L25) [Controller verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L366) [RSI learning protocol](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L155) [V1 disclosure](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L479) [V2 generator](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L234) [V2 verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L507)
@@ -3936,6 +4087,8 @@ fn main() {
 [ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records 362 Markdown path pairs with source dispositions and 2,389 awaiting them.
 
 ## Execution record
+
+- [ran] The [PFP ablation identification](#what-the-offline-ablation-can-measure) checked the pinned decision branches, task observer sites and calibration rows. Four Lean results used no axioms. Rust confirmed fixed-input HOLD parity over the finite decision table.
 
 - [ran] The [LGGR paper custody](#lggr-paper-and-release-custody) compares 19 pinned package pairs and 134 Markdown candidates. Git, Node and bsdtar commands exited zero, and all 94 required members absent from the loose destination trees were located by manifest digest in the retained ZIPs.
 

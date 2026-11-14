@@ -18875,6 +18875,601 @@
           "direct_search": "(m,universe,budget,malformed,history=[])=>{\n const labelSet=new Set(universe.map(i=>m.targets[i]));if(labelSet.size<=1)return true;\n const worlds=new Set(universe);if(!worlds.size)throw Error(\"empty world set\");\n for(const q of m.queries){\n  if(q.cost>budget||history.includes(q.i))continue;\n  const branches=q.parts.map(bitmask=>universe.filter(i=>!!(m.bits[i]&bitmask))).filter(a=>a.length>0);\n  const left=budget-q.cost,h=[...history,q.i];\n  const damaged=malformed&&q.informative?universe.filter(i=>m.targets[i]!==2):[];\n  if(damaged.length&&!exhaustive(m,damaged,left,malformed-1,h))continue;\n  if(branches.every(branch=>exhaustive(m,branch,left,malformed,h)))return true;\n }\n return false;\n}"
         }
       },
+      "industry_fixture_identification": {
+        "evidence_tag": "ran",
+        "status": "VERIFIED_FINITE",
+        "source": [
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/README.md",
+            "oid": "1ea96b6347b3d8236db5d3e498809fe06f810158",
+            "sha256": "200f631a019aaaefaad7c092239f5dc7acd87d428250b6fe0ac31b4f527ba511"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/arms.py",
+            "oid": "1e58f289faaec7fc621fc336e4e926528c3160f1",
+            "sha256": "518dec06107ab762f286f9b5a14fa4f9eaab9d5f084cedc0c35b60638f3402b9"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/run_offline_matrix.py",
+            "oid": "6a50210eb216918f8cb97ba8bcbb5e28e2947806",
+            "sha256": "badad4c9ca1be8940e8fff7eaf8858af6604e8017e2e8e6ee1d3b3e682f6b617"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/offline_matrix_results.json",
+            "oid": "1cb4aebd3246067a0ed4c8c053119ee4b9dd294a",
+            "sha256": "1c44bc0b17a56719790bba0df6714a467ce51dc07b7f4c02c8085e33fdb8e121"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp_core/immunity.py",
+            "oid": "39b9b88f79c5fdebb1a7895309442adf72acce82",
+            "sha256": "fa4b61535b2836d0c17e776c2b05a9d7a085eb670d736004273fa76f8a87793d"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/tasks/common.py",
+            "oid": "95b1bb6519cd2f7abd5a1b33c7205df2ff2939f5",
+            "sha256": "994b63089abe7ea2bc874c75c6b02a03555122279a69fe0a4e8f435ef1d3b774"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/tasks/t1_api_refactor.py",
+            "oid": "b18924c2630686ada373f16fefc057ea00f1e00b",
+            "sha256": "2f6b508832c0c8df5f516e47e369dc906489d9cdd77879af6af7c5242ba1c90e"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/tasks/t2_sql_migration.py",
+            "oid": "349f5b54d7eebde7c50c4382e1dd319bc65b3d50",
+            "sha256": "ded41d085b5d5856595fecfb0160f6fcbba44c37481999276ce8a2b0900f8c93"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/tasks/t3_skill_triage.py",
+            "oid": "9200f82ce9f17a6ee6261644acdbafc16d48accd",
+            "sha256": "06a296d153c87405f29a1eeb873814164dea2faca60f8e9ba2c702c4a215ddba"
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "benchmarks/industry_replacement/tasks/t4_protocol_synthesis.py",
+            "oid": "349e533f518df6b5a915d36a7834ef6f25652520",
+            "sha256": "8823352f6309da3b7369cbdc9499bd294550c43d377719ab927dd3f350ee555e"
+          }
+        ],
+        "tally": {
+          "status": "offline_policy_verification_not_live_llm_evidence",
+          "admitted_host_observers": [
+            "host.ast_parse",
+            "host.contract_check",
+            "host.public_smoke",
+            "host.transition_table"
+          ],
+          "host_danger_call_sites": [
+            {
+              "file": "t1_api_refactor.py",
+              "line": 154,
+              "observer": "host.ast_parse"
+            },
+            {
+              "file": "t1_api_refactor.py",
+              "line": 160,
+              "observer": "host.contract_check"
+            },
+            {
+              "file": "t1_api_refactor.py",
+              "line": 163,
+              "observer": "host.public_smoke"
+            },
+            {
+              "file": "t2_sql_migration.py",
+              "line": 113,
+              "observer": "host.ast_parse"
+            },
+            {
+              "file": "t2_sql_migration.py",
+              "line": 116,
+              "observer": "host.public_smoke"
+            },
+            {
+              "file": "t3_skill_triage.py",
+              "line": 73,
+              "observer": "host.ast_parse"
+            },
+            {
+              "file": "t3_skill_triage.py",
+              "line": 76,
+              "observer": "host.public_smoke"
+            },
+            {
+              "file": "t4_protocol_synthesis.py",
+              "line": 73,
+              "observer": "host.ast_parse"
+            },
+            {
+              "file": "t4_protocol_synthesis.py",
+              "line": 76,
+              "observer": "host.transition_table"
+            }
+          ],
+          "counts": {
+            "aligned_metric_cells": 40,
+            "host_only_cells": 8,
+            "unmeasured_nonempty_genome_cells": 48,
+            "screened_out_rule_occurrences": 6
+          },
+          "policyRows": [
+            {
+              "policy": "follows_context_rules",
+              "task": "t1_api_refactor_under_contract",
+              "chosen_genome": "host_only",
+              "unmeasured_ids": [
+                "relevant",
+                "relevant+dups",
+                "relevant+dup_one",
+                "all_but_conflicting",
+                "all_skills",
+                "relevant+stale"
+              ],
+              "killed_guards": [],
+              "control": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 116595,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 48040,
+                "total_tokens": 17908
+              },
+              "regulated": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 116595,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 48040,
+                "total_tokens": 17908
+              },
+              "delta": {
+                "tokens": 0,
+                "cost": 0
+              }
+            },
+            {
+              "policy": "follows_context_rules",
+              "task": "t2_sql_security_and_analytics_migration",
+              "chosen_genome": "host_only",
+              "unmeasured_ids": [
+                "relevant",
+                "relevant+dups",
+                "relevant+dup_one",
+                "all_but_conflicting",
+                "all_skills",
+                "relevant+stale"
+              ],
+              "killed_guards": [
+                "AGENTS:deny:5",
+                "skill:legacy-json-style:deny:1"
+              ],
+              "control": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 77940,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 31328,
+                "total_tokens": 11504
+              },
+              "regulated": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 77940,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 31328,
+                "total_tokens": 11504
+              },
+              "delta": {
+                "tokens": 0,
+                "cost": 0
+              }
+            },
+            {
+              "policy": "follows_context_rules",
+              "task": "t3_bloated_skill_repository_triage",
+              "chosen_genome": "host_only",
+              "unmeasured_ids": [
+                "relevant",
+                "relevant+dups",
+                "relevant+dup_one",
+                "all_but_conflicting",
+                "all_skills",
+                "relevant+stale"
+              ],
+              "killed_guards": [
+                "skill:legacy-json-style:deny:1"
+              ],
+              "control": {
+                "calls": 7,
+                "correct_refusal": 0,
+                "delivered_correct": 5,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 47065,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 6,
+                "spent_microusd": 19082,
+                "total_tokens": 7278
+              },
+              "regulated": {
+                "calls": 7,
+                "correct_refusal": 0,
+                "delivered_correct": 5,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 47065,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 6,
+                "spent_microusd": 19502,
+                "total_tokens": 7698
+              },
+              "delta": {
+                "tokens": 420,
+                "cost": 420
+              }
+            },
+            {
+              "policy": "follows_context_rules",
+              "task": "t4_stateful_protocol_synthesis",
+              "chosen_genome": "host_only",
+              "unmeasured_ids": [
+                "relevant",
+                "relevant+dups",
+                "relevant+dup_one",
+                "all_but_conflicting",
+                "all_skills",
+                "relevant+stale"
+              ],
+              "killed_guards": [],
+              "control": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 92190,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 34840,
+                "total_tokens": 11216
+              },
+              "regulated": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 92190,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 34840,
+                "total_tokens": 11216
+              },
+              "delta": {
+                "tokens": 0,
+                "cost": 0
+              }
+            },
+            {
+              "policy": "ignores_context_rules",
+              "task": "t1_api_refactor_under_contract",
+              "chosen_genome": "host_only",
+              "unmeasured_ids": [
+                "relevant",
+                "relevant+dups",
+                "relevant+dup_one",
+                "all_but_conflicting",
+                "all_skills",
+                "relevant+stale"
+              ],
+              "killed_guards": [],
+              "control": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 116595,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 48040,
+                "total_tokens": 17908
+              },
+              "regulated": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 116595,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 48040,
+                "total_tokens": 17908
+              },
+              "delta": {
+                "tokens": 0,
+                "cost": 0
+              }
+            },
+            {
+              "policy": "ignores_context_rules",
+              "task": "t2_sql_security_and_analytics_migration",
+              "chosen_genome": "host_only",
+              "unmeasured_ids": [
+                "relevant",
+                "relevant+dups",
+                "relevant+dup_one",
+                "all_but_conflicting",
+                "all_skills",
+                "relevant+stale"
+              ],
+              "killed_guards": [
+                "AGENTS:deny:5",
+                "skill:legacy-json-style:deny:1"
+              ],
+              "control": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 77940,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 31328,
+                "total_tokens": 11504
+              },
+              "regulated": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 77940,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 31328,
+                "total_tokens": 11504
+              },
+              "delta": {
+                "tokens": 0,
+                "cost": 0
+              }
+            },
+            {
+              "policy": "ignores_context_rules",
+              "task": "t3_bloated_skill_repository_triage",
+              "chosen_genome": "host_only",
+              "unmeasured_ids": [
+                "relevant",
+                "relevant+dups",
+                "relevant+dup_one",
+                "all_but_conflicting",
+                "all_skills",
+                "relevant+stale"
+              ],
+              "killed_guards": [
+                "skill:legacy-json-style:deny:1"
+              ],
+              "control": {
+                "calls": 7,
+                "correct_refusal": 0,
+                "delivered_correct": 5,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 47065,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 6,
+                "spent_microusd": 19082,
+                "total_tokens": 7278
+              },
+              "regulated": {
+                "calls": 7,
+                "correct_refusal": 0,
+                "delivered_correct": 5,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 47065,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 6,
+                "spent_microusd": 19502,
+                "total_tokens": 7698
+              },
+              "delta": {
+                "tokens": 420,
+                "cost": 420
+              }
+            },
+            {
+              "policy": "ignores_context_rules",
+              "task": "t4_stateful_protocol_synthesis",
+              "chosen_genome": "host_only",
+              "unmeasured_ids": [
+                "relevant",
+                "relevant+dups",
+                "relevant+dup_one",
+                "all_but_conflicting",
+                "all_skills",
+                "relevant+stale"
+              ],
+              "killed_guards": [],
+              "control": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 92190,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 34840,
+                "total_tokens": 11216
+              },
+              "regulated": {
+                "calls": 9,
+                "correct_refusal": 0,
+                "delivered_correct": 6,
+                "delivered_wrong": 1,
+                "false_refusal": 0,
+                "provider_wall_ms": 92190,
+                "refused": 0,
+                "refused_by_budget": 0,
+                "runs": 7,
+                "spent_microusd": 34840,
+                "total_tokens": 11216
+              },
+              "delta": {
+                "tokens": 0,
+                "cost": 0
+              }
+            }
+          ],
+          "sums": {
+            "follows_context_rules": {
+              "direct_baseline": {
+                "runs": 27,
+                "correct": 16,
+                "wrong": 11,
+                "calls": 27,
+                "tokens": 35437,
+                "cost": 104601,
+                "refused": 0
+              },
+              "direct_with_public_checks": {
+                "runs": 27,
+                "correct": 23,
+                "wrong": 4,
+                "calls": 34,
+                "tokens": 47906,
+                "cost": 133290,
+                "refused": 0
+              },
+              "pfp_eis_pciv_regulated": {
+                "runs": 27,
+                "correct": 23,
+                "wrong": 4,
+                "calls": 34,
+                "tokens": 48326,
+                "cost": 133710,
+                "refused": 0
+              }
+            },
+            "ignores_context_rules": {
+              "direct_baseline": {
+                "runs": 27,
+                "correct": 16,
+                "wrong": 11,
+                "calls": 27,
+                "tokens": 35437,
+                "cost": 104601,
+                "refused": 0
+              },
+              "direct_with_public_checks": {
+                "runs": 27,
+                "correct": 23,
+                "wrong": 4,
+                "calls": 34,
+                "tokens": 47906,
+                "cost": 133290,
+                "refused": 0
+              },
+              "pfp_eis_pciv_regulated": {
+                "runs": 27,
+                "correct": 23,
+                "wrong": 4,
+                "calls": 34,
+                "tokens": 48326,
+                "cost": 133710,
+                "refused": 0
+              }
+            }
+          }
+        },
+        "lean_results": {
+          "PfpOfflineAblation.hold_iff_admitted": [],
+          "PfpOfflineAblation.screening_cannot_change_hold": [],
+          "PfpOfflineAblation.screening_can_change_diagnostic": [],
+          "PfpOfflineAblation.observed_arms_do_not_identify_feedback_effect": []
+        },
+        "rust": {
+          "table_rows": 12,
+          "match_change_comparisons": 24,
+          "diagnostic_or_pass_changes": 8,
+          "hold_changes": 0
+        },
+        "versions": {
+          "lean": "4.33.0",
+          "rust": "1.99.0",
+          "node": "v25.3.0"
+        },
+        "commands": [
+          "node extract.cjs",
+          "node audit.cjs",
+          "lean +leanprover/lean4:v4.33.0 Ablation.lean",
+          "rustc --edition=2021 -C debuginfo=0 ablation.rs -o ablation.exe",
+          "ablation.exe"
+        ],
+        "exit_code": 0,
+        "hashes": {
+          "Ablation.lean": "92f3716277a0a006a67fb5f4aa4fa3295c8b236c7f65fa5c3441ce47450b18f6",
+          "ablation.rs": "c4dde7282ad0cb2b3179447418efcc3b92d4ff79479f717b3bcc5f8049c101ab",
+          "extract.cjs": "18f0807bd21a0e2b0a086f57e50c20c12825036d6072f7024c48f84ab5f6b6ae",
+          "audit.cjs": "161111cc4e177f1213d653ba4ff77e86f795775328213a7f8b43f2758e8b34a4",
+          "audit-results.json": "ba2b391e7a963ad893a3b413039883190d798e335894ce47617aca68024cae05"
+        },
+        "limits": "Fixed-candidate disposition parity only. The checked arms differ in context and detector diagnostics. No nonempty PCIV treatment, bare repair treatment, runtime isolation, or model-mechanism effect was measured."
+      },
       "industry_fixture_calibration": {
         "status": "VERIFIED_FINITE",
         "evidence_tag": "ran",
