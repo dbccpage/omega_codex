@@ -1,0 +1,8 @@
+'Unnamed.ApartFirst.same_equivalence' does not depend on any axioms
+'Unnamed.ApartFirst.same_can_fail_transitivity' does not depend on any axioms
+'Unnamed.ApartFirst.tight_pair_gives_ends' does not depend on any axioms
+'Unnamed.ApartFirst.single_orbit_apart' does not depend on any axioms
+'Unnamed.ApartFirst.observer_cotransitivity_price' does not depend on any axioms
+'Unnamed.ApartFirst.restricted_forcing_can_be_stronger' depends on axioms: [propext, Quot.sound]
+'Unnamed.ApartFirst.relative_unique_map_class' depends on axioms: [Quot.sound]
+'Unnamed.ApartFirst.distinction_at_type_level' does not depend on any axioms

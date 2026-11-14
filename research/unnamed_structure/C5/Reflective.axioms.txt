@@ -1,0 +1,6 @@
+'Unnamed.Reflective.sum_models_pair' does not depend on any axioms
+'Unnamed.Reflective.inductive_models_pair' does not depend on any axioms
+'Unnamed.Reflective.prop_iso_iff_readout' depends on axioms: [propext]
+'Unnamed.Reflective.prop_readout_of_unique_choice' does not depend on any axioms
+'Unnamed.Reflective.checker_realizes_pair' depends on axioms: [propext]
+'Unnamed.Reflective.checker_distinguishes_inputs' depends on axioms: [propext]
