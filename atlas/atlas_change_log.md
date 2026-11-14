@@ -31,6 +31,8 @@ The 375-file [recovered-source package](../dag/derivations/integration/README.md
 
 OWE-120 adds one open obligation to the finite action chain. The Atlas now covers 527 DAG entries, including the existing 526.
 
+DER-349 and OWE-121 add the accountability instances of the fibre criterion and what they leave owed, in the band Authority and receipts. The Atlas now covers 531 DAG entries.
+
 Moved the 324 active Lean receipts next to their derivation stages or into the shared derivation archive. The [relocation map](../dag/derivations/lean_receipt_relocations.json) records the old and new paths. The verifier registry points to the new locations, and gated receipts still bind the original bytes at their recorded commits.
 
 ## Fixed-basis fit review and integration

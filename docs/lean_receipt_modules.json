@@ -3534,6 +3534,19 @@
       "receipt": "dag/derivations/integration/lean_receipts/wdp_external_witness_verification.json"
     },
     {
+      "module": "WitnessedDifference.AccountabilityInstances",
+      "namespace": "WitnessedDifference.AccountabilityInstances.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ProposalAdmissionBridge",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json"
+    },
+    {
       "module": "WitnessedDifference.PathAction",
       "namespace": "WitnessedDifference.PathAction.",
       "allowed_axioms": [
