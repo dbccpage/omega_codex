@@ -1717,6 +1717,50 @@
         "status": "DISCHARGED_DECLARED_FINITE_SCOPE"
       }
     },
+    "pair_equality_specialization": {
+      "evidence_tag": "ran",
+      "status": "VERIFIED_FINITE",
+      "report_anchor": "pair-equality-acquisition-as-priced-observation",
+      "references": [
+        {
+          "repo": "19L57G1",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean",
+          "blob": "f51b84fce99c5c80853d911944626e34381a1986",
+          "line": 573
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "blob": "0b71f73992cc0f5e303dd92904c67955b36a3c70",
+          "line": 96
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/PricedObservation.lean",
+          "blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
+          "line": 262
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/observation_cost.rs",
+          "blob": "81c1d1fdc0f7d4ae0b261d017911bb35ab5de901",
+          "line": 126
+        }
+      ],
+      "cases": {
+        "four_point_partition_families": 32768,
+        "strict_advantage_families": 13954,
+        "lean_fixtures": 2,
+        "native_certificate_acceptances": 5,
+        "native_cost_mutation_refusals": 5,
+        "native_reference_state_cap": 10
+      },
+      "missing_edge": "A formal translation for arbitrary declared partition families must preserve equality-kernel targets, sharpness and worst-case unit query cost in both directions."
+    },
     "affine_joint_support_boundary": {
       "evidence_tag": "read",
       "math": {

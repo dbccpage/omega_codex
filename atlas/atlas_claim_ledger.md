@@ -36,6 +36,8 @@ The source review classifies all 3,360 indexed cross-language candidate blob pai
 
 [The Woland host-verdict replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-verdicts-for-the-two-allocation-checker-conventions) records the finite verdict correspondence under ARCH-REVIEW-2026-11-13. The [receipt](../dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_host_verdict/receipt.json) binds both checker conventions to the earlier proof and observation evidence.
 
+[The pair-equality acquisition crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pair-equality-acquisition-as-priced-observation) links the Genesis actor task to the generic Codex pricing model. It records two exact Lean instances, the four-point Rust census and the pinned Anomalon certificate cases under ARCH-REVIEW-2026-11-13.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

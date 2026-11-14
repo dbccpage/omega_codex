@@ -36,6 +36,8 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 - [ran] The [scholarly metadata audit](#scholarly-metadata-and-package-identity) found 20 shared title groups across 49 metadata paths, compared 22 source-package pairs, and checked the three cross-repository citation DOI matches against pinned bytes.
 
+- [ran] The [pair-equality acquisition crosswalk](#pair-equality-acquisition-as-priced-observation) identifies the Genesis actor kernel as a specialization of the Codex pricing model. It gives a strict fixed-versus-adaptive case and the Anomalon runtime cap that prevents the full four-point replay.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Lean connects priced observation to the hidden-chord policy directly. The other arrows identify the assumptions or bridges each step needs, including the projection, CODA, observer, institutional and Woland correspondences.
@@ -567,6 +569,190 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 - [read] **joint marked result normalization** (4 pairs). Both sources jointly rename the multiplicity tables and marked triples. Plain stripping preserves the triples. The marked result uses root-normalized excess and the same decoration permutation, with an explicit native permutation bound. [Pinned source 221](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/genesis_ongoing/code/twentyfifth/state.py#L221) [Source 247](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/genesis_ongoing/code/twentyfifth/state.py#L247) [Source 272](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/genesis_ongoing/code/twentyfifth/state.py#L272) [Source 62](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/genesis_marked_result.rs#L62) [Source 85](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/genesis_marked_result.rs#L85) [Source 125](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/genesis_marked_result.rs#L125)
 
 [ran] The probe theorem elaborated with `propext` and `Quot.sound`. Its task is exact acquisition of any actor on `n` points. It compares adaptive pair-equality protocols with a readout, charging one unit per probe in the worst case. The full-family minimum is the number of unordered pairs. In Rust, the independent four-point calculation enumerated partitions from raw vertex labels and used increasing depth feasibility for all 32,768 families, including the empty family. The full family required six probes. [inferred] A Woland acquisition claim still needs a correspondence of task, family, observable and cost. [Lean acquisition theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ProbeAcquisition.lean#L491) [Rust recurrence](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/probe_acquisition.rs#L139)
+
+### Pair-equality acquisition as priced observation
+
+[read] Genesis and the Codex actor kernel ask for the entire equality relation on a supplied finite carrier. A transcript is sharp exactly when the readout agrees on every pair. The generic Codex solver instead takes a finite question value, a free report and a shelf of priced reads. Encode each distinct partition as one state, use its equality pattern as the target, supply the same empty report in every state, and charge one unit for each unordered-pair read. Equality patterns determine partitions, and a constant target on a nonempty leaf supplies its sharp readout. Conversely, a sharp readout determines the equality pattern. The cost measures coincide because reading a pair leaves the state unchanged and costs one. [Genesis acquisition](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean#L573) [Codex sharpness](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ProbeAcquisition.lean#L96) [Generic instance](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L262) [Fixed optimum](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L625) [Adaptive optimum](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L1116)
+
+[ran] The Rust driver enumerated 256 raw labelings on four points and recovered exactly the 15 partitions of the pinned Codex kernel. It tried all 64 fixed suites on every one of the 32,768 partition families and compared their minima with the kernel's adaptive minimax. Adaptivity strictly reduced cost on 13,954 families. The full family costs six either way. Restricting the carrier to exactly one, two, three or four classes gives respective costs 0, 3, 5 and 0 for both policies. The four-class promise determines the discrete partition from the start. [Pinned Rust minimax](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/probe_acquisition.rs#L139) [Pinned promise counterexample](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ProbeAcquisition.lean#L551)
+
+[ran] Lean 4.33.0 proved both optima for the four-world family with labels 0000, 0011, 0012 and 0100: fixed cost three and adaptive cost two. Ask 02 first. On equality, ask 01 to distinguish 0000 from 0100. On inequality, ask 23 to distinguish 0011 from 0012. The Lean fixed-suite enumeration rules out every two-read suite. Lean also proved zero cost for the four-class singleton. Both scratch declarations use **propext**. The imported **adaptiveOpt_spec** and **feasibility_iff** each use **propext** and **Quot.sound**. The larger Lean probes were stopped without a complete run. The Rust census supplies the full-family comparison.
+
+[ran] The pinned Anomalon Lean file is byte-identical to the Codex generic solver. The pinned Anomalon Rust solver and its separate certificate verifier reproduced the strict and the four exact-class cases, with five accepted certificates and five refused adaptive-value mutations. Its constructor refused the full 15-state family because the reference cap is ten states. [Anomalon proof export](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/evidence/priced_observation_lean/PricedObservation.lean#L262) [Cap and constructor](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L126) [Solver](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L301) [Verifier](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L410)
+
+[inferred] Codex owns the generic mathematics and the active actor specialization. Genesis retains the historical derivation. Anomalon consumes a pinned generic proof export and retains responsibility for its executable input caps and certificate replay. A machine-checked bridge for arbitrary finite actor families would identify the pair transcript and the generic decision tree, preserve sharpness in both directions, and show the same worst-case cost. The two checked Lean instances and five native certificates establish their stated cases.
+
+<details>
+<summary>Scratch sources and execution results</summary>
+
+[ran] Export the listed source blobs by the review pins. In scratch, compile the unmodified generic Lean source with lean +leanprover/lean4:v4.33.0 -o PricedObservation.olean PricedObservation.lean. Put the output directory on LEAN_PATH and run PairKernelStrict.lean with the same toolchain. Save the pinned Codex probe source as acquisition.rs and compile compare.rs with rustc --edition=2021 -O -A dead_code compare.rs -o compare.exe. Run compare.exe. For the native check, save the pinned Anomalon source as src/observation_cost.rs, use the manifest and src/main.rs below and run cargo run --offline. All final commands exited zero. The first smaller Lean probe hit the reduction-depth limit and the first native build lacked the hex dependency in its scratch manifest. The final runs use the shown depth setting and the exact pinned dependency.
+
+```rust
+mod acquisition;
+use std::collections::BTreeMap;
+
+const N: usize = 4;
+const PAIRS: [(usize, usize); 6] = [(0,1),(0,2),(0,3),(1,2),(1,3),(2,3)];
+
+fn response(labels: &[usize]) -> u8 {
+    PAIRS.iter().enumerate().fold(0, |bits, (index, &(a,b))| {
+        bits | (u8::from(labels[a] == labels[b]) << index)
+    })
+}
+
+fn separates(suite: u8, candidates: &[u8]) -> bool {
+    let mut seen = 0u64;
+    for candidate in candidates {
+        let bit = 1u64 << (candidate & suite);
+        if seen & bit != 0 {
+            return false;
+        }
+        seen |= bit;
+    }
+    true
+}
+
+fn fixed(candidates: &[u8]) -> u32 {
+    (0..=63).filter(|&suite| separates(suite, candidates))
+        .map(u8::count_ones).min().unwrap()
+}
+
+fn main() {
+    let mut raw_histogram = BTreeMap::new();
+    for assignment in 0..N.pow(N as u32) {
+        let labels: Vec<_> = (0..N).map(|i| (assignment / N.pow(i as u32)) % N).collect();
+        *raw_histogram.entry(response(&labels)).or_insert(0) += 1;
+    }
+
+    let partitions = acquisition::partitions(N);
+    let responses: Vec<_> = partitions.iter().map(|labels| response(labels)).collect();
+    assert_eq!(responses.len(), 15);
+    let mut ordered = responses.clone();
+    ordered.sort_unstable();
+    assert_eq!(ordered, raw_histogram.keys().copied().collect::<Vec<_>>());
+
+    let mut counts = BTreeMap::new();
+    let mut first_strict = None;
+    for family in 0..(1u64 << partitions.len()) {
+        let candidates: Vec<_> = responses.iter().enumerate()
+            .filter_map(|(i, &bits)| (family & (1 << i) != 0).then_some(bits)).collect();
+        let fixed = fixed(&candidates);
+        let adaptive = acquisition::game_value(N, family);
+        assert!(adaptive <= fixed, "family {family}");
+        *counts.entry((fixed, adaptive)).or_insert(0) += 1;
+        if adaptive < fixed && first_strict.is_none() {
+            first_strict = Some((family, candidates));
+        }
+    }
+    let (family, candidates) = first_strict.unwrap();
+    let selected = partitions.iter().enumerate()
+        .filter_map(|(i, p)| (family & (1 << i) != 0).then_some(p)).collect::<Vec<_>>();
+    let full = (1 << partitions.len()) - 1;
+    println!("full fixed={} adaptive={}", fixed(&responses), acquisition::game_value(N, full));
+    println!("first strict family {family}; responses={candidates:?}; labels={selected:?}; fixed={} adaptive={}", fixed(&candidates), acquisition::game_value(N, family));
+    println!("counts {counts:?}");
+    for classes in 1..=N {
+        let family = acquisition::family(N, &|k| k == classes);
+        let candidates = responses.iter().enumerate()
+            .filter_map(|(i, &p)| (family & (1 << i) != 0).then_some(p)).collect::<Vec<_>>();
+        println!("exact class count {classes}: families={} fixed={} adaptive={}", candidates.len(),
+            fixed(&candidates), acquisition::game_value(N, family));
+    }
+}
+```
+
+```lean
+import PricedObservation
+
+open OmegaCodex.PricedObservation
+
+def pairKernel (responses : List Nat) : Instance responses.length 6 Unit Nat Bool where
+  report _ := ()
+  question state := responses.get state
+  meas pair state := (responses.get state / (2 ^ pair.val)) % 2 == 1
+  price _ := 1
+  den := 1
+
+def strict := pairKernel [63,33,1,38]
+def fourClasses := pairKernel [0]
+
+
+def observed {n : Nat} (inst : Instance n 6 Unit Nat Bool) : Cost × Cost :=
+  (fixedOpt inst, adaptiveOpt inst)
+
+set_option maxRecDepth 4096
+
+theorem strict_gap : fixedOpt strict = .fin 3 ∧ adaptiveOpt strict = .fin 2 := by decide
+theorem four_class_free :
+    fixedOpt fourClasses = .fin 0 ∧ adaptiveOpt fourClasses = .fin 0 := by decide
+#print axioms strict_gap
+#print axioms four_class_free
+#eval [observed strict, observed fourClasses]
+#print axioms adaptiveOpt_spec
+#print axioms feasibility_iff
+```
+
+```toml
+[package]
+name = "priced-pair-kernel-audit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+num-bigint = { version = "=0.4.8", features = ["serde"] }
+num-rational = { version = "=0.4.2", features = ["serde"] }
+num-traits = "=0.2.19"
+serde_json = "=1.0.151"
+sha2 = "=0.10.9"
+thiserror = "=2.0.20"
+hex = "=0.4.3"
+```
+
+```rust
+mod observation_cost;
+use num_rational::BigRational;
+use observation_cost::{
+    certificate_json, solve, verify_certificate_json, Instrument, ObservationCostError,
+    ObservationInstance,
+};
+
+const FULL: &[u8] = &[0,1,2,4,8,11,12,16,18,21,32,33,38,56,63];
+
+fn instance(responses: &[u8]) -> Result<ObservationInstance, ObservationCostError> {
+    let labels: Vec<_> = responses.iter().map(u8::to_string).collect();
+    let instruments = ["01", "02", "03", "12", "13", "23"].iter().enumerate()
+        .map(|(index, name)| Instrument {
+            name: (*name).to_owned(),
+            outcomes: responses.iter().map(|bits| ((bits >> index) & 1).to_string()).collect(),
+            cost: BigRational::from_integer(1.into()),
+        }).collect();
+    ObservationInstance::new(labels.clone(), vec![String::new(); responses.len()], labels, instruments)
+}
+
+fn main() {
+    for (label, responses, fixed, adaptive) in [
+        ("strict", &[63,33,1,38][..], 3, 2),
+        ("one-class", &[63][..], 0, 0),
+        ("two-class", &[11,12,18,21,33,38,56][..], 3, 3),
+        ("three-class", &[1,2,4,8,16,32][..], 5, 5),
+        ("four-class", &[0][..], 0, 0),
+    ] {
+        let instance = instance(responses).unwrap();
+        let certificate = solve(&instance);
+        assert_eq!(certificate.fixed_value, Some(BigRational::from_integer(fixed.into())));
+        assert_eq!(certificate.adaptive_value, Some(BigRational::from_integer(adaptive.into())));
+        let mut json = certificate_json(&certificate);
+        assert!(verify_certificate_json(&instance, &json).accepted);
+        json["adaptive"]["value"] = serde_json::json!((adaptive + 1).to_string());
+        assert!(!verify_certificate_json(&instance, &json).accepted);
+        println!("{label}: fixed {fixed}, adaptive {adaptive}, certificate replay and value mutation checked");
+    }
+    assert!(matches!(instance(FULL), Err(ObservationCostError::CapExceeded)));
+    println!("full (15 partitions): CapExceeded");
+}
+```
+
+</details>
 
 ### Gauge results, calibrated observations and bounded controls
 
