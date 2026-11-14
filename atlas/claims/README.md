@@ -19,3 +19,4 @@ sources. The claim pages link back to the source material they use.
 | DER-343 | [Action on finite paths: pairing, additivity and phase](08_succession/path_action.md) |
 | DER-344 | [The path sum on finite paths and its composition law](08_succession/path_sum.md) |
 | DER-347 | [The middle sum for the quadratic cost](08_succession/quadratic_path_sum.md) |
+| DER-348 | [A finite Noether statement for one relabelling](08_succession/relabel_noether.md) |

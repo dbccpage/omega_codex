@@ -23,7 +23,7 @@ synthetic instances. It is Rust only; there is no Lean module.
 | Expansion | the model equals `M(w w^T)` |
 | Linear in G | `M(a G1 + b G2) = a M(G1) + b M(G2)` for symmetric `G1`, `G2` |
 | Not linear in w | doubling `w` multiplies the model by 4; the model is not additive in `w` |
-| Normal equations | `A = K (x) K` with `K[b][d] = (u_b . u_d)^2`; the gradient read off the residual equals `A g - c` |
+| Unconstrained normal equations | `A = K (x) K` with `K[b][d] = (u_b . u_d)^2`; half the squared-error gradient read off the residual equals `A g - c` |
 | Convexity identity | `t f(G1) + (1-t) f(G2) - f(t G1 + (1-t) G2) = t (1-t) |M(G1 - G2)|^2 >= 0` |
 | True G | symmetric, positive semidefinite, rank C, zero residual, solves `A g = c` |
 | Only solution on A | rank A = 25; elimination returns the true G |
@@ -55,8 +55,9 @@ checked in Lean. The fixture checks the instances.
 - Check: `code/rust/checks/checks_g07/src/check_fixed_basis_fit.rs`, binary
   `check_fixed_basis_fit` (14 lines, all `PASS`; three are refusal controls).
 - Tests: `code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs`
-  (11 tests: values worked by hand, the instance sizes, and broken helpers
-  that each check must refuse).
+  (values worked by hand, the instance sizes, broken helpers that each check
+  must refuse, an independent minors oracle for rank and semidefiniteness,
+  rational weights, rank-bound midpoints and a constrained boundary optimum).
 - Arithmetic: `num-bigint` and `num-rational`; no floating point and no solver.
   Positive semidefiniteness is decided by exact symmetric elimination, rank by
   exact elimination.

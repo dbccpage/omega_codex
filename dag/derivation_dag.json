@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 439 derived results (checked by 9417 constructive Lean 4.33.0 theorems across 322 modules with 100% theorem coverage and Rust check programs), 78 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 440 derived results (checked by 9427 constructive Lean 4.33.0 theorems across 323 modules with 100% theorem coverage and Rust check programs), 78 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 67 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 527-node derivation DAG is explicitly typed as DERIVED (439), OWED (78), or IMAGINED (10), all 9417 theorems across 322 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 528-node derivation DAG is explicitly typed as DERIVED (440), OWED (78), or IMAGINED (10), all 9427 theorems across 323 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 439,
+      "count": 440,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3273,6 +3273,16 @@
       "source": "lean4/IncidenceGraphBudgets.lean",
       "receipt": "docs/incidence_graph_budgets_verification.json",
       "theorems_checked": 2,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RelabelNoether",
+      "source": "lean4/WitnessedDifference/RelabelNoether.lean",
+      "receipt": "docs/wdp_relabel_noether_verification.json",
+      "theorems_checked": 10,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -37455,6 +37465,55 @@
       }
     },
     {
+      "id": "DER-348",
+      "code": "ACT-RELABEL-NOETHER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step",
+      "statement": "In lean4/WitnessedDifference/RelabelNoether.lean (new statements for the sixth slice of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.PathSum (DER-344), of which the full step relation Full is used, and through it FinitePath and duration of TFQ-0550 and Relabel, push and total_kept of DER-343; formal statements about integer costs on an arbitrary type of configurations; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a derivative, a limit or an equation of motion). Supplied and not derived: a type V of configurations; a cost L : V -> V -> Int on steps (S5_additive_cost_target); two maps s, t : V -> V with Symmetry L s t, which says t (s x) = x, s (t x) = x and L (s x) (s y) = L x y for all x, y. No phase and no amplitude carrier is used. (1) Definitions. twoStepCost L x0 x x2 = L x0 x + L x x2. charge L s t u v = L u (s v) - L u (t v): the cost of the step with its far end moved forward by s, minus the cost with it moved back by t. StationaryAt L s t x0 x x2 says twoStepCost L x0 (s x) x2 = twoStepCost L x0 (t x) x2. This is the only variation considered: the middle configuration moved one place forward and one place back along the relabelling. (2) The action is kept. Under Symmetry L s t the duration of every FinitePath over the full step relation, with step cost L, equals the duration of its image under s (action_kept, by total_kept of DER-343), and t keeps every step cost as well (keep_inverse). (3) Noether at one configuration. Under Symmetry L s t, twoStepCost L x0 (s x) x2 - twoStepCost L x0 (t x) x2 = charge L s t x0 x - charge L s t x x2 (odd_variation). So StationaryAt L s t x0 x x2 holds exactly when charge L s t x0 x = charge L s t x x2 (stationary_iff_charge_kept). (4) Noether along a path. For p : Nat -> V and n, if StationaryAt holds at (p i, p (i + 1), p (i + 2)) for every i < n, then charge L s t (p i) (p (i + 1)) = charge L s t (p 0) (p 1) for every i <= n (charge_conserved). (5) A relabelling that is its own inverse carries no charge: charge L s s u v = 0, with no hypothesis on L (involution_charge_zero). (6) Fixture. On the integers, quad a x y = a (y - x)^2 is kept by the shift x + 1 with inverse x - 1 (shift_symmetry); the charge of the step u -> v is 4 a (v - u), stated as a sum of four equal terms (quad_charge); for a not zero, a path with stationary interior has equal steps (quad_stationary_has_equal_steps). (7) The symmetry is needed. For the cost x y on the integers, which the shift does not keep, the configuration 5 between 1 and -1 is stationary for the shift while the charges of the two steps differ (needs_symmetry). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the cost is an input). The relabelling and its inverse are hypotheses of each statement, not an admission of the DAG. Witnessed in the Rust mirror only, not Lean statements: on 342 pairs of a cost table on three or four residues and a rotation that keeps it, the interior of a path of five configurations is stationary exactly when the charge is the same on every step (the converse direction of (4) on these instances). Compared and not imported: DER-107 (charge_const: a first-order statement on integer polynomial weights over pairs of integers, with a supplied generator and dual numbers; the statement here uses no derivative, any configuration type and a relabelling with an inverse); DER-345 (amp_relabel: a mapped list with its transported kernel keeps the amplitude). OPEN/OWED, not carried: the statement over real configurations with a one-parameter group and a derivative (OWE-46); a relabelling without an inverse; a variation of the middle configuration other than along the relabelling; a charge for a symmetry that keeps the cost only up to a difference of a function of the ends; any link from the charge to a phase or to the path sum of DER-344; every limit.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RelabelNoether.lean",
+        "lean_module": "WitnessedDifference.RelabelNoether",
+        "receipt_json": "docs/wdp_relabel_noether_verification.json",
+        "lean_theorems": [
+          "action_kept",
+          "keep_inverse",
+          "odd_variation",
+          "stationary_iff_charge_kept",
+          "charge_conserved",
+          "involution_charge_zero",
+          "shift_symmetry",
+          "quad_charge",
+          "quad_stationary_has_equal_steps",
+          "needs_symmetry"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_relabel_noether.md",
+          "dag/derivations/08_succession/der_348_relabel_noether.md",
+          "atlas/claims/08_succession/relabel_noether.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/relabel_noether.rs"
+        ]
+      }
+    },
+    {
       "id": "DER-363",
       "code": "COMP-FIXED-BASIS-FIT-EXACT-FIXTURE",
       "bucket": "DERIVED",
@@ -37492,7 +37551,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Hardness of the search over an admitted family of presentations against the unpresented problem: open",
-      "statement": "OPEN: when a family of presentations of a problem is admitted, is the hardness of the search over the family ever lower than the hardness of the unpresented problem? Neither derived nor refuted here, and no node of this DAG depends on its answer. The question is not yet a mathematical statement: answering it needs a declared problem, a declared family of presentations, a cost model and a comparison class, and none of these is fixed. One worked case is recorded in atlas/computation_complexity_pvnp/fixed_basis_fit_worked_example.md: for a tensor fit with an admitted basis U the remaining fit is linear in G = w w^T with a convex relaxation (instances checked exactly in DER-363), and the reported float64 measurements place the cost in the choice of U. That is one example with one model family; it is not evidence for a general law in either direction, and the cost of finding U in that case is named and not measured. Separate from OWE-51: fixing a presentation changes the problem, so an answer here in either direction would not by itself bear on P versus NP. Source: the proposal of 2026-11-13, section 6 item 4, as entered in the atlas page, section 8. Discharge: a stated instance of the question (problem, family, cost model, comparison class) together with a derivation or a refutation for that instance; a general answer is not expected.",
+      "statement": "OPEN: when a family of presentations of a problem is admitted, is the hardness of the search over the family ever lower than the hardness of the unpresented problem? Neither derived nor refuted here, and no node of this DAG depends on its answer. The question is not yet a mathematical statement: answering it needs a declared problem, a declared family of presentations, a cost model and a comparison class, and none of these is fixed. One worked case is recorded in atlas/computation_complexity_pvnp/fixed_basis_fit_worked_example.md: for a tensor fit with an admitted basis U the remaining fit is linear in G = w w^T with a convex relaxation (instances checked exactly in DER-363), and the reported float64 measurements show a loss of fit quality after one quantisation of U, without measuring its search cost. That is one example with one model family; it is not evidence for a general law in either direction, and the cost of finding U in that case is named and not measured. Separate from OWE-51: fixing a presentation changes the problem, so an answer here in either direction would not by itself bear on P versus NP. Source: the proposal of 2026-11-13, section 6 item 4, as entered in the atlas page, section 8. Discharge: a stated instance of the question (problem, family, cost model, comparison class) together with a derivation or a refutation for that instance; a general answer is not expected.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -47427,6 +47486,36 @@
       "to": "OWE-33",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-348",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-348",
+      "kind": "requires_admission",
+      "note": "the per-step integer cost is an input (S5_additive_cost_target)."
+    },
+    {
+      "from": "DER-343",
+      "to": "DER-348",
+      "kind": "derives",
+      "note": "Relabel, push and total_kept give action_kept: a relabelling that keeps every step cost keeps the total of every path."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-348",
+      "kind": "derives",
+      "note": "the full step relation Full is imported; paths are taken over it."
+    },
+    {
+      "from": "DER-348",
+      "to": "OWE-46",
+      "kind": "motivates_bridge",
+      "note": "the statement is for one relabelling with an inverse and a finite difference; the statement over real configurations with a one-parameter group and a derivative stays owed."
     },
     {
       "from": "OWE-01",

@@ -11,15 +11,18 @@ is checked in Lean. The Rust fixture checks instances of the same algebra exactl
 
 ## 1. The claim, stated narrowly
 
-The same fitting problem changes its problem class depending on which part of it
-is **admitted** (fixed in advance, at a price) and which part is **searched**.
+The fitting problem's variables and feasible set depend on which part is
+**admitted** (fixed in advance, at a stated price) and which part is **searched**.
+This changes its algebraic formulation; no separation of complexity classes is
+established here.
 
 In this case:
 
 - Admitting the basis U leaves a problem that is linear in the remaining unknown
   G, with a convex relaxation.
-- The hardness does not disappear. It moves into the choice of U, which is the
-  priced admission.
+- Choosing U is an additional search whose cost must be accounted for. Neither
+  its hardness nor a transfer of hardness into U is established here. The rank
+  constraint on G also remains after U is fixed.
 
 This matches the programme's rule that a presentation is an admission with a
 cost, not a free view.
@@ -46,27 +49,41 @@ Write P_b = u_b u_b^T and G_r = w_r w_r^T. Expanding the square,
 
 Call the right side M(G_r).
 
+The convex optimisation and factorisation statements below are over real
+matrices. The Rust fixture uses rational inputs and supplied rational factors;
+it does not assert that every rational positive semidefinite G has a rational
+B x C factor.
+
 1. **With U free**, this is a structured low-rank symmetric tensor decomposition.
    Tensor rank and best low-rank approximation are NP-hard in general (section 6).
    That is a statement about the general problem class. It is not a measurement
    of this instance.
 2. **With U fixed**, the tensors P_b (x) P_b' are constants, so M is linear in G.
-   The squared error |M(G) - T|^2 is then a convex quadratic in G. Its normal
-   equations are A g = c with A = K (x) K, where K[b,d] = (u_b . u_d)^2 is the
+   The squared error |M(G) - T|^2 is then a convex quadratic in G. Its
+   unconstrained normal equations are A g = c with A = K (x) K,
+   where K[b,d] = (u_b . u_d)^2 is the
    Frobenius Gram matrix of the projectors, g is G written as a vector, and
-   c[b,b'] = <P_b (x) P_b', T>. A does not depend on G. The matrices G that are
+   c[b,b'] = <P_b (x) P_b', T>. The gradient is 2(A g - c).
+   A does not depend on G. The matrices G that are
    symmetric and positive semidefinite form a convex cone, so least squares over
    that cone is a convex problem, a semidefinite program. This is the relaxation
-   that drops the constraint rank(G) <= C.
-3. **What remains nonconvex** is recovering w with C columns from G, that is,
-   enforcing rank(G) <= C. For C < B the set of positive semidefinite matrices of
-   rank at most C is not convex: e_1 e_1^T and e_2 e_2^T have rank 1 and their
-   midpoint has rank 2. If the relaxed optimum has rank above C, cutting it down
-   is a heuristic. A unique optimum is not guaranteed: when the projectors are
+   that drops the constraint rank(G) <= C. Its boundary optima need not satisfy
+   A g = c: with B = n = 1 and T = -1, the objective is (g + 1)^2;
+   its unconstrained minimiser is -1, while its minimum over g >= 0 is at 0.
+3. **What remains nonconvex** is optimising over G with rank(G) <= C.
+   For 1 <= C < B, take G1 = sum_{i=1}^C e_i e_i^T and
+   G2 = sum_{i=2}^{C+1} e_i e_i^T. Both have rank C and are positive
+   semidefinite, but their midpoint has rank C + 1. For C = 0 the feasible
+   set is {0}; for C >= B the rank bound is redundant. Once a real positive
+   semidefinite G of rank at most C is supplied, a B x C factor w can be
+   obtained by spectral factorisation and zero padding. Nonconvexity alone is
+   not a hardness result. Truncating an arbitrary relaxed optimum without an
+   optimality argument is a heuristic. A unique optimum is not guaranteed: when the projectors are
    linearly dependent (always the case once B exceeds n(n+1)/2, and K is then
    singular), M has a kernel, and the fixture shows zero-residual positive
-   semidefinite G of two different ranks for one target. The weights are never
-   unique: w and wR give the same G for every rotation R of the C columns.
+   semidefinite G of two different ranks for one target. Nonzero weights are
+   not unique over the reals: w and wR give the same G for every orthogonal R
+   on the C columns (in particular w and -w differ). G = 0 has only w = 0.
 
 **Correction kept from the proposal.** An earlier summary said the fixed-U refit
 was "convex, so it is easy and has one best answer". That overstated it. The
@@ -83,28 +100,33 @@ the report nor the factorisation is stored here.
 
 | Experiment | error_2 | Reading |
 |---|---|---|
-| Refit weights only, U fixed, all 8 blocks | 17.10 mHa floor | below the 20 gate; about 2.9 mHa of headroom in the weights alone |
-| Drop one of the 8 blocks, refit weights | 207 to 258 mHa (blocks 0 to 2 tried) | no block is spare |
+| Refit weights only, U fixed, all 8 blocks | 17.10 mHa attained | reported fit below the 20 gate by about 2.9 mHa; no optimality certificate |
+| Drop one of the 8 blocks, refit weights | 207 to 258 mHa (blocks 0 to 2 tried) | these three runs miss the gate; necessity of every block is not established |
 | Cut C to 32, refit weights (200 steps) | 72.6 mHa | red |
 | Cut C to 26, refit weights (200 steps) | 164.6 mHa | red |
-| Free-float refit of U too, then snap U's words to the 8-bit grid | 15.12 then 145.30 mHa | the searched part (U) is where projection breaks |
+| Free-float refit of U too, then snap U's words to the 8-bit grid | 15.12 then 145.30 mHa | this reported refit misses the gate after snapping |
 
-Reading, as given in the proposal:
+The proposal interpreted these runs as reaching a floor, ruling out spare
+blocks, and locating the cost in U. The supported reading is narrower:
 
-- Once U is admitted, the remaining fit reaches the floor.
-- Every attempt to economise (fewer blocks or columns) fails sharply.
-- Every attempt to search U fails after the forced projection to the grid.
-- The cost sits in U.
+- One reported fixed-U fit is below the gate.
+- The reported reduced-block and reduced-column refits miss the gate.
+- The reported free-U refit misses the gate after projection to the grid.
+- Neither an optimum nor the search cost of U has been certified.
 
 These are runs of a local optimiser for a fixed number of steps. They are upper
-bounds on the error reached by that procedure. They are not lower bounds: the
+bounds on the minimum error in each stated feasible class, assuming the reported
+fits and scoring are valid; the underlying outputs are unavailable here. They
+are not lower bounds: the
 table does not show that no rank-26 or seven-block fit under the gate exists.
 
 ## 5. The price
 
-Admitting U costs the search over U. In this case the admitted U was not found
-here at all: it was taken from another entrant's public submission. The last row
-of the table is the receipt for what the search costs when it is attempted: a
+Accounting for U requires stating how it was obtained and which costs are
+charged. In this case the admitted U was taken from another entrant's public
+submission. The last row
+of the table reports a loss of fit quality after quantisation, not a receipt for
+search cost: a
 free refit of U reaches 15.12 mHa in floats and 145.30 mHa after the projection to
 the 8-bit grid that the format requires. No count of steps, bits or time for
 finding a U is recorded, so the price is named and not yet measured.
@@ -125,11 +147,18 @@ Cited sources: J. Hastad, "Tensor rank is NP-complete", Journal of Algorithms 11
 (1990) 644-654. C. J. Hillar and L.-H. Lim, "Most tensor problems are NP-hard",
 Journal of the ACM 60(6) (2013), article 45. Neither is re-derived or checked here.
 
+Primary sources: [Hastad's paper](https://www.cs.cornell.edu/courses/cs6241/2019sp/readings/Hastad-1990-rank.pdf)
+and [Hillar and Lim](https://arxiv.org/abs/0911.1393). These concern general
+tensor problems; they supply no reduction for this structured free-U family.
+The rank row of the preserved status table applies to 1 <= C < B; the
+boundary cases and the distinction between optimisation and factorisation are
+stated in section 3.
+
 What the repository adds to each row:
 
 | Item | In this repository |
 |---|---|
-| Linear in G | Written argument (section 3). Exact instances in the fixture: the expansion identity, additivity and homogeneity in G, and A = K (x) K with the gradient equal to A g - c. |
+| Linear in G | Written argument (section 3). Exact instances in the fixture: the expansion identity, additivity and homogeneity in G, and A = K (x) K with half the squared-error gradient equal to A g - c. |
 | Convex over the semidefinite cone | Written argument. The fixture checks the exact convexity identity of the squared error on segments. No semidefinite program is solved. |
 | Rank-C nonconvex, no uniqueness | Written argument. The fixture exhibits one target with zero-residual semidefinite G of ranks C and C + 1, a target whose only zero-residual G has rank C + 1, and two weight matrices with one G. |
 | NP-hard in general | Citation only. |

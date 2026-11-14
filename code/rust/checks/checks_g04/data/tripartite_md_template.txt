@@ -157,7 +157,7 @@ The {n_non} non-perfected nodes include the following records.
 - **Total Theorems Audited**: {total_lean_theorems} theorems checked in constructive core Lean 4.33.0.
 - **Axiom Audit**: Verified `#print axioms` across all {total_lean_modules} modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
-- **Coverage**: {fc_lean_verified} of {derived_total} DERIVED nodes bind to verified Lean theorems. {fc_lean_partial} OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
+- **Coverage**: {fc_lean_verified} of {derived_total} DERIVED nodes bind to verified Lean theorems. {fc_lean_partial} OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: {derived_without_lean_count} ({derived_without_lean_ids}).
 
 ### 5.2 Rust Mechanization Facet
 - **Rust Checks**: {unique_checks_count} distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across {fc_checks_present} nodes. The audit does not execute them; {fc_nodes_with_ungated_checks} nodes have ungated checks with no execution evidence recorded here.
@@ -179,7 +179,7 @@ The {n_non} non-perfected nodes include the following records.
    - Discharge `OWE-07` and `OWE-13` to upgrade `DER-23` to unconditional perfection.
    - Discharge `OWE-14`, `OWE-15`, and `OWE-16` to upgrade `DER-82` to unconditional perfection.
 2. **Formalization of Empirical Baseline**:
-   - Formalize the JSON schema and cryptographic hash-chain verification of `DER-20` in Lean 4 to achieve {derived_total}/{derived_total} Lean coverage on DERIVED nodes.
+   - Formalize the stated scope of each DERIVED node still without Lean: {derived_without_lean_ids}. Closing one of these items alone does not establish full DERIVED-node Lean coverage.
 3. **Input to Adversarial Attack (Milestone 4)**:
    - Provide this catalog of {n_perfected} perfected, {n_cond} conditional, and {n_non} non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
 

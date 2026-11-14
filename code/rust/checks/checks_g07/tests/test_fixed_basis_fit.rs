@@ -115,3 +115,115 @@ fn uniqueness_and_its_failure() {
 fn convexity_identity_holds() {
     assert!(m::check_convex_along_segments());
 }
+
+// Independent oracle: Laplace expansion, with no elimination or production rank helper.
+fn determinant(a: &Mat) -> Q {
+    if a.is_empty() { return Q::one(); }
+    (0..a.len()).fold(Q::zero(), |sum, col| {
+        let minor: Mat = a.iter().skip(1).map(|row| {
+            row.iter().enumerate().filter(|(j, _)| *j != col).map(|(_, x)| x.clone()).collect()
+        }).collect();
+        sum + q(if col % 2 == 0 { 1 } else { -1 }, 1) * &a[0][col] * determinant(&minor)
+    })
+}
+
+fn minor(a: &Mat, rows: usize, cols: usize) -> Mat {
+    a.iter().enumerate().filter(|(i, _)| rows & (1 << i) != 0).map(|(_, row)| {
+        row.iter().enumerate().filter(|(j, _)| cols & (1 << j) != 0).map(|(_, x)| x.clone()).collect()
+    }).collect()
+}
+
+#[test]
+fn elimination_matches_all_minors_on_729_symmetric_matrices() {
+    for encoded in 0..729 {
+        let mut k = encoded;
+        let mut a = vec![vec![Q::zero(); 3]; 3];
+        for i in 0..3 {
+            for j in i..3 {
+                let x = q(k % 3 - 1, 1);
+                a[i][j] = x.clone(); a[j][i] = x; k /= 3;
+            }
+        }
+        let mut expected_rank = 0;
+        let mut expected_psd = true;
+        for rows in 1usize..8 {
+            expected_psd &= determinant(&minor(&a, rows, rows)) >= Q::zero();
+            for cols in 1usize..8 {
+                if rows.count_ones() == cols.count_ones() && !determinant(&minor(&a, rows, cols)).is_zero() {
+                    expected_rank = expected_rank.max(rows.count_ones() as usize);
+                }
+            }
+        }
+        assert_eq!(m::rank(&a), expected_rank, "matrix {encoded}: {a:?}");
+        assert_eq!(m::is_psd(&a), expected_psd, "matrix {encoded}: {a:?}");
+    }
+}
+
+#[test]
+fn rational_weights_and_nonorthogonal_normal_matrix() {
+    let basis = m::Basis::new(vec![vec![q(1, 1), q(0, 1)], vec![q(3, 5), q(4, 5)]]);
+    let w = vec![vec![q(1, 2), q(-2, 3)], vec![q(3, 7), q(5, 11)]];
+    let g = m::gram(&w);
+    assert!(m::is_psd(&g));
+    assert_eq!(m::rank(&g), 2);
+    assert_eq!(m::model_from_weights(&basis, &w), m::model_from_gram(&basis, &g));
+    let a = m::normal_matrix(&basis);
+    assert_eq!(a[0][1], q(9, 25));
+    assert_eq!(a[0][3], q(81, 625));
+    let wrong_k = vec![vec![q(1, 1), q(3, 5)], vec![q(3, 5), q(1, 1)]];
+    assert_ne!(a, m::kron(&wrong_k), "the plain vector Gram misses the Hadamard square");
+}
+
+#[test]
+fn rank_bound_midpoint_counterexamples_include_c_greater_than_one() {
+    for c in 1..=4 {
+        let mut g1 = vec![vec![Q::zero(); c + 1]; c + 1];
+        let mut g2 = g1.clone();
+        for i in 0..c { g1[i][i] = Q::one(); g2[i + 1][i + 1] = Q::one(); }
+        let mid = m::combine(&q(1, 2), &g1, &q(1, 2), &g2);
+        assert_eq!(m::rank(&g1), c); assert_eq!(m::rank(&g2), c);
+        assert!(m::is_psd(&g1) && m::is_psd(&g2) && m::is_psd(&mid));
+        assert_eq!(m::rank(&mid), c + 1);
+    }
+    let zero = vec![vec![Q::zero(); 2]; 2];
+    assert_eq!(m::rank(&m::combine(&q(1, 2), &zero, &q(1, 2), &zero)), 0);
+}
+
+#[test]
+fn psd_boundary_optimum_need_not_solve_unconstrained_normal_equations() {
+    let basis = m::Basis::new(vec![vec![Q::one()]]);
+    let target = vec![q(-1, 1)];
+    let zero = ints(&[&[0]]);
+    assert_eq!(m::solve(&m::normal_matrix(&basis), &m::normal_rhs(&basis, &target)), Some(vec![q(-1, 1)]));
+    assert!(!m::is_psd(&ints(&[&[-1]])));
+    assert_eq!(m::objective(&basis, &zero, &target), Q::one());
+    assert_eq!(m::gradient_from_residual(&basis, &zero, &target), vec![Q::one()]);
+    // Central difference is exact for this quadratic and is twice the reported half-gradient.
+    let h = q(1, 3);
+    let difference = (m::objective(&basis, &vec![vec![h.clone()]], &target)
+        - m::objective(&basis, &vec![vec![-h.clone()]], &target)) / (q(2, 1) * h);
+    assert_eq!(difference, q(2, 1));
+    for g in [q(0, 1), q(1, 7), q(1, 1), q(10, 1)] {
+        let value = m::objective(&basis, &vec![vec![g.clone()]], &target);
+        assert_eq!(value - Q::one(), &g * (&g + q(2, 1)));
+    }
+}
+
+#[test]
+fn open_presentation_question_is_not_a_premise_or_a_p_vs_np_edge() {
+    let dag = codex_check_common::dag().unwrap();
+    let nodes = codex_check_common::dag_nodes(&dag);
+    let owe = nodes.iter().find(|n| n["id"] == "OWE-119").unwrap();
+    assert_eq!(owe["bucket"], "OWED");
+    assert_eq!(owe["status_detail"], "OPEN_PROOF_OBLIGATION");
+    for n in nodes.iter().filter(|n| n["bucket"] == "DERIVED") {
+        assert!(!n["unpriced_inputs_or_admissions"].as_array().unwrap().iter()
+            .any(|a| a == "presentation_family_search_hardness_open_question"));
+    }
+    for e in dag["edges"].as_array().unwrap() {
+        assert_ne!(e["from"], "OWE-119", "the open question supplies no result");
+        let new = |v: &serde_json::Value| v == "OWE-119" || v == "DER-363";
+        assert!(!((new(&e["from"]) && e["to"] == "OWE-51")
+            || (e["from"] == "OWE-51" && new(&e["to"]))));
+    }
+}
