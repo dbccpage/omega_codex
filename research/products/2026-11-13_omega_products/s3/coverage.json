@@ -6,6 +6,12 @@
   "core_modules_root": "code/rust/autop_s2/lean",
   "rust_adapter": "code/rust/autop_s2/src/formal.rs",
   "integration_gate": "autop_s3",
+  "transport": {
+    "target": "AutoPFiniteCensus",
+    "build": "lake build AutoPFiniteCore +AutoPFiniteCensus:olean",
+    "run": "lake env lean --run code/rust/autop_s2/lean/AutoPFiniteCensus.lean",
+    "proof_status": "Outside the proof library; standard JSON uses Classical.choice, recorded separately in the receipt. The 49 authored theorem dependencies stay within propext and Quot.sound."
+  },
   "coverage": [
     {
       "construct": "Bool, Nat64, Bits4, EdgeMask, nominal IDs and enums; flat structural records and nominal entities",

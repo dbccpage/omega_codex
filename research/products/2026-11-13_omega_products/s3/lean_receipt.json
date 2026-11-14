@@ -33,8 +33,7 @@
     "code/rust/autop_s2/lean/AutoPFinite/Relations.lean": "a325278f76757753753f767eba28f805f4955e88889ba6e9ee0bce8623d454e6",
     "code/rust/autop_s2/lean/AutoPFinite/Semantics.lean": "60db99dd5b7f3e1ee02d8e0c8d2da3f8276aada1c4c33542de2286651b91c961",
     "code/rust/autop_s2/lean/AutoPFinite/Values.lean": "a36d25d0161c21ef305d165533b3156c2bce586b4087c255f4ca53019047ef01",
-    "code/rust/autop_s2/lean/AutoPFinite/Wire.lean": "7a382c0a3857349af248f3f2910252d193e97453f561a03880fdda4c39731923",
-    "code/rust/autop_s2/lean/AutoPFiniteCensus.lean": "996c81838ce1fb8af5cdd1d878043e4c9931121706e7a853a4f03be21599e6a1",
+    "code/rust/autop_s2/lean/AutoPFiniteCensus.lean": "1d1d0106b42d6b75687d31a05eef11a155165688f47cbd3ebf17b81d5f623f86",
     "code/rust/autop_s2/lean/AutoPFiniteCore.lean": "6d79a489f284700eb4fd72f882b449ce0cf95ea1a742325b8ebfa8157bffdad4",
     "code/rust/autop_s2/src/bridge.rs": "075ef6ddc6b16b9f9b577527972d3836d2607cd564275d6249511f1ab999610b",
     "code/rust/autop_s2/src/eval.rs": "6a221c769dccca068ea61d844a9ec87c416d391fb4451b5071b6cbe6979c4fcb",
@@ -48,18 +47,18 @@
     "code/rust/autop_s2/tests/cli.rs": "99915a44e6389107fd34fd71c5d553d82d048d01d4244e544a844521018ceb8d",
     "code/rust/autop_s2/tests/resources.rs": "05d8d51e6bf4c494fb46c1102207d950a30e4b81b071b101ae20a0866d24bf96",
     "code/rust/autop_s2/tests/review_regressions.rs": "d3ed8acdb1cd13f07c588acfa6d838f7bb5426175f6816502a027dcdad9146c8",
-    "code/rust/autop_s2/tests/s3_conformance.rs": "6b698ea0d24f0652d038d48609db5801d621ff0c17422e777c4c5e52b6ceb72a",
-    "code/rust/autop_s2/tests/s3_support/mod.rs": "237e1ab3e20130daa88b6e75ee577e377d50f9dd085cf4d7004d02c247ad7541",
+    "code/rust/autop_s2/tests/s3_conformance.rs": "95e8f1f1a94827bf0e7b5853ff65af9bced8f4614c246eefc739f34fb0f6e793",
+    "code/rust/autop_s2/tests/s3_support/mod.rs": "fa2caa404aeaf8260e745f647deebbeded16ee8fa49d59af6d6f8c87685f704e",
     "code/rust/autop_s2/tests/semantics.rs": "fde85015f5a1a57ee3316a2268361627b57acf2ed3c71f9b816188954b684e37",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
-    "lakefile.toml": "47fa3d821b6c213fa6535b26e0ddbadfe0d31659540f186be1fdd03e50db8bc0",
+    "lakefile.toml": "b0fa205c809f61bfa6fe2de8ca3526ce333939a4160172dfe43f4d216b02a82f",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
     "lean4/WitnessedDifference/EditableChordSquare.lean": "6be0daf36750e150c93b866a530ef062d05d06d2f81a250bf22cb03bda9fa64f",
     "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/WitnessedDifference/HiddenChordSquare.lean": "ff87e437c049da12263b38e6db3939ee6664d94422d42750471fbfc25cd80190",
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
-    "research/products/2026-11-13_omega_products/s3/coverage.json": "9b4c8dca84ece8737e3368e80e1624824a9ffdadc2bf5640bc77e1bb4aa01207"
+    "research/products/2026-11-13_omega_products/s3/coverage.json": "b77c785182b923a8388e72f0ebb1f1df024141901384642efc05f6d767e6b33f"
   },
   "theorems": {
     "AutoPFinite.Boundary.accepted_repair_bound_and_minimum": {
@@ -350,6 +349,16 @@
         "propext"
       ],
       "statement": "@AutoPFinite.union_membership.{u_1} : ∀ {α : Type u_1} [inst : DecidableEq.{u_1 + 1} α] (a : α) (xs ys : List.{u_1} α),\n  Membership.mem.{u_1, u_1} (AutoPFinite.union.{u_1} xs ys) a ↔\n    Membership.mem.{u_1, u_1} xs a ∨ Membership.mem.{u_1, u_1} ys a"
+    }
+  },
+  "transport_outside_proof_library": {
+    "AutoPFinite.Wire.line": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "AutoPFinite.Wire.line : String → Lean.Json"
     }
   }
 }

@@ -70,9 +70,26 @@ The decisive statements are:
   `finite_repair_correct` and `accepted_repair_bound_and_minimum` reuse the
   existing C5 finite minimum-edit specification.
 
+C5 compares permitted edit masks on the supplied five-edge board, priced by
+Hamming edit count, that restore exact vertex-label consistency. Minimum by a
+query key compares only the supplied finite relation under that key order.
+
 The allowed axiom dependencies are `propext` and `Quot.sound`; the receipt
 reports each declaration's actual subset. The audit rejects new axioms,
 `sorry`, unsafe/partial declarations, and unexpected axiom dependencies.
+
+The operational JSON entry point `AutoPFinite.Wire.line` additionally depends
+on `Classical.choice` through Lean's standard JSON implementation. Its exact
+dependencies are recorded separately in the receipt. Transport is built as
+the Lean artifacts of the `AutoPFiniteCensus` executable target and run with
+`lean --run`, outside the proof library; none of the 49
+authored theorem dependencies includes `Classical.choice`. The existing
+environment-wide axiom policy for proof libraries is unchanged. The CLI's
+global `main` is likewise kept out of the imported proof-library inventory.
+Native C compilation is not required by the gate.
+The transport implementation lives in that executable module so Lake tracks
+all of its imports from an empty build directory. A clean build and replay of
+the complete comparison stream are included in the final evidence.
 
 The proof does **not** establish correctness of the complete Rust compiler,
 source parser, JSON parser, serializer, function table or call expansion.
@@ -143,6 +160,11 @@ overflow or refused a duplicate minimum key. The reference now evaluates keys
 sequentially and stops at the same earlier fault on those cases. A join-mutant
 witness initially masked the changed field; it now distinguishes that error.
 These are fixes to new S3 code/test data, not changes to S2 semantics.
+
+Integration also updates the existing environment census to resolve each
+library's declared `srcDir`, so it finds the S3 sources and correctly recognizes
+the import-only core aggregator. The live full-library census is run after
+this change; transport dependencies are audited separately as described above.
 
 Fresh verification results, corpus counts, elapsed time, evidence sizes, ignored
 tests and the final theorem audit are recorded in [RESULTS.md](RESULTS.md) and

@@ -190,6 +190,13 @@ fn set_cases(cases: &mut Vec<Case>) {
         "sum_only",
         json!({"a":[{"x":0,"y":u64::MAX},{"x":1,"y":1}]}),
     );
+    // A unique minimum is insufficient: later rows must also have distinct keys.
+    compare(
+        cases,
+        &m,
+        "ambiguous",
+        json!({"a":[{"x":0,"y":0},{"x":1,"y":1},{"x":2,"y":1}]}),
+    );
     let m = s2::compile(C5).unwrap();
     for id in 0..4 {
         for other in 0..4 {
@@ -516,7 +523,7 @@ fn lean_core_conformance_and_boundary_corpus() {
     let started = std::time::Instant::now();
     let repo = root();
     let build = Command::new("lake")
-        .args(["build", "AutoPFiniteCore"])
+        .args(["build", "AutoPFiniteCore", "+AutoPFiniteCensus:olean"])
         .current_dir(&repo)
         .output()
         .unwrap();
@@ -575,6 +582,11 @@ fn lean_core_conformance_and_boundary_corpus() {
     );
     for (i, (case, actual)) in cases.iter().zip(&replies).enumerate() {
         if case.differs {
+            assert_eq!(
+                actual["status"], "ok",
+                "semantic mutant must remain executable: {}",
+                case.label
+            );
             assert_ne!(actual, &case.expected, "mutation survived: {}", case.label);
         } else {
             assert_eq!(actual, &case.expected, "case {i}: {}", case.label);

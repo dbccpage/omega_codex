@@ -91,7 +91,7 @@ fn lean(root: &Path, file: &Path) -> (bool, String) {
         ),
     )
 }
-fn parse_audit(output: &str, names: &[String]) -> BTreeMap<String, Value> {
+fn parse_audit(output: &str, names: &[String], allowed: &[&str]) -> BTreeMap<String, Value> {
     let mut statements = BTreeMap::new();
     for name in names {
         let block = output
@@ -127,9 +127,7 @@ fn parse_audit(output: &str, names: &[String]) -> BTreeMap<String, Value> {
                 .collect()
         };
         assert!(
-            axioms
-                .iter()
-                .all(|a| ["propext", "Quot.sound"].contains(&a.as_str())),
+            axioms.iter().all(|a| allowed.contains(&a.as_str())),
             "{name}: {axioms:?}"
         );
         statements.insert(
@@ -263,16 +261,23 @@ pub fn run(root: &Path, dir: &Path) -> Value {
     }
     let audit = dir.join("Audit.lean");
     let mut text =
-        "import AutoPFiniteCore\nset_option pp.fullNames true\nset_option pp.universes true\n"
+        "import AutoPFiniteCore\nimport AutoPFiniteCensus\nset_option pp.fullNames true\nset_option pp.universes true\n"
             .to_owned();
-    for name in &names {
+    let transport = vec!["AutoPFinite.Wire.line".to_owned()];
+    for name in names.iter().chain(&transport) {
         text.push_str(&format!("#eval IO.println \"BEGIN:{name}\"\n#check @{name}\n#print axioms {name}\n#eval IO.println \"END:{name}\"\n"));
     }
     fs::write(&audit, text).unwrap();
     let (ok, output) = lean(root, &audit);
     fs::write(dir.join("theorems.log"), &output).unwrap();
     assert!(ok, "{output}");
-    let statements = parse_audit(&output.replace("\r\n", "\n"), &names);
+    let output = output.replace("\r\n", "\n");
+    let statements = parse_audit(&output, &names, &["propext", "Quot.sound"]);
+    let transport = parse_audit(
+        &output,
+        &transport,
+        &["propext", "Quot.sound", "Classical.choice"],
+    );
     let version = Command::new("lake")
         .args(["env", "lean", "--version"])
         .current_dir(root)
@@ -308,7 +313,8 @@ pub fn run(root: &Path, dir: &Path) -> Value {
         hash_rust_tree(root, &root.join(dir), &mut hashes);
     }
     let receipt = json!({"schema":"omega.autop.s3.lean.v1","lean_version":"4.33.0",
-        "allowed_axioms":["propext","Quot.sound"],"source_hashes_lf_sha256":hashes,"theorems":statements});
+        "allowed_axioms":["propext","Quot.sound"],"source_hashes_lf_sha256":hashes,"theorems":statements,
+        "transport_outside_proof_library":transport});
     fs::write(
         dir.join("lean_receipt.json"),
         serde_json::to_string_pretty(&receipt).unwrap() + "\n",
@@ -329,6 +335,7 @@ pub fn run(root: &Path, dir: &Path) -> Value {
     }
     let mutations = mutation_audit(root, dir);
     let result = json!({"theorems":names.len(),"source_files":hashes.len(),"allowed_axioms":["propext","Quot.sound"],
+        "transport_outside_proof_library":transport,
         "semantic_definition_mutations":mutations,"audit_elapsed_ms":start.elapsed().as_millis(),
         "lean_version_output":version.trim(),"receipt_bytes":fs::metadata(dir.join("lean_receipt.json")).unwrap().len(),
         "status":"passed"});

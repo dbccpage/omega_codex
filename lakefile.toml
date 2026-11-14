@@ -55,7 +55,14 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "AutoPFiniteCore"
 srcDir = "code/rust/autop_s2/lean"
-roots = ["AutoPFinite.Values", "AutoPFinite.Relations", "AutoPFinite.Core", "AutoPFinite.Boundary", "AutoPFinite.Semantics", "AutoPFinite.Wire", "AutoPFiniteCore", "AutoPFiniteCensus"]
+roots = ["AutoPFinite.Values", "AutoPFinite.Relations", "AutoPFinite.Core", "AutoPFinite.Boundary", "AutoPFinite.Semantics", "AutoPFiniteCore"]
+
+# Test transport uses Lean's JSON implementation; it is outside the proof library.
+# The S3 gate builds +AutoPFiniteCensus:olean and runs it with `lean --run`.
+[[lean_exe]]
+name = "AutoPFiniteCensus"
+root = "AutoPFiniteCensus"
+srcDir = "code/rust/autop_s2/lean"
 
 [[lean_lib]]
 name = "MirrorNonIdentification"
