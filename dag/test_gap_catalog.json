@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 548 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T14:01:05.794743+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 549 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T14:21:24.454806+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 548 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 549 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 548,
-    "perfected_nodes": 441,
+    "total_nodes_audited": 549,
+    "perfected_nodes": 442,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 101,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2346,
-    "total_missing_integration_tests": 1893,
-    "total_missing_end_to_end_tests": 1863,
+    "total_missing_integration_tests": 1895,
+    "total_missing_end_to_end_tests": 1865,
     "total_missing_mutation_tests": 1953,
-    "total_missing_test_items": 8055,
-    "existing_tests_with_sufficient_execution_evidence": 79,
+    "total_missing_test_items": 8059,
+    "existing_tests_with_sufficient_execution_evidence": 83,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
@@ -34961,6 +34961,80 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
+    "DER-9112": {
+      "id": "DER-9112",
+      "code": "LGGR-I-E8-SIGNED-DEFECT-BALANCE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E8: exact arbitrary-list signed defect balance",
+      "current_coverage": {
+        "lean_theorems_count": 13,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Author review; no independent second review asserted. The complete arbitrary-list source balance is retained through exact E1/E2 adapters. Two original inductions use Classical.choice and remain preserved in the full historical leaf replay.",
+        "prose_vs_code": "Eight leaf proof terms and root delegation are unchanged; two active proof terms reuse constructive Omega/E2 proofs. Thirteen active declarations: five axiom-free, eight using propext and Quot.sound. Historical replay: five axiom-free, five with Classical.choice.",
+        "boundaries_and_assumptions": "Supplied Boolean verdicts and finite occurrence lists. Signed zero allows cancellation. Balanced counts do not identify their source traces. Paired bounded census is distinct from the arbitrary-list theorem."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Author review; no independent second review asserted. The complete arbitrary-list source balance is retained through exact E1/E2 adapters. Two original inductio...",
+        "Prose vs code gap: Eight leaf proof terms and root delegation are unchanged; two active proof terms reuse constructive Omega/E2 proofs. Thirteen active declarations: five axiom-fr...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Operational evaluator adequacy remains outside this exact signed-count theorem.",
+        "[Adversary 2 - Mechanization] Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.",
+        "[Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
