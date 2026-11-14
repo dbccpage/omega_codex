@@ -193,7 +193,7 @@
     }
   ],
   "lggr_deletion_eligible": false,
-  "scope": "Complete E9 two-rate witness: exact ordered clean/cancelling lists and all eight published conclusions. All five source leaf proofs and complete root delegation are reused unchanged after LF normalization; the entire source leaf is already axiom-free. Exact maps identify the same Omega sampleD/sampleC in reversed witness order, and a second derivation reuses every conjunct of the current Omega theorem through E1/E2/E6 adapters. Nine active declarations are axiom-free. Rust independently combines Boolean class counts and signed occurrence counts, checking all eight actual profile values before all eight pair conclusions on 73 lists of lengths zero through two and their 5329 ordered pairs. The bounded census is separate from the published existential witness. Equal normalized rates are asserted only for the common positive length-two published fixture; empty-list checks concern counts only. No empirical evaluator adequacy, minimality or complete publication-migration claim.",
+  "scope": "Complete E9 two-rate witness: exact ordered clean/cancelling lists and all eight published conclusions. All five source leaf proofs and complete root delegation are reused unchanged after LF normalization; the entire source leaf is already axiom-free. Exact maps identify the same Omega sampleD/sampleC in reversed witness order, and a second derivation proves the common length directly and transports the other seven conjuncts of the current Omega theorem through E1/E2/E6 adapters. Nine active declarations are axiom-free. Rust independently combines Boolean class counts and signed occurrence counts, checking all eight actual profile values before all eight pair conclusions on 73 lists of lengths zero through two and their 5329 ordered pairs. The bounded census is separate from the published existential witness. Equal normalized rates are asserted only for the common positive length-two published fixture; empty-list checks concern counts only. No empirical evaluator adequacy, minimality or complete publication-migration claim.",
   "exact_fixture": {
     "path": "dag/derivations/09_information/der_9113/evidence/fixture.tsv",
     "format": "name followed by ordered three-bit local-left/local-right/global verdicts",
@@ -223,7 +223,7 @@
     ],
     "source_clean_maps_to": "EvaluatorGluingDefect.sampleD",
     "source_cancelling_maps_to": "EvaluatorGluingDefect.sampleC",
-    "omega_witness_orientation": "C then D; the complete adapter reverses all equality/inequality conclusions.",
+    "omega_witness_orientation": "C then D; the adapter proves common length by reflexivity and reverses the other seven equality/inequality conclusions.",
     "profile_fields": [
       "length",
       "local",

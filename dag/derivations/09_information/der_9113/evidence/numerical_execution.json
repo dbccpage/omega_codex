@@ -56,7 +56,7 @@
     ],
     "source_clean_maps_to": "EvaluatorGluingDefect.sampleD",
     "source_cancelling_maps_to": "EvaluatorGluingDefect.sampleC",
-    "omega_witness_orientation": "C then D; the complete adapter reverses all equality/inequality conclusions.",
+    "omega_witness_orientation": "C then D; the adapter proves common length by reflexivity and reverses the other seven equality/inequality conclusions.",
     "profile_fields": [
       "length",
       "local",
@@ -99,7 +99,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 18,
-    "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_two_rate_dashboard -- --test-threads=1"
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_two_rate_dashboard.json",
+    "commit": "53206406e20d96590b0874d9306242bba47985da"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrITwoRateDashboard.lean": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119",
@@ -122,5 +124,5 @@
   },
   "log_sha256": "758eeb90bb9761cd2c5951d4746c08227ed22b6ea6ecc4e5b176b7622020d0de",
   "log_path": "dag/derivations/09_information/der_9113/evidence/numerical_execution.txt",
-  "scope": "Complete E9 two-rate witness: exact ordered clean/cancelling lists and all eight published conclusions. All five source leaf proofs and complete root delegation are reused unchanged after LF normalization; the entire source leaf is already axiom-free. Exact maps identify the same Omega sampleD/sampleC in reversed witness order, and a second derivation reuses every conjunct of the current Omega theorem through E1/E2/E6 adapters. Nine active declarations are axiom-free. Rust independently combines Boolean class counts and signed occurrence counts, checking all eight actual profile values before all eight pair conclusions on 73 lists of lengths zero through two and their 5329 ordered pairs. The bounded census is separate from the published existential witness. Equal normalized rates are asserted only for the common positive length-two published fixture; empty-list checks concern counts only. No empirical evaluator adequacy, minimality or complete publication-migration claim."
+  "scope": "Complete E9 two-rate witness: exact ordered clean/cancelling lists and all eight published conclusions. All five source leaf proofs and complete root delegation are reused unchanged after LF normalization; the entire source leaf is already axiom-free. Exact maps identify the same Omega sampleD/sampleC in reversed witness order, and a second derivation proves the common length directly and transports the other seven conjuncts of the current Omega theorem through E1/E2/E6 adapters. Nine active declarations are axiom-free. Rust independently combines Boolean class counts and signed occurrence counts, checking all eight actual profile values before all eight pair conclusions on 73 lists of lengths zero through two and their 5329 ordered pairs. The bounded census is separate from the published existential witness. Equal normalized rates are asserted only for the common positive length-two published fixture; empty-list checks concern counts only. No empirical evaluator adequacy, minimality or complete publication-migration claim."
 }
