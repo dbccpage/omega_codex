@@ -73,12 +73,29 @@ This builds the scoped Lean target, runs the independent executable comparison,
 checks the source-bound theorem receipt, and rejects semantic definition mutants.
 The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
-Normal checks leave the committed receipt unchanged. Explicitly setting
-`OMEGA_S3_REVIEW_RECORD_RECEIPT=1` records the separately reviewed source closure
-in `s3/review/lean_receipt.json`; the original S3 receipt remains unchanged.
-The current gate selects this review receipt after integrating main. Recording
-is not a substitute for reviewing a change. S4 has a separate implementation
-and review in PR #119.
+Normal checks leave committed receipts unchanged. The S4 capability extension
+changes the verified Rust source closure. The current S3 gate explicitly checks
+`s4/review/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
+historical evidence. `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
+the separate S4 review regression/circuit receipts after a source review. Do not use it
+to refresh historical receipts or to conceal a failing comparison.
+
+## Approved S4 software and firmware
+
+The user approved the software package and requested results before physical
+testing. See [S4](research/products/2026-11-13_omega_products/s4/README.md) for
+the protocol, parts, firmware provenance and staged physical handoff.
+
+```powershell
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1
+cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release
+```
+
+These are required path-scoped gates in addition to S1/S2/S3 and the Rust/Lean
+builds. Install the Arm target and fill the locked Cargo cache once before
+offline firmware builds. The host workspace excludes the device binary unless
+its `device` feature is selected. Tests use explicitly synthetic GPIO and do
+not open a USB device. Firmware compilation is not physical execution.
 
 ## The discussion loop
 

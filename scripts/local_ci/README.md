@@ -13,13 +13,19 @@ reads `ci/gates.toml`. It runs natively on this machine, with no Docker, WSL or 
 | `autop_s1` | REQUIRED | AutoP S1, its Lean dependencies, or circuit artifacts declared in `ci/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored` |
 | `autop_s2` | REQUIRED | AutoP S2 and its S1/workspace dependencies | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2` |
 | `autop_s3` | REQUIRED | AutoP S1/S2, selected core, proof receipt and dependencies declared in `ci/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1` |
+| `atpu_s4` | REQUIRED | S4 circuit, protocol, firmware, evidence and AutoP dependencies | `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1` |
+| `atpu_s4_firmware` | REQUIRED | S4 firmware, shared protocol and workspace manifests | Locked offline release cross-build with `--features device --target thumbv8m.main-none-eabihf` |
 | `suggest_checks` | ADVISORY | every run | `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin select_checks --` (lists deeper checks; runs nothing) |
 
 The required checks are selected by the changed paths in `ci/gates.toml`.
 The S1 gate includes its Lean comparison, which builds its scoped target first.
 The S3 gate likewise builds its core before the Rust/Lean comparison, current
 theorem/axiom receipt check, and semantic definition mutations. The full Lean
-build also watches `code/rust/autop_s2/lean/**`.
+build also watches `code/rust/autop_s2/lean/**` and `code/rust/atpu_c5/lean/**`.
+S4 runs a real Lean netlist comparison and synthetic host/firmware-state tests;
+the separate firmware gate links the actual Arm binary. Neither flashes a
+device. The S4 setup installs the Arm target and fills the pinned Cargo cache
+once. S3 now verifies a separate S4 regression receipt, preserving the original.
 Other execution of mutation suites, receipt replays, and Rust check suites is opt-in.
 
 ```powershell
