@@ -8871,3 +8871,35 @@ OPEN: when a family of presentations of a problem is admitted, is the hardness o
 
 - Admissions: `presentation_family_search_hardness_open_question`
 - Document references: [dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md)
+
+<a id="der-364"></a>
+
+## DER-364 · LGGR I B2: exact five-trace fixture with reused source proofs and rational rates
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+For exactly the ordered Boolean triples (1,1,1), (1,1,0), (1,1,0), (1,0,0), (0,1,0), retaining both occurrences of (1,1,0), the length is 5, local passes are 3, global passes are 1, the signed defect sum is -2, and the negative-defect count is 2. With local verdict e1 &amp;&amp; e2 and defect eg - e1*e2, global count minus local count equals the defect sum. Dividing the four counts by the nonzero length 5 gives the exact Rat values LPR=3/5, GPR=1/5, mean defect=-2/5 and NGD=2/5. The standalone source leaf from LGGR commit 5a132051a6ca5f44eed0d3e72c964d524b04208f is copied byte for byte and its five count proofs are applied through checked definitional adapters to the DER-162 counters. Independent Rust computes the four local/global contingency cells and exact rational values, preserves the duplicate, refuses an empty denominator and checks explicit sign/denominator/NGD counterexamples. Formal distinction on one supplied fixture; no population estimate, performed benchmark, weighted path-composition claim or full Volume I import. Admissions: S0_lean_core_host, supplied Bool/List/Int/Rat data and verdicts; rates are explicit reduced Rat records with the sample length as denominator and certified coprimality. All source and adapter declarations have empty axiom sets. All LGGR sources remain in place.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md)
+- Lean: [lean4/WitnessedDifference/LggrIFiveTrace.lean](../lean4/WitnessedDifference/LggrIFiveTrace.lean) · `WitnessedDifference.LggrIFiveTrace`
+- Lean declarations: `fixture_length`, `local_count_source`, `global_count_source`, `delta_sum_source`, `ngd_count_source`, `B2_phone_identity`, `B2b_phone_local_passes`, `B2c_phone_global_passes`, `B2d_phone_delta_sum`, `B2e_phone_ngd_count`, `B2_local_pass_rate`, `B2_global_pass_rate`, `B2_mean_defect`, `B2_negative_defect_rate`, `B2_exact_rates`
+- Verification receipt: [dag/derivations/09_information/der_364/evidence/lean_adapter.json](../dag/derivations/09_information/der_364/evidence/lean_adapter.json)
+- Rust checks: [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs), [code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs](../code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs), [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
+- Rust modules: [code/rust/src/spine/information/lggr_five_trace.rs](../code/rust/src/spine/information/lggr_five_trace.rs)
+- Source custody: [dag/derivations/09_information/der_364/evidence/source_custody.json](../dag/derivations/09_information/der_364/evidence/source_custody.json)
+
+<a id="der-365"></a>
+
+## DER-365 · LGGR I source leaf: retained Boolean witness and exact five-trace count proofs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+The byte-preserved standalone LGGR I source leaf at source revision 5a132051a6ca5f44eed0d3e72c964d524b04208f contains seven declarations under PaperAE004: the local-green/global-red Boolean witness, the three-valued Boolean defect range, and five proofs for the supplied five-trace fixture (local sum 3, global sum 1, defect sum -2, global-minus-local identity, negative-defect count 2). Each declaration re-elaborates under Lean 4.33.0 with an empty axiom set. This node owns the existing source leaf and its seven declarations; DER-364 owns the checked adapters to Omega counters, canonical rational rates and independent exact Rust comparison. The shared leaf is retained whole, with its original namespace, comments and proof terms. Scope is this supplied finite data and the stated Boolean range, not population rates or other Volume I claims. Admission: S0_lean_core_host plus the supplied Bool and Int presentation. The custody manifest binds the copied bytes to the source Git revision and preserves the published B2 aliases. No LGGR deletion is certified.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/09_information/der_365_lggr_i_source_leaf.md](../dag/derivations/09_information/der_365_lggr_i_source_leaf.md)
+- Lean: [lean4/WitnessedDifference/LggrIFiveTraceSource.lean](../lean4/WitnessedDifference/LggrIFiveTraceSource.lean) · `WitnessedDifference.LggrIFiveTraceSource`
+- Lean declarations: `local_green_global_red_counterexample`, `deltaEval_range`, `phone_local_sum`, `phone_global_sum`, `phone_delta_sum`, `phone_identity_global_minus_local`, `phone_negative_defect_count`
+- Verification receipt: [dag/derivations/09_information/der_364/evidence/lean_source.json](../dag/derivations/09_information/der_364/evidence/lean_source.json)
+- Rust checks: [code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs](../code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs), [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)

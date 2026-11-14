@@ -1,0 +1,24 @@
+/-- B2: Five-Trace Phone Test identity: global passes minus local passes equals delta sum (§1.5, §1.6). -/
+theorem B2_phone_identity :
+    phoneGlobalSum - phoneLocalSum = phoneDeltaSum :=
+  phone_identity_global_minus_local
+
+/-- B2b: Five-Trace Phone Test local pass count is 3. -/
+theorem B2b_phone_local_passes :
+    phoneLocalSum = 3 :=
+  phone_local_sum
+
+/-- B2c: Five-Trace Phone Test global pass count is 1. -/
+theorem B2c_phone_global_passes :
+    phoneGlobalSum = 1 :=
+  phone_global_sum
+
+/-- B2d: Five-Trace Phone Test delta sum is -2. -/
+theorem B2d_phone_delta_sum :
+    phoneDeltaSum = -2 :=
+  phone_delta_sum
+
+/-- B2e: Five-Trace Phone Test negative defect count equals 2 (computed from trace values by testing deltaEval == -1). -/
+theorem B2e_phone_ngd_count :
+    phoneNegativeDefectCount = 2 :=
+  phone_negative_defect_count

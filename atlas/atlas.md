@@ -907,6 +907,8 @@ Obstructions of the triangle kind recur. On a three-window cover, presentation d
 
 Gluing can also be measured after the fact. For a triple of Boolean verdicts $(e_1, e_2, e_g)$ with defect $\delta = e_g - e_1 e_2$, $\delta \in \{-1, 0, 1\}$ and exactly one of three defect classes holds; on a list, global passes minus local passes equals the defect sum [DER-162]. The node's minimum: the task is to key the (local, global) classes exactly, the comparison class is keys into Bool, $\mathrm{Fin}\ 3$ and $\mathrm{Fin}\ 4$, the cost measure is the number of key values; 2 do not suffice, 3 do not suffice, 4 do [DER-162]. The node gives this no organisational reading.
 
+The exact five-trace fixture in LGGR Volume I B2 is carried with its original Lean count proofs [DER-365] and checked adapters [DER-364]. Its ordered rows include two separate occurrences of (1,1,0). They give local and global pass rates 3/5 and 1/5, mean defect -2/5, and NGD 2/5. An independent Rust contingency-table calculation agrees with executable Lean output. These are fixed-sample fractions, not empirical estimates. Every reused source proof and adapter, including the canonical rational fractions, has an empty axiom set. See [the derivation and custody evidence](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md). The rest of Volume I and every LGGR file remain in place.
+
 ### Histories that commute
 
 A last group concerns identity of histories: when two orders of the same events present the same outcome. Guarded history coherence holds across parallel path comparisons, with exact boundary annihilation on coherent 2-cells and a positive defect lower bound whenever parallel guarded histories disagree on a declared cochain functional [DER-42]; its swap invariance is the canonical chapter node [TFQ-0640]. For supplied read and write footprints that are disjoint in the Bernstein sense, respected by the operations, the two operations commute, and this discharges the commutation hypothesis of the guarded swap. Yet on a two-point system two schedules reach the same datum and record different tapes (`square_on_the_outcome`, `square_fails_on_the_tape`) [DER-128]. Sameness of outcome is not sameness of record.
@@ -2137,6 +2139,8 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [OWE-120 · The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation](atlas_claim_ledger.md#owe-120) | OWED | Succession | Yes |
 | [DER-363 · Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point](atlas_claim_ledger.md#der-363) | DERIVED | Own language | Yes |
 | [OWE-119 · Hardness of the search over an admitted family of presentations against the unpresented problem: open](atlas_claim_ledger.md#owe-119) | OWED | Own language | Yes |
+| [DER-364 · LGGR I B2: exact five-trace fixture with reused source proofs and rational rates](atlas_claim_ledger.md#der-364) | DERIVED | Information | Yes |
+| [DER-365 · LGGR I source leaf: retained Boolean witness and exact five-trace count proofs](atlas_claim_ledger.md#der-365) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

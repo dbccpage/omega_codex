@@ -326,6 +326,8 @@ roots = [
   "WitnessedDifference.RecordDetermination",
   "WitnessedDifference.TseitinParity",
   "WitnessedDifference.EvaluatorGluingDefect",
+  "WitnessedDifference.LggrIFiveTraceSource",
+  "WitnessedDifference.LggrIFiveTrace",
   "WitnessedDifference.CompletionRelativeObstruction",
   "WitnessedDifference.CfNegativeMassFixtures",
   # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.

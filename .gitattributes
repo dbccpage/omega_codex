@@ -43,3 +43,7 @@ dag/derivations/integration/recovered_sources/** -text -whitespace
 
 # Preserve committed bytes for relocated Lean verification receipts.
 dag/derivations/**/lean_receipts/*.json -text -whitespace
+
+# Preserve the byte-exact LGGR B2 proof and finite comparison receipt.
+lean4/WitnessedDifference/LggrIFiveTraceSource.lean -text
+dag/derivations/09_information/der_364/evidence/b2_comparison.tsv -text
