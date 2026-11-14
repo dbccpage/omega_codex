@@ -59,3 +59,4 @@ dag/derivations/architecture_review/2026-11-13/** -text
 # Preserve the Woland execution receipt bytes.
 dag/derivations/06_wdp/woland_final_candidate/rust_verification.json -text
 dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json -text
+dag/derivations/06_wdp/woland_successor_recheck/rust_verification.json -text

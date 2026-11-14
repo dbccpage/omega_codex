@@ -345,6 +345,7 @@ roots = [
   "WitnessedDifference.FiberMinimaxAcceptor",
   "WitnessedDifference.WolandFinalCandidate",
   "WitnessedDifference.WolandAcceptanceSuccessor",
+  "WitnessedDifference.WolandSuccessorRecheck",
   "WitnessedDifference.SignedGraphBalance",
   "WitnessedDifference.InvolutionCancellation",
   "WitnessedDifference.DetectorAdmissionLemmas",
