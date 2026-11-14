@@ -41,7 +41,7 @@ Each card is an **admission**: it either gives a next page or is **refused**. A 
 The pricing statements, with task, class and measure. Fixed problem: the task is a sufficient set of windows, the class is all subsets of the shelf, the measure is summed price. Adaptive problem: the task is a correct decision tree, the class is all such trees, the measure is the worst-case price along a path.
 
 ## What this does not say
-- "Refused" here is a property of a specified transition: the rule gives no next page. No one was turned away, and nothing was decided or witnessed. The report says requirements are supplied at the start and no endogenous demand or Rust engine correspondence is claimed (`research/route/2026-11-06-admission-replay-report.md`).
+- "Refused" here is a property of a specified transition: the rule gives no next page. No one was turned away, and nothing was decided or witnessed. The report says requirements are supplied at the start and no endogenous demand or Rust engine correspondence is claimed (`dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md`).
 - A duplicate that is accepted and one that is refused look alike if you only compare pages. They differ by their outcome and their history.
 - The "minimum" in priced observation holds for the stated model: finite states, supplied prices, binary outcomes, and looks that do not disturb the state (admission A7). It is exact bounded computation. It is not instrument physics, not a speed claim, and not permission to buy or use any look.
 - Retention here is a small table count (16 of 1024 under a fixed test), not a statement about real memories.
@@ -66,7 +66,7 @@ The pricing statements, with task, class and measure. Fixed problem: the task is
 - [lean4/RetentionAndRefusal.lean](../../../lean4/RetentionAndRefusal.lean)
 - [lean4/AdmissionReplay.lean](../../../lean4/AdmissionReplay.lean)
 - [lean4/AdmissionAcyclicity.lean](../../../lean4/AdmissionAcyclicity.lean)
-- [research/route/2026-11-06-admission-replay-report.md](../../../research/route/2026-11-06-admission-replay-report.md)
+- [dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md](../../../dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md)
 - [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../../../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md)
 - [lean4/PricedObservation.lean](../../../lean4/PricedObservation.lean)
 - [lean4/InternalMetatheory.lean](../../../lean4/InternalMetatheory.lean) (strict-measure no-return; guard regressions)

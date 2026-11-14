@@ -34,7 +34,7 @@ use std::path::Path;
 use std::process::{Command, Stdio};
 use std::time::{Duration, Instant};
 
-pub const CUSTODY: &str = "research/route/2026-11-06-admission-replay-source-custody.json";
+pub const CUSTODY: &str = "dag/derivations/06_wdp/route/2026-11-06-admission-replay-source-custody.json";
 pub const ADAPTER: &str = "lean4/AdmissionReplay.lean";
 pub const WALK: &str = "scripts/admission_replay_walk.lean";
 /// Files bound by hash besides the Lean import closure.

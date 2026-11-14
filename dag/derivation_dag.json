@@ -5411,7 +5411,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "research/route/2026-11-06-admission-replay-report.md",
+          "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_31_wdp_generative_history_compression.md"
@@ -5458,7 +5458,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
         ],
         "doc_refs": [
-          "research/route/2026-11-06-admission-replay-report.md",
+          "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_32_wdp_genesis_construction_literal_root.md"
@@ -5541,7 +5541,7 @@
           "code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs"
         ],
         "doc_refs": [
-          "research/route/2026-11-06-admission-replay-report.md",
+          "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_33_omega_admission_replay_wdp_bridge.md"
