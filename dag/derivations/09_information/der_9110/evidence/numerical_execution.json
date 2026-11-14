@@ -23,7 +23,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 12,
-    "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_zero_gate -- --nocapture"
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_zero_gate.json",
+    "commit": "c2a6b60a4733c78bded7eb009bd1c5821709cef7"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
