@@ -1661,6 +1661,42 @@ fn check_all_boolean_readings() {
 
 [ran] Lean 4.33.0 compiled 14 pinned modules in three scratch import environments and returned 11 axiom reports for the listed probes. Compile each environment’s modules in the stored order using LEAN_PATH set to the scratch directory, then run the recorded Probe.lean there. The inventory preserves the module digests, probe text, axiom output and Rust test identifiers. The three-arm adapter preflight remains open.
 
+### RSI and Bell package custody
+
+[read] The Institutions archive note identifies the historical LGGR release and the relocation. [ran] Comparing six relative roots in the two local Git trees found 1,090 byte-identical paths and zero changed blobs at retained relative paths. The LGGR deletion commit’s parent has the same source tree as the cited historical pin. The old root is absent both at that deletion commit and at the LGGR review pin. The comparison is historical-to-current custody. [Historical LGGR tree](https://github.com/dbccpage/local_green_global_red_lggr/tree/90d941cece517b55caf011a5524570e7507e97e4/papers/012_rsi) [Institutions custody note](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/rsi_large_archives.md#L5)
+
+| Relocated tree | Matching blob IDs | Historical-only paths | Institutions-only paths |
+| --- | ---: | ---: | ---: |
+| Relational reasoning and RSI impossibility | 224 | 0 | 0 |
+| Contextual prediction and self-certification | 305 | 2 | 0 |
+| Institutions That Can Know | 70 | 0 | 0 |
+| Bell positive extensions and projection residuals | 163 | 7 | 0 |
+| Bell research history | 121 | 0 | 0 |
+| RSI research records | 207 | 1 | 14 |
+
+[ran] All ten historical-only paths are LFS pointers. Their object IDs and declared sizes matched the destination archive list, totaling 6,628,376,060 bytes. The payload bytes were outside this check. All 14 destination additions are the later container review under papers/research. [inferred] Keep current paper custody in Institutions and the archive pointers in historical LGGR. Bind only evidence needed by a Codex derivation, with its source pin and permitted reuse. The Institutions paper’s source license file states PolyForm Noncommercial 1.0.0, while the text license states CC BY 4.0. Both license files are byte-identical to their historical counterparts. [Archive table](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/rsi_large_archives.md#L18) [Later review](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/tree/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/research/2026_11_12_container_review) [Code license](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/002_institutions_that_can_know/LICENSE-CODE#L3) [Text license](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/002_institutions_that_can_know/LICENSE#L1)
+
+[ran] The byte-identical Institutions paper core elaborated in Lean 4.35.0. Its recovery equivalence on the realized image uses Classical.choice. Coordinatewise profile fiber constancy uses Quot.sound. Side-refined recovery and the distinct-code separation implication use propext and Classical.choice. The latter says that two cases with equal summaries and different answers need different side codes if the augmented report recovers the answer. The Lean core establishes this separation implication. The separate finite cardinality calculation is checked in Python. All 17 pinned Python tests passed, including 216 decoder-search and 216 side-assignment fixtures. The proof and finite fixtures do not establish that a runtime authority accepts the resulting decision. [Lean recovery](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/002_institutions_that_can_know/lean4/Core.lean#L31) [Side-code separation](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/002_institutions_that_can_know/lean4/Core.lean#L72) [Finite tests](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/002_institutions_that_can_know/code/tests/test_institutional_reasoning.py#L12)
+
+<details>
+<summary>Scoped replay</summary>
+
+[ran] Export the listed paper files into scratch by their Git blobs. Set LEAN_PATH to destination/lean4 and compile the unmodified Core.lean with lean -o destination/lean4/Core.olean destination/lean4/Core.lean. Run lean destination/lean4/Probe.lean on the following probe. Use the installed Lean 4.35.0 package toolchain. Set PYTHONPATH to destination/code and run python -s -B -m unittest discover -s destination/code/tests -p test_institutional_reasoning.py -v with Python 3.13.11. The commands exited zero. The inventory records all eight axiom outputs.
+
+```lean
+import Core
+#print axioms InstitutionalReasoning.relative_non_identification
+#print axioms InstitutionalReasoning.recoverable_iff_fiber_constant
+#print axioms InstitutionalReasoning.profile_fiber_constant_iff
+#print axioms InstitutionalReasoning.profile_recoverable_iff
+#print axioms InstitutionalReasoning.side_recovery_iff
+#print axioms InstitutionalReasoning.distinct_answers_require_distinct_side_codes
+#print axioms InstitutionalReasoning.joint_constraint_obstruction
+#print axioms InstitutionalReasoning.joint_action_respects_each_constraint
+```
+
+</details>
+
 ## Appendix B. Mathematical spine
 
 [read] The sealed Genesis experiment fixes its authorized source order. Codex distinguishes the opaque `<>` inscription, the admitted relation witness, a structural obstruction and a performed witness. S0 supplies host logic, equality and representation. S1 supplies an off-diagonal pair, S2 symmetry, S3 composition, S4 retention and S5 additive cost where used. Enlarging the carrier, indexing presentations or supplying transition steps are named admissions. Indexed stages, geometry or metric, probability, Hilbert space and an external checker enter only with their stated assumptions. [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) [Codex@368ce91b:docs/research_map.md:7](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/docs/research_map.md#L7) [Codex@368ce91b:lean4/MinimalSeparation.lean:29](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/MinimalSeparation.lean#L29)
@@ -3446,6 +3482,8 @@ def main (args : List String) : IO UInt32 := do
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The [RSI and Bell custody comparison](#rsi-and-bell-package-custody) checked six relocated trees and replayed eight Lean declarations and 17 Python tests in the Institutions paper.
 
 - [ran] The [Woland transport replay](#woland-offline-transport-replay) covered four v3 controls through the public executor and accounted gateway. It recorded the v4 native intake refusal.
 
