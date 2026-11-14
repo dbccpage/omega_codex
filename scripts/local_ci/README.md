@@ -10,10 +10,12 @@ reads `ci/gates.toml`. It runs natively on this machine, with no Docker, WSL or 
 | `rust_build` | REQUIRED | `code/rust/**` changes | `cargo build --offline --manifest-path code/rust/Cargo.toml --workspace` |
 | `rust_fisher_check_tests_build` | REQUIRED | Fisher and shared check paths declared in `ci/gates.toml` | Compile the two Fisher integration test targets offline with `--no-run` |
 | `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
+| `autop_s1` | REQUIRED | AutoP S1, its Lean dependencies, or circuit artifacts declared in `ci/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored` |
 | `suggest_checks` | ADVISORY | every run | `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin select_checks --` (lists deeper checks; runs nothing) |
 
 The required checks are selected by the changed paths in `ci/gates.toml`.
-Execution of mutation suites, receipt replays, and Rust check suites is opt-in.
+The S1 gate includes its Lean comparison, which builds its scoped target first.
+Other execution of mutation suites, receipt replays, and Rust check suites is opt-in.
 
 ```powershell
 local-gate run        # gates this change triggers

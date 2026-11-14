@@ -504,12 +504,23 @@ fn authority_checks_context_offer_origin_and_single_issue() {
 }
 
 #[test]
-#[ignore = "requires pinned lake/Lean; run explicitly after lake build"]
+#[ignore = "requires pinned lake/Lean; the required autop_s1 gate enables this"]
 fn lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices() {
     let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
         .ancestors()
         .nth(3)
         .unwrap();
+    let build = std::process::Command::new("lake")
+        .args(["build", "AutoPHiddenChordCensus"])
+        .current_dir(repo)
+        .output()
+        .unwrap();
+    assert!(
+        build.status.success(),
+        "scoped Lean build failed:\n{}\n{}",
+        String::from_utf8_lossy(&build.stdout),
+        String::from_utf8_lossy(&build.stderr)
+    );
     let output = std::process::Command::new("lake")
         .args(["env", "lean", "--run", "lean4/AutoPHiddenChordCensus.lean"])
         .current_dir(repo)

@@ -28,7 +28,7 @@ The source-bound receipt in `docs/primitive_difference_verification.json` record
 
 ## Local commands
 
-Per-PR gate: run `local-gate run` (see `scripts/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). Deeper execution checks are opt-in.
+Per-PR gate: run `local-gate run` (see `scripts/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. Other deeper execution checks are opt-in.
 
 From the repository root, with Lean/Elan available:
 

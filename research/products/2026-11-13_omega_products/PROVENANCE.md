@@ -24,7 +24,12 @@ Some Cosmos component files such as the inspected `000_smploop.md` and `000_smpl
 
 **Current Codex evidence used**
 
-The [DAG](../../../dag/derivation_dag.json) was queried for current node statements and artifact owners. The current claim pages were preferred over broad historical prose when they differed. The [Atlas computation chapter](../../../atlas/codex/07_own_language.md) records that the Omega Engine does not yet build from the Codex alone. The [physics chapter](../../../atlas/codex/09_toward_the_cosmos.md) keeps finite comparisons separate from physical witnessing. The [obstruction chapter](../../../atlas/codex/08_obstruction_geometry.md) itself flags differing triangle descriptions; this proposal does not reuse the disputed fixture labels as a new result.
+The [DAG](../../../dag/derivation_dag.json) was queried for current node statements and artifact owners. The then-current claim pages were preferred over broad historical prose when they differed. The [Atlas computation chapter](../../../atlas/archive/codex/07_own_language.md) records that the Omega Engine does not yet build from the Codex alone. The [physics chapter](../../../atlas/archive/codex/09_toward_the_cosmos.md) keeps finite comparisons separate from physical witnessing. The [obstruction chapter](../../../atlas/archive/codex/08_obstruction_geometry.md) itself flags differing triangle descriptions; this proposal does not reuse the disputed fixture labels as a new result.
+
+PR #95 review note: main's Atlas consolidation relocated those chapters to
+`atlas/archive/`; the links above now follow that preserved location. The raw
+inspection pins retain their original paths and revision. The active account
+is now [atlas/atlas.md](../../../atlas/atlas.md) with its claim ledger.
 
 | Node / source | Actual statement used | Recorded axiom dependencies for the named declarations |
 |---|---|---|

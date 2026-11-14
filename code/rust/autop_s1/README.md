@@ -143,9 +143,12 @@ cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- -
 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_editable_chord_square -- --include-ignored --nocapture
 ```
 
-The explicit Lean comparison runs `lean4/AutoPHiddenChordCensus.lean` with the
-pinned toolchain. It is ignored in a plain Rust-only run; `--include-ignored`
-executes it. The adapter reports existing Lean definitions on the finite
+The required `autop_s1` gate runs the suite with `--include-ignored`. Its Lean
+comparison first builds the scoped `AutoPHiddenChordCensus` target, then runs
+`lean4/AutoPHiddenChordCensus.lean` with the pinned toolchain. It is ignored in a
+plain Rust-only run. The census is also a default `lake build` target. A circuit
+test reproduces all 512 digital netlist cases and checks the recorded artifact
+hashes; it performs no hardware measurement. The adapter reports existing Lean definitions on the finite
 carrier and adds no theorem. Formal sources are DER-342, DER-338, and DER-339;
 finite agreement is not a proof of parser/compiler correctness. General
 preservation proofs, physical witnessing, and swarm performance are outside S1.

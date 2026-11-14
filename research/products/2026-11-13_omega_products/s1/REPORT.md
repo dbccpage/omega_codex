@@ -1,5 +1,9 @@
 # S1 implementation and verification
 
+Follow-up: the [PR #95 review](review/REPORT.md) records the later gate fixes,
+reproducible circuit check, main integration, and fresh results. The initial
+validation counts and evidence below are retained as the original S1 record.
+
 S1 implements the approved shared hidden-chord contract and tiny executable
 AutoP profile. The original [product proposal](../README.md) remains a design
 record. The new executable, its [grammar and trust boundary](../../../../code/rust/autop_s1/README.md),
