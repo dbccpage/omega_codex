@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.woland_acceptance_successor_rust_verification/1",
+  "source_commit": "660d5bb59e82fa60c6d5ad75a898ceb8024cb3a8",
+  "check": "code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs",
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g08",
+    "--test",
+    "test_woland_acceptance_successor"
+  ],
+  "toolchains": {
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)"
+  },
+  "exit_status": 0,
+  "tests": {
+    "passed": [
+      "current_acceptance_and_changed_manifest_stay_open",
+      "current_acceptance_and_final_manifest_pass",
+      "successor_with_changed_manifest_reports_acceptance_first",
+      "successor_with_checked_manifest_stays_open"
+    ],
+    "failed": 0,
+    "ignored": 0
+  },
+  "file_sha256": {
+    "code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs": "d053a067373a228af0ee9989b51fcdfb0f408d50048c8735a58ddfbde7c118ef",
+    "code/rust/Cargo.toml": "3ee1bbfd916217972a2db47b38fb0535c9faf747a6b8bf88d3aa83d16956782f",
+    "code/rust/Cargo.lock": "32ac91dc963851d71e968db2979c1eddd1a901c151d6480e31fb42dce8ad841d",
+    "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be"
+  },
+  "scope": "One fixed, correctly bound exit-zero recheck. Four verdicts cross the original or admitted successor acceptance with the checked or changed final manifest. The successor changes the command and source while retaining the checker."
+}

@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 445 | 443 | 437 | 374 |
+| DERIVED | 446 | 444 | 438 | 375 |
 | OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 445 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 446 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## Architecture review checkpoint
 
@@ -9001,3 +9001,15 @@ Fix a completed, correctly bound host recheck that exited zero on one checked ma
 - [Written derivation](../dag/derivations/06_wdp/woland_final_candidate/README.md)
 - [Lean source](../lean4/WitnessedDifference/WolandFinalCandidate.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_final_candidate/lean_receipts/woland_final_candidate_verification.json)
 - [Rust check](../code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_final_candidate/rust_verification.json)
+
+<a id="der-368"></a>
+
+## DER-368 · Woland acceptance-successor verdict refinement
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Fix a completed, correctly bound, exit-zero host recheck as the last recheck. An admitted successor keeps the checker and prior source paths, binds the parent state, and changes the command and source ID. Across the four combinations of current acceptance and final manifest, CHECK_PASSED holds exactly when the original acceptance remains current and the checked manifest remains final. The successor gives OPEN_RESIDUAL with CURRENT_ACCEPTANCE_UNCHECKED and mismatch COMMAND, even when the final manifest also differs. Either comparison alone loses a verdict distinction. All four Lean theorems have empty axiom dependencies. Rust checks all four combinations.
+
+- [Written derivation](../dag/derivations/06_wdp/woland_acceptance_successor/README.md)
+- [Lean source](../lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_acceptance_successor/lean_receipts/woland_acceptance_successor_verification.json)
+- [Rust check](../code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json)
