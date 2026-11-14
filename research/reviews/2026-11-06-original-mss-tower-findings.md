@@ -1,10 +1,10 @@
 # Three recovered MSS tower sources — November 6, 2026
 
-All three sources are preserved verbatim in [the recovery packet](../recovered_sources/2026-11-06-original-mss-tower/manifest.json). Their Git blob hashes match archive revision `b3b67e3e3fda96a2827b071665c8d3516d846405`. The supplied main links resolved to that revision during this review.
+All three sources are preserved verbatim in [the recovery packet](../../dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/manifest.json). Their Git blob hashes match archive revision `b3b67e3e3fda96a2827b071665c8d3516d846405`. The supplied main links resolved to that revision during this review.
 
 ## The May document is the closest historical match so far
 
-[Minimal Symbol Tower](../recovered_sources/2026-11-06-original-mss-tower/mss_n_minimal_symbol_tower_may_2026.md), originally `mssn_tower_terse.md`, is headed “Jeremy Carroll + Claude, May 2026.” This is its internal date, not independent verification of its creation time.
+[Minimal Symbol Tower](../../dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/mss_n_minimal_symbol_tower_may_2026.md), originally `mssn_tower_terse.md`, is headed “Jeremy Carroll + Claude, May 2026.” This is its internal date, not independent verification of its creation time.
 
 The archive metadata maps it to:
 `oe_master_librarian/.claude/worktrees/musing-taussig-5273ef/omega_engine/omega_engine_product_planning_office/_anomalon_architecture/02_oesympac_symbol_game_and_packetization/mssn/mssn_tower_terse.md`.
@@ -26,7 +26,7 @@ The earlier recovered arithmetic-note mismatch is now more informative: this May
 
 ## What each of the other two documents contributes
 
-[Omega/UROS/MSS-N synthesis](../recovered_sources/2026-11-06-original-mss-tower/omega_uros_mssn_complete_math.md), originally `omega_uros_mssn_complete_math.md`, makes the proposed mechanism considerably more explicit:
+[Omega/UROS/MSS-N synthesis](../../dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/omega_uros_mssn_complete_math.md), originally `omega_uros_mssn_complete_math.md`, makes the proposed mechanism considerably more explicit:
 
 1. Two terms have the same current quotient profile.
 2. An admitted context makes their profiles differ.
@@ -39,13 +39,13 @@ Sections 8, 9, 11, 12 and 19 are the recovery spine. Section 16 also contains th
 
 This source supplies finite categories, context actions, real cochain spaces, repair maps, positive weights and certificate rules. It is a downstream construction, not a derivation of those ingredients from the primitive. Its S(n) is generator rank, whereas the May note calls its count alphabet size. Those are not automatically the same invariant.
 
-[MSS-8 and Beyond](../recovered_sources/2026-11-06-original-mss-tower/36_mss8_and_beyond.md), originally `36_mss8_and_beyond.md`, interprets levels as control/alternation/oracle depth. It explicitly forbids an omega-tower. The synthesis conditionally allows a countable diagram. These are different scope choices; no source correspondence yet identifies their levels with the May symbol counts.
+[MSS-8 and Beyond](../../dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/36_mss8_and_beyond.md), originally `36_mss8_and_beyond.md`, interprets levels as control/alternation/oracle depth. It explicitly forbids an omega-tower. The synthesis conditionally allows a countable diagram. These are different scope choices; no source correspondence yet identifies their levels with the May symbol counts.
 
 ## Concrete checks and unresolved mathematics
 
 ### May table and formula
 
-The table increments agree with its printed difference sequence. Its proposed closed formula does not: at n=5, 9+floor(3(n-4)/2)=10 while the table says 9. The same mismatch persists through n=10. Exact results are recorded in [arithmetic_checks.json](../recovered_sources/2026-11-06-original-mss-tower/arithmetic_checks.json).
+The table increments agree with its printed difference sequence. Its proposed closed formula does not: at n=5, 9+floor(3(n-4)/2)=10 while the table says 9. The same mismatch persists through n=10. Exact results are recorded in [arithmetic_checks.json](../../dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/arithmetic_checks.json).
 
 The glyph table names the desired new mathematics but does not provide the rewriting rules and exhaustive minimum search that force each row. In an ordinary rewrite system whose rules remain words over the current alphabet, rewrites cannot leave that alphabet. Its FORCED predicate therefore needs a specified ambient interpretation/completion or a different formulation of representational failure. Recovering that missing mechanism is the next search task, not grounds to replace the table with a new experiment.
 

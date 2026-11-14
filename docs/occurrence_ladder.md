@@ -102,7 +102,7 @@ A receipt is still a formal record. It shows what the readout in force *would* h
 
 ## Provenance
 
-The legacy source is 19L57G1 at `45bb09864f9b52ed5ecf66e977ca81f0ed623de7`, `lean4/Derivation`. It is read-only and was checked byte-identical to `research/recovered_sources/external_sources/19L57G1/lean4/Derivation`. Everything here is reconstructed; nothing was copied in bulk.
+The legacy source is 19L57G1 at `45bb09864f9b52ed5ecf66e977ca81f0ed623de7`, `lean4/Derivation`. It is read-only and was checked byte-identical to `dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation`. Everything here is reconstructed; nothing was copied in bulk.
 
 | Omega declaration | Legacy source |
 |---|---|
@@ -142,7 +142,7 @@ The ten-reviewer pass covered the 75 files of 19L57G1 `lean4/Derivation` only. I
 
 | Source | Path | What it already models | Bridge debt |
 |---|---|---|---|
-| 19L57G1 primitive-difference tower | `research/primitive_difference_tower/` (19L57G1; not in `research/recovered_sources/external_sources/19L57G1/`) | `Point n = Fin (n+2)`, a declared 2-label/anchor seed, lift/descent, replay, a swap-orbit obstruction and anchor-or-refusal bridge; states that no endogenous successor is derived | Relate its declared seed to the admitted carrier two here, and its anchor-or-refusal bridge to `WitnessedAt` |
+| 19L57G1 primitive-difference tower | `research/primitive_difference_tower/` (19L57G1; not in `dag/derivations/integration/recovered_sources/external_sources/19L57G1/`) | `Point n = Fin (n+2)`, a declared 2-label/anchor seed, lift/descent, replay, a swap-orbit obstruction and anchor-or-refusal bridge; states that no endogenous successor is derived | Relate its declared seed to the admitted carrier two here, and its anchor-or-refusal bridge to `WitnessedAt` |
 | Genesis-Ongoing | `dbccpage/H3V7N5QF`, README | 25 finite derivations, including counted assertions and an admission gate | Relate counted assertions to `Event` multiplicity (`occModel`) and its admission gate to `Occurred` |
 
 A later reviewer should not read this slice as a reconciliation of either source.
