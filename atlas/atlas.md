@@ -1551,6 +1551,19 @@ An obligation is outstanding, discharged, waived, superseded or refused, and onl
 
 The statements are over supplied models. A proposal type with a no-change variant in a running engine, authority beyond supplied labels, time and stale evidence, dependent sensors, and whether the admitted model contains the actual situation are owed, and the last cannot be discharged by replay inside the model [OWE-121].
 
+#### Glossary of the six accountability names
+
+The governance repositories use six short names for these situations. Each is one reading of the fibre criterion above or a debt beside it, and none adds a criterion (reading, no node). The expansions are the ones the source repositories use.
+
+| Name | Stands for | In plain words | In the theory |
+| --- | --- | --- | --- |
+| LGGR | Local Green, Global Red | Every local check passes, and the whole is still wrong. | Three kinds: a wrong rule with nothing lost (`lggr_all_green_red`), lost information (`lggr_mixed_green_no_decoder`), and a report that no presentation gives [DER-349, DER-162, DER-117]. |
+| SPT | Silent Parrot Test | The right answer may be "change nothing", and saying so needs a reason. Neither a needless change nor reflexive waiting passes. | No change is one value of the needed action. A correct responder answers where the action is constant on the report class and asks where it is not (`correct_unique`, `silent_answer_refuted`, `reflexive_ask_refuted`) [DER-349]. |
+| KWIK | Know What It Knows | Keep what is established apart from what is assumed, observed or guessed, and state its scope. | A conclusion survives fewer presentations or a finer report, and can break under more presentations or a coarser report (`fiberConstant_restrict`, `fiberConstant_refine`, `enlarge_breaks`, `coarsen_breaks`) [DER-349, TFQ-0626]. Whether the actual situation is among the admitted presentations is owed [OWE-121]. |
+| KWIO | Know What It Owes | Every open obligation stays visible, and closing one is not the same as meeting it. | Five states, and only a discharge establishes (`closed_not_establishes`). An undischarged obligation on a dependency path blocks certification (`no_promotion`), and a handoff summary that loses what is established has no decoder (`handoff_no_decoder`) [DER-349]. |
+| PEA | Proposal, Evaluation, Authorization | Three separate roles. A passing check never by itself ends, merges or ships anything. | One report class with two validity values blocks every report-only authorization (`split_fiber_blocks_total_authorization`) [DER-189, TFQ-0684]. Authority beyond supplied role labels is owed [OWE-121]. |
+| CRC | Control Room Collapse | The local displays reassure while the global state is unsafe or unjustified. | No new mechanism: lost information, as in the second kind of LGGR, followed by an ending the evaluation does not support. Simulated control-room fixtures are recomputed in Rust [DER-349]. Time, stale evidence and dependent sensors are owed [OWE-121]. |
+
 ### Outside models and analysis
 
 #### Enclosures
