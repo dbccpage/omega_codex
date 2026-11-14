@@ -22599,6 +22599,163 @@
         "first_scan_refusal": "The initial scanner accepted tactic bodies only and stopped at mathd_numbertheory_66. The pinned split also has a term proof written as rfl.",
         "remaining": "Run all emitted Test headers in the pinned Lean 4.27.0 and Mathlib environment, compare elaborated types against independently loaded upstream statements, and exercise the three actual adapters with a separate compiler and grader process. Treat upstream published proofs as disclosed."
       },
+      "h3_compatible_statement_type_replay": {
+        "evidence_tag": "ran",
+        "status": "VERIFIED_FINITE",
+        "data_pin": "f0a20e14c1eeccd859d51bb4c2b3ee487889c303",
+        "environment": {
+          "lean": "4.35.0",
+          "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "required_lean": "4.27.0",
+          "required_mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+          "cache_git_heads": [
+            {
+              "name": "aesop",
+              "rev": "4a174c490d8707121c4a9290800489f105d85e07"
+            },
+            {
+              "name": "batteries",
+              "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+            },
+            {
+              "name": "Cli",
+              "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+            },
+            {
+              "name": "importGraph",
+              "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+            },
+            {
+              "name": "LeanSearchClient",
+              "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+            },
+            {
+              "name": "mathlib",
+              "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+            },
+            {
+              "name": "plausible",
+              "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+            },
+            {
+              "name": "proofwidgets",
+              "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+            },
+            {
+              "name": "Qq",
+              "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+            }
+          ],
+          "uses_full_benchmark_import_root": false,
+          "pin_checked": false
+        },
+        "formal_conjectures": {
+          "pin": "f564f8d7a6d28bfeea4deeb0c12aa81348da6d73",
+          "files": [
+            {
+              "path": "FormalConjecturesForMathlib/Analysis/SpecialFunctions/NthRoot.lean",
+              "git_blob": "9a434dfd680842121bd1e2ffa848809dcecb6f1c",
+              "sha256": "0a9857f4acb2fa63bfa01e0ed763343d2895198ca94909c816be44ea66077b8b"
+            },
+            {
+              "path": "FormalConjectures/Util/Answer.lean",
+              "git_blob": "ce834cc7a96b099fae72c78f66a70e2763db7721",
+              "sha256": "ea8a5ec700a3ef515ef96287df41c0417bcfe34aff15f3594a82b19cab059134"
+            },
+            {
+              "path": "FormalConjectures/Util/Answer/Syntax.lean",
+              "git_blob": "68e765ba16f3f600423d9d21f9f5e62f4741fdc7",
+              "sha256": "33615d41571b6e2338c1831e5b9467baab4d55c71ac4db9989b5f642041c461e"
+            }
+          ]
+        },
+        "imports": [
+          "import Mathlib.Data.Real.Basic",
+          "import Mathlib.Data.Complex.Basic",
+          "import Mathlib.Data.Nat.Factorial.Basic",
+          "import Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "import Mathlib.Analysis.SpecialFunctions.Log.Basic",
+          "import Mathlib.Analysis.SpecialFunctions.Pow.Real",
+          "import Mathlib.Data.Real.Sqrt",
+          "import Mathlib.Data.Int.ModEq",
+          "import Mathlib.Data.Nat.ModEq",
+          "import Mathlib.Data.Rat.Defs",
+          "import Mathlib.Data.Finset.Card",
+          "import Mathlib.Data.Nat.Prime.Basic",
+          "import Mathlib.Data.Set.Finite.Basic",
+          "import Mathlib.Data.ZMod.Basic",
+          "import FormalConjecturesForMathlib.Analysis.SpecialFunctions.NthRoot",
+          "import FormalConjectures.Util.Answer",
+          "import Mathlib.Analysis.SpecialFunctions.Log.Base",
+          "import Mathlib.Data.Nat.Digits.Defs",
+          "import Mathlib.NumberTheory.Real.Irrational",
+          "import Mathlib.Tactic.NormNum"
+        ],
+        "result": {
+          "header_locks": 244,
+          "definitional_equalities": 244,
+          "syntactic_equalities": 244,
+          "rust_namespace_bindings": 244,
+          "public_proof_axioms": {
+            "mathd_numbertheory_66": [],
+            "mathd_algebra_302": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          "unmatched_header_negative": {
+            "exit_code": 1,
+            "stdout": "CompareNegative.lean:9:0: error: header type changed: mathd_algebra_478 H3Independent001.submission"
+          },
+          "stdout": "mathd_numbertheory_66 proof axioms: #[]\nmathd_algebra_302 proof axioms: #[propext, Classical.choice, Quot.sound]\n244 definitionally equal types, 244 syntactically equal types"
+        },
+        "full_import_attempt": {
+          "compiler": "4.35.0",
+          "status": "stopped before compilation completed",
+          "scope": "during compilation of the unmodified ProblemImports.lean using the accessible cache",
+          "free_bytes_near_stop": 275030016,
+          "lean_private_bytes_near_stop": 8742612992
+        },
+        "required_release_asset": {
+          "name": "lean-4.27.0-windows.tar.zst",
+          "bytes": 505567614,
+          "sha256": "c34b9c2820857185978fc7310c8badeda68c9c16e83edecf176a8003c5fda1b2"
+        },
+        "replay": {
+          "command_prefix": "lean +leanprover/lean4:v4.35.0 -j 1",
+          "compile_inputs": [
+            "FormalConjectures/Util/Answer/Syntax",
+            "FormalConjectures/Util/Answer",
+            "FormalConjecturesForMathlib/Analysis/SpecialFunctions/NthRoot",
+            "NarrowImports",
+            "NarrowHeaders",
+            "NarrowOriginal"
+          ],
+          "compare_command": "lean +leanprover/lean4:v4.35.0 -j 1 -M 3000 CompareProofs.lean",
+          "negative_command": "lean +leanprover/lean4:v4.35.0 -j 1 -M 3000 CompareNegative.lean",
+          "rust_command": "verify-generated.exe IndependentHeaders.lean names.txt",
+          "hashes": {
+            "generate.cjs": "97c9e577ab63a016cb815fb412d8e452c1a96e48e814b3dec9f2573a194d3be6",
+            "MiniF2F/Test.lean": "8e135204947654a6f5234ee3da830ea7b72337f33dc29229fd8be6c69ac1c0b7",
+            "MiniF2F/ProblemImports.lean": "ed4eb9efdfe3698c65ccd225e804a32f4027f32d64e47376df20681f268024d6",
+            "NarrowHeaders.lean": "efa766415d25eec9ec1989bab310f56e473eead109a9b609b4b909eb9b2bbb03",
+            "NarrowOriginal.lean": "0f07db23ec40ced460aafe6a695b6baf47fe4892b7ac1f73c88a0c7bb217445f",
+            "NarrowImports.lean": "aba4e1192d68b13c7f10cbe14f45df0cb52c7167f3ef94c0e8fc4dffc73d4c5c",
+            "names.txt": "1c80a3a6dc75beec77b9ae79962fdff8286d05bfc77c33f1dd1fc84e6b686755",
+            "negative-names.txt": "27f260dbbcb7e0436aaab6aba5a9572d2e6d6e9ed79f7c47c7fbd467b2a65bd7",
+            "CompareInCommand.lean": "30f3853e5c93e25d3a9acf58bb096cbe2d0996230e3bacfc105822be5c2c4b05",
+            "CompareProofs.lean": "51e0572d7939fe1fd58cafc1c459bf84956d824c3c06e96038fab69b8c6f379c",
+            "CompareNegative.lean": "2ce18b572e98db876ae4909c19dfb0592758fbedbaf9b3339f056ee601f93284",
+            "verify-generated.rs": "238d4bda342fb7e8f71b633d1eb60eb5ca2340cfc7753caf37b8a1817f717438",
+            "formal-conjectures-sources.json": "5c8747c5b2ae56f531bff3be666dc48bacf6dd13b46a2271495942f069ab7ada",
+            "cache-pins.json": "7971db4465cdfd3e310954b2c86246357344f708b582456110056f4dc86311f4",
+            "compare-receipt.txt": "a9f0c7c24be9ed45fe4d6a7f2307300c360e1a1ee67afe47a6804ffa608ecedc",
+            "proof-receipt.txt": "4d4292956a6305bac4690a6728d961caab10180203902f84fe910a9a8f2a8c81",
+            "negative-receipt.txt": "3c4c83233b3f6f48850bb14b1b41739af46e4afbe4f005d3e9adf8643b51fe96"
+          }
+        }
+      },
       "h3_statement_template_sensitivity": {
         "repo": "google-deepmind/miniF2F",
         "revision": "f0a20e14c1eeccd859d51bb4c2b3ee487889c303",

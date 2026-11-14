@@ -4062,6 +4062,80 @@ fn main() {
 
 </details>
 
+### miniF2F statement type replay
+
+[ran] Kernel-checked 244 original declaration types against the 244 types generated from the locked signature spans. Every pair is definitionally equal and syntactically equal after instantiating the generated theorem’s universe parameter names with the original names. A deliberate cross-pairing of two distinct headers failed at the first comparison with a changed-type error. The check preserves both implicit-variable settings and the Nat and Real scopes. Its use of sorry in generated bodies is confined to statement elaboration.
+
+[ran] This replay used Lean 4.35.0 and the local TFQ Mathlib cache at 56a005855ea17e0b0958f73ec801ae140b0a1679. It used a reduced import list in both modules. The three Formal Conjectures modules were compiled from the exact benchmark dependency revision after checking their Git blob IDs. The pinned test statements and both published proof bodies were preserved. Lean reported no axioms for mathd_numbertheory_66 and propext, Classical.choice and Quot.sound for mathd_algebra_302. Neither published proof uses sorryAx in the replay.
+
+[ran] The full ProblemImports attempt on the available cache was stopped before compilation completed as free space fell below 276 MB. GitHub metadata lists the pinned Windows Lean 4.27.0 archive at 505,567,614 bytes compressed. The full Lean 4.27.0 and Mathlib environment, proof admission on actual submissions and the three-arm protocol remain open. [Pinned test declarations](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/Test.lean) [Pinned imports](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/ProblemImports.lean) [Lean release](https://github.com/leanprover/lean4/releases/tag/v4.27.0)
+
+<details>
+<summary>Import list and kernel comparison</summary>
+
+```lean
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Complex.Basic
+import Mathlib.Data.Nat.Factorial.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Real.Sqrt
+import Mathlib.Data.Int.ModEq
+import Mathlib.Data.Nat.ModEq
+import Mathlib.Data.Rat.Defs
+import Mathlib.Data.Finset.Card
+import Mathlib.Data.Nat.Prime.Basic
+import Mathlib.Data.Set.Finite.Basic
+import Mathlib.Data.ZMod.Basic
+import FormalConjecturesForMathlib.Analysis.SpecialFunctions.NthRoot
+import FormalConjectures.Util.Answer
+import Mathlib.Analysis.SpecialFunctions.Log.Base
+import Mathlib.Data.Nat.Digits.Defs
+import Mathlib.NumberTheory.Real.Irrational
+import Mathlib.Tactic.NormNum
+```
+
+```lean
+import Lean
+import NarrowOriginal
+import NarrowHeaders
+
+open Lean
+
+open Lean Elab Command
+
+run_cmd do
+  let env ← getEnv
+  let ctx : PPContext := { env }
+  for name in [`mathd_numbertheory_66, `mathd_algebra_302] do
+    let deps ← ctx.runCoreM (collectAxioms name)
+    if deps.contains `sorryAx then throwError s!"public proof {name} uses sorryAx"
+    IO.println s!"{name} proof axioms: {deps}"
+  let text ← IO.FS.readFile "names.txt"
+  let rows := (text.splitOn "\n").filter (!·.isEmpty)
+  let mut checked := 0
+  let mut namespaceValue := 0
+  for row in rows do
+    let [originalText, candidateText] := row.splitOn " " | throwError s!"bad row {row}"
+    let original := originalText.toName
+    let candidate := candidateText.toName
+    let some (.thmInfo before) := env.find? original | throwError s!"missing theorem {original}"
+    let some (.thmInfo after) := env.find? candidate | throwError s!"missing header {candidate}"
+    unless before.levelParams.length == after.levelParams.length do
+      throwError s!"universe count changed: {row}"
+    let typ := after.type.instantiateLevelParams after.levelParams (before.levelParams.map Level.param)
+    unless Kernel.isDefEqGuarded env {} before.type typ do
+      throwError s!"header type changed: {row}"
+    if before.type == typ then namespaceValue := namespaceValue + 1
+    checked := checked + 1
+  unless checked == 244 do throwError s!"header count {checked}"
+  IO.println s!"{checked} definitionally equal types, {namespaceValue} syntactically equal types"
+  pure ()
+```
+
+</details>
+
 ### Paired effect margins and unresolved grades
 
 [inferred] The exact sign test compares favorable with unfavorable discordant pairs. Use it for the directional question. The stated 10-, 12- and 20-point claims concern the net favorable rate across all assigned pairs. For each comparator, define W=1 when only B solves for H1/H3 or only the comparator makes a false success for H2. Define L=1 for the reverse and set both to zero on a tie. The benefit is Pr(W=1) − Pr(L=1). Use the assigned cohort denominator. [LGGR exact scoring](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L22) [LGGR defer rule](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L126) [PFP matched public-check control](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L72) [miniF2F pinned test](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/Test.lean#L13)
@@ -4143,6 +4217,8 @@ fn main() {
 [ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records 511 Markdown path pairs with source dispositions and 2,240 awaiting them.
 
 ## Execution record
+
+- [ran] The [H3 statement-type replay](#minif2f-statement-type-replay) checked 244 matched types and rejected a cross-pairing in Lean 4.35.0 with reduced imports. The pinned 4.27.0 replay remains open.
 
 - [ran] The [Rust contract admission](#rust-contract-crate-admission-comparison) audit checked 66 fixture classifications, 12 byte-projection outcomes, a cross-schema duplicate control and all 967 pinned corpus envelopes using extracted Rust source.
 
