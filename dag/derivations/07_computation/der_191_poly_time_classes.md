@@ -8,7 +8,7 @@ status_detail: "DERIVED_CONDITIONALLY"
 placeholder: "C08"
 lean_module: "Computation.PolyTimeClasses"
 lean_file: "lean4/Computation/PolyTimeClasses.lean"
-receipt: "docs/computation_poly_time_classes_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json"
 parents:
   - "OWE-54"
   - "OWE-01"
@@ -33,7 +33,7 @@ DERIVED_CONDITIONALLY: In lean4/Computation/PolyTimeClasses.lean (core-only reco
 
 ## §2. Lean Correspondence
 
-Module `Computation.PolyTimeClasses` in `lean4/Computation/PolyTimeClasses.lean`, receipt `docs/computation_poly_time_classes_verification.json`: 81 theorems, axiom tally Quot.sound: 2; Quot.sound, propext: 48; none: 13; propext: 18. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.PolyTimeClasses` in `lean4/Computation/PolyTimeClasses.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json`: 81 theorems, axiom tally Quot.sound: 2; Quot.sound, propext: 48; none: 13; propext: 18. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED, CONDITIONAL where they use the owed premise):
 

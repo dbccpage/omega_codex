@@ -25,7 +25,7 @@ ledger_rows:
   - "N05"
 lean_module: "WitnessedDifference.TwonessSupply"
 lean_file: "lean4/WitnessedDifference/TwonessSupply.lean"
-receipt: "docs/wdp_twoness_supply_verification.json"
+receipt: "dag/derivations/06_wdp/lean_receipts/wdp_twoness_supply_verification.json"
 lean_theorems:
   - "not_two_of_atMostOne"
   - "ne_iff_pred_separates"
@@ -143,7 +143,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.TwonessSupply`, file `lean4/WitnessedDifference/TwonessSupply.lean`.
 - **Imports**: `WitnessedDifference.LocatedCellPrices`. No Mathlib.
-- **Receipt**: `docs/wdp_twoness_supply_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
+- **Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_twoness_supply_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
 - **Source hash in the receipt**: `512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 34 theorems of the module; all 34 are listed in the front matter.
 

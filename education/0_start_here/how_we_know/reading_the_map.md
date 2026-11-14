@@ -14,7 +14,7 @@ The toy stops matching in one place. A real family tree records who was born fro
 2. Open [OWE-01](../../../atlas/atlas_claim_ledger.md#owe-01). Find what the project supplies from outside: the Lean host.
 3. Open [IMG-01](../../../atlas/atlas_claim_ledger.md#img-01). Find what the project plans to build.
 4. Compare [DER-12](../../../atlas/atlas_claim_ledger.md#der-12) with DER-01. What does the conditional result still need? Follow its `requires_admission` edges in the [DAG JSON](../../../dag/derivation_dag.json).
-5. Open the [DER-01 receipt](../../../docs/primitive_difference_verification.json). Find the source fingerprint, toolchain, declarations, and allowed axioms.
+5. Open the [DER-01 receipt](../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json). Find the source fingerprint, toolchain, declarations, and allowed axioms.
 
 ## What you just noticed
 
@@ -30,7 +30,7 @@ A **mutation test** makes a deliberate change, such as dropping an assumption wh
 
 ## What the project actually establishes
 
-At this Atlas revision, the DAG has 526 nodes: 439 DERIVED, 77 OWED and 10 IMAGINED. The 77 owed entries include 66 open proof obligations. The graph records 1,657 edges, including 650 edges for required admissions. The Lean inventory lists 323 modules and 9,427 theorems.
+At this Atlas revision, the DAG has 527 nodes: 439 DERIVED, 78 OWED and 10 IMAGINED. The 78 owed entries include 67 open proof obligations. The graph records 1,662 edges, including 650 edges for required admissions. The Lean inventory lists 323 modules and 9,427 theorems.
 
 The [claim ledger](../../../atlas/atlas_claim_ledger.md) maps each node to its recorded evidence. Lean checks statements under their stated assumptions. Rust checks can compute finite instances, compare a mirror against an independent baseline, or verify an evidence file. Check which job the linked Rust source performs.
 
@@ -62,7 +62,7 @@ The project works one small slice at a time (`CONTRIBUTING.md`, `AGENTS.md`):
 
 ## Try this next
 
-Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge to the OWED node it leans on. Write down in one sentence what would have to be supplied to make the conditional node unconditional. For a harder one, open `docs/zero_equivalence_verification.json` and compare its `import_closure` with the empty one in the `PrimitiveDifference` receipt. Why does a module that imports another need the other's fingerprint too?
+Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge to the OWED node it leans on. Write down in one sentence what would have to be supplied to make the conditional node unconditional. For a harder one, open `dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json` and compare its `import_closure` with the empty one in the `PrimitiveDifference` receipt. Why does a module that imports another need the other's fingerprint too?
 
 ## Words used here
 
@@ -82,7 +82,7 @@ Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge t
 - [Tripartite correspondence audit](../../../dag/tripartite_correspondence_audit.md)
 - [CONTRIBUTING.md](../../../CONTRIBUTING.md) and [AGENTS.md](../../../AGENTS.md)
 - [Lean receipt checker](../../../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
-- [Example receipt](../../../docs/primitive_difference_verification.json)
-- [Import-closure receipt](../../../docs/zero_equivalence_verification.json)
+- [Example receipt](../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json)
+- [Import-closure receipt](../../../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json)
 - [Graph validator](../../../code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs)
 - [Example mutation test](../../../code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs)

@@ -134,6 +134,34 @@ fn rust_modules_on_disk_count_as_rust_mechanization() {
 }
 
 #[test]
+fn rust_only_nodes_are_listed_without_inventing_lean_coverage() {
+    for count in [0usize, 1, 2] {
+        let root = fixture(&format!("rust_only_{count}"), "");
+        let path = root.join("dag/derivation_dag.json");
+        let mut dag = pyjson::parse(&std::fs::read_to_string(&path).unwrap()).unwrap();
+        let mut nodes = dag.at("nodes").arr().to_vec();
+        for id in ["DER-R1", "DER-R2"].iter().take(count) {
+            nodes.push(node(id, "DERIVED", "RUST_VERIFIED", None,
+                &["code/rust/checks/k/src/bin/check_a.rs"], &[]));
+        }
+        dag.set("nodes", J::Arr(nodes));
+        std::fs::write(&path, pyjson::dumps(&dag, pyjson::indent(2))).unwrap();
+        let (audit, md) = build_audit(&root, &Stub { validate: Ok(()) }, &Options::default()).unwrap();
+        assert!(md.contains(&format!("DERIVED nodes without Lean formalization: {count} (")));
+        assert!(!md.contains("1 DERIVED node (`DER-20`) lacks"));
+        assert!(!md.contains("to achieve"));
+        for id in ["DER-R1", "DER-R2"].iter().take(count) {
+            let n = node_of(&audit, id);
+            assert_eq!(n.at("classification").as_str(), Some("NON_PERFECTED"));
+            assert_eq!(n.at("facets").at("mechanization").at("execution_status").as_str(), Some("NOT_EXECUTED_BY_AUDIT"));
+            assert!(n.at("non_perfection_reasons").str_list().iter().any(|s| s.contains("not their execution")));
+            assert!(md.contains(id));
+        }
+        std::fs::remove_dir_all(root).unwrap();
+    }
+}
+
+#[test]
 fn a_failing_validator_refuses_the_audit_and_nothing_is_written() {
     let root = fixture("refused", "");
     let deps = Stub { validate: Err("stale receipt".into()) };

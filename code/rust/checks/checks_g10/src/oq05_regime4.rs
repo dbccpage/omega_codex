@@ -1,7 +1,7 @@
 //! Regime4 contexts, collapse and class count (OQ-05), as finite computations.
 //!
 //! This is a Rust rendering of the Regime4 functions of
-//! `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` (`all_wf_ctxs4`
+//! `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py` (`all_wf_ctxs4`
 //! through `step_fresh_unary4`), which the class-count tests exercise. It does
 //! not include that file's `check_oq05` .. `check_oq08` drivers, and it is a
 //! separate implementation: tests of this module say nothing about the audit

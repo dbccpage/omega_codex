@@ -19,7 +19,7 @@ transcript of every thought attributed to the author. Keeping its original
 wording does not endorse all of its conclusions or its comparisons with other
 philosophical accounts. Corrections belong alongside it, not inside its bytes.
 
-The [historical registry](../../integration/legacy_2026-11-09/claim_registry.json)
+The [historical registry](../../../dag/derivations/integration/legacy_2026-11-09/claim_registry.json)
 entry `L57-research-13/notes-mark-peirce` combines this note with
 `research/notes/peirce_semiotics_note.md`, calls the result `prose_only`, and assigns
 `SKIP` because it has no checkable statement. That was a theorem-integration
@@ -28,7 +28,7 @@ the Mark I/Mark II discussion as conceptual provenance; it does not promote the
 combined entry or its Peirce comparison to formal evidence. The registry, source
 manifests, and verification records remain unchanged. The companion
 [provenance record](provenance.json) and
-[registry reading guide](../../integration/legacy_2026-11-09/README.md) make that
+[registry reading guide](../../../dag/derivations/integration/legacy_2026-11-09/README.md) make that
 distinction explicit.
 
 ## The author's starting question

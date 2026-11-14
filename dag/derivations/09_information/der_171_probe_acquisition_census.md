@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ProbeAcquisition"
 lean_file: "lean4/WitnessedDifference/ProbeAcquisition.lean"
-receipt: "docs/wdp_probe_acquisition_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json"
 parents:
   - "DER-122"
   - "OWE-01"
@@ -61,7 +61,7 @@ The other theorems of the module, about `Sharp` evaluators or `information`, are
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.ProbeAcquisition` in `lean4/WitnessedDifference/ProbeAcquisition.lean`, receipt `docs/wdp_probe_acquisition_verification.json`: the receipt records 32 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 18; none: 4; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.ProbeAcquisition` in `lean4/WitnessedDifference/ProbeAcquisition.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json`: the receipt records 32 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 18; none: 4; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 This node is a finite computation. It cites 3 of the 32 theorems of that receipt, which are also bound to DER-122 (the node that owns the module). The computation instantiates them at the stated bound and extends none of them.
 
@@ -83,7 +83,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the script header: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, `research/actor_institution/model.py`, `verify.py`, `CLAIMS.md`, `RECEIPT.md`, `input.json` and `tests/test_model.py`. The DAG statement for this node does not itself name the source; the integration record is `research/integration/legacy_2026-11-09/WAVE4_REPORT.md`.
+Recorded in the script header: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, `research/actor_institution/model.py`, `verify.py`, `CLAIMS.md`, `RECEIPT.md`, `input.json` and `tests/test_model.py`. The DAG statement for this node does not itself name the source; the integration record is `dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md`.
 
 Historical provenance of the census script: `scripts/check_probe_acquisition_census.py`, which is no longer in the working tree (the repository is Rust and Lean only), read for this paper at omega_codex commit `c4247148381623c7006717dd558b4b81ae74f9e1` with `git show c4247148381623c7006717dd558b4b81ae74f9e1:scripts/check_probe_acquisition_census.py`. Its docstring records the source as 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, paths `research/actor_institution/{model.py,verify.py,CLAIMS.md,RECEIPT.md,input.json,tests/test_model.py}`, and states that the code is written anew from what those files compute. The run reported in §2 is of that script.
 

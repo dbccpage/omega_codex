@@ -35,4 +35,5 @@ pub mod local_observation;
 pub mod action_and_path_cost;
 pub mod detector_and_determination;
 pub mod window_capacity;
+pub mod lggr_five_trace;
 }

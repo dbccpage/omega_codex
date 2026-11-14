@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.TriangleBlindness"
 lean_file: "lean4/WitnessedDifference/TriangleBlindness.lean"
-receipt: "docs/wdp_triangle_blindness_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_triangle_blindness_verification.json"
 parents:
   - "OWE-01"
   - "DER-47"
@@ -70,7 +70,7 @@ Step 6 (negative fixtures, all decided or closed by explicit entries).
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.TriangleBlindness` in `lean4/WitnessedDifference/TriangleBlindness.lean`, receipt `docs/wdp_triangle_blindness_verification.json`: the receipt records 19 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 10; none: 8; propext: 1. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.TriangleBlindness` in `lean4/WitnessedDifference/TriangleBlindness.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_triangle_blindness_verification.json`: the receipt records 19 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 10; none: 8; propext: 1. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 19 theorems of the receipt are bound to this node.
 

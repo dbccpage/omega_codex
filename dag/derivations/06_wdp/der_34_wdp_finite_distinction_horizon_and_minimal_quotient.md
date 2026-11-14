@@ -97,7 +97,7 @@ Establish and check the invariant declarations in `WitnessedDifference.FiniteDis
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteDistinction`
 - **Source File**: `lean4/WitnessedDifference/FiniteDistinction.lean`
-- **Verification Receipt**: `docs/wdp_finite_distinction_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_finite_distinction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `list_all_true`
@@ -157,7 +157,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.FiniteDistinction` for which the target invariant fails in `code/python/src/wdp/sameness_and_refinement.py`, or by a receipt hash mismatch in `docs/wdp_finite_distinction_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.FiniteDistinction` for which the target invariant fails in `code/python/src/wdp/sameness_and_refinement.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_finite_distinction_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

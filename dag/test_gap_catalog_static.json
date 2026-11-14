@@ -12,13 +12,13 @@
       "title": "Zero-Assertion and Superficial Check Scripts in Audit Suite",
       "severity": "CRITICAL",
       "affected_files": [
-        "audit/2026-11-05_minimal_chain/2_mark_checks.py",
-        "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
-        "audit/2026-11-05_minimal_chain/5_forcing_checks.py",
-        "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py",
-        "audit/2026-11-05_minimal_chain/3_regime_deletions.py"
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py",
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py",
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py"
       ],
-      "description": "Three of the seven audit check scripts in audit/2026-11-05_minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.",
+      "description": "Three of the seven audit check scripts in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.",
       "epistemic_impact": "Validation via scripts/validate_derivation_dag.py --run-checks reports false green success, masking runtime invariant breakages as successful runs.",
       "remediation": "Convert all stdout print checks into explicit boolean assertions and structured exceptions that exit with non-zero status upon evaluation failure."
     },
@@ -100,7 +100,7 @@
       "affected_files": [
         "lean4/AdmissionReplay.lean",
         "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
-        "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
       ],
       "description": "Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.",
       "epistemic_impact": "Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.",

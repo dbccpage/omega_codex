@@ -31,7 +31,7 @@ Folder 7 is one file, written in this repository. It describes a Lean fragment a
 | In `Regime.empty`, admit data 0, admit data 1, then admit cut 0 1 gives a regime where `apart 0 1` holds; in the empty regime it does not (`empty_not_apart`). | NOT YET IN THE REPOSITORY (named Lean theorems `reaches_example`, `example_apart`, `empty_not_apart`) | [SPEC.md](../../7_genesis_language/SPEC.md) |
 | Writing an import record does not change which judgments hold (`write_import_iff`, `import_is_not_a_core_derivation`). | NOT YET IN THE REPOSITORY (named in the SPEC) | [SPEC.md](../../7_genesis_language/SPEC.md) |
 | The named imports (`snImport`, `mssnImport`, `rulesImport`) each have conservativity left open. | OWED | [SPEC.md](../../7_genesis_language/SPEC.md) |
-| The core allows arity 0 and repeated admission of data, and `impose` has no step rule, unlike Omega's positive-arity model. | ADMITTED (stated as extra clauses by the SPEC and by the route plan) | [SPEC.md](../../7_genesis_language/SPEC.md), [route plan](../../../research/route/2026-11-06-mark-to-cosmos-plan.md) |
+| The core allows arity 0 and repeated admission of data, and `impose` has no step rule, unlike Omega's positive-arity model. | ADMITTED (stated as extra clauses by the SPEC and by the route plan) | [SPEC.md](../../7_genesis_language/SPEC.md), [route plan](../../../dag/derivations/06_wdp/route/2026-11-06-mark-to-cosmos-plan.md) |
 
 ## What this does not say
 
@@ -62,4 +62,4 @@ Add a card type for forms: a name plus how many numbers it wants. Write one with
 - Foundations, folder 6, also written in this repository: [this_repo.md](../../6_genesis_foundations/this_repo.md), [genesis_19L57G1.md](../../6_genesis_foundations/genesis_19L57G1.md), [genesis_ongoing.md](../../6_genesis_foundations/genesis_ongoing.md). They sort claims into proved in Lean, computed, prose only and imported.
 - The [Genesis ladder](12_the_genesis_ladder.md) page.
 - The [education README](../../README.md) for the limits: folders 4 and 5 are a reference import; 6 and 7 are not.
-- The [mark to Cosmos route plan](../../../research/route/2026-11-06-mark-to-cosmos-plan.md), which calls folder 7 a comparison model.
+- The [mark to Cosmos route plan](../../../dag/derivations/06_wdp/route/2026-11-06-mark-to-cosmos-plan.md), which calls folder 7 a comparison model.

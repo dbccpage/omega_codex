@@ -1,7 +1,7 @@
 # Relative phase as a witness (slice P1)
 
 Module: `lean4/WitnessedDifference/RelativePhaseWitness.lean`, DAG node DER-173.
-Receipt: `docs/wdp_relative_phase_witness_verification.json` (12 theorems; axioms used are
+Receipt: `dag/derivations/integration/lean_receipts/wdp_relative_phase_witness_verification.json` (12 theorems; axioms used are
 `propext` and `Quot.sound` only).
 Finite check: `code/rust/checks/checks_g05/src/bin/check_relative_phase_witness.rs`, label FINITE_COMPUTATION.
 

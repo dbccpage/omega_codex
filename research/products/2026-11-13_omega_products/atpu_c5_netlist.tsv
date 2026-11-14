@@ -1,0 +1,17 @@
+gate	chip	in_a_pin	in_a	in_b_pin	in_b	out_pin	out
+U1A	U1	1	u0	2	u1	3	g01
+U1B	U1	4	u1	5	u3	6	g13
+U1C	U1	9	u3	10	u2	8	g32
+U1D	U1	12	u2	13	u0	11	g20
+U2A	U2	1	u0	2	u3	3	g03
+U2B	U2	4	h01	5	g01	6	r01
+U2C	U2	9	h13	10	g13	8	r13
+U2D	U2	12	h32	13	g32	11	r32
+U3A	U3	1	h20	2	g20	3	r20
+U3B	U3	4	h03	5	g03	6	r03
+U3C	U3	9	r01	10	r13	8	tL
+U3D	U3	12	r32	13	r20	11	tR
+U4A	U4	1	tL	2	r03	3	sL
+U4B	U4	4	tR	5	r03	6	sR
+U4C	U4	9	sL	10	sR	8	sO
+U4D	U4	12	GND	13	GND	11	NC

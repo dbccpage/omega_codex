@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FamilyKnowledge"
 lean_file: "lean4/WitnessedDifference/FamilyKnowledge.lean"
-receipt: "docs/wdp_family_knowledge_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json"
 parents:
   - "OWE-01"
   - "DER-43"
@@ -66,7 +66,7 @@ Step 7 (negative fixtures). `empty_family_exceeds_constant`: `Exceeds [0, 1] [] 
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.FamilyKnowledge` in `lean4/WitnessedDifference/FamilyKnowledge.lean`, receipt `docs/wdp_family_knowledge_verification.json`: the receipt records 60 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 34; none: 16; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.FamilyKnowledge` in `lean4/WitnessedDifference/FamilyKnowledge.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json`: the receipt records 60 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 34; none: 16; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 60 theorems of the receipt are bound to this node.
 

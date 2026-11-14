@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FiberMinimaxAcceptor"
 lean_file: "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean"
-receipt: "docs/wdp_fiber_minimax_acceptor_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json"
 parents:
   - "OWE-01"
   - "TFQ-0660"
@@ -64,7 +64,7 @@ Step 6 (online). `addObs_spread_mono`: `spread b ≤ spread (addObs b t)`. `trac
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.FiberMinimaxAcceptor` in `lean4/WitnessedDifference/FiberMinimaxAcceptor.lean`, receipt `docs/wdp_fiber_minimax_acceptor_verification.json`: the receipt records 35 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 17; none: 18. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.FiberMinimaxAcceptor` in `lean4/WitnessedDifference/FiberMinimaxAcceptor.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json`: the receipt records 35 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 17; none: 18. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 35 theorems of the receipt are bound to this node.
 

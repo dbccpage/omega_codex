@@ -90,7 +90,7 @@ Edges:
 - from `DER-145` (motivates_bridge): The reachability module carries one-way fixtures and the empty-source case but not reachability between two arbitrary states.
 - from `DER-144` (motivates_bridge): The cost module carries the mass monotonicity that gives necessity only.
 
-No Lean file, module or receipt is attached to this node. Node doc reference: `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
+No Lean file, module or receipt is attached to this node. Node doc reference: `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
 ## §6. Source Provenance
 

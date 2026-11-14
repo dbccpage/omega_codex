@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C10"
 lean_module: "Computation.SignedSumCount"
 lean_file: "lean4/Computation/SignedSumCount.lean"
-receipt: "docs/computation_signed_sum_count_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json"
 parents:
   - "OWE-01"
   - "DER-01"
@@ -32,7 +32,7 @@ In lean4/Computation/SignedSumCount.lean (core-only reconstruction of omega_code
 
 ## §2. Lean Correspondence
 
-Module `Computation.SignedSumCount` in `lean4/Computation/SignedSumCount.lean`, receipt `docs/computation_signed_sum_count_verification.json`: 60 theorems, axiom tally Quot.sound, propext: 34; none: 1; propext: 25. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.SignedSumCount` in `lean4/Computation/SignedSumCount.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json`: 60 theorems, axiom tally Quot.sound, propext: 34; none: 1; propext: 25. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

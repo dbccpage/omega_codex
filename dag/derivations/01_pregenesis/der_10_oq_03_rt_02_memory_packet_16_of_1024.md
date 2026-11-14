@@ -68,7 +68,7 @@ Establish and check the invariant declarations in `RetentionAndRefusal` (`lean4/
 ### 2.1 Lean 4 Module
 - **Module**: `RetentionAndRefusal`
 - **Source File**: `lean4/RetentionAndRefusal.lean`
-- **Verification Receipt**: `docs/retention_and_refusal_verification.json`
+- **Verification Receipt**: `dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `oq03_retaining_count_eq_16`
@@ -103,7 +103,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `RetentionAndRefusal` for which the target invariant fails in `code/python/src/wdp/sameness_and_refinement.py`, or by a receipt hash mismatch in `docs/retention_and_refusal_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `RetentionAndRefusal` for which the target invariant fails in `code/python/src/wdp/sameness_and_refinement.py`, or by a receipt hash mismatch in `dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

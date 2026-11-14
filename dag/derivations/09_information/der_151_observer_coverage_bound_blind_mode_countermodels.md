@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ObserverCoverage"
 lean_file: "lean4/WitnessedDifference/ObserverCoverage.lean"
-receipt: "docs/wdp_observer_coverage_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json"
 parents:
   - "OWE-01"
   - "DER-69"
@@ -62,7 +62,7 @@ Step 6 (the truncation admission as a fixture). `wnorm_truncates_to_shorter_list
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.ObserverCoverage` in `lean4/WitnessedDifference/ObserverCoverage.lean`, receipt `docs/wdp_observer_coverage_verification.json`: the receipt records 20 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 14; none: 1; propext: 5. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.ObserverCoverage` in `lean4/WitnessedDifference/ObserverCoverage.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json`: the receipt records 20 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 14; none: 1; propext: 5. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 20 theorems of the receipt are bound to this node.
 

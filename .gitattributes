@@ -25,4 +25,29 @@ code/rust/** -text
 docs/*.json -text
 docs/**/*.json -text
 dag/derivation_dag.json -text
+
+# The existing Lake manifest is committed with CRLF; retain that formatting.
+lakefile.toml -text whitespace=cr-at-eol
+
+# Retain the historical minimal-chain audit bytes at the DER-19 destination.
+dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/** -text -whitespace
+
+# Preserve the relocated admission replay research package.
+dag/derivations/06_wdp/route/** -text -whitespace
+
+# Preserve the relocated legacy integration registry and its inputs.
+dag/derivations/integration/legacy_2026-11-09/** -text -whitespace
+
+# Preserve the relocated recovered-source provenance package.
+dag/derivations/integration/recovered_sources/** -text -whitespace
+
+# Preserve committed bytes for relocated Lean verification receipts.
+dag/derivations/**/lean_receipts/*.json -text -whitespace
+
+# Preserve the byte-exact LGGR B2 proof and finite comparison receipt.
+lean4/WitnessedDifference/LggrIFiveTraceSource.lean -text
+dag/derivations/09_information/der_364/evidence/b2_comparison.tsv -text
+
+# Preserve the Lean observer receipt bytes.
+dag/derivations/06_wdp/observer_readout/observer_readout_verification.json -text
 dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json -text

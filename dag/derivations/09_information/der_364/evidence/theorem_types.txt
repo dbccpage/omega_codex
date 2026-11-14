@@ -1,0 +1,74 @@
+PaperAE004.local_green_global_red_counterexample : PaperAE004.deltaEval true true false = -1
+'PaperAE004.local_green_global_red_counterexample' does not depend on any axioms
+PaperAE004.deltaEval_range : ∀ (e1 e2 eg : Bool),
+  PaperAE004.deltaEval e1 e2 eg = -1 ∨ PaperAE004.deltaEval e1 e2 eg = 0 ∨ PaperAE004.deltaEval e1 e2 eg = 1
+'PaperAE004.deltaEval_range' does not depend on any axioms
+PaperAE004.phone_local_sum : PaperAE004.phoneLocalSum = 3
+'PaperAE004.phone_local_sum' does not depend on any axioms
+PaperAE004.phone_global_sum : PaperAE004.phoneGlobalSum = 1
+'PaperAE004.phone_global_sum' does not depend on any axioms
+PaperAE004.phone_delta_sum : PaperAE004.phoneDeltaSum = -2
+'PaperAE004.phone_delta_sum' does not depend on any axioms
+PaperAE004.phone_identity_global_minus_local : PaperAE004.phoneGlobalSum - PaperAE004.phoneLocalSum =
+  PaperAE004.phoneDeltaSum
+'PaperAE004.phone_identity_global_minus_local' does not depend on any axioms
+PaperAE004.phone_negative_defect_count : PaperAE004.phoneNegativeDefectCount = 2
+'PaperAE004.phone_negative_defect_count' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.fixture_length : WitnessedDifference.LggrIFiveTrace.fixture.length = 5
+'WitnessedDifference.LggrIFiveTrace.fixture_length' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.local_count_source : ↑(WitnessedDifference.EvaluatorGluingDefect.cnt
+      WitnessedDifference.EvaluatorGluingDefect.loc WitnessedDifference.LggrIFiveTrace.fixture) =
+  PaperAE004.phoneLocalSum
+'WitnessedDifference.LggrIFiveTrace.local_count_source' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.global_count_source : ↑(WitnessedDifference.EvaluatorGluingDefect.cnt
+      WitnessedDifference.EvaluatorGluingDefect.gpass WitnessedDifference.LggrIFiveTrace.fixture) =
+  PaperAE004.phoneGlobalSum
+'WitnessedDifference.LggrIFiveTrace.global_count_source' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.delta_sum_source : WitnessedDifference.EvaluatorGluingDefect.sumDelta
+    WitnessedDifference.LggrIFiveTrace.fixture =
+  PaperAE004.phoneDeltaSum
+'WitnessedDifference.LggrIFiveTrace.delta_sum_source' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.ngd_count_source : WitnessedDifference.EvaluatorGluingDefect.cnt
+    WitnessedDifference.EvaluatorGluingDefect.ngd WitnessedDifference.LggrIFiveTrace.fixture =
+  PaperAE004.phoneNegativeDefectCount
+'WitnessedDifference.LggrIFiveTrace.ngd_count_source' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2_phone_identity : ↑(WitnessedDifference.EvaluatorGluingDefect.cnt
+        WitnessedDifference.EvaluatorGluingDefect.gpass WitnessedDifference.LggrIFiveTrace.fixture) -
+    ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+        WitnessedDifference.LggrIFiveTrace.fixture) =
+  WitnessedDifference.EvaluatorGluingDefect.sumDelta WitnessedDifference.LggrIFiveTrace.fixture
+'WitnessedDifference.LggrIFiveTrace.B2_phone_identity' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2b_phone_local_passes : ↑(WitnessedDifference.EvaluatorGluingDefect.cnt
+      WitnessedDifference.EvaluatorGluingDefect.loc WitnessedDifference.LggrIFiveTrace.fixture) =
+  3
+'WitnessedDifference.LggrIFiveTrace.B2b_phone_local_passes' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2c_phone_global_passes : ↑(WitnessedDifference.EvaluatorGluingDefect.cnt
+      WitnessedDifference.EvaluatorGluingDefect.gpass WitnessedDifference.LggrIFiveTrace.fixture) =
+  1
+'WitnessedDifference.LggrIFiveTrace.B2c_phone_global_passes' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2d_phone_delta_sum : WitnessedDifference.EvaluatorGluingDefect.sumDelta
+    WitnessedDifference.LggrIFiveTrace.fixture =
+  -2
+'WitnessedDifference.LggrIFiveTrace.B2d_phone_delta_sum' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2e_phone_ngd_count : WitnessedDifference.EvaluatorGluingDefect.cnt
+    WitnessedDifference.EvaluatorGluingDefect.ngd WitnessedDifference.LggrIFiveTrace.fixture =
+  2
+'WitnessedDifference.LggrIFiveTrace.B2e_phone_ngd_count' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2_local_pass_rate : WitnessedDifference.LggrIFiveTrace.localPassRate =
+  { num := 3, den := 5, den_nz := ⋯, reduced := ⋯ }
+'WitnessedDifference.LggrIFiveTrace.B2_local_pass_rate' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2_global_pass_rate : WitnessedDifference.LggrIFiveTrace.globalPassRate =
+  { num := 1, den := 5, den_nz := ⋯, reduced := ⋯ }
+'WitnessedDifference.LggrIFiveTrace.B2_global_pass_rate' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2_mean_defect : WitnessedDifference.LggrIFiveTrace.meanDefect =
+  { num := -2, den := 5, den_nz := ⋯, reduced := ⋯ }
+'WitnessedDifference.LggrIFiveTrace.B2_mean_defect' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2_negative_defect_rate : WitnessedDifference.LggrIFiveTrace.negativeDefectRate =
+  { num := 2, den := 5, den_nz := ⋯, reduced := ⋯ }
+'WitnessedDifference.LggrIFiveTrace.B2_negative_defect_rate' does not depend on any axioms
+WitnessedDifference.LggrIFiveTrace.B2_exact_rates : WitnessedDifference.LggrIFiveTrace.localPassRate =
+    { num := 3, den := 5, den_nz := ⋯, reduced := ⋯ } ∧
+  WitnessedDifference.LggrIFiveTrace.globalPassRate = { num := 1, den := 5, den_nz := ⋯, reduced := ⋯ } ∧
+    WitnessedDifference.LggrIFiveTrace.meanDefect = { num := -2, den := 5, den_nz := ⋯, reduced := ⋯ } ∧
+      WitnessedDifference.LggrIFiveTrace.negativeDefectRate = { num := 2, den := 5, den_nz := ⋯, reduced := ⋯ }
+'WitnessedDifference.LggrIFiveTrace.B2_exact_rates' does not depend on any axioms

@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.RungSuccessionCount"
 lean_file: "lean4/WitnessedDifference/RungSuccessionCount.lean"
-receipt: "docs/wdp_rung_succession_count_verification.json"
+receipt: "dag/derivations/08_succession/lean_receipts/wdp_rung_succession_count_verification.json"
 parents:
   - "DER-106"
   - "DER-73"
@@ -79,7 +79,7 @@ changing first event).
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.RungSuccessionCount` in `lean4/WitnessedDifference/RungSuccessionCount.lean`, receipt `docs/wdp_rung_succession_count_verification.json`: 17 theorems, axiom tally Quot.sound, propext: 10; propext: 7. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.RungSuccessionCount` in `lean4/WitnessedDifference/RungSuccessionCount.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_rung_succession_count_verification.json`: 17 theorems, axiom tally Quot.sound, propext: 10; propext: 7. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 17 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

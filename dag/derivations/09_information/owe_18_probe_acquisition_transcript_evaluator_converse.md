@@ -66,7 +66,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node: 19L57G1 at revision `217130a`, `research/actor_institution/CLAIMS.md` rows AI-18c (the finite check) and AI-18o (the open cell). The integration record is `research/integration/legacy_2026-11-09/WAVE4_OWED.md`, which states that this node also carries the candidates "converse of `acquires_implies_fixes`" and "probe-acquisition owed cells" of the same unit.
+Recorded in the node: 19L57G1 at revision `217130a`, `research/actor_institution/CLAIMS.md` rows AI-18c (the finite check) and AI-18o (the open cell). The integration record is `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`, which states that this node also carries the candidates "converse of `acquires_implies_fixes`" and "probe-acquisition owed cells" of the same unit.
 
 ## §6. Limits and What Is Not Claimed
 

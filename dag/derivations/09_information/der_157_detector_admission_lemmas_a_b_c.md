@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.DetectorAdmissionLemmas"
 lean_file: "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean"
-receipt: "docs/wdp_detector_admission_lemmas_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_detector_admission_lemmas_verification.json"
 parents:
   - "OWE-01"
   - "DER-41"
@@ -67,7 +67,7 @@ Step 7 (fixtures). `bounded_count_needs_cap`: `5 ≤ [10].sum ∧ ¬ (5 ≤ posC
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.DetectorAdmissionLemmas` in `lean4/WitnessedDifference/DetectorAdmissionLemmas.lean`, receipt `docs/wdp_detector_admission_lemmas_verification.json`: the receipt records 42 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 14; none: 22; propext: 6. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.DetectorAdmissionLemmas` in `lean4/WitnessedDifference/DetectorAdmissionLemmas.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_detector_admission_lemmas_verification.json`: the receipt records 42 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 14; none: 22; propext: 6. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 42 theorems of the receipt are bound to this node.
 

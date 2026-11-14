@@ -5,7 +5,7 @@ Separate research branch from the MSS-N tower/zeta recovery.
 Source: `C:\.ana\coda_university\authorization_an_incompleteness_theory`.
 Preserved 11 Lean files and 6 contextual documents (142,812 bytes), with exact
 local source paths and SHA-256 hashes in the
-[manifest](../recovered_sources/2026-11-06-authorization-incompleteness/manifest.json).
+[manifest](../../dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/manifest.json).
 All 17 copies were compared byte-for-byte. These are local snapshots; a source
 revision for the whole snapshot was not established. No Lean build was run.
 

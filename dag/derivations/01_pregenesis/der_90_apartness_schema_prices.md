@@ -20,7 +20,7 @@ ledger_rows:
   - "N04"
 lean_module: "WitnessedDifference.ApartnessSchemaPrices"
 lean_file: "lean4/WitnessedDifference/ApartnessSchemaPrices.lean"
-receipt: "docs/wdp_apartness_schema_prices_verification.json"
+receipt: "dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json"
 lean_theorems:
   - "cotrans_schema_iff_wlem"
   - "stability_schema_iff_dne"
@@ -108,7 +108,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.ApartnessSchemaPrices`, file `lean4/WitnessedDifference/ApartnessSchemaPrices.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
-- **Receipt**: `docs/wdp_apartness_schema_prices_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 8 theorems of the module; 8 are bound to this node in the DAG.
 

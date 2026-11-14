@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C04"
 lean_module: "Computation.WordRewriting"
 lean_file: "lean4/Computation/WordRewriting.lean"
-receipt: "docs/computation_word_rewriting_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json"
 parents:
   - "OWE-01"
   - "DER-182"
@@ -30,7 +30,7 @@ In lean4/Computation/WordRewriting.lean (core-only reconstruction of TFQM@fdf9bb
 
 ## §2. Lean Correspondence
 
-Module `Computation.WordRewriting` in `lean4/Computation/WordRewriting.lean`, receipt `docs/computation_word_rewriting_verification.json`: 91 theorems, axiom tally Quot.sound, propext: 45; none: 15; propext: 31. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.WordRewriting` in `lean4/Computation/WordRewriting.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json`: 91 theorems, axiom tally Quot.sound, propext: 45; none: 15; propext: 31. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

@@ -1,5 +1,5 @@
 //! Validation of dag/test_gap_catalog.json and dag/test_gap_catalog.md against the derivation
-//! DAG (526 nodes).
+//! DAG (532 nodes).
 //!
 //! Checked: both artifacts exist and exceed 50 kB; top-level metadata; the catalog's node ids
 //! are the DAG's node ids; per-node fields and sub-fields are present; the four gap lists of
@@ -130,10 +130,10 @@ fn top_level_metadata() {
 fn covers_all_derivation_dag_nodes() {
     let dag = codex_check_common::dag().unwrap();
     let dag_ids: Vec<&str> = codex_check_common::dag_nodes(&dag).iter().filter_map(|n| n["id"].as_str()).collect();
-    assert_eq!(dag_ids.len(), 526);
+    assert_eq!(dag_ids.len(), 532);
     let c = catalog();
     let catalog_ids: BTreeSet<&str> = nodes(&c).keys().map(String::as_str).collect();
-    assert_eq!(catalog_ids.len(), 526);
+    assert_eq!(catalog_ids.len(), 532);
     assert_eq!(dag_ids.into_iter().collect::<BTreeSet<_>>(), catalog_ids);
 }
 
@@ -149,12 +149,16 @@ fn node_schema_completeness() {
 }
 
 #[test]
-fn all_gap_categories_non_empty_for_every_node() {
+fn all_gap_categories_contain_valid_items_or_execution_evidence() {
     let c = catalog();
     for (nid, node) in nodes(&c) {
         for cat in GAP_LISTS {
             let list = node[*cat].as_array().unwrap_or_else(|| panic!("Node {nid} {cat} is not a list"));
-            assert!(!list.is_empty(), "Node {nid} has empty {cat}");
+            // Execution-only requests move to evidence; a completed category may be empty.
+            if list.is_empty() {
+                assert!(len(&node["existing_tests_execution_evidence"]) > 0,
+                    "Node {nid} has neither missing tests nor execution evidence for {cat}");
+            }
             for (idx, item) in list.iter().enumerate() {
                 assert!(item.is_string(), "Node {nid} {cat}[{idx}] is not a string");
                 assert!(chars_trimmed(item) > 10, "Node {nid} {cat}[{idx}] too short: {item}");
@@ -228,12 +232,12 @@ fn census_summary_arithmetic_consistency() {
     let status = |s: &str| nodes.values().filter(|x| x["tripartite_status"] == s).count();
 
     assert_eq!(n("total_nodes_audited"), nodes.len());
-    assert_eq!(n("total_nodes_audited"), 526);
+    assert_eq!(n("total_nodes_audited"), 532);
     let (perfected, cond, non) = (status("PERFECTED"), status("CONDITIONALLY_PERFECTED"), status("NON_PERFECTED"));
     assert_eq!(n("perfected_nodes"), perfected);
     assert_eq!(n("conditionally_perfected_nodes"), cond);
     assert_eq!(n("non_perfected_nodes"), non);
-    assert_eq!(perfected + cond + non, 526);
+    assert_eq!(perfected + cond + non, 532);
 
     let meta_only = nodes.values().filter(|x| x["current_coverage"]["meta_validation_only"] == true).count();
     assert_eq!(n("nodes_missing_standalone_rust_mechanization"), meta_only);

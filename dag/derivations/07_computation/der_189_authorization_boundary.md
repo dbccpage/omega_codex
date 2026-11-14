@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C07B"
 lean_module: "Computation.AuthorizationBoundary"
 lean_file: "lean4/Computation/AuthorizationBoundary.lean"
-receipt: "docs/computation_authorization_boundary_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json"
 parents:
   - "OWE-01"
   - "DER-05"
@@ -31,7 +31,7 @@ In lean4/Computation/AuthorizationBoundary.lean (core-only reconstruction of TFQ
 
 ## §2. Lean Correspondence
 
-Module `Computation.AuthorizationBoundary` in `lean4/Computation/AuthorizationBoundary.lean`, receipt `docs/computation_authorization_boundary_verification.json`: 52 theorems, axiom tally Quot.sound, propext: 4; none: 48. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.AuthorizationBoundary` in `lean4/Computation/AuthorizationBoundary.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json`: 52 theorems, axiom tally Quot.sound, propext: 4; none: 48. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

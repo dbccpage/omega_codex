@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "1_MINIMAL_CHAIN_CORE"
 lean_module: "WitnessedDifference.PrimitivePassage"
 lean_file: "lean4/WitnessedDifference/PrimitivePassage.lean"
-receipt: "docs/wdp_primitive_passage_verification.json"
+receipt: "dag/derivations/08_succession/lean_receipts/wdp_primitive_passage_verification.json"
 parents:
   - "OWE-01"
   - "OWE-02"
@@ -112,7 +112,7 @@ budget likewise), `extension_resolves` (a licensed, budgeted, accepted separatin
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.PrimitivePassage` in `lean4/WitnessedDifference/PrimitivePassage.lean`, receipt `docs/wdp_primitive_passage_verification.json`: 64 theorems, axiom tally Quot.sound, propext: 64. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.PrimitivePassage` in `lean4/WitnessedDifference/PrimitivePassage.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_primitive_passage_verification.json`: 64 theorems, axiom tally Quot.sound, propext: 64. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 64 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 
