@@ -311,3 +311,7 @@ Registered [DER-9110](atlas_claim_ledger.md#der-9110): exact arbitrary-list EGD 
 ## 2026-11-14 — LGGR I E7
 
 Registered [DER-9111](atlas_claim_ledger.md#der-9111): both arbitrary-list additive count identities, preserved full historical leaf, explicit constructive proof reuse, guarded arithmetic, actual Lean/Rust execution and mutation evidence. [Atlas](atlas.md), [claim ledger](atlas_claim_ledger.md) and [derivation](../dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md) are connected. Earlier evidence and publication remain unchanged; no LGGR deletion or remote-main migration closure.
+
+## 2026-11-14 — LGGR I E8
+
+Registered [DER-9112](atlas_claim_ledger.md#der-9112): exact signed balance, retained full source leaf, constructive Omega/E2 proof reuse, independent Boolean class counting and paired actual Lean execution. [Atlas](atlas.md), [ledger](atlas_claim_ledger.md) and [derivation](../dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md) are connected. Publication and earlier evidence remain unchanged; no LGGR deletion or remote-main migration closure.

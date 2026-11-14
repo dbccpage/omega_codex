@@ -49,3 +49,5 @@ pub mod lggr_normal_forms;
 pub mod lggr_zero_gate;
 
 pub mod lggr_decomposition;
+
+pub mod lggr_signed_balance;

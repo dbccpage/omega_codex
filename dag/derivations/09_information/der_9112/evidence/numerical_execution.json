@@ -1,0 +1,74 @@
+{
+  "schema": "omega_codex.lggr_e8_numerical_execution/1",
+  "date": "2026-11-14",
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e8_ -- --include-ignored",
+  "exit_code": 0,
+  "tests_passed": 4,
+  "tests_ignored": 0,
+  "cases": {
+    "ordered_lists": 37449,
+    "min_length": 0,
+    "max_length": 5,
+    "corrupted_comparison_tables_rejected": 14,
+    "actual_lean_execution": true,
+    "checks": [
+      "signed PGD-minus-NGD balance",
+      "pass-count gap and zero-balance iff",
+      "independent Boolean class counts versus summed integer defects",
+      "empty inputs, all singletons, negative/positive totals, cancellation and duplicates",
+      "reversal, every split concatenation, doubling up to length four",
+      "usize::MAX signed conversion and i128 extremes",
+      "balanced false class/pass counts rejected by trace comparison",
+      "paired fixture identity, coverage and per-occurrence values"
+    ]
+  },
+  "comparison_fixtures": [
+    {
+      "path": "dag/derivations/09_information/der_9110/evidence/comparison.tsv",
+      "sha256_raw": "1f3357760b6a4502c469b5d04151892a1093524a72648e8110d2ed162e4ae2f9",
+      "git_blob_sha": "0fe2ea52c47d574be9405830ddaf86097624d16a",
+      "parent_commit": "b2f00ca8bce665b0116305321fb3af04b53b2b38",
+      "rows": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "producer": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "scope": "Preserved shared fixture; freshly regenerated and cross-checked with independent E8 Boolean class counts before actual Lean source/Omega paired replay."
+    },
+    {
+      "path": "dag/derivations/09_information/der_9106/evidence/comparison.tsv",
+      "sha256_raw": "3ec13c1e643ec1c550d95fa849c0b2984d0655033d48661117f50590a273dbe4",
+      "git_blob_sha": "89fe0411c2fc0b42c7df382b08b02b99b608bcff",
+      "parent_commit": "b2f00ca8bce665b0116305321fb3af04b53b2b38",
+      "rows": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "producer": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "scope": "Preserved shared fixture; freshly regenerated and cross-checked with independent E8 Boolean class counts before actual Lean source/Omega paired replay."
+    }
+  ],
+  "separate_lean_mutation_tests": {
+    "tests_passed": 4,
+    "false_variants_rejected": 13,
+    "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_signed_balance -- --test-threads=1"
+  },
+  "source_sha256_lf": {
+    "lean4/WitnessedDifference/LggrISignedBalance.lean": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
+    "code/rust/src/spine/information/lggr_signed_balance.rs": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
+    "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs": "20f2a23b0905a0714f5405c500c758e702c4edb05f5b0a03e5d0e6e223e458af",
+    "dag/derivations/09_information/der_9112/evidence/E8Oracle.lean": "914c758832d2393fb2dc3223f1b125d9aa63fef4288fff9541f3e63278e55921",
+    "dag/derivations/09_information/der_9112/evidence/theorem_types.txt": "7883311544cd5ad4d5a73554ef790b48cb2d9171d4eb7d0059036d78482d8960",
+    "dag/derivations/09_information/der_9112/evidence/LegacyProofAudit.lean": "b058fc22fef7b8d3ff8ac78cde53e91b280b2928d2732a317ca4a02f82332e12",
+    "dag/derivations/09_information/der_9112/evidence/legacy_proof_audit.txt": "50b2a44a383139a4689bdec1eba08689a97d6d533e07fafd04b1a2d299b84845",
+    "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+    "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+    "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
+    "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+    "lean4/WitnessedDifference/LggrIDecomposition.lean": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+  },
+  "log_sha256": "662362ffd75e0063754216a41a8f01d621ea0868d7b8c986327591c40ceda1a8",
+  "log_path": "dag/derivations/09_information/der_9112/evidence/numerical_execution.txt",
+  "scope": "Complete E8 signed PGD-minus-NGD balance for arbitrary finite lists of Boolean evaluation triples, including empty lists, duplicates and cancellation. All ten original source leaf proofs are preserved and replayed historically; eight proof terms and the complete root delegation are retained actively, and two unchanged statements reuse current constructive Omega/E2 proofs. Source pass-gap and zero-balance iff corollaries remain explicit. Rust counts classes by Boolean patterns independently of its signed per-trace sum, preserves negative values and checks supplied signed equations. Paired E2/E6 fixture replay covers all ordered lists through length five separately from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary generalization or publication migration closure."
+}

@@ -1,0 +1,16 @@
+'E8LegacyProofAudit.deltaSum_cons' does not depend on any axioms
+'E8LegacyProofAudit.localPassCount_cons' does not depend on any axioms
+'E8LegacyProofAudit.globalPassCount_cons' does not depend on any axioms
+'E8LegacyProofAudit.pointwise_delta_eq_pgd_minus_ngd_indicator' does not depend on any axioms
+'E8LegacyProofAudit.pointwise_global_minus_local_indicator_eq_delta' does not depend on any axioms
+'E8LegacyProofAudit.delta_sum_eq_pgd_count_minus_ngd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E8LegacyProofAudit.global_minus_local_count_eq_delta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E8LegacyProofAudit.global_minus_local_count_eq_pgd_minus_ngd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E8LegacyProofAudit.zero_signed_delta_iff_ngd_pgd_counts_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E8LegacyProofAudit.global_count_eq_local_count_iff_ngd_pgd_counts_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

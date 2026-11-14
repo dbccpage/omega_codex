@@ -1,0 +1,145 @@
+WitnessedDifference.LggrISignedBalance.source_signed_balance_from_omega
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum samples)
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)))
+WitnessedDifference.LggrISignedBalance.source_zero_balance_from_omega
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Iff
+    (@Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum samples)
+      (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))))
+    (@Eq.{1} Nat
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))
+WitnessedDifference.LggrISignedBalance.Source.deltaSum_cons
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+  (xs : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Int
+    (WitnessedDifference.LggrICountGap.Source.deltaSum
+      (@List.cons.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple x xs))
+    (@HAdd.hAdd.{0, 0, 0} Int Int Int (@instHAdd.{0} Int Int.instAdd)
+      (PaperAE004.deltaEval (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.e1 x)
+        (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.e2 x)
+        (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.eg x))
+      (WitnessedDifference.LggrICountGap.Source.deltaSum xs))
+WitnessedDifference.LggrISignedBalance.Source.localPassCount_cons
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+  (xs : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Nat
+    (WitnessedDifference.LggrICountGap.Source.localPassCount
+      (@List.cons.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple x xs))
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+      (@ite.{1} Nat (@Eq.{1} Bool (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x) Bool.true)
+        (instDecidableEqBool (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x) Bool.true)
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+      (WitnessedDifference.LggrICountGap.Source.localPassCount xs))
+WitnessedDifference.LggrISignedBalance.Source.globalPassCount_cons
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+  (xs : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Nat
+    (WitnessedDifference.LggrICountGap.Source.globalPassCount
+      (@List.cons.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple x xs))
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+      (@ite.{1} Nat (@Eq.{1} Bool (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x) Bool.true)
+        (instDecidableEqBool (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x) Bool.true)
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+      (WitnessedDifference.LggrICountGap.Source.globalPassCount xs))
+WitnessedDifference.LggrISignedBalance.Source.pointwise_delta_eq_pgd_minus_ngd_indicator
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Int
+    (PaperAE004.deltaEval (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.e1 t)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.e2 t)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.eg t))
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@ite.{1} Int (@Eq.{1} Bool (WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple t) Bool.true)
+        (instDecidableEqBool (WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple t) Bool.true)
+        (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))))
+      (@ite.{1} Int (@Eq.{1} Bool (WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t) Bool.true)
+        (instDecidableEqBool (WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t) Bool.true)
+        (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0)))))
+WitnessedDifference.LggrISignedBalance.Source.pointwise_global_minus_local_indicator_eq_delta
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Int
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@ite.{1} Int (@Eq.{1} Bool (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple t) Bool.true)
+        (instDecidableEqBool (WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple t) Bool.true)
+        (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))))
+      (@ite.{1} Int (@Eq.{1} Bool (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple t) Bool.true)
+        (instDecidableEqBool (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple t) Bool.true)
+        (@OfNat.ofNat.{0} Int (nat_lit 1) (@instOfNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0)))))
+    (PaperAE004.deltaEval (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.e1 t)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.e2 t)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple.eg t))
+WitnessedDifference.LggrISignedBalance.Source.delta_sum_eq_pgd_count_minus_ngd_count
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum samples)
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)))
+WitnessedDifference.LggrISignedBalance.Source.global_minus_local_count_eq_delta_sum
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Int
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrICountGap.Source.globalPassCount samples))
+      (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrICountGap.Source.localPassCount samples)))
+    (WitnessedDifference.LggrICountGap.Source.deltaSum samples)
+WitnessedDifference.LggrISignedBalance.Source.global_minus_local_count_eq_pgd_minus_ngd
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Int
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrICountGap.Source.globalPassCount samples))
+      (@Nat.cast.{0} Int instNatCastInt (WitnessedDifference.LggrICountGap.Source.localPassCount samples)))
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)))
+WitnessedDifference.LggrISignedBalance.Source.zero_signed_delta_iff_ngd_pgd_counts_balance
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Iff
+    (@Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum samples)
+      (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))))
+    (@Eq.{1} Nat
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))
+WitnessedDifference.LggrISignedBalance.Source.global_count_eq_local_count_iff_ngd_pgd_counts_balance
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  Iff
+    (@Eq.{1} Nat (WitnessedDifference.LggrICountGap.Source.globalPassCount samples)
+      (WitnessedDifference.LggrICountGap.Source.localPassCount samples))
+    (@Eq.{1} Nat
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))
+WitnessedDifference.LggrISignedBalance.E8_signed_defect_balance
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  @Eq.{1} Int (WitnessedDifference.LggrICountGap.Source.deltaSum samples)
+    (@HSub.hSub.{0, 0, 0} Int Int Int (@instHSub.{0} Int Int.instSub)
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples))
+      (@Nat.cast.{0} Int instNatCastInt
+        (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)))

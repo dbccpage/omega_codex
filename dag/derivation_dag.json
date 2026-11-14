@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 458 derived results (checked by 9659 constructive Lean 4.33.0 theorems across 341 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 459 derived results (checked by 9672 constructive Lean 4.33.0 theorems across 342 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 548-node derivation DAG is explicitly typed as DERIVED (458), OWED (80), or IMAGINED (10), all 9659 theorems across 341 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 549-node derivation DAG is explicitly typed as DERIVED (459), OWED (80), or IMAGINED (10), all 9672 theorems across 342 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 458,
+      "count": 459,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3485,6 +3485,16 @@
       "source": "lean4/WitnessedDifference/LggrIDecomposition.lean",
       "receipt": "dag/derivations/09_information/der_9111/evidence/lean.json",
       "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrISignedBalance",
+      "source": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+      "receipt": "dag/derivations/09_information/der_9112/evidence/lean.json",
+      "theorems_checked": 13,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -38719,6 +38729,56 @@
           "dag/derivations/09_information/der_9111/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9112",
+      "code": "LGGR-I-E8-SIGNED-DEFECT-BALANCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E8: exact arbitrary-list signed defect balance",
+      "statement": "For every finite list of supplied Boolean evaluation triples, the exact source signed defect sum equals PGD count minus NGD count as an integer, including empty lists, repeated occurrences and cancellation. The complete source leaf has ten proofs: eight proof terms and the complete root delegation are retained after LF normalization. Two original inductions use Classical.choice; the full archived leaf and historical replay remain preserved while the two active proof terms reuse current Omega signed balance and the checked E2 pass-gap theorem without changing their statements. Existing Omega zero-balance iff is also transported. Thirteen active Lean declarations are checked: five axiom-free and eight using only propext and Quot.sound. The pass-count gap equals the signed sum; zero signed sum and equal pass counts are each equivalent to equal NGD and PGD counts, without requiring either count to be zero. Rust counts classes from Boolean verdict patterns independently of the summed pointwise integer defects. Fresh E2/E6 fixture generation is checked against this independent E8 kernel and actual Lean source/Omega replay for all 37449 ordered lists of lengths zero through five. Fourteen corrupted paired tables and thirteen false Lean variants are rejected. Signed subtraction retains negative defects; balanced count equations alone do not identify the actual traces. The bounded census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+        "lean_module": "WitnessedDifference.LggrISignedBalance",
+        "receipt_json": "dag/derivations/09_information/der_9112/evidence/lean.json",
+        "lean_theorems": [
+          "source_signed_balance_from_omega",
+          "source_zero_balance_from_omega",
+          "deltaSum_cons",
+          "localPassCount_cons",
+          "globalPassCount_cons",
+          "pointwise_delta_eq_pgd_minus_ngd_indicator",
+          "pointwise_global_minus_local_indicator_eq_delta",
+          "delta_sum_eq_pgd_count_minus_ngd_count",
+          "global_minus_local_count_eq_delta_sum",
+          "global_minus_local_count_eq_pgd_minus_ngd",
+          "zero_signed_delta_iff_ngd_pgd_counts_balance",
+          "global_count_eq_local_count_iff_ngd_pgd_counts_balance",
+          "E8_signed_defect_balance"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_signed_balance.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md",
+          "dag/derivations/09_information/der_9112/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -49071,6 +49131,36 @@
       "kind": "derives",
       "note": "Exact source EGD count transport and independent Rust signed occurrence counts; reuses its comparison fixture.",
       "to": "DER-9111"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean evaluator domain and finite occurrence lists.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list signed class-balance and zero-balance iff proofs.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source class-count transport and NGD/PGD predicate correspondence.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact source signed-sum transport and already checked source pass-gap identity; independent Rust pointwise sum.",
+      "to": "DER-9112"
+    },
+    {
+      "from": "DER-9111",
+      "kind": "derives",
+      "note": "Retains the source leaf import context; this context carries the E6 fixture and its source counts. The signed-balance calculation separately uses the E1/E2 adapters.",
+      "to": "DER-9112"
     }
   ],
   "admissions_catalog": {

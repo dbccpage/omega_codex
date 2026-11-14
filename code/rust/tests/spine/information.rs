@@ -72,3 +72,6 @@ mod lggr_zero_gate;
 
 #[path = "../../src/spine/information/lggr_decomposition.rs"]
 mod lggr_decomposition;
+
+#[path = "../../src/spine/information/lggr_signed_balance.rs"]
+mod lggr_signed_balance;

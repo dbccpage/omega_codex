@@ -2199,6 +2199,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9109 · LGGR I E5: exact arithmetic and Boolean defect normal forms](atlas_claim_ledger.md#der-9109) | DERIVED | Information | Yes |
 | [DER-9110 · LGGR I E6: exact arbitrary-list EGD zero gate](atlas_claim_ledger.md#der-9110) | DERIVED | Information | Yes |
 | [DER-9111 · LGGR I E7: exact arbitrary-list EGD decomposition](atlas_claim_ledger.md#der-9111) | DERIVED | Information | Yes |
+| [DER-9112 · LGGR I E8: exact arbitrary-list signed defect balance](atlas_claim_ledger.md#der-9112) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2242,3 +2243,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR I E7: arbitrary-list decomposition
 
 [DER-9111](atlas_claim_ledger.md#der-9111) derives both exact source additive count identities through current Omega for every finite list, including empty and repeated inputs. All original proofs remain preserved and audited; two active proof terms reuse the constructive Omega identities. Checked Rust arithmetic and actual Lean comparison reuse the E6 fixture of 37,449 lists. The guarded complement and count bounds are distinct from a truncated-subtraction check on arbitrary supplied counts. [Derivation and limits](../dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md).
+
+## LGGR I E8: arbitrary-list signed balance
+
+[DER-9112](atlas_claim_ledger.md#der-9112) derives the exact source signed PGD-minus-NGD identity through current Omega for every finite list. All ten original proofs remain preserved; eight proof terms are reused unchanged and two unchanged statements reuse constructive Omega/E2 proofs. Boolean Rust class counts are checked independently of signed sums; actual paired Lean replay reuses E2/E6 fixtures across 37,449 lists. Cancellation, negative values, duplicate occurrences and the count-balance iff are retained. [Derivation and limits](../dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md).

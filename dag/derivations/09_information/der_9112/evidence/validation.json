@@ -1,0 +1,80 @@
+{
+  "schema": "omega_codex.lggr_e8_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "b2f00ca8bce665b0116305321fb3af04b53b2b38",
+  "status": "INTEGRATION_CHECKS_PENDING",
+  "scope": "Complete E8 signed PGD-minus-NGD balance for arbitrary finite lists of Boolean evaluation triples, including empty lists, duplicates and cancellation. All ten original source leaf proofs are preserved and replayed historically; eight proof terms and the complete root delegation are retained actively, and two unchanged statements reuse current constructive Omega/E2 proofs. Source pass-gap and zero-balance iff corollaries remain explicit. Rust counts classes by Boolean patterns independently of its signed per-trace sum, preserves negative values and checks supplied signed equations. Paired E2/E6 fixture replay covers all ordered lists through length five separately from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary generalization or publication migration closure.",
+  "results": {
+    "lean_census": {
+      "theorems": 13,
+      "axiom_free_theorems": 5,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 10,
+      "axiom_free": 5,
+      "other_five_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9112/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 4,
+      "ordered_lists": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "corrupted_tables_rejected": 14,
+      "actual_lean_execution": true,
+      "record": "dag/derivations/09_information/der_9112/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 13,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 417
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 549,
+      "edges": 1730,
+      "modules": 342,
+      "theorems": 9672
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 549
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9112/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence."
+}

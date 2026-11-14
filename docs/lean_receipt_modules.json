@@ -3892,6 +3892,18 @@
         "WitnessedDifference.LggrIZeroGate"
       ],
       "receipt": "dag/derivations/09_information/der_9111/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrISignedBalance",
+      "namespace": "WitnessedDifference.LggrISignedBalance.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIDecomposition"
+      ],
+      "receipt": "dag/derivations/09_information/der_9112/evidence/lean.json"
     }
   ]
 }

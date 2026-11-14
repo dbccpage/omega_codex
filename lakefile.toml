@@ -367,6 +367,7 @@ roots = [
   "WitnessedDifference.LggrINormalForms",
   "WitnessedDifference.LggrIZeroGate",
   "WitnessedDifference.LggrIDecomposition",
+  "WitnessedDifference.LggrISignedBalance",
   "WitnessedDifference.CompletionRelativeObstruction",
   "WitnessedDifference.CfNegativeMassFixtures",
   # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.
