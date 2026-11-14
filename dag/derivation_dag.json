@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 438 derived results (checked by 9417 constructive Lean 4.33.0 theorems across 322 modules with 100% theorem coverage and Rust check programs), 77 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 439 derived results (checked by 9427 constructive Lean 4.33.0 theorems across 323 modules with 100% theorem coverage and Rust check programs), 77 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 66 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 525-node derivation DAG is explicitly typed as DERIVED (438), OWED (77), or IMAGINED (10), all 9417 theorems across 322 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 526-node derivation DAG is explicitly typed as DERIVED (439), OWED (77), or IMAGINED (10), all 9427 theorems across 323 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 438,
+      "count": 439,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3277,6 +3277,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.RelabelNoether",
+      "source": "lean4/WitnessedDifference/RelabelNoether.lean",
+      "receipt": "docs/wdp_relabel_noether_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -3635,7 +3645,7 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/1_admission_ledger.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -3667,11 +3677,11 @@
         "receipt_json": "docs/torsor_and_operations_verification.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/2_mark_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/1_admission_ledger.md",
-          "audit/2026-11-05_minimal_chain/2_mark_alone.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -3698,11 +3708,11 @@
       "artifacts": {
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/1_admission_ledger.md",
-          "audit/2026-11-05_minimal_chain/6_minimal_chain.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
           "research/conceptual/mark_i_mark_ii_witness/README.md"
         ]
       },
@@ -3736,12 +3746,12 @@
           "code/rust/checks/checks_g07/src/bin/check_record_reading_lift.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/4_priced_containers.md",
-          "audit/2026-11-05_minimal_chain/6_minimal_chain.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -3805,11 +3815,11 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/2_mark_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py"
         ],
         "doc_refs": [
-          "docs/symmetric_primitive_difference.md",
-          "audit/2026-11-05_minimal_chain/2_mark_alone.md",
+          "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
           "research/conceptual/mark_i_mark_ii_witness/README.md"
         ],
@@ -3876,11 +3886,11 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/2_mark_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/2_mark_alone.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
           "research/conceptual/mark_i_mark_ii_witness/README.md"
         ],
@@ -3930,11 +3940,11 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md"
         ],
         "lean_module": "TorsorAndOperations",
@@ -3992,11 +4002,11 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/4_frozen_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py"
         ],
         "doc_refs": [
-          "docs/mirror_non_identification.md",
-          "audit/2026-11-05_minimal_chain/4_priced_containers.md",
+          "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
           "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md"
         ],
         "lean_module": "MirrorNonIdentification",
@@ -4099,11 +4109,11 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/5_forcing_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
         ],
         "doc_refs": [
           "docs/zero_equivalence.md",
-          "audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md",
           "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md"
         ],
         "lean_module": "ZeroEquivalence",
@@ -4151,11 +4161,11 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md"
         ],
         "lean_module": "MinimalSeparation"
@@ -4196,11 +4206,11 @@
         "receipt_json": "docs/minimal_separation_verification.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md"
         ],
         "lean_module": "MinimalSeparation"
@@ -4238,11 +4248,11 @@
         "receipt_json": "docs/minimal_separation_verification.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md"
         ],
         "lean_module": "MinimalSeparation"
@@ -4280,11 +4290,11 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_09_wdp_ch02_five_mode_refusal_hierarchy.md"
         ],
         "lean_module": "RetentionAndRefusal"
@@ -4325,11 +4335,11 @@
         "receipt_json": "docs/retention_and_refusal_verification.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_10_oq_03_rt_02_memory_packet_16_of_1024.md"
         ],
         "lean_module": "RetentionAndRefusal"
@@ -4370,11 +4380,11 @@
         "receipt_json": "docs/retention_and_refusal_verification.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md"
         ],
         "lean_module": "RetentionAndRefusal"
@@ -4416,11 +4426,11 @@
           "code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md"
         ],
         "lean_module": "RetentionAndRefusal"
@@ -4466,11 +4476,11 @@
         "receipt_json": "docs/local_global_obstruction_verification.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_13_oq_02_rt_04_simplicial_coboundary_and_vortex.md"
         ],
         "lean_module": "LocalGlobalObstruction"
@@ -4507,11 +4517,11 @@
         "receipt_json": "docs/local_global_obstruction_verification.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md"
         ],
         "lean_module": "LocalGlobalObstruction"
@@ -4556,11 +4566,11 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_15_rt_07_rt_08_natural_section_and_holonomy.md"
         ],
         "lean_module": "LocalGlobalObstruction"
@@ -4601,11 +4611,11 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_16_wdp_ch03_constitutional_initiality_and_retract.md"
         ],
         "lean_module": "InternalMetatheory"
@@ -4648,11 +4658,11 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md"
         ],
         "lean_module": "InternalMetatheory"
@@ -4690,11 +4700,11 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md"
         ],
         "lean_module": "InternalMetatheory",
@@ -4741,22 +4751,22 @@
       "artifacts": {
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/2_mark_checks.py",
-          "audit/2026-11-05_minimal_chain/3_regime_deletions.py",
-          "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
-          "audit/2026-11-05_minimal_chain/5_forcing_checks.py",
-          "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py",
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py",
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/0_README.md",
-          "audit/2026-11-05_minimal_chain/3_regime_fields.md",
-          "audit/2026-11-05_minimal_chain/6_minimal_chain.md",
-          "audit/2026-11-05_minimal_chain/7_adversary.md",
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/0_README.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_19_audit_minimal_chain_campaigns_1_to_3.md"
         ],
         "lean_file": "lean4/InternalMetatheory.lean",
@@ -4794,7 +4804,7 @@
           "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
         ],
         "doc_refs": [
-          "atlas/claims/01_pregenesis/genesis_seed_audit.md",
+          "atlas/archive/claims/01_pregenesis/genesis_seed_audit.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
@@ -5052,11 +5062,11 @@
         ],
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "docs/research_map.md",
           "dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md"
         ]
@@ -5194,11 +5204,11 @@
           "code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md"
@@ -5241,11 +5251,11 @@
           "code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_28_slice_xiii_singleton_view_embedding_and_full_replay_bridge.md"
@@ -5287,7 +5297,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -5337,11 +5347,11 @@
           "code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "docs/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md"
@@ -6607,7 +6617,7 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/1_admission_ledger.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md"
         ],
         "rust_checks": []
       },
@@ -6633,11 +6643,11 @@
       "artifacts": {
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/4_frozen_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/4_priced_containers.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -6662,7 +6672,7 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/8_open.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
           "research/conceptual/mark_i_mark_ii_witness/README.md"
         ],
         "rust_checks": []
@@ -6691,11 +6701,11 @@
           "code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/3_regime_deletions.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/3_regime_fields.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -6731,11 +6741,11 @@
         "receipt_json": "docs/local_global_obstruction_verification.json",
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -6761,11 +6771,11 @@
       "artifacts": {
         "rust_checks": [],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/5_forcing_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -6802,10 +6812,10 @@
           "code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs"
         ],
         "legacy_audit_scripts": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/8_open.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md"
         ]
       }
     },
@@ -6854,8 +6864,8 @@
       "statement": "Building on the verified Delta^2, Delta^3, dDelta^3 ~= S^2, and 4-simplex pentachoron Delta^4 cochain exactness and primal-dual L1 minimum defect theorems in DER-30 and DER-55 (triangle_f2_exact_iff, triangle_int_exact_iff, tet_int_exact_iff, triangle_l1_strong_duality_attained, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff), construct arbitrary k-simplex cochain complexes (k >= 5) and non-abelian presheaf cohomology for WDP compatibility tables.",
       "artifacts": {
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
         ],
         "rust_checks": []
       },
@@ -7057,7 +7067,7 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
         ],
         "rust_checks": []
       },
@@ -7083,8 +7093,8 @@
       "statement": "Extend the internal metatheory slice (InternalMetatheory.lean) into a self-hosting finite syntax, type checker, and reflective stage compiler capable of internalizing each stage of the derivation DAG along the diagonal tower.",
       "artifacts": {
         "doc_refs": [
-          "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
-          "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
         ],
         "rust_checks": []
       },
@@ -8297,7 +8307,7 @@
           "docs/one_way_of_seeing/02_glossary.md",
           "docs/one_way_of_seeing/seam_slices.md",
           "docs/one_way_of_seeing/03_master_chain.md",
-          "docs/one_way_of_seeing/04_module_map.md",
+          "dag/derivations/06_wdp/der_83/evidence/04_module_map.md",
           "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md"
         ],
         "rust_modules": [
@@ -8455,7 +8465,7 @@
           "docs/one_way_of_seeing/02_glossary.md",
           "docs/one_way_of_seeing/seam_slices.md",
           "docs/one_way_of_seeing/03_master_chain.md",
-          "docs/one_way_of_seeing/06_upstream_map.md",
+          "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
           "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md"
         ],
         "rust_modules": [
@@ -8964,7 +8974,7 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
-          "atlas/claims/06_wdp/pointed_relations.md",
+          "atlas/archive/claims/06_wdp/pointed_relations.md",
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
         ],
@@ -10944,7 +10954,7 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
-          "atlas/claims/06_wdp/failed_sameness.md",
+          "atlas/archive/claims/06_wdp/failed_sameness.md",
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
         ],
@@ -23180,7 +23190,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Requirement Channel: require Is the Unique Guarded Writer of World.reqs",
-      "statement": "In lean4/RequirementChannel.lean, re-models the sealed reqs-channel result of 19L57G1@217130a:research/endogenous_demand/lean/EndogenousDemand.lean on Omega's InternalMetatheory.World (adaptation: Omega's writer event is require with a total step, the source's is impose with a partial step). States that every non-require event leaves w.reqs unchanged (step_reqs_of_not_require), require i j appends (i, j) exactly when reqOkB holds and is a no-op otherwise (step_require_appends_iff, step_require_fails_keeps, step_reqs_mem), and for every history h, p is in (replay h genesis).reqs iff a successful require p occurs in h, i.e. an occurrence reached in a world where reqOkB holds (replay_reqs_iff_successful_require); corollaries: reqs cannot grow at a step that is not a successful require, and a require-free history leaves reqs unchanged (reqs_cannot_grow_without_require, replay_reqs_of_no_require). Fixtures carry that out-of-range, duplicate and diagonal requires leave reqs unchanged and that bare occurrence of require in a history is not enough (failed_guard_leaves_reqs, occurrence_without_guard_not_required). OPEN: the instance channel (requirements read from instance-encoded data that never enter World.reqs) is not covered and stays OPEN; no theorem here addresses it. Audit suite [5] in audit/2026-11-05_minimal_chain/10_post_seal_checks.py hardcodes reqs_after = reqs_before as an assert rather than computing it; that check is not evidence for this node and is left unedited here.",
+      "statement": "In lean4/RequirementChannel.lean, re-models the sealed reqs-channel result of 19L57G1@217130a:research/endogenous_demand/lean/EndogenousDemand.lean on Omega's InternalMetatheory.World (adaptation: Omega's writer event is require with a total step, the source's is impose with a partial step). States that every non-require event leaves w.reqs unchanged (step_reqs_of_not_require), require i j appends (i, j) exactly when reqOkB holds and is a no-op otherwise (step_require_appends_iff, step_require_fails_keeps, step_reqs_mem), and for every history h, p is in (replay h genesis).reqs iff a successful require p occurs in h, i.e. an occurrence reached in a world where reqOkB holds (replay_reqs_iff_successful_require); corollaries: reqs cannot grow at a step that is not a successful require, and a require-free history leaves reqs unchanged (reqs_cannot_grow_without_require, replay_reqs_of_no_require). Fixtures carry that out-of-range, duplicate and diagonal requires leave reqs unchanged and that bare occurrence of require in a history is not enough (failed_guard_leaves_reqs, occurrence_without_guard_not_required). OPEN: the instance channel (requirements read from instance-encoded data that never enter World.reqs) is not covered and stays OPEN; no theorem here addresses it. Audit suite [5] in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py hardcodes reqs_after = reqs_before as an assert rather than computing it; that check is not evidence for this node and is left unedited here.",
       "research_map_refs": [
         "N03",
         "N12"
@@ -36805,7 +36815,7 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/claims/03_finite_obstruction/hidden_chord_square.md",
+          "atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md"
         ]
       }
@@ -36846,7 +36856,7 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/claims/03_finite_obstruction/priced_hidden_chord_square.md",
+          "atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md"
         ]
@@ -36979,9 +36989,9 @@
           "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs"
         ],
         "doc_refs": [
-          "atlas/claims/03_finite_obstruction/priced_observation.md",
+          "atlas/archive/claims/03_finite_obstruction/priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
-          "docs/priced_observation.md",
+          "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
           "docs/priced_observation_statement_digests.json"
         ]
       }
@@ -37018,10 +37028,10 @@
           "code/rust/src/wdp/chapters/ch02_residuals_witness.rs"
         ],
         "doc_refs": [
-          "atlas/claims/06_wdp/witness_role_adapter_gate.md",
+          "atlas/archive/claims/06_wdp/witness_role_adapter_gate.md",
           "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
-          "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
-          "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
+          "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+          "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
         ]
       }
     },
@@ -37061,7 +37071,7 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/claims/03_finite_obstruction/editable_chord_square.md",
+          "atlas/archive/claims/03_finite_obstruction/editable_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md"
         ]
       }
@@ -37125,9 +37135,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "docs/wdp_path_action.md",
+          "dag/derivations/08_succession/der_343/evidence/wdp_path_action.md",
           "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md",
-          "atlas/claims/08_succession/path_action.md"
+          "atlas/archive/claims/08_succession/path_action.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/path_action.rs"
@@ -37182,7 +37192,7 @@
           "docs/research_map.md",
           "docs/wdp_path_sum.md",
           "dag/derivations/08_succession/der_344_path_sum_composition.md",
-          "atlas/claims/08_succession/path_sum.md"
+          "atlas/archive/claims/08_succession/path_sum.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/path_sum.rs"
@@ -37216,7 +37226,7 @@
         "doc_refs": [
           "docs/wdp_path_sum.md",
           "dag/derivations/08_succession/der_344_path_sum_composition.md",
-          "atlas/claims/08_succession/path_sum.md"
+          "atlas/archive/claims/08_succession/path_sum.md"
         ]
       }
     },
@@ -37269,9 +37279,9 @@
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "docs/wdp_quadratic_path_sum.md",
+          "dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md",
           "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
-          "atlas/claims/08_succession/quadratic_path_sum.md"
+          "atlas/archive/claims/08_succession/quadratic_path_sum.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/quadratic_path_sum.rs"
@@ -37451,6 +37461,55 @@
         ],
         "doc_refs": [
           "dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-348",
+      "code": "ACT-RELABEL-NOETHER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step",
+      "statement": "In lean4/WitnessedDifference/RelabelNoether.lean (new statements for the sixth slice of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.PathSum (DER-344), of which the full step relation Full is used, and through it FinitePath and duration of TFQ-0550 and Relabel, push and total_kept of DER-343; formal statements about integer costs on an arbitrary type of configurations; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a derivative, a limit or an equation of motion). Supplied and not derived: a type V of configurations; a cost L : V -> V -> Int on steps (S5_additive_cost_target); two maps s, t : V -> V with Symmetry L s t, which says t (s x) = x, s (t x) = x and L (s x) (s y) = L x y for all x, y. No phase and no amplitude carrier is used. (1) Definitions. twoStepCost L x0 x x2 = L x0 x + L x x2. charge L s t u v = L u (s v) - L u (t v): the cost of the step with its far end moved forward by s, minus the cost with it moved back by t. StationaryAt L s t x0 x x2 says twoStepCost L x0 (s x) x2 = twoStepCost L x0 (t x) x2. This is the only variation considered: the middle configuration moved one place forward and one place back along the relabelling. (2) The action is kept. Under Symmetry L s t the duration of every FinitePath over the full step relation, with step cost L, equals the duration of its image under s (action_kept, by total_kept of DER-343), and t keeps every step cost as well (keep_inverse). (3) Noether at one configuration. Under Symmetry L s t, twoStepCost L x0 (s x) x2 - twoStepCost L x0 (t x) x2 = charge L s t x0 x - charge L s t x x2 (odd_variation). So StationaryAt L s t x0 x x2 holds exactly when charge L s t x0 x = charge L s t x x2 (stationary_iff_charge_kept). (4) Noether along a path. For p : Nat -> V and n, if StationaryAt holds at (p i, p (i + 1), p (i + 2)) for every i < n, then charge L s t (p i) (p (i + 1)) = charge L s t (p 0) (p 1) for every i <= n (charge_conserved). (5) A relabelling that is its own inverse carries no charge: charge L s s u v = 0, with no hypothesis on L (involution_charge_zero). (6) Fixture. On the integers, quad a x y = a (y - x)^2 is kept by the shift x + 1 with inverse x - 1 (shift_symmetry); the charge of the step u -> v is 4 a (v - u), stated as a sum of four equal terms (quad_charge); for a not zero, a path with stationary interior has equal steps (quad_stationary_has_equal_steps). (7) The symmetry is needed. For the cost x y on the integers, which the shift does not keep, the configuration 5 between 1 and -1 is stationary for the shift while the charges of the two steps differ (needs_symmetry). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the cost is an input). The relabelling and its inverse are hypotheses of each statement, not an admission of the DAG. Witnessed in the Rust mirror only, not Lean statements: on 342 pairs of a cost table on three or four residues and a rotation that keeps it, the interior of a path of five configurations is stationary exactly when the charge is the same on every step (the converse direction of (4) on these instances). Compared and not imported: DER-107 (charge_const: a first-order statement on integer polynomial weights over pairs of integers, with a supplied generator and dual numbers; the statement here uses no derivative, any configuration type and a relabelling with an inverse); DER-345 (amp_relabel: a mapped list with its transported kernel keeps the amplitude). OPEN/OWED, not carried: the statement over real configurations with a one-parameter group and a derivative (OWE-46); a relabelling without an inverse; a variation of the middle configuration other than along the relabelling; a charge for a symmetry that keeps the cost only up to a difference of a function of the ends; any link from the charge to a phase or to the path sum of DER-344; every limit.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RelabelNoether.lean",
+        "lean_module": "WitnessedDifference.RelabelNoether",
+        "receipt_json": "docs/wdp_relabel_noether_verification.json",
+        "lean_theorems": [
+          "action_kept",
+          "keep_inverse",
+          "odd_variation",
+          "stationary_iff_charge_kept",
+          "charge_conserved",
+          "involution_charge_zero",
+          "shift_symmetry",
+          "quad_charge",
+          "quad_stationary_has_equal_steps",
+          "needs_symmetry"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_relabel_noether.md",
+          "dag/derivations/08_succession/der_348_relabel_noether.md",
+          "atlas/archive/claims/08_succession/relabel_noether.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/relabel_noether.rs"
         ]
       }
     }
@@ -47367,6 +47426,36 @@
       "to": "OWE-33",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-348",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-348",
+      "kind": "requires_admission",
+      "note": "the per-step integer cost is an input (S5_additive_cost_target)."
+    },
+    {
+      "from": "DER-343",
+      "to": "DER-348",
+      "kind": "derives",
+      "note": "Relabel, push and total_kept give action_kept: a relabelling that keeps every step cost keeps the total of every path."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-348",
+      "kind": "derives",
+      "note": "the full step relation Full is imported; paths are taken over it."
+    },
+    {
+      "from": "DER-348",
+      "to": "OWE-46",
+      "kind": "motivates_bridge",
+      "note": "the statement is for one relabelling with an inverse and a finite difference; the statement over real configurations with a one-parameter group and a derivative stays owed."
     }
   ],
   "admissions_catalog": {

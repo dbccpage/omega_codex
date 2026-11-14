@@ -121,7 +121,7 @@ Every successful Level 07 typed refusal emits a machine-verifiable `RefusalRecei
 | **DDC-M-03** | Missing canonical refusal reason code is rejected as `MissingRefusalReason`. | Refusal code audit | [`op_verification.rs::tests`](../../../../../omega_engine/crates_rs/omega_wdp/src/ddc/op_verification.rs) | `test_automaton.py::test_missing_refusal_reason` |
 
 ### Lean 4 Proof Kernel
-[`lean4/Ddc/TypedRefusal.lean`](/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/discrete_deformation_calculus_package/lean4/Ddc/TypedRefusal.lean):
+[`lean4/Ddc/TypedRefusal.lean`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/TypedRefusal.lean):
 ```lean
 theorem Ddc.M_preserves_state : ∀ (s s' : State), M_step s s' → s' = s
 ```

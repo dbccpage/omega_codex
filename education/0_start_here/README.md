@@ -10,6 +10,8 @@ Omega Codex starts from a single mark, written `<>`, and asks what follows from 
 every assumption is said out loud and given a price. The pages below walk that road in
 order. You do not need to finish one before peeking at another.
 
+Start with a toy below. Read the [Atlas](../../atlas/atlas.md) for the book, the [claim ledger](../../atlas/atlas_claim_ledger.md) for the evidence behind a claim, and the [change log](../../atlas/atlas_change_log.md) for the older papers and DOI inventory.
+
 ## How to use a page
 
 1. Get the toy. Do the steps. At least one step is designed to fail, and the failure is
@@ -55,11 +57,7 @@ order. You do not need to finish one before peeking at another.
 
 ## What we know now that the older folders do not say
 
-The numbered folders 1 to 8 beside this one were imported or written earlier and are kept
-unchanged as a reference (see [the education README](../README.md)). That README is
-itself left byte for byte as it was, because the import manifest records its hash, so it
-does not mention this folder. Since then the
-project has learned the following. Each item is taught on the page named.
+The numbered folders 1 to 8 contain earlier material. The [education import record](../README.md) explains its provenance. Use the Atlas and claim ledger to check the current status of a claim.
 
 | What is new | In plain words | Status | Page |
 |---|---|---|---|
@@ -69,7 +67,7 @@ project has learned the following. Each item is taught on the page named.
 | The sign character of the two-point exchange | Exactly two characters, trivial and sign. The laws do not force the sign, and relative labels need a basepoint. | PROVED, node DER-330, in `lean4/WitnessedDifference/ExchangeSignCharacter.lean`, on main since PR #52. Which sign holds is ADMITTED: it needs a supplied nontriviality. | [4](toys/04_the_sign_character.md) |
 | Legacy integration waves 1 to 4, and waves A and B | Older repositories were opened claim by claim, and each claim was integrated, marked duplicate, kept as reference or skipped. | On main. Waves C and D are still to come. | [Integration waves](how_we_know/integration_waves.md) |
 | Finite to continuum, and computation | Two new families of Lean modules and graph nodes. | On main, with their open obligations listed. | [9](toys/09_from_dots_to_a_line.md), [10](toys/10_what_a_rule_follower_can_do.md) |
-| Projection obstruction and the finite quantum work in TFQM | Newer material in the neighbouring repository, reviewed and not yet integrated. | NOT YET IN THE REPOSITORY | [8](toys/08_what_a_shadow_eats.md), [13](toys/13_finite_quantum_next_door.md) |
+| Projection obstruction and finite quantum comparisons | The Atlas describes the finite results, their assumptions and their open questions. | [Obstruction geometry](../../atlas/atlas.md#chapter-8) and [Toward the Cosmos](../../atlas/atlas.md#chapter-9). Each neighbouring TFQM result has its own status. | [8](toys/08_what_a_shadow_eats.md), [13](toys/13_finite_quantum_next_door.md) |
 
 Two cautions for readers of the older folders:
 

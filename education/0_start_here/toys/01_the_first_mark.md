@@ -102,5 +102,5 @@ The names were given afterwards, as labels. None is a detector or a code inside 
 - [Seed audit README](../../../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md)
 - [Research map](../../../docs/research_map.md)
 - [Derivation graph](../../../dag/derivation_dag.json)
-- [Admission ledger](../../../audit/2026-11-05_minimal_chain/1_admission_ledger.md)
+- [Admission ledger](../../../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md)
 - [Root README, "Research discipline"](../../../README.md)

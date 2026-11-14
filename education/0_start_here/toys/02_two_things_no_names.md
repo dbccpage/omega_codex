@@ -67,7 +67,7 @@ All items below are about the two-position set called Bool in Lean. Its two memb
 
 ## Where this lives
 
-- [Symmetric difference without a preferred participant](../../../docs/symmetric_primitive_difference.md)
+- [Symmetric difference without a preferred participant](../../../dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md)
 - [PrimitiveDifference.lean](../../../lean4/PrimitiveDifference.lean)
 - [TorsorAndOperations.lean](../../../lean4/TorsorAndOperations.lean)
 - [Receipt for PrimitiveDifference](../../../docs/primitive_difference_verification.json)

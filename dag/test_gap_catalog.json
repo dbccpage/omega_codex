@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 525 Derivation DAG Nodes",
-  "generated_at": "2026-11-13T23:27:29.310100+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 526 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T00:21:22.068389+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 525 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 526 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -24,13 +24,13 @@
       "title": "Zero-Assertion and Superficial Check Scripts in Audit Suite",
       "severity": "CRITICAL",
       "affected_files": [
-        "audit/2026-11-05_minimal_chain/2_mark_checks.py",
-        "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
-        "audit/2026-11-05_minimal_chain/5_forcing_checks.py",
-        "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py",
-        "audit/2026-11-05_minimal_chain/3_regime_deletions.py"
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py",
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py",
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py"
       ],
-      "description": "Three of the seven audit check scripts in audit/2026-11-05_minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.",
+      "description": "Three of the seven audit check scripts in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.",
       "epistemic_impact": "Validation via scripts/validate_derivation_dag.py --run-checks reports false green success, masking runtime invariant breakages as successful runs.",
       "remediation": "Convert all stdout print checks into explicit boolean assertions and structured exceptions that exit with non-zero status upon evaluation failure."
     },
@@ -112,7 +112,7 @@
       "affected_files": [
         "lean4/AdmissionReplay.lean",
         "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
-        "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
       ],
       "description": "Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.",
       "epistemic_impact": "Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.",
@@ -133,19 +133,19 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 525,
-    "perfected_nodes": 422,
+    "total_nodes_audited": 526,
+    "perfected_nodes": 423,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 97,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2319,
-    "total_missing_integration_tests": 1846,
-    "total_missing_end_to_end_tests": 1814,
-    "total_missing_mutation_tests": 1928,
-    "total_missing_test_items": 7907,
-    "existing_tests_with_sufficient_execution_evidence": 10,
-    "existing_tests_with_insufficient_execution_evidence": 147
+    "total_missing_unit_tests": 2323,
+    "total_missing_integration_tests": 1850,
+    "total_missing_end_to_end_tests": 1818,
+    "total_missing_mutation_tests": 1932,
+    "total_missing_test_items": 7923,
+    "existing_tests_with_sufficient_execution_evidence": 14,
+    "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
     "DER-52": {
@@ -898,7 +898,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem generalizing swap3_deterministic_vs_multi_offer to arbitrary odd cycles on Fin n",
         "[Adversary 1 - Formal Soundness] Python property-based test generating random permutations and evaluating invariant offer stability.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-03 in existing check script audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-03 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -1156,7 +1156,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem evaluating arity cost bounds under sub-additive norm variants",
         "[Adversary 1 - Formal Soundness] Python property-based test testing cost monotonicity across random arity vectors.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-07 in existing check script audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-07 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-04-RT-01-ARITY-COST-UNIQUENESS.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -1219,7 +1219,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem establishing finite stabilization of multi-round closure on finite carriers",
         "[Adversary 1 - Formal Soundness] Python property-based test simulating 100 random multi-round addition steps.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-08 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-08 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-05-RT-09-MULTI-ROUND-CLOSURE.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -1347,7 +1347,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem establishing general formula for valid packet count as a function of packet width n",
         "[Adversary 1 - Formal Soundness] Python test verifying all 1024 packets against retention predicates.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-10 in existing check script audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-10 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-03-RT-02-MEMORY-PACKET-16-OF-1024.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -1410,7 +1410,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem checking that choice-free factorization fails if congruence condition is relaxed",
         "[Adversary 1 - Formal Soundness] Python unit test testing report factorization on non-congruent candidate functions.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-11 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-11 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -1474,7 +1474,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem showing failure of replay commutation when cAdm > 0 without budget compensation",
         "[Adversary 1 - Formal Soundness] Python unit test checking cost accounting across non-zero admission events.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-12 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-12 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -1537,7 +1537,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem evaluating coboundary on n-gon cycles for arbitrary n >= 3",
         "[Adversary 1 - Formal Soundness] Python unit test verifying coboundary matrices across all 2^3 = 8 binary cochain configurations.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-13 in existing check script audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-13 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-02-RT-04-SIMPLICIAL-COBOUNDARY-AND-VORTEX.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -1600,7 +1600,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem demonstrating failure of weight symmetry on bipartite non-regular graphs",
         "[Adversary 1 - Formal Soundness] Python unit test testing L1 weight allocations across complete vs Petersen graphs.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-14 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-14 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-07-RT-11-L1-WEIGHT-SYMMETRY.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -1918,7 +1918,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem verifying that campaign reconciliation fails upon record mutation",
         "[Adversary 1 - Formal Soundness] Python unit test testing campaign record schema validation.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-19 in existing check script audit/2026-11-05_minimal_chain/2_mark_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-19 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for AUDIT-MINIMAL-CHAIN-CAMPAIGNS-1-TO-3.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -2009,8 +2009,8 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -2248,7 +2248,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem establishing that uninformative form additions leave class count unchanged",
         "[Adversary 1 - Formal Soundness] Python property-based test generating all 256 possible form sequences to identify non-separating paths.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-24 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-24 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -2443,7 +2443,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem establishing unique weight determination given k independent cycle cost equations",
         "[Adversary 1 - Formal Soundness] Python unit test testing orbit decomposition across all small graphs with 4 to 6 vertices.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-27 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-27 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for SLICE-XII-ORBIT-DECOMPOSED-COCHAIN-WEIGHTS-GENERAL.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -2507,7 +2507,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem evaluating view embedding failure when views overlap non-trivially",
         "[Adversary 1 - Formal Soundness] Python unit test testing view reconstruction across multiple overlapping windows.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-28 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-28 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -2571,7 +2571,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem establishing that no surjective map Bool x Bool -> Fin 4 exists preserving diagonal swap",
         "[Adversary 1 - Formal Soundness] Python unit test verifying fiber sizes (2, 1, 1) and intertwining across all permutations.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-29 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-29 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -2635,7 +2635,7 @@
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] Lean theorem verifying strong duality on arbitrary finite acyclic cochain complexes",
         "[Adversary 1 - Formal Soundness] Python unit test implementing an exact rational simplex solver checking duality receipts.",
-        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-30 in existing check script audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
+        "[Adversary 2 - Mechanization] Assertion-hardened unit tests for DER-30 in existing check script dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py (replacing print statements with explicit assertions).",
         "[Adversary 2 - Mechanization] Boundary condition unit tests on extreme input parameters and degenerate cases for SLICE-XV-SIMPLICIAL-COCHAIN-EXACTNESS-AND-PRIMAL-DUAL-L1-MIN.",
         "[Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions."
       ],
@@ -32729,14 +32729,14 @@
         {
           "check": "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -32869,7 +32869,7 @@
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "Verified across 29 Lean theorems in WitnessedDifference.PathAction (14 with no axiom, 12 with propext, 3 with propext and Quot.sound; no Classical.choice). The general statements (pairing_invariant, additive_is_action, pathPhase_eq_pow_action, phase_of_action_mod) hold for every step relation, every additive monoid of values and every phase carrier; the fixtures are decided on two points. Vulnerability: pairing_invariant and total_kept are close to definitional once pull is defined, so the content of the pairing lies in the control unmoved_value_changes and in the use made of total_kept later, not in depth of argument.",
-        "prose_vs_code": "Node statement follows the module docstring and docs/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a turn, covariant and contravariant) are marked as readings in the page and have no Lean statement. The study's working picture was supplied as a brief; no outside text is quoted.",
+        "prose_vs_code": "Node statement follows the module docstring and dag/derivations/08_succession/der_343/evidence/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a turn, covariant and contravariant) are marked as readings in the page and have no Lean statement. The study's working picture was supplied as a brief; no outside text is quoted.",
         "boundaries_and_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. The step relation, the per-step cost, the phase carrier and the unit phase are inputs of the statements and nothing selects them. Phase statements take costs in Nat. Not carried: any sum over paths, signed actions, a root of one other than -1, stationarity, conservation, every limit."
       },
       "adversary_2_findings": {
@@ -32880,7 +32880,7 @@
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 29 Lean theorems in WitnessedDifference.PathAction (14 with no axiom, 12 with propext, 3 with propext and Quot.sound; no Classical.choice). The ...",
-        "Prose vs code gap: Node statement follows the module docstring and docs/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a t...",
+        "Prose vs code gap: Node statement follows the module docstring and dag/derivations/08_succession/der_343/evidence/wdp_path_action.md. The readings (the per-step cost as a Lagrangi...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
@@ -33060,7 +33060,7 @@
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_general holds for every carrier with the stated laws and every element with a full turn at n; the product is not assumed commutative and z is not assumed primitive. The proof is a shift of the summation variable by v (x2 - x0) plus three integer identities checked by normalising products and linear arithmetic. Vulnerability: when z is not primitive, or the carrier has zero divisors, the second factor may be zero and the law then says only that both sides vanish; the fixture at three units shows it is not zero there.",
-        "prose_vs_code": "Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.",
+        "prose_vs_code": "Node statement follows the module docstring and dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.",
         "boundaries_and_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target, path_amplitude_carrier. The cost is quadratic with integer coefficient a and integer ends; the sum runs over the residues 0 to n - 1. Not carried: a primitive root for general n (OWE-49), the converse of the hypothesis, the vanishing by parity when the hypothesis fails, the size of the second factor, stationarity, conservation, every limit."
       },
       "adversary_2_findings": {
@@ -33071,7 +33071,7 @@
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_gener...",
-        "Prose vs code gap: Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path throug...",
+        "Prose vs code gap: Node statement follows the module docstring and dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md. The reading of the factor in front as ...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'path_amplitude_carrier']."
       ],
       "missing_unit_tests": [
@@ -33371,6 +33371,76 @@
         "[Adversary 2 - Mechanization] Remove one original-edge incidence and check the difference on a clique whose chromatic number then drops."
       ],
       "existing_tests_execution_evidence": []
+    },
+    "DER-348": {
+      "id": "DER-348",
+      "code": "ACT-RELABEL-NOETHER",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step",
+      "current_coverage": {
+        "lean_theorems_count": 10,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs",
+          "code/rust/tests/spine/succession.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 10 Lean theorems in WitnessedDifference.RelabelNoether (axioms within propext and Quot.sound; no Classical.choice). odd_variation rewrites L (s x) x2 as L x (t x2) and L (t x) x2 as L x (s x2) with the two halves of the symmetry and closes by linear arithmetic; stationary_iff_charge_kept and charge_conserved follow by linear arithmetic and an induction on the step index. Vulnerability: StationaryAt compares the middle configuration moved forward with the same configuration moved back, so for a relabelling that is its own inverse it holds for every path and the conserved charge is zero (involution_charge_zero); the statement has content only when s and t differ.",
+        "prose_vs_code": "Node statement follows the module docstring and docs/wdp_relabel_noether.md. The word 'Noether' names the shape of the statement (a symmetry of the cost, stationarity, a count that is the same on every step); no derivative, momentum or physical reading is stated. The reading of 4 a (v - u) as a discrete momentum is marked as a reading and has no Lean statement.",
+        "boundaries_and_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. The relabelling and its inverse are hypotheses. Costs are integers. Only the variation along the relabelling is considered, one place forward and one place back. Not carried: real configurations and one-parameter groups (OWE-46), relabellings without an inverse, costs kept only up to a function of the ends, any link to phases or the path sum, every limit."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 10 Lean theorems in WitnessedDifference.RelabelNoether (axioms within propext and Quot.sound; no Classical.choice). odd_variation rewrites L (s ...",
+        "Prose vs code gap: Node statement follows the module docstring and docs/wdp_relabel_noether.md. The word 'Noether' names the shape of the statement (a symmetry of the cost, statio...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A Lean statement of the converse of charge_conserved (the same charge on every step gives a stationary interior); it follows from stationary_iff_charge_kept and is checked in the Rust mirror only",
+        "[Adversary 1 - Formal Soundness] a statement for a cost with values in an additive group other than the integers.",
+        "[Adversary 2 - Mechanization] A Lean statement of the converse of charge_conserved.",
+        "[Adversary 2 - Mechanization] A statement for costs in an additive group other than the integers."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] No theorem joins the charge to charge_const of DER-107 for a cost given by an integer polynomial",
+        "[Adversary 1 - Formal Soundness] no theorem joins the relabelling to amp_relabel of DER-345 or to a phase of DER-343.",
+        "[Adversary 2 - Mechanization] A theorem joining the charge to charge_const of DER-107 for a polynomial cost.",
+        "[Adversary 2 - Mechanization] A theorem joining the relabelling to amp_relabel of DER-345 or to a phase of DER-343."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] No standalone finite-check binary; the finite checks are the eight unit tests of the Rust mirror",
+        "[Adversary 1 - Formal Soundness] the Rust mirror uses rotations of three and four residues and the shift of the integers; other permutations are not searched.",
+        "[Adversary 2 - Mechanization] A standalone finite-check binary for the module.",
+        "[Adversary 2 - Mechanization] A mirror over permutations other than rotations."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] The 14 statement mutants do not mutate the three fields of Symmetry",
+        "[Adversary 1 - Formal Soundness] no mutant drops the hypothesis a not zero or the symmetry hypothesis, since removing a hypothesis by name is excluded; needs_symmetry is the countermodel for the second.",
+        "[Adversary 2 - Mechanization] A mutant of each field of Symmetry.",
+        "[Adversary 2 - Mechanization] A mutant dropping the hypothesis a not zero of quad_stationary_has_equal_steps."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     }
   }
 }

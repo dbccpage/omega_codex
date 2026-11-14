@@ -35,7 +35,7 @@ Each card is an **admission**: it either gives a next page or is **refused**. A 
 | Adaptive cost never exceeds fixed cost. | PROVED: `adaptiveOpt_le_fixedOpt` | same |
 | Guarded refinement commutes with projection at zero admission and retention cost, in a simplified model. | PROVED, with the status DERIVED_CONDITIONALLY in the graph: `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost` (DER-12) | `lean4/RetentionAndRefusal.lean` |
 | The bridge from the prose guard to the pinned legacy world, in full generality. | OWED: OWE-12 | `dag/derivation_dag.json` |
-| Matching the Lean priced model to the Rust reference engine. | OWED: written as OBL-04 in `docs/priced_observation.md`, no graph node; the module has no DAG node yet | `docs/priced_observation.md` |
+| Matching the Lean priced model to the Rust reference engine. | OWED: written as OBL-04 in `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md`, no graph node; the module has no DAG node yet | `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md` |
 | Move set, step-history rules and retention bit are taken as given. | ADMITTED: `M3_step_history_dynamics`, `S4_retention_state_bit`, `S5_additive_cost_target` (listed in the graph) | `dag/derivation_dag.json` |
 
 The pricing statements, with task, class and measure. Fixed problem: the task is a sufficient set of windows, the class is all subsets of the shelf, the measure is summed price. Adaptive problem: the task is a correct decision tree, the class is all such trees, the measure is the worst-case price along a path.
@@ -67,7 +67,7 @@ The pricing statements, with task, class and measure. Fixed problem: the task is
 - [lean4/AdmissionReplay.lean](../../../lean4/AdmissionReplay.lean)
 - [lean4/AdmissionAcyclicity.lean](../../../lean4/AdmissionAcyclicity.lean)
 - [research/route/2026-11-06-admission-replay-report.md](../../../research/route/2026-11-06-admission-replay-report.md)
-- [docs/priced_observation.md](../../../docs/priced_observation.md)
+- [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../../../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md)
 - [lean4/PricedObservation.lean](../../../lean4/PricedObservation.lean)
 - [lean4/InternalMetatheory.lean](../../../lean4/InternalMetatheory.lean) (strict-measure no-return; guard regressions)
 - [dag/derivation_dag.json](../../../dag/derivation_dag.json) (DER-09 to DER-12, DER-33, DER-93, OWE-12)

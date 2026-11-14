@@ -111,7 +111,7 @@ Repository nouns are quoted as repository wording. Lean identifiers, admission i
 | "sheet" | the fiber of `proj2` over the base value | `step4Sheet` |
 | "grid" | the list of tested pairs | `cm07_galois_conjugate_qsqrt2_readout.py` (`R`) |
 | "probe" (stick probes, OWE-08) | stick test (prose); "probe" is reserved for row 3.1 | `disjoint_three_slot_probes_plus_anchor_threshold` |
-| "containers" (file name) | M1 injective `Fin 3 → α`; M2 an indexed family `I → Regime`; M3 a step map `Nat → State` | `audit/2026-11-05_minimal_chain/4_priced_containers.md` |
+| "containers" (file name) | M1 injective `Fin 3 → α`; M2 an indexed family `I → Regime`; M3 a step map `Nat → State` | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md` |
 
 ## 5. Register of the remaining external names
 

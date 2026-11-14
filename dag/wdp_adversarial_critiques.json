@@ -3944,7 +3944,7 @@
     },
     "DER-343": {
       "soundness": "Verified across 29 Lean theorems in WitnessedDifference.PathAction (14 with no axiom, 12 with propext, 3 with propext and Quot.sound; no Classical.choice). The general statements (pairing_invariant, additive_is_action, pathPhase_eq_pow_action, phase_of_action_mod) hold for every step relation, every additive monoid of values and every phase carrier; the fixtures are decided on two points. Vulnerability: pairing_invariant and total_kept are close to definitional once pull is defined, so the content of the pairing lies in the control unmoved_value_changes and in the use made of total_kept later, not in depth of argument.",
-      "prose_vs_code": "Node statement follows the module docstring and docs/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a turn, covariant and contravariant) are marked as readings in the page and have no Lean statement. The study's working picture was supplied as a brief; no outside text is quoted.",
+      "prose_vs_code": "Node statement follows the module docstring and dag/derivations/08_succession/der_343/evidence/wdp_path_action.md. The readings (the per-step cost as a Lagrangian, n as the number of action units in a turn, covariant and contravariant) are marked as readings in the page and have no Lean statement. The study's working picture was supplied as a brief; no outside text is quoted.",
       "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. The step relation, the per-step cost, the phase carrier and the unit phase are inputs of the statements and nothing selects them. Phase statements take costs in Nat. Not carried: any sum over paths, signed actions, a root of one other than -1, stationarity, conservation, every limit.",
       "missing_unit": "Unit: (1) A Lean statement of the phase for Int-valued costs with an inverse unit phase; (2) a Lean fixture of a carrier with a fourth root of one (the Gaussian case is in the Rust mirror only).",
       "missing_integration": "Integration: (1) No theorem joins sign_of_path to the exchange character of DER-330 or to the index pairing of DER-174; (2) additive_is_action is not connected by a theorem to additive_eq_edgeSum of DER-125, which states the same content on lists of moves.",
@@ -3971,7 +3971,7 @@
     },
     "DER-347": {
       "soundness": "Verified across 18 Lean theorems in WitnessedDifference.QuadraticPathSum (axioms within propext and Quot.sound; no Classical.choice). quadratic_middle_sum_general holds for every carrier with the stated laws and every element with a full turn at n; the product is not assumed commutative and z is not assumed primitive. The proof is a shift of the summation variable by v (x2 - x0) plus three integer identities checked by normalising products and linear arithmetic. Vulnerability: when z is not primitive, or the carrier has zero divisors, the second factor may be zero and the law then says only that both sides vanish; the fixture at three units shows it is not zero there.",
-      "prose_vs_code": "Node statement follows the module docstring and docs/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.",
+      "prose_vs_code": "Node statement follows the module docstring and dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md. The reading of the factor in front as the phase of the action of the path through the midpoint is marked as a reading and has no Lean statement. The dividing line (the hypothesis is solvable exactly when n / gcd(n, 2a) is odd) was supplied in a note by the study's requester as witnessed in exact arithmetic; here it is witnessed again in the Rust mirror for n up to 24 and is not a Lean statement.",
       "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target, path_amplitude_carrier. The cost is quadratic with integer coefficient a and integer ends; the sum runs over the residues 0 to n - 1. Not carried: a primitive root for general n (OWE-49), the converse of the hypothesis, the vanishing by parity when the hypothesis fails, the size of the second factor, stationarity, conservation, every limit.",
       "missing_unit": "Unit: (1) A Lean statement that the hypothesis has a solution exactly when n / gcd(n, 2a) is odd; (2) a Lean statement that the second factor times its conjugate is a stated integer, for a carrier with a conjugation.",
       "missing_integration": "Integration: (1) No theorem writes the middle sum as amp 1 of DER-344 with the kernel iph (a (y - x)^2); (2) no theorem joins the factor in front to stationary_iff_variation of DER-107.",
@@ -4022,6 +4022,15 @@
       "missing_integration": "Integration: (1) Relate the graph encoding to the repository's concrete finite colouring input format.",
       "missing_e2e": "End-to-End: (1) Produce a finite clique filling and audit its induced quotient colouring and exact budget together.",
       "missing_mutation": "Mutation: (1) Remove one original edge tag correspondence and verify that the resulting incidence constraints can underestimate the original budget."
+    },
+    "DER-348": {
+      "soundness": "Verified across 10 Lean theorems in WitnessedDifference.RelabelNoether (axioms within propext and Quot.sound; no Classical.choice). odd_variation rewrites L (s x) x2 as L x (t x2) and L (t x) x2 as L x (s x2) with the two halves of the symmetry and closes by linear arithmetic; stationary_iff_charge_kept and charge_conserved follow by linear arithmetic and an induction on the step index. Vulnerability: StationaryAt compares the middle configuration moved forward with the same configuration moved back, so for a relabelling that is its own inverse it holds for every path and the conserved charge is zero (involution_charge_zero); the statement has content only when s and t differ.",
+      "prose_vs_code": "Node statement follows the module docstring and docs/wdp_relabel_noether.md. The word 'Noether' names the shape of the statement (a symmetry of the cost, stationarity, a count that is the same on every step); no derivative, momentum or physical reading is stated. The reading of 4 a (v - u) as a discrete momentum is marked as a reading and has no Lean statement.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. The relabelling and its inverse are hypotheses. Costs are integers. Only the variation along the relabelling is considered, one place forward and one place back. Not carried: real configurations and one-parameter groups (OWE-46), relabellings without an inverse, costs kept only up to a function of the ends, any link to phases or the path sum, every limit.",
+      "missing_unit": "Unit: (1) A Lean statement of the converse of charge_conserved (the same charge on every step gives a stationary interior); it follows from stationary_iff_charge_kept and is checked in the Rust mirror only; (2) a statement for a cost with values in an additive group other than the integers.",
+      "missing_integration": "Integration: (1) No theorem joins the charge to charge_const of DER-107 for a cost given by an integer polynomial; (2) no theorem joins the relabelling to amp_relabel of DER-345 or to a phase of DER-343.",
+      "missing_e2e": "End-to-End: (1) No standalone finite-check binary; the finite checks are the eight unit tests of the Rust mirror; (2) the Rust mirror uses rotations of three and four residues and the shift of the integers; other permutations are not searched.",
+      "missing_mutation": "Mutation: (1) The 14 statement mutants do not mutate the three fields of Symmetry; (2) no mutant drops the hypothesis a not zero or the symmetry hypothesis, since removing a hypothesis by name is excluded; needs_symmetry is the countermodel for the second."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20186,6 +20195,38 @@
       ],
       "missing_mutation_tests": [
         "Remove one original-edge incidence and check the difference on a clique whose chromatic number then drops."
+      ]
+    },
+    "DER-348": {
+      "id": "DER-348",
+      "code": "ACT-RELABEL-NOETHER",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step",
+      "current_coverage": {
+        "lean_theorems_count": 10,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement of the converse of charge_conserved.",
+        "A statement for costs in an additive group other than the integers."
+      ],
+      "missing_integration_tests": [
+        "A theorem joining the charge to charge_const of DER-107 for a polynomial cost.",
+        "A theorem joining the relabelling to amp_relabel of DER-345 or to a phase of DER-343."
+      ],
+      "missing_end_to_end_tests": [
+        "A standalone finite-check binary for the module.",
+        "A mirror over permutations other than rotations."
+      ],
+      "missing_mutation_tests": [
+        "A mutant of each field of Symmetry.",
+        "A mutant dropping the hypothesis a not zero of quad_stationary_has_equal_steps."
       ]
     }
   }

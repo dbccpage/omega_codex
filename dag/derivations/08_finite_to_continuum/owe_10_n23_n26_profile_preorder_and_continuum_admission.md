@@ -21,7 +21,7 @@ ledger_rows:
 lean_module: "NONE"
 lean_theorems: []
 rust_oracle: null
-legacy_audit_script: "audit/2026-11-05_minimal_chain/5_forcing_checks.py"
+legacy_audit_script: "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
 test_tiers:
   unit: null
   integration: null
@@ -72,7 +72,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 
 ### 2.1 Lean 4 Module
 - **Module**: none (`lean_module: null` in the DAG record; no receipt).
-- **Documents bound to the node**: `docs/research_map.md`, `audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md`
+- **Documents bound to the node**: `docs/research_map.md`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md`
 - The node statement names Lean files of neighbouring nodes: `lean4/LocalGlobalObstruction.lean` (DER-13, DER-30), `lean4/WitnessedDifference/HigherSimplicialCohomology.lean` (DER-55), `lean4/WitnessedDifference/DyadicPresentation.lean` (DER-67) and `lean4/WitnessedDifference/BridgeObligationReductions.lean` (DER-56). They are not artifacts of this node.
 
 ### 2.2 Primary Declarations & Theorems
@@ -94,8 +94,8 @@ There is nothing to audit for this node. The quoted neighbours are audited in th
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Rust Oracle / Check Program**: none. Legacy audit script (historical, Python, not a Rust check): `audit/2026-11-05_minimal_chain/5_forcing_checks.py`
-- The registered check `audit/2026-11-05_minimal_chain/5_forcing_checks.py` belongs to the derivability audit of ledger rows A01 to A34 written up in `audit/2026-11-05_minimal_chain/5_unrecognised_forcing.md`. That audit records, for row A05, that the profile equivalence of an observation family is derived once the family is given and that the choice of family is supplied. It does not exercise a completion or a carrier of more than a few points, so it is not a check of what this node owes.
+- **Primary Rust Oracle / Check Program**: none. Legacy audit script (historical, Python, not a Rust check): `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py`
+- The registered check `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py` belongs to the derivability audit of ledger rows A01 to A34 written up in `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md`. That audit records, for row A05, that the profile equivalence of an observation family is derived once the family is given and that the choice of family is supplied. It does not exercise a completion or a carrier of more than a few points, so it is not a check of what this node owes.
 
 ### 3.2 Algorithmic Complexity
 No procedure is specified for the owed object, so no cost is stated. No lower bound or minimum is claimed.
