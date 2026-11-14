@@ -1,0 +1,41 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs",
+  "nodes": [
+    "DER-349"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_accountability_instances_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "f70a550d4770bf6c535595329ef2dda1467bbacb",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-14T02:40:33+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs": "7ad34bb3429bce3b8aaf8fe6803ab958cf16c1d5478e17572e6abe58de4af237",
+    "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json": "ee0b4bed9a50a8bf5252a324b0979d15bec30cd6565891b213e6bfe8d7253c91",
+    "lean4/WitnessedDifference/AccountabilityInstances.lean": "b730ee6939f19e8e58642766c58c316e847802e911a26e17e225fa647260b635",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/ProposalAdmissionBridge.lean": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

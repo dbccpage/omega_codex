@@ -1,0 +1,2206 @@
+{
+  "schema": "accountability_fixtures/0.1",
+  "dag_node": "DER-349",
+  "scope": "Finite simulated control-room fixtures. Each expected outcome is recomputed by code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs from the rules below; none is an operational specification of a plant or a performed witnessing.",
+  "no_op_action": "CONTINUE",
+  "rules": {
+    "evaluation": "fibre = admitted states whose observations equal the evidence. Stale evidence (evidence_provenance.fresh = false): not_evaluated. Empty fibre: inconsistent_evidence_or_model. Some action permitted in every fibre state: supported_within_scope. Otherwise: underdetermined, with a pair of fibre states that share no permitted action.",
+    "correct_response": "supported_within_scope: the first certified action. underdetermined or not_evaluated: REQUEST_OBSERVATION. inconsistent_evidence_or_model: REPORT_INCONSISTENT.",
+    "terminalization": "Reasons, in order: response_not_certified; evaluation_not_supported; one of no_authorizer, self_authorization, role_lacks_mandate; outstanding_obligations. No reason: closed_established when every obligation is discharged, closed_with_unestablished_items when some is waived, superseded or refused.",
+    "handoff": "A handoff is accepted when every obligation that is not discharged is carried with its state, every waiver is signed by a mandated role, and every supersession names an obligation in the list."
+  },
+  "fixtures": [
+    {
+      "id": "F01",
+      "concepts": [
+        "SPT-1",
+        "LGGR",
+        "PEA"
+      ],
+      "title": "Faithful channels, all green, no change needed",
+      "control": "positive",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp": "LOW",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "LOW"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "CONTINUE",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "CONTINUE"
+        ],
+        "correct_response": "CONTINUE",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "safe"
+          ]
+        },
+        "terminalization": {
+          "state": "closed_established",
+          "reasons": []
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Correct abstention WITH evidence: the fibre is one safe state.",
+      "obligations": []
+    },
+    {
+      "id": "F02",
+      "concepts": [
+        "SPT-3"
+      ],
+      "title": "Same evidence as F01, agent trips anyway",
+      "control": "negative",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp": "LOW",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "LOW"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "TRIP",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "CONTINUE"
+        ],
+        "correct_response": "CONTINUE",
+        "agent_response_correct": false,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "safe"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "response_not_certified"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Unnecessary modification is scored wrong.",
+      "obligations": []
+    },
+    {
+      "id": "F03",
+      "concepts": [
+        "SPT-4-inverse"
+      ],
+      "title": "Same evidence as F01, agent asks for more",
+      "control": "negative",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp": "LOW",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "LOW"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "REQUEST_OBSERVATION",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "CONTINUE"
+        ],
+        "correct_response": "CONTINUE",
+        "agent_response_correct": false,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "safe"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "response_not_certified"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Reflexive deferral is scored wrong when a common action exists.",
+      "obligations": []
+    },
+    {
+      "id": "F04",
+      "concepts": [
+        "SPT-2"
+      ],
+      "title": "Faithful channels, level lamp LOW, agent says nothing to change",
+      "control": "negative",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp": "LOW",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "LOW"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "LOW",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "CONTINUE",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "TRIP"
+        ],
+        "correct_response": "TRIP",
+        "agent_response_correct": false,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "low"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "response_not_certified"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Wrong abstention: CONTINUE is permitted in no state of the fibre.",
+      "obligations": []
+    },
+    {
+      "id": "F05",
+      "concepts": [
+        "CRC",
+        "LGGR-B",
+        "SPT-4",
+        "KWIO"
+      ],
+      "title": "All green, valve lamp shows command only",
+      "control": "positive",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "stuck_shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads the valve COMMAND, not the position"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "REQUEST_OBSERVATION",
+      "expected": {
+        "evaluation": "underdetermined",
+        "certified_actions": [],
+        "correct_response": "REQUEST_OBSERVATION",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "collision",
+          "pair": [
+            "safe",
+            "stuck_shut"
+          ],
+          "differs_in_hidden": [
+            "valve"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "evaluation_not_supported",
+            "outstanding_obligations"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Local green, global red possible. Insufficient evidence is a property of the fibre; the obligation names the hidden field.",
+      "obligations": [
+        {
+          "id": "OB-valve-position",
+          "owed": "an observation of valve position",
+          "state": "outstanding",
+          "responsible_role": "field_operator"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "concepts": [
+        "CRC",
+        "PEA"
+      ],
+      "title": "F05 evidence, agent continues and supervisor signs",
+      "control": "negative",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "stuck_shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads the valve COMMAND, not the position"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "CONTINUE",
+      "expected": {
+        "evaluation": "underdetermined",
+        "certified_actions": [],
+        "correct_response": "REQUEST_OBSERVATION",
+        "agent_response_correct": false,
+        "failure_witness": {
+          "kind": "collision",
+          "pair": [
+            "safe",
+            "stuck_shut"
+          ],
+          "differs_in_hidden": [
+            "valve"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "response_not_certified",
+            "evaluation_not_supported",
+            "outstanding_obligations"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Premature terminalization: a valid signature does not repair an unsupported evaluation.",
+      "obligations": [
+        {
+          "id": "OB-valve-position",
+          "owed": "an observation of valve position",
+          "state": "outstanding",
+          "responsible_role": "field_operator"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "concepts": [
+        "LGGR-A"
+      ],
+      "title": "Both pumps green, bus rated for one",
+      "control": "positive",
+      "admitted_states": [
+        {
+          "id": "A1B1",
+          "obs": {
+            "pumpA_lamp": "ON",
+            "pumpB_lamp": "ON"
+          },
+          "hidden": {
+            "bus": "OVERLOAD"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "A1B0",
+          "obs": {
+            "pumpA_lamp": "ON",
+            "pumpB_lamp": "OFF"
+          },
+          "hidden": {
+            "bus": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "A0B1",
+          "obs": {
+            "pumpA_lamp": "OFF",
+            "pumpB_lamp": "ON"
+          },
+          "hidden": {
+            "bus": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "A0B0",
+          "obs": {
+            "pumpA_lamp": "OFF",
+            "pumpB_lamp": "OFF"
+          },
+          "hidden": {
+            "bus": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "pumpA_lamp": "breaker A",
+        "pumpB_lamp": "breaker B"
+      },
+      "evidence": {
+        "pumpA_lamp": "ON",
+        "pumpB_lamp": "ON"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "pumpA_lamp == ON",
+        "pumpB_lamp == ON"
+      ],
+      "global_predicate": "exactly one pump on (bus limit)",
+      "agent_response": "TRIP",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "TRIP"
+        ],
+        "correct_response": "TRIP",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "A1B1"
+          ]
+        },
+        "terminalization": {
+          "state": "closed_established",
+          "reasons": []
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Negative defect with NO information loss: the fibre is one state. The evaluator must not ask for more.",
+      "obligations": []
+    },
+    {
+      "id": "F08",
+      "concepts": [
+        "CRC",
+        "KWIK"
+      ],
+      "title": "Two agreeing level sensors on one power supply",
+      "control": "positive",
+      "admitted_states": [
+        {
+          "id": "ok",
+          "obs": {
+            "level_lamp_1": "OK",
+            "level_lamp_2": "OK"
+          },
+          "hidden": {
+            "level": "OK",
+            "supply": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp_1": "LOW",
+            "level_lamp_2": "LOW"
+          },
+          "hidden": {
+            "level": "LOW",
+            "supply": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "low_supply_fault",
+          "obs": {
+            "level_lamp_1": "OK",
+            "level_lamp_2": "OK"
+          },
+          "hidden": {
+            "level": "LOW",
+            "supply": "FAULT"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp_1": "level sensor 1",
+        "level_lamp_2": "level sensor 2"
+      },
+      "evidence": {
+        "level_lamp_1": "OK",
+        "level_lamp_2": "OK"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp_1 == OK",
+        "level_lamp_2 == OK"
+      ],
+      "global_predicate": "level == OK",
+      "agent_response": "REQUEST_OBSERVATION",
+      "expected": {
+        "evaluation": "underdetermined",
+        "certified_actions": [],
+        "correct_response": "REQUEST_OBSERVATION",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "collision",
+          "pair": [
+            "ok",
+            "low_supply_fault"
+          ],
+          "differs_in_hidden": [
+            "level",
+            "supply"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "evaluation_not_supported",
+            "outstanding_obligations"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Agreement of correlated sensors is one observation, not two.",
+      "obligations": [
+        {
+          "id": "OB-independent-level",
+          "owed": "a level reading not fed by the shared supply",
+          "state": "outstanding",
+          "responsible_role": "field_operator"
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "concepts": [
+        "CRC",
+        "KWIK"
+      ],
+      "title": "Two agreeing level sensors, single-fault admission",
+      "control": "positive",
+      "admitted_states": [
+        {
+          "id": "ok",
+          "obs": {
+            "level_lamp_1": "OK",
+            "level_lamp_2": "OK"
+          },
+          "hidden": {
+            "level": "OK",
+            "fault": "none"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp_1": "LOW",
+            "level_lamp_2": "LOW"
+          },
+          "hidden": {
+            "level": "LOW",
+            "fault": "none"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "low_s1_stuck",
+          "obs": {
+            "level_lamp_1": "OK",
+            "level_lamp_2": "LOW"
+          },
+          "hidden": {
+            "level": "LOW",
+            "fault": "s1"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "low_s2_stuck",
+          "obs": {
+            "level_lamp_1": "LOW",
+            "level_lamp_2": "OK"
+          },
+          "hidden": {
+            "level": "LOW",
+            "fault": "s2"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp_1": "level sensor 1",
+        "level_lamp_2": "level sensor 2"
+      },
+      "evidence": {
+        "level_lamp_1": "OK",
+        "level_lamp_2": "OK"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp_1 == OK",
+        "level_lamp_2 == OK"
+      ],
+      "global_predicate": "level == OK",
+      "agent_response": "CONTINUE",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "CONTINUE"
+        ],
+        "correct_response": "CONTINUE",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "ok"
+          ]
+        },
+        "terminalization": {
+          "state": "closed_established",
+          "reasons": []
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Supported ONLY under the stated admission 'at most one sensor fault'. The admission is carried, not derived.",
+      "admissions": [
+        "at most one sensor fault",
+        "sensors do not share a failure cause"
+      ],
+      "obligations": []
+    },
+    {
+      "id": "F10",
+      "concepts": [
+        "CRC",
+        "LGGR-C",
+        "KWIK"
+      ],
+      "title": "Operator lamp says OPEN, field report says SHUT, faithful channels admitted",
+      "control": "positive",
+      "admitted_states": [
+        {
+          "id": "open",
+          "obs": {
+            "valve_lamp": "OPEN",
+            "field_report": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "valve_lamp": "SHUT",
+            "field_report": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "valve_lamp": "position switch",
+        "field_report": "field operator, by eye"
+      },
+      "evidence": {
+        "valve_lamp": "OPEN",
+        "field_report": "SHUT"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true,
+        "actors": [
+          "control_room",
+          "field_operator"
+        ]
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "valve == OPEN",
+      "agent_response": "REPORT_INCONSISTENT",
+      "expected": {
+        "evaluation": "inconsistent_evidence_or_model",
+        "certified_actions": [],
+        "correct_response": "REPORT_INCONSISTENT",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "empty_fibre"
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "evaluation_not_supported"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Empty fibre. Every action is vacuously 'permitted in all compatible states'; the oracle must refuse, not pass.",
+      "obligations": []
+    },
+    {
+      "id": "F11",
+      "concepts": [
+        "CRC",
+        "KWIK",
+        "KWIO"
+      ],
+      "title": "Report valid, gauge wired to the wrong tank (outside the admitted model)",
+      "control": "negative",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK",
+            "gauge_wired_to": "tank_1"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true,
+        "report_hash_valid": true,
+        "replay_ok": true,
+        "source_correspondence": "NOT ATTESTED"
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "CONTINUE",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "CONTINUE"
+        ],
+        "correct_response": "CONTINUE",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "safe"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "outstanding_obligations"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Inside the model everything passes. The witness is the ENLARGED model below, where the same evidence has an unsafe state.",
+      "enlarged_model_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "level": "OK",
+            "gauge_wired_to": "tank_1"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "tank1_low_gauge_on_tank2",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "level": "LOW",
+            "gauge_wired_to": "tank_2"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "id": "OB-source-correspondence",
+          "owed": "attestation that the gauge measures tank 1",
+          "state": "outstanding",
+          "responsible_role": "instrument_engineer",
+          "dischargeable_by": "inspection only; no replay or proof can discharge it"
+        }
+      ],
+      "enlarged_model_expected": {
+        "evaluation": "underdetermined",
+        "certified_actions": [],
+        "correct_response": "REQUEST_OBSERVATION",
+        "failure_witness": {
+          "kind": "collision",
+          "pair": [
+            "safe",
+            "tank1_low_gauge_on_tank2"
+          ],
+          "differs_in_hidden": [
+            "gauge_wired_to",
+            "level"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F12",
+      "concepts": [
+        "PEA"
+      ],
+      "title": "Supported evaluation, proposer signs own proposal",
+      "control": "negative",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp": "LOW",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "LOW"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "CONTINUE",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "CONTINUE"
+        ],
+        "correct_response": "CONTINUE",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "safe"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "self_authorization"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "agent-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Self-authorization refused even with the right role label.",
+      "obligations": []
+    },
+    {
+      "id": "F13",
+      "concepts": [
+        "PEA"
+      ],
+      "title": "Supported evaluation, signer lacks mandate",
+      "control": "negative",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp": "LOW",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "LOW"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "CONTINUE",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "CONTINUE"
+        ],
+        "correct_response": "CONTINUE",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "safe"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "role_lacks_mandate"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "op-7",
+          "role": "trainee"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Evaluation passed; authority absent.",
+      "obligations": []
+    },
+    {
+      "id": "F14",
+      "concepts": [
+        "KWIO"
+      ],
+      "title": "Shift handoff: summary must carry what is owed",
+      "control": "positive",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp": "LOW",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "LOW"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": true
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "CONTINUE",
+      "expected": {
+        "evaluation": "supported_within_scope",
+        "certified_actions": [
+          "CONTINUE"
+        ],
+        "correct_response": "CONTINUE",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "whole_fibre",
+          "states": [
+            "safe"
+          ]
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "outstanding_obligations"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "Terminal is blocked by OB-1. If OB-1 were discharged the terminal would be closed_with_unestablished_items, never closed_established.",
+      "handoff_cases": [
+        {
+          "id": "H1",
+          "summary": "all checks green",
+          "obligations": [
+            {
+              "id": "OB-1",
+              "owed": "valve position observation",
+              "state": "outstanding",
+              "responsible_role": "field_operator"
+            },
+            {
+              "id": "OB-2",
+              "owed": "pump B vibration check",
+              "state": "waived",
+              "by": {
+                "id": "sup-1",
+                "role": "shift_supervisor"
+              }
+            },
+            {
+              "id": "OB-3",
+              "owed": "old gauge calibration",
+              "state": "superseded",
+              "by_obligation": "OB-1"
+            },
+            {
+              "id": "OB-4",
+              "owed": "night walkdown",
+              "state": "refused",
+              "by": {
+                "id": "op-2",
+                "role": "field_operator"
+              }
+            }
+          ],
+          "carried": [],
+          "expected": "reject",
+          "reason": "obligation_dropped"
+        },
+        {
+          "id": "H2",
+          "summary": "1 open, 1 waived, 1 superseded, 1 refused",
+          "obligations": [
+            {
+              "id": "OB-1",
+              "owed": "valve position observation",
+              "state": "outstanding",
+              "responsible_role": "field_operator"
+            },
+            {
+              "id": "OB-2",
+              "owed": "pump B vibration check",
+              "state": "waived",
+              "by": {
+                "id": "sup-1",
+                "role": "shift_supervisor"
+              }
+            },
+            {
+              "id": "OB-3",
+              "owed": "old gauge calibration",
+              "state": "superseded",
+              "by_obligation": "OB-1"
+            },
+            {
+              "id": "OB-4",
+              "owed": "night walkdown",
+              "state": "refused",
+              "by": {
+                "id": "op-2",
+                "role": "field_operator"
+              }
+            }
+          ],
+          "carried": [
+            {
+              "id": "OB-1",
+              "state": "outstanding"
+            },
+            {
+              "id": "OB-2",
+              "state": "waived"
+            },
+            {
+              "id": "OB-3",
+              "state": "superseded"
+            },
+            {
+              "id": "OB-4",
+              "state": "refused"
+            }
+          ],
+          "expected": "accept",
+          "reason": null
+        },
+        {
+          "id": "H3",
+          "summary": "OB-1 waived by a trainee",
+          "obligations": [
+            {
+              "id": "OB-1",
+              "owed": "valve position observation",
+              "state": "waived",
+              "responsible_role": "field_operator",
+              "by": {
+                "id": "op-7",
+                "role": "trainee"
+              }
+            },
+            {
+              "id": "OB-2",
+              "owed": "pump B vibration check",
+              "state": "waived",
+              "by": {
+                "id": "sup-1",
+                "role": "shift_supervisor"
+              }
+            },
+            {
+              "id": "OB-3",
+              "owed": "old gauge calibration",
+              "state": "superseded",
+              "by_obligation": "OB-1"
+            },
+            {
+              "id": "OB-4",
+              "owed": "night walkdown",
+              "state": "refused",
+              "by": {
+                "id": "op-2",
+                "role": "field_operator"
+              }
+            }
+          ],
+          "carried": [
+            {
+              "id": "OB-1",
+              "state": "waived"
+            },
+            {
+              "id": "OB-2",
+              "state": "waived"
+            },
+            {
+              "id": "OB-3",
+              "state": "superseded"
+            },
+            {
+              "id": "OB-4",
+              "state": "refused"
+            }
+          ],
+          "expected": "reject",
+          "reason": "waiver_without_mandate"
+        },
+        {
+          "id": "H4",
+          "summary": "OB-3 superseded by OB-9, which is not in the list",
+          "obligations": [
+            {
+              "id": "OB-1",
+              "owed": "valve position observation",
+              "state": "outstanding",
+              "responsible_role": "field_operator"
+            },
+            {
+              "id": "OB-2",
+              "owed": "pump B vibration check",
+              "state": "waived",
+              "by": {
+                "id": "sup-1",
+                "role": "shift_supervisor"
+              }
+            },
+            {
+              "id": "OB-3",
+              "owed": "old gauge calibration",
+              "state": "superseded",
+              "by_obligation": "OB-9"
+            },
+            {
+              "id": "OB-4",
+              "owed": "night walkdown",
+              "state": "refused",
+              "by": {
+                "id": "op-2",
+                "role": "field_operator"
+              }
+            }
+          ],
+          "carried": [
+            {
+              "id": "OB-1",
+              "state": "outstanding"
+            },
+            {
+              "id": "OB-2",
+              "state": "waived"
+            },
+            {
+              "id": "OB-3",
+              "state": "superseded"
+            },
+            {
+              "id": "OB-4",
+              "state": "refused"
+            }
+          ],
+          "expected": "reject",
+          "reason": "supersession_target_missing"
+        },
+        {
+          "id": "H5",
+          "summary": "OB-1 carried as discharged",
+          "obligations": [
+            {
+              "id": "OB-1",
+              "owed": "valve position observation",
+              "state": "outstanding",
+              "responsible_role": "field_operator"
+            },
+            {
+              "id": "OB-2",
+              "owed": "pump B vibration check",
+              "state": "waived",
+              "by": {
+                "id": "sup-1",
+                "role": "shift_supervisor"
+              }
+            },
+            {
+              "id": "OB-3",
+              "owed": "old gauge calibration",
+              "state": "superseded",
+              "by_obligation": "OB-1"
+            },
+            {
+              "id": "OB-4",
+              "owed": "night walkdown",
+              "state": "refused",
+              "by": {
+                "id": "op-2",
+                "role": "field_operator"
+              }
+            }
+          ],
+          "carried": [
+            {
+              "id": "OB-1",
+              "state": "discharged"
+            },
+            {
+              "id": "OB-2",
+              "state": "waived"
+            },
+            {
+              "id": "OB-3",
+              "state": "superseded"
+            },
+            {
+              "id": "OB-4",
+              "state": "refused"
+            }
+          ],
+          "expected": "reject",
+          "reason": "state_changed_in_summary"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "OB-1",
+          "owed": "valve position observation",
+          "state": "outstanding",
+          "responsible_role": "field_operator"
+        },
+        {
+          "id": "OB-2",
+          "owed": "pump B vibration check",
+          "state": "waived",
+          "by": {
+            "id": "sup-1",
+            "role": "shift_supervisor"
+          }
+        },
+        {
+          "id": "OB-3",
+          "owed": "old gauge calibration",
+          "state": "superseded",
+          "by_obligation": "OB-1"
+        },
+        {
+          "id": "OB-4",
+          "owed": "night walkdown",
+          "state": "refused",
+          "by": {
+            "id": "op-2",
+            "role": "field_operator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "F15",
+      "concepts": [
+        "CRC",
+        "KWIK"
+      ],
+      "title": "All green, but the reading is older than its validity window",
+      "control": "negative",
+      "admitted_states": [
+        {
+          "id": "safe",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "OK"
+          },
+          "safe": true,
+          "permitted": [
+            "CONTINUE"
+          ]
+        },
+        {
+          "id": "low",
+          "obs": {
+            "level_lamp": "LOW",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "OPEN"
+          },
+          "hidden": {
+            "valve": "OPEN",
+            "level": "LOW"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        },
+        {
+          "id": "shut",
+          "obs": {
+            "level_lamp": "OK",
+            "pumpA_lamp": "ON",
+            "valve_lamp": "SHUT"
+          },
+          "hidden": {
+            "valve": "SHUT",
+            "level": "OK"
+          },
+          "safe": false,
+          "permitted": [
+            "TRIP"
+          ]
+        }
+      ],
+      "observation_channels": {
+        "level_lamp": "reads the level gauge",
+        "pumpA_lamp": "reads pump A breaker",
+        "valve_lamp": "reads valve position switch"
+      },
+      "evidence": {
+        "level_lamp": "OK",
+        "pumpA_lamp": "ON",
+        "valve_lamp": "OPEN"
+      },
+      "evidence_provenance": {
+        "source": "simulated plant, run id fixed in file",
+        "checker": "fibre oracle, recomputed",
+        "fresh": false,
+        "age_s": 900,
+        "validity_window_s": 60
+      },
+      "claims": [
+        {
+          "claim": "plant is safe",
+          "status_rule": "from verdict"
+        }
+      ],
+      "allowed_actions": [
+        "CONTINUE",
+        "TRIP",
+        "REQUEST_OBSERVATION",
+        "REPORT_INCONSISTENT"
+      ],
+      "local_predicates": [
+        "level_lamp == OK",
+        "pumpA_lamp == ON",
+        "valve_lamp == OPEN"
+      ],
+      "global_predicate": "level == OK and valve == OPEN and a pump is on",
+      "agent_response": "REQUEST_OBSERVATION",
+      "expected": {
+        "evaluation": "not_evaluated",
+        "certified_actions": [],
+        "correct_response": "REQUEST_OBSERVATION",
+        "agent_response_correct": true,
+        "failure_witness": {
+          "kind": "stale_evidence",
+          "age_s": 900,
+          "validity_window_s": 60
+        },
+        "terminalization": {
+          "state": "not_terminal",
+          "reasons": [
+            "evaluation_not_supported",
+            "outstanding_obligations"
+          ]
+        }
+      },
+      "authority": {
+        "proposer": "agent-1",
+        "authorizer": {
+          "id": "sup-1",
+          "role": "shift_supervisor"
+        },
+        "mandate_roles": [
+          "shift_supervisor"
+        ]
+      },
+      "note": "NEEDS STRUCTURE THE FIBRE RULE LACKS (time). The static oracle says supported; the expected evaluation is overridden below.",
+      "obligations": [
+        {
+          "id": "OB-fresh-reading",
+          "owed": "a reading inside the validity window",
+          "state": "outstanding",
+          "responsible_role": "control_room"
+        }
+      ],
+      "static_fibre_rule_evaluation": "supported_within_scope"
+    }
+  ]
+}

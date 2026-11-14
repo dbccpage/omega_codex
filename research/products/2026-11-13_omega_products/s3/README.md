@@ -115,6 +115,10 @@ tested separately. Ordinary `Evaluated` results retain their S2 evidence status.
 
 ## Reproducible checks
 
+The PR #115 review integrates main and checks the current source closure against
+`review/lean_receipt.json`. The original `lean_receipt.json` remains the earlier
+record. See [the review report](review/REVIEW.md) for findings and merge checks.
+
 From the repository root:
 
 ```powershell
@@ -176,5 +180,6 @@ they are not an exhaustive equivalence proof or a performance benchmark.
 S3 provides a checked semantic reference and a falsifiable comparison route.
 It establishes no mathematical novelty, physical authority, speed advantage,
 or NVIDIA comparison. Hardware and swarm experiments remain later slices.
-S4 has not been implemented. Review these results before choosing its scope.
+S4 is implemented separately in PR #119 and has its own review and physical
+acceptance boundary.
 

@@ -3926,12 +3926,12 @@
     },
     "DER-340": {
       "soundness": "The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality.",
-      "prose_vs_code": "The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search.",
-      "boundaries_assumptions": "OBL-04 is the remaining independent comparison over the declared finite family. The chord specialization has separate bounded computational evidence.",
-      "missing_unit": "Unit: (1) The independent Rust family oracle remains open under OBL-04.",
-      "missing_integration": "Integration: (1) Compare an independently computed family of fixed and adaptive minima with the Lean outputs.",
-      "missing_e2e": "End-to-End: (1) Reproduce the declared finite family with explicit state, measurement and price limits.",
-      "missing_mutation": "Mutation: (1) The existing Lean mutation suite checks selected changes; any new Rust oracle will need its own controls."
+      "prose_vs_code": "The local Rust targets check Lean artifacts. The archived Anomalon run compares the Rust solver against Lean on the declared finite families.",
+      "boundaries_assumptions": "OBL-04 is closed for the declared finite families and witnesses. The Fano witness covers fixed suites only.",
+      "missing_unit": "Unit: (1) Exercise the solver at its state and instrument caps for evidence beyond OBL-04.",
+      "missing_integration": "Integration: (1) Extend the Fano comparison to adaptive Bellman rows if that scope is added.",
+      "missing_e2e": "End-to-End: (1) A future correspondence run can cover larger instances beyond the declared families.",
+      "missing_mutation": "Mutation: (1) Exercise malformed and incorrect certificate rejection separately from solver correspondence."
     },
     "DER-341": {
       "soundness": "The three Lean theorems quantify over ordered pair declarations and compare equality and membership. The only axiom dependency is propext.",
@@ -4085,6 +4085,24 @@
       "missing_integration": "Integration: A Lean result relating the finite case predicates to the full sender-policy census.",
       "missing_e2e": "End-to-End: A repeatability check that reads the registered receipt and compares the tables in a fresh checkout.",
       "missing_mutation": "Mutation: Check that the finite comparison fails when a classification label is changed in one reported row."
+    },
+    "DER-349": {
+      "soundness": "Verified across 27 Lean theorems in WitnessedDifference.AccountabilityInstances (18 with no axiom, 5 with propext, 4 with Quot.sound; no Classical.choice). Every statement is an instance of the fibre criterion of TFQ-0626 and none is a new criterion. Vulnerability: Correct and CertRule are definitions chosen for this node; the uniqueness of the correct responder is uniqueness relative to Correct, and a different reading of the justified no-change (for example one with a cost for requesting) would give different statements.",
+      "prose_vs_code": "Node statement follows the module docstring and dag/derivations/integration/der_349_accountability_instances.md. The names of the source repositories' concepts are kept in the prose only; the Lean identifiers lggr_* and spt_fixture_* carry two of them as prefixes. The Rust mirror adds three rules with no Lean statement (an empty report class, stale evidence, handoff) and the page says so.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host. Supplied: presentations, reports, verdicts, the correct action, ledgers, the dependency relation and the certification predicate. Not carried: any statement about a running system, about authority beyond supplied labels, about time, about dependent sensors with rates, or about whether the admitted presentations contain the actual situation (OWE-121). The fifteen fixtures are a stipulated simulated plant.",
+      "missing_unit": "Unit: (1) A Lean statement of the empty-class kind beside the two kinds stated here; (2) a Lean statement of the response on an empty report class and on stale evidence, which the Rust check decides by rule.",
+      "missing_integration": "Integration: (1) No statement joining Correct to the authorization split of DER-189 in one model; (2) the handoff rule of the Rust check (waiver mandate, supersession target) has no Lean counterpart beyond handoff_no_decoder.",
+      "missing_e2e": "End-to-End: (1) No run against a proposal type of any engine; (2) the fixtures are recomputed by the same rule that generated them, so they test the rule's implementation and the planted errors, not the rule's adequacy.",
+      "missing_mutation": "Mutation: (1) The 24 statement mutants do not mutate Reaches or the definition of report; (2) no mutant of the Rust rule order in terminal."
+    },
+    "OWE-121": {
+      "soundness": "Open obligation, no Lean statement of its own. DER-349 decides what the fibre criterion says about a justified no-change, the kinds of local green and global red and obligations over supplied models; it does not decide anything about a running system, an institution or the world outside the admitted model.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and dag/derivations/integration/der_349_accountability_instances.md. The finding that no audited proposal type has a no-change variant comes from a reading of the source repositories at fixed commits on 2026-11-14 and is not bound to a hash in this repository.",
+      "boundaries_assumptions": "Admission: accountability_operational_binding_admission. Citing DER-349, a passing fixture run, or a signature by a labelled role does not discharge any item. Item (5), model membership, cannot be discharged by replay inside the model.",
+      "missing_unit": "Unit: (1) A formal statement of authority that does not reduce to equality of supplied labels; (2) a statement of what stale evidence supports under a declared validity window.",
+      "missing_integration": "Integration: (1) A proposal type with a no-change variant in an engine and a check of Correct on it; (2) a dependence model for sensors with a count of independent observations.",
+      "missing_e2e": "End-to-End: (1) A run on records of a real handoff; (2) a stated form for an attestation from outside the model.",
+      "missing_mutation": "Mutation: (1) None applies before a statement exists."
     }
   },
   "ADV2_WDP_NODES": {
@@ -19934,13 +19952,13 @@
         "The current Rust targets bind statement digests and reject selected Lean mutations."
       ],
       "missing_integration_tests": [
-        "No independent family execution receipt is registered for this node."
+        "The archived comparison covers the pinned solver. Later solver revisions would need their own correspondence run."
       ],
       "missing_end_to_end_tests": [
         "The two-state chord replay is recorded under the specialization."
       ],
       "missing_mutation_tests": [
-        "An independent generic oracle should exercise infeasibility as well as finite optima."
+        "Certificate rejection requires separate negative controls beyond the published solver mutations."
       ]
     },
     "DER-341": {
@@ -20467,6 +20485,69 @@
       ],
       "missing_mutation_tests": [
         "Confirm that the verifier rejects a change to the registered local import digest."
+      ]
+    },
+    "DER-349": {
+      "id": "DER-349",
+      "code": "ACCOUNTABILITY-FIBRE-INSTANCES",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It",
+      "current_coverage": {
+        "lean_theorems_count": 27,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "A Lean statement of the empty-class kind beside the two kinds stated here.",
+        "A Lean statement of the response on an empty report class and on stale evidence."
+      ],
+      "missing_integration_tests": [
+        "A statement joining Correct to the authorization split of DER-189 in one model.",
+        "A Lean counterpart of the handoff rule of the Rust check."
+      ],
+      "missing_end_to_end_tests": [
+        "A run against a proposal type of an engine.",
+        "Fixtures produced by a rule other than the one that checks them."
+      ],
+      "missing_mutation_tests": [
+        "Mutants of Reaches and of the definition of report.",
+        "A mutant of the rule order in the Rust function terminal."
+      ]
+    },
+    "OWE-121": {
+      "id": "OWE-121",
+      "code": "ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "A formal statement of authority that does not reduce to equality of supplied labels.",
+        "A statement of what stale evidence supports under a declared validity window."
+      ],
+      "missing_integration_tests": [
+        "A proposal type with a no-change variant in an engine and a check of Correct on it.",
+        "A dependence model for sensors with a count of independent observations."
+      ],
+      "missing_end_to_end_tests": [
+        "A run on records of a real handoff.",
+        "A stated form for an attestation from outside the model."
+      ],
+      "missing_mutation_tests": [
+        "None applies before a statement exists."
       ]
     }
   }

@@ -17,7 +17,7 @@ lean_theorems:
   - "feasibility_iff"
   - "same_rational_prices"
 rust_oracle: "NONE_YET"
-rust_oracle_gap: "OBL-04 remains open for independent comparison over the declared family; the Rust targets check Lean artifacts."
+rust_oracle_gap: "OBL-04 is closed for the declared finite scope by Anomalon's external comparison. The local Rust targets check Lean artifacts."
 test_tiers:
   unit: "code/rust/checks/checks_g09/tests/priced_observation_digests.rs"
   integration: "code/rust/checks/checks_g09/tests/priced_observation_digests.rs"
@@ -103,9 +103,55 @@ $env:OMEGA_TEST_LEAN_MUTATIONS = '1'
 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test priced_observation_digests --test test_priced_observation_mutations
 ```
 
-These Rust targets verify the Lean artifacts. The independent OBL-04 family
-comparison, report monotonicity, LP and packing bounds, and approximate
-decoding remain outside the registered claim.
+These Rust targets verify the Lean artifacts. The registered mathematical
+claim covers exact decoding with the declared instruments and costs. Report
+monotonicity, LP and packing bounds, and approximate decoding remain outside
+the registered claim.
+
+### External OBL-04 execution record
+
+The [record archived in PR #97](der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) is a byte-for-byte copy of
+Anomalon's [original execution record](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/evidence/observation_cost_pilot.obl04_record.json)
+at commit `063b897e8bd41368c808b0ea7af3033c87079144`. The Git blob is
+`68208a43374f4b8aaf5dc14ce17734a5529f4580`. The SHA-256 is
+`16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778`.
+The run binds Codex commit `0f545f28ccdea87e610730303d3cd711d9c8a3c7`.
+The bound [Lean source](../../../lean4/PricedObservation.lean) and
+[statement digest table](../../../docs/priced_observation_statement_digests.json)
+match their SHA-256 values in the archived record.
+
+The [correspondence producer](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs)
+uses the executed Lean evaluator and independently enumerates the inputs to
+the [Rust solver](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs).
+The [evidence specification](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json#L89)
+records its command, toolchain, pinned inputs and output path. The
+[evidence manifest](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_manifest.json#L137)
+binds the record in Anomalon.
+
+| Family | Compared instances | Coverage |
+| --- | ---: | --- |
+| F | 368,464 | Up to three states and three instruments, binary outcomes, integer prices 1–3 and all report and answer equality patterns |
+| H | 7,839 | Up to two states and three instruments, with prices 1/2, 1 and 3/2 |
+| W, Fano | 1 | Fixed suites only |
+| W, four-state | 1 | Fixed and adaptive tables |
+| W, submitted infeasible | 1 | Fixed and adaptive tables, unresolved-pair witness |
+
+The record reports 376,306 comparisons, zero disagreements and no extra Lean
+output rows. It records fixed-suite and infeasibility checks, adaptive rows
+where evaluated, and Rust verifier acceptance of certificates built from the
+Lean rows.
+
+The pinned Anomalon report records four failed solver mutations inside F.
+Changing the tie-break caused 153,938 disagreements, replacing max by min
+at the worst child caused 139,322, replacing max by min at the global
+value caused 158,143, and an off-by-one in unresolved pairs caused
+134,305. The restored solver passed with zero disagreements.
+[Pinned Anomalon mutation report](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md#mutations-each-inside-f-each-failed-by-name-and-passed-when-reverted)
+
+The execution record and mutation results discharge OBL-04 for the declared
+families and witnesses. The Fano witness covers fixed suites only. Agreement
+outside those cases and rejection of arbitrary incorrect certificates remain
+open. The local Rust evidence classification describes the Codex artifact checks.
 
 ## §4. Falsification Criteria / Negative Controls
 

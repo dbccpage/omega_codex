@@ -75,9 +75,9 @@ The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
 Normal checks leave committed receipts unchanged. The S4 capability extension
 changes the verified Rust source closure. The current S3 gate explicitly checks
-`s4/s3_regression_lean_receipt.json`; the original `s3/lean_receipt.json` remains
-historical evidence. `OMEGA_S4_RECORD_RECEIPTS=1` intentionally records the new
-S4 regression/circuit receipts after reviewing a source change. Do not use it
+`s4/review/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
+historical evidence. `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
+the separate S4 review regression/circuit receipts after a source review. Do not use it
 to refresh historical receipts or to conceal a failing comparison.
 
 ## Approved S4 software and firmware
@@ -194,5 +194,7 @@ receipt, a statement-digest table and a statement-mutation test. Run
 `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --bin priced_observation_digests -- --check` and, with
 `OMEGA_TEST_LEAN_MUTATIONS=1`,
 `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_priced_observation_mutations`.
-It does not authorize OBL-04 (the Rust comparison over the declared family) or the
-report-monotonicity, LP-bound and approximate-decoding parts it lists as not attempted.
+The Lean slice records the OBL-03 work. The
+[DER-340 correspondence record](dag/derivations/03_finite_obstruction/der_340_priced_observation.md#external-obl-04-execution-record)
+records the separate OBL-04 closure for the declared finite scope.
+Report monotonicity, the LP bound and approximate decoding are outside both closures.

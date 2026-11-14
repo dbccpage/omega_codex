@@ -11,10 +11,10 @@ use std::{
 };
 
 const LEAN: &str = "code/rust/autop_s2/lean";
-// S3's published receipt is immutable history. S4 rechecks the same theorems
-// against the extended host boundary and records a new source closure here.
+// Preserve all earlier S3/S4 receipts. The S4 review checks the same theorems
+// against the corrected host boundary and integrated main source closure.
 const RECEIPT: &str =
-    "research/products/2026-11-13_omega_products/s4/s3_regression_lean_receipt.json";
+    "research/products/2026-11-13_omega_products/s4/review/s3_regression_lean_receipt.json";
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];
 
 fn read(root: &Path, path: &str) -> String {
@@ -323,7 +323,8 @@ pub fn run(root: &Path, dir: &Path) -> Value {
         serde_json::to_string_pretty(&receipt).unwrap() + "\n",
     )
     .unwrap();
-    if std::env::var("OMEGA_S4_RECORD_RECEIPTS").as_deref() == Ok("1") {
+    if std::env::var("OMEGA_S4_REVIEW_RECORD_RECEIPTS").as_deref() == Ok("1") {
+        fs::create_dir_all(root.join(RECEIPT).parent().unwrap()).unwrap();
         fs::write(
             root.join(RECEIPT),
             serde_json::to_string_pretty(&receipt).unwrap() + "\n",
