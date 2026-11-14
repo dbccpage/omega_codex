@@ -3844,6 +3844,19 @@
         "WitnessedDifference.LggrICountGap"
       ],
       "receipt": "dag/derivations/09_information/der_9107/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrILocalQuotient",
+      "namespace": "WitnessedDifference.LggrILocalQuotient.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap",
+        "ZeroEquivalence"
+      ],
+      "receipt": "dag/derivations/09_information/der_9108/evidence/lean.json"
     }
   ]
 }

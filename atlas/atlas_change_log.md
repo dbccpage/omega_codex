@@ -295,3 +295,7 @@ Added [DER-9106](atlas_claim_ledger.md#der-9106): exact source counter definitio
 ## 2026-11-14 — LGGR I E3 exact dashboard countermodel
 
 Added [DER-9107](atlas_claim_ledger.md#der-9107): retained source fixture/proof blocks, all five root conjuncts, explicit relation to Omega's common-prefix example, and three no-reader consequences. Eleven Lean theorems, 5329 actual source/Omega Lean and Rust comparisons, seven corrupted-table challenges and eight false Lean variants connect the Atlas and DAG. Source bytes and earlier evidence remain unchanged; no LGGR deletion.
+
+## 2026-11-14 — LGGR I E4 exact quotient correspondence
+
+Added DER-9108 with 31 Lean declarations, retained source proof blocks, inverse quotient maps, Rust factor checks, actual Lean execution and custody evidence. Linked the [claim ledger](atlas_claim_ledger.md), [Atlas](atlas.md) and [derivation](../dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md). The source publication and previous evidence remain unchanged; remote-main integration is separate.

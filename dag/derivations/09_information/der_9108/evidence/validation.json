@@ -1,0 +1,47 @@
+{
+  "schema": "omega_codex.lggr_e4_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "bd3795eff3899b12819bdbcc69ad4a772e4464f9",
+  "status": "SLICE_CHECKS_PASSED_INTEGRATION_IN_PROGRESS",
+  "scope": "Exact source kernel fields, all five leaf proofs and complete E4 root statement/proof retained; invertible quotient maps, explicit relation/readout correspondence and actual finite comparison. No empirical adequacy or complete publication migration.",
+  "results": {
+    "lean_census": {
+      "theorems": 31,
+      "axiom_free_theorems": 15,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "numerical_comparison": {
+      "tests_passed": 4,
+      "carrier_rows": 8,
+      "pairs": 64,
+      "boolean_readouts": 256,
+      "ternary_readouts": 6561,
+      "total_rows": 6889,
+      "corrupted_tables_rejected": 9,
+      "actual_lean_execution": true,
+      "record": "dag/derivations/09_information/der_9108/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 9,
+      "original_compiles": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "pending": [
+    "Required gates",
+    "Commit-bound execution",
+    "DAG/Atlas/catalog validation",
+    "Remote PR verification"
+  ],
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9108/evidence/author_review.md"
+  }
+}

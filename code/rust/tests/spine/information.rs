@@ -7,6 +7,7 @@
 
 // Crate-root names that some mirror files reach through `crate::`.
 pub use omega_codex_kernels::{gcd_u128, ExactRat};
+pub use omega_codex_kernels::spine;
 
 #[path = "../../src/spine/information"]
 mod information {
@@ -59,3 +60,6 @@ mod lggr_count_gap;
 
 #[path = "../../src/spine/information/lggr_local_dashboard.rs"]
 mod lggr_local_dashboard;
+
+#[path = "../../src/spine/information/lggr_local_quotient.rs"]
+mod lggr_local_quotient;

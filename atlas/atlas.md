@@ -2195,6 +2195,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9105 · LGGR I E1: exact sample rates and kernel-error normalization](atlas_claim_ledger.md#der-9105) | DERIVED | Information | Yes |
 | [DER-9106 · LGGR I E2: pass-count gap equals the signed defect sum](atlas_claim_ledger.md#der-9106) | DERIVED | Information | Yes |
 | [DER-9107 · LGGR I E3: local-pass count does not determine global, NGD or signed counts](atlas_claim_ledger.md#der-9107) | DERIVED | Information | Yes |
+| [DER-9108 · LGGR I E4: the local-only quotient cannot carry global verdict or signed defect](atlas_claim_ledger.md#der-9108) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2222,3 +2223,7 @@ The [E2 derivation](../dag/derivations/09_information/der_9106_lggr_i_e2_count_g
 ### LGGR I E3: the complete local-dashboard counterexample
 
 The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md) preserves the exact published singleton pair and all five conclusions [DER-9107]. Equal local counts and lengths coexist with different global counts, NGD counts and signed sums. The current Omega common-prefix witness [DER-162] is explicitly related, while source proofs and existing E1/E2 bridges [DER-9105, DER-9106] retain the full claim. Actual Lean/Rust checks cover 5329 pairs, including partial collisions where some outputs agree. This does not establish evaluator adequacy. The paper remains unchanged.
+
+## LGGR Volume I E4 quotient import
+
+[DER-9108](atlas_claim_ledger.md#der-9108) retains the exact local-dashboard kernel and its complete source proofs. Explicit inverse quotient maps connect it to current Omega; both global and signed readouts fail to descend while the local readout descends. See the [derivation](../dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md), [claim ledger](atlas_claim_ledger.md) and [evidence](../dag/derivations/09_information/der_9108/evidence/validation.json). The published paper is unchanged and no LGGR deletion is eligible.

@@ -4193,6 +4193,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy is outside the finite countermodel.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs."
+    },
+    "DER-9108": {
+      "soundness": "Author review; no independent second review is asserted. The complete source E4 leaf and root are retained, including both quotient non-factorization proofs. Explicit inverse quotient maps and relation/readout correspondence close the previous adapter gap.",
+      "prose_vs_code": "Current Omega no-factor and descent lemmas are reused on the specified local-only setoid. The local verdict descends; global and signed-defect readouts do not. Exact two-class inverse maps prevent conflating this quotient with full-triple identity.",
+      "boundaries_assumptions": "Supplied Boolean triples, the specified local key and Lean core. Arbitrary richer observations and empirical evaluator adequacy are outside the claim. The finite enumeration supplements the formal quotient and non-factorization statements.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy is outside this finite quotient.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20979,6 +20988,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs."
+      ]
+    },
+    "DER-9108": {
+      "id": "DER-9108",
+      "code": "LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E4: the local-only quotient cannot carry global verdict or signed defect",
+      "review_provenance": "Same author, integration perspective; no independent reviewer is asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 31,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_local_quotient.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs."
+      ],
+      "missing_integration_tests": [
+        "The supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs."
       ]
     }
   }
