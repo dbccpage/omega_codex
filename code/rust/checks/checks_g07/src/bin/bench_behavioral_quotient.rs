@@ -152,9 +152,9 @@ fn product_bfs_partition(
     while head < queue.len() {
         let (x, y) = queue[head];
         head += 1;
-        for c in 0..c_len {
-            let px = &preds[c][x];
-            let py = &preds[c][y];
+        for pred_c in preds.iter().take(c_len) {
+            let px = &pred_c[x];
+            let py = &pred_c[y];
             for &ax in px {
                 for &ay in py {
                     ops.transition_evals += 2;
@@ -314,10 +314,10 @@ impl RefineCore {
                 let mut same = self.classes[x] == self.classes[rep];
                 ops.pair_checks += 1;
                 if same {
-                    for c_idx in 0..self.c {
+                    for act_row in act.iter().take(self.c) {
                         ops.transition_evals += 2;
                         ops.pair_checks += 1;
-                        if self.classes[act[c_idx][x]] != self.classes[act[c_idx][rep]] {
+                        if self.classes[act_row[x]] != self.classes[act_row[rep]] {
                             same = false;
                             break;
                         }
@@ -391,31 +391,54 @@ impl RefinementWorkspace {
         observe: &[u64],
         part: &[usize],
     ) -> (bool, OpCounts) {
+        let (ok, _distinct, ops) = self.check_congruence_and_distinct_in_place(act, observe, part);
+        (ok, ops)
+    }
+
+    fn check_congruence_and_distinct_in_place(
+        &mut self,
+        act: &[Vec<usize>],
+        observe: &[u64],
+        part: &[usize],
+    ) -> (bool, usize, OpCounts) {
         let n = self.n;
         let mut ops = OpCounts::default();
+        if part.len() != n || observe.len() != n || act.len() != self.c {
+            return (false, 0, ops);
+        }
+        for row in act {
+            if row.len() != n {
+                return (false, 0, ops);
+            }
+        }
+        let mut distinct = 0usize;
         self.core.remap[..n].fill(usize::MAX);
         for (x, &cls) in part.iter().enumerate() {
             if cls >= n {
-                return (false, ops);
+                return (false, 0, ops);
             }
             let rep = self.core.remap[cls];
             if rep == usize::MAX {
                 self.core.remap[cls] = x;
                 self.q_obs[cls] = observe[x];
+                distinct += 1;
                 ops.readout_evals += 1;
             } else {
                 ops.readout_evals += 2;
                 ops.pair_checks += 1;
                 if observe[x] != observe[rep] {
-                    return (false, ops);
+                    return (false, distinct, ops);
                 }
             }
         }
 
-        for c_idx in 0..self.c {
+        for (c_idx, act_row) in act.iter().enumerate().take(self.c) {
             self.core.remap[..n].fill(usize::MAX);
             for (x, &cls) in part.iter().enumerate() {
-                let tgt = act[c_idx][x];
+                let tgt = act_row[x];
+                if tgt >= n {
+                    return (false, distinct, ops);
+                }
                 let tgt_cls = part[tgt];
                 ops.transition_evals += 1;
                 let expected = self.core.remap[cls];
@@ -425,20 +448,21 @@ impl RefinementWorkspace {
                 } else {
                     ops.pair_checks += 1;
                     if tgt_cls != expected {
-                        return (false, ops);
+                        return (false, distinct, ops);
                     }
                 }
             }
         }
-        (true, ops)
+        (true, distinct, ops)
     }
 
     /// Two-phase exact quotient maintenance after edge edits (zero heap allocations):
     /// 1. Check whether `part` (`k` canonical blocks `0..k`) remains a readout congruence
     ///    while extracting the `k`-state quotient `(q_act, q_obs)`.
-    /// 2. If congruence broke (block split), re-refine all `n` states into `part`.
-    /// 3. If congruence held, refine only the `k`-state quotient to detect and collapse
-    ///    newly merged classes (`new_k < k`), remapping `part` via `0..k -> 0..new_k`.
+    /// 2. If congruence broke, `k == 0 || k > self.n`, `distinct != k`, or any class ID is
+    ///    non-canonical (`>= k`), re-refine all `n` states into canonical blocks `0..new_k`.
+    /// 3. Otherwise refine only the `k`-state quotient to detect and collapse newly merged
+    ///    classes (`new_k < k`), remapping `part` via `0..k -> 0..new_k`.
     fn verify_or_repair_quotient_in_place(
         &mut self,
         act: &[Vec<usize>],
@@ -446,8 +470,21 @@ impl RefinementWorkspace {
         part: &mut [usize],
         k: usize,
     ) -> (bool, usize, OpCounts, OpCounts) {
-        let (is_cong, chk_ops) = self.check_congruence_in_place(act, observe, part);
-        if !is_cong {
+        assert_eq!(
+            part.len(),
+            self.n,
+            "verify_or_repair_quotient_in_place: partition len {} != n {}",
+            part.len(),
+            self.n
+        );
+        let (is_cong, distinct, chk_ops) =
+            self.check_congruence_and_distinct_in_place(act, observe, part);
+        let canonical_k = is_cong
+            && k > 0
+            && k <= self.n
+            && distinct == k
+            && part.iter().all(|&cls| cls < k);
+        if !canonical_k {
             let (new_k, rep_ops) = self.core.refine_prefix_in_place(self.n, act, observe);
             part.copy_from_slice(&self.core.classes[..self.n]);
             return (true, new_k, chk_ops, rep_ops);
@@ -620,11 +657,9 @@ fn run_scaling_grid(sizes: &[usize]) -> Vec<GridRow> {
             ref_ops.readout_evals + ref_ops.transition_evals + ref_ops.pair_checks;
         let bfs_total_ops =
             bfs_ops.readout_evals + bfs_ops.transition_evals + bfs_ops.pair_checks;
-        let ratio_bps = if bfs_total_ops == 0 {
-            0
-        } else {
-            (refiner_total_ops * 10_000) / bfs_total_ops
-        };
+        let ratio_bps = (refiner_total_ops * 10_000)
+            .checked_div(bfs_total_ops)
+            .unwrap_or(0);
 
         rows.push(GridRow {
             n,
@@ -708,11 +743,9 @@ fn run_edit_repair_grid(sizes: &[usize], num_edits: usize) -> Vec<EditRepairRow>
         }
 
         let total_inc_ops = check_ops_total + repair_ops_total;
-        let amortized_bps = if scratch_bfs_ops_total == 0 {
-            0
-        } else {
-            (total_inc_ops * 10_000) / scratch_bfs_ops_total
-        };
+        let amortized_bps = (total_inc_ops * 10_000)
+            .checked_div(scratch_bfs_ops_total)
+            .unwrap_or(0);
 
         rows.push(EditRepairRow {
             n,
@@ -1082,9 +1115,27 @@ fn build_report_with_alloc_enforcement(
 }
 
 fn main() {
-    let args: Vec<String> = std::env::args().collect();
-    let json_mode = args.iter().any(|a| a == "--json");
-    let quick_mode = args.iter().any(|a| a == "--quick");
+    let mut json_mode = false;
+    let mut quick_mode = false;
+    for arg in std::env::args().skip(1) {
+        match arg.as_str() {
+            "--json" => json_mode = true,
+            "--quick" => quick_mode = true,
+            "-h" | "--help" => {
+                println!(
+                    "Usage: bench_behavioral_quotient [--quick] [--json] [-h|--help]"
+                );
+                return;
+            }
+            other => {
+                eprintln!("Unknown argument: {other}");
+                eprintln!(
+                    "Usage: bench_behavioral_quotient [--quick] [--json] [-h|--help]"
+                );
+                std::process::exit(2);
+            }
+        }
+    }
 
     let (sizes, edit_sizes, edits) = if quick_mode {
         (&[16usize, 32, 64, 128][..], &[16usize, 32, 64][..], 8usize)
@@ -1205,5 +1256,31 @@ mod tests {
             assert!(partitions_equivalent(ws.classes(), &k_part), "trial={trial} partition r vs k");
             assert!(partitions_equivalent(&b_part, &k_part), "trial={trial} partition b vs k");
         }
+    }
+
+    #[test]
+    fn non_canonical_and_stale_k_partitions_are_repaired_safely() {
+        let act = vec![vec![0, 0, 2, 2]];
+        let obs = vec![10, 10, 20, 20];
+        let mut ws = RefinementWorkspace::new(4, 1);
+
+        // Wrong slice length rejected cleanly by `check_congruence_in_place`.
+        assert!(!ws.check_congruence_in_place(&act, &obs, &[0, 0, 1]).0);
+
+        // Non-canonical class ID (`2 >= k = 2`) passes congruence, yet must trigger canonical repair
+        // rather than reading stale quotient entries or panicking on `q_act[*][0] = 2`.
+        let mut non_canon = vec![0usize, 0, 2, 2];
+        let (repaired, new_k, _, _) = ws.verify_or_repair_quotient_in_place(&act, &obs, &mut non_canon, 2);
+        assert!(repaired);
+        assert_eq!(new_k, 2);
+        assert!(non_canon.iter().all(|&c| c < 2));
+        assert!(partitions_equivalent(&non_canon, &[0, 0, 1, 1]));
+
+        // Empty class ID (`distinct = 2 != stale k = 3`) must fall back cleanly to `new_k = 2`.
+        let mut stale_k = vec![0usize, 0, 1, 1];
+        let (repaired2, new_k2, _, _) = ws.verify_or_repair_quotient_in_place(&act, &obs, &mut stale_k, 3);
+        assert!(repaired2);
+        assert_eq!(new_k2, 2);
+        assert!(partitions_equivalent(&stale_k, &[0, 0, 1, 1]));
     }
 }
