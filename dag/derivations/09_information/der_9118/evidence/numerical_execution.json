@@ -37,8 +37,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 20,
-    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_one_bit_reconstruction -- --test-threads=1",
-    "receipt": "PENDING"
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_one_bit_reconstruction.json",
+    "commit": "d2096a78bcc973fa5b40a2870524d81f94ec4ec1"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean": "1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049",
