@@ -61,3 +61,4 @@ dag/derivations/06_wdp/woland_final_candidate/rust_verification.json -text
 dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json -text
 dag/derivations/06_wdp/woland_successor_recheck/rust_verification.json -text
 dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json -text
+dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json -text
