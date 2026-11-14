@@ -1,5 +1,11 @@
 # E18 author review
 
-Implementation-author review; no independent reviewer asserted.
+Implementation-author review; no independent reviewer is asserted.
 
-Exact source proofs, predicate/count transport and current Omega proof reuse are checked. The partition includes empty lists and duplicate occurrences; the legacy report API and both-witness helper retain their separate refusal conditions. All three numerical tests, twenty rejected corrupted table pairs, sixteen rejected false Lean variants and four mutation/custody tests passed. Integration gates and remote verification remain pending at this binding stage.
+Reviewed all 14 active statements, both exact predicate/count adapters, direct existing Omega proof application, disjoint pointwise coverage and the strict-gap witness converse. The separate helper requires both witnesses and preserves the exact historical four-trace sample and empty-input refusal. The Rust supplied-count validator uses checked addition for both independent equations; its tests include all 7,776 count records over 0..5 and both overflow sites. Actual Lean consumes regenerated retained E6/E2 tables and checks every field, order, coverage, source/Omega counts and occurrence lists. No source theorem statement or proof term was adapted. The original full-paper root axiom inventory remains separate from fresh replay in retained E1/E2 context.
+
+All three numerical tests passed, including the actual Lean comparison on 37,449 lists and rejection of 20 corrupted table pairs. All 16 false Lean variants were rejected; the original compiles and four mutation/custody tests pass. The execution receipt is bound at 31a0b78e55b21356872e25165a80399eeffc0fea to ten inputs, all unchanged after execution. Numerical source hashes and shared fixture hashes are recorded separately.
+
+Full Lake build passed (427 jobs). All six applicable Cargo gates passed, including S1/S3/S4 actual Lean comparisons. All 46 graph/catalog tests and DAG/Atlas/correspondence checks passed. The ordinary S2 gate skips its Lean test, which the explicit S3 gate executes. Fresh E18 S3/S4 receipts preserve earlier receipts. Firmware sources and manifests were not changed; the firmware cross-build gate is not reached. Seven LGGR preservation tests passed.
+
+The only repaired local validation issue was HTML escaping of the strict-inequality symbol in the Atlas statement prefix; theorem and DAG semantics were unchanged. Published papers and earlier evidence are unchanged. Remote branch verification will be recorded separately in LGGR; main integration and complete publication migration remain pending, and deletion remains disabled. No full Rust workspace test suite, hosted Actions or physical hardware run is claimed.

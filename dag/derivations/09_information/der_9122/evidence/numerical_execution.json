@@ -36,7 +36,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 16,
-    "recording_pending": true
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_global_failure.json",
+    "commit": "31a0b78e55b21356872e25165a80399eeffc0fea"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIGlobalFailure.lean": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
