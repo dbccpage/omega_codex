@@ -29,6 +29,8 @@ defaultTargets = [
   "HornSoundnessTransfer",
   # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
   "PricedObservation",
+  # AutoP S1: compile the finite executable census in the normal Lean gate.
+  "AutoPHiddenChordCensus",
   # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
   "InterpreterVerdict",
   # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
@@ -43,6 +45,10 @@ defaultTargets = [
 
 [[lean_lib]]
 name = "PrimitiveDifference"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "AutoPHiddenChordCensus"
 srcDir = "lean4"
 
 [[lean_lib]]

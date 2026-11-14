@@ -1,0 +1,13 @@
+profile omega.c5.v1
+case hidden_chord_demo
+version 1
+outer 0 0 0 1
+editable e01 e32
+relation offers {
+  chord 3
+  left_face 1
+  right_face 2
+  outer_parity 0
+}
+budget 2
+resolve cheapest

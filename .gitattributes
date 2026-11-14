@@ -26,6 +26,9 @@ docs/*.json -text
 docs/**/*.json -text
 dag/derivation_dag.json -text
 
+# The existing Lake manifest is committed with CRLF; retain that formatting.
+lakefile.toml -text whitespace=cr-at-eol
+
 # Retain the historical minimal-chain audit bytes at the DER-19 destination.
 dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/** -text -whitespace
 

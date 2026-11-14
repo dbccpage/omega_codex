@@ -1,0 +1,47 @@
+{
+  "payload": {
+    "schema": "omega.autop.s1.receipt.v1",
+    "binding": {
+      "contract_sha256": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c",
+      "source_sha256": "d7a55c8ad91ad541e002bae4fee2f070b07806c35a6ad729f0879ab1ad150b19",
+      "case_id": "hidden_chord_demo",
+      "version": 1,
+      "request_id": 1
+    },
+    "selected": {
+      "instrument": "left_face",
+      "price": 1
+    },
+    "reading": {
+      "request": {
+        "binding": {
+          "contract_sha256": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c",
+          "source_sha256": "d7a55c8ad91ad541e002bae4fee2f070b07806c35a6ad729f0879ab1ad150b19",
+          "case_id": "hidden_chord_demo",
+          "version": 1,
+          "request_id": 1
+        },
+        "offer": {
+          "instrument": "left_face",
+          "price": 1
+        }
+      },
+      "value": false
+    },
+    "outcome": {
+      "kind": "Checked",
+      "certificate": {
+        "edit_mask": 4,
+        "vertex_labels": 4,
+        "minimum_flips": 1
+      }
+    },
+    "work": {
+      "planner_candidates": 96,
+      "read_count": 1,
+      "read_price_spent": 1,
+      "edit_price_reserved": 1
+    }
+  },
+  "sha256": "13baf297a26421d95d0f753efc328398a793a68e6308a05dabf14796cf548ef5"
+}
