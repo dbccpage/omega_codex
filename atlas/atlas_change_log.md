@@ -315,3 +315,7 @@ Registered [DER-9111](atlas_claim_ledger.md#der-9111): both arbitrary-list addit
 ## 2026-11-14 — LGGR I E8
 
 Registered [DER-9112](atlas_claim_ledger.md#der-9112): exact signed balance, retained full source leaf, constructive Omega/E2 proof reuse, independent Boolean class counting and paired actual Lean execution. [Atlas](atlas.md), [ledger](atlas_claim_ledger.md) and [derivation](../dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md) are connected. Publication and earlier evidence remain unchanged; no LGGR deletion or remote-main migration closure.
+
+## 2026-11-14 — LGGR I E9
+
+Registered [DER-9113](atlas_claim_ledger.md#der-9113): exact source lists and five unchanged proofs, full root delegation, complete Omega correspondence, independent Rust profiles and actual Lean pair checks. [Atlas](atlas.md), [ledger](atlas_claim_ledger.md) and [derivation](../dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md) are connected. Publication and previous evidence remain unchanged; no LGGR deletion or remote-main migration closure.

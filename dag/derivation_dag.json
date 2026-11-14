@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 459 derived results (checked by 9672 constructive Lean 4.33.0 theorems across 342 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 460 derived results (checked by 9681 constructive Lean 4.33.0 theorems across 343 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 549-node derivation DAG is explicitly typed as DERIVED (459), OWED (80), or IMAGINED (10), all 9672 theorems across 342 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 550-node derivation DAG is explicitly typed as DERIVED (460), OWED (80), or IMAGINED (10), all 9681 theorems across 343 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 459,
+      "count": 460,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3499,6 +3499,13 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.LggrITwoRateDashboard",
+      "source": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+      "receipt": "dag/derivations/09_information/der_9113/evidence/lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": []
     }
   ],
   "nodes": [
@@ -38779,6 +38786,52 @@
           "dag/derivations/09_information/der_9112/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9113",
+      "code": "LGGR-I-E9-TWO-RATE-DASHBOARD",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E9: exact two-rate dashboard counterexample",
+      "statement": "The exact published ordered clean and cancelling lists each have length two, local pass count one, global pass count one and signed defect sum zero, while their EGD, NGD, PGD and ZDR counts all differ: the packets are (0,0,0,2) and (2,1,1,0). Thus the equal normalized pass rates at their common positive length do not determine the defect packet. Both source fixture definitions, all five source leaf proofs and the complete eight-conjunct root statement/delegation are retained after LF normalization. Exact maps identify current Omega sampleD and sampleC, and a second derivation reuses all eight conclusions of dashboard_rates_countermodel in the reversed witness orientation through E1/E2/E6 adapters. All nine active Lean declarations are axiom-free. Rust combines independent Boolean class counts and signed nonzero-occurrence counts, comparing all eight actual profile values for 73 ordered lists of lengths zero through two, then all eight conclusion bits for their 5329 ordered pairs. Actual Lean source/Omega execution agrees, finding 72 complete witnesses and 729 equal dashboards in that bounded census. Sixteen corrupted tables and eighteen false Lean variants are rejected, including each root conjunct and both fixture definitions. Empty-list checks concern counts only. No empirical evaluator adequacy, minimality, nonbinary input or complete publication-migration claim is made.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+        "lean_module": "WitnessedDifference.LggrITwoRateDashboard",
+        "receipt_json": "dag/derivations/09_information/der_9113/evidence/lean.json",
+        "lean_theorems": [
+          "rate_matched_clean_sample_counts",
+          "rate_matched_cancelling_sample_counts",
+          "same_lpr_gpr_and_delta_sum_different_egd",
+          "pass_rates_do_not_determine_egd",
+          "pass_rates_do_not_determine_defect_partition",
+          "E9_pass_rates_do_not_determine_egd",
+          "clean_to_omega",
+          "cancelling_to_omega",
+          "complete_source_counterexample_from_omega"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_two_rate_dashboard.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md",
+          "dag/derivations/09_information/der_9113/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -49161,6 +49214,42 @@
       "kind": "derives",
       "note": "Retains the source leaf import context; this context carries the E6 fixture and its source counts. The signed-balance calculation separately uses the E1/E2 adapters.",
       "to": "DER-9112"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean evaluator domain and finite occurrence lists.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing complete eight-conjunct two-rate counterexample over the identical named lists in reversed orientation.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source class-count and NGD/PGD/ZDR predicate correspondence.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact source local/global count and signed-sum correspondence.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Exact EGD-count correspondence and independent nonzero occurrence counter.",
+      "to": "DER-9113"
+    },
+    {
+      "from": "DER-9112",
+      "kind": "derives",
+      "note": "Retains source leaf import context and supplies independent Boolean class-count Rust implementation.",
+      "to": "DER-9113"
     }
   ],
   "admissions_catalog": {

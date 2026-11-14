@@ -2200,6 +2200,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9110 · LGGR I E6: exact arbitrary-list EGD zero gate](atlas_claim_ledger.md#der-9110) | DERIVED | Information | Yes |
 | [DER-9111 · LGGR I E7: exact arbitrary-list EGD decomposition](atlas_claim_ledger.md#der-9111) | DERIVED | Information | Yes |
 | [DER-9112 · LGGR I E8: exact arbitrary-list signed defect balance](atlas_claim_ledger.md#der-9112) | DERIVED | Information | Yes |
+| [DER-9113 · LGGR I E9: exact two-rate dashboard counterexample](atlas_claim_ledger.md#der-9113) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2247,3 +2248,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR I E8: arbitrary-list signed balance
 
 [DER-9112](atlas_claim_ledger.md#der-9112) derives the exact source signed PGD-minus-NGD identity through current Omega for every finite list. All ten original proofs remain preserved; eight proof terms are reused unchanged and two unchanged statements reuse constructive Omega/E2 proofs. Boolean Rust class counts are checked independently of signed sums; actual paired Lean replay reuses E2/E6 fixtures across 37,449 lists. Cancellation, negative values, duplicate occurrences and the count-balance iff are retained. [Derivation and limits](../dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md).
+
+## LGGR I E9: exact two-rate dashboard counterexample
+
+[DER-9113](atlas_claim_ledger.md#der-9113) retains the exact ordered clean/cancelling lists and all eight published conclusions. Nine axiom-free declarations reuse the full source proofs and Omega's identical witness in reversed order. Actual Lean/Rust checks compare eight numerical fields for 73 lists before all eight conclusions on 5,329 pairs. Equal normalized rates are asserted at the common positive length-two source witness; empty-list checks concern counts. [Derivation and limits](../dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md).

@@ -1,0 +1,86 @@
+{
+  "schema": "omega_codex.lggr_e9_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+  "status": "INTEGRATION_CHECKS_PENDING",
+  "scope": "Complete E9 two-rate witness: exact ordered clean/cancelling lists and all eight published conclusions. All five source leaf proofs and complete root delegation are reused unchanged after LF normalization; the entire source leaf is already axiom-free. Exact maps identify the same Omega sampleD/sampleC in reversed witness order, and a second derivation reuses every conjunct of the current Omega theorem through E1/E2/E6 adapters. Nine active declarations are axiom-free. Rust independently combines Boolean class counts and signed occurrence counts, checking all eight actual profile values before all eight pair conclusions on 73 lists of lengths zero through two and their 5329 ordered pairs. The bounded census is separate from the published existential witness. Equal normalized rates are asserted only for the common positive length-two published fixture; empty-list checks concern counts only. No empirical evaluator adequacy, minimality or complete publication-migration claim.",
+  "results": {
+    "lean_census": {
+      "theorems": 9,
+      "axiom_free_theorems": 9,
+      "allowed_axioms": []
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 5,
+      "whole_leaf_definitions_and_proofs_retained": true,
+      "root_delegation_retained": true,
+      "active_proof_terms_replaced": 0
+    },
+    "numerical_comparison": {
+      "tests_passed": 4,
+      "ordered_lists": 73,
+      "ordered_pairs": 5329,
+      "complete_witness_pairs": 72,
+      "equal_dashboards": 729,
+      "min_length": 0,
+      "max_length": 2,
+      "corrupted_tables_rejected": 16,
+      "actual_lean_execution": true,
+      "recording_disabled": true,
+      "record": "dag/derivations/09_information/der_9113/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 18,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 418
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 550,
+      "edges": 1736,
+      "modules": 343,
+      "theorems": 9681
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 550
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9113/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [
+    {
+      "check": "Receipt output directory",
+      "detail": "The initial receipt write failed because the new evidence directory did not exist. Created it and reran the census successfully.",
+      "log": "e9-census.log"
+    },
+    {
+      "check": "Actual Lean fixture comparison",
+      "detail": "The preserved source EvalTriple has no BEq instance. The first executable comparison failed to elaborate. Replaced the equality operation with comparison of the ordered list of full three-Boolean verdict tuples, preserving every field without altering the source type. Fresh execution with recording disabled passed all cases and corruptions.",
+      "log": "e9-numeric-record.log"
+    }
+  ],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence."
+}

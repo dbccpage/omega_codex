@@ -75,3 +75,6 @@ mod lggr_decomposition;
 
 #[path = "../../src/spine/information/lggr_signed_balance.rs"]
 mod lggr_signed_balance;
+
+#[path = "../../src/spine/information/lggr_two_rate_dashboard.rs"]
+mod lggr_two_rate_dashboard;

@@ -4238,6 +4238,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact signed-count theorem.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs."
+    },
+    "DER-9113": {
+      "soundness": "Author review; no independent second review asserted. The exact two ordered lists and all eight source conclusions are retained. Current Omega has the identical witness in reversed order; all equality and inequality directions are explicitly transported.",
+      "prose_vs_code": "Five source leaf proofs, source definitions and root delegation are unchanged. Nine active declarations are axiom-free. Actual profiles are compared before the eight-conjunct mask, so equality-pattern agreement cannot replace numerical correspondence.",
+      "boundaries_assumptions": "Supplied Boolean verdicts and finite occurrence lists. Normalized rates are used only at the common positive length-two witness. Empty-list census cases concern counts only. Enumeration does not assert minimality or evaluator adequacy.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact counterexample.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21199,6 +21208,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs."
+      ]
+    },
+    "DER-9113": {
+      "id": "DER-9113",
+      "code": "LGGR-I-E9-TWO-RATE-DASHBOARD",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E9: exact two-rate dashboard counterexample",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_two_rate_dashboard.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 6,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs."
       ]
     }
   }
