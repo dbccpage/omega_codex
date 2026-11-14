@@ -1,0 +1,127 @@
+{
+  "schema": "omega.autop.s2.integration.validation.v1",
+  "checked_at_utc": "2026-11-14T02:51:57.4085597Z",
+  "tested_commit": "c82c157f3b5d3d0fb79eb62f745acc3b555f3f7a",
+  "tested_tree": "4e105346cbf38bab5e43dedcf7288c177f033040",
+  "integrated_main": "88d430a326dbea354d28c69294b2ff144a3ec5df",
+  "review_fix_commit": "d174f05937e4851a3a99da7e389b4caa0fa271d3",
+  "status": "passed",
+  "commands": [
+    {
+      "name": "integrated_build",
+      "command": "cargo build --offline --manifest-path code/rust/Cargo.toml --workspace",
+      "exit_code": 0,
+      "seconds": 24.803288,
+      "test_suites": 0,
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "integrated_workspace",
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml --workspace --no-fail-fast",
+      "exit_code": 0,
+      "seconds": 318.1989307,
+      "test_suites": 378,
+      "passed": 3493,
+      "failed": 0,
+      "ignored": 6
+    },
+    {
+      "name": "integrated_lake",
+      "command": "lake build",
+      "exit_code": 0,
+      "seconds": 0.3865466,
+      "test_suites": 0,
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0
+    }
+  ],
+  "lean_build_jobs": 385,
+  "retained_checks": {
+    "evidence": "results.json",
+    "evidence_sha256": "612bac205d125c0169a34c1aeb2800548ac7ea15391df182973dab261fdc7fe1",
+    "unchanged_paths": [
+      "code/rust/autop_s1",
+      "code/rust/autop_s2",
+      "lean4",
+      "code/rust/checks/checks_g02",
+      "code/rust/checks/checks_g08",
+      "code/rust/checks/common",
+      "code/rust/Cargo.toml",
+      "code/rust/Cargo.lock",
+      "lean-toolchain",
+      "lakefile.toml",
+      "lake-manifest.json",
+      "ci/gates.toml"
+    ],
+    "git_diff_exit_code": 0,
+    "s1_gate_passed": 15,
+    "s2_gate_passed": 23,
+    "c5_tests_passed": 10,
+    "c5_theorem_declarations": 25,
+    "note": "Explicit Lean census/receipt checks retained because their sources and build inputs did not change. S2 tests also pass in the new workspace run."
+  },
+  "ignored": {
+    "workspace_total": 6,
+    "explicitly_executed_and_passed": 4,
+    "not_run": [
+      {
+        "test": "gated_execution::test_audit_gate_state_matches_the_receipts_on_disk",
+        "reason": "existing ignored audit gate; historical receipts/manifests preserved"
+      },
+      {
+        "test": "mutations_fail_at_the_mutated_statement",
+        "reason": "existing opt-in 42-Lean-mutant suite requires OMEGA_TEST_LEAN_MUTATIONS=1; outside S2"
+      }
+    ]
+  },
+  "source_hash_policy": "UTF-8 text with CRLF normalized to LF",
+  "source_sha256": {
+    "ci/gates.toml": "13fd0d31708442573451d1b5d36315f1deb75a676cbda0ff8980c40f6722ea2f",
+    "code/rust/autop_s1/Cargo.toml": "795d0f61da5f92a361b6659fa80e29816ce61f261e1d7305d8d48b742b249a64",
+    "code/rust/autop_s1/contract.json": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c",
+    "code/rust/autop_s1/src/kernel.rs": "2f80fc9198cb10da52cc61f76794e4eb5162a1a02cbb5c9372a798208fdbc367",
+    "code/rust/autop_s1/src/lib.rs": "c3d6c629a9ee983ddf049b6e398d6323e4cca6cf94b45dbe6f80547e9bb1b18a",
+    "code/rust/autop_s1/src/main.rs": "42969da7c6e3143597d2877ff379bf4a2cda89cc1403e525b1812b80b7a2624b",
+    "code/rust/autop_s1/src/profile.rs": "99d7119016487046a7c9a12d3643d79fe23d7e4bb0a373c7bc383135adc1bd95",
+    "code/rust/autop_s1/src/runtime.rs": "4adbae16d5219f7dcf0fc8beb5d7b6935dc34277502ae7239ef874830631a4d1",
+    "code/rust/autop_s1/src/verify.rs": "9597dd61ed049300644f247bcda797e863f79d1a34fee432f38de9eff187f0bc",
+    "code/rust/autop_s2/Cargo.toml": "67f5643bccabee78a225347f5db3faf62a2917dcdf083e584bff7e6da16dec48",
+    "code/rust/autop_s2/contract.json": "3cf6c0f6e9a3d81cc14d2157de35931c2e44ac643e67f823119ea388560fcb9b",
+    "code/rust/autop_s2/examples/board.json": "ac1e0d27b049dcf76573e9b6d910b50a0ef4fe30f08c67a2a51fa3d251593bf0",
+    "code/rust/autop_s2/examples/fixture-one.json": "25445cb59e85b53e03d867fa154c48c3a47383d3ff5b6bc9ea5c04b95574311c",
+    "code/rust/autop_s2/examples/fixture-zero.json": "16ab2a60ec09f7eaa05ebbcdb5f9b033b093b95ae55560c953166493a9dfc0f9",
+    "code/rust/autop_s2/examples/relations.autop": "eb5eaaa696305aeab998674d2b536d885ad25f0499a69a6fe4225cd26637908c",
+    "code/rust/autop_s2/examples/relations.json": "bcc64cbd80a0b1af79d8d4a31278207b3dc6ba432217844bdc741d268be3d267",
+    "code/rust/autop_s2/examples/resolve.autop": "9db5a06990402c92acac0562f24062fa6194a10a9ab56808cefdb780c5e547dc",
+    "code/rust/autop_s2/README.md": "10601f727fb685a0c9d47877c4412bb39f65caa195d2c853ffaed12115f9f01d",
+    "code/rust/autop_s2/src/bridge.rs": "075ef6ddc6b16b9f9b577527972d3836d2607cd564275d6249511f1ab999610b",
+    "code/rust/autop_s2/src/eval.rs": "6a221c769dccca068ea61d844a9ec87c416d391fb4451b5071b6cbe6979c4fcb",
+    "code/rust/autop_s2/src/lib.rs": "e2546a7d226d741d9e7e8d54729c8f0c8579db2222b926bc6a7ba9a2a26059da",
+    "code/rust/autop_s2/src/main.rs": "139dec6b32799a4279f96f7ced51dbfe4f186b0ab20e0fb15dd5b865b3da71ca",
+    "code/rust/autop_s2/src/syntax.rs": "341b150340fe8cc870ae346f7efcdfa43809fd9c631fa0ca5b45cf267c4dd865",
+    "code/rust/autop_s2/src/types.rs": "305657ccbe5f90d1b8abf46382ec92bba275820d70d4bad0244ed215332c50a6",
+    "code/rust/autop_s2/src/value.rs": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16",
+    "code/rust/autop_s2/tests/c5.rs": "5af1d83030c3f3ba9f0e108307ddb22aaf36edbe71002cf956fc40106464c25e",
+    "code/rust/autop_s2/tests/cli.rs": "99915a44e6389107fd34fd71c5d553d82d048d01d4244e544a844521018ceb8d",
+    "code/rust/autop_s2/tests/resources.rs": "05d8d51e6bf4c494fb46c1102207d950a30e4b81b071b101ae20a0866d24bf96",
+    "code/rust/autop_s2/tests/review_regressions.rs": "d3ed8acdb1cd13f07c588acfa6d838f7bb5426175f6816502a027dcdad9146c8",
+    "code/rust/autop_s2/tests/semantics.rs": "fde85015f5a1a57ee3316a2268361627b57acf2ed3c71f9b816188954b684e37",
+    "code/rust/Cargo.lock": "32ac91dc963851d71e968db2979c1eddd1a901c151d6480e31fb42dce8ad841d",
+    "code/rust/Cargo.toml": "3ee1bbfd916217972a2db47b38fb0535c9faf747a6b8bf88d3aa83d16956782f",
+    "code/rust/checks/checks_g01/tests/wdp_adversarial_critiques.rs": "dae8b7f69420da7f59890440495a7e7ce02637b554e3de15354d6a0cf6ce3e9b",
+    "code/rust/checks/checks_g06/tests/test_local_ci.rs": "09ca68ba1910a037a0f0d2f48a7dc82dbe8f0160beac6a0a8e0677baf4eeab52",
+    "lakefile.toml": "91a22f638c589a04ae3d3bd16b86d55ac59df23838af8bbd489823351fbdc9fa",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+  },
+  "integration_report_sha256": "56ec8ef1da576c196a4b3815d6310af7a0cfd11ef90936d88fb7d794223cbf1a",
+  "limits": [
+    "Bounded executable evidence, not general compiler preservation.",
+    "Ordinary verification replays the evaluator; the independent finite oracle is separate.",
+    "Fixture replay is fresh execution, not historical or physical authentication.",
+    "No performance or hardware advantage established.",
+    "Original S2 evidence, S1 source/contract, and Lean theorem sources preserved; no S3 implementation."
+  ]
+}
