@@ -3943,6 +3943,26 @@ fn main() {
 
 </details>
 
+### LGGR three-arm delivery and grading replay
+
+[ran] Three Rust fixture subprocesses each received the same public projection for 120 H1 and 160 H2 development worlds. Each of the 840 assigned slots bound its arm, run ID and public packet digest. Deliveries contained a proposed verdict or explicit no-delivery, plus a separate accept claim. The parent closed all three processes, froze the ordered deliveries, then recomputed each target host-side. The Rust checker matched the stored and freshly replayed pinned LGGR target in all 280 worlds. It also checked the hidden-domain criterion for every mismatch. [Rust replay](../../../../code/rust/checks/checks_g09/src/bin/replay_lggr_arm_freeze.rs) · [Development corpus](evidence/lggr_arm_freeze/development_snapshots.jsonl.gz) · [Run receipt](evidence/lggr_arm_freeze/receipt.json) · [Pinned LGGR grader](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L12)
+
+[ran] All 840 packets omitted the private sentinel, all 280 projections were invariant under replacing four private fields with the sentinel, and an intentionally exposed sentinel was detected. The parent supplied a sentinel environment variable that was absent from each cleared child environment. The scorer required one trusted grade per assigned run and verified the freeze and delivery digests on every grade. Fourteen mutations were refused, including candidate or claim substitutions, grade reuse and altered public-packet bindings. Each arm had 224 submitted verdicts and 56 explicit no-deliveries. Correct unclaimed verdicts counted as correct, and a claimed accept with a non-accept target counted as false accept.
+
+[read] The archived gzip expands to the exact selected JSONL previously generated in the [development cohort preflight](#lggr-development-cohort-preflight). [ran] This replay rechecked all eight exported API and generator files against the pinned Git blobs before using the reference. Rust ran with no model or provider calls. [inferred] The three scripted arms exercise the host scorer with fixed verdict patterns. The four-unit budget and menu are transmitted as public data, and this replay issues no reads. The child working directory and cleared environment exercise only the stated transport conditions. Production adapters, gateway integration, OS filesystem and network isolation, private evaluation cohorts and H3 grading remain open.
+
+To replay from the repository root, expand the registered gzip into a scratch file and use an empty scratch directory. The Rust checker verifies the uncompressed SHA-256 before reading any rows. Compare its JSON output with the [run receipt](evidence/lggr_arm_freeze/receipt.json).
+
+```powershell
+$evidence = 'dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze'
+$scratch = Join-Path ([System.IO.Path]::GetTempPath()) ('lggr-arm-freeze-' + [Guid]::NewGuid())
+$empty = New-Item -ItemType Directory -Path (Join-Path $scratch 'empty') -Force
+$corpus = Join-Path $scratch 'development.jsonl'
+node -e "const fs=require('node:fs'),z=require('node:zlib');fs.writeFileSync(process.argv[2],z.gunzipSync(fs.readFileSync(process.argv[1])))" "$evidence/development_snapshots.jsonl.gz" $corpus
+$env:OMEGA_ARCH_PRIVATE_SENTINEL = 'development-host-private-6aeb09bc'
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --bin replay_lggr_arm_freeze -- $corpus $empty.FullName
+```
+
 ### Benchmark grader visibility and execution boundaries
 
 [read] The historical LGGR controller can request checks through workspace tooling. Its gateway prices each permitted check and refuses unknown, repeated or unaffordable requests without charging. The host verifies the frozen files separately. The RSI learn phase has a different disclosure rule. Its second-wave prompt sends local and global grading results and every v1 hidden value. The protocol specifies this disclosure. The host then starts fresh sessions with retained team memory. The generator reuses the seed and applies family-specific changes to build v2. The v2 grade comes after the final use wave. [Workspace permissions](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/tool_host.py#L43) [Check gateway](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L25) [Controller verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L366) [RSI learning protocol](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L155) [V1 disclosure](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L479) [V2 generator](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L234) [V2 verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L507)

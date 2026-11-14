@@ -117,6 +117,8 @@ The checkpoint classifies all 3,360 indexed candidate blob pairs across 3,721 pa
 
 The benchmark review now records the [miniF2F template census and H3 sensitivity calculation](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-grouping-and-h3-sensitivity).
 
+The [LGGR delivery and grading replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-three-arm-delivery-and-grading-replay) checks 840 scripted slots, verifies 280 host grades against the pinned LGGR grader and rejects 14 delivery or grade mutations. The public development corpus and receipt are stored with the derivation.
+
 ## Woland verdict from the selected recheck
 
 [DER-371](atlas_claim_ledger.md#der-371) connects historical replay selection to the verdict for the effective acceptance. The seven Lean theorems and seven Rust tests have source-bound receipts. The Atlas and ledger cover 539 nodes.

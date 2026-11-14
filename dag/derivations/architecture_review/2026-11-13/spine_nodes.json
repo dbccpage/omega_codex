@@ -25256,6 +25256,36 @@
         "cli_reference": "https://code.claude.com/docs/en/cli-reference",
         "remaining": "Bind one shared task-level cost basis and a measured reservation policy, keep the 8,000,000 endpoint threshold separate from the pinned 4,000,000 run allowance, isolate checker children, and test the actual three-arm protocol using deterministic transport replies."
       },
+      "lggr_three_arm_delivery_grading_replay": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "scope": "Three scripted subprocesses replay public LGGR H1/H2 development rows through delivery freeze and trusted host scoring.",
+        "checker": {
+          "path": "code/rust/checks/checks_g09/src/bin/replay_lggr_arm_freeze.rs",
+          "sha256": "add557c86643ce5b2bad63e57bd717af4a4302762ddf65aedad7fb19f737fd5c",
+          "rust": "1.99.0"
+        },
+        "corpus": {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
+          "sha256": "491d7205c477d1055a86f0c1fe8e81659246d7a9af1ee4f87612b706e84607aa",
+          "uncompressed_sha256": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47"
+        },
+        "receipt": {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/receipt.json",
+          "sha256": "c61cd02a3684e76217bced2c7e89f6dc9cad2d21b24cc3089b1f52273f3920ab"
+        },
+        "reference_reexecution": {
+          "python": "3.13.11",
+          "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+          "manifest_git_blobs_verified": 8,
+          "reference_grade": 280,
+          "reference_gateway_and_separator": 120
+        },
+        "cases": 280,
+        "slots": 840,
+        "rejected_mutations": 14,
+        "remaining": "Production adapters, check-gateway integration, operating-system isolation, private evaluation freeze and H3 exact grading."
+      },
       "lggr_development_cohort_preflight": {
         "status": "VERIFIED_FINITE",
         "evidence_tag": "ran",

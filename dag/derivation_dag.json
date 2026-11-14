@@ -21,17 +21,30 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "78088b1aa2ac0025872a7cb7542cce418aa6d6a849096b826b9d98989660c813"
+          "sha256": "df502a9b6683ae215de6b477613c2463ce40b6f53904a338a938a6218f443db4"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "b32a1f831226a5f106e709443932869f8ffe6a350c7ac2e94afb16542df0a33d"
+          "sha256": "efd9ef04e35afb95992687f168a17643c63c1d64ed71012a9d55c709df2db042"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
           "sha256": "cb6bd953c22a0083cdb186dd5c4809b03470ed3f7b059149accad81d681ca228",
           "uncompressed_name": "dual_homes.json",
           "uncompressed_sha256": "e51cd888fe8f48576618ab495a500d9b608c78e59cbd726aa938bf574518e50a"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
+          "sha256": "491d7205c477d1055a86f0c1fe8e81659246d7a9af1ee4f87612b706e84607aa",
+          "uncompressed_sha256": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/receipt.json",
+          "sha256": "c61cd02a3684e76217bced2c7e89f6dc9cad2d21b24cc3089b1f52273f3920ab"
+        },
+        {
+          "path": "code/rust/checks/checks_g09/src/bin/replay_lggr_arm_freeze.rs",
+          "sha256": "add557c86643ce5b2bad63e57bd717af4a4302762ddf65aedad7fb19f737fd5c"
         }
       ],
       "coverage": {
@@ -44,9 +57,11 @@
         "markdown_candidate_path_pairs": 2751,
         "markdown_reviewed_path_pairs": 2751,
         "markdown_unreviewed_path_pairs": 0,
+        "lggr_scripted_delivery_slots": 840,
+        "lggr_reference_graded_development_cases": 280,
         "markdown_path_pairs_with_drift_measure_or_prior_review": 2751
       },
-      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has source dispositions for all 2,751 indexed pairs and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has source dispositions for all 2,751 indexed pairs and leaves paraphrased claims outside its scope. Scripted LGGR delivery and host scoring passed for the public development fixtures. Production adapters, operating-system isolation and exact evaluation preflights remain open."
     },
     {
       "id": "LGGR-I-F1-2026-11-14",
