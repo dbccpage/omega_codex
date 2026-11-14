@@ -150,3 +150,108 @@ fn committed_hyp_b2_report_json_satisfies_invariants() {
         assert_eq!(ctrl.at("ok"), &J::Bool(true));
     }
 }
+
+fn strip_lean_comments(src: &str) -> String {
+    let chars: Vec<char> = src.chars().collect();
+    let mut out = String::with_capacity(src.len());
+    let mut i = 0usize;
+    let mut depth = 0usize;
+    while i < chars.len() {
+        if depth == 0 && i + 1 < chars.len() && chars[i] == '-' && chars[i + 1] == '-' {
+            i += 2;
+            while i < chars.len() && chars[i] != '\n' {
+                i += 1;
+            }
+            if i < chars.len() {
+                out.push('\n');
+                i += 1;
+            }
+        } else if i + 1 < chars.len() && chars[i] == '/' && chars[i + 1] == '-' {
+            depth += 1;
+            i += 2;
+        } else if depth > 0 && i + 1 < chars.len() && chars[i] == '-' && chars[i + 1] == '/' {
+            depth -= 1;
+            i += 2;
+        } else if depth > 0 {
+            if chars[i] == '\n' {
+                out.push('\n');
+            }
+            i += 1;
+        } else {
+            out.push(chars[i]);
+            i += 1;
+        }
+    }
+    out
+}
+
+#[test]
+fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
+    let src = std::fs::read_to_string(
+        root.join("lean4/WitnessedDifference/IncrementalF2Repair.lean"),
+    )
+    .expect("read lean4/WitnessedDifference/IncrementalF2Repair.lean");
+    let code = strip_lean_comments(&src);
+
+    assert!(
+        !code.contains("sorry"),
+        "IncrementalF2Repair.lean must remain sorry-free"
+    );
+    assert!(
+        !code.contains("admit"),
+        "IncrementalF2Repair.lean must remain admit-free"
+    );
+    assert!(
+        !code.contains("Mathlib"),
+        "IncrementalF2Repair.lean must remain core-only (no Mathlib imports)"
+    );
+    assert!(
+        !code.contains("Classical.choice"),
+        "IncrementalF2Repair.lean must remain constructive (no Classical.choice)"
+    );
+    assert!(
+        !code.lines().any(|line| line.trim_start().starts_with("axiom ")),
+        "IncrementalF2Repair.lean must introduce no custom axioms"
+    );
+    assert!(
+        code.contains("import WitnessedDifference.F2WitnessTrichotomy"),
+        "IncrementalF2Repair.lean must import WitnessedDifference.F2WitnessTrichotomy"
+    );
+
+    for decl in [
+        "theorem syndrome_vadd",
+        "theorem flat_after_repair_iff",
+        "theorem gaugeExact_vadd",
+        "structure DualBasis",
+        "theorem pairing_vadd",
+        "theorem extractor_vadd",
+        "theorem separator_of_nonzero_pairing",
+        "theorem exact_iff_pairings_zero",
+        "theorem dualBasis_step_invariant",
+        "def runSteps",
+        "def ValidRepairs",
+        "theorem runSteps_maintains",
+        "def rowUpdate",
+        "def toggleEntry",
+        "theorem applyT_rowUpdate",
+        "theorem toggleEntry_breaks_cocycle",
+        "theorem cocycle_survives_rowUpdate_of_zero",
+        "theorem cocycle_vadd_repair_rowUpdate",
+        "def matMulRow",
+        "theorem matMulRow_rowUpdate",
+        "theorem rowAdd_preserves_mul",
+        "theorem zero_mulRow_is_cocycle",
+        "theorem tri_static_cocycle_ok",
+        "theorem tri_toggle_breaks_static_cocycle",
+        "def diamondD0",
+        "theorem diamond_cocycle1_ok",
+        "theorem diamond_cocycle2_ok",
+        "theorem diamond_toggle_vadd_repaired",
+    ] {
+        assert!(
+            code.contains(decl),
+            "IncrementalF2Repair.lean missing expected declaration anchor: {decl}"
+        );
+    }
+}

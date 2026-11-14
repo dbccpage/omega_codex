@@ -152,9 +152,9 @@ fn product_bfs_partition(
     while head < queue.len() {
         let (x, y) = queue[head];
         head += 1;
-        for c in 0..c_len {
-            let px = &preds[c][x];
-            let py = &preds[c][y];
+        for pred_c in preds.iter().take(c_len) {
+            let px = &pred_c[x];
+            let py = &pred_c[y];
             for &ax in px {
                 for &ay in py {
                     ops.transition_evals += 2;
@@ -314,10 +314,10 @@ impl RefineCore {
                 let mut same = self.classes[x] == self.classes[rep];
                 ops.pair_checks += 1;
                 if same {
-                    for c_idx in 0..self.c {
+                    for act_row in act.iter().take(self.c) {
                         ops.transition_evals += 2;
                         ops.pair_checks += 1;
-                        if self.classes[act[c_idx][x]] != self.classes[act[c_idx][rep]] {
+                        if self.classes[act_row[x]] != self.classes[act_row[rep]] {
                             same = false;
                             break;
                         }
@@ -432,10 +432,10 @@ impl RefinementWorkspace {
             }
         }
 
-        for c_idx in 0..self.c {
+        for (c_idx, act_row) in act.iter().enumerate().take(self.c) {
             self.core.remap[..n].fill(usize::MAX);
             for (x, &cls) in part.iter().enumerate() {
-                let tgt = act[c_idx][x];
+                let tgt = act_row[x];
                 if tgt >= n {
                     return (false, distinct, ops);
                 }
@@ -657,11 +657,9 @@ fn run_scaling_grid(sizes: &[usize]) -> Vec<GridRow> {
             ref_ops.readout_evals + ref_ops.transition_evals + ref_ops.pair_checks;
         let bfs_total_ops =
             bfs_ops.readout_evals + bfs_ops.transition_evals + bfs_ops.pair_checks;
-        let ratio_bps = if bfs_total_ops == 0 {
-            0
-        } else {
-            (refiner_total_ops * 10_000) / bfs_total_ops
-        };
+        let ratio_bps = (refiner_total_ops * 10_000)
+            .checked_div(bfs_total_ops)
+            .unwrap_or(0);
 
         rows.push(GridRow {
             n,
@@ -745,11 +743,9 @@ fn run_edit_repair_grid(sizes: &[usize], num_edits: usize) -> Vec<EditRepairRow>
         }
 
         let total_inc_ops = check_ops_total + repair_ops_total;
-        let amortized_bps = if scratch_bfs_ops_total == 0 {
-            0
-        } else {
-            (total_inc_ops * 10_000) / scratch_bfs_ops_total
-        };
+        let amortized_bps = (total_inc_ops * 10_000)
+            .checked_div(scratch_bfs_ops_total)
+            .unwrap_or(0);
 
         rows.push(EditRepairRow {
             n,

@@ -130,9 +130,8 @@ fn dot_parity(a: &[u64], b: &[u64], n_words: usize, ops: &mut u64) -> u8 {
 
 #[inline]
 fn first_set_bit(words: &[u64], n_words: usize, ops: &mut u64) -> Option<usize> {
-    for i in 0..n_words {
+    for (i, &w) in words.iter().enumerate().take(n_words) {
         *ops += 1;
-        let w = words[i];
         if w != 0 {
             return Some((i << 6) + (w.trailing_zeros() as usize));
         }
@@ -216,9 +215,9 @@ impl ComplexBoard {
         assert!(n_e <= MAX_E_WORDS * 64);
         assert!(n_f <= MAX_F_WORDS * 64);
 
-        let v_words = (n_v + 63) / 64;
-        let e_words = (n_e + 63) / 64;
-        let f_words = (n_f + 63) / 64;
+        let v_words = n_v.div_ceil(64);
+        let e_words = n_e.div_ceil(64);
+        let f_words = n_f.div_ceil(64);
 
         let vid = |x: usize, y: usize| (y % ly) * lx + (x % lx);
         let h_edge = |x: usize, y: usize| 2 * vid(x, y);
@@ -295,7 +294,7 @@ impl ComplexBoard {
     /// matching `ProjectionObstruction.DualWitness.ZeroGap` / `F2WitnessTrichotomy.loop`.
     fn triangle_loop() -> Self {
         let mut d0_rows = vec![[0u64; MAX_V_WORDS]; 3];
-        let d0_edge_verts = vec![[0, 1], [1, 2], [2, 0]];
+        let d0_edge_verts = [[0, 1], [1, 2], [2, 0]];
         for (e, &[a, b]) in d0_edge_verts.iter().enumerate() {
             bit_toggle(&mut d0_rows[e], a);
             bit_toggle(&mut d0_rows[e], b);
@@ -469,7 +468,7 @@ fn search_repair_k(
                     2 => sorted_triple(picked[0], picked[1], e),
                     _ => unreachable!(),
                 };
-                if best.map_or(true, |cur| cand[..=picked_len] < cur[..=picked_len]) {
+                if best.is_none_or(|cur| cand[..=picked_len] < cur[..=picked_len]) {
                     *best = Some(cand);
                 }
             }
@@ -707,17 +706,17 @@ impl IncrementalDualBasis {
 
         let mut left = board.d0_rows.clone();
         let mut aug = vec![[0u64; MAX_E_WORDS]; board.n_e];
-        for e in 0..board.n_e {
-            bit_toggle(&mut aug[e], e);
+        for (e, aug_row) in aug.iter_mut().enumerate().take(board.n_e) {
+            bit_toggle(aug_row, e);
         }
         let mut pivot_cols = vec![0usize; board.n_v];
         let mut rank = 0usize;
 
         for col in 0..board.n_v {
             let mut piv = None;
-            for row in rank..board.n_e {
+            for (row, left_row) in left.iter().enumerate().take(board.n_e).skip(rank) {
                 ops += 1;
-                if bit_get(&left[row], col) == 1 {
+                if bit_get(left_row, col) == 1 {
                     piv = Some(row);
                     break;
                 }
@@ -733,11 +732,13 @@ impl IncrementalDualBasis {
                 if row == rank || bit_get(&left[row], col) == 0 {
                     continue;
                 }
-                for w in 0..board.v_words {
-                    left[row][w] ^= left[rank][w];
+                let piv_left = left[rank];
+                for (dst, &src) in left[row].iter_mut().zip(piv_left.iter()).take(board.v_words) {
+                    *dst ^= src;
                 }
-                for w in 0..board.e_words {
-                    aug[row][w] ^= aug[rank][w];
+                let piv_aug = aug[rank];
+                for (dst, &src) in aug[row].iter_mut().zip(piv_aug.iter()).take(board.e_words) {
+                    *dst ^= src;
                 }
                 ops += (board.v_words + board.e_words) as u64;
             }
@@ -748,10 +749,10 @@ impl IncrementalDualBasis {
         let mut g_cols = vec![[0u64; MAX_V_WORDS]; board.n_e];
         for j in 0..rank {
             let v_p = pivot_cols[j];
-            for e in 0..board.n_e {
+            for (e, g_col) in g_cols.iter_mut().enumerate().take(board.n_e) {
                 ops += 1;
                 if bit_get(&aug[j], e) == 1 {
-                    bit_toggle(&mut g_cols[e], v_p);
+                    bit_toggle(g_col, v_p);
                 }
             }
         }
@@ -778,8 +779,7 @@ impl IncrementalDualBasis {
             }
         }
 
-        for row in rank..board.n_e {
-            let orig_cocycle = aug[row];
+        for &orig_cocycle in aug.iter().take(board.n_e).skip(rank) {
             let mut reduced = orig_cocycle;
             if let Some(pcol) = reduce_against_echelon(&mut reduced, &echelon_rows, &mut ops) {
                 echelon_rows.push((pcol, reduced));
@@ -792,10 +792,10 @@ impl IncrementalDualBasis {
         let b_1 = separators.len();
         let mut edge_h_mask = vec![0u64; board.n_e];
         for (k, sep) in separators.iter().enumerate() {
-            for e in 0..board.n_e {
+            for (e, mask) in edge_h_mask.iter_mut().enumerate().take(board.n_e) {
                 ops += 1;
                 if bit_get(sep, e) == 1 {
-                    edge_h_mask[e] |= 1u64 << k;
+                    *mask |= 1u64 << k;
                 }
             }
         }
@@ -890,8 +890,7 @@ impl IncrementalDualBasis {
             }
         }
 
-        for i in 0..net_len {
-            let e = net[i];
+        for &e in net.iter().take(net_len) {
             xor_words(&mut self.lambda_hat, &self.g_cols[e], board.v_words, &mut ops);
             self.h_mask ^= self.edge_h_mask[e];
             ops += 1;
@@ -931,21 +930,21 @@ struct IncrementalD0Basis {
 
 impl IncrementalD0Basis {
     fn setup_from_d0(n_e: usize, n_v: usize, d0_rows: &[[u64; MAX_V_WORDS]]) -> Self {
-        let v_words = (n_v + 63) / 64;
-        let e_words = (n_e + 63) / 64;
+        let v_words = n_v.div_ceil(64);
+        let e_words = n_e.div_ceil(64);
         let mut left = d0_rows.to_vec();
         let mut aug = vec![[0u64; MAX_E_WORDS]; n_e];
-        for e in 0..n_e {
-            bit_toggle(&mut aug[e], e);
+        for (e, aug_row) in aug.iter_mut().enumerate().take(n_e) {
+            bit_toggle(aug_row, e);
         }
         let mut row_pivot_col = vec![None; n_e];
         let mut col_pivot_row = vec![None; n_v];
         let mut rank = 0usize;
 
-        for col in 0..n_v {
+        for (col, col_slot) in col_pivot_row.iter_mut().enumerate().take(n_v) {
             let mut piv = None;
-            for row in rank..n_e {
-                if bit_get(&left[row], col) == 1 {
+            for (row, left_row) in left.iter().enumerate().take(n_e).skip(rank) {
+                if bit_get(left_row, col) == 1 {
                     piv = Some(row);
                     break;
                 }
@@ -956,16 +955,18 @@ impl IncrementalD0Basis {
                 aug.swap(p_row, rank);
             }
             row_pivot_col[rank] = Some(col);
-            col_pivot_row[col] = Some(rank);
+            *col_slot = Some(rank);
             for row in 0..n_e {
                 if row == rank || bit_get(&left[row], col) == 0 {
                     continue;
                 }
-                for w in 0..v_words {
-                    left[row][w] ^= left[rank][w];
+                let piv_left = left[rank];
+                for (dst, &src) in left[row].iter_mut().zip(piv_left.iter()).take(v_words) {
+                    *dst ^= src;
                 }
-                for w in 0..e_words {
-                    aug[row][w] ^= aug[rank][w];
+                let piv_aug = aug[rank];
+                for (dst, &src) in aug[row].iter_mut().zip(piv_aug.iter()).take(e_words) {
+                    *dst ^= src;
                 }
             }
             rank += 1;
@@ -1053,8 +1054,8 @@ impl IncrementalD0Basis {
         }
 
         // Step 2: eliminate untouched pivot columns (pivot row not in S) from all rows in S.
-        for w in 0..self.v_words {
-            let mut mask = delta[w];
+        for (w, &delta_w) in delta.iter().enumerate().take(self.v_words) {
+            let mut mask = delta_w;
             while mask != 0 {
                 let tz = mask.trailing_zeros() as usize;
                 mask &= mask - 1;
@@ -1123,8 +1124,8 @@ impl IncrementalD0Basis {
             let mut prod = [0u64; MAX_V_WORDS];
             for e in 0..self.n_e {
                 if bit_get(&self.aug[r], e) == 1 {
-                    for w in 0..self.v_words {
-                        prod[w] ^= self.d0_rows[e][w];
+                    for (dst, &src) in prod.iter_mut().zip(self.d0_rows[e].iter()).take(self.v_words) {
+                        *dst ^= src;
                     }
                 }
             }
@@ -1193,22 +1194,22 @@ fn scratch_d0_rref(
     n_v: usize,
     d0_rows: &[[u64; MAX_V_WORDS]],
 ) -> (IncrementalD0Basis, u64) {
-    let v_words = (n_v + 63) / 64;
-    let e_words = (n_e + 63) / 64;
+    let v_words = n_v.div_ceil(64);
+    let e_words = n_e.div_ceil(64);
     let mut ops = (n_e * (v_words + e_words)) as u64;
     let mut left = d0_rows.to_vec();
     let mut aug = vec![[0u64; MAX_E_WORDS]; n_e];
-    for e in 0..n_e {
-        bit_toggle(&mut aug[e], e);
+    for (e, aug_row) in aug.iter_mut().enumerate().take(n_e) {
+        bit_toggle(aug_row, e);
     }
     let mut row_pivot_col = vec![None; n_e];
     let mut col_pivot_row = vec![None; n_v];
     let mut rank = 0usize;
-    for col in 0..n_v {
+    for (col, col_slot) in col_pivot_row.iter_mut().enumerate().take(n_v) {
         let mut piv = None;
-        for row in rank..n_e {
+        for (row, left_row) in left.iter().enumerate().take(n_e).skip(rank) {
             ops += 1;
-            if bit_get(&left[row], col) == 1 {
+            if bit_get(left_row, col) == 1 {
                 piv = Some(row);
                 break;
             }
@@ -1220,7 +1221,7 @@ fn scratch_d0_rref(
             ops += 2;
         }
         row_pivot_col[rank] = Some(col);
-        col_pivot_row[col] = Some(rank);
+        *col_slot = Some(rank);
         for row in 0..n_e {
             ops += 1;
             if row == rank || bit_get(&left[row], col) == 0 {
@@ -1345,10 +1346,10 @@ fn run_woodbury_d0_grid(quick: bool) -> Result<Vec<WoodburyRowMetrics>, RepairEr
                 bit_toggle(&mut rand_l, rng.next_usize(board.n_v));
             }
             let mut exact_a = [0u64; MAX_E_WORDS];
-            for e in 0..board.n_e {
+            for (e, d0_row) in current_d0.iter().enumerate().take(board.n_e) {
                 let mut d = 0u8;
                 for w in 0..board.v_words {
-                    d ^= ((current_d0[e][w] & rand_l[w]).count_ones() & 1) as u8;
+                    d ^= ((d0_row[w] & rand_l[w]).count_ones() & 1) as u8;
                 }
                 if d == 1 {
                     bit_toggle(&mut exact_a, e);
@@ -1363,10 +1364,10 @@ fn run_woodbury_d0_grid(quick: bool) -> Result<Vec<WoodburyRowMetrics>, RepairEr
                 // Verify witness directly against `current_d0`.
                 match iv {
                     Verdict::GaugeExact { lambda } => {
-                        for e in 0..board.n_e {
+                        for (e, d0_row) in current_d0.iter().enumerate().take(board.n_e) {
                             let mut d = 0u8;
                             for w in 0..board.v_words {
-                                d ^= ((current_d0[e][w] & lambda[w]).count_ones() & 1) as u8;
+                                d ^= ((d0_row[w] & lambda[w]).count_ones() & 1) as u8;
                             }
                             if d != bit_get(&test_a, e) {
                                 solve_mismatches += 1;
@@ -1377,8 +1378,8 @@ fn run_woodbury_d0_grid(quick: bool) -> Result<Vec<WoodburyRowMetrics>, RepairEr
                     Verdict::GlobalH1 { separator } => {
                         for v in 0..board.n_v {
                             let mut d = 0u8;
-                            for e in 0..board.n_e {
-                                if bit_get(&separator, e) == 1 && bit_get(&current_d0[e], v) == 1 {
+                            for (e, d0_row) in current_d0.iter().enumerate().take(board.n_e) {
+                                if bit_get(&separator, e) == 1 && bit_get(d0_row, v) == 1 {
                                     d ^= 1;
                                 }
                             }
@@ -1388,7 +1389,7 @@ fn run_woodbury_d0_grid(quick: bool) -> Result<Vec<WoodburyRowMetrics>, RepairEr
                             }
                         }
                         let mut p_ops = 0u64;
-                        if dot_parity(&test_a, &separator, (board.n_e + 63) / 64, &mut p_ops) != 1 {
+                        if dot_parity(&test_a, &separator, board.n_e.div_ceil(64), &mut p_ops) != 1 {
                             solve_mismatches += 1;
                         }
                     }
@@ -1618,7 +1619,7 @@ fn run_grid_row(
             // Switch second half to non-trivial homology baseline `h1_cycle_x` so both
             // GAUGE_EXACT and GLOBAL_H1_OBSTRUCTION sectors are exercised at every N.
             a_curr = board.h1_cycle_x;
-            inc.load_flat_state(&board, &a_curr);
+            inc.load_flat_state(board, &a_curr);
         }
 
         sample_localized_perturbation(cfg.lx, cfg.ly, w, &mut rng, &mut pert_buf);
@@ -1632,7 +1633,7 @@ fn run_grid_row(
         // 1. Timed zero-allocation Incremental step
         let ((inc_res, c_inc_delta), ac, ab) = with_alloc_counter(|| {
             let c0 = read_cycles();
-            let res = inc.step(&board, delta);
+            let res = inc.step(board, delta);
             let c1 = read_cycles();
             (res, c1.saturating_sub(c0))
         });
@@ -1647,7 +1648,7 @@ fn run_grid_row(
 
         // 2. Timed Scratch Gauss-Jordan step
         let c0_s = read_cycles();
-        let (sc_verdict, sc_a_tilde, sc_repair, sc_ops) = scratch.step(&board, &a_prime)?;
+        let (sc_verdict, sc_a_tilde, sc_repair, sc_ops) = scratch.step(board, &a_prime)?;
         let c1_s = read_cycles();
         scratch_cycles_total += c1_s.saturating_sub(c0_s);
         scratch_word_ops_total += sc_ops;
@@ -1664,10 +1665,10 @@ fn run_grid_row(
         if inc_verdict.sector_name() != sc_verdict.sector_name() {
             verdict_mismatches += 1;
         }
-        if verify_flat_verdict(&board, &inc_a_tilde, &inc_verdict).is_err() {
+        if verify_flat_verdict(board, &inc_a_tilde, &inc_verdict).is_err() {
             witness_failures += 1;
         }
-        if verify_flat_verdict(&board, &sc_a_tilde, &sc_verdict).is_err() {
+        if verify_flat_verdict(board, &sc_a_tilde, &sc_verdict).is_err() {
             witness_failures += 1;
         }
 
