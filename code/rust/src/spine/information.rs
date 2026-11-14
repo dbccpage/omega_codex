@@ -43,3 +43,5 @@ pub mod lggr_count_gap;
 pub mod lggr_local_dashboard;
 
 pub mod lggr_local_quotient;
+
+pub mod lggr_normal_forms;

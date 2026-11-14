@@ -299,3 +299,7 @@ Added [DER-9107](atlas_claim_ledger.md#der-9107): retained source fixture/proof 
 ## 2026-11-14 — LGGR I E4 exact quotient correspondence
 
 Added DER-9108 with 31 Lean declarations, retained source proof blocks, inverse quotient maps, Rust factor checks, actual Lean execution and custody evidence. Linked the [claim ledger](atlas_claim_ledger.md), [Atlas](atlas.md) and [derivation](../dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md). The source publication and previous evidence remain unchanged; remote-main integration is separate.
+
+## 2026-11-14 — LGGR I E5 predicate and embedding correspondence
+
+Added DER-9109 with eleven Lean declarations, exact source proof reuse, independent arithmetic/Boolean Rust checks and actual Lean comparison over all eight inputs. Linked the [Atlas](atlas.md), [claim ledger](atlas_claim_ledger.md) and [derivation](../dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md). Previous evidence and the published archive remain unchanged.

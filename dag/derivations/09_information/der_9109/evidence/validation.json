@@ -1,0 +1,50 @@
+{
+  "schema": "omega_codex.lggr_e5_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "a7909714c7f4923d80c69d254a3aac405ace1d63",
+  "status": "SLICE_CHECKED_INTEGRATION_PENDING",
+  "scope": "Complete source E5 arithmetic iff statements and all five leaf proof terms retained, with a second derivation through current Omega Boolean definitions and existing predicate adapters. Current Omega partition/zero-defect proofs supply signed-class correspondence. Only Boolean verdicts; no empirical evaluator claim or complete publication migration.",
+  "results": {
+    "lean_census": {
+      "theorems": 11,
+      "axiom_free_theorems": 7,
+      "allowed_axioms": [
+        "propext"
+      ],
+      "receipt_verified": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 3,
+      "boolean_triples": 8,
+      "semantic_equivalences": 3,
+      "corrupted_tables_rejected": 8,
+      "actual_lean_execution": true,
+      "record": "dag/derivations/09_information/der_9109/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 8,
+      "original_compiles": true,
+      "receipt": null
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 414
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9109/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR."
+}

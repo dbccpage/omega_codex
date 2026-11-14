@@ -2196,6 +2196,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9106 · LGGR I E2: pass-count gap equals the signed defect sum](atlas_claim_ledger.md#der-9106) | DERIVED | Information | Yes |
 | [DER-9107 · LGGR I E3: local-pass count does not determine global, NGD or signed counts](atlas_claim_ledger.md#der-9107) | DERIVED | Information | Yes |
 | [DER-9108 · LGGR I E4: the local-only quotient cannot carry global verdict or signed defect](atlas_claim_ledger.md#der-9108) | DERIVED | Information | Yes |
+| [DER-9109 · LGGR I E5: exact arithmetic and Boolean defect normal forms](atlas_claim_ledger.md#der-9109) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2227,3 +2228,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E4 quotient import
 
 [DER-9108](atlas_claim_ledger.md#der-9108) retains the exact local-dashboard kernel and its complete source proofs. Explicit inverse quotient maps connect it to current Omega; both global and signed readouts fail to descend while the local readout descends. See the [derivation](../dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md), [claim ledger](atlas_claim_ledger.md) and [evidence](../dag/derivations/09_information/der_9108/evidence/validation.json). The published paper is unchanged and no LGGR deletion is eligible.
+
+## LGGR Volume I E5 normal forms
+
+[DER-9109](atlas_claim_ledger.md#der-9109) retains the complete source proof and derives all three arithmetic iff statements through current Omega Boolean predicates. It also reuses the existing signed partition and zero-defect proofs. See the [derivation](../dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md), [claim ledger](atlas_claim_ledger.md) and [evidence](../dag/derivations/09_information/der_9109/evidence/validation.json). The published paper is unchanged; no LGGR deletion is eligible.

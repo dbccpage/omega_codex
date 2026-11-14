@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 455 derived results (checked by 9624 constructive Lean 4.33.0 theorems across 338 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 456 derived results (checked by 9635 constructive Lean 4.33.0 theorems across 339 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 545-node derivation DAG is explicitly typed as DERIVED (455), OWED (80), or IMAGINED (10), all 9624 theorems across 338 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 546-node derivation DAG is explicitly typed as DERIVED (456), OWED (80), or IMAGINED (10), all 9635 theorems across 339 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 455,
+      "count": 456,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3459,6 +3459,15 @@
       "allowed_axioms": [
         "propext",
         "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrINormalForms",
+      "source": "lean4/WitnessedDifference/LggrINormalForms.lean",
+      "receipt": "dag/derivations/09_information/der_9109/evidence/lean.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "propext"
       ]
     }
   ],
@@ -38544,6 +38553,54 @@
           "dag/derivations/09_information/der_9108/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9109",
+      "code": "LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E5: exact arithmetic and Boolean defect normal forms",
+      "statement": "For supplied Boolean local and global verdicts, the complete source E5 statement identifies NGD with localProduct=1 and global bit=0, PGD with localProduct=0 and global bit=1, and ZDR with equality of the global bit and local product. All three iff statements, all five source leaf proofs and the complete root declaration are retained unchanged after LF normalization. A second derivation transports current Omega Boolean normal forms through the existing E1 predicate adapters and an explicit arithmetic-embedding adapter. Existing Omega exactly_one_defect_class and delta_eq_zero_iff_zdr supply the three signed-class equivalences, transported through E2 signed-defect correspondence. Eleven Lean declarations are checked: seven axiom-free and four using only propext. Rust independently calculates the integer product/defect classes and Boolean semantic forms, and actual source/Omega Lean execution agrees with fresh Rust on every one of the eight Boolean triples. All three classes, both sides of every equivalence, input identity and coverage are retained. Eight corrupted comparison tables and eight false Lean variants are rejected. The checks distinguish NGD from all global failures, allow PGD on mixed local verdicts, and include both all-green and local-red/global-red zero-defect cases. This is the finite Boolean classification; it does not establish empirical evaluator adequacy, nonbinary evaluator behavior, weighted kernels or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrINormalForms.lean",
+        "lean_module": "WitnessedDifference.LggrINormalForms",
+        "receipt_json": "dag/derivations/09_information/der_9109/evidence/lean.json",
+        "lean_theorems": [
+          "ngd_iff_local_green_global_red",
+          "pgd_iff_local_red_global_green",
+          "zdr_iff_global_equals_local_product",
+          "local_green_global_red_iff_ngd",
+          "defect_class_semantic_normal_forms",
+          "E5_defect_class_semantic_normal_forms",
+          "omega_boolean_normal_forms",
+          "source_rhs_normal_forms",
+          "source_normal_forms_from_omega",
+          "omega_signed_class_iffs",
+          "source_signed_class_iffs"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_normal_forms.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md",
+          "dag/derivations/09_information/der_9109/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -48824,6 +48881,30 @@
       "to": "DER-9108",
       "kind": "derives",
       "note": "Exact source local/global readouts and signed-defect correspondence."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9109",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean evaluator domain."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9109",
+      "kind": "derives",
+      "note": "Current Boolean semantic predicates, complete signed partition and zero-defect iff."
+    },
+    {
+      "from": "DER-9105",
+      "to": "DER-9109",
+      "kind": "derives",
+      "note": "Exact source defect predicates and all three source-to-Omega Boolean adapters."
+    },
+    {
+      "from": "DER-9106",
+      "to": "DER-9109",
+      "kind": "derives",
+      "note": "Exact source-to-Omega signed-defect correspondence."
     }
   ],
   "admissions_catalog": {

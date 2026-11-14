@@ -9126,3 +9126,16 @@ The exact published Boolean local-dashboard kernel identifies the all-green and 
 - [Derivation](../dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md) and [DAG](../dag/derivation_dag.json).
 - [Lean source](../lean4/WitnessedDifference/LggrILocalQuotient.lean), [receipt](../dag/derivations/09_information/der_9108/evidence/lean.json), [full types](../dag/derivations/09_information/der_9108/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9108/evidence/source_custody.json).
 - [Rust checks](../code/rust/src/spine/information/lggr_local_quotient.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs), [comparison](../dag/derivations/09_information/der_9108/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9108/evidence/validation.json).
+
+<a id="der-9109"></a>
+
+## DER-9109 · LGGR I E5: exact arithmetic and Boolean defect normal forms
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+For supplied Boolean local and global verdicts, the complete source E5 statement identifies NGD with localProduct=1 and global bit=0, PGD with localProduct=0 and global bit=1, and ZDR with equality of the global bit and local product. All three iff statements, all five source leaf proofs and the complete root declaration are retained unchanged after LF normalization. A second derivation transports current Omega Boolean normal forms through the existing E1 predicate adapters and an explicit arithmetic-embedding adapter. Existing Omega exactly_one_defect_class and delta_eq_zero_iff_zdr supply the three signed-class equivalences, transported through E2 signed-defect correspondence. Eleven Lean declarations are checked: seven axiom-free and four using only propext. Rust independently calculates the integer product/defect classes and Boolean semantic forms, and actual source/Omega Lean execution agrees with fresh Rust on every one of the eight Boolean triples. All three classes, both sides of every equivalence, input identity and coverage are retained. Eight corrupted comparison tables and eight false Lean variants are rejected. The checks distinguish NGD from all global failures, allow PGD on mixed local verdicts, and include both all-green and local-red/global-red zero-defect cases. This is the finite Boolean classification; it does not establish empirical evaluator adequacy, nonbinary evaluator behavior, weighted kernels or complete publication migration.
+
+- Admission: S0_lean_core_host.
+- [Derivation](../dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md) and [DAG](../dag/derivation_dag.json).
+- [Lean source](../lean4/WitnessedDifference/LggrINormalForms.lean), [receipt](../dag/derivations/09_information/der_9109/evidence/lean.json), [full types](../dag/derivations/09_information/der_9109/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9109/evidence/source_custody.json).
+- [Rust checks](../code/rust/src/spine/information/lggr_normal_forms.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs), [comparison](../dag/derivations/09_information/der_9109/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9109/evidence/validation.json).

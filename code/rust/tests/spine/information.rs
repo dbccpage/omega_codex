@@ -63,3 +63,6 @@ mod lggr_local_dashboard;
 
 #[path = "../../src/spine/information/lggr_local_quotient.rs"]
 mod lggr_local_quotient;
+
+#[path = "../../src/spine/information/lggr_normal_forms.rs"]
+mod lggr_normal_forms;

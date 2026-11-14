@@ -4202,6 +4202,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy is outside this finite quotient.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs."
+    },
+    "DER-9109": {
+      "soundness": "Author review; no independent second review is asserted. Every source iff, all five source proof declarations and the complete root delegation are retained. Current Omega supplies the Boolean definitions and existing signed-partition/zero-defect proofs; the source arithmetic embeddings are explicitly matched.",
+      "prose_vs_code": "The exact source proof and a separate derivation through Omega predicates coexist. Eleven theorem statements are checked, with seven empty axiom sets and four using propext. Rust arithmetic and Boolean semantic calculations are separate and checked by actual Lean on all eight inputs.",
+      "boundaries_assumptions": "Boolean verdicts and the specified product. Global failure alone is not NGD; PGD allows mixed local verdicts; ZDR includes locally red and globally red inputs. Nonbinary or empirical claims are outside the result.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy is outside the finite classification.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21023,6 +21032,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs."
+      ]
+    },
+    "DER-9109": {
+      "id": "DER-9109",
+      "code": "LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E5: exact arithmetic and Boolean defect normal forms",
+      "review_provenance": "Same author, integration perspective; no independent reviewer is asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 11,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_normal_forms.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs."
+      ],
+      "missing_integration_tests": [
+        "The supplied Boolean verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs."
       ]
     }
   }

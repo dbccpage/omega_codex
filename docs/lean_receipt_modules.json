@@ -3857,6 +3857,17 @@
         "ZeroEquivalence"
       ],
       "receipt": "dag/derivations/09_information/der_9108/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrINormalForms",
+      "namespace": "WitnessedDifference.LggrINormalForms.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap"
+      ],
+      "receipt": "dag/derivations/09_information/der_9109/evidence/lean.json"
     }
   ]
 }
