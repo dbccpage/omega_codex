@@ -438,5 +438,19 @@
   "remaining": [
     "Literal real-valued host specialization and derivative compatibility."
   ],
-  "helper_gap_closed_for": "Original two-case fixture and scalar binary64 helper contract on the declared execution corpus; not all Python objects or a mathematical optimum certificate."
+  "helper_gap_closed_for": "Original two-case fixture and scalar binary64 helper contract on the declared execution corpus; not all Python objects or a mathematical optimum certificate.",
+  "tool_versions": {
+    "rustc": "1.99.0",
+    "raw": [
+      "warn: could not canonicalize path C:\\Users\\a343o",
+      "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "cargo 1.99.0 (5f94df478 2026-08-27)",
+      "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+    ],
+    "log": {
+      "path": "dag/derivations/09_information/der_9126/helper_port/tool_versions_execution.txt",
+      "sha256": "2222b0c0827af4df5edfb00cfc2f5e540133a88180b864771de8b9671896a3c8",
+      "bytes": 227
+    }
+  }
 }
