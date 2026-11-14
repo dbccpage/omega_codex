@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 550 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 443 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 551 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 444 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 443 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 234 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 444 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 235 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 550,
-    "perfected_count": 443,
+    "total_nodes": 551,
+    "perfected_count": 444,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 101,
     "bucket_counts": {
-      "DERIVED": 460,
+      "DERIVED": 461,
       "OWED": 80,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 458,
+      "lean_verified": 459,
       "lean_partial": 3,
       "lean_missing": 89,
-      "checks_present": 461,
+      "checks_present": 462,
       "checks_missing": 89,
-      "gated_nodes": 173,
-      "gated_execution_verified": 29,
+      "gated_nodes": 174,
+      "gated_execution_verified": 30,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 234,
-      "prose_documented": 550,
+      "rust_mechanized": 235,
+      "prose_documented": 551,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 460
+      "nodes_with_ungated_checks": 461
     },
-    "lean_formalized_total_theorems": 9681,
-    "lean_formalized_total_modules": 343,
-    "unique_rust_checks": 282,
-    "nodes_with_rust_checks_count": 461,
+    "lean_formalized_total_theorems": 9690,
+    "lean_formalized_total_modules": 344,
+    "unique_rust_checks": 283,
+    "nodes_with_rust_checks_count": 462,
     "rust_verified": true,
-    "rust_files_present": 744,
-    "rust_mechanized_nodes_count": 234
+    "rust_files_present": 746,
+    "rust_mechanized_nodes_count": 235
   },
   "perfected_nodes": [
     "DER-52",
@@ -495,7 +495,8 @@
     "DER-9110",
     "DER-9111",
     "DER-9112",
-    "DER-9113"
+    "DER-9113",
+    "DER-9114"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -57274,6 +57275,110 @@
           "doc_files": [
             "dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md",
             "dag/derivations/09_information/der_9113/evidence/source_custody.json"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9114",
+      "code": "LGGR-I-E10-DEFECT-MOMENTS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E10: exact defect moment reconstruction",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LggrIDefectMoments",
+          "source_file": "lean4/WitnessedDifference/LggrIDefectMoments.lean",
+          "receipt_file": "dag/derivations/09_information/der_9114/evidence/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "egd_plus_delta_eq_twice_pgd_count",
+            "egd_minus_delta_eq_twice_ngd_count",
+            "same_egd_and_delta_sum_imply_same_ngd_pgd_counts",
+            "same_length_egd_and_delta_sum_imply_same_defect_partition",
+            "E10_defect_moment_reconstruction",
+            "source_moments_from_omega",
+            "source_half_recovery",
+            "source_moment_admissibility",
+            "guarded_moment_reconstruction"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs",
+              "commit": "f7144b12daf119446d1f2d39cec7cee9f4560e60",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_defect_moments.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 4
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/lggr_defect_moments.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md",
+            "dag/derivations/09_information/der_9114/evidence/source_custody.json"
           ],
           "research_map_refs": [
             "N18",
