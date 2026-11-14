@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 444 derived results (checked by 9480 constructive Lean 4.33.0 theorems across 327 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 445 derived results (checked by 9493 constructive Lean 4.33.0 theorems across 328 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 534-node derivation DAG is explicitly typed as DERIVED (444), OWED (80), or IMAGINED (10), all 9480 theorems across 327 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 535-node derivation DAG is explicitly typed as DERIVED (445), OWED (80), or IMAGINED (10), all 9493 theorems across 328 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 444,
+      "count": 445,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3362,6 +3362,16 @@
       "allowed_axioms": [
         "Quot.sound",
         "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIKernelComposition",
+      "source": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "receipt": "dag/derivations/09_information/der_367/evidence/lean.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
       ]
     }
   ],
@@ -37908,6 +37918,57 @@
           "dag/derivations/integration/der_349_accountability_instances.md"
         ]
       }
+    },
+    {
+      "id": "DER-367",
+      "code": "LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I C1: evaluated kernel composition on independent complete finite corpora",
+      "statement": "For an admitted AmpCarrier, a supplied boundary-slice split/concatenation equivalence G1, and independently supplied complete duplicate-free lists of full paths, boundaries and each dependent segment type, the global evaluated path sum equals the sum over boundaries of right and left evaluated segment-sum products, assuming G2 weight multiplication and G3 Boolean evaluator conjunction separately. The independent global list is shown to be a permutation of the generated Cartesian path list; equality of sums follows using existing PathSum sum_map, sum_flatMap, sum_mul and mul_sum proofs. G1 definitions and its equivalence proof are reused from LGGR 5a132051a6ca, with namespace relocation and explicit equivalence notation. The theorem is algebraic over the supplied carrier, not only an integer fixture; its concrete non-vacuity instance has two boundaries with different segment types and six independently ordered global paths. Rust checks G1 set equality with multiplicity and IDs before G2/G3, computes direct and factored exact rational sums independently, and refuses invalid weights and arithmetic overflow. All 256 integer/rational evaluator cases are compared with executable Lean. Admissions: S0_lean_core_host, path_amplitude_carrier, declared finite path types and exhaustive corpora, decidable equality on full paths, supplied weights/evaluators and the G1/G2/G3 laws. Real-exponential realization, operational corpus completeness and whole Volume I migration are not asserted. No LGGR deletion is certified.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "path_amplitude_carrier"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "lean_module": "WitnessedDifference.LggrIKernelComposition",
+        "receipt_json": "dag/derivations/09_information/der_367/evidence/lean.json",
+        "lean_theorems": [
+          "sigmaItems_nodup",
+          "sigmaItems_complete",
+          "nodup_same_members_perm",
+          "corpus_perm",
+          "sum_perm",
+          "independent_corpus_reindexing",
+          "evaluated_product",
+          "pair_sum_product",
+          "C1_evaluated_kernel_composition",
+          "example_g2",
+          "example_reindexing",
+          "example_composition",
+          "example_total"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_kernel_composition.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_367_lggr_i_c1_kernel_composition.md",
+          "dag/derivations/09_information/der_367/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -47960,6 +48021,24 @@
       "to": "OWE-121",
       "kind": "motivates_bridge",
       "note": "the statements are over supplied models; a running proposal type, authority beyond labels, time, dependent sensors and model membership stay owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-367",
+      "kind": "requires_admission",
+      "note": "Lean core host."
+    },
+    {
+      "from": "OWE-118",
+      "to": "DER-367",
+      "kind": "requires_admission",
+      "note": "Existing AmpCarrier supplies finite additive and multiplicative laws; no action or physical interpretation is imported."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-367",
+      "kind": "derives",
+      "note": "Reuse the generic finite-sum lemmas, not amp_compose or its fixed transition model."
     }
   ],
   "admissions_catalog": {

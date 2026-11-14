@@ -3731,6 +3731,20 @@
         "WitnessedDifference.ProposalAdmissionBridge"
       ],
       "receipt": "dag/derivations/06_wdp/observer_readout/observer_readout_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIKernelComposition",
+      "namespace": "WitnessedDifference.LggrIKernelComposition.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Perm",
+        "Init.Data.List.Pairwise",
+        "WitnessedDifference.PathSum"
+      ],
+      "receipt": "dag/derivations/09_information/der_367/evidence/lean.json"
     }
   ]
 }

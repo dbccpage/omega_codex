@@ -1,0 +1,111 @@
+@WitnessedDifference.LggrIKernelComposition.g1_set_isomorphism : {State Boundary : Type} →
+  {toState : Boundary → State} →
+    {a c : State} →
+      {Path : State → State → Type} →
+        WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path →
+          WitnessedDifference.LggrIKernelComposition.Equiv (Path a c)
+            ((b : Boundary) × Path (toState b) c × Path a (toState b))
+'WitnessedDifference.LggrIKernelComposition.g1_set_isomorphism' does not depend on any axioms
+@WitnessedDifference.LggrIKernelComposition.sigmaItems_nodup : ∀ {B : Type} {X : B → Type} (bs : List B)
+  (xs : (b : B) → List (X b)),
+  bs.Nodup → (∀ (b : B), (xs b).Nodup) → (WitnessedDifference.LggrIKernelComposition.sigmaItems bs xs).Nodup
+'WitnessedDifference.LggrIKernelComposition.sigmaItems_nodup' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrIKernelComposition.sigmaItems_complete : ∀ {B : Type} {X : B → Type}
+  (bs : WitnessedDifference.LggrIKernelComposition.Corpus B)
+  (xs : (b : B) → WitnessedDifference.LggrIKernelComposition.Corpus (X b)) (p : (b : B) × X b),
+  p ∈ WitnessedDifference.LggrIKernelComposition.sigmaItems bs.items fun b => (xs b).items
+'WitnessedDifference.LggrIKernelComposition.sigmaItems_complete' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrIKernelComposition.nodup_same_members_perm : ∀ {X : Type} [DecidableEq X] (xs ys : List X),
+  xs.Nodup → ys.Nodup → (∀ (x : X), x ∈ xs ↔ x ∈ ys) → xs.Perm ys
+'WitnessedDifference.LggrIKernelComposition.nodup_same_members_perm' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrIKernelComposition.corpus_perm : ∀ {X : Type} [DecidableEq X]
+  (a b : WitnessedDifference.LggrIKernelComposition.Corpus X), a.items.Perm b.items
+'WitnessedDifference.LggrIKernelComposition.corpus_perm' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrIKernelComposition.sum_perm : ∀ {A X : Type} (C : WitnessedDifference.PathSum.AmpCarrier A)
+  (f : X → A) {xs ys : List X},
+  xs.Perm ys → WitnessedDifference.PathSum.sum C xs f = WitnessedDifference.PathSum.sum C ys f
+'WitnessedDifference.LggrIKernelComposition.sum_perm' does not depend on any axioms
+@WitnessedDifference.LggrIKernelComposition.independent_corpus_reindexing : ∀ {State Boundary : Type}
+  {toState : Boundary → State} {a c : State} {Path : State → State → Type} [DecidableEq (Path a c)]
+  (g1 : WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path)
+  (global : WitnessedDifference.LggrIKernelComposition.Corpus (Path a c))
+  (bs : WitnessedDifference.LggrIKernelComposition.Corpus Boundary)
+  (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path (toState b) c))
+  (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path a (toState b))),
+  global.items.Perm (WitnessedDifference.LggrIKernelComposition.generatedCorpus g1 bs rights lefts).items
+'WitnessedDifference.LggrIKernelComposition.independent_corpus_reindexing' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrIKernelComposition.evaluated_product : ∀ {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) (er el : Bool) (wr wl : A),
+  WitnessedDifference.LggrIKernelComposition.evaluated C (er && el) (C.mul wr wl) =
+    C.mul (WitnessedDifference.LggrIKernelComposition.evaluated C er wr)
+      (WitnessedDifference.LggrIKernelComposition.evaluated C el wl)
+'WitnessedDifference.LggrIKernelComposition.evaluated_product' depends on axioms: [propext]
+@WitnessedDifference.LggrIKernelComposition.pair_sum_product : ∀ {State Boundary : Type} {toState : Boundary → State}
+  {a c : State} {Path : State → State → Type} {A : Type} (C : WitnessedDifference.PathSum.AmpCarrier A)
+  (bs : WitnessedDifference.LggrIKernelComposition.Corpus Boundary)
+  (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path (toState b) c))
+  (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path a (toState b)))
+  (f : (b : Boundary) → Path (toState b) c → A) (g : (b : Boundary) → Path a (toState b) → A),
+  (WitnessedDifference.PathSum.sum C (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts).items
+      fun p => C.mul (f p.fst p.snd.fst) (g p.fst p.snd.snd)) =
+    WitnessedDifference.PathSum.sum C bs.items fun b =>
+      C.mul (WitnessedDifference.PathSum.sum C (rights b).items (f b))
+        (WitnessedDifference.PathSum.sum C (lefts b).items (g b))
+'WitnessedDifference.LggrIKernelComposition.pair_sum_product' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition : ∀ {State Boundary : Type}
+  {toState : Boundary → State} {a c : State} {Path : State → State → Type} {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) [DecidableEq (Path a c)]
+  (g1 : WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path)
+  (global : WitnessedDifference.LggrIKernelComposition.Corpus (Path a c))
+  (bs : WitnessedDifference.LggrIKernelComposition.Corpus Boundary)
+  (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path (toState b) c))
+  (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path a (toState b))) (wg : Path a c → A)
+  (wr : (b : Boundary) → Path (toState b) c → A) (wl : (b : Boundary) → Path a (toState b) → A) (eg : Path a c → Bool)
+  (er : (b : Boundary) → Path (toState b) c → Bool) (el : (b : Boundary) → Path a (toState b) → Bool),
+  (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), wg (g1.concat r l) = C.mul (wr b r) (wl b l)) →
+    (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), eg (g1.concat r l) = (er b r && el b l)) →
+      (WitnessedDifference.PathSum.sum C global.items fun p =>
+          WitnessedDifference.LggrIKernelComposition.evaluated C (eg p) (wg p)) =
+        WitnessedDifference.PathSum.sum C bs.items fun b =>
+          C.mul
+            (WitnessedDifference.PathSum.sum C (rights b).items fun r =>
+              WitnessedDifference.LggrIKernelComposition.evaluated C (er b r) (wr b r))
+            (WitnessedDifference.PathSum.sum C (lefts b).items fun l =>
+              WitnessedDifference.LggrIKernelComposition.evaluated C (el b l) (wl b l))
+'WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIKernelComposition.Example.example_g2 : ∀ (b : Bool)
+  (r :
+    WitnessedDifference.LggrIKernelComposition.Example.Path
+      (WitnessedDifference.LggrIKernelComposition.Example.toState b)
+      WitnessedDifference.LggrIKernelComposition.Example.State.finish)
+  (l :
+    WitnessedDifference.LggrIKernelComposition.Example.Path
+      WitnessedDifference.LggrIKernelComposition.Example.State.start
+      (WitnessedDifference.LggrIKernelComposition.Example.toState b)),
+  WitnessedDifference.LggrIKernelComposition.Example.wg
+      (WitnessedDifference.LggrIKernelComposition.Example.g1.concat r l) =
+    WitnessedDifference.LggrIKernelComposition.Example.wr b r *
+      WitnessedDifference.LggrIKernelComposition.Example.wl b l
+'WitnessedDifference.LggrIKernelComposition.Example.example_g2' depends on axioms: [propext]
+WitnessedDifference.LggrIKernelComposition.Example.example_reindexing : WitnessedDifference.LggrIKernelComposition.Example.global.items.Perm
+  (WitnessedDifference.LggrIKernelComposition.generatedCorpus WitnessedDifference.LggrIKernelComposition.Example.g1
+      WitnessedDifference.LggrIKernelComposition.Example.bools WitnessedDifference.LggrIKernelComposition.Example.rights
+      WitnessedDifference.LggrIKernelComposition.Example.lefts).items
+'WitnessedDifference.LggrIKernelComposition.Example.example_reindexing' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIKernelComposition.Example.example_composition : WitnessedDifference.PathSum.sum
+    WitnessedDifference.PathSum.intAmps WitnessedDifference.LggrIKernelComposition.Example.global.items
+    WitnessedDifference.LggrIKernelComposition.Example.wg =
+  WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+    WitnessedDifference.LggrIKernelComposition.Example.bools.items fun b =>
+    WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+        (WitnessedDifference.LggrIKernelComposition.Example.rights b).items
+        (WitnessedDifference.LggrIKernelComposition.Example.wr b) *
+      WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+        (WitnessedDifference.LggrIKernelComposition.Example.lefts b).items
+        (WitnessedDifference.LggrIKernelComposition.Example.wl b)
+'WitnessedDifference.LggrIKernelComposition.Example.example_composition' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIKernelComposition.Example.example_total : WitnessedDifference.PathSum.sum
+    WitnessedDifference.PathSum.intAmps WitnessedDifference.LggrIKernelComposition.Example.global.items
+    WitnessedDifference.LggrIKernelComposition.Example.wg =
+  63
+'WitnessedDifference.LggrIKernelComposition.Example.example_total' depends on axioms: [propext]

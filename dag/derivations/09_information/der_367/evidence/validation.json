@@ -1,0 +1,61 @@
+{
+  "schema": "omega_codex.lggr_c1_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "156b9733b32a613d63dbfe57baf9b8bf7d449198",
+  "scope": "C1 conditional finite composition over the supplied AmpCarrier and complete independent corpora; C2 definitions are reused. No real-exponential realization, empirical corpus adequacy or whole-publication migration is certified.",
+  "status": "VALIDATION_IN_PROGRESS",
+  "results": {
+    "lean_census": {
+      "theorems": 13,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "classical_choice": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 5,
+      "integer_cases": 128,
+      "rational_cases": 128,
+      "actual_lean_execution": true
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 7,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 400
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 535,
+      "edges": 1678,
+      "modules": 328,
+      "theorems": 9493
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 535
+    }
+  },
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "findings_repaired": [
+      "The standard core permutation/count lemma introduced Classical.choice. Replaced it with constructive nodup extensionality using the supplied DecidableEq.",
+      "The direct Lean comparison must build the current module before execution; added an explicit prebuild.",
+      "Published C1d sums a generated path list. The new theorem receives a distinct complete global corpus and derives reindexing from G1, with a concrete typed non-vacuity instance."
+    ],
+    "scope_checks": [
+      "G2 and G3 remain separate hypotheses and refusal reasons.",
+      "Global pair equality checks occurrence uniqueness and cannot be inferred from aggregate sum equality.",
+      "Both canonical finite corpus completeness and its operational-model boundary are explicit.",
+      "Rational Rust arithmetic refuses overflow and malformed values.",
+      "The source G1 proof body and definitions are retained under only the documented namespace/notation changes."
+    ]
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false
+}

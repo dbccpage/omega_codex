@@ -2166,8 +2166,11 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-366 · Finite observer readouts and the external authorization gate](atlas_claim_ledger.md#der-366) | DERIVED | Authority and receipts | Yes |
 | [DER-349 · Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It](atlas_claim_ledger.md#der-349) | DERIVED | Authority and receipts | Yes |
 | [OWE-121 · The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation](atlas_claim_ledger.md#owe-121) | OWED | Authority and receipts | Yes |
+| [DER-367 · LGGR I C1: evaluated kernel composition on independent complete finite corpora](atlas_claim_ledger.md#der-367) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
 
 The [paper and DOI inventory](atlas_change_log.md#papers-and-doi-inventory) links to the sources and publication metadata present in this checkout.
+
+LGGR I C1 now has [independent-corpus composition](../dag/derivations/09_information/der_367_lggr_i_c1_kernel_composition.md) at [DER-367](atlas_claim_ledger.md#der-367). The source G1 equivalence and existing Omega sum proofs are reused. A complete duplicate-free independent path corpus is reindexed by the dependent boundary decomposition before separate G2/G3 factorization. Exact integer/rational Rust comparisons and explicit refusals accompany the conditional theorem; the real-exponential instance and publication-package migration remain separate.
