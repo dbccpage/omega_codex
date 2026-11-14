@@ -190,3 +190,69 @@ fn negative_controls_corrupted_factors_and_euler_only_candidates_are_refused() {
     assert_ne!((&p_41 - BigUint::one()) % BigUint::from(16u64), BigUint::zero());
     assert_ne!(two_pow_two_pow_mod(2, &p_41), &p_41 - BigUint::one());
 }
+
+fn strip_lean_comments(src: &str) -> String {
+    let bytes = src.as_bytes();
+    let mut out = String::with_capacity(src.len());
+    let mut i = 0;
+    let mut block_depth: usize = 0;
+    while i < bytes.len() {
+        if block_depth > 0 {
+            if i + 1 < bytes.len() && bytes[i] == b'/' && bytes[i + 1] == b'-' {
+                block_depth += 1;
+                i += 2;
+            } else if i + 1 < bytes.len() && bytes[i] == b'-' && bytes[i + 1] == b'/' {
+                block_depth -= 1;
+                i += 2;
+            } else {
+                if bytes[i] == b'\n' {
+                    out.push('\n');
+                }
+                i += 1;
+            }
+        } else if i + 1 < bytes.len() && bytes[i] == b'/' && bytes[i + 1] == b'-' {
+            block_depth = 1;
+            i += 2;
+        } else if i + 1 < bytes.len() && bytes[i] == b'-' && bytes[i + 1] == b'-' {
+            while i < bytes.len() && bytes[i] != b'\n' {
+                i += 1;
+            }
+        } else {
+            out.push(bytes[i] as char);
+            i += 1;
+        }
+    }
+    out
+}
+
+#[test]
+fn watched_fermat_primes_lean_source_anchors_and_hygiene() {
+    let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../../..");
+    let src = std::fs::read_to_string(root.join("lean4/NumberTheory/FermatPrimes.lean"))
+        .expect("read lean4/NumberTheory/FermatPrimes.lean");
+    let code = strip_lean_comments(&src);
+    assert!(!code.contains("sorry"), "FermatPrimes.lean must be sorry-free");
+    assert!(!code.contains("Mathlib"), "FermatPrimes.lean must be core-only (no Mathlib)");
+    assert!(!code.contains("Classical.choice"), "FermatPrimes.lean must avoid Classical.choice");
+    assert!(
+        !code.lines().any(|l| l.trim_start().starts_with("axiom ")),
+        "FermatPrimes.lean must introduce no custom axioms"
+    );
+    for required in [
+        "theorem fermat_coprime",
+        "theorem euclid_prime_dvd_mul",
+        "theorem fermat_little_one",
+        "theorem order_pow_two_dvd",
+        "theorem fermat_factor_euler",
+        "theorem fermat_factor_lucas",
+        "theorem fermat_factor_lucas_mod",
+        "theorem pepin_sufficient",
+        "theorem pepin_necessary",
+        "theorem pepin_iff",
+    ] {
+        assert!(
+            code.contains(required),
+            "FermatPrimes.lean missing required theorem `{required}`"
+        );
+    }
+}

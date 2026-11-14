@@ -1005,6 +1005,23 @@ impl IncrementalD0Basis {
                 format!("d0 row index {e0} >= {}", self.n_e),
             );
         }
+        for (w, &word) in new_row.iter().enumerate() {
+            let valid_mask = if w * 64 >= self.n_v {
+                0u64
+            } else if (w + 1) * 64 <= self.n_v {
+                u64::MAX
+            } else {
+                (1u64 << (self.n_v - w * 64)) - 1
+            };
+            let extra = word & !valid_mask;
+            if extra != 0 {
+                let bad_q = w * 64 + extra.trailing_zeros() as usize;
+                return coded(
+                    "VertexBitOutOfBounds",
+                    format!("d0 vertex index {bad_q} >= {}", self.n_v),
+                );
+            }
+        }
         let mut delta = [0u64; MAX_V_WORDS];
         let mut nonzero = false;
         for w in 0..self.v_words {
@@ -2210,5 +2227,37 @@ mod tests {
                 assert_eq!(iv.sector_name(), sv.sector_name(), "sector mismatch at step {step}");
             }
         }
+    }
+
+    #[test]
+    fn test_update_row_rejects_out_of_bounds_vertex_bits() {
+        let m = 8usize;
+        let n = 12usize;
+        let mut d0 = vec![[0u64; MAX_V_WORDS]; m];
+        d0[0][0] = 0b101;
+        d0[1][0] = 0b110;
+        let mut inc = IncrementalD0Basis::setup_from_d0(m, n, &d0);
+        let rank_before = inc.rank();
+        let mut ops = 0u64;
+
+        // Padding bit inside active word 0 (`q = n_v = 12`) must be refused without OOB panic.
+        let mut bad_padding = [0u64; MAX_V_WORDS];
+        bad_padding[0] = 1u64 << n;
+        let err_pad = inc.update_row(0, bad_padding, &mut ops).unwrap_err();
+        assert_eq!(err_pad.code(), "VertexBitOutOfBounds");
+
+        // Bit in a higher word (`q = 64 >= n_v`) must also be refused.
+        let mut bad_word = [0u64; MAX_V_WORDS];
+        bad_word[1] = 1u64;
+        let err_word = inc.update_row(0, bad_word, &mut ops).unwrap_err();
+        assert_eq!(err_word.code(), "VertexBitOutOfBounds");
+
+        // Row index >= n_e must be refused cleanly.
+        let err_row = inc.update_row(m, [0u64; MAX_V_WORDS], &mut ops).unwrap_err();
+        assert_eq!(err_row.code(), "RowIndexOutOfBounds");
+
+        // Prior basis state must remain intact and valid after refused updates.
+        inc.verify_rref_invariant().expect("rref intact after refused updates");
+        assert_eq!(inc.rank(), rank_before);
     }
 }

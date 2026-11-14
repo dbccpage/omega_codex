@@ -121,3 +121,32 @@ fn deterministic_word_ops_across_repeated_quick_runs() {
     }
     assert!(matches!(a.at("crossover_steady_n"), J::Int(_)));
 }
+
+#[test]
+fn committed_hyp_b2_report_json_satisfies_invariants() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
+    let raw = std::fs::read_to_string(
+        root.join("research/benchmarks/2026-11-14_hyp_b2_p1/report.json"),
+    )
+    .expect("read research/benchmarks/2026-11-14_hyp_b2_p1/report.json");
+    let report = parse(&raw).expect("parse committed HYP-B2 report.json");
+    assert_eq!(report.at("ok"), &J::Bool(true));
+    assert_eq!(report.at("hypothesis"), &J::Str("HYP-B2".to_string()));
+    assert_eq!(report.at("zero_heap_allocations_verified"), &J::Bool(true));
+    assert_eq!(report.at("total_trials"), &J::Int(10_000));
+    let rows = report.at("grid_rows").arr();
+    assert!(!rows.is_empty());
+    for row in rows {
+        assert_eq!(row.at("verdict_mismatches"), &J::Int(0));
+        assert_eq!(row.at("witness_failures"), &J::Int(0));
+        assert_eq!(row.at("inc_alloc_calls"), &J::Int(0));
+        assert_eq!(row.at("inc_alloc_bytes"), &J::Int(0));
+    }
+    for row in report.at("woodbury_d0_updates").arr() {
+        assert_eq!(row.at("rref_failures"), &J::Int(0));
+        assert_eq!(row.at("solve_mismatches"), &J::Int(0));
+    }
+    for ctrl in report.at("adversarial_controls").arr() {
+        assert_eq!(ctrl.at("ok"), &J::Bool(true));
+    }
+}
