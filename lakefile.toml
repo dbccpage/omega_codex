@@ -333,6 +333,7 @@ roots = [
   "WitnessedDifference.AdaptiveQueryBudget",
   "WitnessedDifference.FiberMinimaxAcceptor",
   "WitnessedDifference.WolandFinalCandidate",
+  "WitnessedDifference.WolandAcceptanceSuccessor",
   "WitnessedDifference.SignedGraphBalance",
   "WitnessedDifference.InvolutionCancellation",
   "WitnessedDifference.DetectorAdmissionLemmas",

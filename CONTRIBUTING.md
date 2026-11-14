@@ -82,13 +82,12 @@ and review in PR #119.
 
 ## The discussion loop
 
-1. Codex presents one proposed slice with concrete statements and examples, source provenance, assumptions, dependencies, checks, and limits.
-2. The user reviews it and may discuss it with their friend.
-3. The user brings back corrections and an agreed direction.
-4. Codex implements that agreed slice, verifies it, and reports any gap between the proposal and the result.
-5. Review the result before choosing the next slice.
+1. Document each slice's concrete statements and examples, source provenance, assumptions, dependencies, checks, and limits.
+2. Implement and verify slices within the user's authorized objective, and report any gap between the intended and actual result.
+3. Ask the user when a slice changes the scope materially, requires an unresolved choice that changes the claim, or reaches an approval the user reserved. The user may discuss a slice with their friend and bring back corrections.
+4. Continue to the next in-scope slice after verification. Follow the user's instructions for commits, PRs, review, and merge.
 
-This is a working agreement from the user's instruction, not a claim that the current mathematics is final. A proposal can be revised or rejected without deleting its historical evidence. Cleanup or consolidation should be discussed as its own bounded change.
+Preserve the historical evidence when a proposal is revised or rejected. Keep cleanup or consolidation within its own authorized scope.
 
 ## Proposed first reconstruction slice
 

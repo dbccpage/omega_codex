@@ -3740,6 +3740,15 @@
         "WitnessedDifference.FiberMinimaxAcceptor"
       ],
       "receipt": "dag/derivations/06_wdp/woland_final_candidate/lean_receipts/woland_final_candidate_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WolandAcceptanceSuccessor",
+      "namespace": "WitnessedDifference.WolandAcceptanceSuccessor.",
+      "allowed_axioms": [],
+      "imports": [
+        "WitnessedDifference.WolandFinalCandidate"
+      ],
+      "receipt": "dag/derivations/06_wdp/woland_acceptance_successor/lean_receipts/woland_acceptance_successor_verification.json"
     }
   ]
 }
