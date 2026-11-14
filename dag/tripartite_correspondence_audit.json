@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 564 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 457 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 578 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 457 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 115 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 457 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 243 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 68 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,31 +21,31 @@
     ]
   },
   "summary": {
-    "total_nodes": 564,
+    "total_nodes": 578,
     "perfected_count": 457,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 101,
+    "non_perfected_count": 115,
     "bucket_counts": {
-      "DERIVED": 474,
-      "OWED": 80,
+      "DERIVED": 487,
+      "OWED": 81,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 472,
+      "lean_verified": 485,
       "lean_partial": 3,
-      "lean_missing": 89,
+      "lean_missing": 90,
       "checks_present": 475,
-      "checks_missing": 89,
+      "checks_missing": 103,
       "gated_nodes": 184,
       "gated_execution_verified": 40,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 243,
-      "prose_documented": 564,
+      "prose_documented": 578,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 474
     },
-    "lean_formalized_total_theorems": 9900,
-    "lean_formalized_total_modules": 357,
+    "lean_formalized_total_theorems": 9989,
+    "lean_formalized_total_modules": 370,
     "unique_rust_checks": 296,
     "nodes_with_rust_checks_count": 475,
     "rust_verified": true,
@@ -620,7 +620,21 @@
     "OWE-120",
     "DER-363",
     "OWE-119",
-    "OWE-121"
+    "OWE-121",
+    "DER-800",
+    "DER-801",
+    "DER-802",
+    "DER-803",
+    "DER-804",
+    "DER-805",
+    "DER-806",
+    "DER-807",
+    "DER-808",
+    "DER-809",
+    "DER-810",
+    "DER-811",
+    "DER-812",
+    "OWE-203"
   ],
   "nodes": [
     {
@@ -1253,7 +1267,7 @@
       "code": "S1-INHABITED-OFFDIAGONAL-PAIR",
       "bucket": "OWED",
       "layer": "0_HOST_AND_ADMISSIONS",
-      "title": "Inhabited Off-Diagonal Mark Witness (S1)",
+      "title": "Oriented Off-Diagonal Mark Witness (S1)",
       "status_detail": "SUPPLIED_HOST_ADMISSION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -41100,7 +41114,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "e112503aa40d3b2951e8d7b68d46cc049f1d792876fd77cec63ff8290c9b4521",
+            "code/rust/checks/checks_g03/src/validate.rs": "dafce6a18af037d8ebd28d15c06e05022ef87f3d1e009c2567da7c837ffb19d4",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41228,7 +41242,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "e112503aa40d3b2951e8d7b68d46cc049f1d792876fd77cec63ff8290c9b4521",
+            "code/rust/checks/checks_g03/src/validate.rs": "dafce6a18af037d8ebd28d15c06e05022ef87f3d1e009c2567da7c837ffb19d4",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41252,7 +41266,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "e112503aa40d3b2951e8d7b68d46cc049f1d792876fd77cec63ff8290c9b4521",
+            "code/rust/checks/checks_g03/src/validate.rs": "dafce6a18af037d8ebd28d15c06e05022ef87f3d1e009c2567da7c837ffb19d4",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41412,7 +41426,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "e112503aa40d3b2951e8d7b68d46cc049f1d792876fd77cec63ff8290c9b4521",
+            "code/rust/checks/checks_g03/src/validate.rs": "dafce6a18af037d8ebd28d15c06e05022ef87f3d1e009c2567da7c837ffb19d4",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -52972,9 +52986,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/codex_spine.md"
+            "docs/codex_spine.md",
+            "research/unnamed_structure/REGISTRATION.md"
           ],
           "research_map_refs": [
             "N03",
@@ -53062,15 +53077,13 @@
       "code": "SPINE-R1-UNORDERED-POINTING-EXTRACTION",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Pointing Extraction for an Unordered Single Pair",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-202). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-800."
       ],
       "facets": {
         "lean_4": {
@@ -53104,9 +53117,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "docs/codex_spine.md"
+            "docs/codex_spine.md",
+            "research/unnamed_structure/REGISTRATION.md"
           ],
           "research_map_refs": [
             "N03",
@@ -58777,6 +58791,1073 @@
           "S0_lean_core_host"
         ],
         "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-800",
+      "code": "U0-UNNAMED-STRUCTURE",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "A Free Single Orbit and the Price of Unordered Pointing",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C2.UnnamedStructure",
+          "source_file": "research/unnamed_structure/C2/UnnamedStructure.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json",
+          "receipt_verified": true,
+          "theorems_count": 15,
+          "theorems": [
+            "Unnamed.occurrence_forgets_labels",
+            "Unnamed.occurrence_iff_ends",
+            "Unnamed.relation_iff_ends",
+            "Unnamed.unique_occurrence",
+            "Unnamed.raw_maps_not_unique",
+            "Unnamed.unique_map_class",
+            "Unnamed.no_invariant_selection",
+            "Unnamed.orient_initial",
+            "Unnamed.oriented_iso_oneOcc",
+            "Unnamed.extraction_iff_binary_selection",
+            "Unnamed.binary_selection_implies_unique_choice",
+            "Unnamed.partner_supported",
+            "Unnamed.rehouse_partner",
+            "Unnamed.iso_bool",
+            "Unnamed.selection_orients"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C2/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05",
+            "N06"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-801",
+      "code": "U0-PRESENTATIONS",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Presentations of U0 and Equivariant Map Classes",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C2.Presentations",
+          "source_file": "research/unnamed_structure/C2/Presentations.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "Unnamed.Presentations.bool_graph_iff_s2",
+            "Unnamed.Presentations.free_single_orbit_is_involutive",
+            "Unnamed.Presentations.occurrence_independent",
+            "Unnamed.Presentations.occurrence_roundtrips",
+            "Unnamed.Presentations.maps_to_bool_iff_decidable"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C2/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N05",
+            "N06",
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-802",
+      "code": "U0-REBUILD",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "The Oriented Floor from a Selected End of U0",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C6.Rebuild",
+          "source_file": "research/unnamed_structure/C6/Rebuild.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "Unnamed.Rebuild.bool_orientation_is_d2",
+            "Unnamed.Rebuild.d2_initial_rebuilt",
+            "Unnamed.Rebuild.oriented_local_iff_decidable_eq",
+            "Unnamed.Rebuild.selection_rebuilds_local",
+            "Unnamed.Rebuild.ne_forced_rebuilt",
+            "Unnamed.Rebuild.bill_leaves_open_from_pair",
+            "Unnamed.Rebuild.floor_supply_iff_pair_embeds",
+            "Unnamed.Rebuild.floor_supply_iff_bool_embeds_rebuilt"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C6/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N04",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-803",
+      "code": "U0-ORIENTATION-PRICE",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "The Price of Per-Object Orientation in Prop",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C6.OrientationPrice",
+          "source_file": "research/unnamed_structure/C6/OrientationPrice.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "Unnamed.Rebuild.per_object_orientation_iff_unique_choice_bool"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C6/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05",
+            "N06"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-804",
+      "code": "U0-YARDSTICK",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "The Oriented Atom Test in the Declared Build Grammar",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C1.Yardstick",
+          "source_file": "research/unnamed_structure/C1/Yardstick.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json",
+          "receipt_verified": true,
+          "theorems_count": 15,
+          "theorems": [
+            "UnnamedStructure.C1.local_iff_initial",
+            "UnnamedStructure.C1.arbitrary_collapse",
+            "UnnamedStructure.C1.interpretation_preorder",
+            "UnnamedStructure.C1.build_invariants",
+            "UnnamedStructure.C1.grammar_does_not_collapse",
+            "UnnamedStructure.C1.oneOcc_nontrivial",
+            "UnnamedStructure.C1.oneOcc_not_atom",
+            "UnnamedStructure.C1.spareBill_rehousing",
+            "UnnamedStructure.C1.oneOcc_no_container",
+            "UnnamedStructure.C1.injection_adds_unoccupied",
+            "UnnamedStructure.C1.oneOcc_local",
+            "UnnamedStructure.C1.beginningBill_not_local",
+            "UnnamedStructure.C1.oneOcc_not_noOrder",
+            "UnnamedStructure.C1.oneOcc_reflective_bool",
+            "UnnamedStructure.C1.u0_scope"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C1/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N04",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-805",
+      "code": "U0-APART-FIRST",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Apartness-First Orbit, Tightness and Restricted Forcing",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C3.ApartFirst",
+          "source_file": "research/unnamed_structure/C3/ApartFirst.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "Unnamed.ApartFirst.same_equivalence",
+            "Unnamed.ApartFirst.same_can_fail_transitivity",
+            "Unnamed.ApartFirst.tight_pair_gives_ends",
+            "Unnamed.ApartFirst.single_orbit_apart",
+            "Unnamed.ApartFirst.observer_cotransitivity_price",
+            "Unnamed.ApartFirst.restricted_forcing_can_be_stronger",
+            "Unnamed.ApartFirst.relative_unique_map_class",
+            "Unnamed.ApartFirst.distinction_at_type_level"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C3/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N05",
+            "N06",
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-806",
+      "code": "U0-APARTNESS-FIBRES",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "A Cotransitive Apartness Pair Can Fail Tightness",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C3.ApartnessFibres",
+          "source_file": "research/unnamed_structure/C3/ApartnessFibres.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "Unnamed.ApartFirst.cotransitive_pair_can_fail_tightness"
+          ],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C3/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N05",
+            "N06"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-807",
+      "code": "U0-QUANTUM-FORK",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Half-Exchange and Coherence in Declared Carrier Models",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C4.QuantumFork",
+          "source_file": "research/unnamed_structure/C4/QuantumFork.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "Unnamed.QuantumFork.no_internal_half_exchange",
+            "Unnamed.QuantumFork.four_point_half_exchange",
+            "Unnamed.QuantumFork.half_exchange_needs_four",
+            "Unnamed.QuantumFork.antisymmetric_square",
+            "Unnamed.QuantumFork.scalar_half_exchange_requires_root",
+            "Unnamed.QuantumFork.scalar_half_exchange_of_root",
+            "Unnamed.QuantumFork.field_half_exchange_iff",
+            "Unnamed.QuantumFork.gaussian_half_exchange",
+            "Unnamed.QuantumFork.diagonal_retract",
+            "Unnamed.QuantumFork.sign_average_gives_retraction",
+            "Unnamed.QuantumFork.phase_lost",
+            "Unnamed.QuantumFork.no_full_recovery_from_retraction"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C4/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N05",
+            "N20",
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-808",
+      "code": "U0-HALF-EXCHANGE-EXTENSION",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C4.HalfExchangeExtension",
+          "source_file": "research/unnamed_structure/C4/HalfExchangeExtension.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "Unnamed.QuantumFork.half_exchange_on_four",
+            "Unnamed.QuantumFork.retraction_loses_imaginary_coherence"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C4/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N05",
+            "N20",
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-809",
+      "code": "U0-LOCAL-DIFFERENCE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Local Difference, Specker Obstruction and Two-Table Gluing",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C4.LocalDifference",
+          "source_file": "research/unnamed_structure/C4/LocalDifference.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "Unnamed.LocalDifference.classical_iff_glues",
+            "Unnamed.LocalDifference.one_context_recovers",
+            "Unnamed.LocalDifference.two_contexts_glue",
+            "Unnamed.LocalDifference.two_pair_presheaf_glues",
+            "Unnamed.LocalDifference.specker_no_section",
+            "Unnamed.LocalDifference.specker_no_nonnegative_extension",
+            "Unnamed.LocalDifference.two_binary_tables_glue"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C4/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-810",
+      "code": "U0-CONTEXTUAL-MODELS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "PR Support and Uniform Matching Marginals",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C4.ContextualModels",
+          "source_file": "research/unnamed_structure/C4/ContextualModels.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "Unnamed.LocalDifference.pr_table_support",
+            "Unnamed.LocalDifference.pr_table_matching_overlap",
+            "Unnamed.LocalDifference.pr_no_section",
+            "Unnamed.LocalDifference.triangle_can_glue",
+            "Unnamed.LocalDifference.pr_overlap_is_shared"
+          ],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C4/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-811",
+      "code": "U0-REFLECTIVE",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Host Presentations of U0 and the Reach Verdict Pair",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C5.Reflective",
+          "source_file": "research/unnamed_structure/C5/Reflective.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "Unnamed.Reflective.sum_models_pair",
+            "Unnamed.Reflective.inductive_models_pair",
+            "Unnamed.Reflective.prop_iso_iff_readout",
+            "Unnamed.Reflective.prop_readout_of_unique_choice",
+            "Unnamed.Reflective.checker_realizes_pair",
+            "Unnamed.Reflective.checker_distinguishes_inputs"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C5/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N06",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-812",
+      "code": "U0-REFLECTION-BRIDGES",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "The Proposition Readout Price and the Actual Reach Image",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "research.unnamed_structure.C5.ReflectionBridges",
+          "source_file": "research/unnamed_structure/C5/ReflectionBridges.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "Unnamed.Reflective.prop_readout_iff_unique_choice",
+            "Unnamed.Reflective.checker_image_iso",
+            "Unnamed.Reflective.checker_image_receives",
+            "Unnamed.Reflective.checker_encoded_verdicts"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md",
+            "research/unnamed_structure/C5/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N06",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-203",
+      "code": "R1-SUPPLIED-FREE-SINGLE-ORBIT",
+      "bucket": "OWED",
+      "layer": "0_HOST_AND_ADMISSIONS",
+      "title": "Supplied U0 Carrier and Free Single Orbit",
+      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Supplied host substrate admission (OWE-203). Functions as an admitted foundation rather than a derived theorem.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/unnamed_structure/REGISTRATION.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05",
+            "N06"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ],
+        "defines_admissions": [
+          "U0_free_single_orbit"
+        ],
         "open_bridge_dependencies": []
       }
     }

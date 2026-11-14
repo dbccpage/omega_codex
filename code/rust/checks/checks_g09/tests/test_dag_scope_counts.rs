@@ -109,7 +109,7 @@ fn claim_hygiene_scope() {
 fn readme_summary() {
     let f = load();
     f.expect(&f.readme, "`DERIVED` ({} nodes: {} `DER-*` and {} `TFQ-*`)", &["derived", "der", "tfq"]);
-    f.expect(&f.readme, "`lean4/`, {} theorems across {} modules with SHA-256", &["theorems", "modules"]);
+    f.expect(&f.readme, "Lean 4.33.0 ({} theorems across {} modules with SHA-256", &["theorems", "modules"]);
     f.expect(
         &f.readme,
         ": {} nodes ({} `DERIVED`, {} `OWED`, {} `IMAGINED`), {} edges \

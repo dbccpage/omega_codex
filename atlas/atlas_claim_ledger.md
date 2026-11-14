@@ -120,11 +120,11 @@ The dependent type theory of Lean 4.33.0 (types, functions, inductive types, equ
 
 <a id="owe-02"></a>
 
-## OWE-02 · Inhabited Off-Diagonal Mark Witness (S1)
+## OWE-02 · Oriented Off-Diagonal Mark Witness (S1)
 
 **OWED** · `SUPPLIED_HOST_ADMISSION` · Floor
 
-To instantiate a concrete mark from the initial inscription '&lt;&gt;', one must supply a type alpha, a binary relation R, and an inhabited off-diagonal witness (a, b) with R a b and a != b. An empty or singleton carrier admits no such witness.
+The original oriented construction from the inscription '&lt;&gt;' supplies a type alpha, a relation R and an off-diagonal related witness (a, b) with a != b. An empty or singleton carrier admits no such witness. The oriented comparison applies after selection in the U0 route (OWE-203, DER-802).
 
 - Admissions: `S1_off_diagonal_pair_witness`
 - Defines admissions: `S1_off_diagonal_pair_witness`
@@ -142,7 +142,7 @@ To instantiate a concrete mark from the initial inscription '&lt;&gt;', one must
 
 **OWED** · `SUPPLIED_HOST_ADMISSION` · Distinction
 
-Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions.
+Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions. The symmetry extension is specific to the oriented comparison. For R1’s U0, symmetry follows from the partner law (DER-800). The composition, retention and cost admissions concern later rungs.
 
 - Admissions: `S2_symmetric_closure`, `S3_endomorphism_composition`, `S4_retention_state_bit`, `S5_additive_cost_target`
 - Defines admissions: `S2_symmetric_closure`, `S3_endomorphism_composition`, `S4_retention_state_bit`, `S5_additive_cost_target`
@@ -1049,7 +1049,7 @@ In lean4/WitnessedDifference/Obstruction.lean, constructs the Classical.choice-f
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Floor
 
-OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the 1-element pre-bipartite carrier Unit (representing a single undifferentiated mark '&lt;&gt;'), no single binary relation rUU or indexed multi-channel family R : I -&gt; Unit -&gt; Unit -&gt; Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -&gt; Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission.
+OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the 1-element pre-bipartite carrier Unit (representing a single undifferentiated mark '&lt;&gt;'), no single binary relation rUU or indexed multi-channel family R : I -&gt; Unit -&gt; Unit -&gt; Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -&gt; Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection.
 
 - Admissions: `pg_r_gap_diamond_to_root_admission`
 - Defines admissions: `pg_r_gap_diamond_to_root_admission`
@@ -8253,7 +8253,7 @@ In lean4/WitnessedDifference/HornAbovePointConverse.lean (formal distinction onl
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Distinction
 
-OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then "priced" means "equivalent to the named principle" and nothing more.
+OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then "priced" means "equivalent to the named principle" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Whether UniqueChoice implies BinarySelection, or a model separates them, remains open.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
@@ -8277,11 +8277,11 @@ OWED: DER-401 shows, in Lean core, that two-ness (a pair a != b, equivalently an
 
 <a id="owe-202"></a>
 
-## OWE-202 · Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data
+## OWE-202 · Pointing Extraction for an Unordered Single Pair
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Floor
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Floor
 
-OWED: DER-402 prices the ordered case: producing the pointing (a, b) of a Prop-valued relation that holds exactly at (a, b) with a != b is equivalent to UniqueChoice, and costs nothing from a one-occurrence quiver or a Boolean table on an enumerated carrier. Not carried: the unordered case, where the relation holds exactly at (a, b) and (b, a); there the pair is determined only up to the exchange, and producing an ordered pair is a selection, not a unique choice. Discharge: a Lean statement of the price of the unordered extraction (for example as unique choice into the two-element quotient together with a selection principle), or a recorded obstruction.
+Discharged by DER-800 (extraction_iff_binary_selection). For each fixed carrier X, supplying a symmetric single-pair relation to a uniform extractor returns an ordered edge through the existence in Prop of a function from PairInput X to X × X. The schema over X is equivalent to BinarySelection. DER-402 retains the ordered UniqueChoice comparison. BinarySelection implies UniqueChoice, and OWE-200 records the open converse or separation question.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
@@ -9372,3 +9372,143 @@ Woland reports the first mismatched binding field. Current acceptance uses CHECK
 - [Written derivation](../dag/derivations/06_wdp/woland_first_binding_mismatch/README.md)
 - [Lean source](../lean4/WitnessedDifference/WolandFirstBindingMismatch.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_first_binding_mismatch/lean_receipts/woland_first_binding_mismatch_verification.json)
 - [Rust check](../code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json)
+
+<a id="der-800"></a>
+
+## DER-800 · A Free Single Orbit and the Price of Unordered Pointing
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+U0 supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C2/UnnamedStructure.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json).
+
+<a id="der-801"></a>
+
+## DER-801 · Presentations of U0 and Equivariant Map Classes
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+Freeness and coverage force the involution law. A supplied end and decidable carrier equality give explicit round trips between the orbit, the pair-label quotient and the full-support symmetric one-edge relation. Equivariant maps modulo postcomposition by the target partner form a singleton with decidable equality on the source. When the target class includes the Boolean orbit, existence of such a map class into it implies decidable equality of the source in Prop.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C2/Presentations.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json).
+
+<a id="der-802"></a>
+
+## DER-802 · The Oriented Floor from a Selected End of U0
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+Selecting an end gives the oriented relation from U0. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C6/Rebuild.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json).
+
+<a id="der-803"></a>
+
+## DER-803 · The Price of Per-Object Orientation in Prop
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+The proposition that each supplied U0 has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C6/OrientationPrice.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json).
+
+<a id="der-804"></a>
+
+## DER-804 · The Oriented Atom Test in the Declared Build Grammar
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+The eight-production Build grammar gives a non-collapsing interpretation preorder. In the comparison class of all predicates on PtdRel, the spare-place counterbill refutes atomhood for both tested oriented bills. A Boolean readout is part of the local bill equivalent to pointed initiality. Full support survives bijective re-housing, and injective enlargement can add an unoccupied place. A common grammar for comparing bills across signatures remains open.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C1/Yardstick.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json).
+
+<a id="der-805"></a>
+
+## DER-805 · Apartness-First Orbit, Tightness and Restricted Forcing
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+Cotransitivity gives transitivity of sameness defined as absence of apartness. Tightness supplies the bridge into host equality for recovering a partner presentation. The DER-90 observer cotransitivity schema has the WLEM price. A declared catalogue can strengthen what its listed models force, and the map-class result restricts to a catalogue. Unit and Empty also supply a pair of types at the next universe level. The host-former inventory remains open under OWE-201.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C3/ApartFirst.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json).
+
+<a id="der-806"></a>
+
+## DER-806 · A Cotransitive Apartness Pair Can Fail Tightness
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+A cotransitive apartness presentation of a single pair can have two host-distinct elements that are not apart, so the complement of apartness can identify more than host equality.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C3/ApartnessFibres.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json).
+
+<a id="der-807"></a>
+
+## DER-807 · Half-Exchange and Coherence in Declared Carrier Models
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+For the set-map square-root task, the carrier contains the two specified ends and the cost is its number of places. Four places are necessary. For two-by-two scalar matrices over a field in which 2 is invertible, a square root of the swap exists exactly when the field has a square root of minus one. The declared finite Hermitian model exhibits a distinction erased by diagonal readout. A physical regime selector remains open.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/QuantumFork.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json).
+
+<a id="der-808"></a>
+
+## DER-808 · Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+Every supplied U0 admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/HalfExchangeExtension.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json).
+
+<a id="der-809"></a>
+
+## DER-809 · Local Difference, Specker Obstruction and Two-Table Gluing
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+The presentation supplies a cover, restrictions to overlaps and compatible local supports. The declared Specker support model has no global section and its uniform tables lack a nonnegative global extension. Two nonnegative integer binary tables agreeing on their common singleton marginal admit an integer gluing.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/LocalDifference.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json).
+
+<a id="der-810"></a>
+
+## DER-810 · PR Support and Uniform Matching Marginals
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+The declared PR support model has no global section. The uniform two-cell tables induce matching singleton marginals on the actual overlaps. A general positivity-preserving translation from the Codex weighted models remains open.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/ContextualModels.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json).
+
+<a id="der-811"></a>
+
+## DER-811 · Host Presentations of U0 and the Reach Verdict Pair
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+The sum and option presentations use supplied constructor distinctions. The two-proposition presentation uses the supplied proposition subtype and its partner by negation. A separating Boolean readout exactly supplies the relevant equivariant isomorphism. The Reach checker realizes a verdict pair on its declared input words.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C5/Reflective.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json).
+
+<a id="der-812"></a>
+
+## DER-812 · The Proposition Readout Price and the Actual Reach Image
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+The Boolean readout of the two-proposition presentation is equivalent to UniqueChoiceBool. The actual verdict image of the Reach checker is equivariantly isomorphic to Bool, with explicit accepted and refused encoded inputs. Encoding and verifying the checker in its own rules and a host-general reflection theorem remain open.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C5/ReflectionBridges.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json).
+
+<a id="owe-203"></a>
+
+## OWE-203 · Supplied U0 Carrier and Free Single Orbit
+
+**OWED** · `SUPPLIED_HOST_ADMISSION` · Floor
+
+R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md).
