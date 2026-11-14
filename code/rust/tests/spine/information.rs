@@ -102,3 +102,6 @@ mod lggr_bool_key;
 
 #[path = "../../src/spine/information/lggr_carrier_kernel.rs"]
 mod lggr_carrier_kernel;
+
+#[path = "../../src/spine/information/lggr_global_failure.rs"]
+mod lggr_global_failure;

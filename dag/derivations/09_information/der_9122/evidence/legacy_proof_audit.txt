@@ -1,0 +1,4 @@
+'E18HistoricalReplay.sample_count_eq_global_pass_add_global_failure' depends on axioms: [propext, Quot.sound]
+'E18HistoricalReplay.global_failure_indicator_eq_ngd_add_lrgr' does not depend on any axioms
+'E18HistoricalReplay.global_failure_count_eq_ngd_add_lrgr' depends on axioms: [propext, Quot.sound]
+'E18HistoricalReplay.E18_global_failure_decomposition' depends on axioms: [propext, Quot.sound]

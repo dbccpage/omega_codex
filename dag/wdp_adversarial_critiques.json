@@ -4319,6 +4319,15 @@
       "missing_integration": "Integration: Verdict impossibility and the other I1-I7 claims remain separate source claims.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs."
+    },
+    "DER-9122": {
+      "soundness": "Author review; no independent reviewer asserted. Three source proof texts and root unchanged, with existing Omega arbitrary-list partition transported through exact predicate and count adapters.",
+      "prose_vs_code": "The count theorem includes empty lists. The preserved Python-compatible report rejects empty inputs, and its helper requires both NGD and LRGR witnesses although the strict inequality itself needs only LRGR.",
+      "boundaries_assumptions": "Supplied Boolean verdicts and occurrence lists, including repeats. No semantic evaluator adequacy, probability sampling claim or physical interpretation.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
+      "missing_integration": "Integration: Detector adequacy, blind-spot capacity and BSC-CERT remain separate source claims.",
+      "missing_e2e": "End-to-End: Remote-main integration and whole-publication reconciliation remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21595,6 +21604,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs."
+      ]
+    },
+    "DER-9122": {
+      "id": "DER-9122",
+      "code": "LGGR-I-E18-GLOBAL-FAILURE-PARTITION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E18: global-failure partition and exact source count transport",
+      "review_provenance": "Implementation author; no independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 14,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_global_failure.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs."
+      ],
+      "missing_integration_tests": [
+        "Semantic detector adequacy and BSC-CERT are not inferred from the Boolean partition."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs."
       ]
     }
   }

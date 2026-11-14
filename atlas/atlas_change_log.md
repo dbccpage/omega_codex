@@ -351,3 +351,7 @@ Added [DER-9120](atlas_claim_ledger.md#der-9120): all source statements, exact p
 ## 2026-11-14 — LGGR I E17 carrier-kernel quotient
 
 Added [DER-9121](atlas_claim_ledger.md#der-9121) on R2 with unchanged source proof texts, actual source/Omega quotient maps, faithful keys, induced readout factors, exhaustive finite Rust/Lean checks and preserved legacy checker references. Published files and earlier receipts remain unchanged; no LGGR deletion is enabled.
+
+## 2026-11-14 — LGGR I E18 global-failure partition
+
+Added [DER-9122](atlas_claim_ledger.md#der-9122) with unchanged source proofs, existing Omega count-proof reuse, exact source transport, empty-list and legacy API boundaries, exhaustive Rust/Lean checks and source-bound evidence. Published papers and historical receipts remain unchanged; LGGR deletion remains disabled.

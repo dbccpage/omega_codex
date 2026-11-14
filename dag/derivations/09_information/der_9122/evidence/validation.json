@@ -1,0 +1,105 @@
+{
+  "schema": "omega_codex.lggr_e18_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "5dcc0314ce8c46d7d2c73382cb40ea80226dd051",
+  "status": "LOCAL_SLICE_CHECKED_INTEGRATION_GATES_PENDING",
+  "scope": "E18: every list of supplied Boolean verdict triples has global-failure count equal to NGD count plus LRGR count. The three supporting source proof texts and published root are retained unchanged; the exact predicates and counters are identified with current Omega, and failures_eq_ngd_add_lrgr is reused through the existing E1/E2 count adapters. Pointwise classes are disjoint and cover exactly global failures. The strict inequality NGD < failures is equivalent to an LRGR occurrence; the legacy helper deliberately requires both NGD and LRGR occurrences. Fourteen active declarations: eight axiom-free and six using propext plus Quot.sound. Rust and actual Lean check all 37,449 Boolean lists of lengths 0..5 using the retained E6/E2 occurrence tables. Rust separately preserves the exact historical four-trace fixture and empty-input/both-witness refusals, checks duplicate occurrences and rejects inconsistent or overflowing supplied counts. The count theorem includes empty lists; the legacy report API does not. No evaluator adequacy, external truth classifier, physical result or complete publication migration is inferred. LGGR deletion remains disabled.",
+  "results": {
+    "lean_census": {
+      "theorems": 14,
+      "axiom_free_theorems": 8,
+      "propext_and_quot_sound": 6,
+      "actual_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 3,
+      "leaf_proof_terms_reused_verbatim": 3,
+      "root_delegation_retained": true,
+      "active_leaf_proof_terms_replaced": 0,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 4,
+      "axiom_free": 1,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9122/evidence/legacy_proof_audit.txt",
+      "active_registry": false,
+      "original_whole_paper_inventory_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "numerical_comparison": {
+      "ordered_lists": 37449,
+      "max_length": 5,
+      "alphabet_size": 8,
+      "supplied_count_records": 7776,
+      "corrupted_table_pairs_rejected": 20,
+      "actual_lean_execution": true,
+      "exact_legacy_fixture": true,
+      "empty_count_theorem_and_nonempty_api_checked_separately": true,
+      "both_witness_guard_preserved": true,
+      "tests_passed": 3,
+      "record": "dag/derivations/09_information/der_9122/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 16,
+      "original_compiles": true,
+      "recording_pending": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 427
+    },
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 559,
+      "bucket_counts": {
+        "DERIVED": 469,
+        "OWED": 80,
+        "IMAGINED": 10
+      },
+      "total_edges": 1790,
+      "requires_admission_edges": 683,
+      "lean_modules_verified": 352,
+      "total_lean_theorems": 9847,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 559,
+      "check_mode_passed": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9122/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted GitHub Actions (repository uses local gates)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; local-gate launcher unavailable in this workspace.",
+  "remote_import_semantics": "Remote branch verification will be recorded in LGGR after publication; this validation does not assert main integration.",
+  "repaired_attempts": [
+    "Atlas validation required HTML escaping of the strict-inequality symbol in its generated statement prefix. Escaped only the ledger display; theorem and DAG statements are unchanged."
+  ]
+}

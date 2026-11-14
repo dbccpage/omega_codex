@@ -1,0 +1,94 @@
+WitnessedDifference.LggrIGlobalFailure.Source.sample_count_eq_global_pass_add_global_failure : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  samples.length =
+    WitnessedDifference.LggrICountGap.Source.globalPassCount samples +
+      WitnessedDifference.LggrIGlobalFailure.Source.globalFailureCount samples
+'WitnessedDifference.LggrIGlobalFailure.Source.sample_count_eq_global_pass_add_global_failure' depends on axioms: [propext,
+ Quot.sound]
+WitnessedDifference.LggrIGlobalFailure.Source.global_failure_indicator_eq_ngd_add_lrgr : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  (if WitnessedDifference.LggrIGlobalFailure.Source.isGlobalFailureTriple t = true then 1 else 0) =
+    (if WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t = true then 1 else 0) +
+      if WitnessedDifference.LggrIGlobalFailure.Source.isLRGRTriple t = true then 1 else 0
+'WitnessedDifference.LggrIGlobalFailure.Source.global_failure_indicator_eq_ngd_add_lrgr' does not depend on any axioms
+WitnessedDifference.LggrIGlobalFailure.Source.global_failure_count_eq_ngd_add_lrgr : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIGlobalFailure.Source.globalFailureCount samples =
+    WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples +
+      WitnessedDifference.LggrIGlobalFailure.Source.lrgrCount samples
+'WitnessedDifference.LggrIGlobalFailure.Source.global_failure_count_eq_ngd_add_lrgr' depends on axioms: [propext,
+ Quot.sound]
+WitnessedDifference.LggrIGlobalFailure.E18_global_failure_decomposition : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIGlobalFailure.Source.globalFailureCount samples =
+    WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples +
+      WitnessedDifference.LggrIGlobalFailure.Source.lrgrCount samples
+'WitnessedDifference.LggrIGlobalFailure.E18_global_failure_decomposition' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIGlobalFailure.source_lrgr : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIGlobalFailure.Source.isLRGRTriple t =
+    WitnessedDifference.EvaluatorGluingDefect.lrgr (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+'WitnessedDifference.LggrIGlobalFailure.source_lrgr' does not depend on any axioms
+WitnessedDifference.LggrIGlobalFailure.source_failure : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIGlobalFailure.Source.isGlobalFailureTriple t =
+    WitnessedDifference.EvaluatorGluingDefect.gfail (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+'WitnessedDifference.LggrIGlobalFailure.source_failure' does not depend on any axioms
+WitnessedDifference.LggrIGlobalFailure.source_lrgr_count : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIGlobalFailure.Source.lrgrCount samples =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.lrgr
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega samples)
+'WitnessedDifference.LggrIGlobalFailure.source_lrgr_count' does not depend on any axioms
+WitnessedDifference.LggrIGlobalFailure.source_failure_count : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIGlobalFailure.Source.globalFailureCount samples =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gfail
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega samples)
+'WitnessedDifference.LggrIGlobalFailure.source_failure_count' does not depend on any axioms
+WitnessedDifference.LggrIGlobalFailure.source_partition_from_omega : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIGlobalFailure.Source.globalFailureCount samples =
+    WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples +
+      WitnessedDifference.LggrIGlobalFailure.Source.lrgrCount samples
+'WitnessedDifference.LggrIGlobalFailure.source_partition_from_omega' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIGlobalFailure.failure_iff_ngd_or_lrgr : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIGlobalFailure.Source.isGlobalFailureTriple t = true ↔
+    WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t = true ∨
+      WitnessedDifference.LggrIGlobalFailure.Source.isLRGRTriple t = true
+'WitnessedDifference.LggrIGlobalFailure.failure_iff_ngd_or_lrgr' does not depend on any axioms
+WitnessedDifference.LggrIGlobalFailure.failure_classes_disjoint : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  ¬(WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t = true ∧
+      WitnessedDifference.LggrIGlobalFailure.Source.isLRGRTriple t = true)
+'WitnessedDifference.LggrIGlobalFailure.failure_classes_disjoint' does not depend on any axioms
+WitnessedDifference.LggrIGlobalFailure.source_strict_gap : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples <
+      WitnessedDifference.LggrIGlobalFailure.Source.globalFailureCount samples ↔
+    ∃ t, t ∈ samples ∧ WitnessedDifference.LggrIGlobalFailure.Source.isLRGRTriple t = true
+'WitnessedDifference.LggrIGlobalFailure.source_strict_gap' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIGlobalFailure.source_guarded_strict_gap : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  ((∃ t, t ∈ samples ∧ WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t = true) ∧
+      ∃ t, t ∈ samples ∧ WitnessedDifference.LggrIGlobalFailure.Source.isLRGRTriple t = true) →
+    0 <
+        WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples ∧
+      WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples <
+        WitnessedDifference.LggrIGlobalFailure.Source.globalFailureCount samples
+'WitnessedDifference.LggrIGlobalFailure.source_guarded_strict_gap' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIGlobalFailure.empty_counts : WitnessedDifference.LggrIGlobalFailure.Source.globalFailureCount
+      [] =
+    0 ∧
+  WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple [] =
+      0 ∧
+    WitnessedDifference.LggrIGlobalFailure.Source.lrgrCount [] = 0
+'WitnessedDifference.LggrIGlobalFailure.empty_counts' does not depend on any axioms

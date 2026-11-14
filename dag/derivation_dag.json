@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 468 derived results (checked by 9833 constructive Lean 4.33.0 theorems across 351 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 469 derived results (checked by 9847 constructive Lean 4.33.0 theorems across 352 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 558-node derivation DAG is explicitly typed as DERIVED (468), OWED (80), or IMAGINED (10), all 9833 theorems across 351 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 559-node derivation DAG is explicitly typed as DERIVED (469), OWED (80), or IMAGINED (10), all 9847 theorems across 352 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 468,
+      "count": 469,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3582,6 +3582,16 @@
       "source": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
       "receipt": "dag/derivations/09_information/der_9121/evidence/lean.json",
       "theorems_checked": 26,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIGlobalFailure",
+      "source": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+      "receipt": "dag/derivations/09_information/der_9122/evidence/lean.json",
+      "theorems_checked": 14,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -39366,6 +39376,62 @@
           "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json"
         ]
       }
+    },
+    {
+      "id": "DER-9122",
+      "code": "LGGR-I-E18-GLOBAL-FAILURE-PARTITION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E18: global-failure partition and exact source count transport",
+      "statement": "E18: every list of supplied Boolean verdict triples has global-failure count equal to NGD count plus LRGR count. The three supporting source proof texts and published root are retained unchanged; the exact predicates and counters are identified with current Omega, and failures_eq_ngd_add_lrgr is reused through the existing E1/E2 count adapters. Pointwise classes are disjoint and cover exactly global failures. The strict inequality NGD < failures is equivalent to an LRGR occurrence; the legacy helper deliberately requires both NGD and LRGR occurrences. Fourteen active declarations: eight axiom-free and six using propext plus Quot.sound. Rust and actual Lean check all 37,449 Boolean lists of lengths 0..5 using the retained E6/E2 occurrence tables. Rust separately preserves the exact historical four-trace fixture and empty-input/both-witness refusals, checks duplicate occurrences and rejects inconsistent or overflowing supplied counts. The count theorem includes empty lists; the legacy report API does not. No evaluator adequacy, external truth classifier, physical result or complete publication migration is inferred. LGGR deletion remains disabled.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29",
+        "N30",
+        "N31",
+        "N32",
+        "N33"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "lean_module": "WitnessedDifference.LggrIGlobalFailure",
+        "receipt_json": "dag/derivations/09_information/der_9122/evidence/lean.json",
+        "lean_theorems": [
+          "sample_count_eq_global_pass_add_global_failure",
+          "global_failure_indicator_eq_ngd_add_lrgr",
+          "global_failure_count_eq_ngd_add_lrgr",
+          "E18_global_failure_decomposition",
+          "source_lrgr",
+          "source_failure",
+          "source_lrgr_count",
+          "source_failure_count",
+          "source_partition_from_omega",
+          "failure_iff_ngd_or_lrgr",
+          "failure_classes_disjoint",
+          "source_strict_gap",
+          "source_guarded_strict_gap",
+          "empty_counts"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_global_failure.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md",
+          "dag/derivations/09_information/der_9122/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9122/evidence/legacy_checker_reference.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -50084,6 +50150,30 @@
       "kind": "derives",
       "note": "Exact preserved source PrimitiveDifference construction and quotient declarations.",
       "to": "DER-9121"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean verdict triples, finite lists and occurrence counts.",
+      "to": "DER-9122"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list failure partition, positive-count witness criterion and strict-gap characterization.",
+      "to": "DER-9122"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Retained E1/E2 source definitions, triple map, predicate and count correspondence.",
+      "to": "DER-9122"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Retained E6 occurrence table and source counter definitions reused by the independent executable comparison.",
+      "to": "DER-9122"
     }
   ],
   "admissions_catalog": {

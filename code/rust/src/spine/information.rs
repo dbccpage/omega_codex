@@ -69,3 +69,5 @@ pub mod lggr_defect_kind;
 pub mod lggr_bool_key;
 
 pub mod lggr_carrier_kernel;
+
+pub mod lggr_global_failure;

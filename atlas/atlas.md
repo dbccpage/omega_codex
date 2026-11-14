@@ -2209,6 +2209,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9119 · LGGR I E15: exact defect-kind normal form and verdict reconstruction](atlas_claim_ledger.md#der-9119) | DERIVED | Information | Yes |
 | [DER-9120 · LGGR I E16: no Boolean key and the exact four-class diagnostic quotient](atlas_claim_ledger.md#der-9120) | DERIVED | Information | Yes |
 | [DER-9121 · LGGR I E17: exact carrier-kernel quotient and induced readout transport](atlas_claim_ledger.md#der-9121) | DERIVED | Distinction | Yes |
+| [DER-9122 · LGGR I E18: global-failure partition and exact source count transport](atlas_claim_ledger.md#der-9122) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2292,3 +2293,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E17: carrier-kernel quotient
 
 [DER-9121](atlas_claim_ledger.md#der-9121) belongs on rung R2: generic carrier equality, quotient class equality and induced readout transport follow through existing Omega zero-equivalence machinery. Exact source definitions, two source proof texts and both published E17 declarations are retained. Actual inverse quotient maps, faithful realized keys and unique readout factors are checked, including empty/singleton carriers and unused codomain values. Twenty-six declarations and exhaustive Rust/Lean comparison of 499 projections support the [derivation and evidence](../dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md). The legacy alias is a collision-relation statement; verdict impossibility remains I1.
+
+## LGGR Volume I E18: global-failure partition
+
+[DER-9122](atlas_claim_ledger.md#der-9122) connects the unchanged source count partition to existing Omega proofs through exact predicate/count adapters. Fourteen declarations and actual Rust/Lean checks on 37,449 ordered lists support the [derivation and evidence](../dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md). The empty-list theorem and the stricter historical report/helper API are recorded separately.
