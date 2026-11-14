@@ -63,6 +63,8 @@ The checkpoint now classifies 1,110 of 3,360 candidate blob pairs across 1,284 p
 
 The checkpoint now classifies 1,389 of 3,360 candidate blob pairs across 1,595 path pairs. The remaining 1,971 await adjudication. The [latest source comparison batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#finite-probe-acquisition-certification-panels-and-genesis-replay) records the scoped four-point probe acquisition and primitive passage checks.
 
+The checkpoint now classifies 1,790 of 3,360 candidate blob pairs across 2,006 path pairs. The remaining 1,570 await adjudication. The [latest source comparison batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#learning-proposals-immune-checks-and-provisional-custody) records learning proposal, immune gate and provisional custody comparisons, including a scoped Rust replay.
+
 ## Woland final-candidate verdict
 
 [DER-367](atlas_claim_ledger.md#der-367) registers the two-state Woland result from [PR #120](https://github.com/dbccpage/omega_codex/pull/120). Its Lean and Rust receipts bind the four axiom-free theorems and the four fixture cases. The Atlas and ledger cover 535 nodes.
