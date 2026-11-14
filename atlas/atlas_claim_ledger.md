@@ -9534,3 +9534,7 @@ For supplied field-valued C and D differentiable at a with derivatives c and d, 
 
 - [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/ActivationScore.lean), [receipt](../dag/derivations/09_information/der_9126/evidence/lean.json).
 - Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
+
+### 2026-11-14 — F2 remote correspondence and preservation
+
+[DER-9125 and DER-9126 correspondence](../dag/derivations/09_information/f2_reconciliation/README.md) is verified at merged main e544387c: both Lean receipts and five enabled Rust/Lean checks pass. The real-valued specialization and the original helper fixture/tolerance port remain open. Concurrent PR #167 is draft due to identifier collisions; both alternative branches and all published sources are preserved. This is not a complete F2 import or deletion clearance.

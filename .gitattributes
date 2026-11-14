@@ -121,3 +121,6 @@ dag/derivations/09_information/der_9125/evidence/** -text
 dag/derivations/09_information/der_9126/evidence/** -text
 dag/derivations/09_information/der_9125/evidence/theorem_types.txt whitespace=cr-at-eol
 dag/derivations/09_information/der_9126/evidence/theorem_types.txt whitespace=cr-at-eol
+
+# Preserve fresh F2 reconciliation execution output.
+dag/derivations/09_information/f2_reconciliation/*_execution.txt -text -whitespace

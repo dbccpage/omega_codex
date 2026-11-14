@@ -427,3 +427,7 @@ R1 starts with the supplied free single orbit in [OWE-203](atlas_claim_ledger.md
 ## 2026-11-14 — F2 local-calculus reconstruction
 
 Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits, derivative product rule and necessary interior activation balance, with rational examples and counterexamples. The archived F2 source and previous evidence remain unchanged. Complete real-valued F2 import and LGGR deletion eligibility remain false. See the [slice report](../dag/derivations/09_information/f2_local_calculus.md).
+
+### 2026-11-14 — F2 remote correspondence and preservation
+
+[DER-9125 and DER-9126 correspondence](../dag/derivations/09_information/f2_reconciliation/README.md) is verified at merged main e544387c: both Lean receipts and five enabled Rust/Lean checks pass. The real-valued specialization and the original helper fixture/tolerance port remain open. Concurrent PR #167 is draft due to identifier collisions; both alternative branches and all published sources are preserved. This is not a complete F2 import or deletion clearance.

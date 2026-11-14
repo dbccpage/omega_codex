@@ -105,3 +105,7 @@ review. The integration preserves both U0 and F2, and regenerates the combined
 census (580 nodes, 10,048 theorems, 372 modules). Original proof, custody and
 validation receipts remain historical records; the new review supplements them.
 The real-valued specialization remains open. No next F2 slice is implemented.
+
+## LGGR correspondence refresh
+
+[The source-to-remote reconciliation](f2_reconciliation/README.md) verifies the merged import at e544387c, replays both receipts and the enabled Rust/Lean suite, and records the remaining real-host and original-helper gaps. It also preserves the exact alternative branches from the concurrent PR #167 work without assigning their colliding IDs to current main. Complete import and LGGR deletion remain disabled.

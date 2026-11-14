@@ -2336,3 +2336,7 @@ Omega's existing rational quotient now carries the standard constructive field a
 ## LGGR Volume I F2: local calculus
 
 [DER-9125](atlas_claim_ledger.md#der-9125) proves epsilon–delta limit laws, the product rule and the necessary interior-maximum condition over a supplied decidably ordered field. [DER-9126](atlas_claim_ledger.md#der-9126) applies them to C(1-D), retains the integer algebraic baseline, and supplies rational examples and hypothesis counterexamples. The [derivation](../dag/derivations/09_information/f2_local_calculus.md) distinguishes this analytic progress from the still-open literal real-valued specialization. Compiler and hardware work remains parked.
+
+### 2026-11-14 — F2 remote correspondence and preservation
+
+[DER-9125 and DER-9126 correspondence](../dag/derivations/09_information/f2_reconciliation/README.md) is verified at merged main e544387c: both Lean receipts and five enabled Rust/Lean checks pass. The real-valued specialization and the original helper fixture/tolerance port remain open. Concurrent PR #167 is draft due to identifier collisions; both alternative branches and all published sources are preserved. This is not a complete F2 import or deletion clearance.
