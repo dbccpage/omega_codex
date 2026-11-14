@@ -17,7 +17,7 @@ lean_theorems:
   - "feasibility_iff"
   - "same_rational_prices"
 rust_oracle: "NONE_YET"
-rust_oracle_gap: "Local Rust targets check Lean artifacts. The archived Anomalon finite comparison is external evidence pending acceptance for OBL-04."
+rust_oracle_gap: "OBL-04 is closed for the declared finite scope by Anomalon's external comparison. The local Rust targets check Lean artifacts."
 test_tiers:
   unit: "code/rust/checks/checks_g09/tests/priced_observation_digests.rs"
   integration: "code/rust/checks/checks_g09/tests/priced_observation_digests.rs"
@@ -110,7 +110,7 @@ the registered claim.
 
 ### External OBL-04 execution record
 
-The [archived record](der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) is a byte-for-byte copy of
+The [record archived in PR #97](der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) is a byte-for-byte copy of
 Anomalon's [original execution record](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/evidence/observation_cost_pilot.obl04_record.json)
 at commit `063b897e8bd41368c808b0ea7af3033c87079144`. The Git blob is
 `68208a43374f4b8aaf5dc14ce17734a5529f4580`. The SHA-256 is
@@ -139,10 +139,19 @@ binds the record in Anomalon.
 The record reports 376,306 comparisons, zero disagreements and no extra Lean
 output rows. It records fixed-suite and infeasibility checks, adaptive rows
 where evaluated, and Rust verifier acceptance of certificates built from the
-Lean rows. Rejection of arbitrary incorrect certificates and agreement outside
-these families remain open. This deposit records the historical execution.
-Acceptance of the external record for OBL-04 remains open. The local Rust
-evidence classification continues to describe the Codex artifact checks.
+Lean rows.
+
+The pinned Anomalon report records four failed solver mutations inside F.
+Changing the tie-break caused 153,938 disagreements, replacing max by min
+at the worst child caused 139,322, replacing max by min at the global
+value caused 158,143, and an off-by-one in unresolved pairs caused
+134,305. The restored solver passed with zero disagreements.
+[Pinned Anomalon mutation report](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md#mutations-each-inside-f-each-failed-by-name-and-passed-when-reverted)
+
+The execution record and mutation results discharge OBL-04 for the declared
+families and witnesses. The Fano witness covers fixed suites only. Agreement
+outside those cases and rejection of arbitrary incorrect certificates remain
+open. The local Rust evidence classification describes the Codex artifact checks.
 
 ## §4. Falsification Criteria / Negative Controls
 

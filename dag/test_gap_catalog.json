@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 534 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T04:41:18.855876+00:00",
+  "generated_at": "2026-11-14T04:59:23.562886+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -32694,36 +32694,36 @@
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality.",
-        "prose_vs_code": "The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search.",
-        "boundaries_and_assumptions": "OBL-04 is the remaining independent comparison over the declared finite family. The chord specialization has separate bounded computational evidence."
+        "prose_vs_code": "The local Rust targets check Lean artifacts. The archived Anomalon run compares the Rust solver against Lean on the declared finite families.",
+        "boundaries_and_assumptions": "OBL-04 is closed for the declared finite families and witnesses. The Fano witness covers fixed suites only."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "The checks validate Lean artifacts. Independent executable verification of the result remains open.",
+        "mechanization_assessment": "The checks registered in Codex validate Lean artifacts. The DAG records the separate correspondence evidence and its scope.",
         "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: The finite exact Bellman result assumes deterministic measurements on a fixed state with supplied nonnegative prices and exact label equality....",
-        "Prose vs code gap: The Rust digest and mutation targets check Lean artifacts. Their success does not execute an independent generic policy search....",
+        "Prose vs code gap: The local Rust targets check Lean artifacts. The archived Anomalon run compares the Rust solver against Lean on the declared finite families....",
         "Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Rust numerical check or executable calculation.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] (1) The independent Rust family oracle remains open under OBL-04.",
+        "[Adversary 1 - Formal Soundness] (1) Exercise the solver at its state and instrument caps for evidence beyond OBL-04.",
         "[Adversary 2 - Mechanization] The current Rust targets bind statement digests and reject selected Lean mutations."
       ],
       "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] (1) Compare an independently computed family of fixed and adaptive minima with the Lean outputs.",
-        "[Adversary 2 - Mechanization] No independent family execution receipt is registered for this node."
+        "[Adversary 1 - Formal Soundness] (1) Extend the Fano comparison to adaptive Bellman rows if that scope is added.",
+        "[Adversary 2 - Mechanization] The archived comparison covers the pinned solver. Later solver revisions would need their own correspondence run."
       ],
       "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] (1) Reproduce the declared finite family with explicit state, measurement and price limits.",
+        "[Adversary 1 - Formal Soundness] (1) A future correspondence run can cover larger instances beyond the declared families.",
         "[Adversary 2 - Mechanization] The two-state chord replay is recorded under the specialization."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] (1) The existing Lean mutation suite checks selected changes; any new Rust oracle will need its own controls.",
-        "[Adversary 2 - Mechanization] An independent generic oracle should exercise infeasibility as well as finite optima."
+        "[Adversary 1 - Formal Soundness] (1) Exercise malformed and incorrect certificate rejection separately from solver correspondence.",
+        "[Adversary 2 - Mechanization] Certificate rejection requires separate negative controls beyond the published solver mutations."
       ],
       "existing_tests_execution_evidence": [
         {
