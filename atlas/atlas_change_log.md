@@ -129,6 +129,8 @@ The [scholarly metadata audit](../dag/derivations/architecture_review/2026-11-13
 
 The [bound LGGR allocation verdict](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#a-bound-verdict-for-one-lggr-allocation-task) checks 432 observation values and adds the explicit counterexample for a flipped answer with matching receipt fields.
 
+The [authenticated allocation replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#authenticated-process-observations-for-the-allocation-task) adds 54 actual checker executions and demonstrates both authenticated exact and authenticated faulty results under their respective fixture contracts.
+
 ## Woland verdict from the selected recheck
 
 [DER-371](atlas_claim_ledger.md#der-371) connects historical replay selection to the verdict for the effective acceptance. The seven Lean theorems and seven Rust tests have source-bound receipts. The Atlas and ledger cover 539 nodes.

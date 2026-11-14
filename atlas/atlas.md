@@ -36,6 +36,8 @@ The [foundations-first review](../dag/derivations/architecture_review/2026-11-13
 
 [The bound LGGR allocation verdict](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#a-bound-verdict-for-one-lggr-allocation-task) checks the task’s 27 worlds and proves that an honest four-unit read yields the frozen target. The result records observation honesty as a premise of the Woland verdict correspondence.
 
+[The authenticated allocation replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#authenticated-process-observations-for-the-allocation-task) distinguishes a signature-bound checker execution from correctness of the admitted checker. It verifies the exact four-unit read on all 27 frozen worlds.
+
 ## The story in brief
 
 **1. The Floor.** Two-ness is still supplied. Within three explicitly declared comparison classes, maps and the listed host type formers do not create the required supply [DER-401]; a host-wide assertion remains open [OWE-201]. Extracting the pointing of a single-edge relation as data has a unique-choice price, while a one-occurrence quiver or enumerated Boolean table supplies it directly [DER-402]. The unordered symmetric-pair version remains open [OWE-202]. See [Chapter 1](#chapter-1).

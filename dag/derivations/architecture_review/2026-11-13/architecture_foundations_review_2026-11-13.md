@@ -3304,6 +3304,473 @@ print(json.dumps({"pinned_world_rows":len(rows),"pinned_menu_rows":len(menu),"ob
 
 </details>
 
+### Authenticated process observations for the allocation task
+
+[read] The pinned Woland process gate checks an expected task, run, action, candidate, checker, source, command and executable. It binds signed evidence to the process record and checks the recorded output bytes against their digests. The pinned EIS verifier admits the signature against the supplied key policy and time window. The gate treats direct child exit zero as successful process completion and records a separate diagnostic witness with no authority effect. [Expected process bindings](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/process_observation.rs#L139) [Attestation verification](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_epistemic_immune_system/src/authenticated.rs#L353) [Process witness](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/process_observation.rs#L249)
+
+[ran] For the same frozen allocation task, a scratch observer launched the pinned LGGR gateway in a fresh direct child for each admitted world. Each run read `K03` for four units and confirmed that the gateway refused a repeated read without further charge. The observer hashed the actual frozen file map, checker sources and executable, captured the streams and signed the record under a public fixture key. The pinned Rust `PFP-15-JEREMY` gate claimed process completion on all 27 exact runs. A separate adapter decoded the hash-bound stdout and matched all 27 target verdicts. In particular, 15 child processes exited zero while emitting a correctly decoded task-level rejection. [Pinned gateway](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L24) [Prior mathematical correspondence](#a-bound-verdict-for-one-lggr-allocation-task) [Receipt](evidence/woland_signed_allocation/receipt.json)
+
+[ran] The gate refused modified output with the original signature, a different candidate, a different action, a signature from a different key and an expired statement, for 135 refusals. Another 27 actual checker processes deliberately inverted their output. The exact-command binding refused those 27 records. When the host instead expected the explicitly faulty command, its signed process observations passed all 27 checks and the same decoder returned all 27 wrong target verdicts. The check evaluated the exact captured bytes through the pinned Woland and EIS modules. The fixture provided the observer, policy, clock input and process environment. No production policy or isolation was exercised. [Receipt](evidence/woland_signed_allocation/receipt.json)
+
+[inferred] Use authenticated captured stdout as the observed value only after its semantic checker and decoder have been checked for the task. For this example, the current bound `K03` observation and the earlier adequacy proof supply different premises of the verdict correspondence. Production still needs the configured observer, scoped key policy, real grant and a host route that consumes the decoded result. [Pinned process scope](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/process_observation.rs#L249)
+
+The receipt identifies the prior native scratch package and its source manifest. Place the Rust listing at `src/bin/signed_allocation.rs` there, export the three pinned LGGR source files under their original paths, and decompress the registered development corpus. Build the native binary offline and pass the Python interpreter, child listing, LGGR export directory, corpus and prior Rust result JSON as five positional arguments. The prior Rust result is the `results` object in the allocation receipt.
+
+<details>
+<summary>Scratch observation replay source</summary>
+
+```rust
+#![allow(dead_code)]
+extern crate self as omega_epistemic_immune_system;
+extern crate self as omega_symbol_game_runtime;
+extern crate self as omega_types;
+#[path = "../../pinned/omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs"]
+mod admission;
+#[path = "../../pinned/omega_engine/crates_rs/omega_epistemic_immune_system/src/authenticated.rs"]
+mod authenticated;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/evidence.rs"]
+mod evidence;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/evidence_parse.rs"]
+mod evidence_parse;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/exact.rs"]
+mod exact;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/intergates.rs"]
+mod intergates;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/jcs.rs"]
+mod jcs;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/labeled.rs"]
+mod labeled;
+#[path = "../../pinned/omega_engine/crates_rs/omega_symbol_game_runtime/src/lean_verify.rs"]
+mod lean_verify;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/model_json.rs"]
+mod model_json;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs"]
+mod native_gate_summary;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/primary_gates.rs"]
+mod primary_gates;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/python_alnum_v1.rs"]
+mod python_alnum_v1;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/python_case_v1.rs"]
+mod python_case_v1;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/python_unicode.rs"]
+mod python_unicode;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/python_unicode_v1.rs"]
+mod python_unicode_v1;
+#[path = "../../pinned/omega_engine/crates_rs/omega_symbol_game_runtime/src/refusal.rs"]
+mod refusal;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/stage/exact.rs"]
+mod stage_exact;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/wire_json.rs"]
+mod wire_json;
+include!("../eis_refusal.rs");
+mod stage {
+    pub mod exact {
+        pub use crate::stage_exact::*;
+    }
+    pub mod ports {
+        pub use crate::refusal::Refusal;
+    }
+    pub mod packets {
+        include!("../challenge_kinds.rs");
+    }
+}
+
+use authenticated::{
+    bytes_digest, Attestation, Binding, Purpose, SignedEvidence, TrustPolicy, TrustedKey,
+};
+use ed25519_dalek::{Signer, SigningKey};
+use serde::Deserialize;
+use serde_json::{json, Value};
+use std::{
+    collections::BTreeMap,
+    env, fs,
+    path::Path,
+    process::Command,
+    time::{SystemTime, UNIX_EPOCH},
+};
+
+const GATE_ID: &str = "PFP-15-JEREMY";
+const ISSUER: &str = "allocation-fixture-observer";
+const TRUST_DOMAIN: &str = "allocation-fixture-only";
+
+fn wall_ms() -> u64 {
+    SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .unwrap()
+        .as_millis()
+        .try_into()
+        .unwrap()
+}
+
+fn blob(value: &Value) -> Vec<u8> {
+    serde_json::to_vec(value).unwrap()
+}
+
+fn trust(key: &SigningKey, observer: &str, now: u64) -> TrustPolicy {
+    TrustPolicy {
+        schema_version: authenticated::POLICY_SCHEMA.into(),
+        trust_domain: TRUST_DOMAIN.into(),
+        keys: vec![TrustedKey {
+            issuer: ISSUER.into(),
+            key_id: "fixture-ed25519".into(),
+            public_key_hex: hex::encode(key.verifying_key().to_bytes()),
+            purposes: vec![Purpose::Observation],
+            scopes: vec![authenticated::HOST_PROCESS_SCOPE.into()],
+            not_before: now - 10,
+            not_after: now + 30,
+            max_lifetime_seconds: 20,
+            revoked: false,
+            observer_source_digest: Some(observer.into()),
+        }],
+    }
+}
+
+fn sign(
+    record: &Value,
+    policy: &TrustPolicy,
+    rule: &str,
+    key: &SigningKey,
+    now: u64,
+) -> SignedEvidence {
+    let raw = blob(record);
+    let subject = bytes_digest(&raw);
+    let context = blob(&json!([
+        record["run_id"],
+        record["task_id"],
+        record["action_id"],
+        record["source_digest"],
+        record["candidate_sha256"],
+        record["checker_id"],
+        record["requested_argv"],
+        record["checker_source_paths"],
+        record["artifacts"]
+    ]));
+    let observed = blob(&json!({
+        "schema_version":"omega.eis.observed-evidence.v1", "observer_id":ISSUER, "run_id":record["run_id"],
+        "subject_digest":subject, "source_digest":record["observer_source_digest"],
+        "outcome":authenticated::PROCESS_OBSERVED
+    }));
+    let mut attestation = Attestation {
+        schema_version: authenticated::SCHEMA.into(),
+        trust_domain: policy.trust_domain.clone(),
+        purpose: Purpose::Observation,
+        issuer: ISSUER.into(),
+        key_id: "fixture-ed25519".into(),
+        event_id: record["action_id"].as_str().unwrap().into(),
+        binding: Binding {
+            spec_id: GATE_ID.into(),
+            scope: authenticated::HOST_PROCESS_SCOPE.into(),
+            rule_digest: rule.into(),
+            source_digest: record["source_digest"].as_str().unwrap().into(),
+            subject_digest: subject,
+            context_digest: bytes_digest(&context),
+        },
+        issued_at: now,
+        expires_at: now + 10,
+        outcome: authenticated::PROCESS_OBSERVED.into(),
+        previous_event: None,
+        evidence_digest: bytes_digest(&observed),
+        signature_hex: String::new(),
+    };
+    attestation.signature_hex =
+        hex::encode(key.sign(&attestation.signing_bytes().unwrap()).to_bytes());
+    SignedEvidence {
+        attestation,
+        evidence_hex: hex::encode(observed),
+    }
+}
+
+fn evaluate(
+    record: &Value,
+    expected: &Value,
+    policy: &TrustPolicy,
+    signed: &SignedEvidence,
+    now: u64,
+) -> Value {
+    primary_gates::evaluate(
+        GATE_ID,
+        &json!({
+            "process_profile": authenticated::HOST_PROCESS_SCOPE,
+            "process_observation": {"record_hex":hex::encode(blob(record)),"signed":signed},
+            "process_expected":expected, "process_trust_policy":policy, "now":now
+        }),
+        &[],
+    )
+    .unwrap()
+}
+
+struct ChildCommand {
+    executable: String,
+    executable_sha: String,
+    script: String,
+    path_bindings: Vec<(String, String)>,
+    observer: String,
+    candidate: String,
+    export: String,
+    corpus: String,
+}
+
+impl ChildCommand {
+    fn run(&self, ordinal: usize, mode: &str) -> (Value, Value) {
+        let render = |kind: &str| format!("allocation-local-{ordinal}-{kind}-{mode}");
+        let argv = vec![
+            self.executable.clone(),
+            "-I".into(),
+            "-B".into(),
+            self.script.clone(),
+            self.export.clone(),
+            self.corpus.clone(),
+            ordinal.to_string(),
+            mode.into(),
+        ];
+        let expected = json!({
+            "run_id":render("run"),"task_id":"allocation/H1/clean/49","action_id":render("read"),
+            "source_digest":bytes_digest(&blob(&json!(self.path_bindings))),
+            "candidate_sha256":self.candidate,"checker_id":"K03",
+            "requested_argv":argv,"argv":argv,
+            "executable_path":self.executable,"executable_sha256":self.executable_sha,
+            "checker_source_paths":self.path_bindings,"artifacts":[],
+            "observer_source_digest":self.observer
+        });
+        let mut child = Command::new(&self.executable);
+        child.env_clear().args(&argv[1..]);
+        for name in ["SystemRoot", "WINDIR"] {
+            if let Some(value) = env::var_os(name) {
+                child.env(name, value);
+            }
+        }
+        let started = wall_ms();
+        let output = child.output().unwrap();
+        let completed = wall_ms();
+        assert!(
+            output.status.success(),
+            "{}",
+            String::from_utf8_lossy(&output.stderr)
+        );
+        assert!(output.stderr.is_empty());
+        let mut record = expected.clone();
+        record.as_object_mut().unwrap().extend(json!({
+            "schema_version":authenticated::HOST_PROCESS_SCOPE, "authority_effect":"None",
+            "stdout_hex":hex::encode(&output.stdout),"stdout_sha256":bytes_digest(&output.stdout),
+            "stderr_hex":hex::encode(&output.stderr),"stderr_sha256":bytes_digest(&output.stderr),
+            "exit_code":0,"direct_child_completed":true,"shell":false,
+            "started_at_ms":started,"completed_at_ms":completed
+        }).as_object().unwrap().clone());
+        (record, expected)
+    }
+}
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct Reply {
+    check: String,
+    charged: u64,
+    answer: String,
+}
+
+fn decode(record: &Value, process_gate: &Value) -> Option<bool> {
+    let raw = hex::decode(record["stdout_hex"].as_str()?).ok()?;
+    if process_gate["status"] != "PASS"
+        || process_gate["witness"]["stdout_sha256"] != bytes_digest(&raw)
+    {
+        return None;
+    }
+    let reply: Reply = serde_json::from_slice(&raw).ok()?;
+    if reply.check != "K03" || reply.charged != 4 {
+        return None;
+    }
+    match reply.answer.as_str() {
+        "pass" => Some(true),
+        "fail" => Some(false),
+        _ => None,
+    }
+}
+
+fn main() {
+    let args: Vec<_> = env::args().skip(1).collect();
+    let [exe, script, export, corpus, baseline] = args.as_slice() else {
+        panic!("expected five inputs");
+    };
+    let prior: Value = serde_json::from_slice(&fs::read(baseline).unwrap()).unwrap();
+    let corpus_bytes = fs::read(corpus).unwrap();
+    let fixture = std::str::from_utf8(&corpus_bytes)
+        .unwrap()
+        .lines()
+        .map(|line| serde_json::from_str::<Value>(line).unwrap())
+        .find(|row| row["label"] == "allocation/H1/clean/49")
+        .unwrap();
+    assert_eq!(
+        bytes_digest(&blob(&fixture["files"])),
+        format!(
+            "sha256:{}",
+            prior["candidate_manifest_sha256"].as_str().unwrap()
+        )
+    );
+
+    let mut paths: Vec<_> = [
+        script.clone(),
+        Path::new(export)
+            .join("code/operations/swarm/domain.py")
+            .to_string_lossy()
+            .into_owned(),
+        Path::new(export)
+            .join("code/operations/swarm/evidence_access.py")
+            .to_string_lossy()
+            .into_owned(),
+        Path::new(export)
+            .join("code/operations/swarm/__init__.py")
+            .to_string_lossy()
+            .into_owned(),
+        corpus.clone(),
+    ]
+    .into_iter()
+    .map(|p| {
+        let hash = bytes_digest(&fs::read(&p).unwrap());
+        (p, hash)
+    })
+    .collect();
+    paths.sort();
+    let binding = ChildCommand {
+        executable: exe.clone(),
+        executable_sha: bytes_digest(&fs::read(exe).unwrap()),
+        script: script.clone(),
+        path_bindings: paths,
+        observer: bytes_digest(include_bytes!("signed_allocation.rs")),
+        candidate: format!(
+            "sha256:{}",
+            prior["candidate_manifest_sha256"].as_str().unwrap()
+        ),
+        export: export.clone(),
+        corpus: corpus.clone(),
+    };
+    let desc = primary_gates::describe();
+    let rule = desc["gates"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|g| g["gate_id"] == GATE_ID)
+        .unwrap()["specification_sha256"]
+        .as_str()
+        .unwrap();
+    let fixture_key = SigningKey::from_bytes(&[19; 32]);
+    let other_key = SigningKey::from_bytes(&[23; 32]);
+    let truth = prior["truth_table"].as_array().unwrap();
+    let mut controls = BTreeMap::new();
+    let mut results = Vec::new();
+    for (ordinal, row) in truth.iter().enumerate() {
+        let target = row["target"].as_bool().unwrap();
+        let (record, expected) = binding.run(ordinal, "exact");
+        let now = wall_ms() / 1000;
+        let policy = trust(&fixture_key, &binding.observer, now);
+        let signed = sign(&record, &policy, rule, &fixture_key, now);
+        let good = evaluate(&record, &expected, &policy, &signed, now);
+        assert_eq!(good["status"], "PASS", "{good}");
+        assert_eq!(decode(&record, &good), Some(target));
+        assert_eq!(good["authority_effect"], "None");
+        assert_eq!(good["witness"]["sandbox_verified"], false);
+
+        let mut changed = record.clone();
+        let altered =
+            blob(&json!({"check":"K03","charged":4,"answer":if target {"fail"} else {"pass"}}));
+        changed["stdout_hex"] = json!(hex::encode(&altered));
+        changed["stdout_sha256"] = json!(bytes_digest(&altered));
+        let mut stale = expected.clone();
+        stale["candidate_sha256"] = json!(bytes_digest(b"other candidate"));
+        let mut next_action = expected.clone();
+        next_action["action_id"] = json!(format!("other action {ordinal}"));
+        let untrusted = sign(&record, &policy, rule, &other_key, now);
+        for (name, verdict, refusal) in [
+            (
+                "changed_output",
+                evaluate(&changed, &expected, &policy, &signed, now),
+                "PROCESS_OBSERVATION_BINDING_MISMATCH",
+            ),
+            (
+                "stale_candidate",
+                evaluate(&record, &stale, &policy, &signed, now),
+                "PROCESS_OBSERVATION_BINDING_MISMATCH",
+            ),
+            (
+                "other_action",
+                evaluate(&record, &next_action, &policy, &signed, now),
+                "PROCESS_OBSERVATION_BINDING_MISMATCH",
+            ),
+            (
+                "wrong_signer",
+                evaluate(&record, &expected, &policy, &untrusted, now),
+                "EIS_AUTH_BAD_SIGNATURE",
+            ),
+            (
+                "expired_statement",
+                evaluate(&record, &expected, &policy, &signed, now + 10),
+                "EIS_AUTH_EXPIRED_OR_FUTURE",
+            ),
+        ] {
+            assert_eq!(verdict["status"], "REFUSE", "{name}: {verdict}");
+            assert_eq!(verdict["refusal_code"], refusal, "{name}: {verdict}");
+            *controls.entry(name).or_insert(0) += 1;
+        }
+
+        let (faulty_record, faulty_expected) = binding.run(ordinal, "flipped-control");
+        let now = wall_ms() / 1000;
+        let policy = trust(&fixture_key, &binding.observer, now);
+        let signed = sign(&faulty_record, &policy, rule, &fixture_key, now);
+        assert_eq!(
+            evaluate(&faulty_record, &expected, &policy, &signed, now)["status"],
+            "REFUSE"
+        );
+        let allowed = evaluate(&faulty_record, &faulty_expected, &policy, &signed, now);
+        assert_eq!(allowed["status"], "PASS", "{allowed}");
+        assert_eq!(decode(&faulty_record, &allowed), Some(!target));
+        results.push(json!({"world":row["state"],"expected":target,
+                            "signed_exact":decode(&record,&good),"signed_faulty":decode(&faulty_record,&allowed)}));
+    }
+    assert_eq!(results.len(), 27);
+    println!(
+        "{}",
+        json!({
+            "cases":results, "controls":controls, "faulty_command_refused_under_exact_binding":true,
+            "executable_sha256":binding.executable_sha, "observer_source_sha256":binding.observer,
+            "native_gate_specification_sha256":rule
+        })
+    );
+}
+```
+
+```python
+from copy import deepcopy
+import json
+from pathlib import Path
+import sys
+
+export, corpus, index, mode = sys.argv[1:]
+sys.path.insert(0, str(Path(export) / "code" / "operations"))
+from swarm.domain import hypotheses
+from swarm.evidence_access import Denied, Gateway
+
+row = next(row for line in Path(corpus).read_text(encoding="utf-8").splitlines()
+           if (row := json.loads(line))["label"] == "allocation/H1/clean/49")
+case = deepcopy(row["case"])
+case["truth"] = hypotheses(case)[int(index)]
+gateway = Gateway(case, row["files"], 4)
+answer = gateway.run("K03")
+assert answer in ("pass", "fail")
+try:
+    gateway.run("K03")
+except Denied:
+    pass
+else:
+    raise AssertionError("duplicate read charged")
+assert gateway.spent == 4 and len(gateway.log) == 1
+if mode == "flipped-control":
+    answer = "fail" if answer == "pass" else "pass"
+else:
+    assert mode == "exact"
+print(json.dumps({"check": "K03", "charged": gateway.spent, "answer": answer}, separators=(",", ":")))
+```
+
+</details>
+
 ### H1 solve ceiling and historical headroom
 
 [ran] The pinned Codex decoder theorem supplies a correct one-read policy when a deterministic read separates every pair with different targets and the realized image has a section. The new scratch proof uses decidable equality on the target and has no axioms. The separate finite counting lemma checks that if this control solves all n assigned tasks, every contender solving at most n has zero room for a positive solve gain over it. [inferred] For H1, the public table supplies representatives and the hypothesis supplies an affordable separating read. This establishes the ceiling under the sound-read and finite-domain assumptions. The planned vendor arms could still differ in how often they recover the policy. [Pinned decoder theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37)
