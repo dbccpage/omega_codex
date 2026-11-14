@@ -1421,7 +1421,326 @@
     "hypotheses": [
       "Supplied local/global evaluators, explicit finite cover or compared input pair. Chord uses binary labels, permissions and one common edit.",
       "For the LGGR II audit, Boolean local and global evaluators, a supplied boundary representation and two Boolean closure flags. The positive equivalence assumes weak boundary sufficiency."
-    ]
+    ],
+    "joint_kernel_runtime_review": {
+      "matrix_refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/lggr_v.rs",
+          "blob": "b1010f06fbb788a0d517e227536e8347dbdf487e",
+          "line": 103
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/lggr_v.rs",
+          "blob": "b1010f06fbb788a0d517e227536e8347dbdf487e",
+          "line": 125
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/lggr_v.rs",
+          "blob": "b1010f06fbb788a0d517e227536e8347dbdf487e",
+          "line": 167
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/lggr_v.rs",
+          "blob": "b1010f06fbb788a0d517e227536e8347dbdf487e",
+          "line": 204
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_local_green_global_red_lggr/src/lggr_v.rs",
+          "blob": "b2bd3154af52bf3b1250a64d320627be73cbf95e",
+          "line": 125
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/local_green_global_red_lggr/lggr_v.rs",
+          "blob": "d67037e8c6fcc487c2ee7861ab4fc67b65f47588",
+          "line": 86
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/local_green_global_red_lggr/lggr_v.rs",
+          "blob": "d67037e8c6fcc487c2ee7861ab4fc67b65f47588",
+          "line": 124
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/local_green_global_red_lggr/lggr_v.rs",
+          "blob": "d67037e8c6fcc487c2ee7861ab4fc67b65f47588",
+          "line": 148
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/local_green_global_red_lggr/lggr_v.rs",
+          "blob": "d67037e8c6fcc487c2ee7861ab4fc67b65f47588",
+          "line": 236
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/local_green_global_red_lggr/lggr_v.rs",
+          "blob": "d67037e8c6fcc487c2ee7861ab4fc67b65f47588",
+          "line": 379
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_local_green_global_red_lggr/src/lggr_v.rs",
+          "blob": "977bf2bc2e82711c4f1195540cfd460947f7bb35",
+          "line": 125
+        }
+      ],
+      "runtime_refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/runtime.py",
+          "blob": "5ae64b7a7fbe3b73118e17f598c7c5ed1d5b95c2",
+          "line": 727
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 457
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 491
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 504
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 513
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 174
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/estates/coda_lggr.py",
+          "blob": "b35b402098093ca9618beeb05276202f07e726cc",
+          "line": 122
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/estates/coda_lggr.py",
+          "blob": "b35b402098093ca9618beeb05276202f07e726cc",
+          "line": 151
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/estates/coda_lggr.py",
+          "blob": "b35b402098093ca9618beeb05276202f07e726cc",
+          "line": 239
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/estates/coda_lggr.py",
+          "blob": "b35b402098093ca9618beeb05276202f07e726cc",
+          "line": 419
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/domain/swarm_models.py",
+          "blob": "ab921a367c6034f4c3c8a9ab2c48c9703f86375c",
+          "line": 189
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/lggr_adapter.py",
+          "blob": "6f6917d395f564d6d6585a39a946c667fd996c30",
+          "line": 73
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/coda_adapter.py",
+          "blob": "765e5879baed69a45c2cc7d34d20086b3bd029bb",
+          "line": 1051
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "blob": "43bf98adf31aa74cbebef39293f5fb993c565067",
+          "line": 402
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "blob": "43bf98adf31aa74cbebef39293f5fb993c565067",
+          "line": 705
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/soundness.rs",
+          "blob": "1b34c40ae3bcc63624941aa83b05996becda544e",
+          "line": 28
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game/lggr_joint_kernel_host.rs",
+          "blob": "59db68d1b7fd07fc2bf3b18fc2f6018230690a95",
+          "line": 29
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_woland/joint_kernel_soundness.rs",
+          "blob": "75e3b1744861c6ed43e5e4d1e699e49d4ada6812",
+          "line": 56
+        }
+      ],
+      "lean": [
+        {
+          "theorem": "LggrVII.collision_blocks_factorization",
+          "source": {
+            "repo": "local_green_global_red_lggr",
+            "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+            "path": "lean4/LggrVII.lean",
+            "blob": "ebe6139075d3494ab2a4227af2a8cf11ebee83e5",
+            "line": 35
+          },
+          "axiom_query_source": {
+            "repo": "local_green_global_red_lggr",
+            "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+            "path": "lean4/CheckAxioms.lean",
+            "blob": "fb80c2b528c3158f408e6af2360c7ddc68071e65",
+            "line": 5
+          },
+          "axioms": [],
+          "evidence_tag": "ran",
+          "toolchain": "leanprover/lean4:v4.35.0",
+          "exit_code": 0
+        },
+        {
+          "theorem": "LggrVII.verdict_ceiling_on_collision",
+          "source": {
+            "repo": "local_green_global_red_lggr",
+            "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+            "path": "lean4/LggrVII.lean",
+            "blob": "ebe6139075d3494ab2a4227af2a8cf11ebee83e5",
+            "line": 56
+          },
+          "axiom_query_source": {
+            "repo": "local_green_global_red_lggr",
+            "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+            "path": "lean4/CheckAxioms.lean",
+            "blob": "fb80c2b528c3158f408e6af2360c7ddc68071e65",
+            "line": 7
+          },
+          "axioms": [],
+          "evidence_tag": "ran",
+          "toolchain": "leanprover/lean4:v4.35.0",
+          "exit_code": 0
+        }
+      ],
+      "interpretation": {
+        "evidence_tag": "inferred",
+        "statement": "With states v and 0, report p(v)=Q(D(v)) and query q(v)=D(v), an exact unsoundness witness gives the two equal-report, different-query states required by LggrVII. This interpretation supplies rational linear maps. It does not identify D with a teamwork target verdict or formalize rank equality in Lean."
+      },
+      "finite_replay": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "pairs": 729,
+        "sound": 201,
+        "unsound": 528,
+        "unit_tests": 74,
+        "independent_tests": 2,
+        "compile_fail_doctests": 1,
+        "exit_code": 0,
+        "command": "cargo test --offline --quiet -- --nocapture with RUSTC and RUSTDOC set to stable 1.93.1",
+        "inputs": [
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/lggr_v.rs",
+            "blob": "b1010f06fbb788a0d517e227536e8347dbdf487e",
+            "line": 125
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_woland/src/soundness.rs",
+            "blob": "1b34c40ae3bcc63624941aa83b05996becda544e",
+            "line": 28
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_linear_algebra/src/backend/basic_matrix.rs",
+            "blob": "f9983b78260562a3f8dea36675b886626b652b9b",
+            "line": 43
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/image_kernel.rs",
+            "blob": "9a91f030b3603ae044dd0e30a8006f78dbb50f59",
+            "line": 43
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_linear_algebra/src/scalars.rs",
+            "blob": "957efe8efa3635ffdde72e2c71755d78f8260ce2",
+            "line": 43
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_linear_algebra/src/basic_matrix_serde.rs",
+            "blob": "80dbd54e04a0fc9ddb4c576097313f5197bd6614",
+            "line": 43
+          }
+        ],
+        "scope": "Byte-identical pinned modules in an isolated crate with crate aliases and cached dependencies. D is 2×2 and Q is 1×2, with entries in {-1,0,1}. The baseline searches vectors in [-2,2]^2, computes ranks by the determinant and row nonzero tests, and independently replays returned witnesses. Controls cover dimension refusal, product cell cap and zero D. No host or provider execution."
+      },
+      "open": {
+        "status": "OPEN",
+        "evidence_tag": "inferred",
+        "statement": "For one frozen task, define D from admissible state differences and Q from the reports actually available to seats. Prove that equality of QD readouts captures the chosen runtime report equivalence, that different D values separate the specific target verdict when claimed, and that the operation is called before the decision it is intended to affect. Separately establish any rank implementation correspondence in Lean."
+      }
+    }
   },
   {
     "id": "ACTORS_POOL",
@@ -1664,6 +1983,264 @@
         }
       ],
       "historical_fixture_scope": "Test source binds the production decoder to a frozen Python capture, including at least 60 named cases, 300 generated rosters and 10,790 exhaustive small-sweep rows. These tests were not run in this review."
+    },
+    "action_license_correspondence": {
+      "reference": {
+        "evidence_tag": "read",
+        "statement": "The institution ledger accepts an authorize event only for the stored, independently replayed evaluation at the current request digest and with an authorized_simulation result. The policy supplied in that request checks enabled state, role and simulate_release. Transmission is testimony and clears the evaluation. Revision also clears it. The hash chain replays against separately supplied genesis and head, so it gives integrity relative to that trust.",
+        "refs": [
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "witnessed_decisions/institution.py",
+            "blob": "8ade01e5a82c4a4193ee08c776a76f6777593cca",
+            "line": 225
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "witnessed_decisions/institution.py",
+            "blob": "8ade01e5a82c4a4193ee08c776a76f6777593cca",
+            "line": 242
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "witnessed_decisions/institution.py",
+            "blob": "8ade01e5a82c4a4193ee08c776a76f6777593cca",
+            "line": 286
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "witnessed_decisions/institution.py",
+            "blob": "8ade01e5a82c4a4193ee08c776a76f6777593cca",
+            "line": 294
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "witnessed_decisions/institution.py",
+            "blob": "8ade01e5a82c4a4193ee08c776a76f6777593cca",
+            "line": 322
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "witnessed_decisions/institution_checker.py",
+            "blob": "12978e4c4a70e8d804cdd8c11503a34fda1a0f7b",
+            "line": 12
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "witnessed_decisions/institution_checker.py",
+            "blob": "12978e4c4a70e8d804cdd8c11503a34fda1a0f7b",
+            "line": 107
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "lean4/Institution.lean",
+            "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+            "line": 27
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "lean4/Institution.lean",
+            "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+            "line": 30
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "lean4/Institution.lean",
+            "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+            "line": 31
+          },
+          {
+            "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+            "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+            "path": "lean4/Institution.lean",
+            "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+            "line": 32
+          }
+        ]
+      },
+      "runtime": {
+        "evidence_tag": "read",
+        "statement": "The Symbol Game exposes genesis_report_commit. It evaluates and verifies a bound WDP report request, checks the report result and a completed repair prefix, mints a typed policy license from the pre-state and post-state, and commits one in-memory transition. The engine checks the transition digests and preserves the witness digest as trace provenance. Durable state custody requires host compare-and-swap.",
+        "refs": [
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_policy/src/lib.rs",
+            "blob": "cf6f335f07ad1dc40dacfc5f2a59cef1c9a8c0ec",
+            "line": 388
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_policy/src/lib.rs",
+            "blob": "cf6f335f07ad1dc40dacfc5f2a59cef1c9a8c0ec",
+            "line": 428
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_policy/src/lib.rs",
+            "blob": "cf6f335f07ad1dc40dacfc5f2a59cef1c9a8c0ec",
+            "line": 477
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_policy/src/lib.rs",
+            "blob": "cf6f335f07ad1dc40dacfc5f2a59cef1c9a8c0ec",
+            "line": 492
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_policy/src/lib.rs",
+            "blob": "cf6f335f07ad1dc40dacfc5f2a59cef1c9a8c0ec",
+            "line": 511
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_policy/src/lib.rs",
+            "blob": "3736eb8cab4dc600829da182782daaf9d2975038",
+            "line": 494
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_policy/src/lib.rs",
+            "blob": "3736eb8cab4dc600829da182782daaf9d2975038",
+            "line": 511
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_contracts/src/enforcement_artifacts.rs",
+            "blob": "564bef6ef017afca5d44ff5fcfc2156add5b2eb4",
+            "line": 130
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_contracts/src/enforcement_artifacts.rs",
+            "blob": "8d8be2fc6a9ff3b76e1ab00e0382cfe1a5a4b796",
+            "line": 130
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_contracts/src/validation_rules.rs",
+            "blob": "635578be98370fd1509030eec189399f47ca7543",
+            "line": 196
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_symbol_game/src/report_operation.rs",
+            "blob": "326eb7e56450b911a9c82ad628897e47c69440c9",
+            "line": 140
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_symbol_game/src/report_operation.rs",
+            "blob": "326eb7e56450b911a9c82ad628897e47c69440c9",
+            "line": 181
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_symbol_game/src/report_operation.rs",
+            "blob": "326eb7e56450b911a9c82ad628897e47c69440c9",
+            "line": 193
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_engines/src/licensed_commit.rs",
+            "blob": "404e209fbffc712e9822ac29c403ea06c2b1fea2",
+            "line": 38
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_symbol_game/src/invoke/exact.rs",
+            "blob": "d42705726c9b7c2595b708d7ef2e875994520d2e",
+            "line": 621
+          }
+        ]
+      },
+      "distinction": {
+        "evidence_tag": "inferred",
+        "statement": "The contract schema ActionLicense and the policy token ActionLicense have separate definitions and interfaces. The schema is serializable and includes a scope and decision reference. The policy token has private fields and binds the pre-state and post-state digests. PFP and Anomalon use different digest domains. The report operation supplies the checked evidence before the policy boundary, which checks valuations and witness fields. The same policy call is not a separately issued mandate."
+      },
+      "lean": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "exit_code": 0,
+        "theorems": [
+          {
+            "theorem": "Institution.authorization_requires_both",
+            "axioms": [
+              "propext"
+            ],
+            "source": {
+              "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+              "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+              "path": "lean4/Institution.lean",
+              "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+              "line": 32
+            }
+          },
+          {
+            "theorem": "Institution.transmission_no_promotion",
+            "axioms": [],
+            "source": {
+              "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+              "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+              "path": "lean4/Institution.lean",
+              "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+              "line": 30
+            }
+          },
+          {
+            "theorem": "Institution.revision_no_promotion",
+            "axioms": [],
+            "source": {
+              "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+              "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+              "path": "lean4/Institution.lean",
+              "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+              "line": 31
+            }
+          }
+        ]
+      },
+      "finite_replay": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "comparisons": 72,
+        "embedded_tests": 31,
+        "independent_tests": 1,
+        "command": "cargo test --offline --quiet -- --nocapture with Cargo, rustc and rustdoc 1.93.1",
+        "exit_code": 0,
+        "scope": "Isolated crate with both byte-matched policy prefixes before unrelated module declarations, and the full byte-identical licensed commit module. The test crosses six pre-states, six post-states and two Anomalon tokens with identical transition digests and different witness provenance. Controls cover missing zero-result witness, PFP domain separation and reuse after a successful commit."
+      },
+      "missing_edge": {
+        "status": "OPEN",
+        "evidence_tag": "inferred",
+        "statement": "A Woland-to-institution bridge still needs a consuming action that binds the candidate, evaluator, action and scope to an independently issued mandate. Identify the evaluation and mandate as separately verifiable inputs, and reject stale candidates, transferred testimony and mismatched action scopes. The report operation establishes a useful bound transition path on its own task."
+      }
     }
   },
   {
@@ -17212,6 +17789,866 @@
         "line": 55
       },
       "remaining": "Bind one learned change to actual evidence, independently check the new candidate on the same task and compare a same-budget no-learning arm. Validate any danger-signal provenance before claiming independent corroboration."
+    },
+    "joint_kernel_evidence_path": {
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/runtime.py",
+          "blob": "5ae64b7a7fbe3b73118e17f598c7c5ed1d5b95c2",
+          "line": 727
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 457
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 491
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 504
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 513
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 174
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/estates/coda_lggr.py",
+          "blob": "b35b402098093ca9618beeb05276202f07e726cc",
+          "line": 122
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/estates/coda_lggr.py",
+          "blob": "b35b402098093ca9618beeb05276202f07e726cc",
+          "line": 151
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/estates/coda_lggr.py",
+          "blob": "b35b402098093ca9618beeb05276202f07e726cc",
+          "line": 239
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/estates/coda_lggr.py",
+          "blob": "b35b402098093ca9618beeb05276202f07e726cc",
+          "line": 419
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/domain/swarm_models.py",
+          "blob": "ab921a367c6034f4c3c8a9ab2c48c9703f86375c",
+          "line": 189
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/lggr_adapter.py",
+          "blob": "6f6917d395f564d6d6585a39a946c667fd996c30",
+          "line": 73
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/coda_adapter.py",
+          "blob": "765e5879baed69a45c2cc7d34d20086b3bd029bb",
+          "line": 1051
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "blob": "43bf98adf31aa74cbebef39293f5fb993c565067",
+          "line": 402
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "blob": "43bf98adf31aa74cbebef39293f5fb993c565067",
+          "line": 705
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/soundness.rs",
+          "blob": "1b34c40ae3bcc63624941aa83b05996becda544e",
+          "line": 28
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game/lggr_joint_kernel_host.rs",
+          "blob": "59db68d1b7fd07fc2bf3b18fc2f6018230690a95",
+          "line": 29
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_woland/joint_kernel_soundness.rs",
+          "blob": "75e3b1744861c6ed43e5e4d1e699e49d4ada6812",
+          "line": 56
+        }
+      ],
+      "statement": "The composition root installs the LGGR port. A licensed research-envelope caller can supply D and Q. The adapter invokes woland_support, which calls lggr_v::check_soundness and returns an exact witness on rank loss. The adapter replays any supplied witness and checks the report fields for internal consistency. A successful LGGR operation proceeds to the bout and is sealed as evidence even if sound is false. A port refusal exits before the bout. The inspected stock teamwork directory has no call to this route.",
+      "evidence_tag": "read",
+      "teamwork_integration": {
+        "status": "OPEN",
+        "evidence_tag": "inferred",
+        "statement": "For one frozen task, define D from admissible state differences and Q from the reports actually available to seats. Prove that equality of QD readouts captures the chosen runtime report equivalence, that different D values separate the specific target verdict when claimed, and that the operation is called before the decision it is intended to affect. Separately establish any rank implementation correspondence in Lean."
+      }
+    },
+    "declared_dependency_invalidation_review": {
+      "source": {
+        "evidence_tag": "read",
+        "statement": "Both native planners compute changed nodes plus transitive dependents on a supplied closed acyclic graph. The two source files differ on exactly two comment lines identifying origin and claim namespace. Both expose a research_invalidated host operation.",
+        "refs": [
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+            "blob": "68c29afcadc4ea4c9d43d0bfd8d18a9f76d6dd07",
+            "line": 45
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+            "blob": "68c29afcadc4ea4c9d43d0bfd8d18a9f76d6dd07",
+            "line": 91
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+            "blob": "68c29afcadc4ea4c9d43d0bfd8d18a9f76d6dd07",
+            "line": 120
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+            "blob": "68c29afcadc4ea4c9d43d0bfd8d18a9f76d6dd07",
+            "line": 126
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+            "blob": "68c29afcadc4ea4c9d43d0bfd8d18a9f76d6dd07",
+            "line": 132
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_adversary/src/research_loop/invalidation.rs",
+            "blob": "bd5125f1359833ac41e890daf41154a532d57145",
+            "line": 120
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_symbol_game/src/research_host.rs",
+            "blob": "e861a821786fe90d150f50e7e487fd07a05233b8",
+            "line": 60
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_symbol_game/src/research_host.rs",
+            "blob": "e861a821786fe90d150f50e7e487fd07a05233b8",
+            "line": 96
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/pfp/src/research_host.rs",
+            "blob": "71983c92c93b684449f580ca2bb3b3329b549a21",
+            "line": 96
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+            "blob": "43bf98adf31aa74cbebef39293f5fb993c565067",
+            "line": 478
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/tests/omega_symbol_game/research_host.rs",
+            "blob": "cc64b323878b897663f65b9006ed4d4268ac3c2e",
+            "line": 117
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/tests/pfp/research_host.rs",
+            "blob": "8eed2b241ed9206f813746bdbe2bfb41ea034dea",
+            "line": 117
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/teamwork/finding.py",
+            "blob": "962d625bd1b719eb8f3fc16929457d0af3d7ba2d",
+            "line": 199
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_woland/src/teamwork/finding.rs",
+            "blob": "e9895e0daa4610500dd476d19d25e0635c8786c9",
+            "line": 176
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/tests/omega_woland/research_loop_replay.rs",
+            "blob": "2694776ff7f298610ba5dd75092bd4654ba75169",
+            "line": 441
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/tests/omega_woland/research_loop_replay.rs",
+            "blob": "2694776ff7f298610ba5dd75092bd4654ba75169",
+            "line": 854
+          }
+        ]
+      },
+      "route_precedence": {
+        "evidence_tag": "read",
+        "statement": "Both planners return ExplicitRevisionRequired with all declared keys when question or checker policy changes. With an empty changed set they return PreserveWithFreshBinding before checking graph closure or cycles. For a nonempty change, a dangling dependency produces ConservativeFullRecompute before cycle detection, while a closed cyclic graph refuses."
+      },
+      "runtime": {
+        "evidence_tag": "read",
+        "statement": "The Symbol Game and PFP expose this computation as a separate request. In the pinned Woland tree, the research_invalidated literal occurs in the native dispatcher and host fixtures. The stock teamwork path inspected has no call to this operation or to reopened_seats. The scope helper and graph planner therefore provide different pieces of a possible retention policy."
+      },
+      "coverage_limit": {
+        "evidence_tag": "inferred",
+        "statement": "A closed graph can still omit an actual dependency between declared keys. The API requires callers to supply the real dependency graph and a complete change set, and PreserveWithFreshBinding is a route label. The helper neither checks a current binding nor proves that a seat read the declared view."
+      },
+      "proof": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "source": "import Init\n\nnamespace DependencyReview\n\ninductive ReachesChange {Node : Type} (depends : Node → Node → Prop)\n    (changed : Node → Prop) : Node → Prop where\n  | seed {n} : changed n → ReachesChange depends changed n\n  | step {n d} : depends n d → ReachesChange depends changed d →\n      ReachesChange depends changed n\n\ntheorem every_closed_invalidation_contains_reachable {Node : Type}\n    {depends : Node → Node → Prop} {changed invalidated : Node → Prop}\n    (seed : ∀ n, changed n → invalidated n)\n    (closed : ∀ n d, depends n d → invalidated d → invalidated n)\n    {n : Node} (h : ReachesChange depends changed n) : invalidated n := by\n  induction h with\n  | seed h => exact seed _ h\n  | step hd _ ih => exact closed _ _ hd ih\n\ntheorem skipped_review_preserved_if_declared_view_stable {Node State Result : Type}\n    {depends : Node → Node → Prop} {changed : Node → Prop}\n    (read : Node → State → Bool) (review : Node → (Node → Bool) → Result)\n    (before after : State)\n    (deterministicOnView :\n      ∀ n (first second : Node → Bool),\n        (∀ d, depends n d → first d = second d) →\n        review n first = review n second)\n    (completeChangeSet : ∀ d, read d before ≠ read d after → changed d)\n    (n : Node) (skip : ¬ ReachesChange depends changed n) :\n    review n (fun d => read d before) = review n (fun d => read d after) := by\n  apply deterministicOnView\n  intro d nd\n  cases h : decide (read d before = read d after) with\n  | true => exact of_decide_eq_true h\n  | false =>\n    exact False.elim (skip (.step nd (.seed (completeChangeSet d (of_decide_eq_false h)))))\n\n#print axioms every_closed_invalidation_contains_reachable\n#print axioms skipped_review_preserved_if_declared_view_stable\n\nend DependencyReview\n",
+        "exit_code": 0,
+        "results": [
+          {
+            "theorem": "DependencyReview.every_closed_invalidation_contains_reachable",
+            "axioms": [],
+            "statement": "Any proposed invalidation set containing every changed node and closed under reverse dependency contains every node that reaches a change."
+          },
+          {
+            "theorem": "DependencyReview.skipped_review_preserved_if_declared_view_stable",
+            "axioms": [],
+            "statement": "A reviewer whose result depends only on its declared Boolean view gives the same result before and after when all changed readings are in the change set and the reviewer does not reach a change."
+          }
+        ]
+      },
+      "finite_replay": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "command": "cargo test --offline --quiet -- --nocapture, with rustc and rustdoc 1.93.1",
+        "exit_code": 0,
+        "input_blobs": [
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+            "blob": "68c29afcadc4ea4c9d43d0bfd8d18a9f76d6dd07",
+            "line": 91
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "code/rust/core_adversary/src/research_loop/invalidation.rs",
+            "blob": "bd5125f1359833ac41e890daf41154a532d57145",
+            "line": 91
+          }
+        ],
+        "comparison_count": 139264,
+        "graph_count": 4608,
+        "acyclic_graph_count": 568,
+        "comparison_scope": "Every four-node labelled graph without self-edges and every three-node labelled graph with self-edges, every changed subset, both copies. The oracle computes all-pairs reachability forward over the declared dependency relation.",
+        "controls": [
+          "Repeated dependency entry",
+          "Unknown changed node",
+          "Missing real edge between declared nodes",
+          "Empty change over a closed cyclic graph",
+          "Question or policy revision over a closed cyclic graph",
+          "Dangling dependency in a graph containing a cycle"
+        ]
+      },
+      "open": {
+        "status": "OPEN",
+        "evidence_tag": "inferred",
+        "statement": "For a frozen task, derive the graph from each reviewer’s actual input and compare the set of input changes against the supplied change set. Bind the checker, source, task and candidate to retained findings. Run selective and full review on the same input, including a changed transitive dependency outside the primary file scope. Equal normalized findings and equal host verdicts are prerequisites for attributing a cost saving."
+      }
+    },
+    "gate_summary_receipt_boundary": {
+      "evidence_tag": "read",
+      "statement": "The summary recomputes completion and all_pass for ordinary batches. For a selected edge it checks transition count and diagnostic_path_passed but does not verify each transition ID. A reference receipt returns its retained summary. The surrounding retained-wire validation checks ordered IDs, request and response bindings, scope and coverage. Native gate status can stop continuation under require_pass; the final verdict uses a separate replayed recheck of current acceptance and final artifacts.",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs",
+          "blob": "689fe6a3b6a786637ce01eb771dc7a08fc04d560",
+          "line": 196
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs",
+          "blob": "689fe6a3b6a786637ce01eb771dc7a08fc04d560",
+          "line": 171
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/intergates.rs",
+          "blob": "86dd05ae4e17827bfa20a5fdc3f847f1229918de",
+          "line": 133
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/domain/native_gate_check.py",
+          "blob": "f93e7e2d5cf5ede086a2fe027f7ab0899fe0421a",
+          "line": 674
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/domain/native_gate_check.py",
+          "blob": "f93e7e2d5cf5ede086a2fe027f7ab0899fe0421a",
+          "line": 699
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/domain/native_gate_check.py",
+          "blob": "f93e7e2d5cf5ede086a2fe027f7ab0899fe0421a",
+          "line": 731
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/domain/native_gate_check.py",
+          "blob": "f93e7e2d5cf5ede086a2fe027f7ab0899fe0421a",
+          "line": 741
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+          "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+          "line": 787
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/run.py",
+          "blob": "e2d99e29bfcbef5d68566e08be4c694cd0ff6ed5",
+          "line": 98
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/verdict.py",
+          "blob": "ffe233c74daa0f4dfa9fc0d182072cf4156af393",
+          "line": 126
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/primary_gates.rs",
+          "blob": "9954fd8e7f900733e3d5d2e349473faf84567ae1",
+          "line": 1816
+        }
+      ],
+      "independent_replay": {
+        "evidence_tag": "ran",
+        "status": "VERIFIED_FINITE",
+        "command": "cargo test --offline --quiet -- --nocapture",
+        "toolchain": "Cargo, rustc and rustdoc 1.93.1",
+        "exit_code": 0,
+        "comparisons": 3072,
+        "unit_tests": 7,
+        "independent_tests": 2,
+        "scope": "Byte-identical native summary module with the 25 primary/empirical IDs and ten edge endpoint rows derived from pinned catalogs and a local Refusal adapter. Every required subset for one edge and its endpoints, four outcomes per gate including missing, both completion values and three transition states.",
+        "controls": [
+          "Unrelated transition ID at the expected count with a passing flag",
+          "Reference summary projection",
+          "Duplicate row with retained HOLD residual"
+        ]
+      },
+      "lean": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "source": "import Init\nnamespace GateAudit\n\ndef sameCount {α : Type} (expected got : List α) : Prop := expected.length = got.length\n\ntheorem same_count_does_not_bind_transition :\n    sameCount ([0] : List Nat) [1] ∧ ([0] : List Nat) ≠ [1] := by\n  exact ⟨rfl, fun h => Nat.noConfusion (congrArg (List.headD · 0) h)⟩\n\ntheorem bound_transition_has_expected_identity {α : Type} (expected got : List α)\n    (bound : got = expected) (i : Nat) :\n    got[i]? = expected[i]? := by\n  exact congrArg (fun xs : List α => xs[i]?) bound\n\n#print axioms same_count_does_not_bind_transition\n#print axioms bound_transition_has_expected_identity\nend GateAudit\n",
+        "exit_code": 0,
+        "theorems": [
+          {
+            "name": "GateAudit.same_count_does_not_bind_transition",
+            "axioms": [],
+            "statement": "Two singleton Nat lists can have equal length and unequal identities."
+          },
+          {
+            "name": "GateAudit.bound_transition_has_expected_identity",
+            "axioms": [
+              "propext"
+            ],
+            "statement": "List equality gives equality of the optional indexed identities."
+          }
+        ]
+      },
+      "missing_edge": {
+        "status": "OPEN",
+        "evidence_tag": "inferred",
+        "statement": "Demonstrate for one frozen task that the authenticated gate observations imply the declared gate predicates, that each selected edge reaches the expected operation on the bound candidate, and that an independent acceptance checker is sound on the task target."
+      }
+    },
+    "scene_selection_boundary": {
+      "status": "OPEN",
+      "evidence_tag": "read",
+      "statement": "The Anomalon stage scheduler and scene-plan walker share a selector. After stop tests, it takes the first edge in the admitted priority and ID order whose source and status match and whose residual selector is empty or intersects the observed residual set. PFP keeps a private inline matcher with the same inspected condition. Stock Python teamwork uses a native mode table after gate results. A blocked observation is handled before the stage table, and the gate policy validates blocking against the receipt.",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/stage/scheduler.rs",
+          "blob": "dbe9dfa4a625a66a72e8512063c2d2628ea6b0e8",
+          "line": 134
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/stage/scheduler.rs",
+          "blob": "dbe9dfa4a625a66a72e8512063c2d2628ea6b0e8",
+          "line": 264
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_adversary/src/stage/scheduler.rs",
+          "blob": "7138b9ad9cc15098e31dca9d1b8b1f206441e7a7",
+          "line": 229
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_adversary/src/stage/scheduler.rs",
+          "blob": "7138b9ad9cc15098e31dca9d1b8b1f206441e7a7",
+          "line": 246
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/scene_plan.rs",
+          "blob": "4faa9254880b3d21f98937fc30861db69e7dfe58",
+          "line": 189
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/scene_plan.rs",
+          "blob": "4faa9254880b3d21f98937fc30861db69e7dfe58",
+          "line": 343
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+          "blob": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+          "line": 993
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+          "blob": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+          "line": 1003
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+          "blob": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+          "line": 1035
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+          "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+          "line": 787
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/council.rs",
+          "blob": "304e25e16d5b2cf6374c8acac22ae7650c35c4a2",
+          "line": 425
+        }
+      ],
+      "lean": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "source": "import Init\nnamespace SceneAudit\ntheorem first_match_exists_iff {α : Type} (p : α → Bool) (xs : List α) :\n    (∃ x, xs.find? p = some x) ↔ ∃ x, x ∈ xs ∧ p x = true := by\n  induction xs with\n  | nil => simp\n  | cons a tail ih =>\n    cases h : p a with\n    | true =>\n      exact ⟨fun _ => ⟨a, by simp, h⟩, fun _ => ⟨a, by simp [List.find?, h]⟩⟩\n    | false =>\n      simpa [List.find?, h, List.mem_cons] using ih\ntheorem first_match_agrees_for_pointwise_equal_predicates {α : Type}\n    (ordered : List α) (eligible : α → Bool) (other : α → Bool)\n    (h : ∀ a, eligible a = other a) :\n    ordered.find? eligible = ordered.find? other := by\n  induction ordered with\n  | nil => rfl\n  | cons a tail ih =>\n    simp [List.find?, h a, ih]\n#print axioms first_match_exists_iff\n#print axioms first_match_agrees_for_pointwise_equal_predicates\nend SceneAudit\r\n",
+        "exit_code": 0,
+        "theorems": [
+          {
+            "theorem": "SceneAudit.first_match_exists_iff",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "statement": "List.find? returns some entry iff a list member satisfies the Boolean predicate."
+          },
+          {
+            "theorem": "SceneAudit.first_match_agrees_for_pointwise_equal_predicates",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "statement": "Pointwise equal Boolean eligibility predicates give identical first matches on the same list."
+          }
+        ]
+      },
+      "rust": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "comparisons": 41472,
+        "input": {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/stage/scheduler.rs",
+          "blob": "dbe9dfa4a625a66a72e8512063c2d2628ea6b0e8",
+          "line": 134
+        },
+        "function_sha256": "ac7b8f0be049d65c486346ca9797edf075f2a1fcc618fdad409b778d5088611e",
+        "command": "rustc 1.93.1 --edition=2021 --test -O driver.rs -o driver.exe; driver.exe --nocapture",
+        "exit_code": 0,
+        "scope": "Exact Anomalon function lines extracted into a standalone harness using reduced SceneGraph and SceneTransition structs. The oracle finds the minimum eligible index for all ordered lists of three edges with two sources, two statuses and three residual filters, tested at two sources, three observed statuses and four observed residual sets."
+      },
+      "missing_edge": {
+        "status": "OPEN",
+        "evidence_tag": "inferred",
+        "statement": "Bind one actual task, graph and gate batch. Map each checked native diagnostic to the next eligible operation of the stock workflow and prove that the mapping preserves the bound context and residual semantics. A chosen transition or a plan with proposed status supplies no acceptance or authority."
+      }
+    },
+    "native_bout_external_admission": {
+      "evidence_tag": "read",
+      "statement": "Native Act VII evaluates a selected candidate with a bound checker and nonblocking critique, alongside carrier, fixture and obstruction conditions. PFP’s AUTHORIZED status is the internal Act VII outcome. Its native terminal helper returns COMPOSTED without that outcome, PASS_TO_MASTER on internal success without a request, and PROPOSED_FOR_EXTERNAL_ADMISSION on internal success with a request. Anomalon uses CHECK_PASSED for the corresponding branch. Both crystallization summaries treat the proposal as non-authoritative, and the pinned bout summaries record authority effect None.",
+      "host_binding": "Both inspected native host request structs type request_external_admission as Boolean. Anomalon’s deeper Value-taking helper validates Boolean-or-null before selecting the branch. The PFP helper uses source truthiness. The divergence matters to direct callers of the helper’s surrounding API or replay adapters that bypass the typed host request. The isolated replay does not establish a public host bypass.",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "blob": "d94fa583d750abee470890f129cf476510a678c5",
+          "line": 127
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_host.rs",
+          "blob": "d94fa583d750abee470890f129cf476510a678c5",
+          "line": 181
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/pfp/src/adversary_host.rs",
+          "blob": "b390737c4ad343ae4c822bc5a32f0afc1e1e190d",
+          "line": 161
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/pfp/src/adversary_host.rs",
+          "blob": "b390737c4ad343ae4c822bc5a32f0afc1e1e190d",
+          "line": 215
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "ops/engine/crates_rs/core_symbol_game/src/adversary_host.rs",
+          "blob": "40627d16411742aebd647899a5f1e4b2fd8f569c",
+          "line": 212
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/authorization.rs",
+          "blob": "775f53b9e4d8cb4c2da5e0e035b67b758d79f089",
+          "line": 226
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/authorization.rs",
+          "blob": "775f53b9e4d8cb4c2da5e0e035b67b758d79f089",
+          "line": 427
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_adversary/src/authorization.rs",
+          "blob": "dd0a1a60524a60a303f7489f505ea432eead16eb",
+          "line": 377
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/complete_bout.rs",
+          "blob": "b95c247dbc8be9ac4e7adeef16ed68927329dd84",
+          "line": 410
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_adversary/src/complete_bout.rs",
+          "blob": "2f8aa931e9fd69db9bfc2e0225ee354ad379d813",
+          "line": 403
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/complete_bout.rs",
+          "blob": "b95c247dbc8be9ac4e7adeef16ed68927329dd84",
+          "line": 1240
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_adversary/src/complete_bout.rs",
+          "blob": "2f8aa931e9fd69db9bfc2e0225ee354ad379d813",
+          "line": 1220
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/bout_auxiliary.rs",
+          "blob": "7bc3dea21001f6537e3a3c36cbee9300285308ad",
+          "line": 270
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_adversary/src/bout_auxiliary.rs",
+          "blob": "2421fd43d1de54d69bbcc56484b232df2af11d92",
+          "line": 170
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/complete_bout.rs",
+          "blob": "b95c247dbc8be9ac4e7adeef16ed68927329dd84",
+          "line": 1161
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_adversary/src/complete_bout.rs",
+          "blob": "2f8aa931e9fd69db9bfc2e0225ee354ad379d813",
+          "line": 1140
+        }
+      ],
+      "lean": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "exit_code": 0,
+        "results": [
+          {
+            "name": "Institution.authorization_requires_both",
+            "axioms": [
+              "propext"
+            ],
+            "statement": "If the model authorizes, evaluated and mandate are both true.",
+            "source": {
+              "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+              "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+              "path": "lean4/Institution.lean",
+              "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+              "line": 32
+            }
+          },
+          {
+            "name": "Institution.transmission_no_promotion",
+            "axioms": [],
+            "statement": "Transmitting an admission record gives no authorization.",
+            "source": {
+              "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+              "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+              "path": "lean4/Institution.lean",
+              "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+              "line": 30
+            }
+          },
+          {
+            "name": "Institution.revision_no_promotion",
+            "axioms": [],
+            "statement": "Revision clears evaluation and leaves authorization false.",
+            "source": {
+              "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+              "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+              "path": "lean4/Institution.lean",
+              "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+              "line": 31
+            }
+          }
+        ]
+      },
+      "finite": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "comparisons": 60,
+        "exit_code": 0,
+        "command": "cargo test --offline --quiet -- --nocapture, Cargo, rustc and rustdoc 1.93.1",
+        "scope": "Fifteen JSON values crossed with two internal outcomes and two pinned helper implementations in an isolated crate. The four copied source excerpts are exact modulo line endings. The refusal adapter retains the code. No host deserialization, signatures or provider calls were exercised.",
+        "sources": [
+          {
+            "start": {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine/crates_rs/omega_woland/src/complete_bout.rs",
+              "blob": "b95c247dbc8be9ac4e7adeef16ed68927329dd84",
+              "line": 410
+            },
+            "end_line": 431,
+            "sha256": "080a72e1f3845a5a4c57c3e93fa5454ad8a872729014e3dfa24a5b13ff4cb197"
+          },
+          {
+            "start": {
+              "repo": "proposal_fidelity_protocol_pfp",
+              "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+              "path": "code/rust/core_adversary/src/complete_bout.rs",
+              "blob": "2f8aa931e9fd69db9bfc2e0225ee354ad379d813",
+              "line": 403
+            },
+            "end_line": 419,
+            "sha256": "f868b9e353a93200dd175b2bf4895582d7dc92fd040f1199e49b2c17a8540055"
+          },
+          {
+            "start": {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine/crates_rs/omega_woland/src/authorization.rs",
+              "blob": "775f53b9e4d8cb4c2da5e0e035b67b758d79f089",
+              "line": 107
+            },
+            "end_line": 133,
+            "sha256": "11fbc637a5587e96fe14710342ee5f5ccffdb63da2c647df8439e8ead9f3ce23"
+          },
+          {
+            "start": {
+              "repo": "proposal_fidelity_protocol_pfp",
+              "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+              "path": "code/rust/core_adversary/src/authorization.rs",
+              "blob": "dd0a1a60524a60a303f7489f505ea432eead16eb",
+              "line": 91
+            },
+            "end_line": 106,
+            "sha256": "5b92fb2a59fbeb5bfb48ec2ef5980d3b381e4be950a372723f0f48b6b3ce4dc9"
+          }
+        ]
+      },
+      "missing_edge": {
+        "status": "OPEN",
+        "evidence_tag": "inferred",
+        "statement": "To connect this protocol to the institutional theorem, exhibit an independently issued external mandate bound to the same candidate, evaluator, requested action and scope. Prove an actual consuming operation checks both the bound evaluation and that mandate, including revision and transmission controls. Treat the signed instruction plan as execution admission for this request and the terminal external-admission proposal as input to the separate decision."
+      }
+    },
+    "external_mandate_consumer": {
+      "status": "OPEN",
+      "evidence_tag": "read",
+      "statement": "The bout publishes a proposal for external admission. The base swarm can carry a requested ACTION_LICENSE effect to its pre-seal anti-skill screen, which can refuse the terminal result. The inspected proposal and screen path does not connect to the Genesis report commit operation.",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_woland/src/complete_bout.rs",
+          "blob": "b95c247dbc8be9ac4e7adeef16ed68927329dd84",
+          "line": 410
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 138
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 307
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/base_swarm/woland_swarm.py",
+          "blob": "75fecf52f691f248523e756b1979c5194ca4ddb7",
+          "line": 323
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/report_operation.rs",
+          "blob": "326eb7e56450b911a9c82ad628897e47c69440c9",
+          "line": 193
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/invoke/exact.rs",
+          "blob": "d42705726c9b7c2595b708d7ef2e875994520d2e",
+          "line": 621
+        }
+      ],
+      "missing_edge": {
+        "status": "OPEN",
+        "evidence_tag": "inferred",
+        "statement": "A Woland-to-institution bridge still needs a consuming action that binds the candidate, evaluator, action and scope to an independently issued mandate. Identify the evaluation and mandate as separately verifiable inputs, and reject stale candidates, transferred testimony and mismatched action scopes. The report operation establishes a useful bound transition path on its own task."
+      }
     }
   },
   {

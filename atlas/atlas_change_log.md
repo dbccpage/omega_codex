@@ -77,6 +77,8 @@ The checkpoint now classifies 1,790 of 3,360 candidate blob pairs across 2,006 p
 
 [DER-369](atlas_claim_ledger.md#der-369) proves when the latest successor recheck decides pass or fail and when the verdict stays open. Six Lean theorems and seven Rust tests are bound to their sources. The Atlas and ledger cover 537 nodes.
 
+The checkpoint now classifies 1,989 of 3,360 candidate blob pairs across 2,223 path pairs. The remaining 1,371 await adjudication. The [comparison batches](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-joint-kernel-copies-and-declaration-boundaries) cover joint-kernel declarations, gate and bout evidence, and institutional decision boundaries.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
