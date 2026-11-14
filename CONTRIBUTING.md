@@ -2,6 +2,15 @@
 
 Omega Codex develops one reviewed piece at a time. Existing files remain in place. The immediate setup step adds no legacy source imports and changes no mathematical claims.
 
+## Product exploration status — 2026-11-14
+
+The user has stopped the separate language/compiler, hardware and S5 experiment
+programme. Its purpose is a theoretical support map for Omega Engine, which
+remains the priority. See the [planning home](plans/omega_products/README.md).
+Existing S1–S4 work and checks below remain available as historical results and
+maintenance instructions. They do not authorize further product development or
+physical testing; S5 is parked and there is no scheduled hardware restart.
+
 ## Current environment
 
 The approved finite-route slice adds the explicit `AdmissionReplay` target.
