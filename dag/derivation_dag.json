@@ -21,11 +21,11 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "2b4cffb745857a047eec61d9a430c7daa3f6e9f7ce69021e804c298dad0151fd"
+          "sha256": "4fd432ba35808a1ba5accd0bb00ed4d7bddbfd82462fd1ae6d8e8eb67924ef75"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "b8e3f4e3038607e913226fadc57787d5a5dcdb0ff75407c9f6f0e04168e9c245"
+          "sha256": "5e171f458cd74e2464d38f39fa2b8b7696ac23a2c5f21e003264d9b636eea452"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",

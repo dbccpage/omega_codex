@@ -1683,7 +1683,7 @@
       "WDP_REPORT",
       "OBSERVERS"
     ],
-    "missing_edge": "PR #97 deposits the external OBL-04 receipt with exact source digests. Its acceptance and a general runtime refinement remain open. Observation acquisition is still supplied.",
+    "missing_edge": "A general runtime refinement and a binding to actual acquisition and billing remain open. The report-pin OBL-04 obligation was discharged after the pin for the declared finite families and witnesses.",
     "evidence_tag": "ran",
     "definition_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/claims/03_finite_obstruction/priced_observation.md:24"
@@ -1698,13 +1698,23 @@
       "cases": 376306,
       "disagreements": 0,
       "lean_source_sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
-      "scope": "F and H families, three fixed W entries, no adaptive Fano claim. Historical Anomalon run, no fresh replay.",
+      "scope": "F and H families, one fixed-suite Fano witness and two witnesses checked for fixed and adaptive results. Historical Anomalon run.",
       "archive": {
         "repo": "omega_codex",
-        "rev": "b09e79ba17a40900ccfadd0246c2c5c0561bd936",
+        "rev": "b783a2f1f7d296c028943211775445e94ff2bd3b",
         "path": "dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json",
         "pull_request": "https://github.com/dbccpage/omega_codex/pull/97",
-        "state": "open draft"
+        "state": "merged",
+        "blob": "68208a43374f4b8aaf5dc14ce17734a5529f4580",
+        "sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778"
+      },
+      "closure": {
+        "repo": "omega_codex",
+        "rev": "29ea8227b65655d1298ec0f1ce8e110a22fca823",
+        "path": "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
+        "pull_request": "https://github.com/dbccpage/omega_codex/pull/114",
+        "evidence_tag": "read",
+        "status": "DISCHARGED_DECLARED_FINITE_SCOPE"
       }
     },
     "affine_joint_support_boundary": {
@@ -22467,7 +22477,7 @@
         ],
         "evidence_tag": "ran",
         "axiom_ref": null,
-        "signature_excerpt": "theorem presheaf_marginalization_commutes\n    (p00 p01 p10 p11 : Int) :\n    let alice_sum"
+        "signature_excerpt": "theorem presheaf_marginalization_commutes\n    (p00 p01 p10 p11 : Int) :\n    let alice_sum := (p00 + p01) + (p10 + p11)\n    let bob_sum := (p00 + p10) + (p01 + p11)\n    alice_sum - bob_sum = 0"
       },
       {
         "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:27",
