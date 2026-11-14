@@ -1,0 +1,12 @@
+'Unnamed.QuantumFork.no_internal_half_exchange' does not depend on any axioms
+'Unnamed.QuantumFork.four_point_half_exchange' does not depend on any axioms
+'Unnamed.QuantumFork.half_exchange_needs_four' does not depend on any axioms
+'Unnamed.QuantumFork.antisymmetric_square' depends on axioms: [propext, Quot.sound]
+'Unnamed.QuantumFork.scalar_half_exchange_requires_root' depends on axioms: [propext, Quot.sound]
+'Unnamed.QuantumFork.scalar_half_exchange_of_root' depends on axioms: [propext, Quot.sound]
+'Unnamed.QuantumFork.field_half_exchange_iff' depends on axioms: [propext, Quot.sound]
+'Unnamed.QuantumFork.gaussian_half_exchange' does not depend on any axioms
+'Unnamed.QuantumFork.diagonal_retract' depends on axioms: [propext]
+'Unnamed.QuantumFork.sign_average_gives_retraction' depends on axioms: [propext, Quot.sound]
+'Unnamed.QuantumFork.phase_lost' does not depend on any axioms
+'Unnamed.QuantumFork.no_full_recovery_from_retraction' depends on axioms: [propext]

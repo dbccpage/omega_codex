@@ -121,3 +121,195 @@ fn deterministic_word_ops_across_repeated_quick_runs() {
     }
     assert!(matches!(a.at("crossover_steady_n"), J::Int(_)));
 }
+
+#[test]
+fn committed_hyp_b2_report_json_satisfies_invariants() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
+    let raw = std::fs::read_to_string(
+        root.join("research/benchmarks/2026-11-14_hyp_b2_p1/report.json"),
+    )
+    .expect("read research/benchmarks/2026-11-14_hyp_b2_p1/report.json");
+    let report = parse(&raw).expect("parse committed HYP-B2 report.json");
+    assert_eq!(report.at("ok"), &J::Bool(true));
+    assert_eq!(report.at("hypothesis"), &J::Str("HYP-B2".to_string()));
+    assert_eq!(report.at("zero_heap_allocations_verified"), &J::Bool(true));
+    assert_eq!(report.at("total_trials"), &J::Int(10_000));
+    let rows = report.at("grid_rows").arr();
+    assert!(!rows.is_empty());
+    for row in rows {
+        assert_eq!(row.at("verdict_mismatches"), &J::Int(0));
+        assert_eq!(row.at("witness_failures"), &J::Int(0));
+        assert_eq!(row.at("inc_alloc_calls"), &J::Int(0));
+        assert_eq!(row.at("inc_alloc_bytes"), &J::Int(0));
+    }
+    for row in report.at("woodbury_d0_updates").arr() {
+        assert_eq!(row.at("rref_failures"), &J::Int(0));
+        assert_eq!(row.at("solve_mismatches"), &J::Int(0));
+    }
+    for ctrl in report.at("adversarial_controls").arr() {
+        assert_eq!(ctrl.at("ok"), &J::Bool(true));
+    }
+}
+
+fn strip_lean_comments(src: &str) -> String {
+    let chars: Vec<char> = src.chars().collect();
+    let mut out = String::with_capacity(src.len());
+    let mut i = 0usize;
+    let mut depth = 0usize;
+    while i < chars.len() {
+        if depth == 0 && i + 1 < chars.len() && chars[i] == '-' && chars[i + 1] == '-' {
+            i += 2;
+            while i < chars.len() && chars[i] != '\n' {
+                i += 1;
+            }
+            if i < chars.len() {
+                out.push('\n');
+                i += 1;
+            }
+        } else if i + 1 < chars.len() && chars[i] == '/' && chars[i + 1] == '-' {
+            depth += 1;
+            i += 2;
+        } else if depth > 0 && i + 1 < chars.len() && chars[i] == '-' && chars[i + 1] == '/' {
+            depth -= 1;
+            i += 2;
+        } else if depth > 0 {
+            if chars[i] == '\n' {
+                out.push('\n');
+            }
+            i += 1;
+        } else {
+            out.push(chars[i]);
+            i += 1;
+        }
+    }
+    out
+}
+
+fn is_lean_ident_char(c: char) -> bool {
+    c.is_alphanumeric() || c == '_' || c == '\''
+}
+
+fn contains_lean_anchor(haystack: &str, needle: &str) -> bool {
+    let mut offset = 0usize;
+    while let Some(rel) = haystack[offset..].find(needle) {
+        let start = offset + rel;
+        let end = start + needle.len();
+        let left_ok = haystack[..start]
+            .chars()
+            .next_back()
+            .is_none_or(|c| !is_lean_ident_char(c));
+        let right_ok = haystack[end..]
+            .chars()
+            .next()
+            .is_none_or(|c| !is_lean_ident_char(c));
+        if left_ok && right_ok {
+            return true;
+        }
+        let step = haystack[start..].chars().next().map_or(1, char::len_utf8);
+        offset = start + step;
+    }
+    false
+}
+
+fn has_forbidden_lean_axiom_or_unsafe(code: &str) -> bool {
+    code.lines().any(|line| {
+        let mut tokens = line.split_whitespace();
+        let Some(first) = tokens.next() else {
+            return false;
+        };
+        if matches!(first, "axiom" | "unsafe") {
+            return true;
+        }
+        matches!(first, "private" | "protected" | "noncomputable")
+            && matches!(tokens.next(), Some("axiom" | "unsafe"))
+    })
+}
+
+#[test]
+fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
+    let probe = strip_lean_comments("theorem u : ∀ n, n → n := by /- sorry -/ admit -- c\n");
+    assert!(probe.contains("∀") && probe.contains("→"));
+    assert!(!contains_lean_anchor(&probe, "sorry"));
+    assert!(contains_lean_anchor(&probe, "admit"));
+    assert!(!contains_lean_anchor(
+        "theorem syndrome_vadd_fake : True",
+        "theorem syndrome_vadd"
+    ));
+    assert!(has_forbidden_lean_axiom_or_unsafe("private axiom foo : False"));
+
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
+    let src = std::fs::read_to_string(
+        root.join("lean4/WitnessedDifference/IncrementalF2Repair.lean"),
+    )
+    .expect("read lean4/WitnessedDifference/IncrementalF2Repair.lean");
+    let code = strip_lean_comments(&src);
+
+    assert!(
+        !contains_lean_anchor(&code, "sorry"),
+        "IncrementalF2Repair.lean must remain sorry-free"
+    );
+    assert!(
+        !contains_lean_anchor(&code, "admit"),
+        "IncrementalF2Repair.lean must remain admit-free"
+    );
+    assert!(
+        !code.contains("sorryAx"),
+        "IncrementalF2Repair.lean must not reference sorryAx"
+    );
+    assert!(
+        !code.contains("@[implemented_by") && !code.contains("@[extern"),
+        "IncrementalF2Repair.lean must not override definitions via @[implemented_by] or @[extern]"
+    );
+    assert!(
+        !code.contains("Mathlib"),
+        "IncrementalF2Repair.lean must remain core-only (no Mathlib imports)"
+    );
+    assert!(
+        !code.contains("Classical.choice"),
+        "IncrementalF2Repair.lean must remain constructive (no Classical.choice)"
+    );
+    assert!(
+        !has_forbidden_lean_axiom_or_unsafe(&code),
+        "IncrementalF2Repair.lean must introduce no custom axioms or unsafe declarations"
+    );
+    assert!(
+        contains_lean_anchor(&code, "import WitnessedDifference.F2WitnessTrichotomy"),
+        "IncrementalF2Repair.lean must import WitnessedDifference.F2WitnessTrichotomy"
+    );
+
+    for decl in [
+        "theorem syndrome_vadd",
+        "theorem flat_after_repair_iff",
+        "theorem gaugeExact_vadd",
+        "structure DualBasis",
+        "theorem pairing_vadd",
+        "theorem extractor_vadd",
+        "theorem separator_of_nonzero_pairing",
+        "theorem exact_iff_pairings_zero",
+        "theorem dualBasis_step_invariant",
+        "def runSteps",
+        "def ValidRepairs",
+        "theorem runSteps_maintains",
+        "def rowUpdate",
+        "def toggleEntry",
+        "theorem applyT_rowUpdate",
+        "theorem toggleEntry_breaks_cocycle",
+        "theorem cocycle_survives_rowUpdate_of_zero",
+        "theorem cocycle_vadd_repair_rowUpdate",
+        "def matMulRow",
+        "theorem matMulRow_rowUpdate",
+        "theorem rowAdd_preserves_mul",
+        "theorem zero_mulRow_is_cocycle",
+        "theorem tri_static_cocycle_ok",
+        "theorem tri_toggle_breaks_static_cocycle",
+        "def diamondD0",
+        "theorem diamond_cocycle1_ok",
+        "theorem diamond_cocycle2_ok",
+        "theorem diamond_toggle_vadd_repaired",
+    ] {
+        assert!(
+            contains_lean_anchor(&code, decl),
+            "IncrementalF2Repair.lean missing expected declaration anchor: {decl}"
+        );
+    }
+}

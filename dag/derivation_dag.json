@@ -21,28 +21,32 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "151706bd4cf883edbad61d132775b29eddfd9fb39117ba5eac8ee12be6bc6021"
+          "sha256": "b8e0b69a6c5a9ae814f95214ac239aad9a94feac7ebcc0f79a408e2c5fd6d4b6"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "10e09ab7600c4d71d85322f69c45c21e60931d01f7b21cb27cded9cbb23e0a8a"
+          "sha256": "b32a1f831226a5f106e709443932869f8ffe6a350c7ac2e94afb16542df0a33d"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "e3d9bec5f7affa6a3ef5e2ed2c5085c4edc1d9145fe976a5436f503f9f39e751",
+          "sha256": "262edddefe0f9ff3bef1d246e5dd879526bd158c8fe14883ad761519bdaa3697",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "040894d7204645617abef11cdf8c5610065116755dc810d60f0f0283fc8f615f"
+          "uncompressed_sha256": "a5771dd11a85833adb5d0d3dae26614289e44fefa76059e9a30f42de0ea45f0b"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 982,
+        "inventory_records": 1472,
         "cross_language_candidate_blob_pairs": 3360,
-        "source_classified_blob_pairs": 1790,
-        "unreviewed_blob_pairs": 1570
+        "source_classified_blob_pairs": 3360,
+        "unreviewed_blob_pairs": 0,
+        "markdown_candidate_path_pairs": 2751,
+        "markdown_reviewed_path_pairs": 2629,
+        "markdown_unreviewed_path_pairs": 122,
+        "markdown_path_pairs_with_drift_measure_or_prior_review": 2629
       },
-      "open": "Semantic duplicate adjudication across the seven pinned repositories remains incomplete."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 122 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
     },
     {
       "id": "LGGR-I-F1-2026-11-14",
@@ -69,14 +73,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 471 derived results (checked by 9880 constructive Lean 4.33.0 theorems across 354 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 473 derived results (checked by 9894 constructive Lean 4.33.0 theorems across 356 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 561-node derivation DAG is explicitly typed as DERIVED (471), OWED (80), or IMAGINED (10), all 9880 theorems across 354 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 563-node derivation DAG is explicitly typed as DERIVED (473), OWED (80), or IMAGINED (10), all 9894 theorems across 356 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 471,
+      "count": 473,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3618,6 +3622,24 @@
       "allowed_axioms": [
         "propext",
         "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WolandNewestRecheck",
+      "source": "lean4/WitnessedDifference/WolandNewestRecheck.lean",
+      "receipt": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WolandSelectedRecheckVerdict",
+      "source": "lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
+      "receipt": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "propext"
       ]
     },
     {
@@ -39477,6 +39499,84 @@
       }
     },
     {
+      "id": "DER-370",
+      "code": "WOLAND-NEWEST-RECHECK",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Woland newest replay pair across successors",
+      "statement": "In a finite chronological Woland history with admitted continuation markers, replay at index i sees precisely the earlier observations and the markers effective at or before i. A pair is eligible when its observation carries a check or is blocked and the replayed action is a recheck with the same action ID. The selector returns the newest eligible pair, or none if every pair is ineligible. Later continuation markers leave earlier replay unchanged. A blocked eligible pair outranks any older completed check. The result concerns replay-pair selection; receipt binding and verdict evaluation follow selection.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/WolandNewestRecheck.lean",
+        "lean_module": "WitnessedDifference.WolandNewestRecheck",
+        "receipt_json": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json",
+        "lean_theorems": [
+          "first_eligible_exact",
+          "none_iff_no_eligible",
+          "select_newest_iff",
+          "future_continuation_invisible",
+          "boundary_continuation_visible",
+          "replay_unchanged_by_future_continuation",
+          "blocked_matching_recheck_eligible"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/woland_newest_recheck/README.md",
+          "dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-371",
+      "code": "WOLAND-SELECTED-RECHECK-VERDICT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Woland verdict from the selected recheck",
+      "statement": "Fix a final candidate, its host-custodied manifest, an effective acceptance, and supplied historical replay and receipt data. The newest eligible replay pair determines the verdict. If no pair is eligible there is no host check on record. If the selected action's acceptance is stale, the verdict is CURRENT_ACCEPTANCE_UNCHECKED even when the pair is blocked. For a current action, blocking precedes receipt evaluation. For a current unblocked pair with a receipt, binding mismatch precedes manifest mismatch, and a correctly bound receipt on the final manifest gives CHECK_PASSED at exit zero or CHECK_FAILED otherwise. The verdict reads no other receipt once the pair is fixed.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
+        "lean_module": "WitnessedDifference.WolandSelectedRecheckVerdict",
+        "receipt_json": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json",
+        "lean_theorems": [
+          "newest_pair_determines_verdict",
+          "stale_precedes_blocking_and_receipt",
+          "current_blocked_precedes_receipt",
+          "current_completed_uses_selected_receipt",
+          "other_receipts_irrelevant",
+          "no_selected_pair_no_host_check",
+          "selected_completed_outcome"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/woland_selected_recheck_verdict/README.md",
+          "dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json"
+        ]
+      }
+    },
+    {
       "id": "DER-9123",
       "code": "CONSTRUCTIVE-ORDERED-FIELD-SUPPORT",
       "bucket": "DERIVED",
@@ -50315,6 +50415,36 @@
       "kind": "derives",
       "note": "Retained E6 occurrence table and source counter definitions reused by the independent executable comparison.",
       "to": "DER-9122"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-370",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-369",
+      "to": "DER-370",
+      "kind": "derives",
+      "note": "Expands the replay-pair selection premise used by the successor-recheck verdict model."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-371",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-369",
+      "to": "DER-371",
+      "kind": "derives",
+      "note": "Reuse the completed recheck verdict precedence."
+    },
+    {
+      "from": "DER-370",
+      "to": "DER-371",
+      "kind": "derives",
+      "note": "Use historical prefix replay and newest eligible pair selection."
     },
     {
       "from": "OWE-01",

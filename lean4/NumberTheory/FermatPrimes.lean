@@ -608,7 +608,7 @@ theorem fermat_factor_lucas_mod {n p : Nat} (hn : 2 ≤ n) (hp : isPrime p)
   rw [hpeq, Nat.add_mul_mod_self_left]
   exact Nat.mod_eq_of_lt hmod_gt
 
-/-! ## 4. Fast `O(log B)` Trial-Division Primality Helper & Concrete Witnesses -/
+/-! ## 4. Balanced trial division: O(B) trials, O(log B) recursion depth -/
 
 def noDivFuel : Nat → Nat → Nat → Nat → Bool
   | 0, _, _, len => len == 0
@@ -698,6 +698,750 @@ theorem dvd_641_fermat5 : 641 ∣ fermatNum 5 := by decide
 theorem lucas_641_mod_128 : 641 % 2 ^ (5 + 2) = 1 :=
   fermat_factor_lucas_mod (by decide) prime_641 dvd_641_fermat5
 
+/-! ## Part 4: Pépin's Primality Criterion (Constructive Euler-Gauss Bijection) -/
+
+/-- Bounded upward search for the least divisor `≥ d` of `m`. -/
+def firstDiv (m d : Nat) : Nat → Nat
+  | 0 => m
+  | fuel + 1 =>
+      if d ≥ m then m
+      else if d ∣ m then d
+      else firstDiv m (d + 1) fuel
+
+theorem firstDiv_dvd (m d fuel : Nat) : firstDiv m d fuel ∣ m := by
+  induction fuel generalizing d with
+  | zero => exact Nat.dvd_refl m
+  | succ f ih =>
+      unfold firstDiv
+      split
+      · exact Nat.dvd_refl m
+      · split
+        · assumption
+        · exact ih (d + 1)
+
+theorem firstDiv_ge_two {m d fuel : Nat} (hm : 2 ≤ m) (hd : 2 ≤ d) :
+    2 ≤ firstDiv m d fuel := by
+  induction fuel generalizing d with
+  | zero => exact hm
+  | succ f ih =>
+      unfold firstDiv
+      split
+      · exact hm
+      · split
+        · exact hd
+        · exact ih (by omega)
+
+theorem firstDiv_no_lt_dvd {m d fuel : Nat} (hd : 2 ≤ d) (hfuel : m - d ≤ fuel)
+    (hmin : ∀ k, 2 ≤ k → k < d → ¬ (k ∣ m)) :
+    ∀ k, 2 ≤ k → k < firstDiv m d fuel → ¬ (k ∣ m) := by
+  induction fuel generalizing d with
+  | zero =>
+      intro k hk2 hlt
+      exact hmin k hk2 (by unfold firstDiv at hlt; omega)
+  | succ f ih =>
+      unfold firstDiv
+      split
+      · intro k hk2 hlt
+        exact hmin k hk2 (by omega)
+      · split
+        · intro k hk2 hlt
+          exact hmin k hk2 hlt
+        · refine ih (by omega) (by omega) ?_
+          intro k hk2 hlt hdvd
+          cases Nat.lt_or_eq_of_le (Nat.lt_succ_iff.mp hlt) with
+          | inl hlt' => exact hmin k hk2 hlt' hdvd
+          | inr heq => subst heq; contradiction
+
+/-- Constructive existence of a prime factor for every `m ≥ 2`. -/
+theorem exists_prime_dvd {m : Nat} (hm : 2 ≤ m) :
+    ∃ p, isPrime p ∧ p ∣ m := by
+  refine ⟨firstDiv m 2 m, ⟨firstDiv_ge_two hm (by decide), ?_⟩, firstDiv_dvd m 2 m⟩
+  intro e he_lt he_dvd
+  have hem : e ∣ m := Nat.dvd_trans he_dvd (firstDiv_dvd m 2 m)
+  cases e with
+  | zero =>
+      have hm0 : m = 0 := Nat.eq_zero_of_zero_dvd hem
+      omega
+  | succ e' =>
+      cases e' with
+      | zero => exact Or.inl rfl
+      | succ e'' =>
+          have he2 : 2 ≤ e'' + 2 := by omega
+          have heq_or_lt := Nat.lt_or_eq_of_le (Nat.lt_succ_iff.mp he_lt)
+          cases heq_or_lt with
+          | inl hlt =>
+              exfalso
+              exact firstDiv_no_lt_dvd (m := m) (d := 2) (fuel := m)
+                (by decide) (by omega) (fun k hk2 hlt2 => by omega)
+                (e'' + 2) he2 hlt hem
+          | inr heq => exact Or.inr heq
+
+theorem fermatNum_half_exp {n : Nat} (_hn : 1 ≤ n) :
+    (fermatNum n - 1) / 2 = 2 ^ (2 ^ n - 1) := by
+  have h1 : 1 ≤ 2 ^ n := Nat.one_le_pow n 2 (by decide)
+  have hexp : 2 ^ n = (2 ^ n - 1) + 1 := (Nat.sub_add_cancel h1).symm
+  have hpow : 2 ^ (2 ^ n) = 2 ^ (2 ^ n - 1) * 2 :=
+    (congrArg (2 ^ ·) hexp).trans (Nat.pow_succ 2 (2 ^ n - 1))
+  unfold fermatNum
+  omega
+
+/-- Pépin sufficiency: if `3 ^ ((F_n - 1) / 2) ≡ F_n - 1 (mod F_n)` for `n ≥ 1`, then `F_n` is prime. -/
+theorem pepin_sufficient {n : Nat} (hn : 1 ≤ n)
+    (hpepin : 3 ^ ((fermatNum n - 1) / 2) % fermatNum n = fermatNum n - 1) :
+    isPrime (fermatNum n) := by
+  have hF3 : 3 ≤ fermatNum n := fermatNum_ge_three n
+  have hF2 : 2 ≤ fermatNum n := Nat.le_trans (by decide : 2 ≤ 3) hF3
+  obtain ⟨p, hp, hpd⟩ := exists_prime_dvd hF2
+  have hp3 : 3 ≤ p := fermat_prime_ge_three hp hpd
+  have hhalf_exp : (fermatNum n - 1) / 2 = 2 ^ (2 ^ n - 1) := fermatNum_half_exp hn
+  rw [hhalf_exp] at hpepin
+  have hmod_succ : (3 ^ (2 ^ (2 ^ n - 1)) + 1) % fermatNum n = 0 := by
+    rw [Nat.add_mod, hpepin, Nat.mod_eq_of_lt (by omega : 1 < fermatNum n)]
+    have hsum : fermatNum n - 1 + 1 = fermatNum n := by omega
+    rw [hsum, Nat.mod_self]
+  have hF_dvd : fermatNum n ∣ 3 ^ (2 ^ (2 ^ n - 1)) + 1 := Nat.dvd_of_mod_eq_zero hmod_succ
+  have hp_dvd_succ : p ∣ 3 ^ (2 ^ (2 ^ n - 1)) + 1 := Nat.dvd_trans hpd hF_dvd
+  have hmod_half : 3 ^ (2 ^ (2 ^ n - 1)) % p = p - 1 :=
+    mod_pred_of_dvd_succ hp3 hp_dvd_succ
+  have hhalf_ne : 3 ^ (2 ^ (2 ^ n - 1)) % p ≠ 1 := by omega
+  have hsq : (3 ^ (2 ^ (2 ^ n - 1)) * 3 ^ (2 ^ (2 ^ n - 1))) % p = 1 :=
+    sq_pred_mod hp3 hmod_half
+  have htop : 3 ^ (2 ^ (2 ^ n)) % p = 1 := by
+    have h1 : 1 ≤ 2 ^ n := Nat.one_le_pow n 2 (by decide)
+    have hexp : 2 ^ n = (2 ^ n - 1) + 1 := (Nat.sub_add_cancel h1).symm
+    have hsucc : 2 ^ (2 ^ n) = 2 ^ (2 ^ n - 1) * 2 :=
+      (congrArg (2 ^ ·) hexp).trans (Nat.pow_succ 2 (2 ^ n - 1))
+    have hpow2 : 2 ^ (2 ^ n) = 2 ^ (2 ^ n - 1) + 2 ^ (2 ^ n - 1) := by omega
+    rw [hpow2, Nat.pow_add]
+    exact hsq
+  have hnd3 : ¬ (p ∣ 3) := by
+    intro h3
+    have hpos_exp : 1 ≤ 2 ^ (2 ^ n - 1) := Nat.one_le_pow _ 2 (by decide)
+    have hpow_dvd : 3 ∣ 3 ^ (2 ^ (2 ^ n - 1)) := by
+      have hsub : 2 ^ (2 ^ n - 1) = (2 ^ (2 ^ n - 1) - 1) + 1 := (Nat.sub_add_cancel hpos_exp).symm
+      rw [hsub, Nat.pow_succ]
+      exact Nat.dvd_mul_left 3 _
+    have hp_dvd_pow : p ∣ 3 ^ (2 ^ (2 ^ n - 1)) := Nat.dvd_trans h3 hpow_dvd
+    have hz : 3 ^ (2 ^ (2 ^ n - 1)) % p = 0 := Nat.mod_eq_zero_of_dvd hp_dvd_pow
+    omega
+  have hferm : 3 ^ (p - 1) % p = 1 := fermat_little_one hp hnd3
+  have hdvd : 2 ^ (2 ^ n) ∣ p - 1 := by
+    refine order_pow_two_dvd (a := 3) (m := p) (r := 2 ^ n) (M := p - 1)
+      (isPrime_ge_two hp) (by omega) (Nat.one_le_pow n 2 (by decide))
+      htop hhalf_ne hferm
+  have hle_sub : 2 ^ (2 ^ n) ≤ p - 1 := Nat.le_of_dvd (by omega) hdvd
+  have hF_le_p : fermatNum n ≤ p := by
+    unfold fermatNum
+    omega
+  have hp_le_F : p ≤ fermatNum n := Nat.le_of_dvd (fermatNum_pos n) hpd
+  have heq : p = fermatNum n := Nat.le_antisymm hp_le_F hF_le_p
+  rw [← heq]
+  exact hp
+
+private theorem pow_two_two_pow_mod_12 : ∀ k : Nat, 2 ^ (2 ^ (k + 1)) % 12 = 4
+  | 0 => rfl
+  | k + 1 => by
+      have ih := pow_two_two_pow_mod_12 k
+      have hsplit : 2 ^ (k + 2) = 2 ^ (k + 1) + 2 ^ (k + 1) := by
+        rw [Nat.pow_succ]
+        omega
+      rw [hsplit, Nat.pow_add, Nat.mul_mod, ih]
+
+theorem fermatNum_mod_12 {n : Nat} (hn : 1 ≤ n) : fermatNum n % 12 = 5 := by
+  have hn' : n = (n - 1) + 1 := (Nat.sub_add_cancel hn).symm
+  rw [hn']
+  unfold fermatNum
+  rw [Nat.add_mod, pow_two_two_pow_mod_12 (n - 1)]
+
+private def gaussMap3 (k x : Nat) : Nat :=
+  if x ≤ 2 * k then 3 * x
+  else if x ≤ 4 * k + 1 then (12 * k + 5) - 3 * x
+  else 3 * x - (12 * k + 5)
+
+private def gaussInv3 (k y : Nat) : Nat :=
+  if y % 3 = 0 then y / 3
+  else if y % 3 = 2 then ((12 * k + 5) - y) / 3
+  else ((12 * k + 5) + y) / 3
+
+private theorem gaussMap3_bounds {k x : Nat} (hx1 : 1 ≤ x) (hx2 : x ≤ 6 * k + 2) :
+    1 ≤ gaussMap3 k x ∧ gaussMap3 k x ≤ 6 * k + 2 := by
+  unfold gaussMap3
+  cases Decidable.em (x ≤ 2 * k) with
+  | inl h1 =>
+      rw [if_pos h1]
+      exact ⟨by omega, by omega⟩
+  | inr h1 =>
+      rw [if_neg h1]
+      cases Decidable.em (x ≤ 4 * k + 1) with
+      | inl h2 =>
+          rw [if_pos h2]
+          exact ⟨by omega, by omega⟩
+      | inr h2 =>
+          rw [if_neg h2]
+          exact ⟨by omega, by omega⟩
+
+private theorem gaussInv3_bounds {k y : Nat} (hy1 : 1 ≤ y) (hy2 : y ≤ 6 * k + 2) :
+    1 ≤ gaussInv3 k y ∧ gaussInv3 k y ≤ 6 * k + 2 := by
+  unfold gaussInv3
+  cases Decidable.em (y % 3 = 0) with
+  | inl h0 =>
+      rw [if_pos h0]
+      exact ⟨by omega, by omega⟩
+  | inr h0 =>
+      rw [if_neg h0]
+      cases Decidable.em (y % 3 = 2) with
+      | inl h2 =>
+          rw [if_pos h2]
+          exact ⟨by omega, by omega⟩
+      | inr h2 =>
+          rw [if_neg h2]
+          exact ⟨by omega, by omega⟩
+
+private theorem gaussInv3_gaussMap3 {k x : Nat} (hx1 : 1 ≤ x) (_hx2 : x ≤ 6 * k + 2) :
+    gaussInv3 k (gaussMap3 k x) = x := by
+  unfold gaussMap3 gaussInv3
+  cases Decidable.em (x ≤ 2 * k) with
+  | inl h1 => simp [h1]
+  | inr h1 =>
+    cases Decidable.em (x ≤ 4 * k + 1) with
+    | inl h2 =>
+      have hm3 : (12 * k + 5 - 3 * x) % 3 = 2 := by omega
+      simp [h1, h2, hm3]
+      omega
+    | inr h2 =>
+      have hm0 : (3 * x - (12 * k + 5)) % 3 ≠ 0 := by omega
+      have hm2 : (3 * x - (12 * k + 5)) % 3 ≠ 2 := by omega
+      simp [h1, h2, hm0, hm2]
+      omega
+
+private theorem gaussMap3_gaussInv3 {k y : Nat} (hy1 : 1 ≤ y) (hy2 : y ≤ 6 * k + 2) :
+    gaussMap3 k (gaussInv3 k y) = y := by
+  unfold gaussInv3 gaussMap3
+  cases Decidable.em (y % 3 = 0) with
+  | inl h0 =>
+    have hb : y / 3 ≤ 2 * k := by omega
+    simp [h0, hb]
+    omega
+  | inr h0 =>
+    cases Decidable.em (y % 3 = 2) with
+    | inl h2 =>
+      have hb1 : ¬ (((12 * k + 5) - y) / 3 ≤ 2 * k) := by omega
+      have hb2 : ((12 * k + 5) - y) / 3 ≤ 4 * k + 1 := by omega
+      simp [h2, hb1, hb2]
+      omega
+    | inr h2 =>
+      have hb1 : ¬ (((12 * k + 5) + y) / 3 ≤ 2 * k) := by omega
+      have hb2 : ¬ (((12 * k + 5) + y) / 3 ≤ 4 * k + 1) := by omega
+      simp [h0, h2, hb1, hb2]
+      omega
+
+private def range1 : Nat → List Nat
+  | 0 => []
+  | n + 1 => range1 n ++ [n + 1]
+
+private def count1 (z : Nat) : List Nat → Nat
+  | [] => 0
+  | y :: ys => if z = y then count1 z ys + 1 else count1 z ys
+
+private def erase1 (z : Nat) : List Nat → List Nat
+  | [] => []
+  | y :: ys => if z = y then ys else y :: erase1 z ys
+
+private def nodup1 : List Nat → Prop
+  | [] => True
+  | x :: xs => x ∉ xs ∧ nodup1 xs
+
+private def listProd : List Nat → Nat
+  | [] => 1
+  | x :: xs => x * listProd xs
+
+private theorem mem_range1 (n x : Nat) : x ∈ range1 n ↔ 1 ≤ x ∧ x ≤ n := by
+  induction n with
+  | zero =>
+      constructor
+      · intro h
+        simp [range1] at h
+      · intro h
+        omega
+  | succ n ih =>
+      simp only [range1, List.mem_append, List.mem_singleton, ih]
+      constructor
+      · intro h
+        cases h with
+        | inl h' => exact ⟨h'.1, by omega⟩
+        | inr heq => subst heq; exact ⟨by omega, Nat.le_refl _⟩
+      · intro ⟨h1, h2⟩
+        cases Nat.lt_or_eq_of_le h2 with
+        | inl hlt => exact Or.inl ⟨h1, Nat.lt_succ_iff.mp hlt⟩
+        | inr heq => exact Or.inr heq
+
+private theorem count1_append (z : Nat) (xs ys : List Nat) :
+    count1 z (xs ++ ys) = count1 z xs + count1 z ys := by
+  induction xs with
+  | nil => simp [count1]
+  | cons x xs ih =>
+      simp [count1, ih]
+      split <;> omega
+
+private theorem count1_range1 (n z : Nat) :
+    count1 z (range1 n) = if 1 ≤ z ∧ z ≤ n then 1 else 0 := by
+  induction n with
+  | zero =>
+      simp [range1, count1]
+      omega
+  | succ n ih =>
+      rw [range1, count1_append, ih]
+      simp only [count1]
+      cases Decidable.em (z = n + 1) with
+      | inl hzn =>
+        subst hzn
+        cases Decidable.em (1 ≤ n + 1) with
+        | inl _ =>
+          have hnot : ¬ (n + 1 ≤ n) := by omega
+          simp [hnot]
+        | inr h1 => omega
+      | inr hzn =>
+        cases Decidable.em (1 ≤ z) with
+        | inl h1 =>
+          cases Decidable.em (z ≤ n) with
+          | inl hle =>
+            have hle1 : z ≤ n + 1 := by omega
+            simp [hzn, h1, hle, hle1]
+          | inr hle =>
+            have hle1 : ¬ (z ≤ n + 1) := by omega
+            simp [hzn, h1, hle, hle1]
+        | inr h1 => simp [hzn, h1]
+
+private theorem nodup1_append {xs ys : List Nat} (hxs : nodup1 xs) (hys : nodup1 ys)
+    (hdisj : ∀ z, z ∈ xs → z ∉ ys) : nodup1 (xs ++ ys) := by
+  induction xs with
+  | nil => exact hys
+  | cons x xs ih =>
+      simp [nodup1] at hxs ⊢
+      exact ⟨⟨hxs.1, fun h => hdisj x List.mem_cons_self h⟩,
+        ih hxs.2 (fun z hz => hdisj z (List.mem_cons_of_mem x hz))⟩
+
+private theorem nodup1_range1 (n : Nat) : nodup1 (range1 n) := by
+  induction n with
+  | zero => trivial
+  | succ n ih =>
+      refine nodup1_append ih ⟨by simp, trivial⟩ ?_
+      intro z hz hmem
+      simp at hmem
+      rw [mem_range1] at hz
+      omega
+
+private theorem nodup1_map {xs : List Nat} {f : Nat → Nat} (hnd : nodup1 xs)
+    (hinj : ∀ a b, a ∈ xs → b ∈ xs → f a = f b → a = b) :
+    nodup1 (xs.map f) := by
+  induction xs with
+  | nil => trivial
+  | cons x xs ih =>
+      simp [nodup1] at hnd ⊢
+      refine ⟨?_, ih hnd.2 (fun a b ha hb => hinj a b (List.mem_cons_of_mem x ha) (List.mem_cons_of_mem x hb))⟩
+      intro y hy hyfx
+      have heq := hinj y x (List.mem_cons_of_mem x hy) List.mem_cons_self hyfx
+      subst heq
+      exact hnd.1 hy
+
+private theorem count1_eq_zero_of_not_mem {z : Nat} {xs : List Nat} (h : z ∉ xs) :
+    count1 z xs = 0 := by
+  induction xs with
+  | nil => rfl
+  | cons x xs ih =>
+      simp [count1]
+      split
+      · next heq => subst heq; exact absurd List.mem_cons_self h
+      · exact ih (fun hm => h (List.mem_cons_of_mem x hm))
+
+private theorem count1_eq_one_of_nodup1_mem {z : Nat} {xs : List Nat}
+    (hnd : nodup1 xs) (hmem : z ∈ xs) : count1 z xs = 1 := by
+  induction xs with
+  | nil => cases hmem
+  | cons x xs ih =>
+      simp [nodup1] at hnd
+      simp [count1]
+      cases hmem with
+      | head =>
+          rw [if_pos rfl, count1_eq_zero_of_not_mem hnd.1]
+      | tail _ hm =>
+          split
+          · next heq => subst heq; exact absurd hm hnd.1
+          · exact ih hnd.2 hm
+
+private theorem mem_of_count1_pos {z : Nat} {xs : List Nat} (h : 0 < count1 z xs) :
+    z ∈ xs := by
+  induction xs with
+  | nil => simp [count1] at h
+  | cons x xs ih =>
+      simp [count1] at h
+      split at h
+      · next heq => subst heq; exact List.mem_cons_self
+      · exact List.mem_cons_of_mem x (ih h)
+
+private theorem listProd_erase1 {z : Nat} {xs : List Nat} (hmem : z ∈ xs) :
+    listProd xs = z * listProd (erase1 z xs) := by
+  induction xs with
+  | nil => cases hmem
+  | cons x xs ih =>
+      simp [erase1, listProd]
+      cases hmem with
+      | head => rw [if_pos rfl]
+      | tail _ hm =>
+          split
+          · next heq => subst heq; rfl
+          · simp [listProd, ih hm]
+            rw [← Nat.mul_assoc, Nat.mul_comm x z, Nat.mul_assoc]
+
+private theorem count1_erase1 (w z : Nat) (xs : List Nat) :
+    count1 w (erase1 z xs) = if w = z then count1 w xs - 1 else count1 w xs := by
+  induction xs with
+  | nil => simp [erase1, count1]
+  | cons x xs ih =>
+      simp only [erase1]
+      cases Decidable.em (z = x) with
+      | inl hzx =>
+        rw [if_pos hzx]
+        subst hzx
+        simp only [count1]
+        cases Decidable.em (w = z) with
+        | inl hwz => subst hwz; simp
+        | inr hwz => simp [hwz]
+      | inr hzx =>
+        rw [if_neg hzx]
+        simp only [count1, ih]
+        cases Decidable.em (w = x) with
+        | inl hwx =>
+          cases Decidable.em (w = z) with
+          | inl hwz => subst hwx; exact absurd hwz.symm hzx
+          | inr hwz => simp [hwx, Ne.symm hzx]
+        | inr hwx =>
+          cases Decidable.em (w = z) with
+          | inl hwz => simp [hwz, hzx]
+          | inr hwz => simp [hwx, hwz]
+
+private theorem listProd_eq_of_count1_eq :
+    ∀ (xs ys : List Nat), (∀ z, count1 z xs = count1 z ys) → listProd xs = listProd ys
+  | [], [], _ => rfl
+  | [], y :: ys, h => by
+      have hy := h y
+      simp only [count1] at hy
+      exact absurd hy (Nat.ne_of_lt (Nat.succ_pos _))
+  | x :: xs, ys, h => by
+      have hxpos : 0 < count1 x ys := by
+        rw [← h x]
+        simp [count1]
+      have hxmem : x ∈ ys := mem_of_count1_pos hxpos
+      have ih := listProd_eq_of_count1_eq xs (erase1 x ys) (fun z => by
+        rw [count1_erase1, ← h z]
+        simp only [count1]
+        cases Decidable.em (z = x) with
+        | inl hzx => simp [hzx]
+        | inr hzx => simp [hzx])
+      simp only [listProd, ih]
+      exact (listProd_erase1 hxmem).symm
+
+private theorem listProd_map_gaussMap3 (k : Nat) :
+    listProd ((range1 (6 * k + 2)).map (gaussMap3 k)) = listProd (range1 (6 * k + 2)) := by
+  let L := range1 (6 * k + 2)
+  have hnd : nodup1 (L.map (gaussMap3 k)) := by
+    refine nodup1_map (nodup1_range1 (6 * k + 2)) ?_
+    intro a b ha hb hfab
+    rw [mem_range1] at ha hb
+    have ha' := gaussInv3_gaussMap3 ha.1 ha.2
+    have hb' := gaussInv3_gaussMap3 hb.1 hb.2
+    rw [hfab] at ha'
+    exact ha'.symm.trans hb'
+  refine listProd_eq_of_count1_eq _ _ (fun z => ?_)
+  rw [count1_range1]
+  cases Decidable.em (1 ≤ z ∧ z ≤ 6 * k + 2) with
+  | inl hz =>
+    rw [if_pos hz]
+    have hg := gaussInv3_bounds hz.1 hz.2
+    have hgin : gaussInv3 k z ∈ L := (mem_range1 (6 * k + 2) (gaussInv3 k z)).mpr hg
+    have hzmem : z ∈ L.map (gaussMap3 k) := by
+      rw [List.mem_map]
+      exact ⟨gaussInv3 k z, hgin, gaussMap3_gaussInv3 hz.1 hz.2⟩
+    exact count1_eq_one_of_nodup1_mem hnd hzmem
+  | inr hz =>
+    rw [if_neg hz]
+    refine count1_eq_zero_of_not_mem ?_
+    intro hmem
+    rw [List.mem_map] at hmem
+    obtain ⟨x, hx, hfx⟩ := hmem
+    rw [mem_range1] at hx
+    have hb := gaussMap3_bounds hx.1 hx.2
+    rw [hfx] at hb
+    exact hz hb
+
+private theorem mod_eq_of_add_mod_zero {x y z p : Nat}
+    (hx : (x + z) % p = 0) (hy : (y + z) % p = 0) :
+    x % p = y % p := by
+  cases Decidable.em (p = 0) with
+  | inl hp0 => subst hp0; omega
+  | inr hp0 =>
+    have hxp : 0 < p := Nat.pos_of_ne_zero hp0
+    have hx' : (x % p + z % p) % p = 0 := by rw [← Nat.add_mod]; exact hx
+    have hy' : (y % p + z % p) % p = 0 := by rw [← Nat.add_mod]; exact hy
+    have h1 : x % p < p := Nat.mod_lt x hxp
+    have h2 : y % p < p := Nat.mod_lt y hxp
+    have h3 : z % p < p := Nat.mod_lt z hxp
+    cases Decidable.em (z % p = 0) with
+    | inl hz0 =>
+      rw [hz0, Nat.add_zero, Nat.mod_eq_of_lt h1] at hx'
+      rw [hz0, Nat.add_zero, Nat.mod_eq_of_lt h2] at hy'
+      omega
+    | inr hz0 =>
+      have hx_sum : x % p + z % p = p := by
+        have hd := Nat.dvd_of_mod_eq_zero hx'
+        obtain ⟨q, hq⟩ := hd
+        cases q with
+        | zero => omega
+        | succ q' =>
+            have : p * (q' + 1) = p * q' + p := Nat.mul_succ p q'
+            have hq1 : q' = 0 := by
+              cases Decidable.em (q' = 0) with
+              | inl hq0 => exact hq0
+              | inr hq0 =>
+                have : p ≤ p * q' := Nat.le_mul_of_pos_right p (Nat.pos_of_ne_zero hq0)
+                omega
+            subst hq1; omega
+      have hy_sum : y % p + z % p = p := by
+        have hd := Nat.dvd_of_mod_eq_zero hy'
+        obtain ⟨q, hq⟩ := hd
+        cases q with
+        | zero => omega
+        | succ q' =>
+            have : p * (q' + 1) = p * q' + p := Nat.mul_succ p q'
+            have hq1 : q' = 0 := by
+              cases Decidable.em (q' = 0) with
+              | inl hq0 => exact hq0
+              | inr hq0 =>
+                have : p ≤ p * q' := Nat.le_mul_of_pos_right p (Nat.pos_of_ne_zero hq0)
+                omega
+            subst hq1; omega
+      omega
+
+private def flipCount (k : Nat) : List Nat → Nat
+  | [] => 0
+  | x :: xs =>
+      if 2 * k + 1 ≤ x ∧ x ≤ 4 * k + 1 then flipCount k xs + 1 else flipCount k xs
+
+private theorem flipCount_append (k : Nat) (xs ys : List Nat) :
+    flipCount k (xs ++ ys) = flipCount k xs + flipCount k ys := by
+  induction xs with
+  | nil => simp [flipCount]
+  | cons x xs ih =>
+      simp only [List.cons_append, flipCount, ih]
+      split <;> omega
+
+private theorem flipCount_range1_low (k : Nat) :
+    ∀ m, m ≤ 2 * k → flipCount k (range1 m) = 0
+  | 0, _ => rfl
+  | m + 1, hm => by
+      rw [range1, flipCount_append, flipCount_range1_low k m (by omega)]
+      simp only [flipCount]
+      rw [if_neg (by omega)]
+
+private theorem flipCount_range1_mid (k n : Nat) (h1 : 2 * k ≤ n) (h2 : n ≤ 4 * k + 1) :
+    flipCount k (range1 n) = n - 2 * k := by
+  induction n with
+  | zero =>
+      have hk0 : k = 0 := by omega
+      subst hk0
+      rfl
+  | succ n ih =>
+      rw [range1, flipCount_append]
+      cases Decidable.em (2 * k ≤ n) with
+      | inl hn =>
+        rw [ih hn (by omega)]
+        simp only [flipCount]
+        rw [if_pos ⟨by omega, h2⟩]
+        omega
+      | inr hn =>
+        have heq : n + 1 = 2 * k := by omega
+        rw [flipCount_range1_low k n (by omega)]
+        simp only [flipCount, Nat.zero_add]
+        rw [if_neg (fun h' => by omega)]
+        omega
+
+private theorem flipCount_range1_high (k m : Nat) (hm : 4 * k + 1 ≤ m) :
+    flipCount k (range1 m) = 2 * k + 1 := by
+  induction m with
+  | zero => omega
+  | succ m ih =>
+      cases Decidable.em (4 * k + 1 ≤ m) with
+      | inl hm' =>
+        rw [range1, flipCount_append, ih hm']
+        simp only [flipCount]
+        rw [if_neg (fun h' => by omega)]
+      | inr hm' =>
+        have heq : m + 1 = 4 * k + 1 := by omega
+        rw [heq, flipCount_range1_mid k (4 * k + 1) (by omega) (Nat.le_refl _)]
+        omega
+
+private theorem flipCount_range1_top (k : Nat) :
+    flipCount k (range1 (6 * k + 2)) = 2 * k + 1 :=
+  flipCount_range1_high k (6 * k + 2) (by omega)
+
+private theorem prod_gaussMap3_mod (k : Nat) :
+    ∀ xs : List Nat, (∀ x ∈ xs, 1 ≤ x ∧ x ≤ 6 * k + 2) →
+      if flipCount k xs % 2 = 0 then
+        listProd (xs.map (gaussMap3 k)) % (12 * k + 5) =
+          (3 ^ xs.length * listProd xs) % (12 * k + 5)
+      else
+        (listProd (xs.map (gaussMap3 k)) + 3 ^ xs.length * listProd xs) % (12 * k + 5) = 0
+  | [], _ => by
+      simp [flipCount, listProd]
+  | x :: xs, hxs => by
+      have hx := hxs x List.mem_cons_self
+      have hx_lo : 1 ≤ x := hx.1
+      have hx_hi : x ≤ 6 * k + 2 := hx.2
+      have ih := prod_gaussMap3_mod k xs (fun y hy => hxs y (List.mem_cons_of_mem x hy))
+      let p := 12 * k + 5
+      let u := gaussMap3 k x
+      let v := 3 * x
+      let A := listProd (xs.map (gaussMap3 k))
+      let B := 3 ^ xs.length * listProd xs
+      have hlen : 3 ^ (x :: xs).length * listProd (x :: xs) = v * B := by
+        simp only [List.length_cons, Nat.pow_succ, listProd, v, B]
+        calc
+          3 ^ xs.length * 3 * (x * listProd xs)
+              = (3 ^ xs.length * 3 * x) * listProd xs := (Nat.mul_assoc _ _ _).symm
+          _ = (3 * x * 3 ^ xs.length) * listProd xs := by
+                rw [Nat.mul_assoc (3 ^ xs.length) 3 x, Nat.mul_comm (3 ^ xs.length) (3 * x)]
+          _ = 3 * x * (3 ^ xs.length * listProd xs) := Nat.mul_assoc _ _ _
+      have hhead : listProd ((x :: xs).map (gaussMap3 k)) = u * A := rfl
+      cases Decidable.em (2 * k + 1 ≤ x ∧ x ≤ 4 * k + 1) with
+      | inl hflip =>
+        have hflip1 : 2 * k + 1 ≤ x := hflip.1
+        have hflip2 : x ≤ 4 * k + 1 := hflip.2
+        have huv_eq : u + v = p := by
+          dsimp [u, v, p]
+          unfold gaussMap3
+          rw [if_neg (fun h' => by omega), if_pos hflip2]
+          omega
+        have hfc : flipCount k (x :: xs) = flipCount k xs + 1 := by
+          simp only [flipCount, if_pos hflip]
+        rw [hfc]
+        cases Decidable.em (flipCount k xs % 2 = 0) with
+        | inl hp0 =>
+          rw [if_pos hp0] at ih
+          rw [if_neg (by omega)]
+          rw [hhead, hlen]
+          have h1 : (u * A + v * B) % p = ((u * A) % p + (v * B) % p) % p := Nat.add_mod _ _ _
+          have h2 : (v * B) % p = (v * A) % p := by
+            rw [Nat.mul_mod v B p, ← ih, ← Nat.mul_mod v A p]
+          rw [h1, h2, ← Nat.add_mod, ← Nat.add_mul, huv_eq, Nat.mul_mod, Nat.mod_self,
+              Nat.zero_mul, Nat.zero_mod]
+        | inr hp0 =>
+          rw [if_neg hp0] at ih
+          rw [if_pos (by omega)]
+          rw [hhead, hlen]
+          have hvAB : (v * B + v * A) % p = 0 := by
+            rw [Nat.add_comm, ← Nat.mul_add, Nat.mul_mod, ih, Nat.mul_zero, Nat.zero_mod]
+          have huvA : (u * A + v * A) % p = 0 := by
+            rw [← Nat.add_mul, huv_eq, Nat.mul_mod, Nat.mod_self, Nat.zero_mul, Nat.zero_mod]
+          exact mod_eq_of_add_mod_zero huvA hvAB
+      | inr hflip =>
+        have huv_mod : u % p = v % p := by
+          dsimp [u, v, p]
+          unfold gaussMap3
+          cases Decidable.em (x ≤ 2 * k) with
+          | inl hx1 => rw [if_pos hx1]
+          | inr hx1 =>
+            have hx41 : ¬ (x ≤ 4 * k + 1) := fun hle => hflip ⟨by omega, hle⟩
+            rw [if_neg hx1, if_neg hx41]
+            have hx_gt : 4 * k + 2 ≤ x := by omega
+            have hsub : 3 * x = (3 * x - (12 * k + 5)) + (12 * k + 5) := by omega
+            have hr := Nat.add_mod_right (3 * x - (12 * k + 5)) (12 * k + 5)
+            rw [← hsub] at hr
+            exact hr.symm
+        have hfc : flipCount k (x :: xs) = flipCount k xs := by
+          simp only [flipCount, if_neg hflip]
+        rw [hfc]
+        cases Decidable.em (flipCount k xs % 2 = 0) with
+        | inl hp0 =>
+          rw [if_pos hp0] at ih ⊢
+          rw [hhead, hlen, Nat.mul_mod u A p, Nat.mul_mod v B p, huv_mod, ih]
+        | inr hp0 =>
+          rw [if_neg hp0] at ih ⊢
+          rw [hhead, hlen]
+          have h1 : (u * A + v * B) % p = ((u % p * (A % p)) % p + (v % p * (B % p)) % p) % p := by
+            rw [Nat.add_mod, Nat.mul_mod u A p, Nat.mul_mod v B p]
+          have h2 : (v % p * (B % p)) % p = (u % p * (B % p)) % p := by rw [huv_mod]
+          rw [h1, h2, ← Nat.mul_mod u A p, ← Nat.mul_mod u B p, ← Nat.add_mod,
+              ← Nat.mul_add, Nat.mul_mod, ih, Nat.mul_zero, Nat.zero_mod]
+
+private theorem not_dvd_listProd_range1 {p : Nat} (hp : isPrime p) :
+    ∀ m, m < p → ¬ (p ∣ listProd (range1 m))
+  | 0, _ => by
+      simp [range1, listProd]
+      have hp2 := isPrime_ge_two hp
+      omega
+  | m + 1, hm => by
+      have ih := not_dvd_listProd_range1 hp m (by omega)
+      have hprod : listProd (range1 (m + 1)) = (m + 1) * listProd (range1 m) := by
+        have hfold : ∀ xs : List Nat, ∀ x, listProd (xs ++ [x]) = x * listProd xs := by
+          intro xs x
+          induction xs with
+          | nil => simp [listProd]
+          | cons y ys ihy =>
+              simp [listProd, ihy]
+              rw [Nat.mul_left_comm y x (listProd ys)]
+        rw [range1, hfold]
+      intro hd
+      rw [hprod] at hd
+      cases euclid_prime_dvd_mul hp hd with
+      | inl hm1 =>
+          have hle : p ≤ m + 1 := Nat.le_of_dvd (Nat.succ_pos m) hm1
+          omega
+      | inr htail => exact ih htail
+
+private theorem range1_length : ∀ n : Nat, (range1 n).length = n
+  | 0 => rfl
+  | n + 1 => by
+      simp [range1, List.length_append, range1_length n]
+
+/-- Pépin necessity: every prime Fermat number `F_n` (`n ≥ 1`) satisfies `3 ^ ((F_n - 1) / 2) ≡ F_n - 1 (mod F_n)`. -/
+theorem pepin_necessary {n : Nat} (hn : 1 ≤ n) (hp : isPrime (fermatNum n)) :
+    3 ^ ((fermatNum n - 1) / 2) % fermatNum n = fermatNum n - 1 := by
+  have hmod12 : fermatNum n % 12 = 5 := fermatNum_mod_12 hn
+  let k := fermatNum n / 12
+  have hF_eq : fermatNum n = 12 * k + 5 := by
+    have hdiv := Nat.div_add_mod (fermatNum n) 12
+    omega
+  have hhalf_eq : (fermatNum n - 1) / 2 = 6 * k + 2 := by omega
+  rw [hhalf_eq, hF_eq]
+  let L := range1 (6 * k + 2)
+  have hmod_prod := prod_gaussMap3_mod k L (fun x hx => (mem_range1 (6 * k + 2) x).mp hx)
+  have hodd : flipCount k L % 2 = 1 := by
+    dsimp [L]
+    rw [flipCount_range1_top]
+    omega
+  rw [if_neg (by omega : flipCount k L % 2 ≠ 0), listProd_map_gaussMap3, range1_length] at hmod_prod
+  have hfactor : listProd L + 3 ^ (6 * k + 2) * listProd L =
+      listProd L * (3 ^ (6 * k + 2) + 1) := by
+    rw [Nat.mul_add, Nat.mul_one, Nat.mul_comm (3 ^ (6 * k + 2)) (listProd L), Nat.add_comm]
+  rw [hfactor] at hmod_prod
+  have hdvd_prod : (12 * k + 5) ∣ listProd L * (3 ^ (6 * k + 2) + 1) :=
+    Nat.dvd_of_mod_eq_zero hmod_prod
+  have hp_k : isPrime (12 * k + 5) := by rw [← hF_eq]; exact hp
+  have hnd : ¬ ((12 * k + 5) ∣ listProd L) :=
+    not_dvd_listProd_range1 hp_k (6 * k + 2) (by omega)
+  have hdvd_pow : (12 * k + 5) ∣ 3 ^ (6 * k + 2) + 1 :=
+    (euclid_prime_dvd_mul hp_k hdvd_prod).resolve_left hnd
+  exact mod_pred_of_dvd_succ (by omega) hdvd_pow
+
+/-- Pépin's primality test (`n ≥ 1`): `F_n` is prime iff `3 ^ ((F_n - 1) / 2) ≡ F_n - 1 (mod F_n)`. -/
+theorem pepin_iff {n : Nat} (hn : 1 ≤ n) :
+    isPrime (fermatNum n) ↔ 3 ^ ((fermatNum n - 1) / 2) % fermatNum n = fermatNum n - 1 :=
+  ⟨pepin_necessary hn, pepin_sufficient hn⟩
+
+theorem pepin_fermat_1 :
+    3 ^ ((fermatNum 1 - 1) / 2) % fermatNum 1 = fermatNum 1 - 1 :=
+  pepin_necessary (by decide) fermat_1_prime
+
 end OmegaCodex.NumberTheory.FermatPrimes
 
 #print axioms OmegaCodex.NumberTheory.FermatPrimes.fermatProd_add_two
@@ -710,3 +1454,8 @@ end OmegaCodex.NumberTheory.FermatPrimes
 #print axioms OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_lucas
 #print axioms OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_lucas_mod
 #print axioms OmegaCodex.NumberTheory.FermatPrimes.lucas_641_mod_128
+#print axioms OmegaCodex.NumberTheory.FermatPrimes.exists_prime_dvd
+#print axioms OmegaCodex.NumberTheory.FermatPrimes.pepin_sufficient
+#print axioms OmegaCodex.NumberTheory.FermatPrimes.pepin_necessary
+#print axioms OmegaCodex.NumberTheory.FermatPrimes.pepin_iff
+#print axioms OmegaCodex.NumberTheory.FermatPrimes.pepin_fermat_1

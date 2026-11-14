@@ -1,0 +1,275 @@
+{
+  "schema": "omega_codex.rational_host_main_integration/1",
+  "status": "LOCAL_VERIFIED",
+  "main_commit": "ba44810daa849e9c32de46ef3c2d0817cbcabc9a",
+  "prior_verified_head": "85b203f6da877533763fafde222fbedf36db8d28",
+  "latest_remote_main_reviewed": "a3c4c56892c8181a71ac1aa2663c863445fc388b",
+  "later_main_delta": {
+    "files": [
+      "research/unnamed_structure/C2/Presentations.axioms.txt",
+      "research/unnamed_structure/C2/Presentations.lean",
+      "research/unnamed_structure/C2/REPORT.md",
+      "research/unnamed_structure/C3/ApartnessFibres.axioms.txt",
+      "research/unnamed_structure/C3/ApartnessFibres.lean",
+      "research/unnamed_structure/C3/HOST_CENSUS.md",
+      "research/unnamed_structure/C3/REPORT.md",
+      "research/unnamed_structure/C4/ContextualModels.axioms.txt",
+      "research/unnamed_structure/C4/ContextualModels.lean",
+      "research/unnamed_structure/C4/HalfExchangeExtension.axioms.txt",
+      "research/unnamed_structure/C4/HalfExchangeExtension.lean",
+      "research/unnamed_structure/C4/REPORT.md",
+      "research/unnamed_structure/C5/REPORT.md",
+      "research/unnamed_structure/C5/ReflectionBridges.axioms.txt",
+      "research/unnamed_structure/C5/ReflectionBridges.lean",
+      "research/unnamed_structure/C6/OrientationPrice.axioms.txt",
+      "research/unnamed_structure/C6/OrientationPrice.lean",
+      "research/unnamed_structure/C6/PROMPT_REVIEW.md",
+      "research/unnamed_structure/C6/RECONCILE.md",
+      "research/unnamed_structure/C6/REPORT.md",
+      "research/unnamed_structure/C6/REVIEW_MUTANTS.md",
+      "research/unnamed_structure/C6/ReviewMutants.lean",
+      "research/unnamed_structure/Check.ps1",
+      "research/unnamed_structure/PROPOSAL.md",
+      "research/unnamed_structure/README.md"
+    ],
+    "overlap_with_derivation_paths": [],
+    "note": "Two research-only commits after the integrated main; no imported module, Cargo, Lake, DAG or Atlas changes. No calculus declarations or dependency were introduced by the added research modules."
+  },
+  "source_preservation": [
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
+      "sha256": "bc14e941da42e24701a48e6277d1ac3739e3804c0ec00bb93fc4d7d30530f7ad",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/DeclarationAudit.lean",
+      "sha256": "544fc0b62e453b90d0aa135a4e38c0e49d7afbda7674a4f8fdf7c9a49ffbdb4e",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean",
+      "sha256": "69c79f6c63e08ce31c57604470c9c1950e446c807521202647b5bc2c632a8c28",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/author_review.md",
+      "sha256": "e8580ad0bcc8f31f145f3400088cd78e2366c667b4faa8c9055d98ba9fc48849",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/comparison.tsv",
+      "sha256": "fe8d8205aa8fd2a99a79f17d1f28956c05a4a41fdc87822b4582026647c261bc",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/initial_execution.txt",
+      "sha256": "8db5ec144dfdc91305281abb4593ac7b0e40fdd7e1d805e3a85d01dac11a8c68",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/lean.json",
+      "sha256": "ef9a2fd832f76102a69138fcc1b52165b4d11619497bd38fded472e742bd690b",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/numerical_execution.json",
+      "sha256": "9327612e26a67bea0a45c19040bf9009d24beb56e48aab0813e50a558c71535f",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/oracle_execution.txt",
+      "sha256": "a55698fdb8cc060a6c23d47660dafe17229876adddb89d90d33db2c1ad9efb27",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/source_custody.json",
+      "sha256": "75b3ed9e6640163bf40c52ce3d51e1591f3c4c648042b0590b4aa09641bf2cdc",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/theorem_types.txt",
+      "sha256": "d7cbea1c00f81dd84a294c4c302e92e7efa055566bef260565f47a17ef5d2d6b",
+      "unchanged": true
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/validation.json",
+      "sha256": "2a4dff535b7e060d6c4d0ef7a1565f512e434d66a9a4247c4c43d98481679db5",
+      "unchanged": true
+    },
+    {
+      "path": "docs/gated_execution_receipts/test_constructive_rational_host.json",
+      "sha256": "49855ccec90ca08e042a4b447f75348a7ed2000c04d70aa51f3ae948effff755",
+      "unchanged": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+      "unchanged": true
+    }
+  ],
+  "results": {
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 431
+    },
+    "required_gates": [
+      {
+        "exit_code": 0,
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "name": "rust_workspace_build",
+        "log": ".lake/f2-host-main-gate-rust_workspace_build.log",
+        "log_sha256": "0670b783c7fef9fbb9b14fa130fea2388160681279e64cb80dd1499ec5bc2656",
+        "results": []
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "name": "fisher_compile",
+        "log": ".lake/f2-host-main-gate-fisher_compile.log",
+        "log_sha256": "062dc9bc079eb982a85b1dd4415019687b2f6ccaca396552ec1ceb460fed78dc",
+        "results": []
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "name": "autop_s1",
+        "log": ".lake/f2-host-main-gate-autop_s1.log",
+        "log_sha256": "a0b6e3656ee64d56b6e750a030fe92c5aa986cddbeb92ad51cb7942fcaef1384",
+        "results": [
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+          "test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.76s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s"
+        ]
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "name": "autop_s2",
+        "log": ".lake/f2-host-main-gate-autop_s2.log",
+        "log_sha256": "0ad4e9b4ded25bb9130ffe32443d7d237f787357a5ae94d70bbf3b4b29a30878",
+        "results": [
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 74.20s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s",
+          "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s",
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s",
+          "test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.13s",
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s"
+        ]
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "name": "autop_s3",
+        "log": ".lake/f2-host-main-gate-autop_s3.log",
+        "log_sha256": "9871840675c3dea3fed21d6c6b556dfc71fd7486a98c44b39b003b4e3b85d0a3",
+        "results": [
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 54.96s"
+        ]
+      },
+      {
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "name": "atpu_s4",
+        "log": ".lake/f2-host-main-gate-atpu_s4.log",
+        "log_sha256": "c8b2e04f21cce9a280b63f0837b5d32be8f42791f3234092a51dbaaac9d54ca4",
+        "results": [
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s",
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.78s",
+          "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ]
+      }
+    ],
+    "graph_regressions": {
+      "exit_code": 0,
+      "tests_passed": 46,
+      "results": [
+        "test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.88s",
+        "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.14s",
+        "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s",
+        "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s"
+      ]
+    },
+    "fresh_host_tests": {
+      "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_constructive_rational_host -- --nocapture --test-threads=1",
+      "exit_code": 0,
+      "passed": 6,
+      "skipped": 0,
+      "log": "dag/derivations/09_information/der_9124/evidence/main_integration_host_execution.txt",
+      "sha256": "4359e31c501a0470d5a42730f7d4a53104dd59315fd403d8e767d4bb9f856c99",
+      "note": "The printed zero-denominator panic is intentionally caught by the finite-law refusal control; all six tests pass."
+    },
+    "receipt_verification": {
+      "exit_code": 0,
+      "module": "WitnessedDifference.ConstructiveRationalHost",
+      "original_receipt_unchanged": true
+    },
+    "actual_lean_comparison": {
+      "exit_code": 0,
+      "rows": 805,
+      "output": "dag/derivations/09_information/der_9124/evidence/main_integration_oracle_execution.txt",
+      "sha256": "a55698fdb8cc060a6c23d47660dafe17229876adddb89d90d33db2c1ad9efb27"
+    },
+    "audit": {
+      "total_nodes": 563,
+      "perfected_count": 456,
+      "conditionally_perfected_count": 6,
+      "non_perfected_count": 101,
+      "bucket_counts": {
+        "DERIVED": 473,
+        "OWED": 80,
+        "IMAGINED": 10
+      },
+      "facet_counts": {
+        "lean_verified": 471,
+        "lean_partial": 3,
+        "lean_missing": 89,
+        "checks_present": 474,
+        "checks_missing": 89,
+        "gated_nodes": 184,
+        "gated_execution_verified": 40,
+        "gated_recorded_under_python": 144,
+        "rust_mechanized": 243,
+        "prose_documented": 563,
+        "prose_missing": 0,
+        "nodes_with_ungated_checks": 473
+      },
+      "lean_formalized_total_theorems": 9894,
+      "lean_formalized_total_modules": 356,
+      "unique_rust_checks": 295,
+      "nodes_with_rust_checks_count": 474,
+      "rust_verified": true,
+      "rust_files_present": 766,
+      "rust_mechanized_nodes_count": 243
+    },
+    "atlas": {
+      "nodes": 563,
+      "check_passed": true
+    },
+    "spine": {
+      "generated_and_check_passed": true
+    },
+    "separate_regression_receipts": [
+      "research/products/2026-11-13_omega_products/s4/review/f2_host_main_integration/s3_regression_lean_receipt.json",
+      "research/products/2026-11-13_omega_products/s4/review/f2_host_main_integration/circuit_lean_receipt.json"
+    ]
+  },
+  "scope": "Same rational-host derivation on refreshed main. Historical source and execution evidence preserved. Local Git integration is distinct from merging a pull request.",
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "pr_merged": false,
+  "limits": [
+    "Full Rust workspace tests and hosted Actions were not run; required local gates and scoped tests passed.",
+    "Fresh gates cover the integrated ba44810 main; the subsequent research-only delta was inspected for overlap."
+  ]
+}
