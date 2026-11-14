@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 556 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 449 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 557 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 450 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 449 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 240 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 450 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 241 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 556,
-    "perfected_count": 449,
+    "total_nodes": 557,
+    "perfected_count": 450,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 101,
     "bucket_counts": {
-      "DERIVED": 466,
+      "DERIVED": 467,
       "OWED": 80,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 464,
+      "lean_verified": 465,
       "lean_partial": 3,
       "lean_missing": 89,
-      "checks_present": 467,
+      "checks_present": 468,
       "checks_missing": 89,
-      "gated_nodes": 179,
-      "gated_execution_verified": 35,
+      "gated_nodes": 180,
+      "gated_execution_verified": 36,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 240,
-      "prose_documented": 556,
+      "rust_mechanized": 241,
+      "prose_documented": 557,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 466
+      "nodes_with_ungated_checks": 467
     },
-    "lean_formalized_total_theorems": 9788,
-    "lean_formalized_total_modules": 349,
-    "unique_rust_checks": 288,
-    "nodes_with_rust_checks_count": 467,
+    "lean_formalized_total_theorems": 9807,
+    "lean_formalized_total_modules": 350,
+    "unique_rust_checks": 289,
+    "nodes_with_rust_checks_count": 468,
     "rust_verified": true,
-    "rust_files_present": 756,
-    "rust_mechanized_nodes_count": 240
+    "rust_files_present": 758,
+    "rust_mechanized_nodes_count": 241
   },
   "perfected_nodes": [
     "DER-52",
@@ -501,7 +501,8 @@
     "DER-9116",
     "DER-9117",
     "DER-9118",
-    "DER-9119"
+    "DER-9119",
+    "DER-9120"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -57957,6 +57958,121 @@
           "doc_files": [
             "dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
             "dag/derivations/09_information/der_9119/evidence/source_custody.json"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9120",
+      "code": "LGGR-I-E16-BOOL-KEY-MINIMALITY",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E16: no Boolean key and the exact four-class diagnostic quotient",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LggrIBoolKeyMinimality",
+          "source_file": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+          "receipt_file": "dag/derivations/09_information/der_9120/evidence/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 19,
+          "theorems": [
+            "three_pairwise_distinct_diagnostic_classes",
+            "bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+            "exact_diagnostic_dashboard_needs_non_bool_key",
+            "E16_bool_dashboard_cannot_be_exact",
+            "named_witness_correspondence",
+            "three_classes_via_omega",
+            "source_no_bool_key_via_omega",
+            "source_no_three_key_via_omega",
+            "source_key4_exact",
+            "key_representative_roundtrip",
+            "key_factor_mk",
+            "key_factor_right_inverse",
+            "key_factor_left_inverse",
+            "representatives_distinct",
+            "source_key_factor_unique",
+            "omega_key_factor_mk",
+            "key_factor_correspondence",
+            "quotient_no_bool_key",
+            "quotient_no_three_key"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
+              "commit": "8e2501eb5e2a2558bf91f1ea737f64a0f2aaa135",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_bool_key.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 4
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/lggr_bool_key.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md",
+            "dag/derivations/09_information/der_9120/evidence/source_custody.json",
+            "dag/derivations/09_information/der_9120/evidence/claim_correction.json"
           ],
           "research_map_refs": [
             "N18",

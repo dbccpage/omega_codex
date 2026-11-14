@@ -51,8 +51,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 19,
-    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_bool_key -- --nocapture --test-threads=1",
-    "receipt_pending": true
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_bool_key.json",
+    "commit": "8e2501eb5e2a2558bf91f1ea737f64a0f2aaa135"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean": "d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e",

@@ -3,7 +3,7 @@
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
   "omega_parent_pr_commit": "3233c54d1f6a32bb462b137bf2d9dc2571df58aa",
-  "status": "LOCAL_SLICE_CHECKED_INTEGRATION_GATES_PENDING",
+  "status": "LOCAL_VALIDATED_PR_UNMERGED",
   "scope": "E16: no Boolean key exactly represents diagnostic equivalence on the eight supplied-verdict traces. All three source leaf statements and the published root are retained; one leaf proof term and the root are reused unchanged after LF normalization, and two leaf proofs are constructively adapted with originals replayed separately. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 results transfer across the source/target equivalence. Actual diagnostic quotient functions have checked inverse laws with Fin 4, unique on representatives and compatible with the Omega quotient. The published ledger says three-class diagnostic quotient; only the claim that three distinct classes suffice to rule out Bool is valid. The actual quotient has four classes, with fibers 3,3,1,1; this discrepancy is recorded without changing the publication. Nineteen active theorems: eight axiom-free, six using propext and five using propext plus Quot.sound. Rust enumerates all 72,353 two-, three- and four-valued trace keys. Actual Lean checks all 256 Boolean trace keys and 353 quotient readouts, with 33 corrupted tables rejected. The cost is the number of key values for exact diagnostic equality; no physical bit, evaluator adequacy or complete publication migration claim. LGGR deletion remains disabled.",
   "results": {
     "lean_census": {
@@ -15,7 +15,7 @@
         "propext",
         "Quot.sound"
       ],
-      "receipt_verified": false
+      "receipt_verified": true
     },
     "source_proof_reuse": {
       "leaf_proofs": 3,
@@ -69,11 +69,131 @@
       "tests_passed": 4,
       "false_variants_rejected": 19,
       "original_compiles": true,
-      "receipt_pending": true
+      "receipt": "docs/gated_execution_receipts/test_lggr_bool_key.json",
+      "commit": "8e2501eb5e2a2558bf91f1ea737f64a0f2aaa135",
+      "bound_files": 23
     },
     "lake_build": {
       "exit_code": 0,
       "jobs": 425
+    },
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 557,
+      "bucket_counts": {
+        "DERIVED": 467,
+        "OWED": 80,
+        "IMAGINED": 10
+      },
+      "total_edges": 1783,
+      "requires_admission_edges": 681,
+      "lean_modules_verified": 350,
+      "total_lean_theorems": 9807,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 557,
+      "check_mode_passed": true
+    },
+    "tripartite_audit": {
+      "exit_code": 0,
+      "total_nodes": 557,
+      "perfected_count": 450,
+      "conditionally_perfected_count": 6,
+      "non_perfected_count": 101,
+      "bucket_counts": {
+        "DERIVED": 467,
+        "OWED": 80,
+        "IMAGINED": 10
+      },
+      "facet_counts": {
+        "lean_verified": 465,
+        "lean_partial": 3,
+        "lean_missing": 89,
+        "checks_present": 468,
+        "checks_missing": 89,
+        "gated_nodes": 180,
+        "gated_execution_verified": 36,
+        "gated_recorded_under_python": 144,
+        "rust_mechanized": 241,
+        "prose_documented": 557,
+        "prose_missing": 0,
+        "nodes_with_ungated_checks": 467
+      },
+      "lean_formalized_total_theorems": 9807,
+      "lean_formalized_total_modules": 350,
+      "unique_rust_checks": 289,
+      "nodes_with_rust_checks_count": 468,
+      "rust_verified": true,
+      "rust_files_present": 758,
+      "rust_mechanized_nodes_count": 241
+    },
+    "gap_catalog": {
+      "exit_code": 0,
+      "node": "DER-9120",
+      "gated_execution": "VERIFIED"
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    },
+    "gated_receipt_check": {
+      "exit_code": 0,
+      "current_rust_receipt_gaps": 0,
+      "historical_python_checks_not_replayed": 137
+    },
+    "required_gates": [
+      {
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "exit_code": 0,
+        "log": ".lake/e16-gate-rust_workspace_build.log",
+        "name": "rust_workspace_build"
+      },
+      {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "exit_code": 0,
+        "log": ".lake/e16-gate-fisher_compile.log",
+        "name": "fisher_compile"
+      },
+      {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "exit_code": 0,
+        "log": ".lake/e16-gate-autop_s1.log",
+        "name": "autop_s1"
+      },
+      {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "exit_code": 0,
+        "log": ".lake/e16-gate-autop_s2.log",
+        "name": "autop_s2"
+      },
+      {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "exit_code": 0,
+        "log": ".lake/e16-gate-autop_s3.log",
+        "name": "autop_s3"
+      },
+      {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "exit_code": 0,
+        "log": ".lake/e16-gate-atpu_s4.log",
+        "name": "atpu_s4"
+      }
+    ],
+    "graph_regressions": {
+      "exit_code": 0,
+      "tests_passed": 46,
+      "suites": [
+        22,
+        13,
+        5,
+        6
+      ]
     }
   },
   "lggr_deletion_eligible": false,
@@ -93,6 +213,132 @@
   "remote_import_semantics": "Remote branch verification will be recorded in LGGR after publication; this validation does not assert main integration.",
   "repaired_attempts": [
     "The initial oracle projected Rust field names from the Lean source type. Changed only the oracle projection to source e1/e2/eg and then passed all three Rust tests, actual Lean and all 33 corrupted tables.",
-    "DAG claim-hygiene validation rejected the word proved in narrative text. Rephrased it as checked inverse laws without changing any theorem or scope."
-  ]
+    "DAG claim-hygiene validation rejected the word proved in narrative text. Rephrased it as checked inverse laws without changing any theorem or scope.",
+    "Author diff review caught a broad numeric replacement changing the audit expectation from 350 to 360 modules. Corrected that exact assertion before graph regression tests; the DAG and Lean inventory always contained 350.",
+    "The first graph regression run found E15 census constants remaining in the DAG test (556 nodes). Updated that test and the gap-catalog census to the new graph, preserved the failed log, and reran the four graph/catalog suites."
+  ],
+  "executed_commands": [
+    {
+      "name": "lake",
+      "command": "lake build",
+      "exit_code": 0
+    },
+    {
+      "name": "numerical",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e16_ -- --include-ignored --test-threads=1",
+      "exit_code": 0
+    },
+    {
+      "name": "mutations",
+      "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
+      "exit_code": 0
+    },
+    {
+      "name": "lean_receipt",
+      "command": "code/rust/target/debug/check_primitive_difference.exe --module WitnessedDifference.LggrIBoolKeyMinimality --verify-receipt",
+      "exit_code": 0
+    },
+    {
+      "name": "dag",
+      "command": "code/rust/target/debug/validate_derivation_dag.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "tripartite",
+      "command": "code/rust/target/debug/generate_tripartite_correspondence_audit.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "gap_catalog",
+      "command": "code/rust/target/debug/generate_test_gap_catalog.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "atlas",
+      "command": "tools/atlas_receipts/target/debug/atlas_receipts.exe --root . --check",
+      "exit_code": 0
+    },
+    {
+      "name": "historical_proof_axiom_audit",
+      "command": "lake env lean dag/derivations/09_information/der_9120/evidence/LegacyProofAudit.lean",
+      "exit_code": 0
+    },
+    {
+      "name": "graph_catalog_tests",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g07 -p checks_g09 --test test_derivation_dag --test test_dag_scope_counts --test test_tripartite_correspondence_audit --test test_test_gap_catalog",
+      "exit_code": 0
+    },
+    {
+      "name": "gated_receipts_check",
+      "command": "code/rust/target/debug/gated_execution.exe check",
+      "exit_code": 0
+    },
+    {
+      "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+      "exit_code": 0,
+      "log": ".lake/e16-gate-rust_workspace_build.log",
+      "name": "rust_workspace_build"
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+      "exit_code": 0,
+      "log": ".lake/e16-gate-fisher_compile.log",
+      "name": "fisher_compile"
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+      "exit_code": 0,
+      "log": ".lake/e16-gate-autop_s1.log",
+      "name": "autop_s1"
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+      "exit_code": 0,
+      "log": ".lake/e16-gate-autop_s2.log",
+      "name": "autop_s2"
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+      "exit_code": 0,
+      "log": ".lake/e16-gate-autop_s3.log",
+      "name": "autop_s3"
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+      "exit_code": 0,
+      "log": ".lake/e16-gate-atpu_s4.log",
+      "name": "atpu_s4"
+    }
+  ],
+  "execution_log_sha256": {
+    ".lake/e16-lake-full.log": "074c7d4a3571d2153bc6c9315090a7ffe7d9bdd698dc3364f834a9452b2962ec",
+    ".lake/e16-numeric.log": "e3fc29575cb094e6a35d9156fc300bd714dca5672a7c87a34804ab497f3efe7f",
+    ".lake/e16-mutations-initial.log": "9d06650532b5dad83570e832accbcc4198b02e8afc34406fd3fdda9dd5437f31",
+    ".lake/e16-gated-execution.log": "eb2646b9512ded5ff1ba9d8f0f7c575fd931a01340066a28899ef54ba15fbbf7",
+    ".lake/e16-receipt-verified.log": "9cb6328e91c3c284549230ab24ec3ed7d0c327ed058f31fe2718e526283a7eec",
+    ".lake/e16-dag-validation.log": "b4d6fa50be7fb889b4f6aedd7473a2f792cf0e5e06c0879a54e4ed5d700b82f5",
+    ".lake/e16-atlas-validation.log": "70afd2dada597115e6bf52ecf583f09ab1567986b949e16f9db2ebb5cb765652",
+    ".lake/e16-historical.log": "f0beff9b29f5766fca5593a203f44fb7df3de21509637311550cac096092d599",
+    ".lake/e16-audit.log": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+    ".lake/e16-gap-catalog.log": "0c35d2d6ad0c135d6b350bb6f6d50b3be4391c7ac24b2f336a33a5b177aabaca",
+    ".lake/e16-graph-regressions.log": "eb938f614582d074d9df55619fd4b40ad166533d45a9090f8d1d33c025102c8e",
+    ".lake/e16-graph-regressions-initial.log": "8e6176a681fa1bfe59c56eee99128206396a50a6ff66374e6e38f02671e96aa4",
+    ".lake/e16-s3_record.log": "44aca0e4b29dda1e42cce6601788506d19838c84274fba09ca331331c10183b9",
+    ".lake/e16-s4_record.log": "ece938a9c9e7b9c05c152f3334f4a3f5a2796bb6a1558c63536f859eba78e1bd",
+    ".lake/e16-all-receipts-check.log": "0b8f572f2b85e4c2e2c203e2cb8d19dad0bfebe71defefceb9521cf5580fa218",
+    ".lake/e16-gate-rust_workspace_build.log": "58ed76ffa1dd2c96577d2a38b38220f3e2bb368fbc9aa0b5e310f15135d27563",
+    ".lake/e16-gate-fisher_compile.log": "ad9a6e7bac5c49e0d23c2a2a74f995bec650e3abbada081ae25984630e894401",
+    ".lake/e16-gate-autop_s1.log": "869acd92c4a3fd6995a552e028d989e18ed024a8b3013dca3a1032d939adefc2",
+    ".lake/e16-gate-autop_s2.log": "229e87ebc632b88d22a82cf86179ffb07ffbe3a4978c054289248a6c01e1a18b",
+    ".lake/e16-gate-autop_s3.log": "d630aa78fbd0c2676b81c675eca6da058ea0ee0528a5d5351c57a88d7cc31361",
+    ".lake/e16-gate-atpu_s4.log": "8313fa821b33e2b7c821e8cbcb7071bbea736d9505cc09d5e51397bcc519045a"
+  },
+  "whitespace_check": {
+    "passed": true,
+    "raw_logs_excluded": [
+      "dag/derivations/09_information/der_9120/evidence/numerical_execution.txt",
+      "dag/derivations/09_information/der_9120/evidence/legacy_proof_audit.txt"
+    ],
+    "reason": "Preserve command output final blank lines."
+  }
 }

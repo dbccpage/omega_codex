@@ -28,6 +28,8 @@ These four absolute diagnostic classes differ from E15’s three defect-kind/pac
 
 ## Current Omega derivation
 
+Destination: Omega Codex rung R4 (local/global quotients and information). The key obstruction follows from Omega’s existing quotient and finite-key results. This module supplies the exact published LGGR statements, witness transport and custody; it does not introduce a separate general key theorem in LGGR.
+
 Remote main 0fe1da579f0bb67baf650fe6ee79447f995c61bc already provides no_bool_key_exact, no_three_valued_key_exact and key4_exact. The E4 inverse trace map and E12 relation correspondence transport them to the exact source carrier. The three source witnesses correspond to the existing Omega witnesses. The source quotient has actual sourceKeyFactor and classForKey functions with both inverse laws; representatives are pairwise distinct and the factor is unique. The actual Omega quotient factor commutes with the E12 quotient map. No exact Bool or Fin 3 key exists on the quotient itself.
 
 ## Rust and actual Lean execution
