@@ -4022,6 +4022,24 @@
       "missing_integration": "Integration: (1) Relate the graph encoding to the repository's concrete finite colouring input format.",
       "missing_e2e": "End-to-End: (1) Produce a finite clique filling and audit its induced quotient colouring and exact budget together.",
       "missing_mutation": "Mutation: (1) Remove one original edge tag correspondence and verify that the resulting incidence constraints can underestimate the original budget."
+    },
+    "DER-363": {
+      "soundness": "Author's own gap list, 2026-11-13; no independent adversarial review has been held for this node. The node is a finite computation in exact rational arithmetic on two instances (0 Lean theorems). Linearity of M in G holds by construction of model_from_gram, so that check tests the code more than the mathematics; the content sits in the expansion check, which compares two differently written models, and in the rank and semidefiniteness results, which rest on the elimination routines of the same file.",
+      "prose_vs_code": "The node statement lists the fourteen checks of check_fixed_basis_fit.rs. The general arguments (linearity, convexity over the semidefinite cone, non-convexity of the rank bound) are written in the atlas entry and the DAG paper and have no machine check. The cited hardness results and the copied float64 table are outside the code.",
+      "boundaries_assumptions": "Admissions: S0_lean_core_host, listed because the DAG requires it; the exact-arithmetic host is the Rust toolchain with num-bigint and num-rational. Two instances with n at most 4, integer weights in -3..3 from one seed. Each block is fitted to its own target. No semidefinite program is solved and no search cost is measured.",
+      "missing_unit": "Unit: (1) An independent second implementation of the rank and semidefiniteness tests (for example by leading minors on small matrices) compared with the elimination routines. (2) Rational, non-integer weights.",
+      "missing_integration": "Integration: (1) A Lean statement of the expansion identity for lists of rational vectors, so that the instance checks have a general theorem to be instances of. (2) A reading of the fixture against the block convention of the source format, which is not recorded.",
+      "missing_e2e": "End-to-End: (1) A recorded run of the binary bound to the bytes of its source, in the manner of the gated execution receipts. (2) An exact semidefinite feasibility certificate for a target outside the model's range.",
+      "missing_mutation": "Mutation: (1) Seeds other than 20261113, with the rank conditions rechecked. (2) A basis with one vector of norm other than 1 passed through every check, to see which checks depend on unit norm."
+    },
+    "OWE-119": {
+      "soundness": "Author's own gap list, 2026-11-13; no independent adversarial review has been held for this node. Open item (0 Lean theorems, no Rust check). The node states a question and claims no result. Vulnerability: the question has no declared problem, family, cost model or comparison class, so it cannot yet be answered or refuted, and one worked case could be over-read as support.",
+      "prose_vs_code": "Prose names the source proposal, the one worked case and the discharge. Code tracks the node as OWED with one motivates_bridge edge from DER-363 and no edge to or from OWE-51.",
+      "boundaries_assumptions": "Admissions: presentation_family_search_hardness_open_question. Kept separate from OWE-51: fixing a presentation changes the problem. Discharge as stated in the node, for a stated instance only.",
+      "missing_unit": "Unit: (1) One stated instance of the question with a declared problem, family of presentations, cost model and comparison class.",
+      "missing_integration": "Integration: (1) A check that no node lists presentation_family_search_hardness_open_question as a premise while the node is open.",
+      "missing_e2e": "End-to-End: (1) DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+      "missing_mutation": "Mutation: (1) Reclassify OWE-119 as DERIVED without Lean theorems or Rust checks; verify DAG validation fails closed."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20186,6 +20204,68 @@
       ],
       "missing_mutation_tests": [
         "Remove one original-edge incidence and check the difference on a clique whose chromatic number then drops."
+      ]
+    },
+    "DER-363": {
+      "id": "DER-363",
+      "code": "COMP-FIXED-BASIS-FIT-EXACT-FIXTURE",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "title": "Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs",
+          "code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Author's own list; no independent review yet. A third instance with n = 6 and B above n(n+1)/2, where dependence of the projectors is forced by dimension.",
+        "A hand-worked value of the normal matrix for two non-orthogonal unit vectors."
+      ],
+      "missing_integration_tests": [
+        "A comparison of the instance checks with a Lean statement of the expansion identity once one exists."
+      ],
+      "missing_end_to_end_tests": [
+        "A gated execution receipt for the binary.",
+        "An exact projection of a rank C + 1 optimum to rank C with the residual it leaves, to show the cost of truncation on one instance."
+      ],
+      "missing_mutation_tests": [
+        "Replace the Hadamard square in K by the plain Gram matrix and confirm the normal-equation check refuses it.",
+        "Drop the symmetry test from the semidefiniteness routine and confirm a control refuses it."
+      ]
+    },
+    "OWE-119": {
+      "id": "OWE-119",
+      "code": "COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Hardness of the search over an admitted family of presentations against the unpresented problem: open",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Author's own list; no independent review yet. A smallest stated instance of the question with every parameter declared."
+      ],
+      "missing_integration_tests": [
+        "A validator case in which a derived node names the open question as a premise without being marked conditional."
+      ],
+      "missing_end_to_end_tests": [
+        "A measured search cost for the basis in the worked case, in declared units, to replace the named and unmeasured price."
+      ],
+      "missing_mutation_tests": [
+        "Add an edge from OWE-119 to OWE-51 and confirm review catches the conflation; no automatic check does today."
       ]
     }
   }

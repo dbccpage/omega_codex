@@ -10,7 +10,7 @@ Every sentence that asserts a result names the node of the derivation graph ([`d
 
 The tables are evidence pointers, not entailment checks. They say where a node's statement, proof and receipt are kept; they do not show that a sentence follows from the node it cites. That was checked by review against the node statements and, where a sentence uses a definition, against the Lean file. Where the review found a node's statement and its own Lean file disagreeing, the chapter says so; the cases are listed below under "Gaps in the evidence".
 
-The integrated graph sorts its 525 nodes into three buckets: 438 DERIVED, 77 OWED and 10 IMAGINED.
+The integrated graph sorts its 527 nodes into three buckets: 439 DERIVED, 78 OWED and 10 IMAGINED.
 
 - **DERIVED** nodes are statements checked in constructive Lean 4 (no `sorry`, no `Classical.choice`) or by finite checks, in a model the node declares. The finite checks are now Rust; some older nodes were first checked by Python scripts, and those historical runs are not counted as Rust runs. Some are **conditional**: checked, but with a premise that is an owed node, which the chapter then names.
 - **OWED** nodes are debts. Some are admissions supplied on purpose and priced, such as the host logic itself [OWE-01]. Proof obligations record either an open question or the checked result that discharged it.

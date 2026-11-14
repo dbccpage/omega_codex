@@ -51,19 +51,19 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 525);
+    assert_eq!(summary["total_nodes"], 527);
     assert_eq!(summary["perfected_count"], 422);
     assert_eq!(summary["conditionally_perfected_count"], 6);
-    assert_eq!(summary["non_perfected_count"], 97);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 438, "OWED": 77, "IMAGINED": 10}));
+    assert_eq!(summary["non_perfected_count"], 99);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 439, "OWED": 78, "IMAGINED": 10}));
     assert_eq!(summary["lean_formalized_total_theorems"], 9417);
     assert_eq!(summary["lean_formalized_total_modules"], 322);
-    assert_eq!(summary["unique_rust_checks"], 259);
+    assert_eq!(summary["unique_rust_checks"], 261);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 156);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 661);
+    assert_eq!(summary["rust_files_present"], 664);
     assert_eq!(summary["rust_mechanized_nodes_count"], 218);
 }
 
@@ -82,7 +82,7 @@ fn node_set_parity_with_dag() {
 
     assert_eq!(perfected.len(), 422);
     assert_eq!(cond_perfected.len(), 6);
-    assert_eq!(non_perfected.len(), 97);
+    assert_eq!(non_perfected.len(), 99);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -108,10 +108,10 @@ fn non_perfected_derived_baseline() {
         .map(|n| n["id"].as_str().unwrap())
         .collect();
     // DER-20 is the custody record and DER-340 has Lean-artifact checks.
-    // The other nodes still lack a Rust check.
+    // DER-363 is a Rust-only finite fixture with no Lean. The other nodes still lack a Rust check.
     assert_eq!(
         derived_non_perfected,
-        ["DER-07","DER-08","DER-10","DER-11","DER-13","DER-14","DER-19","DER-20","DER-24","DER-340"]
+        ["DER-07","DER-08","DER-10","DER-11","DER-13","DER-14","DER-19","DER-20","DER-24","DER-340","DER-363"]
     );
 }
 

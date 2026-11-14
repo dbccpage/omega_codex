@@ -531,6 +531,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                             .map(|sources| sources.join(", ")).unwrap_or_default();
                         Some((format!("Historical proof obligation. Checked discharge: {sources}."), false))
                     }
+                    "RUST_VERIFIED" => Some((format!("Finite computation checked by Rust only ({nid}). The registered Rust checks compute the stated instances exactly; general statements in its prose are not machine-checked."), false)),
                     "UNFREEZING_CHOICE" => Some((format!("Post-seal unfreezing mechanism choice ({nid}). Represents an extrinsic operational selection rather than a derived theorem."), false)),
                     "OPEN_PROOF_OBLIGATION" => Some((format!("Open bridge proof obligation ({nid}). Awaiting constructive discharge or minimal-premise reduction."), true)),
                     "PLANNED_STAGE" => Some((

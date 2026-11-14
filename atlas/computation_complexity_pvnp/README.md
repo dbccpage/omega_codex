@@ -15,6 +15,12 @@ ETH material is explicitly unverified and is not a premise of the new route.
 The exact [small-instance checks](checks/complexity_checks.py) test finite
 examples; their success does not decide P versus NP or ETH.
 
+The [fixed-basis fit worked example](fixed_basis_fit_worked_example.md) is one
+case of a fitting problem whose class changes with what is admitted and what is
+searched. It keeps PROVED, MEASURED, CITED and OPEN apart, has an exact Rust
+fixture (DER-363) and an open question (OWE-119), and has no bearing on
+P versus NP.
+
 Individual DAG papers are in
 [stage 29](../../dag/derivations/29_computation/), with quantum information in
 [stage 13](../../dag/derivations/13_finite_qm_information/quantum_information.md).
