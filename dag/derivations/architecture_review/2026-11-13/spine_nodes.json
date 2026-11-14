@@ -2916,6 +2916,38 @@
     "hypotheses": [
       "Trusted checker, admitted proposal syntax and identity, scoped evaluation, separately granted authority and resource policy."
     ],
+    "closed_colour_export_review": {
+      "evidence_tag": "ran",
+      "status": "VERIFIED_FINITE",
+      "report_anchor": "pfp-colour-export-into-anomalon-workflow-ingress",
+      "workflow_colour_trials": 361,
+      "generated_array_byte_identical": true,
+      "mutant_refused_by_parity_test": true,
+      "scope": "Only the closed colour table and Anomalon operation constructor were replayed. Generic algebra, schema enforcement and application deployment have separate contracts.",
+      "sources": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_operad_canon/src/lib.rs",
+          "blob": "833b874adf2034c0465637696fc8bfb35eb04d0c",
+          "line": 130
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_operads/src/planar.rs",
+          "blob": "cfb2a3472e6ed3c1129deaf4be9c4ce278290b57",
+          "line": 12
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_operads/src/planar.rs",
+          "blob": "cfb2a3472e6ed3c1129deaf4be9c4ce278290b57",
+          "line": 52
+        }
+      ]
+    },
     "host_receipt_boundary_review": {
       "status": "OPEN",
       "evidence_tag": "inferred",
