@@ -41,3 +41,6 @@ pub mod lggr_five_trace;
 
 #[path = "../../src/spine/information/lggr_kernel_composition.rs"]
 mod lggr_kernel_composition;
+
+#[path = "../../src/spine/information/lggr_evaluator_residual.rs"]
+mod lggr_evaluator_residual;

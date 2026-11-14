@@ -11,10 +11,10 @@ use std::{
 };
 
 const LEAN: &str = "code/rust/autop_s2/lean";
-// Preserve all earlier S3/S4 receipts. The C1 integration checks the same theorems
+// Preserve all earlier S3/S4 receipts. The D2 integration checks the same theorems
 // against the updated Lake target list and integrated main source closure.
 const RECEIPT: &str =
-    "research/products/2026-11-13_omega_products/s4/review/c1_integration/s3_regression_lean_receipt.json";
+    "research/products/2026-11-13_omega_products/s4/review/d2_integration/s3_regression_lean_receipt.json";
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];
 
 fn read(root: &Path, path: &str) -> String {

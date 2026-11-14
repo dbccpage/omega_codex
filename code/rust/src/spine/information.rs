@@ -29,3 +29,5 @@ pub mod window_capacity;
 pub mod lggr_five_trace;
 
 pub mod lggr_kernel_composition;
+
+pub mod lggr_evaluator_residual;

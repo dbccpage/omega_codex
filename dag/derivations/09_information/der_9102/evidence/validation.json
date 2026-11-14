@@ -1,0 +1,30 @@
+{
+  "schema": "omega_codex.lggr_d2_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "8cb247a0535f4bdc8db2b9e737d17bb67e1ec731",
+  "status": "VERIFICATION_IN_PROGRESS",
+  "results": {
+    "lean_census": {
+      "theorems": 19,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "classical_choice": false
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 407
+    },
+    "numerical_comparison": {
+      "tests_passed": 6,
+      "integer_cases": 8192,
+      "rational_cases": 8192,
+      "actual_lean_execution": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false
+}

@@ -9037,3 +9037,15 @@ For an admitted AmpCarrier, a supplied boundary-slice split/concatenation equiva
 - [DAG node](../dag/derivation_dag.json) and [derivation](../dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md).
 - [Lean source](../lean4/WitnessedDifference/LggrIKernelComposition.lean), [receipt](../dag/derivations/09_information/der_9101/evidence/lean.json) and [custody](../dag/derivations/09_information/der_9101/evidence/source_custody.json).
 - [Rust numerical checks](../code/rust/src/spine/information/lggr_kernel_composition.rs) and [real Lean mutations](../code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs).
+
+<a id="der-9102"></a>
+
+## DER-9102 · LGGR I D2: defect-corrected kernel identity on independent finite corpora
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+Given the G1 boundary-slice equivalence, independent complete duplicate-free corpora and G2 multiplicative weights, the evaluated global path sum equals the boundary sum of local kernel products plus the signed weighted evaluator residual. G3 is not assumed. A carrier-general theorem uses an explicitly supplied additive inverse; an integer theorem identifies each residual with (global Boolean indicator minus the conjunction of local indicators) times the product weight. Published grouped-list definitions and four proof terms are retained unchanged under a nested namespace; C1 reindexing and existing Omega finite-sum lemmas provide the independent-corpus bridge. A concrete typed example applies both new theorems with local total 63, global total 53 and residual -10, and explicitly refutes G3. A weighted cancellation witness retains nonzero pointwise defects despite zero total residual. Rust validates G1/G2 before independently computing global sum, product of local sums and residual; all 16384 integer/rational local/global evaluator cases agree exactly with executable Lean. This is finite conditional bookkeeping over supplied data, not a prediction of global verdicts from local reports, a real-exponential realization, an empirical corpus adequacy result or complete publication migration.
+
+- [Derivation](../dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md) and [DAG](../dag/derivation_dag.json).
+- [Lean source](../lean4/WitnessedDifference/LggrIEvaluatorResidual.lean), [receipt](../dag/derivations/09_information/der_9102/evidence/lean.json) and [source custody](../dag/derivations/09_information/der_9102/evidence/source_custody.json).
+- [Rust checks](../code/rust/src/spine/information/lggr_evaluator_residual.rs), [Lean mutation checks](../code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs), [comparison table](../dag/derivations/09_information/der_9102/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9102/evidence/validation.json).

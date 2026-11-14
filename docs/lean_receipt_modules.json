@@ -3772,6 +3772,19 @@
         "WitnessedDifference.PathSum"
       ],
       "receipt": "dag/derivations/09_information/der_9101/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIEvaluatorResidual",
+      "namespace": "WitnessedDifference.LggrIEvaluatorResidual.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIKernelComposition",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/09_information/der_9102/evidence/lean.json"
     }
   ]
 }
