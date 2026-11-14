@@ -1,0 +1,5 @@
+'Unnamed.LocalDifference.pr_table_support' does not depend on any axioms
+'Unnamed.LocalDifference.pr_table_matching_overlap' does not depend on any axioms
+'Unnamed.LocalDifference.pr_no_section' does not depend on any axioms
+'Unnamed.LocalDifference.triangle_can_glue' does not depend on any axioms
+'Unnamed.LocalDifference.pr_overlap_is_shared' does not depend on any axioms
