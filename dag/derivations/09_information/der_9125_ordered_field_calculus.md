@@ -37,3 +37,7 @@ The final branch incorporates the refreshed host at 98bca733c0332e3a0674f9427ba6
 ## Current remote-main integration
 
 The publication branch incorporates main dd695718a5c3a7323b4d7e0705e6c3ba151ad706, including the externally merged rational-host review and DER-372. The eight proof-bound and fifteen numerical-bound inputs are byte-identical to the successful calculus replay. Fresh full-Lake, receipt and six Cargo gate checks, plus 246 affected regressions, are recorded with preserved raw output in [the integration evidence](der_9125/evidence/merged_host_integration.json). This supersedes the earlier base-integration status above while preserving its evidence.
+
+## Concurrent current-main F2 import
+
+The U0 integration on 9262b75 passed full Lean, all six required Cargo gates and 246 graph regressions; [the separate record](der_9125/evidence/u0_main_integration.json) preserves those outputs and the repaired failed run. During final refresh, main advanced to e544387c25cf564fef1b05a44a2f4941bca15b88 through PR #165, which registers LocalCalculus and ActivationScore as DER-9125 and DER-9126. Those identifiers and evidence paths collide with this saved branch. PR #167 is draft pending reconciliation with the existing remote proofs. The earlier validation is historical, not clearance against this new main. No paper or proof evidence is deleted.

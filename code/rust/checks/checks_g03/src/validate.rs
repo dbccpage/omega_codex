@@ -95,7 +95,13 @@ pub fn check_node_id_references(text: &str, valid_ids: &HashSet<String>, context
 }
 
 fn module_rel(module: &str) -> String {
-    format!("lean4/{}.lean", module.replace('.', "/"))
+    let path = module.replace('.', "/");
+    // The unnamed-structure replay builds these modules from the repository root.
+    if module.starts_with("research.unnamed_structure.") {
+        format!("{path}.lean")
+    } else {
+        format!("lean4/{path}.lean")
+    }
 }
 
 /// Repository Lean sources in the transitive import closure of `module` (module excluded),

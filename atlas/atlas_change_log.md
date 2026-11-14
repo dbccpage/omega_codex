@@ -420,6 +420,10 @@ Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rationa
 
 [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md) is reconciled with main ba44810daa849e9c32de46ef3c2d0817cbcabc9a. Original host proof and execution evidence are preserved; current integration gates have a separate record and separate S3/S4 receipts. F2 remains incomplete and no deletion is enabled.
 
+## U0 registration
+
+R1 starts with the supplied free single orbit in [OWE-203](atlas_claim_ledger.md#owe-203). [DER-800 through DER-812](atlas_claim_ledger.md#der-800) register the checked presentations, the oriented comparison and the side branches. [OWE-202](atlas_claim_ledger.md#owe-202) records its checked discharge. The Atlas and ledger cover 578 DAG nodes.
+
 ### 2026-11-14 — DER-9125 ordered-field calculus
 
 [DER-9125](../dag/derivations/09_information/der_9125_ordered_field_calculus.md) adds 45 constructive epsilon-delta theorems, exact polynomial Rust checks and the 2169-row executable comparison. The claim ledger and DAG record the actual field and rational-host dependencies, on the updated PR #161 base. Strict-interior and endpoint boundaries are explicit. This is the third F2 prerequisite, not a completed F2 import or permission to delete LGGR.

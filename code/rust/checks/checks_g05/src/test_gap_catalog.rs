@@ -492,6 +492,8 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                             "The checked discharge carries the relevant mechanization."
                         } else if supplied_admission && node_checks.is_empty() && !rust {
                             "The node records a supplied admission. Executable checks apply to the results that consume it."
+                        } else if status_detail == "LEAN4_VERIFIED" && !standalone {
+                            "The node records Lean verification. No independent Rust mechanization is registered."
                         } else {
                             "Has dedicated Rust checks, but requires assertion hardening and boundary testing."
                         }),

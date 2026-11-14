@@ -1,0 +1,65 @@
+    Finished `test` profile [unoptimized] target(s) in 0.19s
+     Running unittests src\lib.rs (code\rust\target\debug\deps\omega_atpu_c5-1d7527e945703980.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (code\rust\target\debug\deps\atpu_c5-ce288ac071c2c33c.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\cli.rs (code\rust\target\debug\deps\cli-9d5bc1b7eb21cfe8.exe)
+
+running 1 test
+test public_cli_prepares_exact_context_and_never_relabels_saved_replay_as_live ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+     Running tests\firmware_bundle.rs (code\rust\target\debug\deps\firmware_bundle-05f98a70373a4199.exe)
+
+running 3 tests
+test changed_image_identity_or_build_metadata_are_rejected ... ok
+test distributed_review_firmware_matches_current_sources_and_identity ... ok
+test stale_firmware_and_changed_source_are_rejected ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\host.rs (code\rust\target\debug\deps\host-2da5724986484a7d.exe)
+
+running 7 tests
+test board_source_input_and_receipt_binding_precede_live_acceptance ... ok
+test concrete_wiring_mutants_have_real_counterexamples ... ok
+test corrupt_unissued_or_missing_replies_never_supply_accepted_evidence ... ok
+test direct_capability_cannot_skip_firmware_identity_handshake ... ok
+test manual_autop_path_preserves_different_actions_and_serialized_evidence ... ok
+test measured_values_cannot_be_replaced_by_expected_values ... ok
+test two_synthetic_sweeps_match_the_concrete_netlist_and_independent_oracle ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests\lean.rs (code\rust\target\debug\deps\lean-bec6e7ed93361139.exe)
+
+running 1 test
+test real_lean_circuit_census_and_source_bound_theorems ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.35s
+
+     Running tests\protocol.rs (code\rust\target\debug\deps\protocol-c506110e2e3d112e.exe)
+
+running 4 tests
+test frame_integrity_lengths_and_stream_boundaries ... ok
+test instability_reset_and_unknown_state_fail_closed ... ok
+test malformed_or_cross_mode_commands_release_drivers_without_sampling ... ok
+test manual_mode_consumes_once_and_exposes_only_requested_bit ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests omega_atpu_c5
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
