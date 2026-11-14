@@ -107,7 +107,7 @@ The checkpoint now classifies 2,524 of 3,360 candidate blob pairs across 2,816 p
 
 The checkpoint now classifies 2,536 of 3,360 candidate blob pairs across 2,828 path pairs. The remaining 824 await adjudication. The [latest batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#scoped-re-review-and-transitive-evidence-change) covers scoped re-review, transitive evidence change, and receipt custody.
 
-The checkpoint now classifies 3,325 of 3,360 candidate blob pairs across 3,686 path pairs. The remaining 35 await adjudication. The [latest checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#runtime-paths-and-fixture-custody) records finite rendering checks and native runtime and fixture boundaries.
+The checkpoint classifies all 3,360 indexed candidate blob pairs across 3,721 path pairs. The [latest checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#completion-of-the-pinned-cross-language-candidate-review) records KMX checks and closes the indexed queue. Semantic discovery beyond the index remains open.
 
 The benchmark review now records the [miniF2F template census and H3 sensitivity calculation](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-grouping-and-h3-sensitivity).
 
