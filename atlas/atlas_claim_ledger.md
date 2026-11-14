@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 449 | 447 | 441 | 378 |
+| DERIVED | 473 | 471 | 465 | 402 |
 | OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 449 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 473 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## Architecture review checkpoint
 
@@ -9348,3 +9348,15 @@ Under a supplied Lean core linearly ordered field with explicit decidable compar
 - Admission: S0_lean_core_host; explicitly quantified field and lawful decidable order.
 - [Derivation](../dag/derivations/09_information/der_9123_constructive_ordered_field.md), [DAG](../dag/derivation_dag.json), [Lean](../lean4/WitnessedDifference/ConstructiveOrderedField.lean), [receipt](../dag/derivations/09_information/der_9123/evidence/lean.json), [full types](../dag/derivations/09_information/der_9123/evidence/theorem_types.txt).
 - [Rust checks](../code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs), [custody](../dag/derivations/09_information/der_9123/evidence/source_custody.json), [validation](../dag/derivations/09_information/der_9123/evidence/validation.json). F2 is still incomplete.
+
+<a id="der-372"></a>
+
+## DER-372 · Woland first mismatched binding field
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Woland reports the first mismatched binding field. Current acceptance uses CHECKER_ID, COMMAND, SOURCE in that order, comparing an absent source as the empty string. Receipt binding uses CHECKER_ID, COMMAND, INITIAL_TASK, SOURCE in that order, and checks source only when the action binds a nonempty source. Each returned field differs and every earlier applicable field agrees. No mismatch is returned exactly when all applicable comparisons agree.
+
+- [Written derivation](../dag/derivations/06_wdp/woland_first_binding_mismatch/README.md)
+- [Lean source](../lean4/WitnessedDifference/WolandFirstBindingMismatch.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_first_binding_mismatch/lean_receipts/woland_first_binding_mismatch_verification.json)
+- [Rust check](../code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json)

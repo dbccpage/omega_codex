@@ -73,14 +73,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 472 derived results (checked by 9883 constructive Lean 4.33.0 theorems across 355 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 473 derived results (checked by 9889 constructive Lean 4.33.0 theorems across 356 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 562-node derivation DAG is explicitly typed as DERIVED (472), OWED (80), or IMAGINED (10), all 9883 theorems across 355 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 563-node derivation DAG is explicitly typed as DERIVED (473), OWED (80), or IMAGINED (10), all 9889 theorems across 356 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 472,
+      "count": 473,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3650,6 +3650,15 @@
       "allowed_axioms": [
         "propext",
         "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WolandFirstBindingMismatch",
+      "source": "lean4/WitnessedDifference/WolandFirstBindingMismatch.lean",
+      "receipt": "dag/derivations/06_wdp/woland_first_binding_mismatch/lean_receipts/woland_first_binding_mismatch_verification.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "propext"
       ]
     }
   ],
@@ -39619,6 +39628,44 @@
           "dag/derivations/09_information/der_9123/evidence/validation.json"
         ]
       }
+    },
+    {
+      "id": "DER-372",
+      "code": "WOLAND-FIRST-BINDING-MISMATCH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Woland first mismatched binding field",
+      "statement": "Woland reports the first mismatched binding field. Current acceptance uses CHECKER_ID, COMMAND, SOURCE in that order, comparing an absent source as the empty string. Receipt binding uses CHECKER_ID, COMMAND, INITIAL_TASK, SOURCE in that order, and checks source only when the action binds a nonempty source. Each returned field differs and every earlier applicable field agrees. No mismatch is returned exactly when all applicable comparisons agree.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/WolandFirstBindingMismatch.lean",
+        "lean_module": "WitnessedDifference.WolandFirstBindingMismatch",
+        "receipt_json": "dag/derivations/06_wdp/woland_first_binding_mismatch/lean_receipts/woland_first_binding_mismatch_verification.json",
+        "lean_theorems": [
+          "acceptance_first_iff",
+          "receipt_first_iff",
+          "acceptance_none_iff",
+          "receipt_none_iff",
+          "absent_acceptance_source_matches_empty",
+          "unbound_receipt_source_ignored"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/woland_first_binding_mismatch/README.md",
+          "dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -50397,6 +50444,18 @@
       "to": "DER-9123",
       "kind": "requires_admission",
       "note": "Supplied core host and quantified Field/OrderedRing/lawful linear order with explicit DecidableLE; this conditional support does not construct the host or derive it from the initial mark."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-372",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-371",
+      "to": "DER-372",
+      "kind": "derives",
+      "note": "Refines the selected verdict model with the exact field order and the optional source rules."
     }
   ],
   "admissions_catalog": {

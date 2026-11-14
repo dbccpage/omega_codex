@@ -1,0 +1,38 @@
+{
+  "schema": "omega_codex.woland_first_binding_mismatch_rust_verification/1",
+  "source_commit": "48e7146830e9f8c0fa5b6d7cb94b9957f0bcb1ac",
+  "check": "code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs",
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g08",
+    "--test",
+    "test_woland_first_binding_mismatch"
+  ],
+  "toolchains": {
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)"
+  },
+  "exit_status": 0,
+  "tests": {
+    "passed": [
+      "acceptance_and_receipt_source_rules_are_distinct",
+      "acceptance_checks_all_128_combinations",
+      "receipt_checks_all_128_combinations"
+    ],
+    "failed": 0,
+    "ignored": 0
+  },
+  "file_sha256": {
+    "code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs": "e54d7af24c6e4c22fd2c92ddffccbfdc8e7af54f470a9c63ceacdd658f1eedc5",
+    "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "code/rust/Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+    "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be"
+  },
+  "scope": "Exhaustive finite tables of 128 acceptance and 128 receipt combinations, plus six source-rule boundary assertions. Fields use two equality classes per checker, task and ordered command, and four optional source values."
+}
