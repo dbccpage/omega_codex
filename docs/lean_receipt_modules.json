@@ -3925,6 +3925,18 @@
         "WitnessedDifference.LggrITwoRateDashboard"
       ],
       "receipt": "dag/derivations/09_information/der_9114/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrINgdExposure",
+      "namespace": "WitnessedDifference.LggrINgdExposure.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIDefectMoments"
+      ],
+      "receipt": "dag/derivations/09_information/der_9115/evidence/lean.json"
     }
   ]
 }

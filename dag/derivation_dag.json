@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 461 derived results (checked by 9690 constructive Lean 4.33.0 theorems across 344 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 462 derived results (checked by 9699 constructive Lean 4.33.0 theorems across 345 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 551-node derivation DAG is explicitly typed as DERIVED (461), OWED (80), or IMAGINED (10), all 9690 theorems across 344 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 552-node derivation DAG is explicitly typed as DERIVED (462), OWED (80), or IMAGINED (10), all 9699 theorems across 345 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 461,
+      "count": 462,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3511,6 +3511,16 @@
       "module": "WitnessedDifference.LggrIDefectMoments",
       "source": "lean4/WitnessedDifference/LggrIDefectMoments.lean",
       "receipt": "dag/derivations/09_information/der_9114/evidence/lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrINgdExposure",
+      "source": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+      "receipt": "dag/derivations/09_information/der_9115/evidence/lean.json",
       "theorems_checked": 9,
       "allowed_axioms": [
         "propext",
@@ -38888,6 +38898,52 @@
           "dag/derivations/09_information/der_9114/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9115",
+      "code": "LGGR-I-E11-NGD-EXPOSURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E11: NGD exposure decomposition and local-pass bound",
+      "statement": "Complete E11 local exposure decomposition and NGD bound for arbitrary finite occurrence lists. The source definitions, four matching leaf proof terms and full root delegation are retained unchanged after LF normalization. The one original count induction and entire leaf remain preserved and replayed historically; its unchanged active statement has an explicit constructive induction. The bound is also transported from the current Omega theorem through exact E1/E2 adapters, and exact LGG predicate/count maps are retained. Nine active declarations are checked: three axiom-free and six using only propext and Quot.sound. Rust directly counts local, locally-and-globally-green and NGD occurrences, checks the additive split and overflow, and retains an undefined conditional NGD rate when local-pass count is zero. Positive denominators use exact rational values, cross-checked with E1. Actual Lean source/Omega execution reuses the paired E6/E2 occurrence tables on all 37449 ordered lists through length five, including empty inputs, repeated occurrences and positive/zero exposure implications. Arithmetic admission alone does not identify actual traces. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+        "lean_module": "WitnessedDifference.LggrINgdExposure",
+        "receipt_json": "dag/derivations/09_information/der_9115/evidence/lean.json",
+        "lean_theorems": [
+          "pointwise_local_green_iff_lgg_or_ngd",
+          "local_pass_count_eq_lgg_count_plus_ngd_count",
+          "ngd_count_le_local_pass_count",
+          "local_pass_count_zero_implies_ngd_count_zero",
+          "ngd_count_positive_implies_local_pass_count_positive",
+          "E11_ngd_bounded_by_local_pass_count",
+          "source_bound_from_omega",
+          "source_lgg",
+          "source_lgg_count"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md",
+          "dag/derivations/09_information/der_9115/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -49354,6 +49410,42 @@
       "kind": "derives",
       "note": "Preserves the original source import context and counterexample motivating reconstruction.",
       "to": "DER-9114"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean verdicts and finite occurrence lists.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list NGD bound transported to the exact source statement.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact class-count and NGD predicate maps; existing exact-rational metric implementation.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact local-pass correspondence and preserved E2 occurrence comparison table.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-9110",
+      "kind": "derives",
+      "note": "Preserved E6 defect-class and occurrence comparison table.",
+      "to": "DER-9115"
+    },
+    {
+      "from": "DER-9114",
+      "kind": "derives",
+      "note": "Retains the original source import context through defect moment reconstruction.",
+      "to": "DER-9115"
     }
   ],
   "admissions_catalog": {

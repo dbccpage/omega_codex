@@ -4256,6 +4256,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact arithmetic reconstruction.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs."
+    },
+    "DER-9115": {
+      "soundness": "Author review; no independent second review asserted. The full source exposure split and zero/positive implications are retained alongside the current Omega bound. NGD cannot exceed local-pass count on the supplied Boolean carrier.",
+      "prose_vs_code": "Four source leaf proof terms, both definitions and the root delegation are unchanged. One unchanged count statement has a constructive induction, while its original remains archived and historically replayed. Nine active declarations have only the stated constructive dependencies.",
+      "boundaries_assumptions": "Supplied Boolean verdicts and finite occurrence lists. Zero local exposure gives zero NGD count but leaves the conditional rate undefined. Arithmetic admission of counts does not establish trace correspondence or evaluator adequacy.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact finite count decomposition.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21287,6 +21296,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs."
+      ]
+    },
+    "DER-9115": {
+      "id": "DER-9115",
+      "code": "LGGR-I-E11-NGD-EXPOSURE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E11: NGD exposure decomposition and local-pass bound",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 6,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs."
       ]
     }
   }

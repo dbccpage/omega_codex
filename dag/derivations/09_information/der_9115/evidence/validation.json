@@ -1,0 +1,92 @@
+{
+  "schema": "omega_codex.lggr_e11_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "cb25eed03fde81265d8eb395f769de846f779279",
+  "status": "INTEGRATION_CHECKS_PENDING",
+  "scope": "Complete E11 local exposure decomposition and NGD bound for arbitrary finite occurrence lists. The source definitions, four matching leaf proof terms and full root delegation are retained unchanged after LF normalization. The one original count induction and entire leaf remain preserved and replayed historically; its unchanged active statement has an explicit constructive induction. The bound is also transported from the current Omega theorem through exact E1/E2 adapters, and exact LGG predicate/count maps are retained. Nine active declarations are checked: three axiom-free and six using only propext and Quot.sound. Rust directly counts local, locally-and-globally-green and NGD occurrences, checks the additive split and overflow, and retains an undefined conditional NGD rate when local-pass count is zero. Positive denominators use exact rational values, cross-checked with E1. Actual Lean source/Omega execution reuses the paired E6/E2 occurrence tables on all 37449 ordered lists through length five, including empty inputs, repeated occurrences and positive/zero exposure implications. Arithmetic admission alone does not identify actual traces. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
+  "results": {
+    "lean_census": {
+      "theorems": 9,
+      "axiom_free_theorems": 3,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 5,
+      "leaf_proof_terms_reused_verbatim": 4,
+      "source_definitions_retained": true,
+      "root_delegation_retained": true,
+      "active_proof_terms_replaced": 1,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 6,
+      "leaf_theorems": 5,
+      "root_included": true,
+      "axiom_free": 1,
+      "other_five_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9115/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 5,
+      "ordered_lists": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "corrupted_paired_tables_rejected": 15,
+      "actual_lean_execution": true,
+      "shared_fixtures_unchanged": true,
+      "record": "dag/derivations/09_information/der_9115/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 11,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 420
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 552,
+      "edges": 1750,
+      "modules": 345,
+      "theorems": 9699
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 552
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9115/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence."
+}

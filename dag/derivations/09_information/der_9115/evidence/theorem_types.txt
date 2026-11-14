@@ -1,0 +1,58 @@
+WitnessedDifference.LggrINgdExposure.Source.pointwise_local_green_iff_lgg_or_ngd : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  Iff (@Eq.{1} Bool (WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple t) Bool.true)
+    (Or (@Eq.{1} Bool (WitnessedDifference.LggrINgdExposure.Source.isLocalAndGlobalGreenTriple t) Bool.true)
+      (@Eq.{1} Bool (WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t) Bool.true))
+WitnessedDifference.LggrINgdExposure.Source.local_pass_count_eq_lgg_count_plus_ngd_count : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @Eq.{1} Nat (WitnessedDifference.LggrICountGap.Source.localPassCount samples)
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+      (WitnessedDifference.LggrINgdExposure.Source.localAndGlobalGreenCount samples)
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples))
+WitnessedDifference.LggrINgdExposure.Source.ngd_count_le_local_pass_count : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @LE.le.{0} Nat instLENat
+    (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+      WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+    (WitnessedDifference.LggrICountGap.Source.localPassCount samples)
+WitnessedDifference.LggrINgdExposure.Source.local_pass_count_zero_implies_ngd_count_zero : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @Eq.{1} Nat (WitnessedDifference.LggrICountGap.Source.localPassCount samples)
+      (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) →
+    @Eq.{1} Nat
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+      (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+WitnessedDifference.LggrINgdExposure.Source.ngd_count_positive_implies_local_pass_count_positive : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+      (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples) →
+    @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+      (WitnessedDifference.LggrICountGap.Source.localPassCount samples)
+WitnessedDifference.LggrINgdExposure.E11_ngd_bounded_by_local_pass_count : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @LE.le.{0} Nat instLENat
+    (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+      WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+    (WitnessedDifference.LggrICountGap.Source.localPassCount samples)
+WitnessedDifference.LggrINgdExposure.source_bound_from_omega : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @LE.le.{0} Nat instLENat
+    (WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+      WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples)
+    (WitnessedDifference.LggrICountGap.Source.localPassCount samples)
+WitnessedDifference.LggrINgdExposure.source_lgg : ∀ (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @Eq.{1} Bool (WitnessedDifference.LggrINgdExposure.Source.isLocalAndGlobalGreenTriple t)
+    (Bool.and (WitnessedDifference.EvaluatorGluingDefect.loc (WitnessedDifference.LggrIMetricDefinitions.toOmega t))
+      (WitnessedDifference.EvaluatorGluingDefect.gpass (WitnessedDifference.LggrIMetricDefinitions.toOmega t)))
+WitnessedDifference.LggrINgdExposure.source_lgg_count : ∀
+  (samples : List.{0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  @Eq.{1} Nat (WitnessedDifference.LggrINgdExposure.Source.localAndGlobalGreenCount samples)
+    (WitnessedDifference.EvaluatorGluingDefect.cnt
+      (fun (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple) =>
+        Bool.and (WitnessedDifference.EvaluatorGluingDefect.loc t) (WitnessedDifference.EvaluatorGluingDefect.gpass t))
+      (@List.map.{0, 0} WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple
+        WitnessedDifference.EvaluatorGluingDefect.EvalTriple WitnessedDifference.LggrIMetricDefinitions.toOmega
+        samples))

@@ -81,3 +81,6 @@ mod lggr_two_rate_dashboard;
 
 #[path = "../../src/spine/information/lggr_defect_moments.rs"]
 mod lggr_defect_moments;
+
+#[path = "../../src/spine/information/lggr_ngd_exposure.rs"]
+mod lggr_ngd_exposure;
