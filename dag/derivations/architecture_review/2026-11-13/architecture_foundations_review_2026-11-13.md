@@ -2162,6 +2162,223 @@ fn main() {
 
 </details>
 
+### H2 false-accept headroom and certification
+
+[ran] Replayed all 1,200 published LGGR snapshots. Select the earliest locally passing draw in each world, stratify by family, control and target, then take the lowest world IDs up to each H2 quota. This deterministic historical selection fills 155 of the 160 slots. It lacks two allocation malformed accepts, one combined malformed accept, and two interface malformed rejects. It is a retrospective stress test of the quotas. The proposed set must come from distinct sealed worlds. [Historical generator and split](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L20) [Snapshot target](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L133)
+
+[ran] The historical L-B and L-C controllers each made 12 false accepts on the 155 selected worlds. The archived C@4 policy made 13, the largest count among the five four-unit offline policies replayed here. Clearing all 13 would improve the false-accept rate by 13/155, below 12 percentage points. At 155 assigned worlds, that margin needs at least 19 fewer false accepts. At the proposed 160, it needs at least 20. The historical L-0 subset has a separate denominator, with six false accepts among 39 selected worlds. [Historical controller allocation](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L130) [False-accept category](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L22)
+
+[ran] An optimistic transcript oracle lets the selector inspect the actual replies when choosing any subset of reads totaling at most four units. It retains all advertised worlds and every one-step-outside world the generator can produce. A normal reply rules out a world predicting another value. A malformed reply eliminates no advertised assignment and excludes the out-of-model control because these strata are disjoint in this generator. Up to two malformed nonlocal checks can occur. Each successful subset separates the actual target from all opposite targets under these rules. The oracle certifies at most 83/155 verdicts and 26/45 accepts. The archived L-B and L-C solved 119 and 118 and correctly accepted 42 and 43 respectively. [Exclusive generator controls](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L201) [Gateway and malformed replies](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L25) [Allowed observations and targets](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L45)
+
+[inferred] For a controller that submits a verdict only after ruling out every opposite target on this domain, the optimistic oracle is an upper bound on certified solves and accept recall. Each actual adaptive path is among the subsets enumerated by the oracle. Under that requirement the historical guards fail even with advance knowledge of the actual replies. The empirical H2 claim permits comparison to fallible vendor policies. Before freezing the new cohort, specify whether B requires that certificate or may accept residual risk. Apply the certificate upper bounds to the locked cohort if certification is required, and check false-accept headroom on disjoint development data. The replay does not establish reachability of the historical certified upper bound by one policy, or behavior of the proposed three arms.
+
+<details>
+<summary>Scratch checks and axiom dependencies</summary>
+
+[ran] Lean 4.33.0 `lean H2Headroom.lean` exited zero. The two general inequalities and the finite numerical check use no axioms.
+
+```lean
+theorem falseAcceptImprovementBound
+    (baseline contender required : Nat) (insufficient : baseline < required) :
+    ¬ contender + required ≤ baseline := by
+  have h := Nat.le_add_left required contender
+  exact fun claimed => Nat.not_le_of_gt insufficient (Nat.le_trans h claimed)
+
+theorem certificateGuardBound
+    (correct certified required : Nat)
+    (sound : correct ≤ certified) (short : certified < required) :
+    ¬ required ≤ correct :=
+  fun guard => Nat.not_le_of_gt short (Nat.le_trans guard sound)
+
+theorem h2HistoricalQuotas :
+    100 * 13 < 12 * 155 ∧
+    83 < 118 ∧ 83 < 119 ∧
+    26 < 42 ∧ 26 < 43 := by decide
+
+#print axioms falseAcceptImprovementBound
+#print axioms certificateGuardBound
+#print axioms h2HistoricalQuotas
+```
+
+[ran] Reuse the normalized LF H1 Rust listing through the line before `fn main() {`. Append the listing below with one final LF. Use the same 21 verified input blobs, snapshot projection and cached serde_json. Run `rustc --edition=2021 --extern serde_json=PATH_TO_RLIB -L dependency=PATH_TO_DEPS h2.rs -o h2.exe` and `h2.exe instances.json snapshots.json`. Both commands exited zero. The result and source digests are in the spine.
+
+```rust
+fn uses_hidden(expr: &J, name: &str) -> bool {
+    if let Some(m) = expr.as_object() {
+        return m.get("t").and_then(J::as_str) == Some(name)
+            || m.values().any(|v| v.as_array().is_some_and(|a| a.iter().any(|e| uses_hidden(e, name))));
+    }
+    false
+}
+
+fn candidates(i: &J) -> Vec<(Values, bool)> {
+    let inside = worlds(i);
+    let mut all: Vec<_> = inside.iter().cloned().map(|w| (w, false)).collect();
+    for h in rows(&i["hidden"]) {
+        let name = str_(&h["name"]);
+        if !rows(&i["global"]).iter().any(|c| uses_hidden(&c["lhs"], name) || uses_hidden(&c["rhs"], name)) {
+            continue;
+        }
+        let domain = rows(&h["domain"]);
+        let high = num(domain.last().unwrap());
+        let step = high - num(&domain[domain.len() - 2]);
+        for w in inside.iter().filter(|w| w[name] == high) {
+            let mut extra = w.clone();
+            extra.insert(name.into(), high + step);
+            all.push((extra, true));
+        }
+    }
+    all
+}
+
+fn certificate(chosen: &[usize], differences: &[(u16, bool)], malformed: u16) -> bool {
+    let chosen = chosen.iter().fold(0u16, |bits, j| bits | (1 << j));
+    differences.iter().all(|(bits, outside)|
+        chosen & bits != 0 || (*outside && chosen & malformed != 0))
+}
+
+fn direct_subset(
+    menu: &[(usize, i64)], selected: &mut Vec<usize>, limit: i64,
+    diffs: &[(u16, bool)], malformed: u16,
+) -> bool {
+    if certificate(selected, diffs, malformed) { return true; }
+    for (p, &(j, price)) in menu.iter().enumerate() {
+        if price <= limit {
+            selected.push(j);
+            let hit = direct_subset(&menu[p + 1..], selected, limit - price, diffs, malformed);
+            selected.pop();
+            if hit { return true; }
+        }
+    }
+    false
+}
+
+fn oracle(i: &J, x: &Values, loc: &BTreeMap<String, bool>, actual: &Values, truth: &str) -> bool {
+    let menu: Vec<_> = rows(&i["checks"]).iter().enumerate()
+        .map(|(j,c)| (j,num(&c["cost"]))).collect();
+    let mut known = Vec::new();
+    let mut malformed = 0u16;
+    for (j,q) in rows(&i["checks"]).iter().enumerate() {
+        if rows(&i["malformed"]).contains(&q["id"]) {
+            assert_ne!(q["kind"], "local");
+            malformed |= 1 << j;
+        }
+        known.push(read(i,q,x,loc,actual));
+    }
+    assert!(malformed.count_ones() <= 2);
+    let mut diffs = Vec::new();
+    let mut saw_actual = false;
+    for (w,outside) in candidates(i) {
+        let wanted = if outside { "model_mismatch" } else if target(i,x,true,&w) { "accept" } else { "reject" };
+        if &w == actual { assert_eq!(wanted, truth); saw_actual = true; }
+        if wanted == truth { continue; }
+        let mut bits = 0;
+        for (j,q) in rows(&i["checks"]).iter().enumerate() {
+            if malformed & (1<<j) == 0 && read(i,q,x,loc,&w) != known[j] {
+                bits |= 1 << j;
+            }
+        }
+        diffs.push((bits,outside));
+    }
+    assert!(saw_actual);
+    direct_subset(&menu, &mut Vec::new(), 4, &diffs, malformed)
+}
+
+fn main() {
+    let args: Vec<_> = env::args().collect();
+    let inst: J = serde_json::from_slice(&fs::read(&args[1]).unwrap()).unwrap();
+    let snap: J = serde_json::from_slice(&fs::read(&args[2]).unwrap()).unwrap();
+    let by_id: BTreeMap<_,_> = rows(&inst["evaluation"]).iter().map(|i| (str_(&i["id"]), i)).collect();
+    let mut grouped = BTreeMap::new();
+    let mut per_family_counts = BTreeMap::<(&str,&str,&str),[usize;2]>::new();
+    let mut historical = BTreeMap::<&str,[usize;4]>::new();
+    let mut historical_live = BTreeMap::<&str,[usize;4]>::new();
+    let mut selected = BTreeMap::<(&str,&str,&str), Vec<(&str,&J,bool)>>::new();
+    let mut positive_by_group = BTreeMap::<(&str,&str,&str),[usize;2]>::new();
+    let mut seen = BTreeSet::new();
+    for s in rows(&snap) {
+        let id = str_(&s["id"]);
+        let i = by_id[id];
+        let (x,local) = snapshot(i,&s["files"]);
+        let green = local.values().all(|ok| *ok);
+        let actual = i["truth"].as_object().unwrap().iter().map(|(k,v)|(k.clone(),num(v))).collect();
+        let control = str_(&i["control"]);
+        let truth = if control == "out_of_model" { "model_mismatch" }
+            else if target(i,&x,green,&actual) { "accept" } else { "reject" };
+        assert_eq!(s["target"],truth);
+        assert!(seen.insert((id,num(&s["draw"]))));
+        if !green { continue; }
+        let oracle = oracle(i,&x,&local,&actual,truth);
+        let key = (str_(&i["family"]),control,truth);
+        let c = per_family_counts.entry(key).or_default();
+        c[0] += 1;
+        c[1] += usize::from(oracle);
+        grouped.entry(id).or_insert_with(Vec::new).push((num(&s["draw"]),key,s,oracle));
+    }
+    assert_eq!(seen.len(),1200);
+    for (id, views) in &mut grouped {
+        views.sort_unstable_by_key(|v| v.0);
+        let (_,key,s,oracle) = views[0];
+        let acc = positive_by_group.entry(key).or_default();
+        acc[0] += 1;
+        acc[1] += usize::from(oracle);
+        selected.entry(key).or_default().push((id,s,oracle));
+        for (arm, verdict) in s["offline"].as_object().unwrap() {
+            count(historical.entry(arm).or_default(),str_(verdict),key.2);
+        }
+        for (arm, r) in s["live"].as_object().unwrap() {
+            assert_eq!(r["target"],key.2);
+            assert!(num(&r["spent"]) <= 4);
+            count(historical_live.entry(arm).or_default(),str_(&r["decision"]),key.2);
+        }
+    }
+    let mut locked_offline = BTreeMap::<&str,[usize;4]>::new();
+    let mut locked_live = BTreeMap::<&str,[usize;4]>::new();
+    let mut locked = Vec::new();
+    let mut quota_accept_recall = BTreeMap::<&str,[usize;2]>::new();
+    for family in ["allocation","combined","interface","temporal"] {
+        for (control, truth, quota) in [("clean","reject",16),("clean","accept",8),
+            ("malformed","reject",4),("malformed","accept",4),("out_of_model","model_mismatch",8)] {
+            let key = (family,control,truth);
+            let group = selected.get_mut(&key).unwrap();
+            group.sort_unstable_by_key(|r| r.0);
+            let mut cert = 0;
+            for (_,s,ok) in group.iter().take(quota) {
+                cert += usize::from(*ok);
+                for (arm, verdict) in s["offline"].as_object().unwrap() {
+                    count(locked_offline.entry(arm).or_default(),str_(verdict),truth);
+                }
+                for (arm, r) in s["live"].as_object().unwrap() {
+                    let decision = str_(&r["decision"]);
+                    count(locked_live.entry(arm).or_default(),decision,truth);
+                    if truth == "accept" {
+                        let tally = quota_accept_recall.entry(arm).or_default();
+                        tally[0] += 1;
+                        tally[1] += usize::from(decision == truth);
+                    }
+                }
+            }
+            locked.push((family,control,truth,quota,group.len().min(quota),cert));
+        }
+    }
+    let strata = |b: BTreeMap<(&str,&str,&str),[usize;2]>|
+        b.into_iter().map(|((f,c,t),counts)| (f.to_owned(),c.to_owned(),t.to_owned(),counts)).collect::<Vec<_>>();
+    println!("{}",serde_json::to_string_pretty(&json!({
+        "all_locally_passing":strata(per_family_counts),
+        "earliest_locally_passing":strata(positive_by_group),
+        "earliest_offline":historical,"earliest_live":historical_live,
+        "historical_quota_selection":locked,
+        "quota_offline":locked_offline,"quota_live":locked_live,
+        "quota_live_accept_recall":quota_accept_recall,
+        "stratum_fields":["family","control","target",["eligible","optimistic_certificates"]],
+        "quota_fields":["family","control","target","requested","eligible","optimistic_certificates"],
+        "score_fields":["eligible","correct","false_accept","defer"]
+    })).unwrap());
+}
+```
+
+</details>
+
 **LGGR corpus and checker boundary**
 
 - [ran] The published corpus contains 400 evaluation IDs with seed suffixes and a truth record for each. The controller renders those IDs in the visible global contract. The original protocol routes truth only to the gateway and grader at runtime. The published tasks cannot serve as newly held-out tests. [LGGR@0b026fac:experiments/lggr_rsi_swarm/instances.json:4072](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/instances.json#L4072) [LGGR@0b026fac:code/operations/swarm/domain.py:195](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L195) [LGGR@0b026fac:experiments/lggr_rsi_swarm/runner.py:317](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L317) [LGGR@0b026fac:experiments/lggr_rsi_swarm/PROTOCOL.md:30](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L30)
@@ -2368,6 +2585,8 @@ fn main() {
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] Rust 1.99.0 replayed the historical H2 quotas and enumerated affordable observation subsets. Lean 4.33.0 checked the resulting headroom and guard inequalities. See the [H2 evidence](#h2-false-accept-headroom-and-certification).
 
 - [ran] Lean 4.33.0 elaborated the one-read and solve-ceiling argument. Rust 1.99.0 confirmed the historical headroom from 21 verified LGGR input blobs and 1,200 snapshots. The [H1 evidence](#h1-solve-ceiling-and-historical-headroom) records the exact scope and commands.
 
