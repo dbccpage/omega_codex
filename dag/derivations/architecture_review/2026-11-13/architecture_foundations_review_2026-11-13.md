@@ -68,6 +68,8 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [ran] For one frozen allocation task, the [bound verdict check](#a-bound-verdict-for-one-lggr-allocation-task) proves target equivalence under an honest four-unit observation. Its flipped-answer control shows exactly where binding ends and observation adequacy is needed.
 
+[ran] On the frozen allocation task, the [Woland host-verdict replay](#woland-verdicts-for-the-two-allocation-checker-conventions) matched all 27 task targets when the bound checker encoded its decision in exit status. The same 27 outputs yielded 15 false passes when exit zero indicated completed measurement.
+
 ## T4. Falsifiable endpoints
 
 [inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units. [ran] The tested pinned Woland budget path admits at most 4,000,000 micro-USD of host-rated allowance for one run. [Budget and process evidence](#benchmark-adapter-cost-and-checker-boundaries)
@@ -3767,6 +3769,160 @@ if mode == "flipped-control":
 else:
     assert mode == "exact"
 print(json.dumps({"check": "K03", "charged": gateway.spent, "answer": answer}, separators=(",", ":")))
+```
+
+</details>
+
+### Woland verdicts for the two allocation checker conventions
+
+[read] The pinned Woland host stores the acceptance command’s exit status in the task check and separately stores digests and captured streams. The verdict selects the newest eligible replayed recheck, compares acceptance and final candidate bindings, then maps exit zero to `CHECK_PASSED` and any nonzero exit to `CHECK_FAILED`. [Host task-check construction](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_intelligence_host.py#L370) [Verdict rule](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L160)
+
+[ran] The pinned v3 coordinator reached a current recheck using scripted role replies and the three actual frozen candidate files. For each of the 27 admitted allocation worlds, the actual host ran the pinned LGGR `K03` gateway under two bound commands. Both emitted identical four-unit read JSON. The process-status command returned exit zero after producing any valid answer. It produced 27 host passes, including 15 false passes relative to the task target. The decision-status command encoded the same answer as the exit status and produced 12 passes and 15 failures, with exact target agreement in all 27 worlds. A separate command failure with exit two and no stdout also produced `CHECK_FAILED`. [Finite task correspondence](#a-bound-verdict-for-one-lggr-allocation-task) [Host-verdict receipt](evidence/woland_allocation_host_verdict/receipt.json)
+
+[ran] Before each check, the run reported an open residual. The host bound the checker implementation and command, verified the candidate bytes, captured the process, and recorded one episode. Repeating the same pending action returned the retained observation in all 55 cases without another checker launch. This used the stock Python v3 host route and its unsigned capture. The prior [signed process replay](#authenticated-process-observations-for-the-allocation-task) exercised the pinned Rust process gate separately. [Durable episode claim](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_intelligence_host.py#L1269)
+
+[inferred] A benchmark scorer needs the checker’s semantic contract and a distinct execution-error channel. The stock verdict accepts a bound exit code. That rule alone can record a false task pass for a checker that uses zero to mean successful measurement, or report task failure after an execution error. The task-specific result supports an explicit decoder or a checker with an audited decision-status contract. Production v4 integration and benchmark isolation remain open.
+
+[ran] Python 3.13.11 ran the pinned module loader and the scratch commands with no provider calls. Execute the driver from the earlier pinned Woland loader directory with the gateway listing saved as `gateway_child.py` in scratch. It takes scratch, the pinned LGGR export, the decompressed development corpus and the previous Rust result JSON as arguments. The first run reached the final assertions but failed at Windows scratch cleanup because a ledger read connection stayed open. Closing the connection before cleanup resolved the retry. The receipt retains source blobs, script hashes and the checked per-world outcomes.
+
+<details>
+<summary>Scratch command and coordinator with pinned module loader</summary>
+
+```python
+from copy import deepcopy
+import json
+from pathlib import Path
+import sys
+
+export, corpus, snapshot, index, mode = sys.argv[1:]
+sys.path.insert(0, str(Path(export) / "code" / "operations"))
+from swarm.domain import hypotheses
+from swarm.evidence_access import Denied, Gateway
+
+if mode == "execution-error":
+    sys.exit(2)
+row = next(row for line in Path(corpus).read_text(encoding="utf-8").splitlines()
+           if (row := json.loads(line))["label"] == "allocation/H1/clean/49")
+case = deepcopy(row["case"])
+case["truth"] = hypotheses(case)[int(index)]
+files = {name: (Path(snapshot) / name).read_bytes().decode("utf-8") for name in row["files"]}
+assert files == row["files"]
+gateway = Gateway(case, files, 4)
+answer = gateway.run("K03")
+assert answer in ("pass", "fail")
+try:
+    gateway.run("K03")
+except Denied:
+    pass
+else:
+    raise AssertionError("duplicate read charged")
+assert gateway.spent == 4 and len(gateway.log) == 1
+assert mode in ("process-status", "decision-status")
+print(json.dumps({"check": "K03", "charged": gateway.spent, "answer": answer},
+                 separators=(",", ":")))
+if mode == "decision-status":
+    sys.exit(0 if answer == "pass" else 1)
+```
+
+```python
+from contextlib import closing
+import hashlib
+import json
+from pathlib import Path
+import sqlite3
+import sys
+from tempfile import TemporaryDirectory
+
+scratch, export, corpus, baseline = (Path(arg).resolve() for arg in sys.argv[1:])
+sys.path.insert(0, str(Path.cwd()))
+import replay as pinned
+from omega_engine_woland.infrastructure.teamwork_intelligence_host import (
+    bind_acceptance, bind_episode_admission, execute_host_action,
+)
+from omega_engine_woland.infrastructure.teamwork_retinue import create_teamwork_run
+from omega_engine_woland.tests.teamwork_support import advance_until
+from omega_engine_woland.use_cases.teamwork import next_action, observe
+
+fixture = next(item for line in corpus.read_text(encoding="utf-8").splitlines()
+               if (item := json.loads(line))["label"] == "allocation/H1/clean/49")
+prior = json.loads(baseline.read_text(encoding="utf-8-sig"))
+script = scratch / "gateway_child.py"
+sources = (
+    script, corpus,
+    *(export / "code" / "operations" / "swarm" / path for path in
+      ("__init__.py", "domain.py", "evidence_access.py")),
+)
+spawned = []
+def observe_child(event, args):
+    if event == "subprocess.Popen" and str(script) in args[1]:
+        spawned.append("local-gateway")
+sys.addaudithook(observe_child)
+
+def attempt(directory, manifest, index, mode):
+    command = (sys.executable, "-I", "-B", str(script), str(export), str(corpus),
+               str(directory), str(index), mode)
+    acceptance = bind_acceptance("lggr-allocation.k03", command, source_paths=sources)
+    run = create_teamwork_run("Check the frozen allocation fixture", historical_v3=True,
+        acceptance_check=acceptance, run_id=f"allocation-{index}-{mode}",
+        max_actions=100, max_repairs=0)
+    ledger = directory / f"episodes-{index}-{mode}.sqlite"
+    run = run.model_copy(update={"episode_binding":bind_episode_admission(run, ledger)})
+    run = advance_until(run, kind="recheck", artifacts=manifest)
+    action = next_action(run)
+    assert action.kind == "recheck" and action.artifacts == manifest
+    initial = run.verdict_record
+    assert initial["verdict"] == "OPEN_RESIDUAL" and initial["reason"] == "NO_HOST_CHECK_ON_RECORD"
+    before = len(spawned)
+    actual = execute_host_action(run, action)
+    assert actual.check is not None and not actual.blocked, (actual.summary,actual.metadata)
+    assert len(spawned) == before + 1
+    cached = execute_host_action(run, action)
+    assert len(spawned) == before + 1 and actual == cached
+    with closing(sqlite3.connect(ledger)) as database:
+        assert database.execute("SELECT COUNT(*) FROM episodes").fetchone()[0] == 1
+    finished = observe(run, actual)
+    verdict = finished.verdict_record
+    assert verdict["decided_by"] == "host_check" and verdict["authority_effect"] == "None"
+    assert verdict["check_action_id"] == action.action_id
+    assert verdict["artifacts_sha256"] == verdict["final_artifacts_sha256"]
+    capture = actual.metadata["checker_capture"]
+    assert capture["authenticated"] is False
+    stdout, stderr = bytes.fromhex(capture["stdout_hex"]), bytes.fromhex(capture["stderr_hex"])
+    assert hashlib.sha256(stdout + b"\n--- stderr ---\n" + stderr).hexdigest() == verdict["output_sha256"]
+    assert verdict["exit_status"] == capture["exit_code"] == actual.check.exit_status
+    return {"exit":verdict["exit_status"],"verdict":verdict["verdict"],
+           "output":json.loads(stdout) if stdout else None,
+           "output_sha256":verdict["output_sha256"],"ledger_reused_without_dispatch":True}
+
+with TemporaryDirectory(dir=scratch) as td:
+    directory = Path(td)
+    manifest = {}
+    for relative, contents in fixture["files"].items():
+        file = directory / relative
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_bytes(contents.encode())
+        manifest[str(file)] = hashlib.sha256(file.read_bytes()).hexdigest()
+    rows = []
+    for index, case in enumerate(prior["truth_table"]):
+        process = attempt(directory, manifest, index, "process-status")
+        decision = attempt(directory, manifest, index, "decision-status")
+        target = case["target"]
+        assert process["verdict"] == "CHECK_PASSED" and process["exit"] == 0
+        assert decision["verdict"] == ("CHECK_PASSED" if target else "CHECK_FAILED")
+        assert process["output"] == decision["output"] == {
+            "check":"K03","charged":4,"answer":"pass" if target else "fail"
+        }
+        assert process["output_sha256"] == decision["output_sha256"]
+        rows.append({"state":case["state"],"target":target,"process_status":process,"decision_status":decision})
+    error = attempt(directory, manifest, 0, "execution-error")
+    assert error["exit"] == 2 and error["output"] is None and error["verdict"] == "CHECK_FAILED"
+assert len(spawned) == 55
+out = {"worlds":len(rows),"runs":len(spawned),"cached_reads":len(spawned),
+       "process_status_false_passes":sum(not row["target"] for row in rows),
+       "decision_status_disagreements":0,"execution_error_control":error,
+       "cases":rows,"source_blobs":pinned.read_files}
+(scratch / "result.json").write_text(json.dumps(out, indent=2)+"\n", encoding="utf-8")
+print(json.dumps({k:v for k,v in out.items() if k not in ("cases","source_blobs")},indent=2))
 ```
 
 </details>

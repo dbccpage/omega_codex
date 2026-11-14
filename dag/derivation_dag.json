@@ -21,11 +21,11 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "7316a581d2ea1c1377e7a44e3c83b345749221a54818838a45f91742b7a78d9e"
+          "sha256": "18efc54a98884b00fa1c8e113eca44e389f101654642dff9e69f7c9801cba342"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "ff3af16d973caad53afb522e6927dcf23bcdff51331c1d86b23999ac237a61ad"
+          "sha256": "b1b67379340960b439e0a5ba5889193b37a902bf56ab963488382f95ae295be3"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
@@ -69,6 +69,10 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_signed_allocation/receipt.json",
           "sha256": "54f33358b6835803a3bcf365352d2e31e22bc62799c48760ddd6725e35b17bfd"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_host_verdict/receipt.json",
+          "sha256": "c89ac667cbf182063b0e93e521d7921823b87285ad4cdb328d13d58642460ee7"
         }
       ],
       "coverage": {

@@ -131,6 +131,8 @@ The [bound LGGR allocation verdict](../dag/derivations/architecture_review/2026-
 
 The [authenticated allocation replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#authenticated-process-observations-for-the-allocation-task) adds 54 actual checker executions and demonstrates both authenticated exact and authenticated faulty results under their respective fixture contracts.
 
+The [Woland host-verdict replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-verdicts-for-the-two-allocation-checker-conventions) checks 55 actual local executions and their durable replay across the two allocation checker conventions and an execution error control.
+
 ## Woland verdict from the selected recheck
 
 [DER-371](atlas_claim_ledger.md#der-371) connects historical replay selection to the verdict for the effective acceptance. The seven Lean theorems and seven Rust tests have source-bound receipts. The Atlas and ledger cover 539 nodes.

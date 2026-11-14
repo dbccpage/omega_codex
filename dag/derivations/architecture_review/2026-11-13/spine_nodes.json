@@ -24767,6 +24767,15 @@
           "'historicalMarginHeadroom' does not depend on any axioms"
         ]
       },
+      "woland_allocation_host_verdict": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "receipt": "dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_host_verdict/receipt.json",
+        "sha256": "c89ac667cbf182063b0e93e521d7921823b87285ad4cdb328d13d58642460ee7",
+        "runs": 55,
+        "process_status_false_passes": 15,
+        "decision_status_disagreements": 0
+      },
       "woland_signed_allocation_observation": {
         "status": "VERIFIED_FINITE",
         "evidence_tag": "ran",
