@@ -103,4 +103,19 @@ def M18 : Prop := ¬ ∃ a b c d e f g h : Int,
   MargAB a b c d e f g h ∧ MargBC a b c d e f g h ∧ MargCA a b c d e f g h
 example (h : M18) : False := h specker_needs_nonneg
 
+-- The left table has zero mass while the right table has one unit in
+-- every cell. Removing overlap compatibility would permit these inputs.
+def M19 : Prop := ∃ W : Bool → Bool → Bool → Int,
+  (∀ a b c, 0 ≤ W a b c) ∧
+  (∀ a b, W a b false + W a b true = 0) ∧
+  (∀ b c, W false b c + W true b c = 1)
+example (h : M19) : False := by
+  obtain ⟨W, nonneg, rows, cols⟩ := h
+  have h0 := rows false false
+  have h1 := rows true false
+  have h2 := cols false false
+  have h3 := nonneg false false true
+  have h4 := nonneg true false true
+  omega
+
 end Unnamed.QuantumFork.C4Mutants

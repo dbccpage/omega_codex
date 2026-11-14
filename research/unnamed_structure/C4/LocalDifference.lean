@@ -71,6 +71,37 @@ theorem two_contexts_glue {A B I : Type} (l : A → I) (r : B → I)
   obtain ⟨b, h⟩ := matchLeft a
   exact ⟨a, b, h.symm⟩
 
+/-- A 2×2 nonnegative integer coupling for specified row and column masses.
+The upper-left cell takes the common part of the first masses. -/
+private def couple (row0 row1 col0 : Int) : Bool → Bool → Int
+  | false, false => min row0 col0
+  | false, true => row0 - min row0 col0
+  | true, false => col0 - min row0 col0
+  | true, true => row1 - (col0 - min row0 col0)
+
+/-- Two binary contexts with one shared index. Glue at each shared outcome
+separately without changing the integer scale. -/
+theorem two_binary_tables_glue (L R : Bool → Bool → Int)
+    (nonnegL : ∀ a b, 0 ≤ L a b) (nonnegR : ∀ b c, 0 ≤ R b c)
+    (marginal : ∀ b, L false b + L true b = R b false + R b true) :
+    ∃ W : Bool → Bool → Bool → Int,
+      (∀ a b c, 0 ≤ W a b c) ∧
+      (∀ a b, W a b false + W a b true = L a b) ∧
+      (∀ b c, W false b c + W true b c = R b c) := by
+  refine ⟨fun a b c => couple (L false b) (L true b) (R b false) a c, ?_, ?_, ?_⟩
+  · intro a b c
+    have l0 := nonnegL false b
+    have l1 := nonnegL true b
+    have r0 := nonnegR b false
+    have r1 := nonnegR b true
+    have balance := marginal b
+    cases a <;> cases c <;> dsimp [couple] <;> omega
+  · intro a b
+    cases a <;> dsimp [couple] <;> omega
+  · intro b c
+    have balance := marginal b
+    cases c <;> dsimp [couple] <;> omega
+
 def onTwoCover : Cover := ⟨Bool, Unit, fun _ => false, fun _ => true⟩
 
 def identityMap (p : U0) : Map p p := ⟨id, fun _ => rfl⟩
@@ -142,3 +173,4 @@ end Unnamed.LocalDifference
 #print axioms Unnamed.LocalDifference.two_pair_presheaf_glues
 #print axioms Unnamed.LocalDifference.specker_no_section
 #print axioms Unnamed.LocalDifference.specker_no_nonnegative_extension
+#print axioms Unnamed.LocalDifference.two_binary_tables_glue
