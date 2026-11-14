@@ -66,6 +66,8 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [inferred] **Testable prediction.** A single report that merges two states with different targets has a deterministic verdict ceiling. A pooled report or admitted check that separates all mixed fibers makes a correct readout possible with a supplied section. Compatible local sections glue on the declared cover. Global target correctness further requires that the local checks represent that target and cover its domain. Woland's measurable advantage is therefore an empirical hypothesis about access, cost and use of the separating evidence. [verdict_ceiling_on_collision](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lean4/LggrVII.lean#L56) [decoder_exists_iff_fiber_constant](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37) [glue_exists_unique](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L188) [Mechanism evidence](#appendix-c-woland-mechanisms)
 
+[ran] For one frozen allocation task, the [bound verdict check](#a-bound-verdict-for-one-lggr-allocation-task) proves target equivalence under an honest four-unit observation. Its flipped-answer control shows exactly where binding ends and observation adequacy is needed.
+
 ## T4. Falsifiable endpoints
 
 [inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units. [ran] The tested pinned Woland budget path admits at most 4,000,000 micro-USD of host-rated allowance for one run. [Budget and process evidence](#benchmark-adapter-cost-and-checker-boundaries)
@@ -2815,6 +2817,492 @@ mod tests {
 
 [ran] **H2 worst-case budget.** I searched all deterministic adaptive trees over the admitted menu, separately for each of the 1,200 historical snapshots. A tree had to classify every admitted world. With exact reads and the advertised domain alone, 1,053 snapshots were solvable within four units. After adding the generator’s one-step-outside states, none were solvable within four. At six units, 600 were solvable with exact reads and 35 when up to two informative reads could be malformed. A separate unpruned tree search agreed on 384 budget decisions. The result bounds uniformly correct verdicts on the declared finite domains. The proposed empirical endpoint may still show gains with abstention and errors.
 [inferred] Freeze a full-domain budget preflight for the H2 cohort. If the task contract requires a decisive verdict for every admitted state, four units fails on the historical replay. Keep the four-unit endpoint as a partial-classification test with the existing solve and accept-recall guards. Any decisive variant needs a separately priced menu or larger budget. [local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:experiments/lggr_rsi_swarm/generate.py:204](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L204) [local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:code/operations/swarm/evidence_access.py:24](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L24) [Codex Bellman recurrence](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L697)
+
+### A bound verdict for one LGGR allocation task
+
+[read] The public development corpus contains the clean allocation fixture `allocation/H1/clean/49`. Its three frozen modules have two replicas each and reserve four, two and two units per replica. The admitted capacities are 16, 19 and 22, the overheads 0, 1 and 2, and the node limits 7, 9 and 11. `K03` is the four-unit integration read for the pool constraint. Its target is the conjunction of passing local checks, pool fit and per-replica fit. [Pinned LGGR verdict](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L133) [Pinned read semantics](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L146) [Replay receipt](evidence/woland_allocation_refinement/receipt.json)
+
+[ran] Lean proved that the pool read equals the full target for every admitted world. Per-replica use is at most six and the node limit is at least seven. The worlds with capacity 16, node limit 7 and overheads zero and one have the same local-green report and different targets. No total decoder from the local-green Boolean classifies both. The proof models the admission of a receipt for the same task and manifest, issued under the declared grant, charged four units and within the budget. With the additional premise that the observed answer equals the actual `K03` value, admission returns the target and the current matching Woland recheck verdict agrees. A flipped Boolean with matching fields is also admitted by this finite adapter and reverses the result. [Woland verdict](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L126) [DAG receipt](evidence/woland_allocation_refinement/receipt.json)
+
+[ran] Rust checked all 27 worlds against the direct constraint evaluator. Twelve accept and fifteen reject. The pinned LGGR reference agreed on the targets and on all 432 values across the sixteen single-read offers. `K03` alone had zero mixed target pairs sharing an answer, so four units is the minimum for an always-correct single-read policy over this menu. Admission rejected seven controls per world, for 189 refusals, and admitted all 27 flipped but otherwise matching Boolean replies. The Rust receipt model also checks the binary encoding of the value. The Lean receipt takes a Boolean after that parsing boundary.
+
+[ran] Lean 4.35.0 checked the local scratch proof and printed seven axiom reports. The report records the exact lists in the receipt, with no `sorryAx`. Rust 1.99.0 built and ran the checker. Python 3.13.11 ran the exported LGGR code for the reference comparison. Initial scratch checks exposed proof elaboration and reply-encoding mismatches, which were corrected before the final runs. The repository-pinned Lean 4.33.0 remains unverified for this scratch proof. [Replay receipt](evidence/woland_allocation_refinement/receipt.json)
+
+[inferred] This is a conditional refinement for one frozen task. The remaining runtime link is to supply an authenticated observation for the bound task under the real grant and establish that it reports the actual `K03` value. The single-read optimum concerns the declared sixteen offers and this carrier. The result supports testing policy recovery on H1 and makes no claim about comparative performance.
+
+To reproduce, decompress the registered [development corpus](evidence/lggr_arm_freeze/development_snapshots.jsonl.gz), build the five shipped Lean dependencies in the receipt order and run the listing with those modules on `LEAN_PATH`. Build the Rust listing offline and pass the JSONL corpus. The reference cross-check takes the pinned LGGR scratch export, corpus and Rust JSON result.
+
+<details>
+<summary>Lean proof, Rust checker and pinned reference cross-check</summary>
+
+```lean
+import WitnessedDifference.WolandSuccessorRecheck
+import WitnessedDifference.ComponentReports
+
+namespace AllocationFixture
+
+open WitnessedDifference.ComponentReports
+open WitnessedDifference.WolandFinalCandidate (Manifest)
+open WitnessedDifference.WolandSuccessorRecheck (Exit Verdict verdict current_final_exit_decides)
+
+structure World where
+  capacity : Fin 3
+  overhead : Fin 3
+  nodeLimit : Fin 3
+
+def cap (w : World) : Nat := ([16, 19, 22] : List Nat)[w.capacity.val]!
+def node (w : World) : Nat := ([7, 9, 11] : List Nat)[w.nodeLimit.val]!
+def pool (w : World) : Nat :=
+  2 * (4 + w.overhead.val) + 2 * (2 + w.overhead.val) + 2 * (2 + w.overhead.val)
+def localGreen (_ : World) : Bool := true
+def k03 (w : World) : Bool := decide (pool w ≤ cap w)
+def target (w : World) : Bool :=
+  localGreen w && (decide (pool w ≤ cap w) && decide (4 + w.overhead.val ≤ node w))
+
+theorem check_decodes (w : World) : k03 w = target w := by
+  have h : 4 + w.overhead.val ≤ node w := by
+    have h₁ : w.overhead.val < 3 := w.overhead.isLt
+    have h₂ : 7 ≤ node w := by
+      rcases w with ⟨c, o, ⟨i, hi⟩⟩
+      have alternatives : i = 0 ∨ i = 1 ∨ i = 2 := by omega
+      rcases alternatives with hi0 | hi1 | hi2 <;> subst i <;> decide +revert
+    omega
+  simp [target, localGreen, k03, h]
+
+theorem local_collision : Collision localGreen target :=
+  ⟨⟨0, 0, 0⟩, ⟨0, 1, 0⟩, rfl, by decide⟩
+
+theorem no_local_total_decoder (decode : Bool → Bool) :
+    ¬ ∀ w, decode (localGreen w) = target w := by
+  intro correct
+  obtain ⟨x, y, same, different⟩ := local_collision
+  apply different
+  rw [← correct x, ← correct y, same]
+
+structure ReadReceipt where
+  snapshot : Nat
+  manifest : Manifest
+  grant : Nat
+  charged : Nat
+  answer : Bool
+
+def admit (snapshot : Nat) (m : Manifest) (budget : Nat) (r : Option ReadReceipt) : Option Bool :=
+  match r with
+  | none => none
+  | some row =>
+    if row.snapshot = snapshot ∧ row.manifest = m ∧ row.grant = 3 ∧ row.charged = 4 ∧ row.charged ≤ budget then
+      some row.answer
+    else none
+
+theorem no_read_refuses (snapshot : Nat) (m : Manifest) (budget : Nat) :
+    admit snapshot m budget none = none := rfl
+
+theorem mismatched_manifest_refuses (snapshot : Nat) (m : Manifest) (budget : Nat) (row : ReadReceipt)
+    (mismatch : row.manifest ≠ m) : admit snapshot m budget (some row) = none := by
+  simp [admit, mismatch]
+
+theorem legal_read_correct (w : World) (snapshot : Nat) (m : Manifest) (budget : Nat) (row : ReadReceipt)
+    (taskBound : row.snapshot = snapshot) (bound : row.manifest = m) (grant : row.grant = 3)
+    (charged : row.charged = 4) (affordable : 4 ≤ budget)
+    (honest : row.answer = k03 w) : admit snapshot m budget (some row) = some (target w) := by
+  simp [admit, taskBound, bound, grant, charged, affordable, honest, check_decodes]
+
+theorem flipped_value_admitted (w : World) (snapshot : Nat) (m : Manifest) :
+    admit snapshot m 4 (some ⟨snapshot, m, 3, 4, !k03 w⟩) = some (!target w) := by
+  simp [admit, check_decodes]
+
+def exitOf (b : Bool) : Exit := if b then .zero else .nonzero
+def resultOf (b : Bool) : Verdict := if b then .checkPassed else .checkFailed
+
+theorem current_bound_check_matches_target (w : World) (old : Exit) (m : Manifest)
+    (observed : Bool) (honest : observed = k03 w) :
+    verdict old (some (.completed true m (exitOf observed))) m = resultOf (target w) := by
+  rw [current_final_exit_decides, honest, check_decodes]
+  cases target w <;> rfl
+
+#print axioms check_decodes
+#print axioms no_local_total_decoder
+#print axioms no_read_refuses
+#print axioms mismatched_manifest_refuses
+#print axioms legal_read_correct
+#print axioms current_bound_check_matches_target
+#print axioms flipped_value_admitted
+
+end AllocationFixture
+```
+
+```toml
+[package]
+name = "allocation_fixture"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde_json = "1"
+sha2 = "0.10"
+```
+
+```rust
+use serde_json::{json, Value as J};
+use std::collections::BTreeMap;
+use std::{env, fs};
+
+type Values = BTreeMap<String, i64>;
+
+fn num(v: &J) -> i64 {
+    v.as_i64().unwrap()
+}
+fn str_(v: &J) -> &str {
+    v.as_str().unwrap()
+}
+fn rows(v: &J) -> &[J] {
+    v.as_array().unwrap()
+}
+
+fn evaluate(e: &J, x: &Values, t: &Values) -> Option<i64> {
+    if let Some(n) = e.as_i64() {
+        return Some(n);
+    }
+    let (op, arg) = e.as_object().unwrap().iter().next().unwrap();
+    assert_eq!(e.as_object().unwrap().len(), 1);
+    if op == "x" {
+        return x.get(str_(arg)).copied();
+    }
+    if op == "t" {
+        return Some(t[str_(arg)]);
+    }
+    let values: Vec<i64> = rows(arg)
+        .iter()
+        .map(|a| evaluate(a, x, t))
+        .collect::<Option<_>>()?;
+    Some(match op.as_str() {
+        "+" => values.iter().sum(),
+        "*" => values.iter().product(),
+        "-" => {
+            assert_eq!(values.len(), 2);
+            values[0] - values[1]
+        }
+        "max" => *values.iter().max().unwrap(),
+        _ => panic!("unexpected expression operation {op}"),
+    })
+}
+
+fn holds(c: &J, x: &Values, t: &Values) -> bool {
+    let (Some(lhs), Some(rhs)) = (evaluate(&c["lhs"], x, t), evaluate(&c["rhs"], x, t)) else {
+        return false;
+    };
+    match str_(&c["op"]) {
+        "<=" => lhs <= rhs,
+        ">=" => lhs >= rhs,
+        v => panic!("{v}"),
+    }
+}
+
+fn snapshot(i: &J, files: &J) -> (Values, BTreeMap<String, bool>) {
+    let mut x = Values::new();
+    let mut local = BTreeMap::new();
+    for m in rows(&i["modules"]) {
+        let name = str_(&m["name"]);
+        let params = m["params"].as_object().unwrap();
+        let mut mx = Values::new();
+        let mut valid = true;
+        for line in files[str_(&m["file"])].as_str().unwrap_or("").lines() {
+            let actual = line.split('#').next().unwrap().trim();
+            if actual.is_empty() {
+                continue;
+            }
+            let Some((key, value)) = actual.split_once('=') else {
+                valid = false;
+                continue;
+            };
+            let key = key.trim();
+            let value = value.trim();
+            let digits = value.strip_prefix('-').unwrap_or(value);
+            if !params.contains_key(key)
+                || digits.is_empty()
+                || !digits.bytes().all(|b| b.is_ascii_digit())
+            {
+                valid = false;
+            } else if let Ok(n) = value.parse::<i64>() {
+                let k = format!("{name}.{key}");
+                if mx.contains_key(&k) {
+                    valid = false;
+                } else {
+                    mx.insert(k, n);
+                }
+            } else {
+                valid = false;
+            }
+        }
+        let ranges = params.iter().all(|(key, spec)| {
+            mx.get(&format!("{name}.{key}"))
+                .is_some_and(|v| num(&spec["lo"]) <= *v && *v <= num(&spec["hi"]))
+        });
+        let tests = rows(&m["local"])
+            .iter()
+            .all(|c| holds(c, &mx, &Values::new()));
+        local.insert(name.to_owned(), valid && ranges && tests);
+        x.extend(mx);
+    }
+    (x, local)
+}
+
+fn worlds(i: &J) -> Vec<Values> {
+    let mut result = vec![Values::new()];
+    for h in rows(&i["hidden"]) {
+        let mut next = Vec::new();
+        for partial in result {
+            for v in rows(&h["domain"]) {
+                let mut world = partial.clone();
+                assert!(world.insert(str_(&h["name"]).into(), num(v)).is_none());
+                next.push(world);
+            }
+        }
+        result = next;
+    }
+    result
+}
+
+fn target(i: &J, x: &Values, lg: bool, t: &Values) -> bool {
+    lg && rows(&i["global"]).iter().all(|c| holds(c, x, t))
+}
+
+fn read(i: &J, check: &J, x: &Values, l: &BTreeMap<String, bool>, t: &Values) -> i64 {
+    match str_(&check["kind"]) {
+        "probe" => (t[str_(&check["param"])] >= num(&check["threshold"])).into(),
+        "sum_probe" => (rows(&check["params"])
+            .iter()
+            .map(|p| t[str_(p)])
+            .sum::<i64>()
+            >= num(&check["threshold"]))
+        .into(),
+        "measure" => t[str_(&check["param"])],
+        "integration" => holds(
+            rows(&i["global"])
+                .iter()
+                .find(|c| c["id"] == check["constraint"])
+                .unwrap(),
+            x,
+            t,
+        )
+        .into(),
+        "local" => l[str_(&check["module"])].into(),
+        v => panic!("{v}"),
+    }
+}
+
+fn main() {
+    let contents = fs::read_to_string(env::args().nth(1).unwrap()).unwrap();
+    let item: J = contents
+        .lines()
+        .map(|line| serde_json::from_str::<J>(line).unwrap())
+        .find(|row| row["label"] == "allocation/H1/clean/49")
+        .unwrap();
+    let case = &item["case"];
+    let files = &item["files"];
+    let (params, local) = snapshot(case, files);
+    assert!(local.values().all(|pass| *pass));
+    let states = worlds(case);
+    let checks = rows(&case["checks"]);
+    let chosen = checks.iter().find(|check| check["id"] == "K03").unwrap();
+    assert_eq!(num(&chosen["cost"]), 4);
+    let responses: Vec<_> = states
+        .iter()
+        .map(|state| {
+            let direct = target(case, &params, true, state);
+            let reply = read(case, chosen, &params, &local, state);
+            let cap = state["cap"];
+            let ovh = state["ovh"];
+            let node = state["node"];
+            let lean_k03 = 2 * (4 + ovh) + 2 * (2 + ovh) + 2 * (2 + ovh) <= cap;
+            let lean_target = lean_k03 && 4 + ovh <= node;
+            assert_eq!(direct, lean_target);
+            assert_eq!(reply != 0, lean_k03);
+            (state, direct, reply)
+        })
+        .collect();
+    assert_eq!(responses.len(), 27);
+    assert!(responses.iter().any(|row| row.1) && responses.iter().any(|row| !row.1));
+
+    let manifest = digest(files);
+    let snapshot_id =
+        digest(&json!({"task":"allocation/H1/clean/49","manifest":&manifest,"check":"K03"}));
+    let binding = Grant {
+        snapshot: &snapshot_id,
+        manifest: &manifest,
+        menu_id: "K03",
+        cost: 4,
+    };
+    let mut exercised = BTreeMap::new();
+    for &(_, target, answer) in &responses {
+        let good = Receipt {
+            snapshot: &snapshot_id,
+            manifest: &manifest,
+            menu_id: "K03",
+            charged: 4,
+            value: answer,
+        };
+        assert_eq!(admit(&binding, 4, Some(good)), Some(target));
+        let controls = [
+            (
+                "stale_manifest",
+                Some(Receipt {
+                    manifest: "previous",
+                    ..good
+                }),
+                4,
+            ),
+            (
+                "wrong_snapshot",
+                Some(Receipt {
+                    snapshot: "other-task",
+                    ..good
+                }),
+                4,
+            ),
+            (
+                "wrong_check",
+                Some(Receipt {
+                    menu_id: "K02",
+                    ..good
+                }),
+                4,
+            ),
+            ("unaffordable", Some(good), 3),
+            ("wrong_charge", Some(Receipt { charged: 3, ..good }), 4),
+            ("malformed_value", Some(Receipt { value: 2, ..good }), 4),
+            ("missing_read", None, 4),
+        ];
+        for (name, receipt, budget) in controls {
+            assert!(admit(&binding, budget, receipt).is_none());
+            *exercised.entry(name).or_insert(0) += 1;
+        }
+        assert_eq!(
+            admit(
+                &binding,
+                4,
+                Some(Receipt {
+                    value: 1 - answer,
+                    ..good
+                })
+            ),
+            Some(!target)
+        );
+    }
+    let menu: Vec<_> = checks
+        .iter()
+        .map(|check| {
+            let collisions = responses
+                .iter()
+                .flat_map(|first| responses.iter().map(move |second| (first, second)))
+                .filter(|(first, second)| {
+                    !first.1
+                        && second.1
+                        && read(case, check, &params, &local, first.0)
+                            == read(case, check, &params, &local, second.0)
+                })
+                .count();
+            json!({"check":check["id"],"cost":check["cost"],"mixed_pairs":collisions})
+        })
+        .collect();
+    let separators: Vec<_> = menu.iter().filter(|row| row["mixed_pairs"] == 0).collect();
+    assert_eq!(separators.len(), 1);
+    assert_eq!(separators[0]["check"], "K03");
+    println!(
+        "{}",
+        json!({
+            "fixture":"allocation/H1/clean/49",
+            "worlds":responses.len(),
+            "targets_accept": responses.iter().filter(|row| row.1).count(),
+            "candidate_manifest_sha256":manifest,
+            "bound_fixture_snapshot_sha256":snapshot_id,
+            "menu":menu,
+            "negative_controls":exercised,
+            "forged_valid_value_counterexamples":responses.len(),
+            "truth_table":responses.iter().map(|(state,target,reply)|
+                json!({"state":state,"target":target,"k03":reply,"responses": checks.iter().map(|check| (str_(&check["id"]),read(case,check,&params,&local,state))).collect::<BTreeMap<_,_>>()})).collect::<Vec<_>>()
+        })
+    );
+}
+
+fn digest(value: &J) -> String {
+    use sha2::{Digest, Sha256};
+    format!("{:x}", Sha256::digest(serde_json::to_vec(value).unwrap()))
+}
+
+struct Grant<'a> {
+    snapshot: &'a str,
+    manifest: &'a str,
+    menu_id: &'a str,
+    cost: u64,
+}
+
+#[derive(Clone, Copy)]
+struct Receipt<'a> {
+    snapshot: &'a str,
+    manifest: &'a str,
+    menu_id: &'a str,
+    charged: u64,
+    value: i64,
+}
+
+fn admit(grant: &Grant, budget: u64, receipt: Option<Receipt>) -> Option<bool> {
+    let receipt = receipt?;
+    if receipt.snapshot != grant.snapshot
+        || receipt.manifest != grant.manifest
+        || receipt.menu_id != grant.menu_id
+        || receipt.charged != grant.cost
+        || receipt.charged > budget
+    {
+        return None;
+    }
+    match receipt.value {
+        0 => Some(false),
+        1 => Some(true),
+        _ => None,
+    }
+}
+```
+
+```python
+import json
+import sys
+from pathlib import Path
+
+base, corpus, rust = map(Path, sys.argv[1:4])
+sys.path.insert(0, str(base / "code" / "operations"))
+from swarm import domain
+
+case = next(row for line in corpus.read_text(encoding="utf-8").splitlines()
+            if (row := json.loads(line))["label"] == "allocation/H1/clean/49")
+instance, files = case["case"], case["files"]
+menu = {check["id"]: check for check in instance["checks"]}
+assert domain.local_green(instance, files)
+result = json.loads(rust.read_text(encoding="utf-8-sig"))
+truth_table = {tuple(sorted(row["state"].items())): row for row in result["truth_table"]}
+rows = []
+for state in domain.hypotheses(instance):
+    known = truth_table[tuple(sorted(state.items()))]
+    target = domain.verdict(instance, files, state)
+    responses = {name: domain.outcome(instance, check, files, state) for name, check in menu.items()}
+    assert target == known["target"] and (responses["K03"] == "pass") == bool(known["k03"])
+    for name, value in responses.items():
+        if menu[name]["kind"] == "measure":
+            normalized = int(value)
+        else:
+            assert value in ("yes", "no", "pass", "fail")
+            normalized = int(value in ("yes", "pass"))
+        assert normalized == known["responses"][name]
+    rows.append((target, responses))
+assert len(rows) == len(truth_table) == 27
+for check in result["menu"]:
+    name = check["check"]
+    collisions = sum(first[name] == second[name] for p, first in rows for q, second in rows if not p and q)
+    assert collisions == check["mixed_pairs"] and check["cost"] == menu[name]["cost"]
+print(json.dumps({"pinned_world_rows":len(rows),"pinned_menu_rows":len(menu),"observation_comparisons": len(menu)*len(rows)}))
+```
+
+</details>
 
 ### H1 solve ceiling and historical headroom
 
