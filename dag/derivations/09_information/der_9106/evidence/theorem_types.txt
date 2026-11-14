@@ -1,0 +1,38 @@
+WitnessedDifference.LggrICountGap.source_local : ∀ (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple t =
+    WitnessedDifference.EvaluatorGluingDefect.loc (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+WitnessedDifference.LggrICountGap.source_global : ∀ (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple t =
+    WitnessedDifference.EvaluatorGluingDefect.gpass (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+WitnessedDifference.LggrICountGap.source_delta : ∀ (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  PaperAE004.deltaEval t.e1 t.e2 t.eg =
+    WitnessedDifference.EvaluatorGluingDefect.delta (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+WitnessedDifference.LggrICountGap.source_local_count : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrICountGap.Source.localPassCount samples =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega samples)
+WitnessedDifference.LggrICountGap.source_global_count : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrICountGap.Source.globalPassCount samples =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega samples)
+WitnessedDifference.LggrICountGap.source_delta_sum : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrICountGap.Source.deltaSum samples =
+    WitnessedDifference.EvaluatorGluingDefect.sumDelta
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega samples)
+WitnessedDifference.LggrICountGap.E2_count_gap_eq_delta_sum : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  ↑(WitnessedDifference.LggrICountGap.Source.globalPassCount samples) -
+      ↑(WitnessedDifference.LggrICountGap.Source.localPassCount samples) =
+    WitnessedDifference.LggrICountGap.Source.deltaSum samples
+WitnessedDifference.LggrICountGap.empty_sample_counts : WitnessedDifference.LggrICountGap.Source.localPassCount [] = 0 ∧
+  WitnessedDifference.LggrICountGap.Source.globalPassCount [] = 0 ∧
+    WitnessedDifference.LggrICountGap.Source.deltaSum [] = 0
+WitnessedDifference.LggrICountGap.negative_count_gap_retained : WitnessedDifference.LggrICountGap.Source.localPassCount
+      WitnessedDifference.LggrICountGap.twoLocalGreenGlobalRed =
+    2 ∧
+  WitnessedDifference.LggrICountGap.Source.globalPassCount WitnessedDifference.LggrICountGap.twoLocalGreenGlobalRed =
+      0 ∧
+    WitnessedDifference.LggrICountGap.Source.deltaSum WitnessedDifference.LggrICountGap.twoLocalGreenGlobalRed = -2

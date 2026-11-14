@@ -3821,6 +3821,18 @@
         "WitnessedDifference.EvaluatorGluingDefect"
       ],
       "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrICountGap",
+      "namespace": "WitnessedDifference.LggrICountGap.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIMetricDefinitions"
+      ],
+      "receipt": "dag/derivations/09_information/der_9106/evidence/lean.json"
     }
   ]
 }

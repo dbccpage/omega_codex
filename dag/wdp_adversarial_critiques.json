@@ -4175,6 +4175,15 @@
       "missing_integration": "Integration: Exponential realization and operational adequacy remain separate obligations; finite definitions do not supply them.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs."
+    },
+    "DER-9106": {
+      "soundness": "Author review; no independent second review is asserted. The complete source E2 integer identity is obtained from current remote DER-162 after exact predicate/count/map-sum correspondence. Empty lists and negative integer gaps remain in scope.",
+      "prose_vs_code": "The Rust defect sum is computed from per-trace verdicts independently of both pass counts. Actual Lean compares the source and Omega counters/sums, identities and ordered defects with fresh Rust for 37449 samples. Eight adapter/boundary axiom sets are empty; the identity inherits only propext and Quot.sound.",
+      "boundaries_assumptions": "Supplied Boolean verdicts and finite lists. Occurrences retain multiplicity; subtraction is in Int. No N>0, rational denominator or weight premise is added. Evaluator adequacy and complete publication migration remain separate.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy is outside this integer bookkeeping theorem.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20891,6 +20900,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs."
+      ]
+    },
+    "DER-9106": {
+      "id": "DER-9106",
+      "code": "LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E2: pass-count gap equals the signed defect sum",
+      "review_provenance": "Same author, integration perspective; no independent reviewer is asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_count_gap.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied Boolean verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs."
       ]
     }
   }

@@ -1,0 +1,43 @@
+{
+  "schema": "omega_codex.lggr_e2_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "76c49ef39d09ffdf19b6781aa282a9609e559b02",
+  "status": "SLICE_CHECKS_PASSED_INTEGRATION_IN_PROGRESS",
+  "scope": "Complete source E2 integer count identity for arbitrary finite lists, including empty and negative results. The verdicts are supplied; this is not weighted kernel composition, empirical adequacy or complete publication migration.",
+  "results": {
+    "lean_census": {
+      "theorems": 9,
+      "axiom_free_theorems": 8,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "numerical_comparison": {
+      "tests_passed": 4,
+      "cases": 37449,
+      "corrupted_tables_rejected": 7,
+      "actual_lean_execution": true,
+      "record": "dag/derivations/09_information/der_9106/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 8,
+      "original_compiles": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "pending": [
+    "Required regression gates",
+    "Commit-bound execution receipt",
+    "DAG/Atlas/catalog validation",
+    "Remote PR verification"
+  ],
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9106/evidence/author_review.md"
+  }
+}

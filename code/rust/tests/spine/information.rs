@@ -53,3 +53,6 @@ mod lggr_cancellation;
 
 #[path = "../../src/spine/information/lggr_metric_definitions.rs"]
 mod lggr_metric_definitions;
+
+#[path = "../../src/spine/information/lggr_count_gap.rs"]
+mod lggr_count_gap;

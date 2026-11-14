@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 452 derived results (checked by 9573 constructive Lean 4.33.0 theorems across 335 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 453 derived results (checked by 9582 constructive Lean 4.33.0 theorems across 336 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 542-node derivation DAG is explicitly typed as DERIVED (452), OWED (80), or IMAGINED (10), all 9573 theorems across 335 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 543-node derivation DAG is explicitly typed as DERIVED (453), OWED (80), or IMAGINED (10), all 9582 theorems across 336 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 452,
+      "count": 453,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3427,6 +3427,16 @@
       "source": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
       "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json",
       "theorems_checked": 27,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrICountGap",
+      "source": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "receipt": "dag/derivations/09_information/der_9106/evidence/lean.json",
+      "theorems_checked": 9,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -38353,6 +38363,52 @@
           "dag/derivations/09_information/der_9105/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9106",
+      "code": "LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E2: pass-count gap equals the signed defect sum",
+      "statement": "For every finite list of supplied Boolean evaluator triples, including the empty list, the global-pass count minus the local-pass count in Int equals the sum of pointwise evaluator defects. Local pass means conjunction of the two local verdicts. The published predicates, counters and map-sum definition are retained exactly and identified with the current remote Omega definitions; the complete source E2 conclusion is obtained from DER-162 global_minus_local_eq_sumDelta through the existing E1 source-count adapter. Eight correspondence/boundary theorems have empty axiom sets; the E2 identity depends only on propext and Quot.sound. Independent Rust computes both pass counts and the pointwise sum separately, retaining negative values, duplicate occurrences and ordered defect vectors. Actual Lean compares source and Omega results with fresh Rust on all 37449 lists of length zero through five; seven corrupted comparison tables and eight false Lean variants are rejected. This is an integer bookkeeping identity on supplied verdicts, without division, weight assumptions, inferred global verdicts, empirical adequacy or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "lean_module": "WitnessedDifference.LggrICountGap",
+        "receipt_json": "dag/derivations/09_information/der_9106/evidence/lean.json",
+        "lean_theorems": [
+          "source_local",
+          "source_global",
+          "source_delta",
+          "source_local_count",
+          "source_global_count",
+          "source_delta_sum",
+          "E2_count_gap_eq_delta_sum",
+          "empty_sample_counts",
+          "negative_count_gap_retained"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_count_gap.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md",
+          "dag/derivations/09_information/der_9106/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -48561,6 +48617,24 @@
       "to": "DER-9105",
       "kind": "derives",
       "note": "Constructive RawRat and rational quotient arithmetic; no Hermitian-space premise is used."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9106",
+      "kind": "requires_admission",
+      "note": "Supplied Lean host, Boolean verdict triples and finite lists; subtraction takes place in Int."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9106",
+      "kind": "derives",
+      "note": "Existing arbitrary-list global-minus-local count identity, including empty samples."
+    },
+    {
+      "from": "DER-9105",
+      "to": "DER-9106",
+      "kind": "derives",
+      "note": "Reuses the exact source triple, source-to-Omega map and source-count correspondence; rational metric definitions are not premises."
     }
   ],
   "admissions_catalog": {

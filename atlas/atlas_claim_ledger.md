@@ -9087,3 +9087,16 @@ For a supplied nonempty finite list of Boolean evaluator triples, LPR, GPR, mean
 - [Derivation](../dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md) and [DAG](../dag/derivation_dag.json).
 - [Lean source](../lean4/WitnessedDifference/LggrIMetricDefinitions.lean), [receipt](../dag/derivations/09_information/der_9105/evidence/lean.json), [full types](../dag/derivations/09_information/der_9105/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9105/evidence/source_custody.json).
 - [Rust checks](../code/rust/src/spine/information/lggr_metric_definitions.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs), [comparison](../dag/derivations/09_information/der_9105/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9105/evidence/validation.json).
+
+<a id="der-9106"></a>
+
+## DER-9106 · LGGR I E2: pass-count gap equals the signed defect sum
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+For every finite list of supplied Boolean evaluator triples, including the empty list, the global-pass count minus the local-pass count in Int equals the sum of pointwise evaluator defects. Local pass means conjunction of the two local verdicts. The published predicates, counters and map-sum definition are retained exactly and identified with the current remote Omega definitions; the complete source E2 conclusion is obtained from DER-162 global_minus_local_eq_sumDelta through the existing E1 source-count adapter. Eight correspondence/boundary theorems have empty axiom sets; the E2 identity depends only on propext and Quot.sound. Independent Rust computes both pass counts and the pointwise sum separately, retaining negative values, duplicate occurrences and ordered defect vectors. Actual Lean compares source and Omega results with fresh Rust on all 37449 lists of length zero through five; seven corrupted comparison tables and eight false Lean variants are rejected. This is an integer bookkeeping identity on supplied verdicts, without division, weight assumptions, inferred global verdicts, empirical adequacy or complete publication migration.
+
+- Admission: S0_lean_core_host.
+- [Derivation](../dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md) and [DAG](../dag/derivation_dag.json).
+- [Lean source](../lean4/WitnessedDifference/LggrICountGap.lean), [receipt](../dag/derivations/09_information/der_9106/evidence/lean.json), [full types](../dag/derivations/09_information/der_9106/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9106/evidence/source_custody.json).
+- [Rust checks](../code/rust/src/spine/information/lggr_count_gap.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs), [comparison](../dag/derivations/09_information/der_9106/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9106/evidence/validation.json).

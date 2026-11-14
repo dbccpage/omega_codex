@@ -287,3 +287,7 @@ Added [DER-9104](atlas_claim_ledger.md#der-9104): exact source-to-Omega correspo
 ## 2026-11-14 — LGGR I E1 metric definitions
 
 Added [DER-9105](atlas_claim_ledger.md#der-9105): complete named metric definitions, exact source partition correspondence, existing Omega proof reuse, 27 constructive Lean theorems and independent Rust checks. Explicit empty/conditional/normalization guards and the rate-gap versus kernel-error distinction accompany 4681 sample and 245 scalar comparisons, 2205 mode decisions, seven corrupted-table challenges and nine false Lean variants. Source excerpts and both earlier root editions remain bound by custody. No paper changes or LGGR deletion.
+
+## 2026-11-14 — LGGR I E2 count-gap correspondence
+
+Added [DER-9106](atlas_claim_ledger.md#der-9106): exact source counter definitions, nine source/boundary/identity theorems and reuse of Omega's existing arbitrary-list count-gap proof. Independent counts and per-trace sums agree with actual source/Omega Lean execution on 37449 lists, including empty and negative cases. Seven corrupted tables and eight false Lean variants are rejected. Seven source files and both root editions retain their custody bindings; no publication changes or LGGR deletion.

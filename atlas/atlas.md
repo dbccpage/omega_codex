@@ -2193,6 +2193,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9103 · LGGR I D3: four-term correction for evaluator and weight gluing failures](atlas_claim_ledger.md#der-9103) | DERIVED | Information | Yes |
 | [DER-9104 · LGGR I D4: cancellation retains nonzero pointwise defects](atlas_claim_ledger.md#der-9104) | DERIVED | Information | Yes |
 | [DER-9105 · LGGR I E1: exact sample rates and kernel-error normalization](atlas_claim_ledger.md#der-9105) | DERIVED | Information | Yes |
+| [DER-9106 · LGGR I E2: pass-count gap equals the signed defect sum](atlas_claim_ledger.md#der-9106) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2212,3 +2213,7 @@ The two published traces have defects -1 and +1. Their signed total is zero, yet
 ### LGGR I E1: exact rates and kernel-error denominators
 
 The [E1 derivation](../dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md) connects all named sample rates, conditional NGD and kernel-error definitions [DER-9105]. It reuses the evaluator partition and count identities [DER-162], the preserved source arithmetic [DER-365] and existing constructive rational quotient [TFQ-0617]. Undefined conditional rates and zero normalization denominators remain explicit. The deprecated pass-rate-gap alias is distinguished from weighted kernel RKE. Actual Lean/Rust comparisons cover 4681 samples, 245 scalar cases and 2205 mode decisions; exponential realization, supplied-tag authenticity and empirical adequacy remain separate. The paper remains unchanged.
+
+### LGGR I E2: pass-count gap and signed defect sum
+
+The [E2 derivation](../dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md) carries the full published integer count identity [DER-9106]. Source counters and map-sums are matched to the existing Omega count-gap proof [DER-162] using the existing source bridge [DER-9105]. Empty samples remain valid, duplicate occurrences count separately and negative gaps are retained. Independent Rust and actual Lean agree on 37449 lists, with seven corrupted-table challenges and eight rejected Lean mutations. Supplied verdicts do not establish evaluator adequacy. The published paper is unchanged.
