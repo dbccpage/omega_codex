@@ -903,6 +903,28 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [ran] Fixed-string Git searches found no tracked Rust source containing certify_checked_symbol_expressivity, grammar_ceiling_saturation, symbol_gtoc_exact_input or evaluate_symbol_expressivity_repair in the three cited runtime roots. [inferred] The packet reuse establishes proof lineage. The claimed runtime receipts need a current checked binding, and a generated export must distinguish portable text from deployment-specific references. The inventory records the scoped zero-match queries. No Rust execution was performed for this checkpoint.
 
+#### Rust contract crate admission comparison
+
+[ran] Compared tracked Rust files in src and tests, build.rs and Cargo.toml across the three pinned contract crates. The census paired relative paths after the documented case-sensitive namespace substitutions. None of the 262 path pairs is byte-identical or equal after only the declared line-ending and namespace substitutions. Removing Origin, Claim and AuthorityEffect comment lines as a separate diagnostic yields 182 matching paired texts. The inventory retains those comments in the original byte identities and gives complete Git line counts and unmatched paths.
+
+| Crate comparison | Paired paths | Equal after namespace and provenance-comment normalization | Left-only / right-only |
+| --- | ---: | ---: | ---: |
+| Anomalon → PFP | 88 | 55 | 10 / 1 |
+| Anomalon → TFQ vendor | 87 | 64 | 11 / 2 |
+| PFP → TFQ vendor | 87 | 63 | 2 / 2 |
+
+[read] The three build scripts verify the projection registry and reject findings from the v1 loader. Anomalon then has independently scoped build requirements beyond the shared sequence. It reads the pilot specification and refuses its binding findings, checks the council canon, and requires unique scalar contract IDs across canonical corpus files before loading v1 descriptors. PFP and TFQ do not call those three Anomalon stages in their pinned build scripts. All three still validate the registry of loaded descriptors. [Pilot binding refusal](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/build.rs#L69) [Council and corpus uniqueness checks](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/build.rs#L96) [PFP build sequence](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_contracts/build.rs#L63) [TFQ build sequence](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/engine_contracts/build.rs#L63)
+
+[ran] Compiled the exact source slices for the three YAML envelope classifiers and byte-projection checks with the locked serde_yaml dependency. On 22 fixture inputs the three classifiers returned 66 outcomes, with six namespace-dependent inputs. Anomalon and TFQ accept omega profile names and PFP accepts core profile names. The twelve projection checks covered exact mates, different IDs, changed bytes and BOM refusal. Anomalon’s exact helper also found the duplicate ID spanning a file contract and a v2 document in a fixture.
+
+| Pinned canonical corpus | Documents | Descriptor v1 | File contract v1 | Classifier refusals |
+| --- | ---: | ---: | ---: | ---: |
+| Anomalon | 327 | 253 | 74 | 0 |
+| PFP | 320 | 252 | 68 | 0 |
+| TFQ vendor | 320 | 252 | 68 | 0 |
+
+[ran] All 967 pinned .contract.yaml inputs classified under their local profile. Applying the Anomalon uniqueness helper to each snapshot found no duplicate scalar IDs. The fixture mutation shows a checkable difference between rejecting a duplicate and merely classifying both envelopes. The scratch harness does not run build.rs, load and validate full v1 descriptors, or establish authority. [inferred] A portable export can parameterize the schema names. It needs a separate ownership decision for Anomalon’s additional build gates and source-bound replay for all affected consumers.
+
 ### Gate identifiers, evaluator ownership and stage replay
 
 [ran] The native tables at the Anomalon and PFP pins pair 22 primary gate declarations by numeric slot. All 22 wire IDs differ. The required field lists differ at slot 5, where `omega_types` becomes `core_types`. All ten intergate IDs match, and every intergate changes at least one endpoint string. The compared tables encode their own profiles. This census checks identifiers and required field lists. It does not compare each predicate. [Anomalon primary table](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L30) [PFP primary table](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_adversary/src/primary_gates.rs#L30) [Anomalon intergate table](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/intergates.rs#L43) [PFP intergate table](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_adversary/src/intergates.rs#L43)
@@ -4121,6 +4143,8 @@ fn main() {
 [ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records 511 Markdown path pairs with source dispositions and 2,240 awaiting them.
 
 ## Execution record
+
+- [ran] The [Rust contract admission](#rust-contract-crate-admission-comparison) audit checked 66 fixture classifications, 12 byte-projection outcomes, a cross-schema duplicate control and all 967 pinned corpus envelopes using extracted Rust source.
 
 - [ran] The [Challenge package custody](#challenge-package-identity-and-checker-custody) audit compared 44 package pairs, source-checked all 80 Markdown pairs in scope, and confirmed mode and blob equality of all 192 judge cases and six named checker sources for the three renumbered packages.
 
