@@ -23,7 +23,7 @@
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
   "recorded": {
     "date": "2026-11-14",
-    "on_top_of_commit": "2a09c1cd1a0a82e7285fa6e5e15450f78e79eb0a",
+    "on_top_of_commit": "9eb8011d00b5c687a6bb262033c45212d67bf3f0",
     "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
       "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
@@ -38,11 +38,11 @@
       "debug": 9,
       "release": 9
     },
-    "note": "The S4 baseline changed the workspace manifest after the B2 receipt. C1 changes none of the six bound files. The four named targets were replayed in debug and release, nine tests in each profile. This source binding does not certify all Rust modules or C1, which has separate numerical and mutation evidence."
+    "note": "The ATPU S4 integration changed the workspace manifest. Replayed all four named kernel targets in debug and release with nine passing tests in each profile. Only the workspace manifest digest changed."
   },
   "supersedes": {
-    "path": "docs/rust_kernels_verification_history/pre_c1_s4_manifest.json",
+    "path": "docs/rust_kernels_verification_history/pre_atpu_s4_manifest.json",
     "sha256": "2258bb835c559039a88fa23065929baefdff5e2d392eaf637deef8c263fb0397",
-    "why": "Preserve the inherited B2 receipt bytes and bind the replayed four-target results to the post-S4 workspace manifest."
+    "why": "Preserve the prior six-file receipt verbatim and bind the current replay to the ATPU S4 workspace manifest."
   }
 }

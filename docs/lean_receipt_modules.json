@@ -3751,6 +3751,15 @@
       "receipt": "dag/derivations/06_wdp/woland_acceptance_successor/lean_receipts/woland_acceptance_successor_verification.json"
     },
     {
+      "module": "WitnessedDifference.WolandSuccessorRecheck",
+      "namespace": "WitnessedDifference.WolandSuccessorRecheck.",
+      "allowed_axioms": [],
+      "imports": [
+        "WitnessedDifference.WolandAcceptanceSuccessor"
+      ],
+      "receipt": "dag/derivations/06_wdp/woland_successor_recheck/lean_receipts/woland_successor_recheck_verification.json"
+    },
+    {
       "module": "WitnessedDifference.LggrIKernelComposition",
       "namespace": "WitnessedDifference.LggrIKernelComposition.",
       "allowed_axioms": [

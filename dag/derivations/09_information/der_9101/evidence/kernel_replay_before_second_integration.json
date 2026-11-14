@@ -1,0 +1,48 @@
+{
+  "verified": true,
+  "authority_effect": "None",
+  "crate_name": "omega_codex_kernels",
+  "debug_tests_passed": true,
+  "release_tests_passed": true,
+  "file_sha256": {
+    "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "code/rust/src/lib.rs": "6ebe582c4ee1263cb864816e94ea1557bce298d83eac4685cb78280a4569a262",
+    "code/rust/tests/unit/test_kernels_unit.rs": "4dbfc6490f632ee847b456f139616931adacc9696c2f9f2547db9b45b67f3d2b",
+    "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
+    "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e",
+    "code/rust/tests/mutation/test_adversarial_mutations.rs": "e04aa65b929ef3fa9931b73a9839ad13bff040163d6848c129e276748c9e83fb"
+  },
+  "kernels": [
+    "ExactRat",
+    "FiniteComplex2D",
+    "DualCirculationWitness",
+    "FourStateTable",
+    "PrimeTriadResidue",
+    "replay_admission_ledger"
+  ],
+  "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
+  "recorded": {
+    "date": "2026-11-14",
+    "on_top_of_commit": "2a09c1cd1a0a82e7285fa6e5e15450f78e79eb0a",
+    "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "commands": [
+      "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
+      "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
+    ],
+    "environment": "Windows, committed-byte isolated checkout, pinned workspace lockfile, offline cached dependencies.",
+    "exit_status": {
+      "debug": 0,
+      "release": 0
+    },
+    "tests_passed": {
+      "debug": 9,
+      "release": 9
+    },
+    "note": "The S4 baseline changed the workspace manifest after the B2 receipt. C1 changes none of the six bound files. The four named targets were replayed in debug and release, nine tests in each profile. This source binding does not certify all Rust modules or C1, which has separate numerical and mutation evidence."
+  },
+  "supersedes": {
+    "path": "docs/rust_kernels_verification_history/pre_c1_s4_manifest.json",
+    "sha256": "2258bb835c559039a88fa23065929baefdff5e2d392eaf637deef8c263fb0397",
+    "why": "Preserve the inherited B2 receipt bytes and bind the replayed four-target results to the post-S4 workspace manifest."
+  }
+}
