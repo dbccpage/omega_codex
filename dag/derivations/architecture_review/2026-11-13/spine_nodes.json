@@ -3286,6 +3286,82 @@
           "line": 292
         }
       ]
+    },
+    "paper011_g02_census": {
+      "evidence_tag": "ran",
+      "status": "VERIFIED_FINITE",
+      "inventory_record": "G02 cut census theorem, Rust enumeration and retained rows",
+      "counts": {
+        "cases": 1014,
+        "visited_bitmasks": 1400830,
+        "in_bounds_distinct": 572,
+        "equal_pair": 78,
+        "first_outside": 208,
+        "second_outside": 156,
+        "controls": 2
+      },
+      "source": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g02/cut_bitmask.rs",
+          "blob": "a5aebaf518453a99068e569d592bb715227660f7",
+          "line": 6,
+          "scratch_path": "src/main.rs"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_kernel/src/exact.rs",
+          "blob": "40eb24ac50de7dfa9f0e63074085091b72fcd2f8",
+          "line": 13,
+          "scratch_path": "src/exact.rs"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g02/CutDefinitions.lean",
+          "blob": "d210fc04c365773a0c5aea70253388366ba76cc6",
+          "line": 1,
+          "scratch_path": "CutDefinitions.lean"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g02/CutTheorems.lean",
+          "blob": "627dd526843e327c9ace7b9cef1d4ebe0c56a8bd",
+          "line": 224,
+          "scratch_path": "CutTheorems.lean"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/final_v3/native_request.json",
+          "blob": "143e6fdbcd562a87648731611fe712c73f017c86",
+          "line": 1,
+          "scratch_path": "native_request.json"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/final_v3/census_rows.json",
+          "blob": "5319d5417811f24ee0cc9f513b35a40ba5eedfa5",
+          "line": 1,
+          "scratch_path": "census_rows.json"
+        }
+      ],
+      "lean_status": "PROVED",
+      "lean_theorems": [
+        "ResearchPaper011G02.C3",
+        "ResearchPaper011G02.equal_pair",
+        "ResearchPaper011G02.first_outside",
+        "ResearchPaper011G02.second_outside"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "missing_edge": "The Lean theorem is for the recursive cut census. Equality to the native bitmask implementation was checked on 1,014 retained cases through n=12. A general refinement theorem for the executable implementation remains open."
     }
   },
   {
