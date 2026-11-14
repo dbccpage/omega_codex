@@ -30,6 +30,8 @@ The [foundations-first review](../dag/derivations/architecture_review/2026-11-13
 
 [The Woland retained gate batch audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-retained-native-gate-batches) revalidated 123 batch receipts. The pinned Rust summary reported full coverage in all 123 batches and at least one HOLD in each.
 
+[The fresh Woland predicate replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#fresh-replay-of-woland-gate-predicates) reproduced all 2,050 retained result objects with historical Rust sources. The review revision preserved every gate status and showed two exact provenance differences.
+
 ## The story in brief
 
 **1. The Floor.** Two-ness is still supplied. Within three explicitly declared comparison classes, maps and the listed host type formers do not create the required supply [DER-401]; a host-wide assertion remains open [OWE-201]. Extracting the pointing of a single-edge relation as data has a unique-choice price, while a one-occurrence quiver or enumerated Boolean table supplies it directly [DER-402]. The unordered symmetric-pair version remains open [OWE-202]. See [Chapter 1](#chapter-1).

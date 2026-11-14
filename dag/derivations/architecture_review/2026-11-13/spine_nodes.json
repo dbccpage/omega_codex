@@ -24767,6 +24767,16 @@
           "'historicalMarginHeadroom' does not depend on any axioms"
         ]
       },
+      "woland_fresh_gate_predicate_replay": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "receipt": "dag/derivations/architecture_review/2026-11-13/evidence/woland_predicate_replay/receipt.json",
+        "sha256": "b58b6dda109eab4654d2d3085582b64a7ca0817b52d282449d8649a8b0a5f178",
+        "replayed_per_revision": 2050,
+        "historical_exact": 2050,
+        "current_exact": 1517,
+        "current_differences": 533
+      },
       "woland_retained_gate_batch_audit": {
         "status": "VERIFIED_FINITE",
         "evidence_tag": "ran",
