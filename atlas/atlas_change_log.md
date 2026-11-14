@@ -219,3 +219,7 @@ These labels come from READMEs next to publication metadata. A DOI may describe 
 - [projection_obstruction/so_k_invariant_gauge_classification/scripts/paper_template.tex](archive/projection_obstruction/so_k_invariant_gauge_classification/scripts/paper_template.tex)
 - [projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.tex](archive/projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.tex)
 - [projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.tex](archive/projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.tex)
+
+## 2026-11-14 · LGGR I B2 exact fixture import
+
+Added [DER-364](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md): byte-identical standalone source proofs, explicit Omega counter adapters, exact rational wrappers, independent Rust fixture checks and direct Lean/Rust agreement. Source custody and actual axiom dependencies are recorded beside the derivation. The [Atlas](atlas.md) and [claim ledger](atlas_claim_ledger.md) include this bounded slice. No LGGR publication, historical evidence or source file was changed or deleted.
