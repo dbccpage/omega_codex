@@ -1,0 +1,583 @@
+//! Clocked `TM0` / `CleanTM0` cost-model semantics and `allTrue` prefix-locality separation (`HYP-N1-M0` / Partial `OWE-54` Part (a)).
+//!
+//! Executable witness companion for `lean4/OmegaCodex/WitnessedPackageComposition.lean` (Part 9)
+//! and `lean4/Computation/TuringRewriting.lean` (`runner`).
+//!
+//! Layer: operational specification (Rust simulation of the core Lean `TM0` machine model,
+//! `runClocked`, `seqMachine` / `seqCleanTM0`, exact size-law inequalities, `CfgPrefixAgree`
+//! locality separation from `fnModel` on `allTrue`, and bounded non-halting `runner` bounds).
+
+use std::rc::Rc;
+
+use codex_check_common::repo_root;
+
+type TmCell = Option<bool>;
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum Stmt {
+    Write(TmCell),
+    MoveLeft,
+    MoveRight,
+}
+
+type Machine = Rc<dyn Fn(usize, TmCell) -> Option<(usize, Stmt)>>;
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+struct Cfg {
+    q: usize,
+    head: TmCell,
+    left: Vec<TmCell>,
+    right: Vec<TmCell>,
+}
+
+type FuelFn = Rc<dyn Fn(&[bool]) -> usize>;
+
+#[derive(Clone)]
+struct CleanTm0 {
+    start: usize,
+    mach: Machine,
+    fuel: FuelFn,
+}
+
+fn encode_right(bs: &[bool]) -> Vec<TmCell> {
+    bs.iter().copied().map(Some).collect()
+}
+
+fn init_cfg(q0: usize, bs: &[bool]) -> Cfg {
+    match bs.split_first() {
+        None => Cfg {
+            q: q0,
+            head: None,
+            left: Vec::new(),
+            right: Vec::new(),
+        },
+        Some((&b, rest)) => Cfg {
+            q: q0,
+            head: Some(b),
+            left: Vec::new(),
+            right: encode_right(rest),
+        },
+    }
+}
+
+fn read_bits(cells: &[TmCell]) -> Vec<bool> {
+    let mut out = Vec::new();
+    for cell in cells {
+        match cell {
+            None => break,
+            Some(b) => out.push(*b),
+        }
+    }
+    out
+}
+
+fn decode_cfg(c: &Cfg) -> Vec<bool> {
+    match c.head {
+        None => Vec::new(),
+        Some(b) => {
+            let mut out = vec![b];
+            out.extend(read_bits(&c.right));
+            out
+        }
+    }
+}
+
+fn count_some_cfg(c: &Cfg) -> usize {
+    usize::from(c.head.is_some())
+        + c.left.iter().filter(|x| x.is_some()).count()
+        + c.right.iter().filter(|x| x.is_some()).count()
+}
+
+fn step(mach: &Machine, c: &Cfg) -> Option<Cfg> {
+    let (q_next, stmt) = mach(c.q, c.head)?;
+    match stmt {
+        Stmt::Write(b) => Some(Cfg {
+            q: q_next,
+            head: b,
+            left: c.left.clone(),
+            right: c.right.clone(),
+        }),
+        Stmt::MoveRight => {
+            let next_head = c.right.first().copied().unwrap_or(None);
+            let mut next_left = Vec::with_capacity(c.left.len() + 1);
+            next_left.push(c.head);
+            next_left.extend_from_slice(&c.left);
+            let next_right = if c.right.is_empty() {
+                Vec::new()
+            } else {
+                c.right[1..].to_vec()
+            };
+            Some(Cfg {
+                q: q_next,
+                head: next_head,
+                left: next_left,
+                right: next_right,
+            })
+        }
+        Stmt::MoveLeft => {
+            let next_head = c.left.first().copied().unwrap_or(None);
+            let next_left = if c.left.is_empty() {
+                Vec::new()
+            } else {
+                c.left[1..].to_vec()
+            };
+            let mut next_right = Vec::with_capacity(c.right.len() + 1);
+            next_right.push(c.head);
+            next_right.extend_from_slice(&c.right);
+            Some(Cfg {
+                q: q_next,
+                head: next_head,
+                left: next_left,
+                right: next_right,
+            })
+        }
+    }
+}
+
+fn run_clocked(mach: &Machine, k: usize, c: &Cfg) -> (Cfg, usize) {
+    let mut cur = c.clone();
+    let mut steps = 0usize;
+    for _ in 0..k {
+        match step(mach, &cur) {
+            None => break,
+            Some(next) => {
+                cur = next;
+                steps += 1;
+            }
+        }
+    }
+    (cur, steps)
+}
+
+fn seq_machine(m1: Machine, m2: Machine, m2_start: usize) -> Machine {
+    Rc::new(move |q, hd| {
+        if q.is_multiple_of(2) {
+            match m1(q / 2, hd) {
+                Some((q_next, st)) => Some((2 * q_next, st)),
+                None => Some((2 * m2_start + 1, Stmt::Write(hd))),
+            }
+        } else {
+            m2(q / 2, hd).map(|(q_next, st)| (2 * q_next + 1, st))
+        }
+    })
+}
+
+fn clean_run_strict(p: &CleanTm0, x: &[bool]) -> (Vec<bool>, usize) {
+    let (fin, steps) = run_clocked(&p.mach, (p.fuel)(x), &init_cfg(p.start, x));
+    assert!(
+        step(&p.mach, &fin).is_none(),
+        "CleanTM0 machine failed to halt within declared fuel"
+    );
+    let out = decode_cfg(&fin);
+    assert_eq!(
+        fin,
+        init_cfg(fin.q, &out),
+        "CleanTM0 strict tape cleanliness violated"
+    );
+    (out, steps)
+}
+
+fn seq_clean_tm0(q: &CleanTm0, p: &CleanTm0) -> CleanTm0 {
+    let p_clone = p.clone();
+    let q_clone = q.clone();
+    CleanTm0 {
+        start: 2 * p.start,
+        mach: seq_machine(Rc::clone(&p.mach), Rc::clone(&q.mach), q.start),
+        fuel: Rc::new(move |x| {
+            let (mid_out, _) = clean_run_strict(&p_clone, x);
+            (p_clone.fuel)(x) + 1 + (q_clone.fuel)(&mid_out)
+        }),
+    }
+}
+
+fn cfg_prefix_agree(k: usize, c1: &Cfg, c2: &Cfg) -> bool {
+    c1.q == c2.q
+        && c1.head == c2.head
+        && c1.left == c2.left
+        && c1.right.iter().take(k).eq(c2.right.iter().take(k))
+}
+
+fn id_clean_tm0() -> CleanTm0 {
+    CleanTm0 {
+        start: 0,
+        mach: Rc::new(|_, _| None),
+        fuel: Rc::new(|_| 0),
+    }
+}
+
+fn flip_head_clean_tm0() -> CleanTm0 {
+    CleanTm0 {
+        start: 0,
+        mach: Rc::new(|q, hd| {
+            if q == 0 {
+                hd.map(|b| (1, Stmt::Write(Some(!b))))
+            } else {
+                None
+            }
+        }),
+        fuel: Rc::new(|_| 1),
+    }
+}
+
+/// Strictly clean constant-budget machine that flips the head bit to `true` when non-empty.
+fn set_head_true_clean_tm0() -> CleanTm0 {
+    CleanTm0 {
+        start: 0,
+        mach: Rc::new(|q, hd| {
+            if q == 0 {
+                hd.map(|_| (1, Stmt::Write(Some(true))))
+            } else {
+                None
+            }
+        }),
+        fuel: Rc::new(|_| 1),
+    }
+}
+
+/// Strictly clean constant-budget 2-cell machine on inputs of length `>= 2` (`q=0 -> MoveRight ->
+/// Write(!b) -> MoveLeft`), leaving `init_cfg` length & trailing cells intact.
+fn shift_flip_clean_tm0() -> CleanTm0 {
+    CleanTm0 {
+        start: 0,
+        mach: Rc::new(|q, hd| match q {
+            0 => hd.map(|_| (1, Stmt::MoveRight)),
+            1 => hd.map(|b| (2, Stmt::Write(Some(!b)))),
+            2 => Some((3, Stmt::MoveLeft)),
+            _ => None,
+        }),
+        fuel: Rc::new(|_| 3),
+    }
+}
+
+fn strip_lean_comments(src: &str) -> String {
+    let chars: Vec<char> = src.chars().collect();
+    let mut out = String::with_capacity(src.len());
+    let mut i = 0usize;
+    let mut block_depth = 0usize;
+    while i < chars.len() {
+        if block_depth > 0 {
+            if i + 1 < chars.len() && chars[i] == '/' && chars[i + 1] == '-' {
+                block_depth += 1;
+                i += 2;
+            } else if i + 1 < chars.len() && chars[i] == '-' && chars[i + 1] == '/' {
+                block_depth -= 1;
+                i += 2;
+            } else {
+                if chars[i] == '\n' {
+                    out.push('\n');
+                }
+                i += 1;
+            }
+        } else if i + 1 < chars.len() && chars[i] == '/' && chars[i + 1] == '-' {
+            block_depth = 1;
+            i += 2;
+        } else if i + 1 < chars.len() && chars[i] == '-' && chars[i + 1] == '-' {
+            while i < chars.len() && chars[i] != '\n' {
+                i += 1;
+            }
+            if i < chars.len() {
+                out.push('\n');
+                i += 1;
+            }
+        } else {
+            out.push(chars[i]);
+            i += 1;
+        }
+    }
+    out
+}
+
+fn is_lean_ident_char(c: char) -> bool {
+    c.is_alphanumeric() || c == '_' || c == '\''
+}
+
+fn contains_lean_anchor(haystack: &str, needle: &str) -> bool {
+    let mut offset = 0usize;
+    while let Some(rel) = haystack[offset..].find(needle) {
+        let start = offset + rel;
+        let end = start + needle.len();
+        let left_ok = haystack[..start]
+            .chars()
+            .next_back()
+            .is_none_or(|c| !is_lean_ident_char(c));
+        let right_ok = haystack[end..]
+            .chars()
+            .next()
+            .is_none_or(|c| !is_lean_ident_char(c));
+        if left_ok && right_ok {
+            return true;
+        }
+        let step = haystack[start..].chars().next().map_or(1, char::len_utf8);
+        offset = start + step;
+    }
+    false
+}
+
+fn has_forbidden_lean_axiom_or_unsafe(code: &str) -> bool {
+    code.lines().any(|line| {
+        let mut tokens = line.split_whitespace();
+        let Some(first) = tokens.next() else {
+            return false;
+        };
+        if matches!(first, "axiom" | "unsafe") {
+            return true;
+        }
+        matches!(first, "private" | "protected" | "noncomputable")
+            && matches!(tokens.next(), Some("axiom" | "unsafe"))
+    })
+}
+
+fn all_bool_inputs(max_len: usize) -> Vec<Vec<bool>> {
+    let mut all = Vec::new();
+    for len in 0..=max_len {
+        for mask in 0usize..(1usize << len) {
+            let mut v = Vec::with_capacity(len);
+            for bit in 0..len {
+                v.push(((mask >> bit) & 1) == 1);
+            }
+            all.push(v);
+        }
+    }
+    all
+}
+
+#[test]
+fn tm0_cost_model_lean_anchors_present_and_clean() {
+    let root = repo_root();
+    let lean_src = std::fs::read_to_string(
+        root.join("lean4/OmegaCodex/WitnessedPackageComposition.lean"),
+    )
+    .expect("read WitnessedPackageComposition.lean");
+    let lean_code = strip_lean_comments(&lean_src);
+
+    assert!(!contains_lean_anchor(&lean_code, "sorry"));
+    assert!(!contains_lean_anchor(&lean_code, "admit"));
+    assert!(!lean_code.contains("sorryAx"));
+    assert!(!lean_code.contains("Classical.choice"));
+    assert!(!lean_code.contains("Mathlib"));
+    assert!(!has_forbidden_lean_axiom_or_unsafe(&lean_code));
+
+    for anchor in [
+        "abbrev TmCell",
+        "def initCfg",
+        "def decodeCfg",
+        "def runClocked",
+        "theorem decodeCfg_initCfg",
+        "theorem step_countSome_le",
+        "theorem runClocked_steps_le",
+        "theorem runClocked_size_law",
+        "structure CleanTM0",
+        "def seqMachine",
+        "def seqCleanTM0",
+        "theorem seqCleanTM0_out",
+        "theorem seqCleanTM0_steps",
+        "def cleanTm0CostModel",
+        "def idCleanTM0",
+        "def flipHeadCleanTM0",
+        "def allTrue",
+        "theorem fnModel_allTrue_const_budget",
+        "theorem tm0_no_const_budget_decides_allTrue",
+    ] {
+        assert!(
+            contains_lean_anchor(&lean_code, anchor),
+            "WitnessedPackageComposition.lean missing Part 9 anchor `{anchor}`"
+        );
+    }
+}
+
+#[test]
+fn clocked_tm0_size_law_and_clean_sequencing_laws() {
+    let inputs = all_bool_inputs(6);
+    let machines: Vec<CleanTm0> = vec![
+        id_clean_tm0(),
+        flip_head_clean_tm0(),
+        shift_flip_clean_tm0(),
+    ];
+
+    // 1. decodeCfg(initCfg(q0, w)) = w & single-step countSomeCfg growth <= 1.
+    for x in &inputs {
+        let init = init_cfg(3, x);
+        assert_eq!(decode_cfg(&init), *x);
+        assert_eq!(count_some_cfg(&init), x.len());
+    }
+
+    // 2. Fuel monotonicity once halted, step bound, and runClocked_size_law across fuels k = 0..=8.
+    for m in &machines {
+        for x in &inputs {
+            let c0 = init_cfg(m.start, x);
+            for k in 0..=8 {
+                let (fin, steps) = run_clocked(&m.mach, k, &c0);
+                assert!(steps <= k);
+                let decoded_len = decode_cfg(&fin).len();
+                assert!(
+                    decoded_len <= steps + x.len(),
+                    "size_law violated: decoded_len={decoded_len} > steps={steps} + |x|={}",
+                    x.len()
+                );
+                if let Some(next) = step(&m.mach, &c0) {
+                    assert!(count_some_cfg(&next) <= count_some_cfg(&c0) + 1);
+                }
+                if step(&m.mach, &fin).is_none() {
+                    for k2 in steps..=10 {
+                        assert_eq!(run_clocked(&m.mach, k2, &c0), (fin.clone(), steps));
+                    }
+                }
+            }
+        }
+    }
+
+    // 3. Exact CleanTM0 sequential composition laws (`comp_out` and `comp_cost` with kappa = 1).
+    let comp_ff = seq_clean_tm0(&flip_head_clean_tm0(), &flip_head_clean_tm0());
+    let comp_tf = seq_clean_tm0(&set_head_true_clean_tm0(), &flip_head_clean_tm0());
+    let comp_id_f = seq_clean_tm0(&id_clean_tm0(), &flip_head_clean_tm0());
+    let comp_sf = seq_clean_tm0(&shift_flip_clean_tm0(), &flip_head_clean_tm0());
+    let comp_ids = seq_clean_tm0(&id_clean_tm0(), &shift_flip_clean_tm0());
+
+    for (q, p, comp) in [
+        (&flip_head_clean_tm0(), &flip_head_clean_tm0(), &comp_ff),
+        (&set_head_true_clean_tm0(), &flip_head_clean_tm0(), &comp_tf),
+        (&id_clean_tm0(), &flip_head_clean_tm0(), &comp_id_f),
+    ] {
+        for x in &inputs {
+            let (out_p, steps_p) = clean_run_strict(p, x);
+            let (out_q, steps_q) = clean_run_strict(q, &out_p);
+            let (out_comp, steps_comp) = clean_run_strict(comp, x);
+            assert_eq!(out_comp, out_q, "seqCleanTM0_out failed on x={x:?}");
+            assert_eq!(
+                steps_comp,
+                steps_p + 1 + steps_q,
+                "seqCleanTM0_steps failed on x={x:?}"
+            );
+            assert!(out_comp.len() <= steps_comp + x.len());
+        }
+    }
+
+    for (q, p, comp) in [
+        (&shift_flip_clean_tm0(), &flip_head_clean_tm0(), &comp_sf),
+        (&id_clean_tm0(), &shift_flip_clean_tm0(), &comp_ids),
+    ] {
+        for x in inputs.iter().filter(|x| x.len() >= 2) {
+            let (out_p, steps_p) = clean_run_strict(p, x);
+            let (out_q, steps_q) = clean_run_strict(q, &out_p);
+            let (out_comp, steps_comp) = clean_run_strict(comp, x);
+            assert_eq!(out_comp, out_q, "seqCleanTM0_out failed on x={x:?}");
+            assert_eq!(
+                steps_comp,
+                steps_p + 1 + steps_q,
+                "seqCleanTM0_steps failed on x={x:?}"
+            );
+            assert!(out_comp.len() <= steps_comp + x.len());
+        }
+    }
+}
+
+#[test]
+fn tm0_prefix_locality_separates_from_fn_model() {
+    // 1. Verify prefix-agreement locality on bounded CleanTM0 machines across budgets C in 0..=6:
+    // inputs x1 = true^{C+2} and x2 = true^{C+2} ++ [false] initially share (C+1) right cells
+    // and therefore yield identical decoded outputs for any machine halting within <= C steps.
+    let bounded_candidates: Vec<CleanTm0> = vec![
+        id_clean_tm0(),
+        flip_head_clean_tm0(),
+        set_head_true_clean_tm0(),
+        shift_flip_clean_tm0(),
+        seq_clean_tm0(&shift_flip_clean_tm0(), &flip_head_clean_tm0()),
+    ];
+
+    for c_budget in 0..=6usize {
+        let x1 = vec![true; c_budget + 2];
+        let mut x2 = vec![true; c_budget + 2];
+        x2.push(false);
+        assert!(x1.iter().all(|&b| b));
+        assert!(!x2.iter().all(|&b| b));
+
+        for p in &bounded_candidates {
+            let (out1, steps1) = clean_run_strict(p, &x1);
+            let (out2, steps2) = clean_run_strict(p, &x2);
+            let c1 = init_cfg(p.start, &x1);
+            let c2 = init_cfg(p.start, &x2);
+            assert!(cfg_prefix_agree(c_budget + 1, &c1, &c2));
+
+            let (fin1, _) = run_clocked(&p.mach, (p.fuel)(&x1), &c1);
+            let (fin2, _) = run_clocked(&p.mach, (p.fuel)(&x2), &c2);
+            if steps1 <= c_budget {
+                assert!(cfg_prefix_agree(1, &fin1, &fin2));
+                assert_eq!(steps1, steps2);
+                // Cannot simultaneously return [true] on x1 and != [true] on x2.
+                assert!(!(out1 == vec![true] && out2 != vec![true]));
+            }
+        }
+    }
+
+    // 2. Real linear-scan `all_true` TM0 decider:
+    // Rewrites index 0 to None sentinel, scans right across x marking visited cells with Some(true)
+    // breadcrumbs until hitting right None, rewinds left erasing breadcrumbs until hitting index-0
+    // None, and writes final Some(all_true) at left == [] (BlankEq to initCfg q [all_true]).
+    let all_true_mach: Machine = Rc::new(|q, hd| match (q, hd) {
+        (0, None) => Some((9, Stmt::Write(Some(true)))),
+        (0, Some(true)) => Some((1, Stmt::Write(None))),
+        (0, Some(false)) => Some((3, Stmt::Write(None))),
+        (1, _) => Some((2, Stmt::MoveRight)),
+        (2, Some(true)) => Some((1, Stmt::Write(Some(true)))),
+        (2, Some(false)) => Some((3, Stmt::Write(Some(true)))),
+        (2, None) => Some((5, Stmt::MoveLeft)),
+        (3, _) => Some((4, Stmt::MoveRight)),
+        (4, Some(_)) => Some((3, Stmt::Write(Some(true)))),
+        (4, None) => Some((6, Stmt::MoveLeft)),
+        (5, Some(_)) => Some((7, Stmt::Write(None))),
+        (5, None) => Some((9, Stmt::Write(Some(true)))),
+        (7, _) => Some((5, Stmt::MoveLeft)),
+        (6, Some(_)) => Some((8, Stmt::Write(None))),
+        (6, None) => Some((9, Stmt::Write(Some(false)))),
+        (8, _) => Some((6, Stmt::MoveLeft)),
+        _ => None,
+    });
+
+    // Test across all 2^0 + ... + 2^6 = 127 Boolean words (`x` length 0..=6).
+    let inputs = all_bool_inputs(6);
+    assert_eq!(inputs.len(), 127);
+
+    let fn_model_steps = |_x: &[bool]| -> usize { 1 };
+    let mut max_tm0_steps = 0usize;
+
+    for x in &inputs {
+        let fuel = 4 * x.len() + 2;
+        let (fin, steps) = run_clocked(&all_true_mach, fuel, &init_cfg(0, x));
+        assert!(step(&all_true_mach, &fin).is_none(), "linear scan failed to halt on x={x:?}");
+        assert!(fin.left.is_empty(), "did not return head to left boundary on x={x:?}");
+        assert!(
+            fin.right.iter().all(|c| c.is_none()),
+            "trailing right cells not blanked on x={x:?}"
+        );
+        let expected = x.iter().all(|&b| b);
+        assert_eq!(decode_cfg(&fin), vec![expected]);
+        if !x.is_empty() {
+            assert_eq!(steps, 4 * x.len());
+            assert!(steps > fn_model_steps(x));
+        }
+        max_tm0_steps = max_tm0_steps.max(steps);
+    }
+    assert_eq!(max_tm0_steps, 24);
+}
+
+#[test]
+fn unclocked_right_runner_bounded_by_fuel_and_size_law() {
+    // Mirrors `TuringRewriting.runner`: always moves right, never halts, yet every clocked trace
+    // satisfies `steps == k`, `count_some_cfg <= |x|`, and `decode_cfg.len() <= steps + |x|`.
+    let runner_mach: Machine = Rc::new(|_, _| Some((0, Stmt::MoveRight)));
+
+    for len in 0..=8usize {
+        let x = vec![true; len];
+        let c0 = init_cfg(0, &x);
+        for k in 0..=32usize {
+            let (fin, steps) = run_clocked(&runner_mach, k, &c0);
+            assert_eq!(steps, k);
+            assert!(
+                step(&runner_mach, &fin).is_some(),
+                "runner must remain non-halting at k={k}"
+            );
+            assert!(count_some_cfg(&fin) <= x.len());
+            assert!(decode_cfg(&fin).len() <= steps + x.len());
+        }
+    }
+}

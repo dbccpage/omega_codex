@@ -79,6 +79,16 @@ const REPAIR_MUTATIONS: &[Mutation] = &[
         "theorem coupled_cocycle_transport {nC nE : Nat}\n    (D1 : F2Mat nC nE) (z : F2Vec nE) (dst src : Fin nE) (hne : dst ≠ src) :\n    matVec (colAdd D1 src dst) (vecAddBit z dst src) = matVec D1 z := by\n",
         "theorem coupled_cocycle_transport {nC nE : Nat}\n    (D1 : F2Mat nC nE) (z : F2Vec nE) (dst src : Fin nE) (hne : dst ≠ src) :\n    matVec (colAdd D1 src dst) (vecAddBit z src dst) = matVec D1 z := by\n",
     ),
+    (
+        "I4_coupled_trace_drops_hval",
+        "theorem runCoupledTrace_preserves_valid {nC nE nV : Nat}\n    (trace : List (CoupledEdit nC nE nV)) :\n    ∀ st : CoupledState nC nE nV, ValidCoupledState st →\n      ValidCoupledState (runCoupledTrace st trace) := by\n",
+        "theorem runCoupledTrace_preserves_valid {nC nE nV : Nat}\n    (trace : List (CoupledEdit nC nE nV)) :\n    ∀ st : CoupledState nC nE nV,\n      ValidCoupledState (runCoupledTrace st trace) := by\n",
+    ),
+    (
+        "I5_diamond_shears_claims_commuting",
+        "      (runCoupledTrace diamondInitState [s1, s2]).D0 ≠\n        (runCoupledTrace diamondInitState [s2, s1]).D0 := by\n",
+        "      (runCoupledTrace diamondInitState [s1, s2]).D0 =\n        (runCoupledTrace diamondInitState [s2, s1]).D0 := by\n",
+    ),
 ];
 
 const PACKAGE_MUTATIONS: &[Mutation] = &[
@@ -102,6 +112,26 @@ const PACKAGE_MUTATIONS: &[Mutation] = &[
         "theorem five_input_fn_needs_six :\n    ∃ f : (Fin 5 → Bool) → Bool, ∀ s' c, s' ≤ 5 → WF 5 s' c →\n      ∃ x : Fin 5 → Bool, eval c x ≠ f x := by\n",
         "theorem five_input_fn_needs_six :\n    ∃ f : (Fin 5 → Bool) → Bool, ∀ s' c, s' ≤ 6 → WF 5 s' c →\n      ∃ x : Fin 5 → Bool, eval c x ≠ f x := by\n",
     ),
+    (
+        "W5_within_class_drops_hsim",
+        "theorem withinClassUpdate_behavioralEq_iff {State Context Readout : Type _}\n    [DecidableEq State] [DecidableEq Context]\n    (action : Context → State → State) (observe : State → Readout)\n    (u : State) (ctx0 : Context) (tgt : State)\n    (hsim : BehavioralEq action observe (action ctx0 u) tgt)\n    (x y : State) :\n",
+        "theorem withinClassUpdate_behavioralEq_iff {State Context Readout : Type _}\n    [DecidableEq State] [DecidableEq Context]\n    (action : Context → State → State) (observe : State → Readout)\n    (u : State) (ctx0 : Context) (tgt : State)\n    (x y : State) :\n",
+    ),
+    (
+        "W6_outside_cone_drops_hy",
+        "theorem outsideCone_behavioralEq_iff {State Context Readout : Type _}\n    [DecidableEq State] [DecidableEq Context]\n    (action : Context → State → State) (observe : State → Readout)\n    (u : State) (ctx0 : Context) (tgt : State)\n    (x y : State)\n    (hx : ¬ ReachesState action x u) (hy : ¬ ReachesState action y u) :\n",
+        "theorem outsideCone_behavioralEq_iff {State Context Readout : Type _}\n    [DecidableEq State] [DecidableEq Context]\n    (action : Context → State → State) (observe : State → Readout)\n    (u : State) (ctx0 : Context) (tgt : State)\n    (x y : State)\n    (hx : ¬ ReachesState action x u) :\n",
+    ),
+    (
+        "W7_clocked_size_law_drops_steps",
+        "theorem runClocked_size_law (M : Machine TmCell Nat) (q0 : Nat) (k : Nat) (x : List Bool) :\n    (decodeCfg (runClocked M k (initCfg q0 x)).1).length ≤\n      (runClocked M k (initCfg q0 x)).2 + x.length := by\n",
+        "theorem runClocked_size_law (M : Machine TmCell Nat) (q0 : Nat) (k : Nat) (x : List Bool) :\n    (decodeCfg (runClocked M k (initCfg q0 x)).1).length ≤\n      x.length := by\n",
+    ),
+    (
+        "W8_tm0_const_budget_negation_dropped",
+        "theorem tm0_no_const_budget_decides_allTrue :\n    ¬ ∃ (p : cleanTm0CostModel.Prog) (C : Nat),\n      Decides cleanTm0CostModel p allTrue ∧\n        ∀ x : List Bool, cleanTm0CostModel.steps p x ≤ C := by\n",
+        "theorem tm0_no_const_budget_decides_allTrue :\n    ∃ (p : cleanTm0CostModel.Prog) (C : Nat),\n      Decides cleanTm0CostModel p allTrue ∧\n        ∀ x : List Bool, cleanTm0CostModel.steps p x ≤ C := by\n",
+    ),
 ];
 
 #[test]
@@ -109,10 +139,13 @@ fn wave1_wave2_mutation_anchors() {
     assert!(FERMAT_HARNESS.prebuild.is_none());
     assert!(REPAIR_HARNESS.prebuild.is_none());
     assert!(PACKAGE_HARNESS.prebuild.is_none());
-    assert!(FERMAT_MUTATIONS.len() >= 2);
-    assert!(REPAIR_MUTATIONS.len() >= 2);
-    assert!(PACKAGE_MUTATIONS.len() >= 2);
-    assert!(FERMAT_MUTATIONS.len() + REPAIR_MUTATIONS.len() + PACKAGE_MUTATIONS.len() >= 6);
+    assert_eq!(FERMAT_MUTATIONS.len(), 3);
+    assert_eq!(REPAIR_MUTATIONS.len(), 5);
+    assert_eq!(PACKAGE_MUTATIONS.len(), 8);
+    assert_eq!(
+        FERMAT_MUTATIONS.len() + REPAIR_MUTATIONS.len() + PACKAGE_MUTATIONS.len(),
+        16
+    );
 
     FERMAT_HARNESS.assert_table_well_formed(FERMAT_MUTATIONS);
     REPAIR_HARNESS.assert_table_well_formed(REPAIR_MUTATIONS);

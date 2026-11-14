@@ -89,6 +89,30 @@ fn assert_benchmark_report(args: &[&str], expected_trials: i64, expected_ns: &[i
         }
     }
 
+    assert_eq!(doc.at("coupled_fuzz_zero_alloc").as_bool(), Some(true));
+    assert_eq!(doc.at("coupled_fuzz_exact").as_bool(), Some(true));
+    let fuzz = doc.at("coupled_fuzz_runs").arr();
+    let fuzz_ns: Vec<i64> = fuzz.iter().map(|c| c.at("n").as_i64().unwrap()).collect();
+    assert_eq!(fuzz_ns, vec![16, 32, 64, 128, 256]);
+    for fz in fuzz {
+        let n = fz.at("n").as_i64().unwrap();
+        assert_eq!(fz.at("n_vertices").as_i64(), Some(n));
+        assert_eq!(fz.at("n_edges").as_i64(), Some(2 * n));
+        assert_eq!(fz.at("n_faces").as_i64(), Some(n));
+        assert_eq!(fz.at("inc_alloc_calls").as_i64(), Some(0));
+        assert_eq!(fz.at("inc_alloc_bytes").as_i64(), Some(0));
+        assert_eq!(fz.at("chain_law_failures").as_i64(), Some(0));
+        assert_eq!(fz.at("verdict_mismatches").as_i64(), Some(0));
+        assert_eq!(fz.at("witness_failures").as_i64(), Some(0));
+        assert_eq!(fz.at("rollback_failures").as_i64(), Some(0));
+        assert!(fz.at("flat_steps").as_i64().unwrap() > 0);
+        assert!(fz.at("obstructed_steps").as_i64().unwrap() > 0);
+        assert!(fz.at("accepted_shears").as_i64().unwrap() > 0);
+        assert!(fz.at("gauge_shifts").as_i64().unwrap() > 0);
+        assert!(fz.at("cocycle_shifts").as_i64().unwrap() > 0);
+        assert!(fz.at("refused_edits").as_i64().unwrap() > 0);
+    }
+
     let controls = doc.at("adversarial_controls").arr();
     assert_eq!(controls.len(), 9);
     for c in controls {
@@ -374,6 +398,16 @@ fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
         "theorem diamond_chainLaw",
         "theorem uncoupled_diamond_breaks_chainLaw",
         "theorem coupled_diamond_preserves_chainLaw",
+        "structure CoupledState",
+        "def ValidCoupledState",
+        "inductive CoupledEdit",
+        "def stepCoupledEdit",
+        "def runCoupledTrace",
+        "theorem shear_preserves_valid",
+        "theorem gaugeShift_preserves_valid",
+        "theorem checkedCochainDelta_preserves_valid",
+        "theorem runCoupledTrace_preserves_valid",
+        "theorem diamond_shears_noncommuting",
     ] {
         assert!(
             contains_lean_anchor(&code, decl),

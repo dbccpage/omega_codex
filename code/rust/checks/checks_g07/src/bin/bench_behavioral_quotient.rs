@@ -422,13 +422,27 @@ impl HopcroftWorkspace {
     }
 
     fn refine_in_place(&mut self, act: &[Vec<usize>], observe: &[u64]) -> (usize, OpCounts) {
-        let n = observe.len();
-        let c = act.len();
+        self.refine_prefix_in_place(observe.len(), act.len(), act, observe)
+    }
+
+    fn refine_prefix_in_place(
+        &mut self,
+        n: usize,
+        c: usize,
+        act: &[Vec<usize>],
+        observe: &[u64],
+    ) -> (usize, OpCounts) {
         assert!(n <= self.max_states, "n={n} > max_states={}", self.max_states);
         assert!(
             c <= self.max_contexts,
             "c={c} > max_contexts={}",
             self.max_contexts
+        );
+        assert!(
+            observe.len() >= n && act.len() >= c,
+            "prefix bounds n={n} c={c} exceed slice lengths obs={} act={}",
+            observe.len(),
+            act.len()
         );
         self.last_n = n;
         if n == 0 {
@@ -491,8 +505,8 @@ impl HopcroftWorkspace {
         }
 
         // 2. Build inverse transition CSR in-place across all `c` contexts.
-        for (c_idx, act_row) in act.iter().enumerate() {
-            debug_assert_eq!(act_row.len(), n);
+        for (c_idx, act_row) in act.iter().take(c).enumerate() {
+            debug_assert!(act_row.len() >= n);
             let hbase = c_idx * (n + 1);
             let ebase = c_idx * n;
             self.inv_head[hbase..hbase + n + 1].fill(0);
@@ -631,6 +645,642 @@ impl HopcroftWorkspace {
         );
         self.class_of[..n].copy_from_slice(&self.canon_out[..n]);
         (k, ops)
+    }
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum DynamicUpdateTier {
+    WithinClassO1,
+    AcyclicConeSig,
+    ReducedSuperNodeHopcroft,
+}
+
+const SIG_EMPTY: usize = usize::MAX;
+const SIG_TOMBSTONE: usize = usize::MAX - 1;
+
+#[inline]
+fn mix_sig64(mut z: u64) -> u64 {
+    z = (z ^ (z >> 30)).wrapping_mul(0xbf58_476d_1ce4_e5b9);
+    z = (z ^ (z >> 27)).wrapping_mul(0x94d0_49bb_1331_11eb);
+    z ^ (z >> 31)
+}
+
+/// Zero-allocation dynamic Moore behavioral quotient maintainer (`HYP-B1`).
+///
+/// Updates preserve exact behavioral equivalence against `Moore::behavioral_partition()`
+/// across transition updates (`update_transition`) and observation edits (`update_observation`):
+/// - Tier 0 (`WithinClassO1`): target stays in the same behavioral class (`witnessed O(1)`).
+/// - Tier 1 (`AcyclicConeSig`): backward reachability cone is strictly acyclic (no self-loops
+///   or multi-node cycles); re-evaluates signatures in reverse-reach topological order.
+/// - Tier 2 (`ReducedSuperNodeHopcroft`): cyclic backward cone collapsed with one exterior
+///   supernode per surviving behavioral class and solved via pre-allocated Hopcroft refinement.
+struct DynamicHopcroftWorkspace {
+    max_states: usize,
+    max_contexts: usize,
+    n: usize,
+    c: usize,
+    k: usize,
+    act: Vec<Vec<usize>>,
+    obs: Vec<u64>,
+    pred_head: Vec<usize>,
+    pred_prev: Vec<usize>,
+    pred_next: Vec<usize>,
+    class_of: Vec<usize>,
+    member_head: Vec<usize>,
+    member_prev: Vec<usize>,
+    member_next: Vec<usize>,
+    member_count: Vec<usize>,
+    free_ids: Vec<usize>,
+    free_top: usize,
+    active_classes: Vec<usize>,
+    class_active_pos: Vec<usize>,
+    cls_hash: Vec<u64>,
+    cls_slot: Vec<usize>,
+    hash_mask: usize,
+    slots: Vec<usize>,
+    live_entries: usize,
+    tombstones: usize,
+    in_cone: Vec<bool>,
+    cone_idx: Vec<usize>,
+    cone: Vec<usize>,
+    out_deg: Vec<usize>,
+    topo_order: Vec<usize>,
+    ext_of_class: Vec<usize>,
+    ext_class_of_node: Vec<usize>,
+    block_to_cls: Vec<usize>,
+    newly_allocated: Vec<usize>,
+    super_act: Vec<Vec<usize>>,
+    super_obs: Vec<u64>,
+    hopcroft: HopcroftWorkspace,
+    canon_out: Vec<usize>,
+    canon_remap: Vec<usize>,
+}
+
+impl DynamicHopcroftWorkspace {
+    fn with_capacity(max_states: usize, max_contexts: usize) -> Self {
+        let cap_n = max_states.max(1);
+        let cap_c = max_contexts.max(1);
+        let hash_cap = (cap_n * 4).next_power_of_two().max(16);
+        Self {
+            max_states: cap_n,
+            max_contexts: cap_c,
+            n: 0,
+            c: 0,
+            k: 0,
+            act: vec![vec![0; cap_n]; cap_c],
+            obs: vec![0; cap_n],
+            pred_head: vec![usize::MAX; cap_c * cap_n],
+            pred_prev: vec![usize::MAX; cap_c * cap_n],
+            pred_next: vec![usize::MAX; cap_c * cap_n],
+            class_of: vec![0; cap_n],
+            member_head: vec![usize::MAX; cap_n],
+            member_prev: vec![usize::MAX; cap_n],
+            member_next: vec![usize::MAX; cap_n],
+            member_count: vec![0; cap_n],
+            free_ids: vec![0; cap_n],
+            free_top: 0,
+            active_classes: vec![0; cap_n],
+            class_active_pos: vec![usize::MAX; cap_n],
+            cls_hash: vec![0; cap_n],
+            cls_slot: vec![usize::MAX; cap_n],
+            hash_mask: hash_cap - 1,
+            slots: vec![SIG_EMPTY; hash_cap],
+            live_entries: 0,
+            tombstones: 0,
+            in_cone: vec![false; cap_n],
+            cone_idx: vec![0; cap_n],
+            cone: Vec::with_capacity(cap_n),
+            out_deg: vec![0; cap_n],
+            topo_order: Vec::with_capacity(cap_n),
+            ext_of_class: vec![0; cap_n],
+            ext_class_of_node: vec![0; cap_n],
+            block_to_cls: vec![usize::MAX; cap_n],
+            newly_allocated: Vec::with_capacity(cap_n),
+            super_act: vec![vec![0; cap_n]; cap_c],
+            super_obs: vec![0; cap_n],
+            hopcroft: HopcroftWorkspace::with_capacity(cap_n, cap_c, cap_n),
+            canon_out: vec![0; cap_n],
+            canon_remap: vec![0; cap_n],
+        }
+    }
+
+    fn classes(&self) -> &[usize] {
+        &self.class_of[..self.n]
+    }
+
+    fn canonical_classes(&mut self) -> &[usize] {
+        if self.n == 0 {
+            return &self.canon_out[..0];
+        }
+        canonicalize_partition(
+            &self.class_of[..self.n],
+            &mut self.canon_out[..self.n],
+            &mut self.canon_remap[..self.n],
+        );
+        &self.canon_out[..self.n]
+    }
+
+    fn num_classes(&self) -> usize {
+        self.k
+    }
+
+    #[inline]
+    fn push_pred(&mut self, c_idx: usize, u: usize, tgt: usize) {
+        let e = c_idx * self.max_states + u;
+        let h = c_idx * self.max_states + tgt;
+        let old_head = self.pred_head[h];
+        self.pred_prev[e] = usize::MAX;
+        self.pred_next[e] = old_head;
+        if old_head != usize::MAX {
+            self.pred_prev[c_idx * self.max_states + old_head] = u;
+        }
+        self.pred_head[h] = u;
+    }
+
+    #[inline]
+    fn remove_pred(&mut self, c_idx: usize, u: usize, old_tgt: usize) {
+        let e = c_idx * self.max_states + u;
+        let h = c_idx * self.max_states + old_tgt;
+        let prev = self.pred_prev[e];
+        let next = self.pred_next[e];
+        if prev != usize::MAX {
+            self.pred_next[c_idx * self.max_states + prev] = next;
+        } else {
+            self.pred_head[h] = next;
+        }
+        if next != usize::MAX {
+            self.pred_prev[c_idx * self.max_states + next] = prev;
+        }
+        self.pred_prev[e] = usize::MAX;
+        self.pred_next[e] = usize::MAX;
+    }
+
+    #[inline]
+    fn attach_member(&mut self, cls: usize, x: usize) {
+        let old_h = self.member_head[cls];
+        self.member_prev[x] = usize::MAX;
+        self.member_next[x] = old_h;
+        if old_h != usize::MAX {
+            self.member_prev[old_h] = x;
+        }
+        self.member_head[cls] = x;
+        self.member_count[cls] += 1;
+        self.class_of[x] = cls;
+    }
+
+    #[inline]
+    fn alloc_class(&mut self) -> usize {
+        debug_assert!(self.free_top > 0, "free class stack underflow");
+        self.free_top -= 1;
+        let cls = self.free_ids[self.free_top];
+        self.member_head[cls] = usize::MAX;
+        self.member_count[cls] = 0;
+        self.cls_slot[cls] = usize::MAX;
+        self.active_classes[self.k] = cls;
+        self.class_active_pos[cls] = self.k;
+        self.k += 1;
+        cls
+    }
+
+    #[inline]
+    fn detach_member(&mut self, x: usize) {
+        let cls = self.class_of[x];
+        let prev = self.member_prev[x];
+        let next = self.member_next[x];
+        if prev != usize::MAX {
+            self.member_next[prev] = next;
+        } else {
+            self.member_head[cls] = next;
+        }
+        if next != usize::MAX {
+            self.member_prev[next] = prev;
+        }
+        self.member_prev[x] = usize::MAX;
+        self.member_next[x] = usize::MAX;
+        self.member_count[cls] -= 1;
+        if self.member_count[cls] == 0 {
+            let slot = self.cls_slot[cls];
+            if slot != usize::MAX {
+                self.slots[slot] = SIG_TOMBSTONE;
+                self.live_entries -= 1;
+                self.tombstones += 1;
+                self.cls_slot[cls] = usize::MAX;
+            }
+            let pos = self.class_active_pos[cls];
+            let last = self.active_classes[self.k - 1];
+            self.active_classes[pos] = last;
+            self.class_active_pos[last] = pos;
+            self.class_active_pos[cls] = usize::MAX;
+            self.k -= 1;
+            self.free_ids[self.free_top] = cls;
+            self.free_top += 1;
+        }
+    }
+
+    #[inline]
+    fn sig_hash_with_ops(&self, v: usize, ops: &mut OpCounts) -> u64 {
+        let mut h = mix_sig64(self.obs[v]);
+        ops.readout_evals += 1;
+        for c_idx in 0..self.c {
+            let succ_cls = self.class_of[self.act[c_idx][v]];
+            let mix_in = (c_idx as u64)
+                .wrapping_mul(0x9e37_79b9_7f4a_7c15)
+                .wrapping_add(succ_cls as u64 + 1);
+            h = mix_sig64(h ^ mix_in);
+            ops.transition_evals += 1;
+        }
+        h
+    }
+
+    #[inline]
+    fn sigs_equal_with_ops(&self, a: usize, b: usize, ops: &mut OpCounts) -> bool {
+        ops.readout_evals += 1;
+        ops.pair_checks += 1;
+        if self.obs[a] != self.obs[b] {
+            return false;
+        }
+        for c_idx in 0..self.c {
+            ops.transition_evals += 2;
+            ops.pair_checks += 1;
+            if self.class_of[self.act[c_idx][a]] != self.class_of[self.act[c_idx][b]] {
+                return false;
+            }
+        }
+        true
+    }
+
+    fn rehash_in_place(&mut self) {
+        self.slots.fill(SIG_EMPTY);
+        self.tombstones = 0;
+        self.live_entries = 0;
+        for i in 0..self.k {
+            let cls = self.active_classes[i];
+            if self.cls_slot[cls] == usize::MAX {
+                continue;
+            }
+            let h = self.cls_hash[cls];
+            let mut idx = (h as usize) & self.hash_mask;
+            while self.slots[idx] != SIG_EMPTY {
+                idx = (idx + 1) & self.hash_mask;
+            }
+            self.slots[idx] = cls;
+            self.cls_slot[cls] = idx;
+            self.live_entries += 1;
+        }
+    }
+
+    fn sig_insert_unique(&mut self, cls: usize, h: u64) {
+        if (self.live_entries + self.tombstones) * 4 >= self.slots.len() * 3 {
+            self.rehash_in_place();
+        }
+        let mut idx = (h as usize) & self.hash_mask;
+        let mut first_tomb = usize::MAX;
+        loop {
+            let entry = self.slots[idx];
+            if entry == SIG_EMPTY {
+                let dst = if first_tomb != usize::MAX {
+                    self.tombstones -= 1;
+                    first_tomb
+                } else {
+                    idx
+                };
+                self.slots[dst] = cls;
+                self.cls_slot[cls] = dst;
+                self.cls_hash[cls] = h;
+                self.live_entries += 1;
+                return;
+            }
+            if entry == SIG_TOMBSTONE && first_tomb == usize::MAX {
+                first_tomb = idx;
+            }
+            debug_assert!(
+                entry == SIG_TOMBSTONE || entry != cls,
+                "duplicate class insertion in sig_table"
+            );
+            idx = (idx + 1) & self.hash_mask;
+        }
+    }
+
+    fn sig_find_or_insert(&mut self, v: usize, ops: &mut OpCounts) -> usize {
+        if (self.live_entries + self.tombstones) * 4 >= self.slots.len() * 3 {
+            self.rehash_in_place();
+        }
+        let h = self.sig_hash_with_ops(v, ops);
+        let mut idx = (h as usize) & self.hash_mask;
+        let mut first_tomb = usize::MAX;
+        loop {
+            let entry = self.slots[idx];
+            ops.pair_checks += 1;
+            if entry == SIG_EMPTY {
+                let new_cls = self.alloc_class();
+                self.attach_member(new_cls, v);
+                let dst = if first_tomb != usize::MAX {
+                    self.tombstones -= 1;
+                    first_tomb
+                } else {
+                    idx
+                };
+                self.slots[dst] = new_cls;
+                self.cls_slot[new_cls] = dst;
+                self.cls_hash[new_cls] = h;
+                self.live_entries += 1;
+                return new_cls;
+            }
+            if entry == SIG_TOMBSTONE {
+                if first_tomb == usize::MAX {
+                    first_tomb = idx;
+                }
+            } else if self.cls_hash[entry] == h {
+                let rep = self.member_head[entry];
+                if self.sigs_equal_with_ops(v, rep, ops) {
+                    self.attach_member(entry, v);
+                    return entry;
+                }
+            }
+            idx = (idx + 1) & self.hash_mask;
+        }
+    }
+
+    fn init_from_moore(&mut self, act: &[Vec<usize>], obs: &[u64]) -> (usize, OpCounts) {
+        let n = obs.len();
+        let c = act.len();
+        assert!(n <= self.max_states, "n={n} > max_states={}", self.max_states);
+        assert!(
+            c <= self.max_contexts,
+            "c={c} > max_contexts={}",
+            self.max_contexts
+        );
+        self.n = n;
+        self.c = c;
+        self.obs[..n].copy_from_slice(obs);
+        for (c_idx, row) in act.iter().enumerate() {
+            assert_eq!(row.len(), n);
+            self.act[c_idx][..n].copy_from_slice(row);
+            let hbase = c_idx * self.max_states;
+            self.pred_head[hbase..hbase + n].fill(usize::MAX);
+            for (u, &tgt) in row.iter().enumerate() {
+                self.push_pred(c_idx, u, tgt);
+            }
+        }
+        self.member_head[..n].fill(usize::MAX);
+        self.member_count[..n].fill(0);
+        self.class_active_pos[..n].fill(usize::MAX);
+        self.cls_slot[..n].fill(usize::MAX);
+        self.slots.fill(SIG_EMPTY);
+        self.live_entries = 0;
+        self.tombstones = 0;
+
+        if n == 0 {
+            self.k = 0;
+            self.free_top = 0;
+            return (0, OpCounts::default());
+        }
+
+        let (k, ops) = self.hopcroft.refine_prefix_in_place(n, c, &self.act, &self.obs);
+        self.class_of[..n].copy_from_slice(&self.hopcroft.classes()[..n]);
+        self.k = k;
+        self.free_top = 0;
+        for id in (k..n).rev() {
+            self.free_ids[self.free_top] = id;
+            self.free_top += 1;
+        }
+        for cls in 0..k {
+            self.active_classes[cls] = cls;
+            self.class_active_pos[cls] = cls;
+        }
+        for x in (0..n).rev() {
+            let cls = self.class_of[x];
+            self.attach_member(cls, x);
+        }
+        let mut throwaway_ops = OpCounts::default();
+        for cls in 0..k {
+            let rep = self.member_head[cls];
+            let h = self.sig_hash_with_ops(rep, &mut throwaway_ops);
+            self.sig_insert_unique(cls, h);
+        }
+        (k, ops)
+    }
+
+    fn update_transition(
+        &mut self,
+        u: usize,
+        ctx0: usize,
+        new_tgt: usize,
+    ) -> (DynamicUpdateTier, usize, OpCounts) {
+        debug_assert!(u < self.n && ctx0 < self.c && new_tgt < self.n);
+        let mut ops = OpCounts::default();
+        let old_tgt = self.act[ctx0][u];
+        ops.transition_evals += 1;
+        if old_tgt == new_tgt {
+            return (DynamicUpdateTier::WithinClassO1, self.k, ops);
+        }
+
+        let old_tgt_cls = self.class_of[old_tgt];
+        let new_tgt_cls = self.class_of[new_tgt];
+        self.act[ctx0][u] = new_tgt;
+        self.remove_pred(ctx0, u, old_tgt);
+        self.push_pred(ctx0, u, new_tgt);
+        ops.transition_evals += 4;
+        ops.pair_checks += 1;
+
+        if old_tgt_cls == new_tgt_cls {
+            return (DynamicUpdateTier::WithinClassO1, self.k, ops);
+        }
+
+        self.repair_cone_from(u, ops)
+    }
+
+    fn update_observation(
+        &mut self,
+        u: usize,
+        new_obs: u64,
+    ) -> (DynamicUpdateTier, usize, OpCounts) {
+        debug_assert!(u < self.n);
+        let ops = OpCounts {
+            readout_evals: 1,
+            ..OpCounts::default()
+        };
+        if self.obs[u] == new_obs {
+            return (DynamicUpdateTier::WithinClassO1, self.k, ops);
+        }
+        self.obs[u] = new_obs;
+        self.repair_cone_from(u, ops)
+    }
+
+    fn repair_cone_from(
+        &mut self,
+        root: usize,
+        mut ops: OpCounts,
+    ) -> (DynamicUpdateTier, usize, OpCounts) {
+        // 1. Backward reachability cone from `root` along preallocated inverse doubly-linked lists.
+        self.cone.clear();
+        self.in_cone[root] = true;
+        self.cone_idx[root] = 0;
+        self.cone.push(root);
+
+        let mut head = 0usize;
+        while head < self.cone.len() {
+            let cur = self.cone[head];
+            head += 1;
+            for c_idx in 0..self.c {
+                let ebase = c_idx * self.max_states;
+                let mut p = self.pred_head[ebase + cur];
+                while p != usize::MAX {
+                    ops.transition_evals += 1;
+                    ops.pair_checks += 1;
+                    if !self.in_cone[p] {
+                        self.in_cone[p] = true;
+                        self.cone_idx[p] = self.cone.len();
+                        self.cone.push(p);
+                    }
+                    p = self.pred_next[ebase + p];
+                }
+            }
+        }
+
+        // 2. Self-loop-aware reverse-edge Kahn DAG check over the induced subgraph on `cone`.
+        self.topo_order.clear();
+        for i in 0..self.cone.len() {
+            let v = self.cone[i];
+            let mut deg = 0usize;
+            for c_idx in 0..self.c {
+                ops.transition_evals += 1;
+                ops.pair_checks += 1;
+                if self.in_cone[self.act[c_idx][v]] {
+                    deg += 1;
+                }
+            }
+            self.out_deg[v] = deg;
+            if deg == 0 {
+                self.topo_order.push(v);
+            }
+        }
+
+        let mut q_head = 0usize;
+        while q_head < self.topo_order.len() {
+            let x = self.topo_order[q_head];
+            q_head += 1;
+            for c_idx in 0..self.c {
+                let ebase = c_idx * self.max_states;
+                let mut p = self.pred_head[ebase + x];
+                while p != usize::MAX {
+                    ops.transition_evals += 1;
+                    ops.pair_checks += 1;
+                    if self.in_cone[p] {
+                        self.out_deg[p] -= 1;
+                        if self.out_deg[p] == 0 {
+                            self.topo_order.push(p);
+                        }
+                    }
+                    p = self.pred_next[ebase + p];
+                }
+            }
+        }
+
+        // 3. Detach every node in `cone` from old equivalence classes; surviving active
+        //    classes hold only exterior states `z \notin cone`, whose signatures remain fixed.
+        for i in 0..self.cone.len() {
+            let v = self.cone[i];
+            self.detach_member(v);
+        }
+
+        let tier = if self.topo_order.len() == self.cone.len() {
+            // Tier 1: Acyclic backward cone; assign signatures in sinks-first topological order.
+            ops.signature_passes += 1;
+            for i in 0..self.topo_order.len() {
+                let v = self.topo_order[i];
+                let _ = self.sig_find_or_insert(v, &mut ops);
+            }
+            DynamicUpdateTier::AcyclicConeSig
+        } else {
+            // Tier 2: Cyclic component inside `cone`; reduce to `|cone| + num_ext_classes` Moore instance.
+            let c_len = self.cone.len();
+            let num_ext = self.k;
+            let m = c_len + num_ext;
+
+            for j in 0..num_ext {
+                let cls = self.active_classes[j];
+                self.ext_of_class[cls] = c_len + j;
+                self.ext_class_of_node[j] = cls;
+            }
+            for j in 0..num_ext {
+                let cls = self.ext_class_of_node[j];
+                let rep = self.member_head[cls];
+                debug_assert!(!self.in_cone[rep]);
+                self.super_obs[c_len + j] = self.obs[rep];
+                ops.readout_evals += 1;
+                for c_idx in 0..self.c {
+                    let tgt = self.act[c_idx][rep];
+                    debug_assert!(!self.in_cone[tgt]);
+                    self.super_act[c_idx][c_len + j] = self.ext_of_class[self.class_of[tgt]];
+                    ops.transition_evals += 1;
+                }
+            }
+            for i in 0..c_len {
+                let v = self.cone[i];
+                self.super_obs[i] = self.obs[v];
+                ops.readout_evals += 1;
+                for c_idx in 0..self.c {
+                    let tgt = self.act[c_idx][v];
+                    self.super_act[c_idx][i] = if self.in_cone[tgt] {
+                        self.cone_idx[tgt]
+                    } else {
+                        self.ext_of_class[self.class_of[tgt]]
+                    };
+                    ops.transition_evals += 1;
+                }
+            }
+
+            let (new_super_k, hop_ops) =
+                self.hopcroft
+                    .refine_prefix_in_place(m, self.c, &self.super_act, &self.super_obs);
+            ops.readout_evals += hop_ops.readout_evals;
+            ops.transition_evals += hop_ops.transition_evals;
+            ops.pair_checks += hop_ops.pair_checks;
+            ops.signature_passes += hop_ops.signature_passes;
+
+            self.block_to_cls[..new_super_k].fill(usize::MAX);
+            for j in 0..num_ext {
+                let b = self.hopcroft.classes()[c_len + j];
+                debug_assert_eq!(
+                    self.block_to_cls[b], usize::MAX,
+                    "distinct exterior classes cannot collapse"
+                );
+                self.block_to_cls[b] = self.ext_class_of_node[j];
+            }
+
+            self.newly_allocated.clear();
+            for i in 0..c_len {
+                let v = self.cone[i];
+                let b = self.hopcroft.classes()[i];
+                let cls = if self.block_to_cls[b] != usize::MAX {
+                    self.block_to_cls[b]
+                } else {
+                    let fresh = self.alloc_class();
+                    self.block_to_cls[b] = fresh;
+                    self.newly_allocated.push(fresh);
+                    fresh
+                };
+                self.attach_member(cls, v);
+            }
+            ops.pair_checks += m as u64;
+
+            // All states in `cone` now have final `class_of`; index newly created classes in `sig_table`.
+            for idx in 0..self.newly_allocated.len() {
+                let new_cls = self.newly_allocated[idx];
+                let rep = self.member_head[new_cls];
+                let h = self.sig_hash_with_ops(rep, &mut ops);
+                self.sig_insert_unique(new_cls, h);
+            }
+
+            DynamicUpdateTier::ReducedSuperNodeHopcroft
+        };
+
+        for i in 0..self.cone.len() {
+            let v = self.cone[i];
+            self.in_cone[v] = false;
+        }
+        (tier, self.k, ops)
     }
 }
 
@@ -1073,6 +1723,229 @@ fn run_hopcroft_family_grid(
     rows
 }
 
+/// Sparse modular `|C| = 8` Moore family (`16` states per module, parity-paired across modules
+/// so initial behavioral quotient has `8` classes across `n` states and backward cones stay
+/// localized within `O(1)` modules even as `n` grows).
+fn build_sparse_modular_moore(n: usize) -> (Vec<Vec<usize>>, Vec<u64>) {
+    assert!(n >= 16 && (n & 15) == 0, "sparse modular Moore requires 16 | n, got {n}");
+    let c_len = 8usize;
+    let num_modules = n / 16;
+    let mut act = vec![vec![0usize; n]; c_len];
+    let mut observe = vec![0u64; n];
+
+    for m in 0..num_modules {
+        let base = m * 16;
+        let parity = (m % 2) as u64;
+        let mate_even = (m + 2) % num_modules;
+        for slot in 0..16 {
+            let x = base + slot;
+            let role = slot / 4;
+            observe[x] = (role as u64) * 2 + parity;
+            let next_role = (role + 1).min(3);
+            for (c_idx, act_row) in act.iter_mut().enumerate() {
+                if role == 0 && c_idx == 7 {
+                    act_row[x] = mate_even * 16 + 4 + ((slot + m) % 4);
+                } else {
+                    act_row[x] = base + next_role * 4 + ((slot + c_idx) % 4);
+                }
+            }
+        }
+    }
+
+    (act, observe)
+}
+
+#[derive(Debug, Clone)]
+struct DynamicTransitionRow {
+    n: usize,
+    c: usize,
+    updates: usize,
+    init_classes: usize,
+    final_classes: usize,
+    tier0_count: usize,
+    tier1_count: usize,
+    tier2_count: usize,
+    dyn_ops_total: u64,
+    scratch_hopcroft_ops_total: u64,
+    dyn_ns_total: u64,
+    scratch_hopcroft_ns_total: u64,
+    ratio_bps: u64,
+    dyn_max_allocs: usize,
+    all_oracle_matched: bool,
+}
+
+fn run_dynamic_transition_grid(
+    sizes: &[usize],
+    updates: usize,
+    enforce_zero_alloc: bool,
+) -> Vec<DynamicTransitionRow> {
+    let c_len = 8usize;
+    let max_n = sizes.iter().copied().max().unwrap_or(64).max(64);
+    let mut dyn_ws = DynamicHopcroftWorkspace::with_capacity(max_n, c_len);
+    let mut hop_ws = HopcroftWorkspace::with_capacity(max_n, c_len, max_n);
+
+    let mut rows = Vec::with_capacity(sizes.len());
+    for &n in sizes {
+        let (mut act, observe) = build_sparse_modular_moore(n);
+        let num_modules = n / 16;
+
+        // Warm workspaces prior to measured update loop.
+        let (init_classes, _) = dyn_ws.init_from_moore(&act, &observe);
+        let _ = hop_ws.refine_prefix_in_place(n, c_len, &act, &observe);
+
+        let mut dyn_ops_total = 0u64;
+        let mut scratch_hop_ops_total = 0u64;
+        let mut dyn_ns_total = 0u64;
+        let mut scratch_hop_ns_total = 0u64;
+        let mut tier0_count = 0usize;
+        let mut tier1_count = 0usize;
+        let mut tier2_count = 0usize;
+        let mut dyn_max_allocs = 0usize;
+        let mut all_oracle_matched = true;
+        let mut final_classes = init_classes;
+
+        for step in 0..updates {
+            let m = (step * 5) % num_modules;
+            let base = m * 16;
+            let (u, ctx0, new_tgt) = match step % 8 {
+                0..=3 => {
+                    // Attempt within-class update in `role 0` or `role 1` (`old_tgt_cls == new_tgt_cls`).
+                    let role = step % 2;
+                    let u = base + role * 4 + ((step / 8) % 4);
+                    let ctx0 = step % 4;
+                    let old_tgt = act[ctx0][u];
+                    let old_cls = dyn_ws.class_of[old_tgt];
+                    let candidate_base = ((m + 2) % num_modules) * 16 + (role + 1) * 4;
+                    let mut chosen = old_tgt;
+                    for offset in 0..4 {
+                        let cand = candidate_base + offset;
+                        if cand != old_tgt && dyn_ws.class_of[cand] == old_cls {
+                            chosen = cand;
+                            break;
+                        }
+                    }
+                    if chosen == old_tgt {
+                        for offset in 0..4 {
+                            let cand = base + (role + 1) * 4 + offset;
+                            if cand != old_tgt && dyn_ws.class_of[cand] == old_cls {
+                                chosen = cand;
+                                break;
+                            }
+                        }
+                    }
+                    (u, ctx0, chosen)
+                }
+                4..=6 => {
+                    // Acyclic backward-cone cross-class update on `role 1` (`role 0 -> role 1 -> sink role 3`).
+                    let u = base + 4 + (step % 4);
+                    let ctx0 = step % 7;
+                    let new_tgt = (m ^ 1) * 16 + 12 + (step % 4);
+                    (u, ctx0, new_tgt)
+                }
+                _ => {
+                    // Cyclic local component inside `role 3`, redirecting into `role 2` of paired module `m ^ 1`.
+                    let u = base + 12 + (step % 4);
+                    let ctx0 = 0usize;
+                    let new_tgt = (m ^ 1) * 16 + 8 + ((step + 1) % 4);
+                    (u, ctx0, new_tgt)
+                }
+            };
+
+            act[ctx0][u] = new_tgt;
+
+            let ((tier, dyn_classes, dyn_ops), dyn_alloc, dyn_ns) = {
+                let t0 = Instant::now();
+                let measured = if enforce_zero_alloc {
+                    measure_allocs(|| dyn_ws.update_transition(u, ctx0, new_tgt))
+                } else {
+                    (
+                        dyn_ws.update_transition(u, ctx0, new_tgt),
+                        AllocStats::default(),
+                    )
+                };
+                let ns = t0.elapsed().as_nanos() as u64;
+                (measured.0, measured.1, ns)
+            };
+            dyn_ns_total += dyn_ns;
+            dyn_max_allocs = dyn_max_allocs.max(dyn_alloc.alloc_calls);
+            dyn_ops_total += dyn_ops.readout_evals + dyn_ops.transition_evals + dyn_ops.pair_checks;
+            final_classes = dyn_classes;
+
+            match tier {
+                DynamicUpdateTier::WithinClassO1 => tier0_count += 1,
+                DynamicUpdateTier::AcyclicConeSig => tier1_count += 1,
+                DynamicUpdateTier::ReducedSuperNodeHopcroft => tier2_count += 1,
+            }
+
+            let ((hop_classes, hop_ops), hop_ns) = {
+                let t0 = Instant::now();
+                let res = hop_ws.refine_prefix_in_place(n, c_len, &act, &observe);
+                (res, t0.elapsed().as_nanos() as u64)
+            };
+            scratch_hop_ns_total += hop_ns;
+            scratch_hop_ops_total +=
+                hop_ops.readout_evals + hop_ops.transition_evals + hop_ops.pair_checks;
+
+            let moore = Moore::new(act.clone(), observe.clone()).expect("valid dynamic Moore");
+            let (kernel_part, kernel_classes, _depth) = kernel_partition_and_count(&moore);
+            if dyn_classes != kernel_classes
+                || hop_classes != kernel_classes
+                || !partitions_equivalent(dyn_ws.classes(), &kernel_part)
+            {
+                all_oracle_matched = false;
+            }
+        }
+
+        let ratio_bps = (dyn_ops_total * 10_000)
+            .checked_div(scratch_hop_ops_total)
+            .unwrap_or(10_000);
+
+        rows.push(DynamicTransitionRow {
+            n,
+            c: c_len,
+            updates,
+            init_classes,
+            final_classes,
+            tier0_count,
+            tier1_count,
+            tier2_count,
+            dyn_ops_total,
+            scratch_hopcroft_ops_total: scratch_hop_ops_total,
+            dyn_ns_total,
+            scratch_hopcroft_ns_total: scratch_hop_ns_total,
+            ratio_bps,
+            dyn_max_allocs,
+            all_oracle_matched,
+        });
+    }
+
+    rows
+}
+
+fn dynamic_rows_to_json(rows: &[DynamicTransitionRow]) -> Vec<Value> {
+    rows.iter()
+        .map(|r| {
+            json!({
+                "n": r.n,
+                "c": r.c,
+                "updates": r.updates,
+                "init_classes": r.init_classes,
+                "final_classes": r.final_classes,
+                "tier0_count": r.tier0_count,
+                "tier1_count": r.tier1_count,
+                "tier2_count": r.tier2_count,
+                "dyn_ops_total": r.dyn_ops_total,
+                "scratch_hopcroft_ops_total": r.scratch_hopcroft_ops_total,
+                "dyn_ns_total": r.dyn_ns_total,
+                "scratch_hopcroft_ns_total": r.scratch_hopcroft_ns_total,
+                "ratio_bps": r.ratio_bps,
+                "dyn_max_allocs": r.dyn_max_allocs,
+                "all_oracle_matched": r.all_oracle_matched,
+            })
+        })
+        .collect()
+}
+
 #[derive(Debug, Clone)]
 struct GridRow {
     n: usize,
@@ -1493,6 +2366,67 @@ fn run_adversarial_controls(enforce_zero_alloc: bool) -> Vec<ControlResult> {
         });
     }
 
+    // 10. Falsification control: global cyclic Hamiltonian SCC saturates backward cone (`|B| = N`),
+    // triggering full Tier-2 supernode Hopcroft fallback with counting overhead (`dyn_ops >= hop_ops`).
+    {
+        let n = 64usize;
+        let mut act = vec![
+            (0..n).map(|x| (x + 1) % n).collect::<Vec<_>>(),
+            (0..n).map(|x| (x + 3) % n).collect::<Vec<_>>(),
+        ];
+        let mut observe: Vec<u64> = (0..n).map(|x| (x % 4) as u64).collect();
+        let mut dyn_ws = DynamicHopcroftWorkspace::with_capacity(n, 2);
+        let _ = dyn_ws.init_from_moore(&act, &observe);
+        let mut hop_ws = HopcroftWorkspace::with_capacity(n, 2, n);
+        let _ = hop_ws.refine_prefix_in_place(n, 2, &act, &observe);
+
+        act[1][0] = 5;
+        let ((tier, dyn_classes, dyn_ops), dyn_alloc) = if enforce_zero_alloc {
+            measure_allocs(|| dyn_ws.update_transition(0, 1, 5))
+        } else {
+            (dyn_ws.update_transition(0, 1, 5), AllocStats::default())
+        };
+        let cone_len = dyn_ws.cone.len();
+        let (hop_classes, hop_ops) = hop_ws.refine_prefix_in_place(n, 2, &act, &observe);
+        let moore = Moore::new(act.clone(), observe.clone()).expect("valid cyclic control");
+        let (kernel_part, kernel_classes, _) = kernel_partition_and_count(&moore);
+
+        let dyn_total = dyn_ops.readout_evals + dyn_ops.transition_evals + dyn_ops.pair_checks;
+        let hop_total = hop_ops.readout_evals + hop_ops.transition_evals + hop_ops.pair_checks;
+        let trans_oracle_ok = dyn_classes == kernel_classes
+            && dyn_ws.num_classes() == kernel_classes
+            && hop_classes == kernel_classes
+            && partitions_equivalent(dyn_ws.classes(), &kernel_part)
+            && partitions_equivalent(dyn_ws.canonical_classes(), &kernel_part);
+
+        // Also check readout update parity under the same global cyclic cone.
+        observe[0] = 3;
+        let ((_obs_tier, obs_classes, _obs_ops), obs_alloc) = if enforce_zero_alloc {
+            measure_allocs(|| dyn_ws.update_observation(0, 3))
+        } else {
+            (dyn_ws.update_observation(0, 3), AllocStats::default())
+        };
+        let moore2 = Moore::new(act, observe).expect("valid cyclic obs control");
+        let (kernel_part2, kernel_classes2, _) = kernel_partition_and_count(&moore2);
+        let oracle_ok = trans_oracle_ok
+            && obs_classes == kernel_classes2
+            && partitions_equivalent(dyn_ws.classes(), &kernel_part2);
+        let alloc_ok =
+            !enforce_zero_alloc || (dyn_alloc.alloc_calls == 0 && obs_alloc.alloc_calls == 0);
+        let saturated_tier2 = tier == DynamicUpdateTier::ReducedSuperNodeHopcroft
+            && cone_len == n
+            && dyn_total >= hop_total;
+        results.push(ControlResult {
+            name: "falsification:dynamic_global_cone_saturation",
+            passed: oracle_ok && alloc_ok && saturated_tier2,
+            detail: format!(
+                "tier={tier:?} cone_len={cone_len} n={n} dyn_ops={dyn_total} hop_ops={hop_total} allocs={}+{} oracle_ok={oracle_ok}",
+                dyn_alloc.alloc_calls,
+                obs_alloc.alloc_calls
+            ),
+        });
+    }
+
     results
 }
 
@@ -1530,6 +2464,23 @@ fn build_report_with_alloc_enforcement(
     edits: usize,
     enforce_zero_alloc: bool,
 ) -> Value {
+    let max_size = sizes.iter().copied().max().unwrap_or(0);
+    let (dyn_sizes, dyn_updates): (&[usize], usize) = if max_size <= 128 {
+        (&[64, 128, 256], 16)
+    } else {
+        (&[64, 128, 256, 512, 1024], 64)
+    };
+    build_report_full(sizes, edit_sizes, edits, dyn_sizes, dyn_updates, enforce_zero_alloc)
+}
+
+fn build_report_full(
+    sizes: &[usize],
+    edit_sizes: &[usize],
+    edits: usize,
+    dyn_sizes: &[usize],
+    dyn_updates: usize,
+    enforce_zero_alloc: bool,
+) -> Value {
     let scaling = run_scaling_grid(sizes);
     let edit_repair = run_edit_repair_grid(edit_sizes, edits);
     let controls = run_adversarial_controls(enforce_zero_alloc);
@@ -1545,24 +2496,29 @@ fn build_report_with_alloc_enforcement(
         build_deep_chain_splitter,
         enforce_zero_alloc,
     );
+    let dynamic_rows = run_dynamic_transition_grid(dyn_sizes, dyn_updates, enforce_zero_alloc);
 
     let all_controls_passed = controls.iter().all(|c| c.passed);
     let hopcroft_zero_alloc = family_a
         .iter()
         .chain(family_b.iter())
         .all(|r| r.radix_allocs == 0 && r.hopcroft_allocs == 0);
+    let dynamic_zero_alloc = dynamic_rows.iter().all(|r| r.dyn_max_allocs == 0);
     let all_zero_alloc = scaling
         .iter()
         .all(|r| r.refine_allocs == 0 && r.steady_check_allocs == 0)
         && edit_repair.iter().all(|r| r.steady_zero_alloc)
-        && hopcroft_zero_alloc;
+        && hopcroft_zero_alloc
+        && dynamic_zero_alloc;
     let hopcroft_oracle_matched = family_a
         .iter()
         .chain(family_b.iter())
         .all(|r| r.oracle_matched);
+    let dynamic_oracle_matched = dynamic_rows.iter().all(|r| r.all_oracle_matched);
     let all_agree = scaling.iter().all(|r| r.kernel_agree)
         && edit_repair.iter().all(|r| r.all_oracle_matched)
-        && hopcroft_oracle_matched;
+        && hopcroft_oracle_matched
+        && dynamic_oracle_matched;
     let family_b_crossover_n = family_b
         .iter()
         .find(|r| r.hopcroft_ops.saturating_mul(5) < r.radix_ops)
@@ -1571,6 +2527,14 @@ fn build_report_with_alloc_enforcement(
         .iter()
         .filter(|r| r.n >= 128)
         .all(|r| r.hopcroft_ops.saturating_mul(5) < r.radix_ops);
+    let dynamic_crossover_n = dynamic_rows
+        .iter()
+        .find(|r| r.dyn_ops_total.saturating_mul(2) < r.scratch_hopcroft_ops_total)
+        .map(|r| r.n);
+    let dynamic_tail_beats_2x = dynamic_rows
+        .iter()
+        .filter(|r| r.n >= 256)
+        .all(|r| r.dyn_ops_total.saturating_mul(2) < r.scratch_hopcroft_ops_total);
     let crossover_n = scaling
         .iter()
         .find(|r| r.refiner_ops < r.bfs_ops)
@@ -1631,15 +2595,18 @@ fn build_report_with_alloc_enforcement(
     let ok = all_controls_passed
         && (!enforce_zero_alloc || all_zero_alloc)
         && all_agree
-        && family_b_tail_beats_5x;
+        && family_b_tail_beats_5x
+        && dynamic_tail_beats_2x;
 
     json!({
         "ok": ok,
-        "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances: C=3 aliased Moore scaling/edit repair plus |C|=8 RadixWorkspace vs HopcroftWorkspace across aliased_bursty_k16 (Family A) and deep_chain_splitter (Family B).",
+        "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances: C=3 aliased Moore scaling/edit repair, |C|=8 RadixWorkspace vs HopcroftWorkspace across aliased_bursty_k16 (Family A) and deep_chain_splitter (Family B), plus |C|=8 dynamic transition updates (DynamicHopcroftWorkspace vs scratch HopcroftWorkspace) across sparse modular Moore instances.",
         "summary": {
             "sizes": sizes,
             "edit_sizes": edit_sizes,
             "edits_per_size": edits,
+            "dyn_sizes": dyn_sizes,
+            "dyn_updates_per_size": dyn_updates,
             "all_controls_passed": all_controls_passed,
             "all_zero_alloc": all_zero_alloc,
             "all_oracle_matched": all_agree,
@@ -1648,6 +2615,9 @@ fn build_report_with_alloc_enforcement(
             "hopcroft_zero_alloc": hopcroft_zero_alloc,
             "hopcroft_oracle_matched": hopcroft_oracle_matched,
             "family_b_hopcroft_crossover_n": family_b_crossover_n,
+            "dynamic_zero_alloc": dynamic_zero_alloc,
+            "dynamic_oracle_matched": dynamic_oracle_matched,
+            "dynamic_crossover_n": dynamic_crossover_n,
         },
         "scaling_grid": scaling_json,
         "edit_repair_grid": edit_json,
@@ -1658,6 +2628,7 @@ fn build_report_with_alloc_enforcement(
             "all_oracle_matched": hopcroft_oracle_matched,
             "family_b_hopcroft_crossover_n": family_b_crossover_n,
         },
+        "dynamic_transition_updates": dynamic_rows_to_json(&dynamic_rows),
         "controls": controls_json,
     })
 }
@@ -1704,12 +2675,13 @@ fn main() {
     } else {
         let sum = &report["summary"];
         println!(
-            "HYP-B1 / Finding B-4 behavioral quotient benchmark: ok={} zero_alloc={} oracle_agree={} crossover_n={} edit_crossover_n={}",
+            "HYP-B1 / Finding B-4 behavioral quotient benchmark: ok={} zero_alloc={} oracle_agree={} crossover_n={} edit_crossover_n={} dynamic_crossover_n={}",
             report["ok"],
             sum["all_zero_alloc"],
             sum["all_oracle_matched"],
             sum["crossover_n"],
             sum["edit_crossover_n"],
+            sum["dynamic_crossover_n"],
         );
         if let Some(arr) = report["scaling_grid"].as_array() {
             for r in arr {
@@ -1756,6 +2728,23 @@ fn main() {
                         r["hopcroft_allocs"],
                     );
                 }
+            }
+        }
+        if let Some(arr) = report["dynamic_transition_updates"].as_array() {
+            for r in arr {
+                println!(
+                    "  dyn   N={:<4} upd={} tiers=({},{},{}) dyn_ops={:<7} hop_ops={:<9} ratio_bps={:<5} max_alloc={} oracle={}",
+                    r["n"],
+                    r["updates"],
+                    r["tier0_count"],
+                    r["tier1_count"],
+                    r["tier2_count"],
+                    r["dyn_ops_total"],
+                    r["scratch_hopcroft_ops_total"],
+                    r["ratio_bps"],
+                    r["dyn_max_allocs"],
+                    r["all_oracle_matched"],
+                );
             }
         }
         if let Some(arr) = report["controls"].as_array() {
@@ -1899,5 +2888,113 @@ mod tests {
         assert!(repaired2);
         assert_eq!(new_k2, 2);
         assert!(partitions_equivalent(&stale_k, &[0, 0, 1, 1]));
+    }
+
+    #[test]
+    fn dynamic_hopcroft_randomized_edit_and_readout_fuzz_matches_kernel() {
+        let mut seed = 0x517c_c1b7_2722_0a95u64;
+        let mut next_u64 = || {
+            seed ^= seed << 13;
+            seed ^= seed >> 7;
+            seed ^= seed << 17;
+            seed
+        };
+
+        let mut saw_tier0 = false;
+        let mut saw_tier1 = false;
+        let mut saw_tier2 = false;
+
+        // 1. Randomized mixed transition + observation edits across varied sizes & contexts (`c = 0..=4`).
+        let mut dyn_ws = DynamicHopcroftWorkspace::with_capacity(40, 4);
+        let mut hop_ws = HopcroftWorkspace::with_capacity(40, 4, 40);
+
+        for trial in 0..24 {
+            let n = 4 + (trial % 25);
+            let c = trial % 5; // includes c = 0 edge case!
+            let mut obs: Vec<u64> = (0..n).map(|_| next_u64() % 3).collect();
+            let mut act: Vec<Vec<usize>> = (0..c)
+                .map(|_| (0..n).map(|_| (next_u64() as usize) % n).collect())
+                .collect();
+
+            let (init_k, _) = dyn_ws.init_from_moore(&act, &obs);
+            let init_moore = Moore::new(act.clone(), obs.clone()).expect("valid initial");
+            let (init_kernel, init_kernel_k, _) = kernel_partition_and_count(&init_moore);
+            assert_eq!(init_k, init_kernel_k);
+            assert!(partitions_equivalent(dyn_ws.classes(), &init_kernel));
+
+            for step in 0..48 {
+                let (tier, dyn_k, _) = if c == 0 || (step % 5 == 0) {
+                    let u = (next_u64() as usize) % n;
+                    let new_obs = next_u64() % 4;
+                    obs[u] = new_obs;
+                    dyn_ws.update_observation(u, new_obs)
+                } else {
+                    let u = (next_u64() as usize) % n;
+                    let ctx0 = (next_u64() as usize) % c;
+                    let new_tgt = (next_u64() as usize) % n;
+                    act[ctx0][u] = new_tgt;
+                    dyn_ws.update_transition(u, ctx0, new_tgt)
+                };
+
+                match tier {
+                    DynamicUpdateTier::WithinClassO1 => saw_tier0 = true,
+                    DynamicUpdateTier::AcyclicConeSig => saw_tier1 = true,
+                    DynamicUpdateTier::ReducedSuperNodeHopcroft => saw_tier2 = true,
+                }
+
+                let m = Moore::new(act.clone(), obs.clone()).expect("valid updated");
+                let (k_part, k_classes, _) = kernel_partition_and_count(&m);
+                let (h_classes, _) = hop_ws.refine_prefix_in_place(n, c, &act, &obs);
+
+                assert_eq!(
+                    dyn_k, k_classes,
+                    "trial={trial} step={step} tier={tier:?}: k mismatch"
+                );
+                assert_eq!(h_classes, k_classes);
+                assert!(
+                    partitions_equivalent(dyn_ws.classes(), &k_part),
+                    "trial={trial} step={step} tier={tier:?}: classes mismatch"
+                );
+                assert!(
+                    partitions_equivalent(dyn_ws.canonical_classes(), &k_part),
+                    "trial={trial} step={step}: canonical_classes mismatch"
+                );
+            }
+        }
+
+        // 2. Explicit DAG cone vs self-loop cycle discrimination (`n = 6, c = 2`):
+        // Acyclic chain 0 -> 1 -> 2 -> 3 (self-loop ONLY at disconnected node 5), update at 2 -> Tier 1;
+        // then add self-loop at 2 -> Tier 2.
+        let mut obs_dag = vec![0, 0, 0, 1, 2, 0];
+        let mut act_dag = vec![vec![1, 2, 3, 3, 4, 5], vec![1, 2, 3, 3, 4, 5]];
+        let mut ws_small = DynamicHopcroftWorkspace::with_capacity(6, 2);
+        let _ = ws_small.init_from_moore(&act_dag, &obs_dag);
+        act_dag[0][2] = 4;
+        let (t1, k1, _) = ws_small.update_transition(2, 0, 4);
+        assert_eq!(t1, DynamicUpdateTier::AcyclicConeSig);
+        assert!(partitions_equivalent(
+            ws_small.classes(),
+            &kernel_partition_and_count(&Moore::new(act_dag.clone(), obs_dag.clone()).unwrap()).0
+        ));
+        assert_eq!(k1, ws_small.num_classes());
+
+        act_dag[1][2] = 2;
+        let (t2, k2, _) = ws_small.update_transition(2, 1, 2);
+        assert_eq!(t2, DynamicUpdateTier::ReducedSuperNodeHopcroft);
+        assert!(partitions_equivalent(
+            ws_small.classes(),
+            &kernel_partition_and_count(&Moore::new(act_dag.clone(), obs_dag.clone()).unwrap()).0
+        ));
+        assert_eq!(k2, ws_small.num_classes());
+
+        // Observation change merging a singleton into an existing class.
+        obs_dag[4] = 1;
+        let (_, k3, _) = ws_small.update_observation(4, 1);
+        assert_eq!(
+            k3,
+            kernel_partition_and_count(&Moore::new(act_dag, obs_dag).unwrap()).1
+        );
+
+        assert!(saw_tier0 && saw_tier1 && saw_tier2);
     }
 }
