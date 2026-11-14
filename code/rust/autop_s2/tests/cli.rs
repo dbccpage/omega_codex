@@ -142,4 +142,31 @@ fn cli_evaluation_two_fixtures_and_explicit_replay() {
     let v: serde_json::Value = serde_json::from_slice(&r.stdout).unwrap();
     assert_eq!(v["body"]["outcome"]["value"]["count"], 3);
     assert_eq!(v["body"]["outcome"]["value"]["sum"], 2);
+    let pure_saved = dir.join("ordinary-receipt.json");
+    let r = run(&[
+        "eval",
+        text(&pure),
+        "stats",
+        text(&data),
+        "--request",
+        "21",
+        "--out",
+        text(&pure_saved),
+    ]);
+    assert!(r.status.success(), "{}", String::from_utf8_lossy(&r.stderr));
+    let r = run(&[
+        "replay-fixture",
+        text(&pure),
+        "stats",
+        text(&data),
+        "--fixture",
+        text(&zero),
+        "--request",
+        "21",
+        "--receipt",
+        text(&pure_saved),
+    ]);
+    assert!(r.status.success(), "{}", String::from_utf8_lossy(&r.stderr));
+    let replay: serde_json::Value = serde_json::from_slice(&r.stdout).unwrap();
+    assert_eq!(replay["verification"], "EvaluationReplayed");
 }

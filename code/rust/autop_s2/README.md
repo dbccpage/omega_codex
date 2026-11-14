@@ -154,6 +154,9 @@ copies, candidate join pairs, input scanning, ordinary-value serialization,
 and generated S1 bytes. A compilation charge of source bytes + tokens + visited
 type/check nodes is capped independently and included in each invocation.
 AST depth is checked during construction, including left-associative chains.
+Every inferred type, including anonymous records and local bindings, has the
+same depth/100,000-expanded-node bound as declared types. Recursive purity
+checks consume compilation fuel; type-checking stops retain the work ledger.
 JSON size/depth/node bounds are checked before constructing its tree.
 An overlong wire array is refused by the bounded JSON reader before it becomes
 a typed relation; an oversized materialized query result returns `Stopped`.
@@ -187,3 +190,8 @@ lowered executions plus 120 outside-domain residuals. The separate required
 S1 gate retains its Rust/Lean comparison. `lake build` checks the pinned
 existing mathematics; this slice adds **no new Lean theorem or axiom**.
 The general S2 typing/preservation/lowering proof is still a later slice.
+
+The [PR #107 review report](../../../research/products/2026-11-13_omega_products/s2/review/REPORT.md)
+records the saved ordinary-receipt decoder repair and compiler resource fixes.
+The original S2 evidence remains unchanged at its recorded contract digest;
+the review directory contains fresh evidence for the updated contract.

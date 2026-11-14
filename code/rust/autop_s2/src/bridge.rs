@@ -177,7 +177,7 @@ pub struct ReceiptBody {
     pub work: Work,
     pub outcome: RunOutcome,
 }
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, Serialize)]
 #[serde(tag = "kind", deny_unknown_fields)]
 pub enum RunOutcome {
     Evaluated {
@@ -187,6 +187,79 @@ pub enum RunOutcome {
         lowered_source: String,
         record: s1::Record,
     },
+}
+
+// Serde's derived internally-tagged enum decoder buffers fields into Content,
+// which cannot deserialize RawValue. Read the map directly from the JSON
+// deserializer instead, retaining raw value bytes and strict variant fields.
+impl<'de> Deserialize<'de> for RunOutcome {
+    fn deserialize<D: serde::Deserializer<'de>>(d: D) -> std::result::Result<Self, D::Error> {
+        struct OutcomeVisitor;
+        impl<'de> serde::de::Visitor<'de> for OutcomeVisitor {
+            type Value = RunOutcome;
+            fn expecting(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+                f.write_str("an Evaluated or C5 outcome")
+            }
+            fn visit_map<A: serde::de::MapAccess<'de>>(
+                self,
+                mut map: A,
+            ) -> std::result::Result<Self::Value, A::Error> {
+                use serde::de::Error;
+                let (mut kind, mut value, mut source, mut record) = (None, None, None, None);
+                while let Some(key) = map.next_key::<String>()? {
+                    match key.as_str() {
+                        "kind" => {
+                            if kind.is_some() {
+                                return Err(A::Error::duplicate_field("kind"));
+                            }
+                            kind = Some(map.next_value::<String>()?);
+                        }
+                        "value" => {
+                            if value.is_some() {
+                                return Err(A::Error::duplicate_field("value"));
+                            }
+                            value = Some(map.next_value::<Box<RawValue>>()?);
+                        }
+                        "lowered_source" => {
+                            if source.is_some() {
+                                return Err(A::Error::duplicate_field("lowered_source"));
+                            }
+                            source = Some(map.next_value::<String>()?);
+                        }
+                        "record" => {
+                            if record.is_some() {
+                                return Err(A::Error::duplicate_field("record"));
+                            }
+                            record = Some(map.next_value::<s1::Record>()?);
+                        }
+                        _ => {
+                            return Err(A::Error::unknown_field(
+                                &key,
+                                &["kind", "value", "lowered_source", "record"],
+                            ))
+                        }
+                    }
+                }
+                match kind.as_deref() {
+                    Some("Evaluated") if source.is_none() && record.is_none() => {
+                        Ok(RunOutcome::Evaluated {
+                            value: value.ok_or_else(|| A::Error::missing_field("value"))?,
+                        })
+                    }
+                    Some("C5") if value.is_none() => Ok(RunOutcome::C5 {
+                        lowered_source: source
+                            .ok_or_else(|| A::Error::missing_field("lowered_source"))?,
+                        record: record.ok_or_else(|| A::Error::missing_field("record"))?,
+                    }),
+                    None => Err(A::Error::missing_field("kind")),
+                    _ => Err(A::Error::custom(
+                        "unknown outcome kind or fields from a different variant",
+                    )),
+                }
+            }
+        }
+        d.deserialize_map(OutcomeVisitor)
+    }
 }
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
 pub enum Verification {

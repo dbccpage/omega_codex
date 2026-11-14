@@ -88,13 +88,21 @@ pub(crate) fn require(a: &Ty, b: &Ty, m: &mut Meter) -> Result<()> {
         Err(Problem::compile("incompatible types or headings"))
     }
 }
-fn pure(t: &Ty) -> bool {
-    match &**t {
+fn pure(t: &Ty, m: &mut Meter) -> Result<bool> {
+    m.charge(1)?;
+    Ok(match &**t {
         Kind::Cap | Kind::Outcome => false,
-        Kind::Option(t) | Kind::Rel(t, _) => pure(t),
-        Kind::Record { fields, .. } => fields.values().all(pure),
+        Kind::Option(t) | Kind::Rel(t, _) => pure(t, m)?,
+        Kind::Record { fields, .. } => {
+            for t in fields.values() {
+                if !pure(t, m)? {
+                    return Ok(false);
+                }
+            }
+            true
+        }
         _ => true,
-    }
+    })
 }
 fn schema_size(t: &Ty, depth: usize, m: &mut Meter) -> Result<u64> {
     m.charge(1)?;
@@ -113,6 +121,9 @@ fn schema_size(t: &Ty, depth: usize, m: &mut Meter) -> Result<u64> {
             }
         }
         _ => (),
+    }
+    if size > MAX_NODES {
+        return Err(Problem::compile("expanded schema limit"));
     }
     Ok(size)
 }
@@ -143,7 +154,7 @@ impl Resolver<'_> {
                 }
                 "Option" | "Relation" => {
                     let t = self.resolve(a, depth + 1, m)?;
-                    if !pure(&t) {
+                    if !pure(&t, m)? {
                         return Err(Problem::compile("capability cannot occur inside a value"));
                     }
                     if n == "Relation" {
@@ -180,7 +191,7 @@ impl Resolver<'_> {
                 let mut fs = BTreeMap::new();
                 for (k, t) in fields {
                     let t = self.resolve(&t, depth + 1, m)?;
-                    if !pure(&t) {
+                    if !pure(&t, m)? {
                         return Err(Problem::compile(
                             "record cannot contain a capability or outcome",
                         ));
@@ -256,6 +267,13 @@ struct Checker<'a, 'b> {
 type Env = BTreeMap<String, Ty>;
 impl Checker<'_, '_> {
     fn infer(&mut self, e: &mut Expr, env: &Env) -> Result<Ty> {
+        let t = self.infer_inner(e, env)?;
+        // Inferred anonymous records and let-bound types need the same bounds
+        // as declarations. Sharing a type DAG must not hide its expansion.
+        schema_size(&t, 0, self.m)?;
+        Ok(t)
+    }
+    fn infer_inner(&mut self, e: &mut Expr, env: &Env) -> Result<Ty> {
         self.m.charge(1)?;
         let boolt = Rc::new(Kind::Bool);
         let nat = Rc::new(Kind::Nat);
@@ -267,7 +285,7 @@ impl Checker<'_, '_> {
                     .get(n)
                     .cloned()
                     .ok_or_else(|| Problem::compile(format!("unknown value {n}")))?;
-                if !pure(&t) {
+                if !pure(&t, self.m)? {
                     return Err(Problem::compile(
                         "host effect token may appear only in the terminal action slot",
                     ));
@@ -277,7 +295,7 @@ impl Checker<'_, '_> {
             Expr::Enum(n, _) => Ok(self.resolver.cache[n].clone()),
             Expr::None(t) => {
                 let t = self.resolver.resolve(t, 0, self.m)?;
-                if !pure(&t) {
+                if !pure(&t, self.m)? {
                     return Err(Problem::compile("Option cannot contain an effect type"));
                 }
                 Ok(Rc::new(Kind::Option(t)))
@@ -386,7 +404,7 @@ impl Checker<'_, '_> {
                         Ok(boolt)
                     }
                     "==" | "!=" => {
-                        if !pure(&a) {
+                        if !pure(&a, self.m)? {
                             return Err(Problem::compile("effects are not comparable"));
                         }
                         Ok(boolt)
@@ -427,7 +445,7 @@ impl Checker<'_, '_> {
                         Ok(Rc::new(if n == "bits4" { Kind::Bits } else { Kind::Mask }))
                     }
                     "some" => {
-                        if ts.len() != 1 || !pure(&ts[0]) {
+                        if ts.len() != 1 || !pure(&ts[0], self.m)? {
                             return Err(Problem::compile("some takes one ordinary value"));
                         }
                         Ok(Rc::new(Kind::Option(ts[0].clone())))
@@ -583,8 +601,15 @@ fn field_owner(e: &Expr) -> Option<&str> {
 }
 
 pub fn compile(source: &str) -> Result<Module> {
-    let mut ast = parse(source)?;
+    let ast = parse(source)?;
     let mut m = Meter::new(MAX_STEPS)?;
+    compile_ast(source, ast, &mut m).map_err(|mut e| {
+        e.work = m.work;
+        e
+    })
+}
+
+fn compile_ast(source: &str, mut ast: Ast, m: &mut Meter) -> Result<Module> {
     m.charge(source.len() as u64 + ast.tokens)?;
     let mut cache = BTreeMap::new();
     for (n, k) in [
@@ -654,7 +679,7 @@ pub fn compile(source: &str) -> Result<Module> {
         active: BTreeSet::new(),
     };
     for n in ast.types.keys() {
-        r.resolve(&TypeExpr(n.clone(), None), 0, &mut m)?;
+        r.resolve(&TypeExpr(n.clone(), None), 0, m)?;
     }
     let mut sigs = BTreeMap::new();
     for (n, f) in &ast.functions {
@@ -663,18 +688,26 @@ pub fn compile(source: &str) -> Result<Module> {
         }
         let mut params = vec![];
         for (n, t) in &f.params {
-            let t = r.resolve(t, 0, &mut m)?;
-            schema_size(&t, 0, &mut m)?;
+            let t = r.resolve(t, 0, m)?;
+            schema_size(&t, 0, m)?;
             params.push((n.clone(), t));
         }
-        let output = r.resolve(&f.output, 0, &mut m)?;
-        schema_size(&output, 0, &mut m)?;
-        if f.effects.is_none() && (params.iter().any(|(_, t)| !pure(t)) || !pure(&output)) {
-            return Err(Problem::compile("pure signatures cannot contain effects"));
+        let output = r.resolve(&f.output, 0, m)?;
+        schema_size(&output, 0, m)?;
+        if f.effects.is_none() {
+            for t in params
+                .iter()
+                .map(|(_, t)| t)
+                .chain(std::iter::once(&output))
+            {
+                if !pure(t, m)? {
+                    return Err(Problem::compile("pure signatures cannot contain effects"));
+                }
+            }
         }
         if let Some(receiver) = &f.receiver {
             if !matches!(
-                &*r.resolve(&TypeExpr(receiver.clone(), None), 0, &mut m)?,
+                &*r.resolve(&TypeExpr(receiver.clone(), None), 0, m)?,
                 Kind::Record { .. }
             ) {
                 return Err(Problem::compile("receiver must be record/entity"));
@@ -696,7 +729,7 @@ pub fn compile(source: &str) -> Result<Module> {
         let mut checker = Checker {
             resolver: &mut r,
             sigs: &sigs,
-            m: &mut m,
+            m,
             calls: BTreeSet::new(),
         };
         if let Some((cap, budget)) = &sig.effects {
@@ -772,14 +805,7 @@ pub fn compile(source: &str) -> Result<Module> {
         Ok(())
     }
     for n in edges.keys() {
-        visit(
-            n,
-            &edges,
-            &mut BTreeSet::new(),
-            &mut BTreeSet::new(),
-            0,
-            &mut m,
-        )?;
+        visit(n, &edges, &mut BTreeSet::new(), &mut BTreeSet::new(), 0, m)?;
     }
     Ok(Module {
         source_hash: omega_autop_s1::digest(source.as_bytes()),
