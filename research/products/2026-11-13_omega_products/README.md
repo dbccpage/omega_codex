@@ -1,5 +1,13 @@
 # Four Omega Codex products, one shared experiment
 
+**Current scope, 2026-11-14:** this product exploration is stopped and retained
+as planning reference. The user's priority is Omega Engine and understanding
+what Codex's theoretical models can support. The [planning home](../../../plans/omega_products/README.md)
+records that decision and the parked S5 proposal. There is no active compiler,
+hardware or S5 build programme and no scheduled physical restart. The dated
+proposal and subsequent evidence below are preserved; their original next-step
+language is not current authorization.
+
 Design record, 2026-11-13. This is the requested product map and proposal, not an implemented reconstruction slice. The source revisions, evidence boundaries, and checked declarations are in [PROVENANCE.md](PROVENANCE.md). The four legacy roots were inspected read-only; nothing was imported or removed.
 
 Subsequent agreed work: [S1 implementation and verification](s1/REPORT.md) records
