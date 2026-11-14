@@ -2946,7 +2946,18 @@
           "blob": "cfb2a3472e6ed3c1129deaf4be9c4ce278290b57",
           "line": 52
         }
-      ]
+      ],
+      "planar_replay": {
+        "evidence_tag": "ran",
+        "report_anchor": "operad-export-through-decoding-and-planar-substitution",
+        "archive_vectors_per_build": 251,
+        "matrix_cases_per_build": 3000,
+        "matrix_builds": 3,
+        "workflow_port_cases_per_anomalon_build": 4,
+        "catalogue_members": 48,
+        "catalogue_only_names": 38,
+        "scope": "The pinned planar module, selected foundation modules, and workflow adapter functions were compiled in isolated workspaces."
+      }
     },
     "host_receipt_boundary_review": {
       "status": "OPEN",
