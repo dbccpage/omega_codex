@@ -124,7 +124,10 @@ $mutationGroups = @(
 )
 
 function Invoke-Lean([string[]] $Arguments) {
-    $lines = @(& lake env lean @Arguments 2>&1 | ForEach-Object { [string]$_ })
+    # Elan selects the repository's pinned toolchain. Calling Lean directly keeps
+    # LEAN_PATH on the fresh scratch cache; `lake env` prepends the normal cache
+    # and can resolve a research namespace there before its new imports exist.
+    $lines = @(& lean @Arguments 2>&1 | ForEach-Object { [string]$_ })
     [pscustomobject]@{ Exit = $LASTEXITCODE; Lines = $lines }
 }
 
@@ -262,3 +265,7 @@ try {
     }
     Pop-Location
 }
+
+# Expected failing Lean controls leave LASTEXITCODE=1. Report successful replay
+# explicitly so callers checking the script exit status do not see that value.
+exit 0

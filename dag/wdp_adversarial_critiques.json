@@ -4356,6 +4356,15 @@
       "missing_e2e": "End-to-End: Complete F2 claim import and remote-main integration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs."
     },
+    "DER-9124": {
+      "soundness": "Author review only; no independent reviewer asserted. All field and order instance laws are supplied by checked proof terms using the existing Q quotient. Every theorem and all six instances exclude classical choice and sorry.",
+      "prose_vs_code": "This is the inhabited rational host only. It does not construct real numbers or establish the later F2 calculus claim. Zero inverse is the explicitly checked total-field convention.",
+      "boundaries_assumptions": "Lean Int/Nat and quotient are supplied by the host. Exact finite comparison is separate from arbitrary-Q theorem proofs; scaled representatives test quotient identity.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs.",
+      "missing_integration": "Integration: Connect the ordered-field support and this concrete host in the later epsilon-delta calculus derivation.",
+      "missing_e2e": "End-to-End: Complete F2 import and remote-main integration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs."
+    },
     "DER-372": {
       "soundness": "The first-field and all-match characterizations cover arbitrary bindings in the model.",
       "prose_vs_code": "The Rust mirror exhausts two equality classes per checker, task and command, with four optional source values.",
@@ -21771,6 +21780,38 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs."
+      ]
+    },
+    "DER-9124": {
+      "id": "DER-9124",
+      "code": "CONSTRUCTIVE-RATIONAL-ORDERED-FIELD-HOST",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Constructive rational host: existing quotient with checked field and order instances",
+      "review_provenance": "Implementation author; no independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 11,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs."
+      ],
+      "missing_integration_tests": [
+        "The later calculus and activation-score derivations must connect this host to the F2 claim."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete F2 import and remote-main integration remain pending."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs."
       ]
     },
     "DER-372": {

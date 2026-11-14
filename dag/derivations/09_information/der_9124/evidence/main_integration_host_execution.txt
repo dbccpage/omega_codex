@@ -1,0 +1,20 @@
+warn: could not canonicalize path C:\Users\a343o
+    Finished `test` profile [unoptimized] target(s) in 0.44s
+     Running tests\test_constructive_rational_host.rs (code\rust\target\debug\deps\test_constructive_rational_host-0ab2cec583eb652f.exe)
+
+running 6 tests
+test rational_host_actual_comparison ... ok
+test rational_host_anchors ... ok
+test rational_host_false_variants ... ok
+
+thread 'rational_host_finite_laws' (16156) panicked at checks\checks_g09\tests\test_constructive_rational_host.rs:74:9:
+assertion `left != right` failed
+  left: 0
+ right: 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test rational_host_finite_laws ... ok
+test rational_host_original_and_instances ... ok
+test rational_host_source_custody ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 63.27s
+

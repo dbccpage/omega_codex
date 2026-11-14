@@ -123,7 +123,7 @@ The benchmark review now records the [miniF2F template census and H3 sensitivity
 
 ## Woland binding diagnostics
 
-[DER-372](atlas_claim_ledger.md#der-372) proves the first mismatch and all-match rules for acceptance and receipt bindings. Lean and Rust receipts accompany the derivation. The Atlas and ledger cover 563 nodes.
+[DER-372](atlas_claim_ledger.md#der-372) proves the first mismatch and all-match rules for acceptance and receipt bindings. Lean and Rust receipts accompany the derivation. The Atlas and ledger cover 564 nodes.
 
 ## Papers and DOI inventory
 
@@ -411,3 +411,11 @@ Recorded the [open F1 assessment](../dag/derivations/archive_review/lggr_volume_
 ## 2026-11-14 · F2 ordered-field prerequisite
 
 Added [DER-9123](../dag/derivations/09_information/der_9123_constructive_ordered_field.md), a generic supplied-host algebra module with 22 Lean theorems, six audited instances and exact rational Rust checks. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG and Outside models and analysis band. This prerequisite does not complete F2. Published artifacts and all LGGR files remain unchanged.
+
+## 2026-11-14 · F2 rational-host prerequisite
+
+Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md), reusing the unchanged current Omega rational quotient and proof terms through standard field/order instances. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG, source custody and exact executable comparison. F2 remains incomplete; published artifacts and all LGGR files remain preserved.
+
+### 2026-11-14 — DER-9124 refreshed main integration
+
+[DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md) is reconciled with main ba44810daa849e9c32de46ef3c2d0817cbcabc9a. Original host proof and execution evidence are preserved; current integration gates have a separate record and separate S3/S4 receipts. F2 remains incomplete and no deletion is enabled.
