@@ -319,6 +319,13 @@
     "definition_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:19"
     ],
+    "tfq_alias_scope_review": {
+      "evidence_tag": "ran",
+      "report_anchor": "section-level-review-of-tfq-markdown-aliases",
+      "shared_scope": "A validity split in a declared Boolean report fiber forbids a correct total Boolean report-only decision.",
+      "positive_scope": "Codex needs a supplied section for the cited all-report decider. The TFQ history construction factors on the realized image.",
+      "authorization_coverage": "Archived and live TFQ Core and Externality necessity checks were replayed. A correct decoder requires separate evidence of a grant before it can support permission."
+    },
     "hypotheses": [
       "Supplied carrier X, report p, target q and section sec with p(sec a) = a.1. Separate decidability premises for the two collision lemmas."
     ]

@@ -40,6 +40,8 @@ The source review classifies all 3,360 indexed cross-language candidate blob pai
 
 [The pointed initiality crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pointed-initiality-and-tfq-claim-aliases) links DER-102, the Genesis source and TFQ-0455. The entry records the exact morphism and Rust check, the Lean toolchain axiom results and the three paper aliases.
 
+[The TFQ Markdown alias review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#section-level-review-of-tfq-markdown-aliases) records the source and target statement, supplementary obligations, and scoped Lean replay for the reviewed authorization declarations. The ownership inventory carries all twelve previously unresolved links.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
