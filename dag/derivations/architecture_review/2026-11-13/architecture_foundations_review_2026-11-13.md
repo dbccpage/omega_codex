@@ -1469,6 +1469,53 @@ pub const fn gcd_u128(mut a: u128, mut b: u128) -> u128 {
 
 </details>
 
+### Source-revision crosswalk for information and learning
+
+[ran] Searched the seven pinned Git trees for full hexadecimal revisions in source-like lines of tracked Lean and Rust files. After excluding path segments named vendor, atlas, frozen, archived, archive and historical, 115 occurrences in 100 files named 14 hash strings. One hundred thirteen occurrences were in Codex. The other two were in Genesis and TFQ. Thirteen strings resolved to local commits in the seven source repositories. This scan seeds candidates. It does not enumerate sources named by short hashes or paths, or independently written statements without provenance. Three cases below have source and conclusion checks. The prior lexical queue is unchanged.
+
+[read] **DER-152.** The Institutions result works over finite sets with equality instances. Codex proves the same form of feasibility equivalence over lists and a supplied terminal predicate. Both source and reconstruction use the same four-world, three-query table. In the Codex fixture, minimum worst-case adaptive depth is two and minimum fixed-panel length is three. Equality-free list beliefs admit repeated worlds, so importing a set predicate requires specifying how it reads list representations. [ran] Lean elaborated the feasibility equivalence and both minima with propext and Quot.sound. [Source equivalence](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean#L33) [Source fixture](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py#L49) [Codex equivalence](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/AdaptiveQueryBudget.lean#L115) [Rust controls](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/adaptive_query_budget.rs#L121) [DAG entry](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L27634)
+
+[read] **DER-101.** The four-state ballot fixture jointly determines XOR from parity and half. Constant abstention loses the information and injective bit-flip ballots preserve it. The Codex proof uses the reconstructed joint-signature determination machinery. [ran] The two pinned Codex ballot declarations elaborated without axioms. [inferred] An authorization claim for Woland still needs a mandate. The fixture supports keeping information loss separate from the authority of the resulting decision. [Genesis ballot loss](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/institution_forces/lean/ResearchInstitutionForces/Ballot.lean#L165) [Codex ballot loss](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/FamilyKnowledge.lean#L773) [Injective control](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/FamilyKnowledge.lean#L781) [Rust fixture module](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/family_knowledge.rs#L1) [DAG entry](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L23893)
+
+[read] **DER-154.** The Institutions theorem excludes infinite admissible improvement over a complete finite report carrier. The Codex finite-prefix statement assumes a supplied transitive, irreflexive relation grounded in reports below n. If each improvement also lowers a natural budget, at least one step in the prefix of length min(n, B(0)+1) fails. [ran] Lean elaborated the finite-carrier and charged bounds and the grounding countermodel with propext and Quot.sound. [inferred] A learning-policy argument for Woland would need to state its dominance relation, prove report grounding and establish per-improvement charging. This is a conditional horizon argument. [Institutions theorem](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean#L491) [Codex charged bound](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ReportGroundedImprovement.lean#L217) [Grounding countermodel](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ReportGroundedImprovement.lean#L265) [Rust horizon controls](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/report_grounded_improvement.rs#L128) [DAG entry](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L27758)
+
+[ran] The three Institutions source files match their cited historical blobs at the architecture pin. Lean 4.33.0 elaborated the eight Codex declarations. Rust 1.99.0 passed all 17 tests in the three pinned modules. This run checks the Codex side of the crosswalk. The Institutions and Genesis comparisons in this batch use exact source reads.
+
+<details>
+<summary>Lean axiom probe and Rust test commands</summary>
+
+[ran] Export the pinned Codex modules preserving Lean import paths. Put the scratch directory on LEAN_PATH. Run `lean +leanprover/lean4:v4.33.0 -o MODULE.olean MODULE.lean` in dependency order for the eight sources listed below, then `lean +leanprover/lean4:v4.33.0 LineageProbe.lean`. The final run exited zero. An earlier attempt stopped at the missing TorsorAndOperations import.
+
+```text
+WitnessedDifference/AdaptiveQueryBudget.lean
+WitnessedDifference/FamilyKnowledge.lean
+PrimitiveDifference.lean
+MirrorNonIdentification.lean
+TorsorAndOperations.lean
+ZeroEquivalence.lean
+ProfilePreorderAndGenerator.lean
+ReportGroundedImprovement.lean
+```
+
+```lean
+import WitnessedDifference.AdaptiveQueryBudget
+import WitnessedDifference.FamilyKnowledge
+import ReportGroundedImprovement
+
+#print axioms WitnessedDifference.AdaptiveQueryBudget.possible_iff_bounded_plan
+#print axioms WitnessedDifference.AdaptiveQueryBudget.adaptive_minimum_two
+#print axioms WitnessedDifference.AdaptiveQueryBudget.fixed_panel_minimum_three
+#print axioms WitnessedDifference.FamilyKnowledge.ballot_loses_exceeding
+#print axioms WitnessedDifference.FamilyKnowledge.injective_ballot_keeps
+#print axioms OmegaCodex.ReportGroundedImprovement.finite_carrier_bound
+#print axioms OmegaCodex.ReportGroundedImprovement.charged_horizon
+#print axioms OmegaCodex.ReportGroundedImprovement.grounding_necessary
+```
+
+[ran] Place adaptive_query_budget.rs, family_knowledge.rs and report_grounded_improvement.rs beside a scratch lineage.rs that declares each as a module. Run `rustc --edition=2021 --test -A dead_code lineage.rs -o lineage.exe` and `lineage.exe`. Both commands exited zero.
+
+</details>
+
 ## Appendix B. Mathematical spine
 
 [read] The sealed Genesis experiment fixes its authorized source order. Codex distinguishes the opaque `<>` inscription, the admitted relation witness, a structural obstruction and a performed witness. S0 supplies host logic, equality and representation. S1 supplies an off-diagonal pair, S2 symmetry, S3 composition, S4 retention and S5 additive cost where used. Enlarging the carrier, indexing presentations or supplying transition steps are named admissions. Indexed stages, geometry or metric, probability, Hilbert space and an external checker enter only with their stated assumptions. [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) [Codex@368ce91b:docs/research_map.md:7](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/docs/research_map.md#L7) [Codex@368ce91b:lean4/MinimalSeparation.lean:29](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/MinimalSeparation.lean#L29)
@@ -2077,6 +2124,8 @@ fn main() {
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The seven-pin revision search found 115 occurrences in 100 Lean and Rust files under the stated filters. Lean 4.33.0 elaborated eight selected Codex statements and Rust 1.99.0 ran 17 tests. See the [source-revision crosswalk](#source-revision-crosswalk-for-information-and-learning).
 
 - [ran] Rust 1.99.0 passed two tests of the pinned WAL methods, including 5,460 comparisons and a missing-state collision control. See the [replay and coverage argument](#recorded-rows-and-domain-coverage).
 
