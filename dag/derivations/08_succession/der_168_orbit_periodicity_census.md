@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.PrefixThreads"
 lean_file: "lean4/WitnessedDifference/PrefixThreads.lean"
-receipt: "docs/wdp_prefix_threads_verification.json"
+receipt: "dag/derivations/08_succession/lean_receipts/wdp_prefix_threads_verification.json"
 parents:
   - "DER-126"
   - "OWE-01"
@@ -80,7 +80,7 @@ check; the `n - 1` claim is refused.
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.PrefixThreads` in `lean4/WitnessedDifference/PrefixThreads.lean`, receipt `docs/wdp_prefix_threads_verification.json`: 43 theorems, axiom tally Quot.sound, propext: 32; none: 10; propext: 1. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.PrefixThreads` in `lean4/WitnessedDifference/PrefixThreads.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_prefix_threads_verification.json`: 43 theorems, axiom tally Quot.sound, propext: 32; none: 10; propext: 1. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 This node binds 4 of the 43 theorems of that receipt (the module belongs to another node; see the edges). Every name below was checked against a `theorem` declaration in the source file:
 

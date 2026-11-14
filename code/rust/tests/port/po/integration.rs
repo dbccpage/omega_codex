@@ -104,15 +104,15 @@ fn tetrahedron_degree2_zero_duality_gap() {
 #[test]
 fn existing_receipts_replay() {
     let root = repo_root();
-    let mut files: Vec<PathBuf> = fs::read_dir(root.join("docs"))
-        .unwrap()
-        .filter_map(|e| e.ok().map(|e| e.path()))
-        .filter(|p| {
-            let n = p.file_name().unwrap().to_string_lossy();
-            n.ends_with("_verification.json") && n != "rust_kernels_verification.json"
-        })
+    use omega_codex_kernels::po::receipts::{parse_json, Json};
+    let registry = parse_json(&fs::read_to_string(root.join("docs/lean_receipt_modules.json")).unwrap()).unwrap();
+    let Some(Json::Array(modules)) = registry.get("modules") else {
+        panic!("Lean receipt registry must list modules");
+    };
+    let files: Vec<PathBuf> = modules
+        .iter()
+        .map(|module| root.join(module.get("receipt").and_then(Json::as_str).expect("registered receipt path")))
         .collect();
-    files.sort();
     assert!(!files.is_empty());
     let failures: Vec<String> = files
         .iter()

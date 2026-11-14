@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.QuadraticPathSum"
 lean_file: "lean4/WitnessedDifference/QuadraticPathSum.lean"
-receipt: "docs/wdp_quadratic_path_sum_verification.json"
+receipt: "dag/derivations/08_succession/lean_receipts/wdp_quadratic_path_sum_verification.json"
 parents:
   - "OWE-01"
   - "OWE-03"
@@ -72,7 +72,7 @@ Step 5 (fixtures). The carrier laws of the two pair carriers are checked by norm
 | Gaussian integers, four units | `gauss`, `gi`, `gi_turn`, `four_units_no_shift`, `four_units_middle_sum` |
 | Eisenstein integers, three units | `eisenstein`, `ew`, `ew_turn`, `three_units_factor`, `three_units_middle_sum` |
 
-All 18 theorems are in namespace `WitnessedDifference.QuadraticPathSum`; their axioms are within `propext` and `Quot.sound` (receipt `docs/wdp_quadratic_path_sum_verification.json`).
+All 18 theorems are in namespace `WitnessedDifference.QuadraticPathSum`; their axioms are within `propext` and `Quot.sound` (receipt `dag/derivations/08_succession/lean_receipts/wdp_quadratic_path_sum_verification.json`).
 
 ## §4. Admissions and Neighbours
 

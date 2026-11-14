@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PathAction"
 lean_file: "lean4/WitnessedDifference/PathAction.lean"
-receipt: "docs/wdp_path_action_verification.json"
+receipt: "dag/derivations/08_succession/lean_receipts/wdp_path_action_verification.json"
 parents:
   - "OWE-01"
   - "OWE-03"
@@ -68,7 +68,7 @@ Step 4 (the sign). `sign_turn` is decided; `sign_even` is `pow_mul_turn`; `sign_
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.PathAction` in `lean4/WitnessedDifference/PathAction.lean`, receipt `docs/wdp_path_action_verification.json`: 29 theorems on `leanprover/lean4:v4.33.0`, with dependencies within `propext` and `Quot.sound`. The module imports `WitnessedDifference.Succession` only.
+Module `WitnessedDifference.PathAction` in `lean4/WitnessedDifference/PathAction.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_path_action_verification.json`: 29 theorems on `leanprover/lean4:v4.33.0`, with dependencies within `propext` and `Quot.sound`. The module imports `WitnessedDifference.Succession` only.
 
 All 29 theorems of the receipt are bound to this node:
 

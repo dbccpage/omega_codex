@@ -20,7 +20,7 @@ ledger_rows:
   - "N32"
 lean_module: "WitnessedDifference.SeparationNeedsMention"
 lean_file: "lean4/WitnessedDifference/SeparationNeedsMention.lean"
-receipt: "docs/wdp_separation_needs_mention_verification.json"
+receipt: "dag/derivations/06_wdp/lean_receipts/wdp_separation_needs_mention_verification.json"
 lean_theorems:
   - "mem_plug_of_hole"
   - "derivable_inst_unmentioned"
@@ -120,7 +120,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.SeparationNeedsMention`, file `lean4/WitnessedDifference/SeparationNeedsMention.lean`.
 - **Imports**: `WitnessedDifference.RungIso`. No Mathlib.
-- **Receipt**: `docs/wdp_separation_needs_mention_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_separation_needs_mention_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `4b5259143565b5d64e8a1772aac0a13b2d9e724b22b0b5f6bdf58db5c513ab18` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 17 theorems of the module; 17 are bound to this node in the DAG.
 

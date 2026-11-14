@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C05"
 lean_module: "Computation.TuringRewriting"
 lean_file: "lean4/Computation/TuringRewriting.lean"
-receipt: "docs/computation_turing_rewriting_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json"
 parents:
   - "OWE-01"
   - "DER-182"
@@ -34,7 +34,7 @@ In lean4/Computation/TuringRewriting.lean (core-only reconstruction of TFQM@fdf9
 
 ## §2. Lean Correspondence
 
-Module `Computation.TuringRewriting` in `lean4/Computation/TuringRewriting.lean`, receipt `docs/computation_turing_rewriting_verification.json`: 62 theorems, axiom tally Quot.sound, propext: 25; none: 11; propext: 26. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.TuringRewriting` in `lean4/Computation/TuringRewriting.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json`: 62 theorems, axiom tally Quot.sound, propext: 25; none: 11; propext: 26. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

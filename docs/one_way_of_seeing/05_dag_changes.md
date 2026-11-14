@@ -18,7 +18,7 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
   "artifacts": {
     "lean_file": "lean4/OmegaCodex/Core.lean",
     "lean_module": "OmegaCodex.Core",
-    "receipt_json": "docs/omega_codex_core_verification.json",
+    "receipt_json": "dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json",
     "lean_theorems": ["vadd_comm", "vsub_eq_neg_vsub", "vsub_eq_vadd_vneg", "vadd_vzero", "vsub_vzero", "vzero_vadd", "vzero_vsub", "vadd_self", "vsub_self", "vadd_vneg_self", "vadd_vsub_self", "vsub_vadd_vsub", "vadd_vadd_right", "vsub_vadd_right", "vadd_vsub_right", "vsub_vsub_right", "vadd_vadd_vadd", "vsub_vadd_vadd", "vadd_vsub_vsub", "vsub_vsub_vsub", "vsmul_zero_cast", "vsmul_succ", "vsmul_neg", "four_sq", "cost_vzero", "cost_head", "decompose", "disjoint_head_rest", "supported_rest", "weightedCount_congr", "counting_cost_forced", "weight_equal_along_relabeling", "sector_bound", "pairingOn_le_costOn", "pairing_le_countCost", "countCost_e1", "countCost_e2", "countCost_fplus", "countCost_fminus", "probeBound_fplus", "probeBound_fminus", "pr_correlators", "pr_account_reaches_four", "prob4_normalized", "prob4_marginal_left", "prob4_marginal_right", "prob4_nonneg", "basis_defect_four", "comparison_changes_total", "countCost_double", "countCapacity_doubling", "e1_independent_of_fminus", "fminus_not_independent_of_e1", "e1_certificate_family", "fminus_certificate_unique", "nonneg_pairs_self_dual", "nonneg_pair_splits", "axis_of_unit_cost", "signed_permutation_of_counting_invariant", "counting_symmetries_are_signed_permutations", "iabs_of_nonneg", "iabs_third_order_sum_zero"],
     "python_checks": ["scripts/check_omega_codex_seam.py", "tests/test_omega_codex_seam.py", "scripts/check_primitive_difference.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/seam_slices.md", "docs/one_way_of_seeing/03_master_chain.md", "dag/derivations/06_wdp/der_83/evidence/04_module_map.md"]
@@ -41,7 +41,7 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
   "artifacts": {
     "lean_file": "lean4/OmegaCodex/Recovery.lean",
     "lean_module": "OmegaCodex.Recovery",
-    "receipt_json": "docs/omega_codex_recovery_verification.json",
+    "receipt_json": "dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json",
     "lean_theorems": ["int_sq_nonneg", "sq_sum_le_twice", "chsh_sq_le_eight_of_bitClause", "counting_table_violates_bitClause", "all_agree_table_meets_bitClause", "counting_table_capacity_eight", "counting_account_violates_bitClause", "law_of_upper_half", "cap_vzero", "cap_vneg", "cap_double", "pol_symm", "pol_double_right", "pol_add_left", "pol_add_right", "pol_vzero_left", "pol_vneg_left", "pol_smul_nat", "pol_smul_left", "pol_smul_right", "pol_self", "cap_smul_sq", "cap_expand", "le_mul_of_nonneg_of_one_le", "mul_le_neg_of_nonneg_of_le_neg_one", "pol_eq_zero_of_independent", "independent_of_pol_zero", "independent_iff_pol_zero", "reciprocity_of_law", "bit_clause_of_law", "chsh_sq_le_eight_of_law"],
     "python_checks": ["scripts/check_omega_codex_seam.py", "tests/test_omega_codex_seam.py", "scripts/check_primitive_difference.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/seam_slices.md", "docs/one_way_of_seeing/03_master_chain.md"]
@@ -64,7 +64,7 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
   "artifacts": {
     "lean_file": "lean4/OmegaCodex/Bridge.lean",
     "lean_module": "OmegaCodex.Bridge",
-    "receipt_json": "docs/omega_codex_bridge_verification.json",
+    "receipt_json": "dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json",
     "lean_theorems": ["sqrt2_squares_to_two", "conj_involutive", "sqrt2_times", "rt2double_add", "quartic_rival_not_conserved", "conjugate_state_divergence", "conjugate_readout_reverses_order", "cross_identity", "quadratic_readout_conserves", "quadratic_readout_sqrt2_homogeneous", "quadratic_readout_conserves_normalized", "quadratic_readout_is_sqrt2_homogeneous", "conservation_on_grid", "conjugate_sqrt2_homogeneous_on_grid", "quadCapacity_conserves", "quadCapacity_nonneg", "quadCapacity_reciprocity", "countCapacity_violates_law", "polarization_identity", "sum_sq_identity", "gram_pairing_is_polarization", "gram_capacity_conserves", "no_integer_scalar_squares_to_two", "shared_part_has_no_integer_normalizer", "pairing_from_law", "counting_third_order_sum_zero", "indefinite_capacity_conserves", "weak_positivity_does_not_give_pairing", "no_counting_symmetry_mixes_sectors"],
     "python_checks": ["scripts/check_omega_codex_seam.py", "tests/test_omega_codex_seam.py", "scripts/check_primitive_difference.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/seam_slices.md", "docs/one_way_of_seeing/03_master_chain.md", "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md"]
@@ -89,7 +89,7 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
   "artifacts": {
     "lean_file": "lean4/OmegaCodex/Recovery.lean",
     "lean_module": "OmegaCodex.Recovery",
-    "receipt_json": "docs/omega_codex_recovery_verification.json",
+    "receipt_json": "dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json",
     "lean_theorems": ["reciprocity_of_law", "independent_iff_pol_zero"],
     "python_checks": ["scripts/check_omega_codex_seam.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/03_master_chain.md"]
@@ -112,7 +112,7 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
   "artifacts": {
     "lean_file": "lean4/OmegaCodex/Recovery.lean",
     "lean_module": "OmegaCodex.Recovery",
-    "receipt_json": "docs/omega_codex_recovery_verification.json",
+    "receipt_json": "dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json",
     "lean_theorems": ["law_of_upper_half", "bit_clause_of_law", "chsh_sq_le_eight_of_law", "reciprocity_of_law"],
     "python_checks": ["scripts/check_omega_codex_seam.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/03_master_chain.md"]
@@ -135,7 +135,7 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
   "artifacts": {
     "lean_file": "lean4/OmegaCodex/Bridge.lean",
     "lean_module": "OmegaCodex.Bridge",
-    "receipt_json": "docs/omega_codex_bridge_verification.json",
+    "receipt_json": "dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json",
     "lean_theorems": ["quadratic_readout_sqrt2_homogeneous", "quadratic_readout_is_sqrt2_homogeneous", "conjugate_sqrt2_homogeneous_on_grid"],
     "python_checks": ["scripts/check_omega_codex_seam.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/seam_slices.md"]
@@ -201,9 +201,9 @@ Acyclicity (Derived from the list): every new edge goes from an existing node or
 `lean_inventory` gains three entries:
 
 ```json
-{ "module": "OmegaCodex.Core", "source": "lean4/OmegaCodex/Core.lean", "receipt": "docs/omega_codex_core_verification.json", "theorems_checked": 71, "allowed_axioms": ["Quot.sound", "propext"] },
-{ "module": "OmegaCodex.Recovery", "source": "lean4/OmegaCodex/Recovery.lean", "receipt": "docs/omega_codex_recovery_verification.json", "theorems_checked": 34, "allowed_axioms": ["Quot.sound", "propext"] },
-{ "module": "OmegaCodex.Bridge", "source": "lean4/OmegaCodex/Bridge.lean", "receipt": "docs/omega_codex_bridge_verification.json", "theorems_checked": 40, "allowed_axioms": ["Quot.sound", "propext"] }
+{ "module": "OmegaCodex.Core", "source": "lean4/OmegaCodex/Core.lean", "receipt": "dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json", "theorems_checked": 71, "allowed_axioms": ["Quot.sound", "propext"] },
+{ "module": "OmegaCodex.Recovery", "source": "lean4/OmegaCodex/Recovery.lean", "receipt": "dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json", "theorems_checked": 34, "allowed_axioms": ["Quot.sound", "propext"] },
+{ "module": "OmegaCodex.Bridge", "source": "lean4/OmegaCodex/Bridge.lean", "receipt": "dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json", "theorems_checked": 40, "allowed_axioms": ["Quot.sound", "propext"] }
 ```
 
 `admissions_catalog` gains three entries:

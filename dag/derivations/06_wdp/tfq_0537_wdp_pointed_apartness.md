@@ -55,7 +55,7 @@ establishes the third clause separately as `irreflexive_related_implies_distinct
 on any sort. It gives universe-polymorphic non-implications in
 `pointed_relation_independence` using the `PUnit` self-loop and
 `ULift Bool` empty-relation countermodels. The
-[receipt](../../../docs/wdp_pointed_relation_verification.json) records
+[receipt](../../../dag/derivations/06_wdp/lean_receipts/wdp_pointed_relation_verification.json) records
 `propext` for the bundled finite statement and no axioms for the other
 six declarations.
 

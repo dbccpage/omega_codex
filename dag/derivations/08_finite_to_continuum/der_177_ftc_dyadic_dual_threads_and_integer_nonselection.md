@@ -58,7 +58,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: Natural-number residues below `2^n` at each level; `Int` for the integer threads; no 2-adic integers, no topology on Z[1/2]/Z and no circle are constructed.
 
 ### 1.4 Governing Obligation
-Keep the 12 theorems of `FiniteToContinuum.DyadicDualThreads` (`lean4/FiniteToContinuum/DyadicDualThreads.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `docs/ftc_dyadic_dual_threads_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 12 theorems of `FiniteToContinuum.DyadicDualThreads` (`lean4/FiniteToContinuum/DyadicDualThreads.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: The node record and the Lean header do not name one of the four kinds (formal distinction, structural obstruction, operational specification, performed witnessing). Read by content, and this is a reading of this manuscript and not a recorded label: formal distinction (threads and their restriction law) together with a structural obstruction, `third_not_integer`: no integer has the residues of the inverse-of-three thread at every level. It is not an operational specification and not a performed witnessing. The DAG gives it `evidence_class` `FORMALLY_CORRESPONDENT`.
@@ -75,7 +75,7 @@ Keep the 12 theorems of `FiniteToContinuum.DyadicDualThreads` (`lean4/FiniteToCo
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.DyadicDualThreads`
 - **Source File**: `lean4/FiniteToContinuum/DyadicDualThreads.lean`
-- **Verification Receipt**: `docs/ftc_dyadic_dual_threads_verification.json` (`verified`: true; `theorems_checked`: 12; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `50950716f6f3c799ea62d3e1d37ad7ab8cb3a24e8759f2f778cde219c63e179b`)
+- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json` (`verified`: true; `theorems_checked`: 12; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `50950716f6f3c799ea62d3e1d37ad7ab8cb3a24e8759f2f778cde219c63e179b`)
 - **Direct imports recorded in the receipt**: `lean4/WitnessedDifference/DyadicPresentation.lean`
 - **Legacy source and differences**: Per the node statement and the Lean header, new statements for stage 2 of `atlas/finite_to_continuum/code/pontryagin_duality.py`, which records the passage to an unbounded period as a modelling choice, and for the first point of section 4 of `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md`, written there and not mechanized. The note is present in this checkout; `pontryagin_duality.py` is not.
 
@@ -115,7 +115,7 @@ All 12 theorems bound to this node, with the axiom dependencies the receipt reco
 - `third_prefix_is_natural`: `Quot.sound`, `propext`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `docs/ftc_dyadic_dual_threads_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 12 theorems: Quot.sound, propext: 7; none: 1; propext: 4. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. The argument recorded in `docs/ftc_finite_to_continuum.md` for `third_not_integer`: if an integer `m` had `m mod 2^n = third n` for all `n`, then `3 m - 1` would be divisible by every `2^n`, hence zero (`eq_zero_of_all_pow_dvd`), and 3 does not divide 1.
+The receipt `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 12 theorems: Quot.sound, propext: 7; none: 1; propext: 4. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. The argument recorded in `docs/ftc_finite_to_continuum.md` for `third_not_integer`: if an integer `m` had `m mod 2^n = third n` for all `n`, then `3 m - 1` would be divisible by every `2^n`, hence zero (`eq_zero_of_all_pow_dvd`), and 3 does not divide 1.
 
 ---
 

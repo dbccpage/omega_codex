@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 526 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 527 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 526 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 527 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 526 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 527 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 526 | 100.0% |
-| Unconditionally Perfected Nodes | 423 | 80.4% |
+| Total Derivation DAG Nodes Audited | 527 | 100.0% |
+| Unconditionally Perfected Nodes | 423 | 80.3% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.1% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 97 | 18.4% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 98 | 18.6% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2323 | N/A |
-| Total Missing Integration Test Prescriptions | 1850 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1818 | N/A |
-| Total Missing Mutation Test Prescriptions | 1932 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7923** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2325 | N/A |
+| Total Missing Integration Test Prescriptions | 1852 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1821 | N/A |
+| Total Missing Mutation Test Prescriptions | 1934 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7932** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 14 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
@@ -911,11 +911,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-13 and DER-30 boundary operators to DER-91 coefficients.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-13 and DER-30.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_general_boundary_cancellation_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_general_boundary_cancellation_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-01.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/wdp_general_boundary_cancellation_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/lean_receipts/wdp_general_boundary_cancellation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 BoundaryCancellation.lean.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_general_boundary_cancellation_mutations.py.
@@ -961,11 +961,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-114.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_cycle_l1_minimum_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_cycle_l1_minimum_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_cycle_l1_minimum_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_cycle_l1_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cycle_l1_minimum_mutations.py.
@@ -1011,11 +1011,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-15 to DER-121.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-15.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_tolerance_holonomy_bound_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_tolerance_holonomy_bound_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_tolerance_holonomy_bound_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_tolerance_holonomy_bound_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tolerance_holonomy_bound_mutations.py.
@@ -1061,11 +1061,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-42 to DER-128.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-42.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_footprint_commutation_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_footprint_commutation_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_footprint_commutation_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_footprint_commutation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_footprint_commutation_mutations.py.
@@ -1111,11 +1111,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-15 to DER-130.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-15.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_family_closure_naturality_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_family_closure_naturality_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_family_closure_naturality_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_family_closure_naturality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_closure_naturality_mutations.py.
@@ -1161,11 +1161,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-15 to DER-131.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-15.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_family_embedding_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_family_embedding_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_family_embedding_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_family_embedding_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_embedding_mutations.py.
@@ -1211,11 +1211,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-15 to DER-132.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-15.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_natural_section_holonomy_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_natural_section_holonomy_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_natural_section_holonomy_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_natural_section_holonomy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_natural_section_holonomy_mutations.py.
@@ -1261,11 +1261,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-133.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_chord_square_repair_price_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_chord_square_repair_price_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_chord_square_repair_price_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_chord_square_repair_price_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_chord_square_repair_price_mutations.py.
@@ -1311,11 +1311,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-69 to DER-151.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-69.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_observer_coverage_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_observer_coverage_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_coverage_mutations.py.
@@ -1361,11 +1361,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-91 to DER-156.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-91.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_involution_cancellation_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_involution_cancellation_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_involution_cancellation_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_involution_cancellation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_involution_cancellation_mutations.py.
@@ -1411,11 +1411,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-05 to DER-162.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-05.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_evaluator_gluing_defect_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_evaluator_gluing_defect_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_evaluator_gluing_defect_mutations.py.
@@ -1461,11 +1461,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-94 to DER-164.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-94.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_cf_negative_mass_fixtures_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_cf_negative_mass_fixtures_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cf_negative_mass_fixtures_mutations.py.
@@ -1605,11 +1605,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-199.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_discrete_hodge_split_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_discrete_hodge_split_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M1_carrier_multiplicity.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_discrete_hodge_split_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_discrete_hodge_split_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_discrete_hodge_split_mutations.py.
@@ -1655,11 +1655,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0690, TFQ-0667 to DER-200.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0690, TFQ-0667.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_chsh_repair_floor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_chsh_repair_floor_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_chsh_repair_floor_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_chsh_repair_floor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_chsh_repair_floor_mutations.py.
@@ -1705,11 +1705,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-164, TFQ-0667 to DER-201.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-164, TFQ-0667.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_contextual_fraction_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_contextual_fraction_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_contextual_fraction_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_contextual_fraction_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_contextual_fraction_certificates_mutations.py.
@@ -1755,11 +1755,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0660 to DER-208.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0660.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_prefix_endpoint_admissibility_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_prefix_endpoint_admissibility_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_prefix_endpoint_admissibility_mutations.py.
@@ -1805,11 +1805,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-114 to DER-212.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-114.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_minkowski_repair_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_minkowski_repair_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_minkowski_repair_mutations.py.
@@ -1855,11 +1855,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51, DER-71 to DER-215.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51, DER-71.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_zero_obstruction_without_fidelity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_zero_obstruction_without_fidelity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_zero_obstruction_without_fidelity_mutations.py.
@@ -1905,11 +1905,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-216.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_forced_sign_slackness_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_forced_sign_slackness_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_forced_sign_slackness_mutations.py.
@@ -1955,11 +1955,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-55 to DER-217.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-55.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_hollow_sphere_dualities_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_hollow_sphere_dualities_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_hollow_sphere_dualities_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_hollow_sphere_dualities_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_hollow_sphere_dualities_mutations.py.
@@ -2003,10 +2003,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-115 box weak duality to the vertex-table criterion on the ZeroGap triangle.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-115, DER-51, DER-54, OWE-01, TFQ-0549, TFQ-0659.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_gamma_reconciliation_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_gamma_reconciliation_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_gamma_reconciliation_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_gamma_reconciliation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -2779,11 +2779,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-16 sealed step to DER-92 replay over the audit suite [5] histories.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-16.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/requirement_channel_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/requirement_channel_verification.json.
 - [Adversary 2 - Mechanization] Audit suite [5] integration tests.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/requirement_channel_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/lean_receipts/requirement_channel_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 EndogenousDemand.lean.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_requirement_channel_mutations.py.
@@ -2829,11 +2829,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-06 and DER-18 replay to DER-93 acyclicity and the DER-33 extension.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-06 and DER-18.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/admission_acyclicity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/admission_acyclicity_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward DER-33.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/admission_acyclicity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/08_succession/lean_receipts/admission_acyclicity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 sources.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_admission_acyclicity_mutations.py.
@@ -2879,11 +2879,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-17 to DER-108.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-17.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_diagonal_flip_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_diagonal_flip_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-10.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_diagonal_flip_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_diagonal_flip_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_diagonal_flip_mutations.py.
@@ -2929,11 +2929,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-17 to DER-142.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-17.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_lawful_diagonal_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_lawful_diagonal_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_lawful_diagonal_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_lawful_diagonal_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_lawful_diagonal_mutations.py.
@@ -2979,11 +2979,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-17 to DER-143.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-17.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/interpreter_verdict_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/interpreter_verdict_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/interpreter_verdict_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/interpreter_verdict_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_interpreter_verdict_mutations.py.
@@ -3029,11 +3029,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-18 to DER-149.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-18.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_additive_reach_containment_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_additive_reach_containment_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M1_carrier_multiplicity, M3_step_history_dynamics, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_additive_reach_containment_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_additive_reach_containment_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_additive_reach_containment_mutations.py.
@@ -3079,11 +3079,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0553 to DER-158.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_kernel_join_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/lean_receipts/wdp_kernel_join_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_kernel_join_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/lean_receipts/wdp_kernel_join_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_kernel_join_mutations.py.
@@ -3622,11 +3622,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-02 to DER-102.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-02.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pointed_initiality_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_pointed_initiality_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_pointed_initiality_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_pointed_initiality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pointed_initiality_mutations.py.
@@ -3672,11 +3672,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 and TFQ-0537 and DER-90 to DER-103.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01 and TFQ-0537 and DER-90.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_nine_readings_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_nine_readings_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_nine_readings_mutations.py.
@@ -3722,11 +3722,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 to DER-112.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/horn_soundness_transfer_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/horn_soundness_transfer_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/horn_soundness_transfer_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/horn_soundness_transfer_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_horn_soundness_transfer_mutations.py.
@@ -3812,7 +3812,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam between table_connectedThin_iff and a Python replay of the PFP finite_groupoid.rs refusals (Noninvertible, MissingStructure) on the same tables.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-02, DER-29, OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_groupoid_coordinates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_groupoid_coordinates_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] a replay that reads a declared finite category with a dagger, admits it through Table.accept, computes all matrix coordinates and checks them against the Lean coordinate bijection.
@@ -3856,11 +3856,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-103 and DER-102 to DER-331 on the readings of the unshared-ends setting, and to DER-330 on the three-point refusal of a free involution.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-103 and DER-102.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pointing_floor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_pointing_floor_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_pointing_floor_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_pointing_floor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pointing_floor_mutations.py.
 
@@ -3903,11 +3903,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-102 to DER-335 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-102.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_morphism_classes_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_morphism_classes_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_morphism_classes_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_morphism_classes_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_morphism_classes_mutations.py.
 
@@ -3950,11 +3950,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-102 and DER-331 to DER-333 on the isomorphism of oneOcc with d2, and to DER-18 on the no-return law, which step_oneway restates for a bare count without importing it.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-102 and DER-331.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_beginning_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_beginning_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_beginning_mutations.py.
 
@@ -4434,11 +4434,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test linking DER-86 identity-readout cotransitivity to the DER-90 schema result.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01 and DER-05.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_apartness_schema_prices_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json.
 - [Adversary 2 - Mechanization] Overlap integration tests against DER-86.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/wdp_apartness_schema_prices_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 ContactBridge sources.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_apartness_schema_prices_mutations.py.
@@ -5609,11 +5609,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test applying local_to_global_confluence to the DER-31 and DER-35 step relations.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-31 and DER-35.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_local_to_global_confluence_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/lean_receipts/wdp_local_to_global_confluence_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/wdp_local_to_global_confluence_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/06_wdp_presentation/lean_receipts/wdp_local_to_global_confluence_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 InternalQuotienting.lean.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_local_to_global_confluence_mutations.py.
@@ -5659,11 +5659,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-87 and TFQ-0537 and DER-09 and DER-70 and DER-18 to DER-95.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-87 and TFQ-0537 and DER-09 and DER-70 and DER-18.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_obstruction_readings_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-09 and DER-96.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_obstruction_readings_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_obstruction_readings_mutations.py.
@@ -5709,11 +5709,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-88 and DER-09 and DER-95 to DER-96.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-88 and DER-09 and DER-95.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_obstruction_protocol_witnesses_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_obstruction_protocol_witnesses_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_obstruction_protocol_witnesses_mutations.py.
@@ -5759,11 +5759,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-26 and DER-23 to DER-100.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-26 and DER-23.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/local_strategy_capacity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/local_strategy_capacity_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/local_strategy_capacity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/local_strategy_capacity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_local_strategy_capacity_mutations.py.
@@ -5809,11 +5809,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 and DER-24 and DER-34 to DER-101.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43 and DER-24 and DER-34.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_family_knowledge_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_family_knowledge_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_knowledge_mutations.py.
@@ -5859,11 +5859,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-06 and DER-07 to DER-104.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-06 and DER-07.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/rule_coverage_blindness_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/rule_coverage_blindness_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/rule_coverage_blindness_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/rule_coverage_blindness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rule_coverage_blindness_mutations.py.
@@ -5909,11 +5909,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-06 to DER-105.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-06.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/regime4_renaming_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/regime4_renaming_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/regime4_renaming_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/regime4_renaming_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_regime4_renaming_mutations.py.
@@ -5959,11 +5959,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 and DER-59 and TFQ-0553 to DER-109.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43 and DER-59 and TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_observer_redundancy_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_observer_redundancy_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_observer_redundancy_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_observer_redundancy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_redundancy_mutations.py.
@@ -6009,11 +6009,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0626 to DER-117.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0626.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_action_sufficiency_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_action_sufficiency_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_action_sufficiency_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_action_sufficiency_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_action_sufficiency_mutations.py.
@@ -6059,11 +6059,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-101 to DER-122.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-101.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_probe_acquisition_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_probe_acquisition_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_probe_acquisition_mutations.py.
@@ -6109,11 +6109,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-105 to DER-124.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-105.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_regime4_uncollapse_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/wdp_regime4_uncollapse_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_regime4_uncollapse_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/wdp_regime4_uncollapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_regime4_uncollapse_mutations.py.
@@ -6159,11 +6159,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-117 to DER-152.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-117.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_adaptive_query_budget_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_adaptive_query_budget_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_adaptive_query_budget_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_adaptive_query_budget_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_adaptive_query_budget_mutations.py.
@@ -6209,11 +6209,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-26 to DER-154.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-26.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/report_grounded_improvement_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/report_grounded_improvement_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/report_grounded_improvement_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/report_grounded_improvement_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_report_grounded_improvement_mutations.py.
@@ -6400,11 +6400,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-26, DER-184, DER-11 to DER-209.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-26, DER-184, DER-11.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/side_record_minimum_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/side_record_minimum_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_side_record_minimum_mutations.py.
@@ -6448,10 +6448,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-39 and DER-34 to this node through the coded totalised machine.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-34, DER-39, DER-42, OWE-01, TFQ-0664.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_sink_totalised_dynamics_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_sink_totalised_dynamics_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_sink_totalised_dynamics_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_sink_totalised_dynamics_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -6490,7 +6490,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] (1) a replacement OWE-41 statement, once agreed, checked against cleared and clearedRev.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01 and DER-95.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_owe41_counterexample_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_owe41_counterexample_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] (1) receipt regeneration and verification for WitnessedDifference.Owe41Counterexample.
@@ -6516,7 +6516,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt docs/omega_codex_presentation_verification.json).
+- *Soundness*: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp_presentation/lean_receipts/omega_codex_presentation_verification.json).
 - *Prose vs Code*: code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a declared enumeration (37380 cases); behavioral.rs and rewriting.rs are adapters for DER-39 and DER-89 only. Rust operation counts are counts of that code, not Lean theorems.
 - *Boundaries & Assumptions*: Finite carriers Fin n and Fin m, a finite context list cs, decidable readout equality; Same needs cs to list every context. lookupBudget is a supplied accounting expression and price_total an inequality about it, not a measured count. The coarsest-compression theorem takes a section as data. No lower bound on the n*m price.
 
@@ -6532,7 +6532,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] a seam test instantiating Presentation for the DER-40 and DER-41 systems.
 - [Adversary 2 - Mechanization] Seam tests instantiating Presentation for DER-40 and DER-41.
-- [Adversary 2 - Mechanization] Receipt integration on docs/omega_codex_presentation_verification.json through the gated recorder.
+- [Adversary 2 - Mechanization] Receipt integration on dag/derivations/06_wdp_presentation/lean_receipts/omega_codex_presentation_verification.json through the gated recorder.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] a gated real-Lean mutation suite for OmegaCodex.Presentation with a schema/2 receipt.
@@ -6544,7 +6544,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (71 Nodes)
+### Layer: 6_OWED_BRIDGES (72 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -9773,6 +9773,46 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `OWE-120` — ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN: The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: No theorem is attached. The node lists five obligations and, for each, the finite theorem on main that a continuum statement would have as its finite instances....
+- Prose vs code gap: The carried statements named in the node (phase, iph, amp, amp_compose, the quadratic middle sum, StationaryAt, stationary_iff_variation) are declared in the ci...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['action_continuum_bridge_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: No theorem is attached. The node lists five obligations and, for each, the finite theorem on main that a continuum statement would have as its finite instances. Vulnerability: the pairing of each owed item with a finite theorem is a judgement about what the limit should be, and no check in the repository tests that pairing.
+- *Prose vs Code*: The carried statements named in the node (phase, iph, amp, amp_compose, the quadratic middle sum, StationaryAt, stationary_iff_variation) are declared in the cited Lean modules. The readings of hbar as a count of units to the turn and of the end-free factor as a normalisation are marked as readings and have no Lean statement.
+- *Boundaries & Assumptions*: Nothing is discharged. Items (1) to (4) need a host with real numbers and limits (real_analysis_host_admission of OWE-46). OWE-46, OWE-48 and OWE-49 keep their own statements; this node cites them. The list of five items is not claimed to be complete.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['action_continuum_bridge_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A core-only finite statement toward item (3), for one cost that is not quadratic, would show whether any exact finite form of stationary phase exists beyond DER-347.
+- [Adversary 2 - Mechanization] A finite statement toward stationary phase for one cost that is not quadratic.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A statement joining the dyadic tower of OWE-49 to the integer phase iph of DER-347 at every level would connect item (1) to the existing bridge nodes.
+- [Adversary 2 - Mechanization] A statement joining the dyadic root tower of OWE-49 to the integer phase of DER-347 at every level.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] No worked evaluation is attached; a table of the end-free factor of DER-347 for small n in the cyclotomic integers would give item
+- [Adversary 1 - Formal Soundness] a finite quantity to compare a normalisation with.
+- [Adversary 2 - Mechanization] A table of the end-free factor of DER-347 for small n in the cyclotomic integers.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) The DAG validator checks the node and its edges; no mutation removes one of the four incoming edges to test that each cited finite theorem is bound to its item.
+- [Adversary 2 - Mechanization] An edge-removal case for each of the four incoming edges.
+
+---
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -11533,7 +11573,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test checking that DER-70 aggregate potential agrees with DER-88 phi on states with one relation.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-70 and DER-37.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pair_excess_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_pair_excess_cost_verification.json.
 - [Adversary 2 - Mechanization] Integration tests running scripts/check_pair_excess_counts.py against Lean fixtures.
 
 **Missing End-to-End Tests**:
@@ -11583,11 +11623,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-88 and DER-64 and DER-47 and TFQ-0391 to DER-97.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-88 and DER-64 and DER-47 and TFQ-0391.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_gauge_cost_distance_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_gauge_cost_distance_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward TFQ-0003.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_gauge_cost_distance_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_gauge_cost_distance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_gauge_cost_distance_mutations.py.
@@ -11633,11 +11673,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-88 and DER-70 to DER-99.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-88 and DER-70.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_two_relation_change_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_two_relation_change_cost_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_two_relation_change_cost_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_two_relation_change_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_two_relation_change_cost_mutations.py.
@@ -11683,11 +11723,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-50 and DER-72 and DER-73 and DER-06 to DER-106.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-50 and DER-72 and DER-73 and DER-06.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_rung_iso_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_rung_iso_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rung_iso_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_rung_iso_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_iso_mutations.py.
@@ -11733,11 +11773,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-69 to DER-119.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-69.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_representative_calibration_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_representative_calibration_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_representative_calibration_mutations.py.
@@ -11783,11 +11823,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0553 to DER-126.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_prefix_threads_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_prefix_threads_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_prefix_threads_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_prefix_threads_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_prefix_threads_mutations.py.
@@ -11833,11 +11873,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-18 to DER-127.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-18.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_simulation_cycle_collapse_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_simulation_cycle_collapse_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_simulation_cycle_collapse_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_simulation_cycle_collapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_simulation_cycle_collapse_mutations.py.
@@ -11883,11 +11923,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-71 to DER-129.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-71.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_cancellation_certificate_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_cancellation_certificate_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_cancellation_certificate_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_cancellation_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cancellation_certificate_mutations.py.
@@ -11933,11 +11973,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-134.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_rung_round_counts_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_rung_round_counts_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rung_round_counts_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_rung_round_counts_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_round_counts_mutations.py.
@@ -11983,11 +12023,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-135.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_genesis_iso_transport_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_genesis_iso_transport_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_genesis_iso_transport_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_genesis_iso_transport_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_genesis_iso_transport_mutations.py.
@@ -12033,11 +12073,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-136.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_stake_demand_inertia_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_stake_demand_inertia_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_stake_demand_inertia_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_stake_demand_inertia_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_stake_demand_inertia_mutations.py.
@@ -12083,11 +12123,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-137.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_two_ness_floor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_two_ness_floor_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_two_ness_floor_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_two_ness_floor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_two_ness_floor_mutations.py.
@@ -12133,11 +12173,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-138.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_separation_needs_mention_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/wdp_separation_needs_mention_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_separation_needs_mention_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/wdp_separation_needs_mention_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_separation_needs_mention_mutations.py.
@@ -12183,11 +12223,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-139.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_rung_succession_count_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_rung_succession_count_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rung_succession_count_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_rung_succession_count_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_succession_count_mutations.py.
@@ -12233,11 +12273,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-140.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_binary_visibility_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/wdp_binary_visibility_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_binary_visibility_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/wdp_binary_visibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_binary_visibility_mutations.py.
@@ -12283,11 +12323,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-141.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_rung_automorphism_meet_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_rung_automorphism_meet_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rung_automorphism_meet_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_rung_automorphism_meet_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_automorphism_meet_mutations.py.
@@ -12333,11 +12373,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-99 to DER-144.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-99.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_feedback_record_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_feedback_record_cost_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_feedback_record_cost_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_feedback_record_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_feedback_record_cost_mutations.py.
@@ -12383,11 +12423,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-70 to DER-145.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-70.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_feedback_record_reach_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_feedback_record_reach_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_feedback_record_reach_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_feedback_record_reach_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_feedback_record_reach_mutations.py.
@@ -12433,11 +12473,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-99 to DER-146.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-99.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_identification_undo_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_identification_undo_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_identification_undo_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_identification_undo_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_identification_undo_mutations.py.
@@ -12483,11 +12523,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-97 to DER-148.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-97.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_filled_mark_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_filled_mark_cost_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_filled_mark_cost_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_filled_mark_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_filled_mark_cost_mutations.py.
@@ -12533,11 +12573,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-41 to DER-157.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-41.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_detector_admission_lemmas_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_detector_admission_lemmas_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_detector_admission_lemmas_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_detector_admission_lemmas_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_detector_admission_lemmas_mutations.py.
@@ -12677,11 +12717,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.DyadicCharacterStabilization with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-176.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_dyadic_character_stabilization_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_dyadic_character_stabilization_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -12727,11 +12767,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.DyadicDualThreads with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-177.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_dyadic_dual_threads_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_dyadic_dual_threads_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -12777,11 +12817,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-179.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -12827,11 +12867,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-180.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -12877,11 +12917,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-181.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -12927,11 +12967,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0617 to DER-207.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0617.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_forward_difference_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_forward_difference_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_forward_difference_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_forward_difference_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_forward_difference_certificates_mutations.py.
@@ -12977,11 +13017,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-213.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_adjoint_probing_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_adjoint_probing_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_adjoint_probing_mutations.py.
@@ -13027,11 +13067,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-69 to the new node through the reused necessity lemmas.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-69 and DER-39.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_signature_census_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_signature_census_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_signature_census_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_signature_census_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signature_census_mutations.py.
@@ -13079,7 +13119,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] a StarRingLaws instance on Z8 and Mat2 (Mat2 Z8), so that zeta8_landau follows from landau_identity
 - [Adversary 1 - Formal Soundness] a scaled form of tsirelson_state_value (b_j^2 = k^2) that applies to the rational instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-84, DER-85, OWE-01, TFQ-0595, TFQ-0661.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_tsirelson_operator_sos_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_tsirelson_operator_sos_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] replay that reads a declared tensor model (density matrix and four local observables over Q(i)), runs certify_operator_model in scripts/check_tsirelson_sos.py and checks the slack values against tsirelson_state_square on the same integer-scaled data.
@@ -13124,10 +13164,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam tests replaying GaussianIntQuantumReadout.xz_anticommutation and ComponentQuantum.pauli_relations through ofWord and act.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-62, OWE-01, TFQ-0661.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pauli_strings_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_pauli_strings_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] receipt regeneration for docs/wdp_pauli_strings_verification.json after PauliStrings becomes a lakefile root, then DAG validation; PauliStrings must be registered before CarJordanWigner.
+- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/lean_receipts/wdp_pauli_strings_verification.json after PauliStrings becomes a lakefile root, then DAG validation; PauliStrings must be registered before CarJordanWigner.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -13168,10 +13208,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam tests replaying the Python Clifford families against jw on Pauli strings through act, connecting TFQ-0616's 8x8 matrix to the three-mode sign-rule matrices, and a Lean lemma matOf (comp f g) = matMul (matOf f) (matOf g) for every n (decided here for n = 2 and n = 3, all pairs).
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-260, DER-330, DER-75, OWE-01, TFQ-0616, TFQ-0686.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_car_jordan_wigner_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_car_jordan_wigner_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] receipt regeneration for docs/wdp_car_jordan_wigner_verification.json after PauliStrings and CarJordanWigner are lakefile roots (PauliStrings first), then DAG validation.
+- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/lean_receipts/wdp_car_jordan_wigner_verification.json after PauliStrings and CarJordanWigner are lakefile roots (PauliStrings first), then DAG validation.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -13543,7 +13583,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Full execution of scripts/check_omega_codex_seam.py verifying S1, S2, S3, S6, and B1 checks.
 - [Adversary 2 - Mechanization] End-to-end verification tracing from sector decomposition to two-sector counting account readout tables in Python and Lean.
-- [Adversary 2 - Mechanization] Receipt integrity end-to-end tests matching docs/omega_codex_core_verification.json against live Lean #print axioms output.
+- [Adversary 2 - Mechanization] Receipt integrity end-to-end tests matching dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json against live Lean #print axioms output.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests verifying parity between Core.lean theorems and check_omega_codex_seam.py.
 
 **Missing Mutation Tests**:
@@ -13590,7 +13630,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Recovery pipeline check from UpperHalf and Doubling through CapacityConservation to S^2 <= 8.
 - [Adversary 2 - Mechanization] End-to-end recovery check tracing UpperHalf and Doubling through CapacityConservation to S^2 <= 8.
-- [Adversary 2 - Mechanization] Receipt verification end-to-end tests validating docs/omega_codex_recovery_verification.json SHA-256 and import hashes.
+- [Adversary 2 - Mechanization] Receipt verification end-to-end tests validating dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json SHA-256 and import hashes.
 - [Adversary 2 - Mechanization] Cross-facet audit tests matching 03_master_chain.md recovery rows against Recovery.lean.
 
 **Missing Mutation Tests**:
@@ -19834,11 +19874,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 to DER-118.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_universal_image_descent_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_universal_image_descent_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_universal_image_descent_mutations.py.
@@ -19884,11 +19924,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-101 to DER-123.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-101.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_scoped_authorization_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_scoped_authorization_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_scoped_authorization_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_scoped_authorization_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_scoped_authorization_mutations.py.
@@ -19934,11 +19974,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0699 to DER-125.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0699.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_path_dependent_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_path_dependent_cost_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_path_dependent_cost_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_path_dependent_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_path_dependent_cost_mutations.py.
@@ -19984,11 +20024,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-118 to DER-160.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-118.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_record_determination_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_record_determination_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_record_determination_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_record_determination_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_record_determination_mutations.py.
@@ -21407,11 +21447,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0596 natural-section reading to DER-94 contexts.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0596.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_cabello_parity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_cabello_parity_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-04.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/wdp_cabello_parity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/lean_receipts/wdp_cabello_parity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against atlas quantum.py tables.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cabello_parity_mutations.py.
@@ -21457,11 +21497,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-47 and DER-71 to DER-98.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-47 and DER-71.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_triangle_blindness_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_triangle_blindness_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_triangle_blindness_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_triangle_blindness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_triangle_blindness_mutations.py.
@@ -21507,11 +21547,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-107.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_discrete_noether_ladder_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_discrete_noether_ladder_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-06.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_discrete_noether_ladder_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_discrete_noether_ladder_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_discrete_noether_ladder_mutations.py.
@@ -21557,11 +21597,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 and DER-51 to DER-110.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43 and DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_observer_visibility_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_observer_visibility_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_observer_visibility_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_observer_visibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_visibility_mutations.py.
@@ -21607,11 +21647,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-62 to DER-111.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-62.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_phase_multiplicity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_phase_multiplicity_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_phase_multiplicity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_phase_multiplicity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_phase_multiplicity_mutations.py.
@@ -21657,11 +21697,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-113.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_finite_commutator_trace_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_finite_commutator_trace_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-06.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_finite_commutator_trace_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_finite_commutator_trace_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_finite_commutator_trace_mutations.py.
@@ -21707,11 +21747,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0326 to DER-115.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0326.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_dual_witness_general_certificate_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_dual_witness_general_certificate_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_general_certificate_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_dual_witness_general_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_dual_witness_general_certificate_mutations.py.
@@ -21757,11 +21797,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-94 to DER-116.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-94.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_context_parity_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_context_parity_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_context_parity_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_context_parity_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_context_parity_certificates_mutations.py.
@@ -21807,11 +21847,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0608 to DER-120.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0608.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_curvature_curvature_cochain_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_curvature_curvature_cochain_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_curvature_curvature_cochain_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_curvature_curvature_cochain_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_curvature_cochain_mutations.py.
@@ -21857,11 +21897,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-115 to DER-150.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-115.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_dual_witness_certificate_countermodels_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_dual_witness_certificate_countermodels_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_certificate_countermodels_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_dual_witness_certificate_countermodels_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_dual_witness_certificate_countermodels_mutations.py.
@@ -21907,11 +21947,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0660 to DER-153.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0660.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_fiber_minimax_acceptor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_fiber_minimax_acceptor_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_fiber_minimax_acceptor_mutations.py.
@@ -21957,11 +21997,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-13 to DER-155.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-13.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_signed_graph_balance_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/wdp_signed_graph_balance_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_signed_graph_balance_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/wdp_signed_graph_balance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signed_graph_balance_mutations.py.
@@ -22007,11 +22047,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-159.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_annulus_repair_minimum_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_annulus_repair_minimum_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_annulus_repair_minimum_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_annulus_repair_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_annulus_repair_minimum_mutations.py.
@@ -22057,11 +22097,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-116 to DER-161.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-116.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_tseitin_parity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_tseitin_parity_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_tseitin_parity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_tseitin_parity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tseitin_parity_mutations.py.
@@ -22107,11 +22147,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0645 to DER-163.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0645.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_completion_relative_obstruction_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_completion_relative_obstruction_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_completion_relative_obstruction_mutations.py.
@@ -22204,11 +22244,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.FiniteCyclicDuality with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-174.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_finite_cyclic_duality_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_finite_cyclic_duality_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -22254,11 +22294,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.CharacterOrthogonality with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-175.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_character_orthogonality_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_character_orthogonality_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -22305,11 +22345,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.CochainSymmetry with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-178.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_cochain_symmetry_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/ftc_cochain_symmetry_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_cochain_symmetry_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/ftc_cochain_symmetry_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -22358,11 +22398,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-111 and DER-114 to DER-173 on one shared two-path instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-111, DER-114, DER-62, DER-51 and TFQ-0626.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_relative_phase_witness_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_relative_phase_witness_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host and S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_relative_phase_witness_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_relative_phase_witness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_phase_witness_mutations.py.
@@ -22409,11 +22449,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-173 and DER-114 to DER-195 on the named triples (0, 0, 2) and (0, 1, 2), from cycle holonomy to class to cost and intensity.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-173, DER-114, DER-111, DER-62, DER-51 and TFQ-0626.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_relative_holonomy_bridge_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_relative_holonomy_bridge_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host and S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_relative_holonomy_bridge_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_relative_holonomy_bridge_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_holonomy_bridge_mutations.py.
@@ -22459,11 +22499,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0683, DER-133 to DER-197.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0683, DER-133.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_curvature_group_plaquette_holonomy_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_curvature_group_plaquette_holonomy_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_group_plaquette_holonomy_mutations.py.
@@ -22509,11 +22549,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-132 to DER-198.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-132.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_walk_transport_covariance_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_walk_transport_covariance_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_walk_transport_covariance_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_walk_transport_covariance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_walk_transport_covariance_mutations.py.
@@ -22559,11 +22599,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0667 to DER-202.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0667.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_dual_witness_linear_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_dual_witness_linear_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_linear_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_dual_witness_linear_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_linear_certificates_mutations.py.
@@ -22609,11 +22649,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0667, DER-202 to DER-203.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0667, DER-202.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_dual_witness_combinatorial_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_combinatorial_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_combinatorial_certificates_mutations.py.
@@ -22659,11 +22699,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0549 to DER-204.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0549.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_torsion_pairing_certificate_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_torsion_pairing_certificate_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_torsion_pairing_certificate_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_torsion_pairing_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_torsion_pairing_certificate_mutations.py.
@@ -22709,11 +22749,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0622, TFQ-0549, DER-161, DER-116, DER-204 to DER-205.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0622, TFQ-0549, DER-161, DER-116, DER-204.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_toric_code_small_surfaces_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_toric_code_small_surfaces_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_toric_code_small_surfaces_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_toric_code_small_surfaces_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_toric_code_small_surfaces_mutations.py.
@@ -22759,11 +22799,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-206.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_z2_associator_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_z2_associator_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_z2_associator_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_z2_associator_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_z2_associator_mutations.py.
@@ -22809,11 +22849,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0639, TFQ-0692 to DER-214.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0639, TFQ-0692.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_detector_carrier_collapse_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_detector_carrier_collapse_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_detector_carrier_collapse_mutations.py.
@@ -22859,11 +22899,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-159, DER-150, TFQ-0003, DER-115, DER-51 to DER-218.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-159, DER-150, TFQ-0003, DER-115, DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_rational_repair_minima_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_rational_repair_minima_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rational_repair_minima_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_rational_repair_minima_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rational_repair_minima_mutations.py.
@@ -22909,11 +22949,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-153, TFQ-0660 to DER-219.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-153, TFQ-0660.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_decoder_minimax_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_decoder_minimax_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_decoder_minimax_mutations.py.
@@ -22958,7 +22998,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam test feeding emit_certificate output of scripts/check_snf_certificates.py into a generated Lean instance and compiling it, instead of the single pasted RP^2 certificate; seam with TFQ-0549 cycle_balance so its torsion verdicts cite cert_witness_not_in_image.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-195, OWE-01, TFQ-0549, TFQ-0639, TFQ-0692.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_smith_certificate_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_smith_certificate_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] from a cell-complex description to an emitted certificate, a Lean-decided instance, a receipt and a DAG node, for a lens-space 2-skeleton with H_1 = Z/p.
@@ -23001,10 +23041,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-54 to the new node through window_witnessed_trichotomy, and the Python replay of the Lean torus separators against the module text.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-155, DER-54, OWE-01, TFQ-0549, TFQ-0622, TFQ-0639.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_f2_witness_trichotomy_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_f2_witness_trichotomy_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_f2_witness_trichotomy_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_f2_witness_trichotomy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -23089,7 +23129,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam test between this node and TFQ-0651 (CertifiedPreservers.transition) stating t(1 - t) = 0 for normalised rays over GaussianRat.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-62, OWE-01, TFQ-0651, TFQ-0694, TFQ-0695.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_no_cloning_storage_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_no_cloning_storage_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] replay of the PFP classical_storage.rs certificates (survival, gap, slacks) from the Lean fixtures by a single exporter, instead of two independent recomputations.
@@ -23135,10 +23175,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam test between this node and DER-62 (GaussianIntQuantumReadout) so that GI here and GaussianInt there are shown isomorphic; seam with TFQ-0695 import5 showing the sum-type split there is the rival excluded by the delta law here.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-62, DER-72, OWE-01, TFQ-0695.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_local_tomography_tensor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_local_tomography_tensor_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] End to end: no test replays the full chain from the count table through the real witness to the complex fix (sigma_y) with one receipt; the receipt docs/wdp_local_tomography_tensor_verification.json is proposed, not generated.
+- [Adversary 1 - Formal Soundness] End to end: no test replays the full chain from the count table through the real witness to the complex fix (sigma_y) with one receipt; the receipt dag/derivations/integration/lean_receipts/wdp_local_tomography_tensor_verification.json is proposed, not generated.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -23178,7 +23218,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam with RationalUnitaryReachability (DER for TFQ-0623): normalise a general transition-preserving similarity F^H F = d I to a unitary exactly when d is a sum of two rational squares, and apply it to F3 and to the Hadamard (d = 2).
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-61, OWE-01, TFQ-0615, TFQ-0618, TFQ-0623, TFQ-0651, TFQ-0661, TFQ-0686, TFQ-0695, TFQ-1027.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_drop_one_imports_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_drop_one_imports_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] a replay that takes the QM-207..211 proxy models of scripts/check_drop_one_imports.py and the Lean witnesses together, checking that each Lean countermodel is the matrix the Python proxy uses.
@@ -23222,10 +23262,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam between descends_iff_lumpable and ClassicalPackage lumpability fixtures (TFQ-0687) by instantiating the general statement on those tables; seam between population_action and the PFP population_shadow.rs fixtures replayed from Lean values.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01, TFQ-0686, TFQ-0687.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_shadow_phase_blind_descent_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_shadow_phase_blind_descent_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] receipt regeneration for docs/wdp_shadow_phase_blind_descent_verification.json and a single exporter that feeds the Lean fixture values (337/288, 196, D = [[2,1],[1,3]]) to the Python check instead of two independent recomputations.
+- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/lean_receipts/wdp_shadow_phase_blind_descent_verification.json and a single exporter that feeds the Lean fixture values (337/288, 196, D = [[2,1],[1,3]]) to the Python check instead of two independent recomputations.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -23315,7 +23355,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 mark pairs and DER-02 directional asymmetry to DER-86 L0-L6 occurrence ladder.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying DER-01 and DER-02 feed into DER-86.
-- [Adversary 2 - Mechanization] Receipt integration tests checking docs/occurrence_ladder_verification.json SHA-256 and theorem coverage.
+- [Adversary 2 - Mechanization] Receipt integration tests checking dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json SHA-256 and theorem coverage.
 - [Adversary 2 - Mechanization] Admission integration tests verifying S0_lean_core_host and S4_constructor_Ind_Dis_Ref edges.
 
 **Missing End-to-End Tests**:
@@ -23365,11 +23405,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-02 merger_erases and TFQ-0537 irreflexive distinctness to DER-87.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-02 merger_erases.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_identification_obstruction_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_identification_obstruction_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_identification_obstruction_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_identification_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against H3V7N5QF Basic.lean statements.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_identification_obstruction_mutations.py.
@@ -23415,11 +23455,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-87 to DER-147.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-87.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_carrying_map_obstruction_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_carrying_map_obstruction_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_carrying_map_obstruction_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_carrying_map_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_carrying_map_obstruction_mutations.py.
@@ -23463,10 +23503,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 Irrefl to asserted_irrefl, and the docs/occurrence_ladder.md provenance rows to the new declarations.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01, OWE-01, OWE-02, OWE-04.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_primitive_passage_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_primitive_passage_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_primitive_passage_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_primitive_passage_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -23510,11 +23550,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-182.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_rewriting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_rewriting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rewriting_mutations.py.
@@ -23560,11 +23600,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 to DER-183.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_boole_from_difference_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_boole_from_difference_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_boole_from_difference_mutations.py.
@@ -23610,11 +23650,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-26 to DER-184.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-26.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_binary_coding_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_binary_coding_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_binary_coding_mutations.py.
@@ -23660,11 +23700,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-185.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_circuit_counting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_circuit_counting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_circuit_counting_mutations.py.
@@ -23710,11 +23750,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-182 to DER-186.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-182.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_word_rewriting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_word_rewriting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_word_rewriting_mutations.py.
@@ -23760,11 +23800,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-182 to DER-187.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-182.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_turing_rewriting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_turing_rewriting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_turing_rewriting_mutations.py.
@@ -23810,11 +23850,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-182, DER-108 to DER-188.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-182, DER-108.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_diagonal_halting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, fixed_interpreter_in_rewriting_model.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_diagonal_halting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_diagonal_halting_mutations.py.
@@ -23860,11 +23900,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-05 to DER-189.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-05.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_authorization_boundary_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_authorization_boundary_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_authorization_boundary_mutations.py.
@@ -23910,11 +23950,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-190.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_authorization_machines_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_authorization_machines_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_authorization_machines_mutations.py.
@@ -23960,11 +24000,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-182 to DER-191.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-182.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_poly_time_classes_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, tm_cost_model_laws.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_poly_time_classes_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_poly_time_classes_mutations.py.
@@ -24010,11 +24050,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-155 to DER-192.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-155.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_tag_colouring_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_tag_colouring_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tag_colouring_mutations.py.
@@ -24060,11 +24100,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-193.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_signed_sum_count_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_signed_sum_count_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signed_sum_count_mutations.py.
@@ -24110,11 +24150,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-194.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_fault_tolerance_recurrences_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_fault_tolerance_recurrences_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_fault_tolerance_recurrences_mutations.py.
@@ -24160,11 +24200,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-39, TFQ-0553 to DER-210.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-39, TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_separated_words_state_bound_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/computation_separated_words_state_bound_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_separated_words_state_bound_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/computation_separated_words_state_bound_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_separated_words_state_bound_mutations.py.
@@ -24210,11 +24250,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-211.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_sorting_network_obstructions_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/computation_sorting_network_obstructions_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_sorting_network_obstructions_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/computation_sorting_network_obstructions_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_sorting_network_obstructions_mutations.py.
@@ -24935,6 +24975,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-361` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-362` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 2 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-348` | `ACT-RELABEL-NOETHER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | NO | 4 | 4 | 4 | 4 | **16** |
+| `OWE-120` | `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 3 | 2 | **9** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C13"
 lean_module: "Computation.FaultToleranceRecurrences"
 lean_file: "lean4/Computation/FaultToleranceRecurrences.lean"
-receipt: "docs/computation_fault_tolerance_recurrences_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json"
 parents:
   - "OWE-01"
 children:
@@ -29,7 +29,7 @@ In lean4/Computation/FaultToleranceRecurrences.lean (core-only reconstruction of
 
 ## §2. Lean Correspondence
 
-Module `Computation.FaultToleranceRecurrences` in `lean4/Computation/FaultToleranceRecurrences.lean`, receipt `docs/computation_fault_tolerance_recurrences_verification.json`: 68 theorems, axiom tally Quot.sound, propext: 59; none: 6; propext: 3. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.FaultToleranceRecurrences` in `lean4/Computation/FaultToleranceRecurrences.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json`: 68 theorems, axiom tally Quot.sound, propext: 59; none: 6; propext: 3. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

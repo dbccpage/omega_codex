@@ -1,7 +1,7 @@
 # Telling vertices apart by marked neighbourhoods (third slice of the three-principles study)
 
 Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-332.
-Receipt: `docs/wdp_leibnizian_graph_verification.json` (34 theorems; 22 use no axiom, 5 use
+Receipt: `dag/derivations/integration/lean_receipts/wdp_leibnizian_graph_verification.json` (34 theorems; 22 use no axiom, 5 use
 `propext` only, 7 use `propext` and `Quot.sound`; none uses `Classical.choice`).
 Finite check: `code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs`, label FINITE_COMPUTATION.
 Owed: OWE-111 (source text), OWE-112 (bound n − 1, faster decision), OWE-113 (graphs that

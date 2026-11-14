@@ -24,7 +24,7 @@ under `.lake/` before invoking the checker. See
 - Local environment: no project dependency on PFP's environment.
 - CI: per-PR gates run through local-gate (`ci/gates.toml`); hosted Actions are not used.
 
-The source-bound receipt in `docs/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
+The source-bound receipt in `dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
 
 ## Local commands
 
@@ -108,7 +108,7 @@ The [research map](docs/research_map.md#proposed-next-slice-for-discussion-not-i
 
 The user approved the bounded quotient bridge described in [zero_equivalence.md](docs/zero_equivalence.md). It reconstructs E and its quotient, arbitrary-equivalence descent criteria, named-readout obstructions, the four fixtures, the reverse-bridge limit, relabeling invariance, and the static continuation boundary. It imports only PrimitiveDifference and uses the pinned toolchain. No internal evaluator or later Genesis layer is inferred.
 
-The checker has a module-specific axiom policy: only `propext` for the two previous modules, and `propext` plus `Quot.sound` for ZeroEquivalence. It verifies the declared import list and all theorem declarations. The new source-bound receipt is `docs/zero_equivalence_verification.json`; normal checks do not rewrite it or the earlier receipts.
+The checker has a module-specific axiom policy: only `propext` for the two previous modules, and `propext` plus `Quot.sound` for ZeroEquivalence. It verifies the declared import list and all theorem declarations. The new source-bound receipt is `dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json`; normal checks do not rewrite it or the earlier receipts.
 
 The next step is the three-way adversarial review of the coarsest-identification theorem and four-case classification. Completing this slice does not authorize torsor implementation or a continuation engine.
 

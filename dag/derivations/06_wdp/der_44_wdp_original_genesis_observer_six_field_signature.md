@@ -77,7 +77,7 @@ Establish and check the invariant declarations in `WitnessedDifference.OriginalG
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.OriginalGenesisObserver`
 - **Source File**: `lean4/WitnessedDifference/OriginalGenesisObserver.lean`
-- **Verification Receipt**: `docs/wdp_original_genesis_observer_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_original_genesis_observer_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `history_update_empty`
@@ -121,7 +121,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.OriginalGenesisObserver` for which the target invariant fails in `code/python/src/wdp/genesis_bridges/original_observer.py`, or by a receipt hash mismatch in `docs/wdp_original_genesis_observer_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.OriginalGenesisObserver` for which the target invariant fails in `code/python/src/wdp/genesis_bridges/original_observer.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_original_genesis_observer_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

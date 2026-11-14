@@ -611,7 +611,7 @@ fn lean_multi_ledger_formalization_receipt_and_axiom_custody() {
     // inside {propext, Quot.sound}; the source text holds the named definitions
     let src = Source::repo();
     let lean = src.read_text("lean4/AdmissionReplay.lean").unwrap();
-    let receipt = J::parse(&src.read_text("docs/admission_replay_verification.json").unwrap()).unwrap();
+    let receipt = J::parse(&src.read_text("dag/derivations/06_wdp/lean_receipts/admission_replay_verification.json").unwrap()).unwrap();
     assert!(receipt.g("verified").truthy());
     assert_eq!(receipt.g("theorems_checked").as_i64(), Some(41));
     for def_name in [

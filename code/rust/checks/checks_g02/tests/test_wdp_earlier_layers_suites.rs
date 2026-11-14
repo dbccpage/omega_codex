@@ -2629,7 +2629,7 @@ fn test_owe13_periodic_landmark_uniform_mutation_and_bounded_memory_reductions()
 
     // 7. The recorded receipt for the Lean module says: verified, 38 theorems, axioms
     // within {propext, Quot.sound}. This reads the receipt file; it does not run Lean.
-    let rec = read_json("docs/wdp_bridge_obligation_reductions_verification.json").expect("receipt");
+    let rec = read_json("dag/derivations/06_wdp/lean_receipts/wdp_bridge_obligation_reductions_verification.json").expect("receipt");
     assert_eq!(rec["verified"], true);
     assert_eq!(rec["theorems_checked"], 38);
     let allowed = rec["allowed_axioms"].as_array().expect("allowed_axioms");

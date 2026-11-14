@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C09"
 lean_module: "Computation.TagColouring"
 lean_file: "lean4/Computation/TagColouring.lean"
-receipt: "docs/computation_tag_colouring_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json"
 parents:
   - "OWE-01"
   - "DER-155"
@@ -33,7 +33,7 @@ In lean4/Computation/TagColouring.lean (core-only reconstruction of OmegaCodex@4
 
 ## §2. Lean Correspondence
 
-Module `Computation.TagColouring` in `lean4/Computation/TagColouring.lean`, receipt `docs/computation_tag_colouring_verification.json`: 78 theorems, axiom tally Quot.sound, propext: 53; none: 10; propext: 15. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.TagColouring` in `lean4/Computation/TagColouring.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json`: 78 theorems, axiom tally Quot.sound, propext: 53; none: 10; propext: 15. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

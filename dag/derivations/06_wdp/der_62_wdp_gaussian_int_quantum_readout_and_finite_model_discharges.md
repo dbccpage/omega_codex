@@ -95,7 +95,7 @@ Establish and check the invariant declarations in `WitnessedDifference.GaussianI
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GaussianIntQuantumReadout`
 - **Source File**: `lean4/WitnessedDifference/GaussianIntQuantumReadout.lean`
-- **Verification Receipt**: `docs/wdp_gaussian_int_quantum_readout_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_gaussian_int_quantum_readout_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `gaussian_ext`
@@ -145,7 +145,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.GaussianIntQuantumReadout` for which the target invariant fails in `code/python/src/wdp/quantum_foundations.py`, or by a receipt hash mismatch in `docs/wdp_gaussian_int_quantum_readout_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.GaussianIntQuantumReadout` for which the target invariant fails in `code/python/src/wdp/quantum_foundations.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_gaussian_int_quantum_readout_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

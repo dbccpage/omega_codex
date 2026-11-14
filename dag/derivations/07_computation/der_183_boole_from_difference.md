@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C01"
 lean_module: "Computation.BooleFromDifference"
 lean_file: "lean4/Computation/BooleFromDifference.lean"
-receipt: "docs/computation_boole_from_difference_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json"
 parents:
   - "OWE-01"
   - "DER-01"
@@ -31,7 +31,7 @@ In lean4/Computation/BooleFromDifference.lean (new core-only derivation on the t
 
 ## §2. Lean Correspondence
 
-Module `Computation.BooleFromDifference` in `lean4/Computation/BooleFromDifference.lean`, receipt `docs/computation_boole_from_difference_verification.json`: 24 theorems, axiom tally Quot.sound, propext: 6; none: 8; propext: 10. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.BooleFromDifference` in `lean4/Computation/BooleFromDifference.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json`: 24 theorems, axiom tally Quot.sound, propext: 6; none: 8; propext: 10. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 
