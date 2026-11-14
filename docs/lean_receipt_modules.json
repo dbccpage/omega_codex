@@ -4031,6 +4031,18 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WolandSelectedRecheckVerdict",
+      "namespace": "WitnessedDifference.WolandSelectedRecheckVerdict.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.WolandNewestRecheck",
+        "WitnessedDifference.WolandSuccessorRecheck"
+      ],
+      "receipt": "dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json"
     }
   ]
 }

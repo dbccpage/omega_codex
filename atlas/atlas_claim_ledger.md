@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 448 | 446 | 440 | 377 |
+| DERIVED | 449 | 447 | 441 | 378 |
 | OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 448 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 449 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## Architecture review checkpoint
 
@@ -9324,3 +9324,15 @@ In a finite chronological Woland history with admitted continuation markers, rep
 - [Written derivation](../dag/derivations/06_wdp/woland_newest_recheck/README.md)
 - [Lean source](../lean4/WitnessedDifference/WolandNewestRecheck.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json)
 - [Rust check](../code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json)
+
+<a id="der-371"></a>
+
+## DER-371 · Woland verdict from the selected recheck
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Fix a final candidate, its host-custodied manifest, an effective acceptance, and supplied historical replay and receipt data. The newest eligible replay pair determines the verdict. If no pair is eligible there is no host check on record. If the selected action's acceptance is stale, the verdict is CURRENT_ACCEPTANCE_UNCHECKED even when the pair is blocked. For a current action, blocking precedes receipt evaluation. For a current unblocked pair with a receipt, binding mismatch precedes manifest mismatch, and a correctly bound receipt on the final manifest gives CHECK_PASSED at exit zero or CHECK_FAILED otherwise. The verdict reads no other receipt once the pair is fixed.
+
+- [Written derivation](../dag/derivations/06_wdp/woland_selected_recheck_verdict/README.md)
+- [Lean source](../lean4/WitnessedDifference/WolandSelectedRecheckVerdict.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_selected_recheck_verdict/lean_receipts/woland_selected_recheck_verdict_verification.json)
+- [Rust check](../code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json)

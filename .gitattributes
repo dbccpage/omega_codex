@@ -93,3 +93,5 @@ dag/derivations/09_information/der_9119/evidence/lean.json -text -whitespace
 dag/derivations/09_information/der_9120/evidence/lean.json -text -whitespace
 dag/derivations/09_information/der_9121/evidence/lean.json -text -whitespace
 dag/derivations/09_information/der_9122/evidence/lean.json -text -whitespace
+
+dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json -text

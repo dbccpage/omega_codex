@@ -117,6 +117,10 @@ The checkpoint classifies all 3,360 indexed candidate blob pairs across 3,721 pa
 
 The benchmark review now records the [miniF2F template census and H3 sensitivity calculation](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-grouping-and-h3-sensitivity).
 
+## Woland verdict from the selected recheck
+
+[DER-371](atlas_claim_ledger.md#der-371) connects historical replay selection to the verdict for the effective acceptance. The seven Lean theorems and seven Rust tests have source-bound receipts. The Atlas and ledger cover 539 nodes.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.

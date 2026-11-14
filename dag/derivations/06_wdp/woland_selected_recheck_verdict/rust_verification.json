@@ -1,0 +1,42 @@
+{
+  "schema": "omega_codex.woland_selected_recheck_verdict_rust_verification/1",
+  "source_commit": "007c266135f1ea7e11c985b06aad6e2904ac831b",
+  "check": "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs",
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g08",
+    "--test",
+    "test_woland_selected_recheck_verdict"
+  ],
+  "toolchains": {
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)"
+  },
+  "exit_status": 0,
+  "tests": {
+    "passed": [
+      "activation_at_end_makes_last_recheck_stale",
+      "current_blocked_pair_overrides_earlier_passes_and_its_payload",
+      "current_final_receipt_decides_both_exits_independent_of_earlier_receipts",
+      "current_pair_binding_and_manifest_precede_exit",
+      "invalid_newest_action_id_cannot_borrow_an_older_pass",
+      "no_eligible_recheck_has_no_host_check",
+      "stale_blocked_pair_reports_stale_before_blocked"
+    ],
+    "failed": 0,
+    "ignored": 0
+  },
+  "file_sha256": {
+    "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs": "14348c2fec1dc8b9ce86b402910c764c8858e6afb7ea5aa19de49072a8880220",
+    "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "code/rust/Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+    "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be"
+  },
+  "scope": "Seven finite tests of composed replay selection and verdict, with an original acceptance and two admitted successors. Host binding comparison and final manifest custody are supplied."
+}
