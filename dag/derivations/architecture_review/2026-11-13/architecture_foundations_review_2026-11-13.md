@@ -76,7 +76,7 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [ran] The one-sided exact sign test at 0.05 can first reject with five of five favorable discordant pairs. Six of seven gives 1/16, and seven of eight gives 9/256. The review's conservative 1/80 threshold first permits seven of seven. The assumed single-comparison 80% planning counts are 98, 135 and 196 for H1, H2 and H3 respectively. At the proposed sample sizes, including the observed practical margin lowers the estimated success probability to about 53%, 47% and 49% under the original planning rates. [inferred] Freeze the unit and multiplicity rule before any calls. Repeated seeds in the same task do not increase the distinct-task count. An interval wholly below the claimed margin refutes it. Insufficient precision is inconclusive. [Exact planning and cohorts](#appendix-d-falsifiable-endpoints) [Paired margin analysis](#paired-effect-margins-and-unresolved-grades)
 
-[ran] Historical LGGR replay found 432 eligible clean snapshots from 188 worlds. A no-model separator baseline matched all 432 targets. On the expanded domain with one-step-outside states, no historical snapshot admitted a uniformly correct four-unit tree. [inferred] H1 needs the no-model control. H2 is a partial-classification experiment with solve and recall guards. A uniformly decisive variant needs a different menu or cap. [Finite baselines](#appendix-d-falsifiable-endpoints)
+[ran] Historical LGGR replay found 432 eligible clean snapshots from 188 worlds. A no-model separator baseline matched all 432 targets. On the expanded domain with one-step-outside states, no historical snapshot admitted a uniformly correct four-unit tree. [inferred] H1 tests policy recovery against the vendor arms and uses the exact solver as a ceiling control. H2 is a partial-classification experiment with solve and recall guards. A uniformly decisive variant needs a different menu or cap. [H1 control and historical headroom](#h1-solve-ceiling-and-historical-headroom)
 
 [read] The Woland CLI can exit zero with an IDE action pending. A bound successful checker can also record a typed clarification with `NOT_SOLVED`. [inferred] Use the same frozen outcome adapter for every arm. Count a submitted candidate with a hidden pass as solved, including silent correct submissions. Count an explicit success claim with a hidden failure as false success. Score missing output and checked clarification as unsolved. An unavailable hidden grade leaves the pair unresolved. [ran] A temporary scoring probe passed 60 combinations. [IDE output](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/entrypoints/teamwork_cli.py#L720) [Checked clarification](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L195) [Scoring evidence](#appendix-d-falsifiable-endpoints)
 
@@ -1918,6 +1918,250 @@ mod tests {
 [ran] **H2 worst-case budget.** I searched all deterministic adaptive trees over the admitted menu, separately for each of the 1,200 historical snapshots. A tree had to classify every admitted world. With exact reads and the advertised domain alone, 1,053 snapshots were solvable within four units. After adding the generator’s one-step-outside states, none were solvable within four. At six units, 600 were solvable with exact reads and 35 when up to two informative reads could be malformed. A separate unpruned tree search agreed on 384 budget decisions. The result bounds uniformly correct verdicts on the declared finite domains. The proposed empirical endpoint may still show gains with abstention and errors.
 [inferred] Freeze a full-domain budget preflight for the H2 cohort. If the task contract requires a decisive verdict for every admitted state, four units fails on the historical replay. Keep the four-unit endpoint as a partial-classification test with the existing solve and accept-recall guards. Any decisive variant needs a separately priced menu or larger budget. [local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:experiments/lggr_rsi_swarm/generate.py:204](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L204) [local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:code/operations/swarm/evidence_access.py:24](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L24) [Codex Bellman recurrence](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L697)
 
+### H1 solve ceiling and historical headroom
+
+[ran] The pinned Codex decoder theorem supplies a correct one-read policy when a deterministic read separates every pair with different targets and the realized image has a section. The new scratch proof uses decidable equality on the target and has no axioms. The separate finite counting lemma checks that if this control solves all n assigned tasks, every contender solving at most n has zero room for a positive solve gain over it. [inferred] For H1, the public table supplies representatives and the hypothesis supplies an affordable separating read. This establishes the ceiling under the sound-read and finite-domain assumptions. The planned vendor arms could still differ in how often they recover the policy. [Pinned decoder theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37)
+
+[ran] Independently reconstructed exact targets from the 400 published worlds and all 1,200 recorded snapshots. For each locally passing clean snapshot with both targets possible, the Rust probe constructs a decoder per affordable read. It rejects a read if one answer has two targets, selects the least price with check ID as tie-break, and then evaluates the selected check at the hidden assignment. It recovered 432 eligible snapshots in 188 distinct worlds and classified all 432 correctly. The archived four-unit C@4 policy solved 392/432. The L-B and L-C controller arms each solved 421/432, for at most 11 additional solves against either. Twenty percentage points would require 87 additional solves. [Exact target and hidden domain](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L133) [Outcome semantics](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L146) [Historical event corpus](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/evidence/evaluation/swarm-00/events.jsonl.gz#L2237)
+
+[ran] Selecting the earliest eligible draw in each world gives 188 paired units. The recorded C@4, L-B and L-C policies solve 172, 184 and 182 respectively. Their headroom is 16, four and six additional solves. The margin would require 38. There are 70 allocation, 45 combined, 42 interface and 31 temporal worlds, each family with both targets. L-0 covers only 42 of the selected worlds and solves all 42. [read] L-0 uses a preselected subset. L-B and L-C use an information-gain and a collision-pair advisory note, respectively. Their labels belong to the prior study. [Official controller roles and assignment](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L130) [Historical decision categories](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L22)
+
+[inferred] Keep the exact solver as a separate control and interpret H1 as an empirical comparison of policy recovery against the two vendor arms. Preflight the planned task interface on a disjoint development cohort. For the 120-world evaluation, a comparator with more than 96 solves makes the observed 20-point gain arithmetically impossible. Record such a ceiling separately from policy acquisition cost or calibration. The historical replay supplies no result for Claude Code, Woland or a fresh sealed cohort.
+
+<details>
+<summary>Scope, commands and scratch evidence</summary>
+
+[ran] Export instances.json and swarm-00 through swarm-19 events.jsonl.gz from LGGR at 0b026fac77076df047bcc77f2dfd6533d9e91f11. Verify the blobs, then join snapshot files, offline targets and the controller-phase verdicts by instance and draw. Select the four-unit offline decisions for B, C, dependency_risk, recently_changed and round_robin. The compact projection uses the keys id, draw, files, target, offline and live. Live entries carry decision, target and spent. The input and result hashes are in the WOLAND spine evidence.
+
+[ran] With Lean 4.33.0, place the pinned ComponentReports source in scratch and run `lean -o ComponentReports.olean ComponentReports.lean` followed by `lean Headroom.lean` with that directory on LEAN_PATH. The final run exited zero. An initial attempt used a tactic unavailable in the pinned core.
+
+```lean
+import ComponentReports
+
+open WitnessedDifference.ComponentReports
+
+theorem oneReadSolves
+    {W O V : Type} [DecidableEq V] (obs : W → O) (goal : W → V)
+    (sectionOf : Image obs → W)
+    (sectionLaw : ∀ a : Image obs, obs (sectionOf a) = a.1)
+    (separates : ∀ x y : W, goal x ≠ goal y → obs x ≠ obs y) :
+    ∃ d : Image obs → V, ∀ x : W, d (Image.of obs x) = goal x := by
+  refine (decoder_exists_iff_fiber_constant obs goal sectionOf sectionLaw).2 ?_
+  intro x y same
+  by_cases equal : goal x = goal y
+  · exact equal
+  · exact False.elim (separates x y equal same)
+
+theorem noPositiveSolveGain (n exact contender margin : Nat)
+    (positive : 0 < margin) (control : exact = n) (bounded : contender ≤ n) :
+    ¬ exact + margin ≤ contender := by omega
+
+theorem historicalMarginHeadroom :
+    (421 + 87 > 432) ∧ (184 + 38 > 188) ∧ (182 + 38 > 188) ∧
+    (392 + 87 > 432) ∧ (172 + 38 > 188) := by decide
+
+#print axioms oneReadSolves
+#print axioms noPositiveSolveGain
+#print axioms historicalMarginHeadroom
+```
+
+[ran] With Rust 1.99.0 and cached serde_json, run `rustc --edition=2021 --extern serde_json=PATH_TO_RLIB -L dependency=PATH_TO_DEPS headroom.rs -o headroom.exe`, then `headroom.exe instances.json snapshots.json`. Both commands exited zero.
+
+```rust
+use serde_json::{Value as J, json};
+use std::collections::{BTreeMap, BTreeSet};
+use std::{env, fs};
+
+type Values = BTreeMap<String, i64>;
+
+fn num(v: &J) -> i64 { v.as_i64().unwrap() }
+fn str_(v: &J) -> &str { v.as_str().unwrap() }
+fn rows(v: &J) -> &[J] { v.as_array().unwrap() }
+
+fn evaluate(e: &J, x: &Values, t: &Values) -> Option<i64> {
+    if let Some(n) = e.as_i64() { return Some(n); }
+    let (op, arg) = e.as_object().unwrap().iter().next().unwrap();
+    assert_eq!(e.as_object().unwrap().len(), 1);
+    if op == "x" { return x.get(str_(arg)).copied(); }
+    if op == "t" { return Some(t[str_(arg)]); }
+    let values: Vec<i64> = rows(arg).iter().map(|a| evaluate(a, x, t)).collect::<Option<_>>()?;
+    Some(match op.as_str() {
+        "+" => values.iter().sum(),
+        "*" => values.iter().product(),
+        "-" => { assert_eq!(values.len(), 2); values[0] - values[1] },
+        "max" => *values.iter().max().unwrap(),
+        _ => panic!("unexpected expression operation {op}"),
+    })
+}
+
+fn holds(c: &J, x: &Values, t: &Values) -> bool {
+    let (Some(lhs), Some(rhs)) = (evaluate(&c["lhs"], x, t), evaluate(&c["rhs"], x, t)) else {
+        return false;
+    };
+    match str_(&c["op"]) { "<=" => lhs <= rhs, ">=" => lhs >= rhs, v => panic!("{v}") }
+}
+
+fn snapshot(i: &J, files: &J) -> (Values, BTreeMap<String, bool>) {
+    let mut x = Values::new();
+    let mut local = BTreeMap::new();
+    for m in rows(&i["modules"]) {
+        let name = str_(&m["name"]);
+        let params = m["params"].as_object().unwrap();
+        let mut mx = Values::new();
+        let mut valid = true;
+        for line in files[str_(&m["file"])].as_str().unwrap_or("").lines() {
+            let actual = line.split('#').next().unwrap().trim();
+            if actual.is_empty() { continue; }
+            let Some((key, value)) = actual.split_once('=') else { valid = false; continue; };
+            let key = key.trim();
+            let value = value.trim();
+            let digits = value.strip_prefix('-').unwrap_or(value);
+            if !params.contains_key(key) || digits.is_empty() || !digits.bytes().all(|b| b.is_ascii_digit()) {
+                valid = false;
+            } else if let Ok(n) = value.parse::<i64>() {
+                let k = format!("{name}.{key}");
+                if mx.contains_key(&k) { valid = false; } else { mx.insert(k, n); }
+            } else {
+                valid = false;
+            }
+        }
+        let ranges = params.iter().all(|(key, spec)| mx.get(&format!("{name}.{key}"))
+            .is_some_and(|v| num(&spec["lo"]) <= *v && *v <= num(&spec["hi"])));
+        let tests = rows(&m["local"]).iter().all(|c| holds(c, &mx, &Values::new()));
+        local.insert(name.to_owned(), valid && ranges && tests);
+        x.extend(mx);
+    }
+    (x, local)
+}
+
+fn worlds(i: &J) -> Vec<Values> {
+    let mut result = vec![Values::new()];
+    for h in rows(&i["hidden"]) {
+        let mut next = Vec::new();
+        for partial in result {
+            for v in rows(&h["domain"]) {
+                let mut world = partial.clone();
+                assert!(world.insert(str_(&h["name"]).into(), num(v)).is_none());
+                next.push(world);
+            }
+        }
+        result = next;
+    }
+    result
+}
+
+fn target(i: &J, x: &Values, lg: bool, t: &Values) -> bool {
+    lg && rows(&i["global"]).iter().all(|c| holds(c, x, t))
+}
+
+fn read(i: &J, check: &J, x: &Values, l: &BTreeMap<String, bool>, t: &Values) -> i64 {
+    match str_(&check["kind"]) {
+        "probe" => (t[str_(&check["param"])] >= num(&check["threshold"])).into(),
+        "sum_probe" => (rows(&check["params"]).iter().map(|p| t[str_(p)]).sum::<i64>()
+            >= num(&check["threshold"])).into(),
+        "measure" => t[str_(&check["param"])],
+        "integration" => holds(rows(&i["global"]).iter()
+            .find(|c| c["id"] == check["constraint"]).unwrap(), x, t).into(),
+        "local" => l[str_(&check["module"])].into(),
+        v => panic!("{v}"),
+    }
+}
+
+fn count(row: &mut [usize; 4], result: &str, wanted: &str) {
+    row[0] += 1;
+    row[1] += usize::from(result == wanted);
+    row[2] += usize::from(result == "accept" && wanted != "accept");
+    row[3] += usize::from(result == "defer");
+}
+
+fn main() {
+    let args: Vec<_> = env::args().collect();
+    assert_eq!(args.len(), 3);
+    let inst: J = serde_json::from_slice(&fs::read(&args[1]).unwrap()).unwrap();
+    let snap: J = serde_json::from_slice(&fs::read(&args[2]).unwrap()).unwrap();
+    let by_id: BTreeMap<_,_> = rows(&inst["evaluation"]).iter().map(|i| (str_(&i["id"]), i)).collect();
+    let mut all_keys = BTreeSet::new();
+    let mut eligible_ids = BTreeSet::new();
+    let mut first_draw = BTreeMap::new();
+    let mut prices = BTreeMap::<i64, usize>::new();
+    let mut support = BTreeMap::<&str, [usize; 4]>::new();
+    let mut offline = BTreeMap::<&str, [usize; 4]>::new();
+    let mut live = BTreeMap::<&str, [usize; 4]>::new();
+    let mut first_scores = BTreeMap::<&str, [usize; 4]>::new();
+    let mut first_family = BTreeMap::<&str, [usize; 2]>::new();
+    let mut first_live = BTreeMap::<&str, [usize; 4]>::new();
+
+    for s in rows(&snap) {
+        let id = str_(&s["id"]);
+        let draw = num(&s["draw"]);
+        assert!(all_keys.insert((id, draw)));
+        let i = by_id[id];
+        let (x, local) = snapshot(i, &s["files"]);
+        let green = local.values().all(|v| *v);
+        let actual: Values = i["truth"].as_object().unwrap().iter()
+            .map(|(k,v)| (k.clone(),num(v))).collect();
+        let wanted = if i["control"] == "out_of_model" { "model_mismatch" }
+            else if target(i, &x, green, &actual) { "accept" } else { "reject" };
+        assert_eq!(s["target"], wanted, "{id}:{draw}");
+        if !green || i["control"] != "clean" { continue; }
+        let ws = worlds(i);
+        let labels: Vec<bool> = ws.iter().map(|t| target(i, &x, green, t)).collect();
+        if labels.iter().all(|b| *b == labels[0]) { continue; }
+        let q = rows(&i["checks"]).iter().filter(|q| num(&q["cost"]) <= 4)
+            .filter_map(|q| {
+                let mut map = BTreeMap::new();
+                for (t,label) in ws.iter().zip(&labels) {
+                    if map.insert(read(i,q,&x,&local,t),*label).is_some_and(|old| old != *label) {
+                        return None;
+                    }
+                }
+                Some((num(&q["cost"]), str_(&q["id"]), q, map))
+            }).min_by_key(|(cost,id,_,_)| (*cost,*id));
+        let Some((price,_,q,decoder))=q else { continue; };
+        assert!(ws.contains(&actual));
+        let prediction = if decoder[&read(i,q,&x,&local,&actual)] { "accept" } else { "reject" };
+        assert_eq!(prediction, wanted);
+        *prices.entry(price).or_default() += 1;
+        eligible_ids.insert(id);
+        first_draw.entry(id).and_modify(|r: &mut (i64, &J)| {
+            if draw < r.0 { *r = (draw, s); }
+        }).or_insert((draw,s));
+        count(support.entry(str_(&i["family"])).or_default(), prediction, wanted);
+        for (a, verdict) in s["offline"].as_object().unwrap() {
+            count(offline.entry(a).or_default(), str_(verdict), wanted);
+        }
+        for (a, r) in s["live"].as_object().unwrap() {
+            assert_eq!(r["target"], wanted);
+            assert!(num(&r["spent"]) <= 4);
+            count(live.entry(a).or_default(), str_(&r["decision"]), wanted);
+        }
+    }
+
+    for (id, (_, s)) in &first_draw {
+        let wanted = str_(&s["target"]);
+        first_family.entry(str_(&by_id[id]["family"])).or_default()[usize::from(wanted == "accept")] += 1;
+        for (a, verdict) in s["offline"].as_object().unwrap() {
+            count(first_scores.entry(a).or_default(), str_(verdict), wanted);
+        }
+        for (a, r) in s["live"].as_object().unwrap() {
+            count(first_live.entry(a).or_default(), str_(&r["decision"]), wanted);
+        }
+    }
+    assert_eq!((all_keys.len(), by_id.len(), eligible_ids.len()), (1200, 400, 188));
+    assert_eq!(prices, BTreeMap::from([(1,76),(2,24),(4,332)]));
+    let result=json!({
+        "early_eligible_draw_per_world": first_family, "prices": prices,
+        "all_eligible_by_family": support, "offline_all": offline, "controller_all": live,
+        "offline_per_world": first_scores, "controller_per_world": first_live,
+        "score_fields": ["eligible", "correct", "false_accept", "defer"],
+        "family_fields": ["reject", "accept"]
+    });
+    println!("{}", serde_json::to_string_pretty(&result).unwrap());
+}
+```
+
+</details>
+
 **LGGR corpus and checker boundary**
 
 - [ran] The published corpus contains 400 evaluation IDs with seed suffixes and a truth record for each. The controller renders those IDs in the visible global contract. The original protocol routes truth only to the gateway and grader at runtime. The published tasks cannot serve as newly held-out tests. [LGGR@0b026fac:experiments/lggr_rsi_swarm/instances.json:4072](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/instances.json#L4072) [LGGR@0b026fac:code/operations/swarm/domain.py:195](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L195) [LGGR@0b026fac:experiments/lggr_rsi_swarm/runner.py:317](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L317) [LGGR@0b026fac:experiments/lggr_rsi_swarm/PROTOCOL.md:30](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L30)
@@ -2124,6 +2368,8 @@ fn main() {
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] Lean 4.33.0 elaborated the one-read and solve-ceiling argument. Rust 1.99.0 confirmed the historical headroom from 21 verified LGGR input blobs and 1,200 snapshots. The [H1 evidence](#h1-solve-ceiling-and-historical-headroom) records the exact scope and commands.
 
 - [ran] The seven-pin revision search found 115 occurrences in 100 Lean and Rust files under the stated filters. Lean 4.33.0 elaborated eight selected Codex statements and Rust 1.99.0 ran 17 tests. See the [source-revision crosswalk](#source-revision-crosswalk-for-information-and-learning).
 

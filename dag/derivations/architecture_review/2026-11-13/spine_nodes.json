@@ -20156,6 +20156,298 @@
             "Independent direct binomial checks and exhaustive missing-pair completion checks"
           ]
         }
+      },
+      "h1_headroom": {
+        "evidence_tag": "ran",
+        "status": "VERIFIED_FINITE",
+        "historical_unit": "earliest eligible draw per distinct world",
+        "results": {
+          "all_eligible_by_family": {
+            "allocation": [
+              172,
+              172,
+              0,
+              0
+            ],
+            "combined": [
+              69,
+              69,
+              0,
+              0
+            ],
+            "interface": [
+              126,
+              126,
+              0,
+              0
+            ],
+            "temporal": [
+              65,
+              65,
+              0,
+              0
+            ]
+          },
+          "controller_all": {
+            "L-0": [
+              98,
+              97,
+              0,
+              1
+            ],
+            "L-B": [
+              432,
+              421,
+              0,
+              10
+            ],
+            "L-C": [
+              432,
+              421,
+              0,
+              11
+            ]
+          },
+          "controller_per_world": {
+            "L-0": [
+              42,
+              42,
+              0,
+              0
+            ],
+            "L-B": [
+              188,
+              184,
+              0,
+              4
+            ],
+            "L-C": [
+              188,
+              182,
+              0,
+              6
+            ]
+          },
+          "early_eligible_draw_per_world": {
+            "allocation": [
+              37,
+              33
+            ],
+            "combined": [
+              27,
+              18
+            ],
+            "interface": [
+              14,
+              28
+            ],
+            "temporal": [
+              11,
+              20
+            ]
+          },
+          "family_fields": [
+            "reject",
+            "accept"
+          ],
+          "offline_all": {
+            "B@4": [
+              432,
+              231,
+              0,
+              201
+            ],
+            "C@4": [
+              432,
+              392,
+              0,
+              40
+            ],
+            "dependency_risk@4": [
+              432,
+              275,
+              0,
+              157
+            ],
+            "recently_changed@4": [
+              432,
+              202,
+              0,
+              230
+            ],
+            "round_robin@4": [
+              432,
+              186,
+              0,
+              246
+            ]
+          },
+          "offline_per_world": {
+            "B@4": [
+              188,
+              107,
+              0,
+              81
+            ],
+            "C@4": [
+              188,
+              172,
+              0,
+              16
+            ],
+            "dependency_risk@4": [
+              188,
+              128,
+              0,
+              60
+            ],
+            "recently_changed@4": [
+              188,
+              82,
+              0,
+              106
+            ],
+            "round_robin@4": [
+              188,
+              80,
+              0,
+              108
+            ]
+          },
+          "prices": {
+            "1": 76,
+            "2": 24,
+            "4": 332
+          },
+          "score_fields": [
+            "eligible",
+            "correct",
+            "false_accept",
+            "defer"
+          ]
+        },
+        "conditional_ceiling": "On the admitted clean cohort, if read outcomes are sound and every admitted world is enumerated, the exact readout solves every task.",
+        "historical_snapshot_count": 1200,
+        "historical_cohort_assigned": 188,
+        "margin": "1/5",
+        "net_required_historical": 38,
+        "net_required_planned": 24,
+        "source_pins": [
+          {
+            "path": "experiments/lggr_rsi_swarm/instances.json",
+            "git_blob": "c6f7940923e16b5bc0ec44058ae1410abb7cdc89",
+            "sha256": "9fc295051b95a7567ba01a560a33827f92442fa82a4b799c0068396793eab00e"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-00/events.jsonl.gz",
+            "git_blob": "e4b80a211d51e460b7a4217f84ca8171ce7343aa",
+            "sha256": "bc4fd5b90430c8aecd12bb1090a81c71a8c5cc9e733722a81804dee2ebedabc3"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-01/events.jsonl.gz",
+            "git_blob": "691acc70ec0f5a37829ff619d34a4829484908b2",
+            "sha256": "e055a7a1775166bdfe41eb8ca715c697903e07c415b359fc5a9d25832cac985b"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-02/events.jsonl.gz",
+            "git_blob": "cd449aedf66e2bd4f50735bd598b9f3644c70483",
+            "sha256": "10135b88f40747f682f694f608cb2c746ff8b3398b855743277855207e99abc2"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-03/events.jsonl.gz",
+            "git_blob": "8517c483b8583fec30e3f95bd3b53732be7b3141",
+            "sha256": "ef3768f6f2c442b9c00f88038c0edd830246697cf2b76847bf1517e42d960a98"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-04/events.jsonl.gz",
+            "git_blob": "6e9433440db4b6707d8114dd5c5616e743f37e4f",
+            "sha256": "1ffc6af17275d84de0c3ed36ba5e8a2e3d79d48ff346cc7d1854d1981ab36b45"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-05/events.jsonl.gz",
+            "git_blob": "e092c08c423e1599e9aca376ca9597321c9c74cd",
+            "sha256": "4cf22e254a51a521ab90aca83cfc5f609fc0979818f11f61641dc0d3cc1f0715"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-06/events.jsonl.gz",
+            "git_blob": "a1e08dc43346adfe7c35e6075f44560be797e02d",
+            "sha256": "2fd13f3150f844ef17539d3981c35cc4c27f8dae07dd9710602804bfe567caf2"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-07/events.jsonl.gz",
+            "git_blob": "c15ee6cf8a61e1998ca2720b5b44c410209ee90b",
+            "sha256": "19cd0f50cfc2335e2351d383154f5c28edb207e886796d5f485fc9be00af5f51"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-08/events.jsonl.gz",
+            "git_blob": "36a9dae4cf6160928dee6661902c69f241b549ed",
+            "sha256": "bf356279016d773c1e6ed0f6071611ef67c42d1225cc6341ad1e2a03ac8914aa"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-09/events.jsonl.gz",
+            "git_blob": "c1d0e653201fc74128aed40fa0f61e4bbbb27391",
+            "sha256": "d0e7c3c9ea136622cb38cd8b51727fd1b77de48dc452e0142be0d4216911b9ad"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-10/events.jsonl.gz",
+            "git_blob": "b428f9f2484206a8f893bb0cf11182509d3cd5c4",
+            "sha256": "701d1dac59b688f4e1b242143e274d15b48c33fdc26772d77c29de4829433123"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-11/events.jsonl.gz",
+            "git_blob": "a76cd1ea64470f7d603756b3bd9e08dc8ea08014",
+            "sha256": "0c24434a49a416acb2ab5f14e3ce9aa7cdebeb813502d5d88e0886837b5a48a6"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-12/events.jsonl.gz",
+            "git_blob": "fd3b84ac1d3e837f95ca481611345a137394ac37",
+            "sha256": "ba36747ca32b23e874c5fcfa0c97771ac37302d6051a655717a51ded9ce923df"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-13/events.jsonl.gz",
+            "git_blob": "b5f419cb3fa7ff4bb179f8694107102191c436eb",
+            "sha256": "55bbe9747bf18fd4281fc9be444a621e2ee4ce242cfd97fe722f5131c671bd10"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-14/events.jsonl.gz",
+            "git_blob": "be4c92d2e21b9e4feae5ea7dbf3eed85c13767b4",
+            "sha256": "f8a2d3ce7a997899718165d14c92c2231b0a46e6e54509d60081185080ef2781"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-15/events.jsonl.gz",
+            "git_blob": "bf4cb2dfe09a39fe4a2cc59da02e0b1a78d8d040",
+            "sha256": "38ca9cc5a88f19c55717f4eb05283fab301ac91df3947e86e125e72b3b28ad2d"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-16/events.jsonl.gz",
+            "git_blob": "494ec2ee489920bec56971d908c1923f083f1738",
+            "sha256": "5a8f2d043ab3015ad3d8b80334305972cbdf88bd67f6ed8b77ab74bae37f5048"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-17/events.jsonl.gz",
+            "git_blob": "7c78c53cba7219bd402c9fbbf60c05618ced6e4a",
+            "sha256": "1745d3befbcd0f9148b2645b9c69f0c410e16f6fd66d4bb6974ce143ad08edd0"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-18/events.jsonl.gz",
+            "git_blob": "3dc6fcac2c165d67537f2470f40e1652ffe8bde8",
+            "sha256": "3ec28bfda75a7289c954335cf72eb830e924b1c7185ba9af09067033347f697d"
+          },
+          {
+            "path": "experiments/lggr_rsi_swarm/evidence/evaluation/swarm-19/events.jsonl.gz",
+            "git_blob": "7a96ac90b80122e7fcc7052367b25fc6815abdf9",
+            "sha256": "21d1353b4c5a43a6c3a6d7707fd3bdc95f545fc4b91285b950a693bf1036b5eb"
+          }
+        ],
+        "projection_sha256": "e5b383879359827e85b4c01832e3d9c00999962e355d3d68f0d466772175e16f",
+        "result_sha256": "d8d9ed5318be45800759be8465d09848b64092f578a1a431e16804b5383f87d2",
+        "scratch_rust_sha256_lf": "a6e13065e7f6a768973f1876f6ecafa518e2ea75baf85d34665d3aacb32c3e81",
+        "scratch_lean_sha256_lf": "9e61724d48571e2738fdbd41c4b3aca84570bdc092e10f5028eb969e3c4d78d9",
+        "axioms_output": [
+          "'oneReadSolves' does not depend on any axioms",
+          "'noPositiveSolveGain' depends on axioms: [propext, Quot.sound]",
+          "'historicalMarginHeadroom' does not depend on any axioms"
+        ]
       }
     },
     "checked_refinement_conditions": {
