@@ -37,3 +37,6 @@ dag/derivations/06_wdp/route/** -text -whitespace
 
 # Preserve the relocated legacy integration registry and its inputs.
 dag/derivations/integration/legacy_2026-11-09/** -text -whitespace
+
+# Preserve the relocated recovered-source provenance package.
+dag/derivations/integration/recovered_sources/** -text -whitespace
