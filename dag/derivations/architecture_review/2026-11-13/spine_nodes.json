@@ -2115,6 +2115,77 @@
         "evidence_tag": "inferred",
         "statement": "For one frozen task, define D from admissible state differences and Q from the reports actually available to seats. Prove that equality of QD readouts captures the chosen runtime report equivalence, that different D values separate the specific target verdict when claimed, and that the operation is called before the decision it is intended to affect. Separately establish any rank implementation correspondence in Lean."
       }
+    },
+    "graph_observer_coverage_scope": {
+      "lean_fixture": {
+        "source": {
+          "repo": "local_green_global_red_lggr",
+          "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+          "path": "lean4/LggrVIII.lean",
+          "blob": "2cc19f21d69dae4714f801dd544294b33516e3ab",
+          "line": 780
+        },
+        "command": "#check LggrVIII.realizable_defect_soundness_kernel_intersection\n#print axioms LggrVIII.realizable_defect_soundness_kernel_intersection",
+        "version": "Lean 4.35.0",
+        "exit_code": 0,
+        "output": "LggrVIII.realizable_defect_soundness_kernel_intersection (lam v1 v2 alpha : Int) (hlam : lam ≥ 0) :\n  (List.map LggrVIII.defectL1 (LggrVIII.stealthDefects lam)).sum = 6 * lam ∧\n    (LggrVIII.deleteCoord0 (lam, 0, 0) = (0, 0) ∧\n        LggrVIII.deleteCoord1 (0, lam, 0) = (0, 0) ∧ LggrVIII.deleteCoord2 (0, 0, lam) = (0, 0)) ∧\n      ((-0 = 0 ∧ -0 = 0) ∧ (-v1 = 0 ∧ -v2 = 0 ↔ v1 = 0 ∧ v2 = 0)) ∧\n        LggrVIII.absInt (1 + alpha) + LggrVIII.absInt (alpha - 1) ≥ 2 ∧\n          LggrVIII.absInt (1 + 0) + LggrVIII.absInt (0 - 1) = 2\n'LggrVIII.realizable_defect_soundness_kernel_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "theorem": "LggrVIII.realizable_defect_soundness_kernel_intersection",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "statement": "The stated integer fixture has total defect 6*lam for lam≥0, the three coordinate deletions annihilate their displayed axis defects, two coordinate readings jointly separate the displayed coupled two-coordinate defect, and the specified integer shift costs at least 2 with equality at zero.",
+        "evidence_tag": "ran"
+      },
+      "native_refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/graph.rs",
+          "blob": "bccbb65c68b5b12fd507d5e1663e923534e707a8",
+          "line": 57
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/graph.rs",
+          "blob": "bccbb65c68b5b12fd507d5e1663e923534e707a8",
+          "line": 79
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/graph.rs",
+          "blob": "bccbb65c68b5b12fd507d5e1663e923534e707a8",
+          "line": 103
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/graph.rs",
+          "blob": "bccbb65c68b5b12fd507d5e1663e923534e707a8",
+          "line": 138
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/lggr.rs",
+          "blob": "1aaea527866c6f7e76d72f8ffbafb7a6400960e8",
+          "line": 197
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_local_green_global_red_lggr/src/lggr_v.rs",
+          "blob": "b1010f06fbb788a0d517e227536e8347dbdf487e",
+          "line": 125
+        }
+      ],
+      "graph_assumptions": "Supplied finite scalar graph, identity projectors and scalar observers, zero projection tolerance, positive edit weights, and edge-coordinate rows.",
+      "runtime_measures": "Weighted L1 cost of the supplied edit. For D=I and Q assembled from selected edge-coordinate rows, rank(QD)=rank(D) exactly when every coordinate is selected. An empty selection supplies the zero row.",
+      "relation": "The Lean integer fixture and native exact rank test both exhibit coordinate invisibility, on distinct admitted spaces.",
+      "missing_edge": "Identify the image of the actual Woland defect presentation and prove the selected report map separates target values on that image. Connect the resulting witnesses to an admitted Woland verdict and benchmark intervention. The declared graph route and integer fixture leave this open."
     }
   },
   {
