@@ -2,8 +2,12 @@
 use super::lggr_diagnostic_quotient::{
     packet, source_kernel as diagnostic_kernel, target_setoid, Packet,
 };
-use super::lggr_local_quotient::{source_point, target_point};
-use crate::spine::distinction::{unary_factor, Rel};
+use super::lggr_local_quotient::source_point;
+#[cfg(test)]
+use super::lggr_local_quotient::target_point;
+use crate::spine::distinction::Rel;
+#[cfg(test)]
+use crate::spine::distinction::unary_factor;
 /// Equality of all five fields. This relation has three classes, versus four diagnostics.
 pub fn packet_relation() -> Rel {
     Rel::from_fn(8, |i, j| packet(source_point(i)) == packet(source_point(j)))

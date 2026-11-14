@@ -304,7 +304,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_packet_insufficiency.rs",
-      "sha256_lf": "8e82e973472d275930ccb6d95c740bc0254b240debe300178b647002e7013e8d"
+      "sha256_lf": "9a0ea683f8a5c3414e70e61238ff7b483fea896ee61d6038eb2cc37cd1fb2d3c"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",

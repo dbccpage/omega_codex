@@ -74,7 +74,8 @@
     "Initial harness file extraction omitted the ignored actual Lean test; test registration was corrected before the successful four-test run with --include-ignored.",
     "Initial mutation-test link failed because the chosen temporary directory did not exist. Created the exact ignored .lake/tmp directory and reran; all four tests passed.",
     "Author review found three existential mutants were true alternative claims with incompatible proof witnesses. Replaced them with false universal claims (refuted by x=y), then reran the original and all sixteen mutation controls.",
-    "The reviewed mutation rerun encountered a transient disk-space error and left an incomplete log; it was not accepted. The already-built test binary was rerun to completion: four tests passed, including all sixteen reviewed mutants."
+    "The reviewed mutation rerun encountered a transient disk-space error and left an incomplete log; it was not accepted. The already-built test binary was rerun to completion: four tests passed, including all sixteen reviewed mutants.",
+    "Restricted two Rust imports used only by tests to cfg(test), removing the new non-test library warnings without changing calculations or public types. Final workspace build and numerical replay run on this source."
   ],
   "executed_commands": [],
   "execution_log_sha256": {}

@@ -39,7 +39,7 @@
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45",
-    "code/rust/src/spine/information/lggr_packet_insufficiency.rs": "8e82e973472d275930ccb6d95c740bc0254b240debe300178b647002e7013e8d",
+    "code/rust/src/spine/information/lggr_packet_insufficiency.rs": "9a0ea683f8a5c3414e70e61238ff7b483fea896ee61d6038eb2cc37cd1fb2d3c",
     "code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs": "9a94acccfee84610ee2ad0ec1a9845a38fae432b6fa67834cedecd1e82e4464c",
     "dag/derivations/09_information/der_9117/evidence/E13Oracle.lean": "6f5924a17bcfa7c5fe59412c853626fb027ff9c81fd2c6d070180bb494407bfe",
     "dag/derivations/09_information/der_9117/evidence/theorem_types.txt": "5116df8ccb25080dc10075b85c3bc5907efd0c36df469efdbb49c9d163b735e4",
