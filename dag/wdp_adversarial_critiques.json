@@ -4330,7 +4330,7 @@
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs."
     },
     "DER-9123": {
-      "soundness": "Author review; no independent reviewer asserted. Universal theorem hypotheses include every field and order law plus decidable comparison. The full theorem and instance dependency audit excludes classical choice.",
+      "soundness": "Author review; no independent reviewer asserted. Quantified theorem hypotheses include every field and order law plus decidable comparison. The full theorem and instance dependency audit excludes classical choice.",
       "prose_vs_code": "Generic algebraic prerequisite only; neither epsilon-delta differentiability nor the published F2 optimum is established by this node. The zero inverse convention is explicit.",
       "boundaries_assumptions": "The structure is supplied, not generated from the primitive mark. Seven rational inputs give bounded executable checks, not a proof for arbitrary fields.",
       "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs.",

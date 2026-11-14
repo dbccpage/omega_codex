@@ -10,4 +10,4 @@ Implementation author only; no independent reviewer is asserted.
 - Place this reusable module in Outside models and analysis. The sole admission edge supplies Lean and the conditional field/order host. No false derivation edge to the discrete Noether node was added.
 - The source archive is read-only and deletion eligibility is false. Prior regression receipts are preserved; new integration receipts are stored separately.
 
-Final integration gates and remote publication are recorded in validation.json once executed. An initial audit launcher used unqualified theorem names; opening the namespace repaired the launcher without modifying any theorem.
+Final integration passed: Lake (428 jobs), Rust workspace build, Fisher compilation, S1-S4 maintenance gates, all 46 graph regressions, Atlas and source-bound receipt checks. validation.json records these results. Remote branch verification is a separate LGGR followup; no main import is asserted. An initial audit launcher used unqualified theorem names; opening the namespace repaired the launcher without modifying any theorem.
