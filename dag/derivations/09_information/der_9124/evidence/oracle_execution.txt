@@ -1,0 +1,1 @@
+RATIONAL HOST VERIFIED: 21 raw inputs, 42 scaled representatives, 441 pairs, 343 triples, 105 natural powers and 147 integer powers

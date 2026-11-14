@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 562 nodes: 363 on the seven rungs, 194 in bands off the ladder, 5 unsorted.
+The DAG has 563 nodes: 363 on the seven rungs, 195 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ The DAG has 562 nodes: 363 on the seven rungs, 194 in bands off the ladder, 5 un
 | Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 64 | 3 | 8 |
 | Authority and receipts | Authorization boundaries, evaluators, policies. | 17 | 1 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
-| Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 8 | 1 | 0 |
+| Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 9 | 1 | 0 |
 | Roads tried and not needed | Side branches off the main line: an admission tested against a rung and shown unnecessary for it, kept with its price. | 1 | 1 | 0 |
 
 ## Rung 1. Floor
@@ -138,11 +138,11 @@ Audit records, batch syntheses and bridges between source texts. Records about t
 
 DER-56, DER-19, DER-20, DER-33, OWE-12, DER-58, DER-72, DER-73, DER-74, DER-75, TFQ-0554, TFQ-0557, TFQ-0391, TFQ-0555, TFQ-0566, TFQ-0567, TFQ-0454, TFQ-0319, TFQ-0325
 
-### Outside models and analysis (9)
+### Outside models and analysis (10)
 
 Interval enclosures, extrapolation, routing and recurrence results. Tools that assume a host with rationals or reals.
 
-TFQ-0674, TFQ-0698, DER-179, DER-180, DER-181, OWE-50, DER-194, DER-207, DER-9123
+TFQ-0674, TFQ-0698, DER-179, DER-180, DER-181, OWE-50, DER-194, DER-207, DER-9123, DER-9124
 
 ### Roads tried and not needed (2)
 
