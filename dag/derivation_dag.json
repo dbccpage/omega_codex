@@ -36892,7 +36892,7 @@
       "status_detail": "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Finite Priced Observation",
-      "statement": "For a finite state set and finite shelf of deterministic state-preserving measurements with natural-number prices, a fixed suite suffices exactly when it hits the separating set of every equal-report, different-answer pair. The minimum fixed cost is the least sum of member prices over sufficient suites. On each free-report fiber the Bellman value is the minimum worst-case summed read price over correct finite deterministic trees and is attained when finite. The report-first adaptive optimum is the maximum of the fiber optima and is at most the fixed optimum. Both optima are finite exactly when no equal-report, different-answer pair is indistinguishable by the entire shelf. Positive common price scaling preserves the rational costs and optimal choices. Lean establishes these claims. Rust checks the source receipt, statement digests and proof mutations. An independent generic Rust family comparison remains owed under OBL-04.",
+      "statement": "For a finite state set and finite shelf of deterministic state-preserving measurements with natural-number prices, a fixed suite suffices exactly when it hits the separating set of every equal-report, different-answer pair. The minimum fixed cost is the least sum of member prices over sufficient suites. On each free-report fiber the Bellman value is the minimum worst-case summed read price over correct finite deterministic trees and is attained when finite. The report-first adaptive optimum is the maximum of the fiber optima and is at most the fixed optimum. Both optima are finite exactly when no equal-report, different-answer pair is indistinguishable by the entire shelf. Positive common price scaling preserves the rational costs and optimal choices. Lean establishes these claims. Rust checks the source receipt, statement digests and proof mutations. An archived Anomalon execution reports agreement on 376,306 instances in the declared OBL-04 families. Acceptance of this external comparison for OBL-04 is open.",
       "research_map_refs": [
         "N28",
         "N30"
@@ -37015,7 +37015,8 @@
           "atlas/archive/claims/03_finite_obstruction/priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
-          "docs/priced_observation_statement_digests.json"
+          "docs/priced_observation_statement_digests.json",
+          "dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json"
         ]
       }
     },

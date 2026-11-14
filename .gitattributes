@@ -50,3 +50,4 @@ dag/derivations/09_information/der_364/evidence/b2_comparison.tsv -text
 
 # Preserve the Lean observer receipt bytes.
 dag/derivations/06_wdp/observer_readout/observer_readout_verification.json -text
+dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json -text

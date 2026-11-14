@@ -1191,6 +1191,8 @@ Hide the chord and keep the visible bits and mask fixed. When both hidden comple
 
 For a general finite state set with free reports, required answers, and deterministic measurements that leave the state unchanged, a fixed suite must separate every pair with equal reports and different answers. An adaptive strategy can choose its next read from the results so far. The Bellman recursion gives the minimum worst-case sum of prices among decision trees on each report fiber, with the same feasibility condition as for fixed suites [DER-340].
 
+Anomalon's [archived execution record](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) reports agreement between the Lean evaluator and Rust solver on 376,306 declared instances. Its Fano case covers fixed suites. Acceptance of this external comparison for OBL-04 remains open [DER-340].
+
 ### Certificates: how a minimum is witnessed
 
 A minimum over infinitely many potentials is witnessed from the other side. A dual witness is a vector $z$ on the edges that annihilates every coboundary, $\langle z, d_0 u\rangle = 0$, and lies in the weight box, $\lvert z_e \rvert \le w_e$. Then for every repair $u$,
