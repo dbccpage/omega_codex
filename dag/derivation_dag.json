@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "18efc54a98884b00fa1c8e113eca44e389f101654642dff9e69f7c9801cba342"
+          "sha256": "ba1bb7bff6291b492b22c838fefc0f0542a725d2e1896f1d2d847f0e7563b5fd"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
