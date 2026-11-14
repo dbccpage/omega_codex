@@ -107,6 +107,8 @@ The checkpoint now classifies 2,524 of 3,360 candidate blob pairs across 2,816 p
 
 The checkpoint now classifies 2,536 of 3,360 candidate blob pairs across 2,828 path pairs. The remaining 824 await adjudication. The [latest batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#scoped-re-review-and-transitive-evidence-change) covers scoped re-review, transitive evidence change, and receipt custody.
 
+The checkpoint now classifies 2,545 of 3,360 candidate blob pairs across 2,837 path pairs. The remaining 815 await adjudication. The [latest batch](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#registered-reuse-and-fresh-evidence) covers registered reuse, fresh checker evidence, and research receipt custody.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.

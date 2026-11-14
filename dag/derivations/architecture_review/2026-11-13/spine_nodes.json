@@ -19001,7 +19001,127 @@
         "blob": "27f4061b520abf0fc55a4d7045dcdce8f1e955ed",
         "line": 55
       },
-      "remaining": "Bind one learned change to actual evidence, independently check the new candidate on the same task and compare a same-budget no-learning arm. Validate any danger-signal provenance before claiming independent corroboration."
+      "remaining": "Bind one learned change to actual evidence, independently check the new candidate on the same task and compare a same-budget no-learning arm. Validate any danger-signal provenance before claiming independent corroboration.",
+      "registered_recipe_lookup": {
+        "evidence_tag": "ran",
+        "status": "VERIFIED_FINITE",
+        "receipt": {
+          "refs": [
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine_woland/use_cases/checked_ddc_reuse.py",
+              "blob": "6fe6d24373262d772c0a1cfe4a97440f2dcad0a2",
+              "line": 224
+            },
+            {
+              "repo": "anomalon",
+              "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+              "path": "omega_engine_woland/domain/checked_reuse.py",
+              "blob": "869b613d431339ea02904ba26a272cbad334fc03",
+              "line": 103
+            },
+            {
+              "repo": "proposal_fidelity_protocol_pfp",
+              "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+              "path": "ops/adversary/use_cases/checked_ddc_reuse.py",
+              "blob": "68a126f4cec94ae5a427b98e80f7969ae6afaab0",
+              "line": 223
+            }
+          ],
+          "harness": "\nimport ast\nimport hashlib\nimport json\nimport pathlib\nimport sys\nimport types\nfrom dataclasses import dataclass\nfrom pathlib import Path\n\nimport pydantic\n\nroot = pathlib.Path(sys.argv[1])\nmodels = types.ModuleType(\"isolated.checked_reuse\")\nsys.modules[models.__name__] = models\nm = ast.parse((root / \"models.py\").read_bytes())\nm.body = [node for node in m.body if not (isinstance(node, ast.ImportFrom) and node.module == \"ddc_program\")]\n# The unused program binding type is supplied only so the untouched models can be defined.\nmodels.DdcProgramBinding = dict\nexec(compile(m, \"pinned_models\", \"exec\"), models.__dict__)\n\n@dataclass\nclass Ok:\n    value: object\n@dataclass\nclass Err:\n    error: object\n@dataclass\nclass Refusal:\n    code: str\n    message: str\n    locus: str\n\ndef digest(data):\n    return hashlib.sha256(data).hexdigest()\n\ndef digest_object(record):\n    return digest(json.dumps(record, sort_keys=True, separators=(\",\", \":\")).encode())\n\ndef fail(code):\n    raise ValueError(code)\n\ndef unavailable(*args, **kwargs):\n    raise AssertionError(\"lookup crossed its declared selection boundary\")\n\ndef named(tree, name):\n    matches = [item for item in tree.body if isinstance(item, ast.FunctionDef) and item.name == name]\n    if len(matches) != 1:\n        raise AssertionError(name)\n    return matches[0]\n\nsrc = ast.parse((root / \"reuse.py\").read_bytes())\nother = ast.parse((root / \"pfp.py\").read_bytes())\nassert not any(isinstance(x, ast.FunctionDef) and x.name == \"lookup_checked_ddc_reuse\" for x in other.body)\nenv = {\n    \"Path\": Path, \"Ok\": Ok, \"Err\": Err, \"Refusal\": Refusal, \"_hash\": digest,\n    \"_program_digest\": digest_object, \"_fail\": fail,\n    \"CheckedReuseFallback\": models.CheckedReuseFallback, \"ValidationError\": pydantic.ValidationError,\n    \"RewriteRefusal\": type(\"RewriteRefusal\", (ValueError,), {}),\n    \"ArchiveCustodyError\": type(\"ArchiveCustodyError\", (ValueError,), {}),\n}\nfuture = ast.parse(\"from __future__ import annotations\").body\nexec(compile(ast.fix_missing_locations(ast.Module(body=future+[named(src, \"lookup_checked_ddc_reuse\")], type_ignores=[])), \"pinned_lookup\", \"exec\"), env)\nlookup = env[\"lookup_checked_ddc_reuse\"]\ndef row(id, seed, contract, p):\n    return types.SimpleNamespace(recipe_id=id, target_task=types.SimpleNamespace(\n        seed=seed, premises=p, contract=types.SimpleNamespace(sha256=contract)))\n\nA, B = \"a\"*64, \"b\"*64\ncalls = []\ndef apply(**kw):\n    calls.append(kw[\"recipe_id\"])\n    return Ok(kw[\"recipe_id\"])\n\ndef run(rows, seed, contract, p):\n    calls.clear()\n    env.update(load_checked_reuse_registry=lambda *args: types.SimpleNamespace(recipes=rows),\n               apply_checked_ddc_recipe=apply)\n    value = lookup(registry_path=Path(\"fixture\"), expected_registry_sha256=\"c\"*64, target_seed=seed,\n        target_premises=p, target_contract_sha256=contract, output_path=Path(\"unused\"),\n        source_check=unavailable, target_check=unavailable, native_support=unavailable)\n    if isinstance(value, Err):\n        assert not calls\n        return value.error.code\n    if isinstance(value.value, str):\n        assert calls == [value.value]\n        return \"SELECTED\"\n    assert not calls\n    assert value.value.mathematical_acceptance == \"NOT_SOLVED\"\n    assert value.value.authority_effect == \"None\" and value.value.provider_calls == 0\n    return value.value.fallback_action\n\nresults = {}\nbase = row(\"target\", \"seed\", A, {\"x\": 1})\nfor label, rows, seed, contract, premises, expected in [\n    (\"unique\", [base], \"seed\", A, {\"x\": 1}, \"SELECTED\"),\n    (\"other_seed\", [base], \"new\", A, {\"x\": 1}, \"RUN_FRESH_WORKFLOW\"),\n    (\"missing_premise\", [base], \"new\", A, {\"x\": None}, \"QUERY_USER_MORE_INFO\"),\n    (\"contract_changed\", [base], \"seed\", B, {\"x\": 1}, \"REUSE_CONTRACT_CHANGED\"),\n    (\"premise_changed\", [base], \"seed\", A, {\"x\": 2}, \"REUSE_STALE_PREMISES\"),\n    (\"ambiguous\", [base, row(\"other\", \"seed\", A, {\"x\": 1})], \"seed\", A, {\"x\": 1}, \"REUSE_AMBIGUOUS_RECIPE\"),\n]:\n    observed = run(rows, seed, contract, premises)\n    assert observed == expected, (label, observed)\n    results[label] = observed\nprint(json.dumps({\"controls\": results, \"python\": sys.version.split()[0], \"pydantic\": pydantic.__version__}, sort_keys=True))\n",
+          "command": "python -I -B review.py <scratch>",
+          "exit_code": 0,
+          "result": {
+            "controls": {
+              "ambiguous": "REUSE_AMBIGUOUS_RECIPE",
+              "contract_changed": "REUSE_CONTRACT_CHANGED",
+              "missing_premise": "QUERY_USER_MORE_INFO",
+              "other_seed": "RUN_FRESH_WORKFLOW",
+              "premise_changed": "REUSE_STALE_PREMISES",
+              "unique": "SELECTED"
+            },
+            "pydantic": "2.13.5",
+            "python": "3.13.11"
+          },
+          "scope": "Exact pinned lookup AST and fallback model, with supplied registry records and a recipe-application spy. Fresh checker and native execution were not exercised."
+        },
+        "runtime_refs": [
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+            "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+            "line": 1006
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+            "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+            "line": 1039
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/checked_ddc_reuse.py",
+            "blob": "6fe6d24373262d772c0a1cfe4a97440f2dcad0a2",
+            "line": 142
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/checked_ddc_reuse.py",
+            "blob": "6fe6d24373262d772c0a1cfe4a97440f2dcad0a2",
+            "line": 224
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/checked_ddc_reuse.py",
+            "blob": "6fe6d24373262d772c0a1cfe4a97440f2dcad0a2",
+            "line": 328
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/checked_ddc_reuse.py",
+            "blob": "6fe6d24373262d772c0a1cfe4a97440f2dcad0a2",
+            "line": 342
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/checked_ddc_reuse.py",
+            "blob": "6fe6d24373262d772c0a1cfe4a97440f2dcad0a2",
+            "line": 364
+          },
+          {
+            "repo": "anomalon",
+            "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_woland/use_cases/checked_ddc_reuse.py",
+            "blob": "6fe6d24373262d772c0a1cfe4a97440f2dcad0a2",
+            "line": 473
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "ops/adversary/use_cases/checked_ddc_reuse.py",
+            "blob": "68a126f4cec94ae5a427b98e80f7969ae6afaab0",
+            "line": 223
+          },
+          {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "ops/adversary/use_cases/checked_ddc_reuse.py",
+            "blob": "68a126f4cec94ae5a427b98e80f7969ae6afaab0",
+            "line": 382
+          }
+        ],
+        "statement": "The pinned Anomalon lookup selects the unique exact recipe or returns the typed fallback or refusal. Six isolated fixtures cover selection, fresh-workflow fallback, clarification, stale premises, changed contract and ambiguity.",
+        "source_difference": "The PFP module retains named recipe application and dispatch readback. The corresponding module at its pin has no lookup_checked_ddc_reuse function.",
+        "open": "Bind a learning output to an approved recipe registration and demonstrate fresh target checks and a measured benefit against a same-budget no-learning arm. The lookup evidence does not establish this connection."
+      }
     },
     "joint_kernel_evidence_path": {
       "refs": [
