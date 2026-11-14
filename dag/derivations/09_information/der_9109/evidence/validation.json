@@ -3,7 +3,7 @@
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
   "omega_parent_pr_commit": "a7909714c7f4923d80c69d254a3aac405ace1d63",
-  "status": "SLICE_CHECKED_INTEGRATION_PENDING",
+  "status": "LOCAL_VALIDATED_PR_UNMERGED",
   "scope": "Complete source E5 arithmetic iff statements and all five leaf proof terms retained, with a second derivation through current Omega Boolean definitions and existing predicate adapters. Current Omega partition/zero-defect proofs supply signed-class correspondence. Only Boolean verdicts; no empirical evaluator claim or complete publication migration.",
   "results": {
     "lean_census": {
@@ -12,7 +12,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "receipt_verified": false
+      "receipt_verified": true
     },
     "numerical_comparison": {
       "tests_passed": 3,
@@ -26,11 +26,83 @@
       "tests_passed": 4,
       "false_variants_rejected": 8,
       "original_compiles": true,
-      "receipt": null
+      "receipt": "docs/gated_execution_receipts/test_lggr_normal_forms.json",
+      "commit": "f986278081304629abf931be04b482467c052f5b"
     },
     "lake_build": {
       "exit_code": 0,
       "jobs": 414
+    },
+    "required_gates": [
+      {
+        "name": "rust_workspace_build",
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "exit_code": 0
+      },
+      {
+        "name": "fisher_compile",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s1",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s2",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s3",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "exit_code": 0
+      },
+      {
+        "name": "atpu_s4",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "exit_code": 0
+      }
+    ],
+    "s3_final": {
+      "tests_passed": 3,
+      "recording_disabled": true
+    },
+    "s4_final": {
+      "tests_passed": 16,
+      "recording_disabled": true,
+      "physical_measurements": 0
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 546,
+      "edges": 1717,
+      "modules": 339,
+      "theorems": 9635
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 546,
+      "check_mode_passed": true
+    },
+    "graph_and_catalog_regressions": {
+      "dag_tests": 22,
+      "scope_count_tests": 5,
+      "tripartite_tests": 6,
+      "gap_catalog_tests": 13,
+      "failures": 0
+    },
+    "generated_audits": {
+      "tripartite_exit_code": 0,
+      "gap_catalog_exit_code": 0,
+      "classification": "PERFECTED",
+      "classification_scope": "Artifact/receipt classification only; no empirical or migration closure."
     }
   },
   "lggr_deletion_eligible": false,
@@ -46,5 +118,85 @@
     "Physical hardware"
   ],
   "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
-  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR."
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [
+    {
+      "check": "Lean Boolean normal-form adapter",
+      "detail": "Replaced broad simplification with explicit core Boolean lemmas, then corrected the negated-Boolean lemma. Copied source proof blocks remained unchanged.",
+      "logs": [
+        "e5-build.log",
+        "e5-build-final.log"
+      ]
+    },
+    {
+      "check": "Rust custody wrapper generation",
+      "detail": "Repaired a delimiter error found by rustfmt before execution; original compilation, custody and all eight mutants then passed."
+    }
+  ],
+  "whitespace_check": "Pass excluding the byte-preserved numerical execution log, whose final blank line is retained as raw evidence.",
+  "executed_commands": [
+    {
+      "name": "lake",
+      "command": "lake build",
+      "exit_code": 0
+    },
+    {
+      "name": "numerical",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e5_ -- --include-ignored",
+      "exit_code": 0
+    },
+    {
+      "name": "mutations",
+      "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
+      "exit_code": 0
+    },
+    {
+      "name": "lean_receipt",
+      "command": "code/rust/target/debug/check_primitive_difference.exe --module WitnessedDifference.LggrINormalForms --verify-receipt",
+      "exit_code": 0
+    },
+    {
+      "name": "dag",
+      "command": "code/rust/target/debug/validate_derivation_dag.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "tripartite",
+      "command": "code/rust/target/debug/generate_tripartite_correspondence_audit.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "gap_catalog",
+      "command": "code/rust/target/debug/generate_test_gap_catalog.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "graph_catalog_tests",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g07 -p checks_g09 --test test_derivation_dag --test test_dag_scope_counts --test test_tripartite_correspondence_audit --test test_test_gap_catalog",
+      "exit_code": 0
+    },
+    {
+      "name": "atlas",
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+      "exit_code": 0
+    }
+  ],
+  "execution_log_sha256": {
+    "e5-numeric.log": "b3a9da4fd7953dd448787eefbe20d3d4bf9eec7dc56135f5fb55454796ab3b2f",
+    "e5-mutations.log": "f20bca100e4bab88bf7c169f045bdc4687017337e0f5478aae878fb617a4fc3c",
+    "e5-lake-full.log": "a19c7672653f640c9e794e187c407c98a778f1d1063d3a1edd11c6a76ccc0ebe",
+    "e5-receipt-verify.log": "db0a0bc49b5ee1ca3e1857585fb3c3519d7b4298ed9f4138255a2ae110c15b59",
+    "e5-gated-execution.log": "629a659d25c5815af3be9655fd5462cbafba62e9a22d01dc516615adccec211d",
+    "e5-dag-validator.log": "b05e37ee83f5039f643b73355deac993b35fcaefde2c26754477a1b56b4acaa2",
+    "e5-audit.log": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+    "e5-gap-catalog.log": "7ab761474cc770c06798f8ec5856ca01ae7218577fb1709c0ee5d8a110a1996e",
+    "e5-final-regressions.log": "1e75ef54c7ec8394932a915e0f77525cd25ed58715c63f7a551ee41e8e387b29",
+    "e5-atlas-check.log": "4ca6567fad2d43e7f03352d6e800dd75bc8317253cfe15b9d8dc9f304941b133",
+    "e5-gate-rust_workspace_build.log": "b153595d441a1736de65425644d660b858302b1e37e29eff585bc031d1064452",
+    "e5-gate-fisher_compile.log": "500cc712771b519fc686f7a12702e2a6b12d6eec9f2b984a5eb750b505a836c3",
+    "e5-gate-autop_s1.log": "5ae85ee6b8f69ac7ab5ff32040ca6e47aa7234ae2db151bffce65029c0e5aaa0",
+    "e5-gate-autop_s2.log": "0354d2b311a9cc8bf4d3163d9f15d4ba09e0bd892a9a8d7f58d99252f4ebca77",
+    "e5-gate-autop_s3.log": "536bd8edefbfc8cc7be2d2e1057532a2c2d22d239c64183ff4e91fc7409f317a",
+    "e5-gate-atpu_s4.log": "6b05c0a724878b82164df36508d650dd5fa85d110bdf2ebab4d0b5b841367a6e"
+  }
 }
