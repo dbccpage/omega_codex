@@ -545,7 +545,59 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| CS | [read] `Coda.factor_implies_constant` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean#L31) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/axiom_report.txt#L14) | [read] A factorization forces query constancy on the report fibers. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer3_cs.rs#L78) | [inferred] Supply coarse/fine maps and a query. Instantiate the realized-image decoder criterion and include a positive fixture and a mixed fiber. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/README.md#L1) |"
+    "correspondence_evidence": "| CS | [read] `Coda.factor_implies_constant` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean#L31) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/axiom_report.txt#L14) | [read] A factorization forces query constancy on the report fibers. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer3_cs.rs#L78) | [inferred] Supply coarse/fine maps and a query. Instantiate the realized-image decoder criterion and include a positive fixture and a mixed fiber. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/README.md#L1) |",
+    "finite_witness_fiber_review": {
+      "evidence_tag": "ran",
+      "lean": [
+        {
+          "theorem": "WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ComponentReports.lean",
+            "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "line": 37
+          },
+          "axioms": []
+        },
+        {
+          "theorem": "WitnessedDifference.ComponentReports.not_fiber_constant_iff_collision",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ComponentReports.lean",
+            "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "line": 57
+          },
+          "axioms": []
+        }
+      ],
+      "rust": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/derivation_controls/wdp_p2a_residual.rs",
+          "blob": "0530234cfd6d476fcfff8eee59def8ce69e4d462",
+          "line": 9
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "code/rust/src/wdp/derivation_controls/wdp_p2a_residual.rs",
+          "blob": "d9d6c12429186c26f7e534d75399d54ce9db2a5c",
+          "line": 9
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/tests/engine_wdp/derivation_controls/wdp_p2a_residual.rs",
+          "blob": "539750a886b5c14fbf72efb82873ecfcd35bf92e",
+          "line": 9
+        }
+      ],
+      "binary_tables_per_copy": 5460,
+      "scope": "The Lean decoder equivalence uses a section of the realized report image. Extracting a collision from failed fiber constancy assumes decidable output equality and decidable collision. Rust checks the collision predicate on supplied aligned tables. Runtime use needs to bind state, witness and query to the same carrier."
+    }
   },
   {
     "id": "CODA_CS_Q",
@@ -748,7 +800,50 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| FDA | [read] `Coda.FDA.terminal_has_history` `[propext]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean#L74) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/axiom_report.txt#L16) | [read] If the specified pipeline returns a successful terminal, there exist successful route, descend, verify and terminalize intermediates. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer8_fda.rs#L37) | [inferred] Supply pipeline and grant relation. Define checker adequacy and a separate act permission for one host terminal. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/README.md#L1) |"
+    "correspondence_evidence": "| FDA | [read] `Coda.FDA.terminal_has_history` `[propext]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean#L74) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/axiom_report.txt#L16) | [read] If the specified pipeline returns a successful terminal, there exist successful route, descend, verify and terminalize intermediates. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer8_fda.rs#L37) | [inferred] Supply pipeline and grant relation. Define checker adequacy and a separate act permission for one host terminal. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/README.md#L1) |",
+    "fixture_scope_review": {
+      "evidence_tag": "read",
+      "layer8_flag_only": [
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/coda_application/tests/test_layers_1_to_9.py",
+          "blob": "a6897ce3841b1b56dc9882080ada8fc195a168d0",
+          "line": 170
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/test_coda_layers_1_to_9.rs",
+          "blob": "7d793e1d028bca13e7dda9fbbf9c6af1fde1f757",
+          "line": 228
+        }
+      ],
+      "nonzero_with_invalid_grant": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/test_coda_pipeline_flow.rs",
+          "blob": "6f7f256fc42316c97396ac9d46b2002250be1bd4",
+          "line": 104
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/test_coda_pipeline_flow.rs",
+          "blob": "6f7f256fc42316c97396ac9d46b2002250be1bd4",
+          "line": 107
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_wdp/test_coda_pipeline_flow.rs",
+          "blob": "6f7f256fc42316c97396ac9d46b2002250be1bd4",
+          "line": 113
+        }
+      ],
+      "missing_test": "Hold external-grant verification and other authorization premises fixed while varying the residual predicate. Record the terminal branch and token outcome."
+    }
   },
   {
     "id": "CODA_GTLA",
@@ -931,6 +1026,161 @@
         "adapter": "Exact integer matrix API for the tested bounded entries"
       },
       "missing_edge": "Bind a host table family to an admitted group representation, verify transpose is inverse for each table, and bind indexed orientations to the formal vertex path and product order. The host route directly invokes the shape-checked product."
+    },
+    "finite_descent_and_self_reference_review": {
+      "evidence_tag": "ran",
+      "lean": {
+        "theorem": "WitnessedDifference.ComponentReports.glue_exists_unique",
+        "ref": {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/ComponentReports.lean",
+          "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+          "line": 188
+        },
+        "axioms": [
+          "Quot.sound"
+        ],
+        "toolchain": "4.35.0"
+      },
+      "descent": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_category_theory/src/finite_report_descent.rs",
+          "blob": "fa62d4bb06b60bc880a6ad492cff039bcb13994a",
+          "line": 308
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_category_theory/src/finite_report_descent.rs",
+          "blob": "4b80f456f091704f2fc74330d3868c7f05a5619f",
+          "line": 308
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_category_theory/src/finite_report_descent.rs",
+          "blob": "c3d341f2314d248f58b7cd4fb174e79262f75209",
+          "line": 308
+        }
+      ],
+      "self_reference": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_category_theory/src/finite_self_reference.rs",
+          "blob": "e7059844371630a0ba04db159b1897aa54117ee0",
+          "line": 128
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_category_theory/src/finite_self_reference.rs",
+          "blob": "cd6d89c3edec2a21c51e79ceb00454f34196bc86",
+          "line": 128
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_category_theory/src/finite_self_reference.rs",
+          "blob": "e562ff1376233e892cce2ef48aa25869dac7c3f9",
+          "line": 128
+        }
+      ],
+      "scope": "Lean glues compatible total functions on a supplied cover with a selector. The Rust presheaf enumerates admissible global reports and may have empty or non-singleton fibers. Self-reference realizability concerns supplied tables.",
+      "remaining": "Supply a correspondence from runtime seat evidence to the exact admitted cover, report sets, restriction maps and observation events."
+    },
+    "retention_and_sensing_review": {
+      "evidence_tag": "ran",
+      "retention": [
+        {
+          "theorem": "greatest_forward_relation",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
+            "line": 58
+          },
+          "axioms": [],
+          "toolchain": "4.35.0",
+          "input_sha256": "31e6a5deafa07ab09e387f4d27965512127926bfa25c02ea609eb9eb82cbb9aa"
+        },
+        {
+          "theorem": "stabilized_approximation_iff_word_compatible",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
+            "line": 164
+          },
+          "axioms": [],
+          "toolchain": "4.35.0",
+          "input_sha256": "31e6a5deafa07ab09e387f4d27965512127926bfa25c02ea609eb9eb82cbb9aa"
+        },
+        {
+          "theorem": "raw_readout_descends_iff",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/RetentionChoices.lean",
+            "blob": "d2c35730c20cd8cc302dc5f78222ff31c56c673d",
+            "line": 116
+          },
+          "axioms": [
+            "Quot.sound"
+          ],
+          "toolchain": "4.35.0",
+          "input_sha256": "31e6a5deafa07ab09e387f4d27965512127926bfa25c02ea609eb9eb82cbb9aa"
+        }
+      ],
+      "sensing": {
+        "theorem": "repair_invariance_iff_annihilates",
+        "ref": {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/LegacyObserverAdapters.lean",
+          "blob": "e4cf940ccec12d693866b9b16ac4f131441e7c09",
+          "line": 9
+        },
+        "axioms": [],
+        "toolchain": "4.35.0",
+        "input_sha256": "53e3802c3ce544337a69dcd5fb838781d90b92309f962f8995912a9f99078f9b"
+      },
+      "native_retention": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_category_theory/src/finite_retention_choices.rs",
+          "blob": "d3f34b977250019ebc0877eb312ce1f36a9e2db7",
+          "line": 189
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_category_theory/src/finite_retention_choices.rs",
+          "blob": "ebd53ca9c52ff02a8831f3a215a1e5c3f9ee81ce",
+          "line": 189
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_category_theory/src/finite_retention_choices.rs",
+          "blob": "16507bd89917718edcd4dc5a6f7e7b4d8876c9cc",
+          "line": 189
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "code/rust/src/spine/succession/retention_choices.rs",
+          "blob": "ef6da5718d44821885635446aaa7565830c78b6a",
+          "line": 101
+        }
+      ],
+      "remaining": "Bind the supplied transition, report and comparison to actual events. To use the quotient, prove equivalence and report constancy. To use linear sensing, bind both exact maps and their intended repair action."
     }
   },
   {
@@ -1072,6 +1322,31 @@
         "pull_request": "https://github.com/dbccpage/omega_codex/pull/97",
         "state": "open draft"
       }
+    },
+    "affine_joint_support_boundary": {
+      "evidence_tag": "read",
+      "math": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+        "blob": "1812a5a44b1b69218dc9793308cfad368413d090",
+        "line": 17487
+      },
+      "derivation_scope": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/wdp_appx_joint_support/derivation.md",
+        "blob": "b7c86ae5e608c05a2751062812d8d01cbdca8324",
+        "line": 96
+      },
+      "rust": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_wdp/src/joint_support_recovery.rs",
+        "blob": "2d85bb1059e939963f914d4f1756d583050dc7d9",
+        "line": 377
+      },
+      "remaining": "Formalize and bind the critical-cell transfer if a runtime claim uses it. Independently authenticate actual observations and distinguish model-input bounds from mathematical infeasibility."
     }
   },
   {
@@ -1517,6 +1792,59 @@
         }
       ],
       "missing_edge": "For every admitted transcript, exhibit one candidate and checker-input identity preserved from the issued artifact to replayed host facts. Show that the concrete host verdict and each reported obstruction come from the designated checker on that identity and current scope. Show that the consumer checks a separate current mandate before any action. The extracted stage rule consumes facts and cannot establish their provenance."
+    },
+    "finite_reasoning_certificate_boundary": {
+      "evidence_tag": "ran",
+      "lean": [
+        {
+          "theorem": "checkProof_sound",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
+            "line": 172
+          },
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "toolchain": "4.35.0",
+          "input_sha256": "11760eaa06c22ce852ba1813e9d8a6713bd24a9a221d99393ed774aa20f88595"
+        },
+        {
+          "theorem": "checkCountermodel_sound",
+          "ref": {
+            "repo": "omega_codex",
+            "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+            "path": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+            "blob": "c5d9af747ed3c85f4cd2d3685e4b3947cc7f3794",
+            "line": 212
+          },
+          "axioms": [
+            "propext"
+          ],
+          "toolchain": "4.35.0",
+          "input_sha256": "11760eaa06c22ce852ba1813e9d8a6713bd24a9a221d99393ed774aa20f88595"
+        }
+      ],
+      "emitters": [
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/reasoning_refinement.py",
+          "blob": "2d6b249a0a343ab0681edfa692f176763dd3d071",
+          "line": 70
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_wdp/src/witnessed_reasoning_replay.rs",
+          "blob": "29ffda0cf1513178f12da54578f4c61beebb1c8d",
+          "line": 55
+        }
+      ],
+      "remaining": "Bind the actual task to the encoded theory and goal, and bind the execution receipt to the checked module. These soundness implications do not establish task correspondence or confer authority."
     }
   },
   {
@@ -16778,6 +17106,112 @@
         }
       },
       "missing_edge": "Join settled provider attempts and usage classes to every measured benchmark run. Record the price snapshot, rounding rule and exact per-attempt cost, then include retries, cache classes and wall time in the declared benchmark export."
+    },
+    "native_gate_projection_review": {
+      "evidence_tag": "read",
+      "native_projection": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs",
+        "blob": "689fe6a3b6a786637ce01eb771dc7a08fc04d560",
+        "line": 196
+      },
+      "host_dispatch": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+        "blob": "43bf98adf31aa74cbebef39293f5fb993c565067",
+        "line": 181
+      },
+      "native_action_policy": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+        "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+        "line": 787
+      },
+      "host_final_verdict": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/verdict.py",
+        "blob": "ffe233c74daa0f4dfa9fc0d182072cf4156af393",
+        "line": 126
+      },
+      "reference_replay": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/infrastructure/teamwork_native_gates.py",
+        "blob": "01e41864021e50ea24f6f9deae944fc44a07e421",
+        "line": 2144
+      },
+      "pfp_python_projection": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "ops/adversary/domain/native_gate_check.py",
+        "blob": "e93fb0d1b3b7228649f76ed6990b3b58335ccc16",
+        "line": 506
+      },
+      "finding_scope": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/finding.py",
+        "blob": "962d625bd1b719eb8f3fc16929457d0af3d7ba2d",
+        "line": 199
+      },
+      "missing_edge": "Fix the candidate, check and authorization context. Show each admitted gate observation implies its specified task predicate. Show retained findings survive the entire transitive repair dependency change. Gate coverage and scope intersection alone leave both proof obligations open."
+    },
+    "learning_admission_review": {
+      "evidence_tag": "read",
+      "proposal_only": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+        "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+        "line": 1006
+      },
+      "application_artifacts": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/actions.py",
+        "blob": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+        "line": 1039
+      },
+      "advisory_review": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+        "blob": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+        "line": 604
+      },
+      "final_manifest": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/use_cases/teamwork/verdict.py",
+        "blob": "ffe233c74daa0f4dfa9fc0d182072cf4156af393",
+        "line": 98
+      },
+      "checked_reuse": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_woland/domain/checked_reuse.py",
+        "blob": "869b613d431339ea02904ba26a272cbad334fc03",
+        "line": 85
+      },
+      "legacy_pfp_immune": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/pfp_turn_loop.rs",
+        "blob": "734f27bea098ee4f779c64c44fe7ceb8f1fe23e8",
+        "line": 112
+      },
+      "newer_eis_rule": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/danger_gate.rs",
+        "blob": "27f4061b520abf0fc55a4d7045dcdce8f1e955ed",
+        "line": 55
+      },
+      "remaining": "Bind one learned change to actual evidence, independently check the new candidate on the same task and compare a same-budget no-learning arm. Validate any danger-signal provenance before claiming independent corroboration."
     }
   },
   {
