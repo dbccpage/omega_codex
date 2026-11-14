@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 526 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 423 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 97 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 527 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 423 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 98 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 423 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 219 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 66 remaining open bridge obligations."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 67 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,26 +21,26 @@
     ]
   },
   "summary": {
-    "total_nodes": 526,
+    "total_nodes": 527,
     "perfected_count": 423,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 97,
+    "non_perfected_count": 98,
     "bucket_counts": {
       "DERIVED": 439,
-      "OWED": 77,
+      "OWED": 78,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 438,
       "lean_partial": 3,
-      "lean_missing": 85,
+      "lean_missing": 86,
       "checks_present": 440,
-      "checks_missing": 86,
+      "checks_missing": 87,
       "gated_nodes": 157,
       "gated_execution_verified": 13,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 219,
-      "prose_documented": 526,
+      "prose_documented": 527,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 439
     },
@@ -49,7 +49,7 @@
     "unique_rust_checks": 260,
     "nodes_with_rust_checks_count": 440,
     "rust_verified": true,
-    "rust_files_present": 663,
+    "rust_files_present": 672,
     "rust_mechanized_nodes_count": 219
   },
   "perfected_nodes": [
@@ -582,7 +582,8 @@
     "OWE-202",
     "OWE-350",
     "DER-340",
-    "OWE-118"
+    "OWE-118",
+    "OWE-120"
   ],
   "nodes": [
     {
@@ -41033,7 +41034,7 @@
             "code/rust/checks/checks_g08/src/morphism_classes.rs": "0768191e7f081aa5fba8d95105684d09aa4f6dcd470158d7dca0bcafc479fbe6",
             "code/rust/checks/checks_g08/src/mutation_census.rs": "c813bd1454e8b22cebb3aeca13998b6d6081c4f920884117fa9f591a67b1f572",
             "code/rust/checks/checks_g08/src/one_way_of_seeing.rs": "2c42911cb9ad720b051d5bcdb7ebeb5285fe70e8dee5bf9d6494b880cc3d853e",
-            "code/rust/checks/checks_g08/src/oq05_to_oq08.rs": "50ff2ca2bb98a108b01b938d5261b034ac6f09e5d16243774221e855de18247f",
+            "code/rust/checks/checks_g08/src/oq05_to_oq08.rs": "bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a",
             "code/rust/checks/checks_g08/src/po_papers.rs": "5c9312335b3534318956f41347e4cc409eaf2c8aba94d7f017fb0e169fc57f5f",
             "code/rust/checks/checks_g08/src/presentation_identity_census.rs": "037af04f5df9be83325b1fcd548c332629442f23579f85e64c04a6609d0cdecf",
             "code/rust/checks/checks_g08/src/proc.rs": "1e49e7649b914d63e2aa5c2b14ab75c59e7c810918a3ee907b7f8c6cf9e0e284",
@@ -41062,7 +41063,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "6db1409837f34b6e98446f2a85d5cb01401440ba514249119d27bf345b91f133",
+            "code/rust/checks/checks_g03/src/validate.rs": "e112503aa40d3b2951e8d7b68d46cc049f1d792876fd77cec63ff8290c9b4521",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41190,7 +41191,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "6db1409837f34b6e98446f2a85d5cb01401440ba514249119d27bf345b91f133",
+            "code/rust/checks/checks_g03/src/validate.rs": "e112503aa40d3b2951e8d7b68d46cc049f1d792876fd77cec63ff8290c9b4521",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41214,7 +41215,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "6db1409837f34b6e98446f2a85d5cb01401440ba514249119d27bf345b91f133",
+            "code/rust/checks/checks_g03/src/validate.rs": "e112503aa40d3b2951e8d7b68d46cc049f1d792876fd77cec63ff8290c9b4521",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41345,7 +41346,7 @@
             "code/rust/checks/checks_g08/src/morphism_classes.rs": "0768191e7f081aa5fba8d95105684d09aa4f6dcd470158d7dca0bcafc479fbe6",
             "code/rust/checks/checks_g08/src/mutation_census.rs": "c813bd1454e8b22cebb3aeca13998b6d6081c4f920884117fa9f591a67b1f572",
             "code/rust/checks/checks_g08/src/one_way_of_seeing.rs": "2c42911cb9ad720b051d5bcdb7ebeb5285fe70e8dee5bf9d6494b880cc3d853e",
-            "code/rust/checks/checks_g08/src/oq05_to_oq08.rs": "50ff2ca2bb98a108b01b938d5261b034ac6f09e5d16243774221e855de18247f",
+            "code/rust/checks/checks_g08/src/oq05_to_oq08.rs": "bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a",
             "code/rust/checks/checks_g08/src/po_papers.rs": "5c9312335b3534318956f41347e4cc409eaf2c8aba94d7f017fb0e169fc57f5f",
             "code/rust/checks/checks_g08/src/presentation_identity_census.rs": "037af04f5df9be83325b1fcd548c332629442f23579f85e64c04a6609d0cdecf",
             "code/rust/checks/checks_g08/src/proc.rs": "1e49e7649b914d63e2aa5c2b14ab75c59e7c810918a3ee907b7f8c6cf9e0e284",
@@ -41374,7 +41375,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee",
-            "code/rust/checks/checks_g03/src/validate.rs": "6db1409837f34b6e98446f2a85d5cb01401440ba514249119d27bf345b91f133",
+            "code/rust/checks/checks_g03/src/validate.rs": "e112503aa40d3b2951e8d7b68d46cc049f1d792876fd77cec63ff8290c9b4521",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -54945,6 +54946,74 @@
           "S5_additive_cost_target"
         ],
         "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-120",
+      "code": "ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-120). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/wdp_action_continuum_owed.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "OQ-05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "action_continuum_bridge_admission"
+        ],
+        "defines_admissions": [
+          "action_continuum_bridge_admission"
+        ],
         "open_bridge_dependencies": []
       }
     }

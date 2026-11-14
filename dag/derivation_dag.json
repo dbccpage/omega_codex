@@ -3,9 +3,9 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 439 derived results (checked by 9427 constructive Lean 4.33.0 theorems across 323 modules with 100% theorem coverage and Rust check programs), 77 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 66 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 526-node derivation DAG is explicitly typed as DERIVED (439), OWED (77), or IMAGINED (10), all 9427 theorems across 323 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 439 derived results (checked by 9427 constructive Lean 4.33.0 theorems across 323 modules with 100% theorem coverage and Rust check programs), 78 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 67 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 527-node derivation DAG is explicitly typed as DERIVED (439), OWED (78), or IMAGINED (10), all 9427 theorems across 323 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
@@ -14,7 +14,7 @@
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 77,
+      "count": 78,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -37512,6 +37512,35 @@
           "code/rust/src/spine/succession/relabel_noether.rs"
         ]
       }
+    },
+    {
+      "id": "OWE-120",
+      "code": "ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation",
+      "statement": "OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_admission.",
+      "research_map_refs": [
+        "N23",
+        "OQ-05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "action_continuum_bridge_admission"
+      ],
+      "defines_admissions": [
+        "action_continuum_bridge_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "docs/wdp_action_continuum_owed.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -47456,6 +47485,36 @@
       "to": "OWE-46",
       "kind": "motivates_bridge",
       "note": "the statement is for one relabelling with an inverse and a finite difference; the statement over real configurations with a one-parameter group and a derivative stays owed."
+    },
+    {
+      "from": "DER-343",
+      "to": "OWE-120",
+      "kind": "motivates_bridge",
+      "note": "the phase is a power of a supplied element for a natural-number action; a phase for a real action is owed."
+    },
+    {
+      "from": "DER-344",
+      "to": "OWE-120",
+      "kind": "motivates_bridge",
+      "note": "the path sum and its composition law are over finite lists; a limit with a normalisation is owed."
+    },
+    {
+      "from": "DER-347",
+      "to": "OWE-120",
+      "kind": "motivates_bridge",
+      "note": "the exact law holds for the quadratic cost only; cancellation away from a stationary configuration for other costs is owed."
+    },
+    {
+      "from": "DER-348",
+      "to": "OWE-120",
+      "kind": "motivates_bridge",
+      "note": "stationarity is for one relabelling and a finite difference; stationarity under every variation with a derivative is owed."
+    },
+    {
+      "from": "OWE-120",
+      "to": "OWE-48",
+      "kind": "motivates_bridge",
+      "note": "the circle and the integral of its characters are the target of the phase for a real action."
     }
   ],
   "admissions_catalog": {
@@ -47546,6 +47605,7 @@
     "discrete_fisher_form_open_items": "OWE-116",
     "univalent_identity_host_admission": "OWE-350",
     "external_witness_selD": "OWE-117",
-    "path_amplitude_carrier": "OWE-118"
+    "path_amplitude_carrier": "OWE-118",
+    "action_continuum_bridge_admission": "OWE-120"
   }
 }

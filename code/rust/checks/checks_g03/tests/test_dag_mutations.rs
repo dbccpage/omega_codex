@@ -362,7 +362,7 @@ fn disconnected_bridge_node_deletion_fails_and_recovers() {
                 d.get_mut("admissions_catalog").unwrap().set(&k, v);
             }
         },
-        &["Bucket count mismatch for OWED: declared=77, actual=76"],
+        &["Bucket count mismatch for OWED: declared=78, actual=77"],
     );
 }
 
