@@ -188,9 +188,9 @@ fn lakefile_list_has_no_repeats() {
     assert!(modules.len() > 200);
     let distinct: std::collections::BTreeSet<&String> = modules.iter().collect();
     assert_eq!(modules.len(), distinct.len());
-    // every listed root has a source file under lean4/
+    // Every listed root has a source file under its declared library srcDir.
     for module in &modules {
-        let path = repo_root().join("lean4").join(format!("{}.lean", module.replace('.', "/")));
+        let path = m::module_source(module, &repo_root()).expect("listed module has a source directory");
         assert!(path.is_file(), "{}", path.display());
     }
 }
@@ -201,6 +201,9 @@ fn lakefile_scanner_reads_names_and_roots() {
                 name = \"B\"\nroots = [\n  \"B.One\", # first\n  \"B.Two\",\n]\n\n[other]\nname = \"C\"\n\n\
                 [[lean_lib]]\nname = \"A\"\n";
     assert_eq!(m::modules_of_lakefile(text).unwrap(), ["A", "B.One", "B.Two"]);
+    assert_eq!(m::source_of_lakefile(text, "A").unwrap(), std::path::PathBuf::from("lean4/A.lean"));
+    assert_eq!(m::source_of_lakefile(text, "B.One").unwrap(), std::path::PathBuf::from("./B/One.lean"));
+    assert!(m::source_of_lakefile(text, "C").is_none());
 }
 
 #[test]
@@ -218,6 +221,8 @@ fn rendered_program_names_every_module() {
 fn report_only_sources_detected() {
     assert!(!m::source_declares("WitnessedDifference.AxiomReport", &repo_root()));
     assert!(m::source_declares("PrimitiveDifference", &repo_root()));
+    assert!(!m::source_declares("AutoPFiniteCore", &repo_root()));
+    assert!(m::source_declares("AutoPFinite.Values", &repo_root()));
     assert!(m::text_declares("-- c\n  @[simp] private theorem t : True := trivial\n"));
     assert!(!m::text_declares("-- theorem in a comment\ndefinitely not\n#print axioms x\n"));
 }

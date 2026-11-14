@@ -67,11 +67,12 @@ pub type Policies = BTreeMap<String, BTreeSet<String>>;
 
 // ---------------------------------------------------------------- module list
 
-/// One `[[lean_lib]]` table: its name and its roots, when given.
+/// One `[[lean_lib]]` table: its name, roots, and source directory, when given.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct LeanLib {
     pub name: Option<String>,
     pub roots: Option<Vec<String>>,
+    pub src_dir: Option<String>,
 }
 
 fn quoted(s: &str) -> Vec<String> {
@@ -92,7 +93,7 @@ fn quoted(s: &str) -> Vec<String> {
     out
 }
 
-/// `[[lean_lib]]` name/roots only, scanned from the lakefile text.
+/// `[[lean_lib]]` name/roots/srcDir only, scanned from the lakefile text.
 pub fn lean_libs(text: &str) -> Vec<LeanLib> {
     let mut libs = Vec::new();
     let mut block: Option<String> = None;
@@ -103,8 +104,14 @@ pub fn lean_libs(text: &str) -> Vec<LeanLib> {
         let clean: String = block.lines().map(|l| l.split('#').next().unwrap_or("")).collect::<Vec<_>>().join("\n");
         let mut name = None;
         let mut roots = None;
+        let mut src_dir = None;
         let mut offset = 0;
         for line in clean.split('\n') {
+            if src_dir.is_none() {
+                if let Some(v) = line.trim_start().strip_prefix("srcDir").map(str::trim_start).and_then(|s| s.strip_prefix('=')) {
+                    src_dir = quoted(v).into_iter().next();
+                }
+            }
             if name.is_none() {
                 if let Some(v) = line.strip_prefix("name").map(str::trim_start).and_then(|s| s.strip_prefix('=')) {
                     let v = v.trim_start();
@@ -126,7 +133,7 @@ pub fn lean_libs(text: &str) -> Vec<LeanLib> {
             }
             offset += line.len() + 1;
         }
-        libs.push(LeanLib { name, roots });
+        libs.push(LeanLib { name, roots, src_dir });
     };
     for line in text.lines() {
         if line.trim_end() == "[[lean_lib]]" {
@@ -169,6 +176,26 @@ pub fn lakefile_modules() -> Result<Vec<String>, String> {
     let path = repo_path("lakefile.toml");
     let text = std::fs::read_to_string(&path).map_err(|e| format!("{}: {e}", path.display()))?;
     modules_of_lakefile(&text)
+}
+
+/// Resolve an explicitly listed module root through its library's source directory.
+pub fn source_of_lakefile(text: &str, module: &str) -> Option<PathBuf> {
+    for lib in lean_libs(text) {
+        let roots = match lib.roots {
+            Some(r) if !r.is_empty() => r,
+            _ => lib.name.into_iter().collect(),
+        };
+        if roots.iter().any(|r| r == module) {
+            return Some(PathBuf::from(lib.src_dir.unwrap_or_else(|| ".".into()))
+                .join(format!("{}.lean", module.replace('.', "/"))));
+        }
+    }
+    None
+}
+
+pub fn module_source(module: &str, root: &Path) -> Option<PathBuf> {
+    let text = std::fs::read_to_string(root.join("lakefile.toml")).ok()?;
+    source_of_lakefile(&text, module).map(|p| root.join(p))
 }
 
 /// Per-module allowed sets of the axiom gate, read from [`POLICY_FILE`].
@@ -313,7 +340,7 @@ pub fn text_declares(text: &str) -> bool {
 /// True when the module's source has a declaration keyword (false for report-only files);
 /// also true when the source file does not exist.
 pub fn source_declares(module: &str, root: &Path) -> bool {
-    let path = root.join("lean4").join(format!("{}.lean", module.replace('.', "/")));
+    let Some(path) = module_source(module, root) else { return true };
     match std::fs::read_to_string(&path) {
         Ok(text) => text_declares(&text),
         Err(_) => true,

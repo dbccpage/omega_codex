@@ -1,0 +1,570 @@
+{
+  "schema": "omega.atpu.c5.pr-review.v1",
+  "recorded_utc": "2026-11-14T07:30:02.4922768+00:00",
+  "implementation_commit": "1ed258a4857c45f2848c13dc8c12efa950bff862",
+  "integrated_main": "dbaa640902b195a997979360f88dd8e731d5da26",
+  "original_s4_head": "2397acb2a9228b96304b2905763dcaed9586d5ba",
+  "checks": {
+    "rust_workspace": {
+      "passed": 3563,
+      "failed": 0,
+      "ignored": 11
+    },
+    "s1": {
+      "passed": 15,
+      "failed": 0,
+      "ignored": 0
+    },
+    "s2": {
+      "passed": 25,
+      "failed": 0,
+      "ignored": 1
+    },
+    "s3": {
+      "passed": 3,
+      "failed": 0,
+      "ignored": 0
+    },
+    "s4": {
+      "passed": 16,
+      "failed": 0,
+      "ignored": 0
+    },
+    "census": {
+      "passed": 14,
+      "failed": 0,
+      "ignored": 0
+    }
+  },
+  "lean_jobs": 399,
+  "commands": [
+    {
+      "phase": "s4",
+      "name": "artifact_consistency",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--test",
+        "firmware_bundle"
+      ],
+      "started_utc": "2026-11-14T02:17:32.0954551-05:00",
+      "completed_utc": "2026-11-14T02:17:33.767836-05:00",
+      "elapsed_seconds": 1.672,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "d6662a696dd7a4b86f3d7386d51b9a7c7f0890e171dd514aa80172b0dbb4f92a"
+    },
+    {
+      "phase": "s4",
+      "name": "census",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "--test",
+        "test_check_environment_axiom_census"
+      ],
+      "started_utc": "2026-11-14T02:29:08.4623258-05:00",
+      "completed_utc": "2026-11-14T02:29:28.2138969-05:00",
+      "elapsed_seconds": 19.752,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": "1"
+      },
+      "log_sha256": "eb28632299a65962725f344216e528c2de820602a4af97059e22b4825ce5c554"
+    },
+    {
+      "phase": "s4",
+      "name": "firmware_build",
+      "executable": "cargo",
+      "arguments": [
+        "build",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5_firmware",
+        "--features",
+        "device",
+        "--target",
+        "thumbv8m.main-none-eabihf",
+        "--release",
+        "--target-dir",
+        ".lake/pr-review/s4/firmware-target"
+      ],
+      "started_utc": "2026-11-14T02:13:58.2798253-05:00",
+      "completed_utc": "2026-11-14T02:16:00.6491826-05:00",
+      "elapsed_seconds": 122.38,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "c2196734f77ad5b71288d50bf0147bf689bb35a97a713f714b109fc8083033a3"
+    },
+    {
+      "phase": "s4",
+      "name": "fisher",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "-p",
+        "checks_g09",
+        "--test",
+        "test_check_discrete_fisher",
+        "--test",
+        "test_discrete_fisher_mutations",
+        "--no-run"
+      ],
+      "started_utc": "2026-11-14T02:29:03.8794336-05:00",
+      "completed_utc": "2026-11-14T02:29:08.4493728-05:00",
+      "elapsed_seconds": 4.57,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "513f456f8c8f8c047a46ed245bca58be15ebdad3c7bbae61f170a998aa16f945"
+    },
+    {
+      "phase": "s4",
+      "name": "format",
+      "executable": "cargo",
+      "arguments": [
+        "fmt",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "-p",
+        "omega_atpu_c5",
+        "-p",
+        "omega_atpu_c5_protocol",
+        "-p",
+        "omega_atpu_c5_firmware",
+        "--",
+        "--check"
+      ],
+      "started_utc": "2026-11-14T02:29:28.2206555-05:00",
+      "completed_utc": "2026-11-14T02:29:28.6966592-05:00",
+      "elapsed_seconds": 0.476,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": "1"
+      },
+      "log_sha256": "70969028f4c72ed04f5b75546f916740f72834dd4950ef5d7cd1da2ed32d316a"
+    },
+    {
+      "phase": "s4",
+      "name": "handshake_after_fix",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--test",
+        "host"
+      ],
+      "started_utc": "2026-11-14T02:13:30.1092051-05:00",
+      "completed_utc": "2026-11-14T02:13:36.7693505-05:00",
+      "elapsed_seconds": 6.668,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "904371431164fb0935f3d3c7fdb49befb44a4e00e17e55d54354ee5de9678f49"
+    },
+    {
+      "phase": "s4",
+      "name": "handshake_before_fix",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--test",
+        "host",
+        "direct_capability_cannot_skip_firmware_identity_handshake",
+        "--",
+        "--exact"
+      ],
+      "started_utc": "2026-11-14T02:11:55.6402949-05:00",
+      "completed_utc": "2026-11-14T02:12:06.3800198-05:00",
+      "elapsed_seconds": 10.751,
+      "exit_code": 101,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "b2803813c16d95ead7db176368d8338b85ade682dd7c88527c2aa8d5741ae45e"
+    },
+    {
+      "phase": "s4",
+      "name": "lean",
+      "executable": "lake",
+      "arguments": [
+        "build"
+      ],
+      "started_utc": "2026-11-14T02:18:09.4739307-05:00",
+      "completed_utc": "2026-11-14T02:18:10.5514708-05:00",
+      "elapsed_seconds": 1.082,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "01bea400a393986dfd37573a712e2a98ebb3e2fc9683c8a67481cfcaa56e4d74"
+    },
+    {
+      "phase": "s4",
+      "name": "rust_build",
+      "executable": "cargo",
+      "arguments": [
+        "build",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--workspace"
+      ],
+      "started_utc": "2026-11-14T02:20:38.8991786-05:00",
+      "completed_utc": "2026-11-14T02:21:19.0379663-05:00",
+      "elapsed_seconds": 40.139,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "c368554aa99952908b077e02dc5d57b7f7bf9bb1656395b96c1cc68fc3e2ca67"
+    },
+    {
+      "phase": "s4",
+      "name": "rust_workspace",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--workspace",
+        "--no-fail-fast"
+      ],
+      "started_utc": "2026-11-14T02:21:19.0519658-05:00",
+      "completed_utc": "2026-11-14T02:27:59.9934771-05:00",
+      "elapsed_seconds": 400.942,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "59e1d583f0d51dc8a426b1f05bc44f687a1a675f8b250451d85905410552c058"
+    },
+    {
+      "phase": "s4",
+      "name": "s1",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s1",
+        "--",
+        "--include-ignored"
+      ],
+      "started_utc": "2026-11-14T02:28:00.0148105-05:00",
+      "completed_utc": "2026-11-14T02:28:17.14601-05:00",
+      "elapsed_seconds": 17.131,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "3589322d961da9d6f3306ae074f90f90895c20cad256d101ebed3e8e0f495ef8"
+    },
+    {
+      "phase": "s4",
+      "name": "s2",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2"
+      ],
+      "started_utc": "2026-11-14T02:28:17.1621781-05:00",
+      "completed_utc": "2026-11-14T02:29:03.8736343-05:00",
+      "elapsed_seconds": 46.711,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "ac0c77bf173500766af8e4e03a95870c3104184d2e6871327cbb0050b585593c"
+    },
+    {
+      "phase": "s4",
+      "name": "s3_record",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "--test",
+        "s3_conformance",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T02:18:10.6761486-05:00",
+      "completed_utc": "2026-11-14T02:19:18.1538051-05:00",
+      "elapsed_seconds": 67.478,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": "1",
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "9b8396125d0a09fac80ed328cbbd03cd659f3f691be7c20c7b5bf2e7c1c4e96c"
+    },
+    {
+      "phase": "s4",
+      "name": "s3",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "--test",
+        "s3_conformance",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T02:19:29.3041049-05:00",
+      "completed_utc": "2026-11-14T02:20:28.4324225-05:00",
+      "elapsed_seconds": 59.128,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "f74d8812050a13ca2fc925ae52af68ffe7729ac600e0a8b51d85ad03bc7a0b4a"
+    },
+    {
+      "phase": "s4",
+      "name": "s4_record",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T02:19:18.1643698-05:00",
+      "completed_utc": "2026-11-14T02:19:29.2900651-05:00",
+      "elapsed_seconds": 11.126,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": "1",
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "4236721d396cc89dcb36a7da092c9457aef2e39b4566e51fd21e225e3a3fc995"
+    },
+    {
+      "phase": "s4",
+      "name": "s4",
+      "executable": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-14T02:20:28.4411204-05:00",
+      "completed_utc": "2026-11-14T02:20:38.8925596-05:00",
+      "elapsed_seconds": 10.451,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "7173689b68e55c45855046e6198991bbd640a728024ff54499976626605c5c3f"
+    },
+    {
+      "phase": "s4",
+      "name": "uf2_convert",
+      "executable": ".lake/s4/picotool-2.3.1/picotool/picotool.exe",
+      "arguments": [
+        "uf2",
+        "convert",
+        ".lake/pr-review/s4/firmware-target/thumbv8m.main-none-eabihf/release/atpu-c5-firmware",
+        "-t",
+        "elf",
+        "research/products/2026-11-13_omega_products/s4/firmware/review/atpu-c5.uf2",
+        "-t",
+        "uf2"
+      ],
+      "started_utc": "2026-11-14T02:17:30.5435552-05:00",
+      "completed_utc": "2026-11-14T02:17:30.6973734-05:00",
+      "elapsed_seconds": 0.162,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "phase": "s4",
+      "name": "uf2_info",
+      "executable": ".lake/s4/picotool-2.3.1/picotool/picotool.exe",
+      "arguments": [
+        "info",
+        "-a",
+        "research/products/2026-11-13_omega_products/s4/firmware/review/atpu-c5.uf2",
+        "-t",
+        "uf2"
+      ],
+      "started_utc": "2026-11-14T02:17:30.9154067-05:00",
+      "completed_utc": "2026-11-14T02:17:31.0319973-05:00",
+      "elapsed_seconds": 0.117,
+      "exit_code": 0,
+      "environment": {
+        "OMEGA_S3_REVIEW_RECORD_RECEIPT": null,
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS": null,
+        "OMEGA_TEST_AXIOM_CENSUS": null
+      },
+      "log_sha256": "c98403765192c108d7e1374758bb5a7e48ee069f41cbe321b9aac47be893a87b"
+    }
+  ],
+  "expected_failed_reproduction": {
+    "exit_code": 101,
+    "after_fix": "Regression and all seven host tests pass",
+    "name": "handshake_before_fix",
+    "observed": "AnswerChecked without HELLO"
+  },
+  "workspace_ignored": [
+    "test gated_execution::test_audit_gate_state_matches_the_receipts_on_disk ... ignored, fails until the DAG check lists, the gated receipts and the audit are regenerated for the Rust checks",
+    "test mutations_fail_at_the_mutated_statement ... ignored, compiles 42 Lean mutants (several minutes); needs OMEGA_TEST_LEAN_MUTATIONS=1",
+    "test lean_classifier_matches_direct_baseline ... ignored, requires the scoped Lean build and lake on PATH",
+    "test lean_hidden_chord_minima_match_direct_baseline ... ignored, requires the scoped Lean build and lake on PATH",
+    "test lean_priced_hidden_chord_matches_adaptive_search ... ignored, requires the scoped Lean build and lake on PATH",
+    "test lean_matches_rust_on_every_observer_row ... ignored, requires the pinned Lake/Lean toolchain",
+    "test real_lean_circuit_census_and_source_bound_theorems ... ignored, requires pinned Lean; required atpu_s4 gate explicitly enables this",
+    "test lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices ... ignored, requires pinned lake/Lean; the required autop_s1 gate enables this",
+    "test lean_core_conformance_and_boundary_corpus ... ignored, requires pinned Lean; required autop_s3 gate enables this and builds its scoped target",
+    "test spine::information::lggr_five_trace::tests::b2_exact_lean_rust_comparison ... ignored, explicit real-Lean comparison; requires pinned Lean toolchain",
+    "test information::lggr_five_trace::tests::b2_exact_lean_rust_comparison ... ignored, explicit real-Lean comparison; requires pinned Lean toolchain"
+  ],
+  "opt_in_note": "S1/S3/S4 and live census explicitly enabled separately. Other ignored or environment-gated deeper suites are not claimed as executed.",
+  "s3_requests": 4848,
+  "s3_c5_cases": 2048,
+  "s4_circuit_rows": 512,
+  "synthetic_bench_trials": 1024,
+  "physical_measurements": 0,
+  "theorem_statements_and_axioms_unchanged": true,
+  "gpio_review": {
+    "fix": "Keep SIO input direction; use OUTOVER and explicit OEOVER",
+    "source_files_raw_sha256": {
+      "src/gpio/pin.rs": "4ec49da29435c86fc9b5aba9eed2e7d6ee33ec42b026c32f0a79d8b8c684f306",
+      "src/gpio/mod.rs": "561d970a27e11ce4c96e1816259732d3d9e470da4ad16f3a9e25f3566ea6fc44"
+    },
+    "limit": "Source inspection and Arm compilation; no measured waveform",
+    "finding": "set_function clears IO_CTRL overrides after changing SIO direction",
+    "dependency": "rp235x-hal 0.4.0"
+  },
+  "firmware": {
+    "physical_execution": "not performed",
+    "uf2_bytes": 69120,
+    "fingerprint": "ca2b611ae28b10ec81eccbb175d0d1f837c3fe919a53ed6c5ae9fa73d03ebe34",
+    "uf2_sha256": "52cc4da60d3cdf34469f97ef58c5581184fb5af4838685fde977338c88c3ac68",
+    "manifest": "firmware/review/manifest.json"
+  },
+  "preserved_relative_to_original_s4_sha256": {
+    "research/products/2026-11-13_omega_products/atpu_c5_netlist.tsv": "19ef28ea750b4da7c3da1974f604fbf2535dca0267e303aad49bb54dda1b3fab",
+    "research/products/2026-11-13_omega_products/atpu_c5_schematic.svg": "ac39d025feadd2d2a83d8a58247860883d378ea759e25521bc88299a304f9f99",
+    "research/products/2026-11-13_omega_products/s4/firmware/atpu-c5.uf2": "d14c8d7ac9e363da45e5931ffcefe1d1ec2ad16f8931de6748e30f6791e27a23",
+    "research/products/2026-11-13_omega_products/s4/firmware/firmware-identity.json": "c751cd1882a06a15942190497c1561087a02d0399c413e42bc55ee89b9455a05",
+    "research/products/2026-11-13_omega_products/s4/firmware/manifest.json": "ff9fd458f160f739c9ec3934044c388926a0c2c99df7e6b9110d75aeccd2152c",
+    "research/products/2026-11-13_omega_products/s4/circuit_lean_receipt.json": "71d85c2696af3cf4638fb6539f8fe3efb5134259dbaeb725e1b8093502c39bbf",
+    "research/products/2026-11-13_omega_products/s4/s3_regression_lean_receipt.json": "57df6193dd55df97c3802ff907d27204c4d032953110ae76b0a3420ab0f33c4e",
+    "research/products/2026-11-13_omega_products/s4/results.json": "2a5aaef1baf427a451bdcc0fda1b4eaed4dafbba5047c6a80f72b4b8384c26a9"
+  },
+  "local_logs": ".lake/pr-review/s4",
+  "hosted_actions": "not used"
+}

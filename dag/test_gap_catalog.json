@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 534 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T04:59:23.562886+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 536 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T08:07:43.891859+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 534 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 536 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,17 +133,17 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 534,
-    "perfected_nodes": 427,
+    "total_nodes_audited": 536,
+    "perfected_nodes": 429,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 101,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2340,
-    "total_missing_integration_tests": 1867,
-    "total_missing_end_to_end_tests": 1837,
-    "total_missing_mutation_tests": 1947,
-    "total_missing_test_items": 7991,
+    "total_missing_unit_tests": 2344,
+    "total_missing_integration_tests": 1871,
+    "total_missing_end_to_end_tests": 1841,
+    "total_missing_mutation_tests": 1951,
+    "total_missing_test_items": 8007,
     "existing_tests_with_sufficient_execution_evidence": 31,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
@@ -33969,6 +33969,114 @@
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] (1) None applies before a statement exists.",
         "[Adversary 2 - Mechanization] None applies before a statement exists."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-367": {
+      "id": "DER-367",
+      "code": "WOLAND-FINAL-CANDIDATE",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Woland final-candidate verdict refinement",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "The collision concerns one completed passing recheck and two final manifests. A trusted observation of manifest equality separates the two endings.",
+        "prose_vs_code": "Rust checks the four grant and manifest combinations on one reported file, with the same passing recheck in every fixture.",
+        "boundaries_and_assumptions": "The task and acceptance bindings are fixed, the host is trusted for manifest custody, and the result is a host check verdict."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: The collision concerns one completed passing recheck and two final manifests. A trusted observation of manifest equality separates the two endings....",
+        "Prose vs code gap: Rust checks the four grant and manifest combinations on one reported file, with the same passing recheck in every fixture....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A multi-file manifest is outside the one-file fixture.",
+        "[Adversary 2 - Mechanization] Multiple artifact paths and changes in key sets are outside this finite fixture."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Host custody of the observation is a premise of the model.",
+        "[Adversary 2 - Mechanization] The live observation and grant interface is outside the checked source model."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Live replay from Woland's run history is outside the slice.",
+        "[Adversary 2 - Mechanization] The Rust receipt covers the four model cases. Live Woland replay is outside its scope."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] The four cases exercise stale-pass refusal. A separate check of a dishonest observation is outside the trusted-bit model.",
+        "[Adversary 2 - Mechanization] The model takes the comparison bit from the admitted host. Observation authenticity is a separate operational premise."
+      ],
+      "existing_tests_execution_evidence": []
+    },
+    "DER-368": {
+      "id": "DER-368",
+      "code": "WOLAND-ACCEPTANCE-SUCCESSOR",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Woland acceptance-successor verdict refinement",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "A fixed exit-zero recheck passes exactly when both the effective acceptance and the final manifest match.",
+        "prose_vs_code": "Rust checks the four combinations and checks command-mismatch precedence for the admitted successor.",
+        "boundaries_and_assumptions": "The current checker is fixed, host custody and successor admission are supplied, and the original recheck is still last."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: A fixed exit-zero recheck passes exactly when both the effective acceptance and the final manifest match....",
+        "Prose vs code gap: Rust checks the four combinations and checks command-mismatch precedence for the admitted successor....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Checker replacement and source-only changes are outside the selected fixture.",
+        "[Adversary 2 - Mechanization] The fixture keeps the checker fixed and changes command and source together."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] The model begins with an admitted successor and does not implement admission.",
+        "[Adversary 2 - Mechanization] Admission of the successor is a premise of the model."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] The successor recheck and live Woland replay are outside this slice.",
+        "[Adversary 2 - Mechanization] Replay after a recheck under the successor is outside the four-case fixture."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] No separate mutation run is recorded.",
+        "[Adversary 2 - Mechanization] No separate mutation run is recorded."
       ],
       "existing_tests_execution_evidence": []
     }
