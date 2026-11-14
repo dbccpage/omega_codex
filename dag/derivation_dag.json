@@ -73,14 +73,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 472 derived results (checked by 9883 constructive Lean 4.33.0 theorems across 355 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 473 derived results (checked by 9894 constructive Lean 4.33.0 theorems across 356 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 562-node derivation DAG is explicitly typed as DERIVED (472), OWED (80), or IMAGINED (10), all 9883 theorems across 355 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 563-node derivation DAG is explicitly typed as DERIVED (473), OWED (80), or IMAGINED (10), all 9894 theorems across 356 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 472,
+      "count": 473,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3647,6 +3647,16 @@
       "source": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
       "receipt": "dag/derivations/09_information/der_9123/evidence/lean.json",
       "theorems_checked": 22,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ConstructiveRationalHost",
+      "source": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "receipt": "dag/derivations/09_information/der_9124/evidence/lean.json",
+      "theorems_checked": 11,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -39619,6 +39629,50 @@
           "dag/derivations/09_information/der_9123/evidence/validation.json"
         ]
       }
+    },
+    {
+      "id": "DER-9124",
+      "code": "CONSTRUCTIVE-RATIONAL-ORDERED-FIELD-HOST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Constructive rational host: existing quotient with checked field and order instances",
+      "statement": "The existing constructive rational quotient Q of positive-denominator integer pairs carries Lean core Field, lawful linear order, ordered addition and OrderedRing instances, with an explicit decidable non-strict order. Eleven new theorems and six named instances reuse the unchanged arithmetic, inverse, quotient and order proofs from FiniteHermitianization. All 17 declarations use only propext and Quot.sound, with no Classical.choice or sorryAx. Rust and executable Lean agree on 805 ordered rows: 21 raw rational inputs, 42 scaled representatives, 441 pairs, 343 triples, 105 natural powers and 147 integer powers. Nineteen corrupted tables are rejected; seventeen altered proofs or instance operations fail Lean elaboration with a compiling original. Exact arithmetic checks include zero inverse, negative powers, noncanonical representatives, casts and signed scalar action. This constructs an inhabited rational ordered-field host for the later F2 analysis, not the real numbers, real completeness, a derivative or an extremum theorem. Standard field totalization sets the inverse of zero to zero; no nonzero cancellation is asserted there. Published LGGR sources remain intact and complete F2 import and deletion eligibility remain false.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "lean_module": "WitnessedDifference.ConstructiveRationalHost",
+        "receipt_json": "dag/derivations/09_information/der_9124/evidence/lean.json",
+        "lean_theorems": [
+          "ofInt_add",
+          "ofInt_neg",
+          "zero_ne_one",
+          "inv_ne_zero",
+          "inv_inv",
+          "zpow_neg",
+          "le_refl",
+          "le_antisymm",
+          "le_total",
+          "le_trans",
+          "lt_iff_sub_pos"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9124_constructive_rational_host.md",
+          "dag/derivations/09_information/der_9124/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9124/evidence/validation.json",
+          "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean"
+        ]
+      }
     }
   ],
   "edges": [
@@ -50397,6 +50451,18 @@
       "to": "DER-9123",
       "kind": "requires_admission",
       "note": "Supplied core host and quantified Field/OrderedRing/lawful linear order with explicit DecidableLE; this conditional support does not construct the host or derive it from the initial mark."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9124",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core with Int, Nat, inductive types, quotient, propext and Quot.sound; no real-number or analytic completion is supplied by this node."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-9124",
+      "kind": "derives",
+      "note": "Reuses the unchanged constructive Q quotient, arithmetic and inverse laws, order and decidable comparisons. Adds standard core field/order interfaces without reimplementing or modifying Q."
     }
   ],
   "admissions_catalog": {

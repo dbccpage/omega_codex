@@ -1,0 +1,45 @@
+{
+  "schema": "omega_codex.constructive_rational_host_custody/1",
+  "source_claim": "LGGR-PI-F2 rational-host prerequisite only",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_main_reviewed": "3a321bc8ac73828e20c49252af9baa6d4dfae227",
+  "omega_parent_commit": "7f41d321acc0d6bad8eba9635c06268039b609ae",
+  "reused_module": {
+    "node": "TFQ-0617",
+    "module": "WitnessedDifference.FiniteHermitianization",
+    "source": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+    "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "remote_source": "https://github.com/dbccpage/omega_codex/blob/3a321bc8ac73828e20c49252af9baa6d4dfae227/lean4/WitnessedDifference/FiniteHermitianization.lean",
+    "bytes_unchanged": true,
+    "scope": "The existing RawRat quotient, arithmetic, order, decidable comparisons and proven Q laws are reused; this slice supplies standard core Field and lawful ordered-ring instances."
+  },
+  "inputs": [
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean",
+      "sha256": "69c79f6c63e08ce31c57604470c9c1950e446c807521202647b5bc2c632a8c28"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9124/evidence/comparison.tsv",
+      "sha256": "fe8d8205aa8fd2a99a79f17d1f28956c05a4a41fdc87822b4582026647c261bc"
+    }
+  ],
+  "scope": "An inhabited rational field for the ordered-field analysis; no identification of rationals with reals, completeness, calculus or completed F2 import.",
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false
+}

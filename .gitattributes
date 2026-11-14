@@ -107,3 +107,10 @@ dag/derivations/09_information/der_9120/evidence/comparison.tsv -text -whitespac
 dag/derivations/09_information/der_9121/evidence/comparison.tsv -text -whitespace
 
 dag/derivations/09_information/der_9123/evidence/lean.json -text -whitespace
+
+# Preserve rational-host evidence bytes.
+dag/derivations/09_information/der_9124/evidence/** -text
+dag/derivations/09_information/der_9124/evidence/initial_execution.txt -whitespace
+
+dag/derivations/09_information/der_9124/evidence/main_integration_*execution.txt -whitespace
+dag/derivations/09_information/der_9124/evidence/*.txt -whitespace

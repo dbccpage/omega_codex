@@ -16,10 +16,10 @@ fn data_file_has_documented_shape() {
 
 #[test]
 fn entry_counts_match_the_catalog() {
-    // Both review tables cover the same 484 nodes.
+    // Both review tables cover the same 485 nodes.
     let c = data();
-    assert_eq!(c.adv1.len(), 484);
-    assert_eq!(c.adv2.len(), 484);
+    assert_eq!(c.adv1.len(), 485);
+    assert_eq!(c.adv2.len(), 485);
     assert_eq!(c.adv1.keys().collect::<Vec<_>>(), c.adv2.keys().collect::<Vec<_>>());
 }
 
@@ -31,7 +31,7 @@ fn data_file_bytes_match_the_conversion() {
     let lf: Vec<u8> = bytes.iter().copied().filter(|b| *b != b'\r').collect();
     assert_eq!(
         codex_check_common::sha256_hex(&lf),
-        "d45e99014744f10e9570de5e90b3fe07230be1616c15cd50dde1c722417b4563"
+        "37c5869cae1500d3c0d2b7dd4013e1ab76833fbe93882ec4de54337191c146c1"
     );
 }
 
