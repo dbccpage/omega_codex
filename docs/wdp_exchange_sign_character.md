@@ -1,7 +1,7 @@
 # Exchange sign character (19L57G1 admission_sign_shadow, ASS-01 to ASS-03)
 
 Module: `lean4/WitnessedDifference/ExchangeSignCharacter.lean`, DAG node DER-330.
-Receipt: `docs/wdp_exchange_sign_character_verification.json` (31 theorems; 24 use no
+Receipt: `dag/derivations/01_pregenesis/lean_receipts/wdp_exchange_sign_character_verification.json` (31 theorems; 24 use no
 axiom, 7 use `Quot.sound` and/or `propext` through `funext`, the structure extensionality
 `ExchangeCharacter.ext` and `Nat` arithmetic of DER-174).
 Mutations: `code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs` (26 statement mutants that

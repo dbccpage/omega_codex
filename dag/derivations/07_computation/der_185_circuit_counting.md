@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C03"
 lean_module: "Computation.CircuitCounting"
 lean_file: "lean4/Computation/CircuitCounting.lean"
-receipt: "docs/computation_circuit_counting_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json"
 parents:
   - "OWE-01"
   - "DER-183"
@@ -30,7 +30,7 @@ In lean4/Computation/CircuitCounting.lean (core-only new derivation of the count
 
 ## §2. Lean Correspondence
 
-Module `Computation.CircuitCounting` in `lean4/Computation/CircuitCounting.lean`, receipt `docs/computation_circuit_counting_verification.json`: 44 theorems, axiom tally Quot.sound, propext: 28; none: 5; propext: 11. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.CircuitCounting` in `lean4/Computation/CircuitCounting.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json`: 44 theorems, axiom tally Quot.sound, propext: 28; none: 5; propext: 11. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

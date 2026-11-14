@@ -19,7 +19,7 @@ ledger_rows:
   - "N05"
 lean_module: "WitnessedDifference.PointingFloor"
 lean_file: "lean4/WitnessedDifference/PointingFloor.lean"
-receipt: "docs/wdp_pointing_floor_verification.json"
+receipt: "dag/derivations/01_pregenesis/lean_receipts/wdp_pointing_floor_verification.json"
 lean_theorems:
   - "edge_holds"
   - "edge_least"
@@ -151,7 +151,7 @@ As listed in the DAG statement, the node does not claim:
 
 - **Module**: `WitnessedDifference.PointingFloor`, file `lean4/WitnessedDifference/PointingFloor.lean`.
 - **Imports**: `WitnessedDifference.NineReadings`, `WitnessedDifference.PointedInitiality`. No Mathlib.
-- **Receipt**: `docs/wdp_pointing_floor_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/wdp_pointing_floor_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 41 theorems of the module; 41 are bound to this node in the DAG.
 

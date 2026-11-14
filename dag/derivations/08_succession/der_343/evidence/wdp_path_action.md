@@ -2,7 +2,7 @@
 
 Node DER-343. Lean module `WitnessedDifference.PathAction`
 (`lean4/WitnessedDifference/PathAction.lean`, 29 theorems, receipt
-`docs/wdp_path_action_verification.json`). Rust mirror
+`dag/derivations/08_succession/lean_receipts/wdp_path_action_verification.json`). Rust mirror
 `code/rust/src/spine/succession/path_action.rs`. Spine rung 3 (Succession).
 
 Tags used on this page: Witnessed (a Lean statement on main, checked in core Lean 4.33.0),

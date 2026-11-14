@@ -63,7 +63,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: An arbitrary type `C : Type u` with an arbitrary relation `Step`; the negative fixture lives on `Fin 4` with the decidable relation `kleeneStep` (0 ↔ 1, 0 → 2, 1 → 3).
 
 ### 1.4 Governing Obligation
-Keep the 17 theorems of `WitnessedDifference.LocalToGlobalConfluence` (`lean4/WitnessedDifference/LocalToGlobalConfluence.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `docs/wdp_local_to_global_confluence_verification.json`, with every axiom dependency inside the receipt's allowed set (`propext`), no `sorry` and no `Classical.choice`.
+Keep the 17 theorems of `WitnessedDifference.LocalToGlobalConfluence` (`lean4/WitnessedDifference/LocalToGlobalConfluence.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp_presentation/lean_receipts/wdp_local_to_global_confluence_verification.json`, with every axiom dependency inside the receipt's allowed set (`propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Formal distinction, as named in the Lean header. It is not a structural obstruction beyond the Fin 4 countermodel, not an operational specification of any rewriting procedure, and not a performed witnessing.
@@ -80,7 +80,7 @@ Keep the 17 theorems of `WitnessedDifference.LocalToGlobalConfluence` (`lean4/Wi
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.LocalToGlobalConfluence`
 - **Source File**: `lean4/WitnessedDifference/LocalToGlobalConfluence.lean`
-- **Verification Receipt**: `docs/wdp_local_to_global_confluence_verification.json` (`verified`: true; `theorems_checked`: 17; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e`)
+- **Verification Receipt**: `dag/derivations/06_wdp_presentation/lean_receipts/wdp_local_to_global_confluence_verification.json` (`verified`: true; `theorems_checked`: 17; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: 19L57G1 at revision 217130a, `research/endogenous_continuum/lean/InternalQuotienting.lean`. Per the Lean header this module is a smallest-piece reconstruction, not a copy: the generic definitions are kept, the proofs of `canonical_minimizer_elimination` and of the fixture are new, and the source's restatements of the `Eqv` constructors are dropped.
 
@@ -118,7 +118,7 @@ All 17 theorems bound to this node, with the axiom dependencies the receipt reco
 - `termination_hypothesis_needed`: `propext`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `docs/wdp_local_to_global_confluence_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 17 theorems: none: 12; propext: 5. Allowed set in the receipt: `propext`. No theorem depends on `sorryAx` or `Classical.choice`. The Newman lemma is carried by `Acc` induction on the converse of `Step` (`IsTerminating` says every state is accessible under that converse). The five theorems that depend on `propext` are the Fin 4 fixture theorems `kleeneReach2_sound`, `kleene_locally_confluent`, `kleene_not_confluent`, `kleene_not_terminating` and `termination_hypothesis_needed`; the twelve general theorems depend on no axiom.
+The receipt `dag/derivations/06_wdp_presentation/lean_receipts/wdp_local_to_global_confluence_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 17 theorems: none: 12; propext: 5. Allowed set in the receipt: `propext`. No theorem depends on `sorryAx` or `Classical.choice`. The Newman lemma is carried by `Acc` induction on the converse of `Step` (`IsTerminating` says every state is accessible under that converse). The five theorems that depend on `propext` are the Fin 4 fixture theorems `kleeneReach2_sound`, `kleene_locally_confluent`, `kleene_not_confluent`, `kleene_not_terminating` and `termination_hypothesis_needed`; the twelve general theorems depend on no axiom.
 
 ---
 

@@ -54,7 +54,7 @@ Establish and check the invariant declarations in `ProjectionObstruction.Curvatu
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Curvature.ReggeBianchi`
 - **Source File**: `lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean`
-- **Verification Receipt**: `docs/po_curvature_regge_bianchi_verification.json`
+- **Verification Receipt**: `dag/derivations/03_finite_obstruction/lean_receipts/po_curvature_regge_bianchi_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `regge_bianchi_identity_unconditional`
@@ -82,7 +82,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProjectionObstruction.Curvature.ReggeBianchi` for which the target invariant fails in `code/python/src/po/relational_spacetime.py`, or by a receipt hash mismatch in `docs/po_curvature_regge_bianchi_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProjectionObstruction.Curvature.ReggeBianchi` for which the target invariant fails in `code/python/src/po/relational_spacetime.py`, or by a receipt hash mismatch in `dag/derivations/03_finite_obstruction/lean_receipts/po_curvature_regge_bianchi_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

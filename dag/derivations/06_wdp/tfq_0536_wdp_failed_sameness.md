@@ -48,7 +48,7 @@ the local claim, and the reconstruction makes this hypothesis explicit.
 
 [Lean](../../../lean4/WitnessedDifference/WdpBatch2.lean) establishes the conjunction
 as `WitnessedDifference.WdpBatch2.failed_sameness_not_interchangeable`.
-The [receipt](../../../docs/wdp_batch2_verification.json) lists no axioms
+The [receipt](../../../dag/derivations/06_wdp/lean_receipts/wdp_batch2_verification.json) lists no axioms
 for this declaration. Other declarations share the module's batch receipt.
 
 ## §3. Computational Complexity / Mechanics

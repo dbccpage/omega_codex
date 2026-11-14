@@ -67,7 +67,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Compositi
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Composition`
 - **Source File**: `lean4/WitnessedDifference/Composition.lean`
-- **Verification Receipt**: `docs/wdp_composition_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_composition_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `injective_of_locallyRecoverable`
@@ -108,7 +108,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.Composition` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`, or by a receipt hash mismatch in `docs/wdp_composition_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.Composition` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_composition_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

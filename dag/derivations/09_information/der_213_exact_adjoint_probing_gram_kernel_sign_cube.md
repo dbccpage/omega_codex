@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.AdjointProbing"
 lean_file: "lean4/WitnessedDifference/AdjointProbing.lean"
-receipt: "docs/wdp_adjoint_probing_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json"
 parents:
   - "OWE-01"
   - "DER-61"
@@ -64,7 +64,7 @@ Step 7 (decided fixtures). On `Q = [[1, 2], [0, 1]]`, `x = (1, −1)`: `fixture_
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.AdjointProbing` in `lean4/WitnessedDifference/AdjointProbing.lean`, receipt `docs/wdp_adjoint_probing_verification.json`: the receipt records 50 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 37; none: 1; propext: 12. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.AdjointProbing` in `lean4/WitnessedDifference/AdjointProbing.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json`: the receipt records 50 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 37; none: 1; propext: 12. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 50 theorems of the receipt are bound to this node.
 

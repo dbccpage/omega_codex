@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.CancellationCertificate"
 lean_file: "lean4/WitnessedDifference/CancellationCertificate.lean"
-receipt: "docs/wdp_cancellation_certificate_verification.json"
+receipt: "dag/derivations/08_succession/lean_receipts/wdp_cancellation_certificate_verification.json"
 parents:
   - "DER-71"
   - "DER-76"
@@ -88,7 +88,7 @@ itself, so the single-sign clause carries the content. `pos_not_neg`, `neg_not_p
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.CancellationCertificate` in `lean4/WitnessedDifference/CancellationCertificate.lean`, receipt `docs/wdp_cancellation_certificate_verification.json`: 28 theorems, axiom tally Quot.sound, propext: 25; none: 3. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.CancellationCertificate` in `lean4/WitnessedDifference/CancellationCertificate.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_cancellation_certificate_verification.json`: 28 theorems, axiom tally Quot.sound, propext: 25; none: 3. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 28 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

@@ -50,7 +50,7 @@ open in this slice.
 
 Lean verifies the three declarations in
 [ComponentHolonomy.lean](../../../lean4/WitnessedDifference/ComponentHolonomy.lean).
-See the [source-bound receipt](../../../docs/wdp_component_holonomy_verification.json).
+See the [source-bound receipt](../../../dag/derivations/08_spine/lean_receipts/wdp_component_holonomy_verification.json).
 The [Rust census](../../../code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs)
 checks finite extension counts independently for every root in its test
 graphs. Its two-object identity and swap controls verify that the local

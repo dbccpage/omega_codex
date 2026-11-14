@@ -1,7 +1,7 @@
 # A finite Fisher form and its exact change (fourth slice of the three-principles study)
 
 Module: `lean4/WitnessedDifference/DiscreteFisher.lean`, DAG node DER-336.
-Receipt: `docs/wdp_discrete_fisher_verification.json` (32 theorems; 3 use no axiom, 4 use
+Receipt: `dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json` (32 theorems; 3 use no axiom, 4 use
 `propext`, 25 use `propext` and `Quot.sound`).
 Finite check: `code/rust/checks/checks_g07/src/check_discrete_fisher.rs` (binary
 `check_discrete_fisher`), label FINITE_COMPUTATION.

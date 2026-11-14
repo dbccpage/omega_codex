@@ -43,7 +43,7 @@ can be a crossing while the composite is a loop.
 
 Lean 4.33.0 checks the seven declarations named above in
 [FamilyRelations.lean](../../../lean4/WitnessedDifference/FamilyRelations.lean).
-The [source-bound receipt](../../../docs/wdp_family_relations_verification.json)
+The [source-bound receipt](../../../dag/derivations/08_spine/lean_receipts/wdp_family_relations_verification.json)
 records only `propext` and `Quot.sound` where used.
 
 The [Rust census](../../../code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs)

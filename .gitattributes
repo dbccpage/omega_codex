@@ -40,3 +40,6 @@ dag/derivations/integration/legacy_2026-11-09/** -text -whitespace
 
 # Preserve the relocated recovered-source provenance package.
 dag/derivations/integration/recovered_sources/** -text -whitespace
+
+# Preserve committed bytes for relocated Lean verification receipts.
+dag/derivations/**/lean_receipts/*.json -text -whitespace

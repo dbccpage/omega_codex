@@ -8,7 +8,7 @@ status_detail: "DERIVED_CONDITIONALLY"
 placeholder: "C06"
 lean_module: "Computation.DiagonalHalting"
 lean_file: "lean4/Computation/DiagonalHalting.lean"
-receipt: "docs/computation_diagonal_halting_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json"
 parents:
   - "OWE-55"
   - "OWE-01"
@@ -35,7 +35,7 @@ DERIVED_CONDITIONALLY: In lean4/Computation/DiagonalHalting.lean (core-only reco
 
 ## §2. Lean Correspondence
 
-Module `Computation.DiagonalHalting` in `lean4/Computation/DiagonalHalting.lean`, receipt `docs/computation_diagonal_halting_verification.json`: 35 theorems, axiom tally Quot.sound, propext: 1; none: 29; propext: 5. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.DiagonalHalting` in `lean4/Computation/DiagonalHalting.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json`: 35 theorems, axiom tally Quot.sound, propext: 1; none: 29; propext: 5. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED, CONDITIONAL where they use the owed premise):
 

@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FamilyKnowledge"
 lean_file: "lean4/WitnessedDifference/FamilyKnowledge.lean"
-receipt: "docs/wdp_family_knowledge_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json"
 parents:
   - "DER-101"
   - "DER-100"
@@ -70,7 +70,7 @@ Script cost, as reported: 208646 observer-by-actor, family-by-question and colou
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.FamilyKnowledge` in `lean4/WitnessedDifference/FamilyKnowledge.lean`, receipt `docs/wdp_family_knowledge_verification.json`: the receipt records 60 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 34; none: 16; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.FamilyKnowledge` in `lean4/WitnessedDifference/FamilyKnowledge.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json`: the receipt records 60 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 34; none: 16; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 This node is a finite computation. It cites 10 of the 60 theorems of that receipt, which are also bound to DER-101 (the node that owns the module). The computation instantiates them at the stated bound and extends none of them. These links do not carry the census tables: the numbers of §1 are outputs of the computation, and no listed theorem states them. The Part 3 statements of DER-100 are in `lean4/LocalStrategyCapacity.lean`, not in this module, and Part 1 has no Lean counterpart.
 
