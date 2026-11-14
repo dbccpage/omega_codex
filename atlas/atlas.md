@@ -1527,6 +1527,20 @@ The policy node is a formal distinction, and its words knows, authorization, det
 
 The last entry concerns games: a belief game quotient over declared finite carriers, with the transport theorems `reach_transport` and `budget_transport` [TFQ-0653].
 
+#### No change, and what is owed
+
+One entry writes the fibre criterion out for four situations that the governance repositories name separately, and adds no criterion of its own [DER-349]. Local green with global red is three situations: a wrong rule with nothing lost, where one red all-green presentation makes every all-green presentation red (`lggr_all_green_red`); lost information, where a red and a green presentation share the all-green report and no decoder exists (`lggr_mixed_green_no_decoder`); and a report that no presentation gives, which earlier nodes hold [DER-15, DER-117].
+
+A response is an action or a request for more observation. With $Q$ the report and $f$ the needed action, a responder $\rho$ is correct when
+
+$$ \rho(Q(p)) = \mathrm{act}(a) \Rightarrow a = f(p), \qquad \rho(Q(p)) = \mathrm{ask} \Rightarrow \exists q,\; Q(q) = Q(p) \wedge f(q) \ne f(p). $$
+
+A correct responder answers $f$ where it is constant on the report class and asks where it is not, so two correct responders agree on every occupied report (`correct_unique`). Saying "nothing to change" on a class that holds a presentation needing a change is refuted, and so is asking on a class with one needed action (`silent_answer_refuted`, `reflexive_ask_refuted`). No action is singled out: no change is one value of $f$.
+
+An obligation is outstanding, discharged, waived, superseded or refused, and only a discharge establishes what was owed. Under a supplied certification rule, an obligation that is not discharged anywhere along a dependency path blocks certification at the start of the path (`no_promotion`). Two ledgers with one summary that differ in what is established refute every decoder of that from the summary (`handoff_no_decoder`). Fifteen simulated control-room fixtures are recomputed in Rust, with planted errors refused; their rules for an empty report class, stale evidence, authority labels and handoff have no Lean statement [DER-349].
+
+The statements are over supplied models. A proposal type with a no-change variant in a running engine, authority beyond supplied labels, time and stale evidence, dependent sensors, and whether the admitted model contains the actual situation are owed, and the last cannot be discharged by replay inside the model [OWE-121].
+
 ### Outside models and analysis
 
 #### Enclosures
@@ -1569,7 +1583,7 @@ Nothing in these bands is forced in the spine's sense, because none of them is a
 
 Admitted throughout is the host [OWE-01]. The ledger band also uses the cost, retention, multiplicity, family and dynamics admissions [OWE-03, OWE-04]. The governance band supplies its no-decider premise and the ScopedSound hypothesis as inputs [DER-189, DER-123]. The analysis band admits the reading of integer statements as rational ones and treats continuum numbers as host values [DER-194, DER-179].
 
-Missing are two named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The spine counts 18 derived and 1 owed in the ledger band, 10 derived and none owed in the governance band, and 7 derived and 1 owed in the analysis band.
+Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 12 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
 
 ### Where these bands touch the ladder
 
@@ -2146,6 +2160,8 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-364 · LGGR I B2: exact five-trace fixture with reused source proofs and rational rates](atlas_claim_ledger.md#der-364) | DERIVED | Information | Yes |
 | [DER-365 · LGGR I source leaf: retained Boolean witness and exact five-trace count proofs](atlas_claim_ledger.md#der-365) | DERIVED | Information | Yes |
 | [DER-366 · Finite observer readouts and the external authorization gate](atlas_claim_ledger.md#der-366) | DERIVED | Authority and receipts | Yes |
+| [DER-349 · Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It](atlas_claim_ledger.md#der-349) | DERIVED | Authority and receipts | Yes |
+| [OWE-121 · The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation](atlas_claim_ledger.md#owe-121) | OWED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

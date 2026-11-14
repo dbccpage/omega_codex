@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 443 derived results (checked by 9453 constructive Lean 4.33.0 theorems across 326 modules with 100% theorem coverage and Rust check programs), 79 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 68 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 532-node derivation DAG is explicitly typed as DERIVED (443), OWED (79), or IMAGINED (10), all 9453 theorems across 326 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 444 derived results (checked by 9480 constructive Lean 4.33.0 theorems across 327 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 534-node derivation DAG is explicitly typed as DERIVED (444), OWED (80), or IMAGINED (10), all 9480 theorems across 327 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 443,
+      "count": 444,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 79,
+      "count": 80,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -3308,6 +3308,16 @@
       "receipt": "dag/derivations/06_wdp/observer_readout/observer_readout_verification.json",
       "theorems_checked": 4,
       "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.AccountabilityInstances",
+      "source": "lean4/WitnessedDifference/AccountabilityInstances.lean",
+      "receipt": "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
         "propext"
       ]
     }
@@ -37756,6 +37766,104 @@
           "dag/derivations/06_wdp/observer_readout/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-349",
+      "code": "ACCOUNTABILITY-FIBRE-INSTANCES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It",
+      "statement": "In lean4/WitnessedDifference/AccountabilityInstances.lean (new statements from an audit of 2026-11-14 over this repository and the LGGR, CW, PFP, Anomalon, finite quantum mechanics and Genesis repositories at the commits named in the module docstring; nothing copied from a legacy file; imports WitnessedDifference.ProposalAdmissionBridge (TFQ-0626: FiberConstant, FactorsOnImage, equal_report_opposite_decision_no_decoder) and WitnessedDifference.EvaluatorGluingDefect (DER-162: dl); formal distinctions over declared abstract or finite models; none is an operational specification or a performed witnessing, and none is a statement about the code of any engine, about any institution, or about whether a real plant, agent or record lies inside the model). Off the spine, in the band Authority and receipts. The node adds no new criterion: every statement is an instance of the fibre criterion the DAG already holds (a query factors through a report exactly when it is constant on report classes), written for four situations that the source repositories name separately. Supplied and not derived: presentations P, a family of local evaluators E : I -> P -> Bool over an arbitrary index type, a global verdict Eg : P -> Bool, a report Q : P -> D, a correct action f : P -> Act, ledgers N -> Resolution, a dependency relation and a certification predicate. (1) Local green and global red is three situations, separated by the class of the all-green report (report E p is everything the local evaluators say about p). Any two all-green presentations have the same report (all_green_same_report). Wrong rule, nothing lost: if Eg is constant on report classes, one red all-green presentation makes every all-green presentation red (lggr_all_green_red); fixture: two units each pass and the rule forbids both at once, with Eg constant on report classes (kind_a_fixture). Information lost: one red and one green all-green presentation refute every decoder of Eg from the reports (lggr_mixed_green_no_decoder); fixture: a coordinate no local evaluator reads (kind_b_fixture). No presentation at all for the report: not restated; DER-15 and empty_fiber_condition_vacuous of DER-117 hold it. For two evaluators a witness has evaluator defect -1 in the sense of DER-162 (lggr_two_evaluators_defect). (2) The justified no-change. A response is an action or a request for more observation (Resp). Correct Q f rho says: every answered action is the correct one at each presentation with that report, and a request is made only where two presentations with that report need different actions. No action is singled out; 'no change' is one value of f. One action serves a whole report class exactly when f is constant on report classes (responder_iff_fiberConstant). A correct responder requests on every class where f is not constant (correct_asks_on_mixed) and answers f on every class where it is (correct_answers_on_constant), so two correct responders agree on every occupied report (correct_unique). A responder that answers a fixed action on a report shared with a presentation needing another is not correct (silent_answer_refuted); a responder that requests on a class with one correct action is not correct (reflexive_ask_refuted). A policy reading only the report that is vetoed at one presentation of a class is not safe everywhere (unsafe_of_fibre_veto). Fixture on (lamp, hidden) with the lamp read and hidden not: with the lamp off the correct action is constant (spt_fixture_lamp_off_constant), so answering 'keep' there is refuted (spt_fixture_keep_on_off_refuted) and requesting there is refuted (spt_fixture_ask_on_off_refuted); with the lamp on a correct responder must request (spt_fixture_lamp_on_must_ask); the responder that requests with the lamp on and answers 'change' with it off is correct (spt_fixture_correct_responder_exists). (3) Context change. Constancy on report classes survives admitting fewer presentations (fiberConstant_restrict) and a finer report (fiberConstant_refine); it fails on a Boolean fixture under more presentations (enlarge_breaks) and under a coarser report (coarsen_breaks). (4) Obligations. Resolution has five states: outstanding, discharged, waived, superseded, refused. Only discharged establishes (establishes); every state but outstanding is closed (closed); establishing implies closed (establishes_closed); waived, superseded and refused are exactly the states that are closed and establish nothing (closed_not_establishes). Under a supplied certification rule CertRule (a certified node has its own obligation discharged and every dependency certified), an obligation that is not discharged anywhere along a dependency path blocks certification at the start of the path (no_promotion), in particular a waiver (waiver_blocks_certification). If two ledgers have one summary and differ in whether an obligation is established, no decoder of the summary recovers that (handoff_no_decoder). Rust: code/rust/src/spine/information/accountability.rs mirrors the verdict of one report class, the correct response, Resolution, establishes, closed and the largest set satisfying CertRule, and calls fibre_policy of DER-117 for the common-action test; code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs recomputes the expected outcome of each of the fifteen simulated control-room fixtures of dag/derivations/integration/accountability_fixtures.json and requires planted wrong entries to be refused. The fixture rules for an empty report class, stale evidence, authority labels and handoff are rules of the Rust check and have no Lean statement. Admissions: S0_lean_core_host. CertRule and Correct are hypotheses: the theorems state what they imply, not that any system meets them. Not claimed: that any deployed system satisfies Correct or CertRule; any statement about authority, roles or identity (TFQ-0684 and DER-189 hold the split-class statement for authorization); anything about time, stale readings, dependent sensors with rates, or whether the admitted presentations contain the actual situation. Those are OWE-121.",
+      "research_map_refs": [
+        "N14",
+        "RT-07",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/AccountabilityInstances.lean",
+        "lean_module": "WitnessedDifference.AccountabilityInstances",
+        "receipt_json": "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json",
+        "lean_theorems": [
+          "all_green_same_report",
+          "lggr_mixed_green_no_decoder",
+          "lggr_all_green_red",
+          "lggr_two_evaluators_defect",
+          "kind_a_fixture",
+          "kind_b_fixture",
+          "responder_iff_fiberConstant",
+          "correct_asks_on_mixed",
+          "correct_answers_on_constant",
+          "correct_unique",
+          "silent_answer_refuted",
+          "reflexive_ask_refuted",
+          "unsafe_of_fibre_veto",
+          "spt_fixture_lamp_off_constant",
+          "spt_fixture_keep_on_off_refuted",
+          "spt_fixture_ask_on_off_refuted",
+          "spt_fixture_lamp_on_must_ask",
+          "spt_fixture_correct_responder_exists",
+          "fiberConstant_restrict",
+          "fiberConstant_refine",
+          "enlarge_breaks",
+          "coarsen_breaks",
+          "establishes_closed",
+          "closed_not_establishes",
+          "no_promotion",
+          "waiver_blocks_certification",
+          "handoff_no_decoder"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs",
+          "code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs",
+          "code/rust/tests/spine/information.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/accountability.rs"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/derivations/integration/der_349_accountability_instances.md",
+          "dag/derivations/integration/accountability_fixtures.json"
+        ]
+      }
+    },
+    {
+      "id": "OWE-121",
+      "code": "ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER",
+      "title": "The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N14",
+        "RT-07",
+        "N28",
+        "N29"
+      ],
+      "statement": "OWED: DER-349 states the fibre criterion for the justified no-change, for the kinds of local green and global red, and for obligations, over supplied abstract models. It establishes nothing about a running system or an institution. Owed, each as a separate item: (1) a proposal type in an engine with an explicit no-change variant and a check that a deployed responder meets Correct on a declared set of presentations; in the repositories audited on 2026-11-14 no proposal type has such a variant. (2) Authority: a statement that separates who proposes, who evaluates and who authorizes by something other than supplied labels; DER-189 and TFQ-0684 give the split-class statement for authorization, and the fixtures of DER-349 compare role and identity strings only. (3) Time: a validity window for evidence and a statement of what stale evidence supports; the Rust check of DER-349 withholds evaluation on stale evidence by rule, with no Lean statement. (4) Dependent sensors: a count of independent observations under a declared dependence model, with rates; DER-349 has two stipulated fixtures only. (5) Model membership: whether the admitted presentations contain the actual situation. No replay or recomputation inside the model can discharge this item; it needs an attestation from outside the model, and what such an attestation is stays open. (6) One statement covering the three kinds of local green and global red together, including the empty report class of DER-15 and DER-117 and a common-action failure that no pair of presentations shows (the three-model fixture of DER-117). (7) A check that a system obeys CertRule, including a handoff summary that carries every obligation that is not discharged. Discharge of an item needs its own statement, model and check; citing DER-349 or a passing fixture run does not discharge any of them. Admission reserved for the layer: accountability_operational_binding_admission.",
+      "unpriced_inputs_or_admissions": [
+        "accountability_operational_binding_admission"
+      ],
+      "defines_admissions": [
+        "accountability_operational_binding_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/der_349_accountability_instances.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -47778,6 +47886,36 @@
       "to": "DER-366",
       "kind": "derives",
       "note": "The external-grant gate uses admittedStep and unpermitted_proposal_noop from ProposalAdmissionBridge."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-349",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "TFQ-0626",
+      "to": "DER-349",
+      "kind": "derives",
+      "note": "FiberConstant, FactorsOnImage and equal_report_opposite_decision_no_decoder are imported; every statement of the node is an instance of that criterion."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-349",
+      "kind": "derives",
+      "note": "the evaluator defect dl is imported; a two-evaluator witness has defect -1."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-349",
+      "kind": "derives",
+      "note": "the Rust mirror calls fibre_policy for the common-action test on one report class; no Lean import."
+    },
+    {
+      "from": "DER-349",
+      "to": "OWE-121",
+      "kind": "motivates_bridge",
+      "note": "the statements are over supplied models; a running proposal type, authority beyond labels, time, dependent sensors and model membership stay owed."
     }
   ],
   "admissions_catalog": {
@@ -47870,6 +48008,7 @@
     "external_witness_selD": "OWE-117",
     "path_amplitude_carrier": "OWE-118",
     "action_continuum_bridge_admission": "OWE-120",
-    "presentation_family_search_hardness_open_question": "OWE-119"
+    "presentation_family_search_hardness_open_question": "OWE-119",
+    "accountability_operational_binding_admission": "OWE-121"
   }
 }

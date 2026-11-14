@@ -41,6 +41,10 @@ PR #94 adds DER-363 (two exact rational Rust fixtures, no Lean) and the open pre
 
 [DER-366](atlas_claim_ledger.md#der-366) registers the four Lean observer declarations from PR #111 at main revision `c4e436bb`. The [receipt](../dag/derivations/06_wdp/observer_readout/observer_readout_verification.json) binds the module and its local import. The Atlas and ledger cover 532 nodes.
 
+## Accountability instances
+
+DER-349 registers the accountability instances of the fibre criterion. OWE-121 records the outstanding operational and institutional obligations. The Atlas and ledger cover 534 nodes.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
