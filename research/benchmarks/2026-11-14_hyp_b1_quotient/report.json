@@ -1,0 +1,232 @@
+{
+  "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances; bounded to parameterized C=3 aliased Moore family.",
+  "controls": [
+    {
+      "detail": "err=true",
+      "name": "control:invalid_edge_out_of_range",
+      "passed": true
+    },
+    {
+      "detail": "err=true",
+      "name": "control:mismatched_context_rows",
+      "passed": true
+    },
+    {
+      "detail": "true_k=4 full_cong=false merge_cong=false quot_err=true",
+      "name": "control:broken_congruence_rejected",
+      "passed": true
+    },
+    {
+      "detail": "checked_distinguished_pairs=216 ok=true",
+      "name": "control:distinguishing_word_witness_exact",
+      "passed": true
+    },
+    {
+      "detail": "k_before=3 stale_cong=false k_after=4 witness=Some([0, 0])",
+      "name": "control:finding_b4_transition_edit_breaks_cached_quotient",
+      "passed": true
+    },
+    {
+      "detail": "N=64 depth1_k=3 true_k=8",
+      "name": "control:depth_one_vs_full_separation",
+      "passed": true
+    },
+    {
+      "detail": "states=32 quotient_states=4 hom_ok=true",
+      "name": "control:quotient_homomorphism_commutativity",
+      "passed": true
+    },
+    {
+      "detail": "k=16 refine_allocs=0 check_allocs=0",
+      "name": "control:zero_alloc_steady_state_check",
+      "passed": true
+    },
+    {
+      "detail": "k_before=3 still_cong=true k_after=2 repaired_k=2 allocs=0",
+      "name": "control:congruence_preserved_quotient_collapse_detected",
+      "passed": true
+    }
+  ],
+  "edit_repair_grid": [
+    {
+      "all_oracle_matched": true,
+      "amortized_bps": 3281,
+      "check_ops_total": 5212,
+      "edits": 16,
+      "invalidated_count": 5,
+      "n": 16,
+      "repair_ops_total": 2682,
+      "scratch_bfs_ops_total": 24055,
+      "steady_zero_alloc": true
+    },
+    {
+      "all_oracle_matched": true,
+      "amortized_bps": 2116,
+      "check_ops_total": 7984,
+      "edits": 16,
+      "invalidated_count": 9,
+      "n": 32,
+      "repair_ops_total": 12991,
+      "scratch_bfs_ops_total": 99092,
+      "steady_zero_alloc": true
+    },
+    {
+      "all_oracle_matched": true,
+      "amortized_bps": 1557,
+      "check_ops_total": 32869,
+      "edits": 16,
+      "invalidated_count": 6,
+      "n": 64,
+      "repair_ops_total": 30765,
+      "scratch_bfs_ops_total": 408629,
+      "steady_zero_alloc": true
+    },
+    {
+      "all_oracle_matched": true,
+      "amortized_bps": 973,
+      "check_ops_total": 66557,
+      "edits": 16,
+      "invalidated_count": 8,
+      "n": 128,
+      "repair_ops_total": 94573,
+      "scratch_bfs_ops_total": 1654698,
+      "steady_zero_alloc": true
+    },
+    {
+      "all_oracle_matched": true,
+      "amortized_bps": 613,
+      "check_ops_total": 156070,
+      "edits": 16,
+      "invalidated_count": 8,
+      "n": 256,
+      "repair_ops_total": 251249,
+      "scratch_bfs_ops_total": 6634786,
+      "steady_zero_alloc": true
+    }
+  ],
+  "ok": true,
+  "scaling_grid": [
+    {
+      "bfs_ns": 13200,
+      "bfs_ops": 1227,
+      "depth1_classes": 3,
+      "kernel_agree": true,
+      "n": 16,
+      "ratio_bps": 4555,
+      "refine_allocs": 0,
+      "refiner_ns": 1700,
+      "refiner_ops": 559,
+      "refiner_passes": 4,
+      "steady_check_allocs": 0,
+      "true_classes": 4
+    },
+    {
+      "bfs_ns": 38200,
+      "bfs_ops": 4774,
+      "depth1_classes": 3,
+      "kernel_agree": true,
+      "n": 32,
+      "ratio_bps": 2545,
+      "refine_allocs": 0,
+      "refiner_ns": 2000,
+      "refiner_ops": 1215,
+      "refiner_passes": 4,
+      "steady_check_allocs": 0,
+      "true_classes": 4
+    },
+    {
+      "bfs_ns": 130300,
+      "bfs_ops": 22067,
+      "depth1_classes": 3,
+      "kernel_agree": true,
+      "n": 64,
+      "ratio_bps": 1835,
+      "refine_allocs": 0,
+      "refiner_ns": 5800,
+      "refiner_ops": 4051,
+      "refiner_passes": 6,
+      "steady_check_allocs": 0,
+      "true_classes": 8
+    },
+    {
+      "bfs_ns": 474700,
+      "bfs_ops": 94196,
+      "depth1_classes": 3,
+      "kernel_agree": true,
+      "n": 128,
+      "ratio_bps": 1207,
+      "refine_allocs": 0,
+      "refiner_ns": 16100,
+      "refiner_ops": 11371,
+      "refiner_passes": 8,
+      "steady_check_allocs": 0,
+      "true_classes": 16
+    },
+    {
+      "bfs_ns": 1719400,
+      "bfs_ops": 388635,
+      "depth1_classes": 3,
+      "kernel_agree": true,
+      "n": 256,
+      "ratio_bps": 753,
+      "refine_allocs": 0,
+      "refiner_ns": 41700,
+      "refiner_ops": 29287,
+      "refiner_passes": 10,
+      "steady_check_allocs": 0,
+      "true_classes": 32
+    },
+    {
+      "bfs_ns": 7405800,
+      "bfs_ops": 1578347,
+      "depth1_classes": 3,
+      "kernel_agree": true,
+      "n": 512,
+      "ratio_bps": 453,
+      "refine_allocs": 0,
+      "refiner_ns": 107900,
+      "refiner_ops": 71651,
+      "refiner_passes": 12,
+      "steady_check_allocs": 0,
+      "true_classes": 64
+    },
+    {
+      "bfs_ns": 31327200,
+      "bfs_ops": 6359621,
+      "depth1_classes": 3,
+      "kernel_agree": true,
+      "n": 1024,
+      "ratio_bps": 266,
+      "refine_allocs": 0,
+      "refiner_ns": 347700,
+      "refiner_ops": 169423,
+      "refiner_passes": 14,
+      "steady_check_allocs": 0,
+      "true_classes": 128
+    }
+  ],
+  "summary": {
+    "all_controls_passed": true,
+    "all_oracle_matched": true,
+    "all_zero_alloc": true,
+    "crossover_n": 16,
+    "edit_crossover_n": 16,
+    "edit_sizes": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "edits_per_size": 16,
+    "sizes": [
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ]
+  }
+}
