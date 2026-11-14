@@ -9100,3 +9100,16 @@ For every finite list of supplied Boolean evaluator triples, including the empty
 - [Derivation](../dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md) and [DAG](../dag/derivation_dag.json).
 - [Lean source](../lean4/WitnessedDifference/LggrICountGap.lean), [receipt](../dag/derivations/09_information/der_9106/evidence/lean.json), [full types](../dag/derivations/09_information/der_9106/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9106/evidence/source_custody.json).
 - [Rust checks](../code/rust/src/spine/information/lggr_count_gap.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs), [comparison](../dag/derivations/09_information/der_9106/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9106/evidence/validation.json).
+
+<a id="der-9107"></a>
+
+## DER-9107 · LGGR I E3: local-pass count does not determine global, NGD or signed counts
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+The exact published singleton samples (true,true,true) and (true,true,false) have equal local-pass counts and equal lengths, but different global-pass counts, NGD counts and signed defect sums. The two fixture definitions, three source proof declarations and complete five-conjunct E3 root declaration are retained unchanged under the already matched source definitions. Existing E1/E2 adapters transport the full result to Omega counters. The current remote Omega example has a common passing prefix and originally states three conjuncts; its exact relation to the source pair is established, and its existing global-count separation proof is reused. Three further theorems rule out a function of local-pass count alone reproducing each output on every sample. Ten of the eleven theorems have empty axiom sets and the remaining correspondence theorem uses only propext. Rust reuses the independently computed E2 counts and pointwise sums, adds a separate NGD count, and retains all five witness conditions. Actual source/Omega Lean and Rust agree on all 5329 ordered pairs of lists of length zero through two; seven corrupted comparison tables and eight false Lean variants are rejected. Partial collisions, unequal lengths, empty samples, ordering and occurrence multiplicity are checked. This is a formal counterexample on supplied Boolean verdicts, not empirical evaluator adequacy, a weighted kernel claim or complete publication migration.
+
+- Admission: S0_lean_core_host.
+- [Derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md) and [DAG](../dag/derivation_dag.json).
+- [Lean source](../lean4/WitnessedDifference/LggrILocalDashboard.lean), [receipt](../dag/derivations/09_information/der_9107/evidence/lean.json), [full types](../dag/derivations/09_information/der_9107/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9107/evidence/source_custody.json).
+- [Rust checks](../code/rust/src/spine/information/lggr_local_dashboard.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs), [comparison](../dag/derivations/09_information/der_9107/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9107/evidence/validation.json).

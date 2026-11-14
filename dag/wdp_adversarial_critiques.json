@@ -4184,6 +4184,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy is outside this integer bookkeeping theorem.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs."
+    },
+    "DER-9107": {
+      "soundness": "Author review; no independent second review is asserted. The exact source singleton pair, three proof declarations and complete five-conjunct root delegation are retained. Current Omega has a different common-prefix fixture and three stated conjuncts; its global-count separation proof is reused without replacing the source claim.",
+      "prose_vs_code": "All five witness conditions are checked separately. The complete source result is transported with existing E1/E2 adapters. Ten theorem axiom sets are empty and one uses only propext. Three no-reader theorems quantify functions of local-pass count alone.",
+      "boundaries_assumptions": "Supplied Boolean verdicts and finite lists. A partial collision need not separate all outputs; unequal sizes/local counts are not the exact source witness. Operational evaluator adequacy and publication migration remain separate.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy is outside the finite countermodel.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20935,6 +20944,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs."
+      ]
+    },
+    "DER-9107": {
+      "id": "DER-9107",
+      "code": "LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E3: local-pass count does not determine global, NGD or signed counts",
+      "review_provenance": "Same author, integration perspective; no independent reviewer is asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 11,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_local_dashboard.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs."
+      ],
+      "missing_integration_tests": [
+        "The supplied Boolean verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs."
       ]
     }
   }

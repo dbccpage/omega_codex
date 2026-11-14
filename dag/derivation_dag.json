@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 453 derived results (checked by 9582 constructive Lean 4.33.0 theorems across 336 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 454 derived results (checked by 9593 constructive Lean 4.33.0 theorems across 337 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 543-node derivation DAG is explicitly typed as DERIVED (453), OWED (80), or IMAGINED (10), all 9582 theorems across 336 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 544-node derivation DAG is explicitly typed as DERIVED (454), OWED (80), or IMAGINED (10), all 9593 theorems across 337 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 453,
+      "count": 454,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3440,6 +3440,15 @@
       "allowed_axioms": [
         "propext",
         "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrILocalDashboard",
+      "source": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+      "receipt": "dag/derivations/09_information/der_9107/evidence/lean.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "propext"
       ]
     }
   ],
@@ -38409,6 +38418,54 @@
           "dag/derivations/09_information/der_9106/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9107",
+      "code": "LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E3: local-pass count does not determine global, NGD or signed counts",
+      "statement": "The exact published singleton samples (true,true,true) and (true,true,false) have equal local-pass counts and equal lengths, but different global-pass counts, NGD counts and signed defect sums. The two fixture definitions, three source proof declarations and complete five-conjunct E3 root declaration are retained unchanged under the already matched source definitions. Existing E1/E2 adapters transport the full result to Omega counters. The current remote Omega example has a common passing prefix and originally states three conjuncts; its exact relation to the source pair is established, and its existing global-count separation proof is reused. Three further theorems rule out a function of local-pass count alone reproducing each output on every sample. Ten of the eleven theorems have empty axiom sets and the remaining correspondence theorem uses only propext. Rust reuses the independently computed E2 counts and pointwise sums, adds a separate NGD count, and retains all five witness conditions. Actual source/Omega Lean and Rust agree on all 5329 ordered pairs of lists of length zero through two; seven corrupted comparison tables and eight false Lean variants are rejected. Partial collisions, unequal lengths, empty samples, ordering and occurrence multiplicity are checked. This is a formal counterexample on supplied Boolean verdicts, not empirical evaluator adequacy, a weighted kernel claim or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "lean_module": "WitnessedDifference.LggrILocalDashboard",
+        "receipt_json": "dag/derivations/09_information/der_9107/evidence/lean.json",
+        "lean_theorems": [
+          "singleton_all_green_dashboard_counts",
+          "singleton_lggr_dashboard_counts",
+          "same_local_pass_count_different_global_ngd_and_delta",
+          "E3_local_pass_count_does_not_determine_global",
+          "source_ngd_count",
+          "common_passing_prefix_correspondence",
+          "global_count_separation_from_omega",
+          "omega_complete_source_fixture",
+          "no_local_count_global_reader",
+          "no_local_count_ngd_reader",
+          "no_local_count_delta_reader"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_local_dashboard.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md",
+          "dag/derivations/09_information/der_9107/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -48635,6 +48692,30 @@
       "to": "DER-9106",
       "kind": "derives",
       "note": "Reuses the exact source triple, source-to-Omega map and source-count correspondence; rational metric definitions are not premises."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9107",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and Boolean evaluator triples."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9107",
+      "kind": "derives",
+      "note": "Current Omega dashboard countermodel supplies global-count separation after its common passing prefix is identified."
+    },
+    {
+      "from": "DER-9105",
+      "to": "DER-9107",
+      "kind": "derives",
+      "note": "Retained source triple/class counter and source-to-Omega NGD correspondence."
+    },
+    {
+      "from": "DER-9106",
+      "to": "DER-9107",
+      "kind": "derives",
+      "note": "Exact published local/global counters and deltaSum, their correspondence, and the independent Rust count/sum implementation."
     }
   ],
   "admissions_catalog": {

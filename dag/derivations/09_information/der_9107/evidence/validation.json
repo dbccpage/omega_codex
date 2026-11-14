@@ -1,0 +1,42 @@
+{
+  "schema": "omega_codex.lggr_e3_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "36dbcb149c8b8f44c459ae62cfd66bd9d30df390",
+  "status": "SLICE_CHECKS_PASSED_INTEGRATION_IN_PROGRESS",
+  "scope": "Exact published E3 singleton witness and all five conjuncts, source/current-Omega correspondence, and no-reader consequences for functions of local-pass count alone. No empirical evaluator adequacy, weighted kernel claim or complete publication migration.",
+  "results": {
+    "lean_census": {
+      "theorems": 11,
+      "axiom_free_theorems": 10,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    "numerical_comparison": {
+      "tests_passed": 4,
+      "cases": 5329,
+      "corrupted_tables_rejected": 7,
+      "actual_lean_execution": true,
+      "record": "dag/derivations/09_information/der_9107/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 8,
+      "original_compiles": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "pending": [
+    "Required gates",
+    "Commit-bound execution",
+    "DAG/Atlas/catalog validation",
+    "Remote PR verification"
+  ],
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9107/evidence/author_review.md"
+  }
+}

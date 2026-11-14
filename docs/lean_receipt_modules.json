@@ -3833,6 +3833,17 @@
         "WitnessedDifference.LggrIMetricDefinitions"
       ],
       "receipt": "dag/derivations/09_information/der_9106/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrILocalDashboard",
+      "namespace": "WitnessedDifference.LggrILocalDashboard.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap"
+      ],
+      "receipt": "dag/derivations/09_information/der_9107/evidence/lean.json"
     }
   ]
 }

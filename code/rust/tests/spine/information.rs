@@ -56,3 +56,6 @@ mod lggr_metric_definitions;
 
 #[path = "../../src/spine/information/lggr_count_gap.rs"]
 mod lggr_count_gap;
+
+#[path = "../../src/spine/information/lggr_local_dashboard.rs"]
+mod lggr_local_dashboard;

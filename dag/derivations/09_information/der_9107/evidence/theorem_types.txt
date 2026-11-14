@@ -1,0 +1,129 @@
+WitnessedDifference.LggrILocalDashboard.Source.singleton_all_green_dashboard_counts : WitnessedDifference.LggrICountGap.Source.localPassCount
+      WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen =
+    1 ∧
+  WitnessedDifference.LggrICountGap.Source.globalPassCount
+        WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen =
+      1 ∧
+    WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+          WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen =
+        0 ∧
+      WitnessedDifference.LggrICountGap.Source.deltaSum
+          WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen =
+        0
+WitnessedDifference.LggrILocalDashboard.Source.singleton_lggr_dashboard_counts : WitnessedDifference.LggrICountGap.Source.localPassCount
+      WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed =
+    1 ∧
+  WitnessedDifference.LggrICountGap.Source.globalPassCount
+        WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed =
+      0 ∧
+    WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+          WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed =
+        1 ∧
+      WitnessedDifference.LggrICountGap.Source.deltaSum
+          WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed =
+        -1
+WitnessedDifference.LggrILocalDashboard.Source.same_local_pass_count_different_global_ngd_and_delta : WitnessedDifference.LggrICountGap.Source.localPassCount
+      WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen =
+    WitnessedDifference.LggrICountGap.Source.localPassCount
+      WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+  WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen.length =
+      WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed.length ∧
+    WitnessedDifference.LggrICountGap.Source.globalPassCount
+          WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+        WitnessedDifference.LggrICountGap.Source.globalPassCount
+          WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+      WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+            WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+          WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+            WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+        WitnessedDifference.LggrICountGap.Source.deltaSum
+            WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+          WitnessedDifference.LggrICountGap.Source.deltaSum
+            WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed
+WitnessedDifference.LggrILocalDashboard.E3_local_pass_count_does_not_determine_global : WitnessedDifference.LggrICountGap.Source.localPassCount
+      WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen =
+    WitnessedDifference.LggrICountGap.Source.localPassCount
+      WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+  WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen.length =
+      WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed.length ∧
+    WitnessedDifference.LggrICountGap.Source.globalPassCount
+          WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+        WitnessedDifference.LggrICountGap.Source.globalPassCount
+          WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+      WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+            WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+          WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+            WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+            WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+        WitnessedDifference.LggrICountGap.Source.deltaSum
+            WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+          WitnessedDifference.LggrICountGap.Source.deltaSum
+            WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed
+WitnessedDifference.LggrILocalDashboard.source_ngd_count : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+      WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega samples)
+WitnessedDifference.LggrILocalDashboard.common_passing_prefix_correspondence : List.map
+        WitnessedDifference.LggrIMetricDefinitions.toOmega
+        WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ++
+      List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+        WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed =
+    WitnessedDifference.EvaluatorGluingDefect.sampleA ∧
+  List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+        WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ++
+      List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+        WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen =
+    WitnessedDifference.EvaluatorGluingDefect.sampleB
+WitnessedDifference.LggrILocalDashboard.global_count_separation_from_omega : WitnessedDifference.LggrICountGap.Source.globalPassCount
+    WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+  WitnessedDifference.LggrICountGap.Source.globalPassCount
+    WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed
+WitnessedDifference.LggrILocalDashboard.omega_complete_source_fixture : WitnessedDifference.EvaluatorGluingDefect.cnt
+      WitnessedDifference.EvaluatorGluingDefect.loc
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+        WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen) =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+        WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed) ∧
+  (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+          WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen).length =
+      (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+          WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed).length ∧
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+          (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+            WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen) ≠
+        WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+          (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+            WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed) ∧
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+            (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+              WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen) ≠
+          WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+            (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+              WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed) ∧
+        WitnessedDifference.EvaluatorGluingDefect.sumDelta
+            (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+              WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen) ≠
+          WitnessedDifference.EvaluatorGluingDefect.sumDelta
+            (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega
+              WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed)
+WitnessedDifference.LggrILocalDashboard.no_local_count_global_reader : ∀ (f : Nat → Nat),
+  ¬∀ (s : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      WitnessedDifference.LggrICountGap.Source.globalPassCount s =
+        f (WitnessedDifference.LggrICountGap.Source.localPassCount s)
+WitnessedDifference.LggrILocalDashboard.no_local_count_ngd_reader : ∀ (f : Nat → Nat),
+  ¬∀ (s : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple s =
+        f (WitnessedDifference.LggrICountGap.Source.localPassCount s)
+WitnessedDifference.LggrILocalDashboard.no_local_count_delta_reader : ∀ (f : Nat → Int),
+  ¬∀ (s : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      WitnessedDifference.LggrICountGap.Source.deltaSum s =
+        f (WitnessedDifference.LggrICountGap.Source.localPassCount s)

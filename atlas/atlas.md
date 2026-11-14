@@ -2194,6 +2194,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9104 · LGGR I D4: cancellation retains nonzero pointwise defects](atlas_claim_ledger.md#der-9104) | DERIVED | Information | Yes |
 | [DER-9105 · LGGR I E1: exact sample rates and kernel-error normalization](atlas_claim_ledger.md#der-9105) | DERIVED | Information | Yes |
 | [DER-9106 · LGGR I E2: pass-count gap equals the signed defect sum](atlas_claim_ledger.md#der-9106) | DERIVED | Information | Yes |
+| [DER-9107 · LGGR I E3: local-pass count does not determine global, NGD or signed counts](atlas_claim_ledger.md#der-9107) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2217,3 +2218,7 @@ The [E1 derivation](../dag/derivations/09_information/der_9105_lggr_i_e1_metric_
 ### LGGR I E2: pass-count gap and signed defect sum
 
 The [E2 derivation](../dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md) carries the full published integer count identity [DER-9106]. Source counters and map-sums are matched to the existing Omega count-gap proof [DER-162] using the existing source bridge [DER-9105]. Empty samples remain valid, duplicate occurrences count separately and negative gaps are retained. Independent Rust and actual Lean agree on 37449 lists, with seven corrupted-table challenges and eight rejected Lean mutations. Supplied verdicts do not establish evaluator adequacy. The published paper is unchanged.
+
+### LGGR I E3: the complete local-dashboard counterexample
+
+The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md) preserves the exact published singleton pair and all five conclusions [DER-9107]. Equal local counts and lengths coexist with different global counts, NGD counts and signed sums. The current Omega common-prefix witness [DER-162] is explicitly related, while source proofs and existing E1/E2 bridges [DER-9105, DER-9106] retain the full claim. Actual Lean/Rust checks cover 5329 pairs, including partial collisions where some outputs agree. This does not establish evaluator adequacy. The paper remains unchanged.

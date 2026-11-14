@@ -39,3 +39,5 @@ pub mod lggr_cancellation;
 pub mod lggr_metric_definitions;
 
 pub mod lggr_count_gap;
+
+pub mod lggr_local_dashboard;
