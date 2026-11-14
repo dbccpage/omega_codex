@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 537 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 538 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 537 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 538 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 537 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 538 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 537 | 100.0% |
-| Unconditionally Perfected Nodes | 430 | 80.1% |
+| Total Derivation DAG Nodes Audited | 538 | 100.0% |
+| Unconditionally Perfected Nodes | 431 | 80.1% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.1% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 101 | 18.8% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.3% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2346 | N/A |
-| Total Missing Integration Test Prescriptions | 1873 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1843 | N/A |
-| Total Missing Mutation Test Prescriptions | 1953 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **8015** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2348 | N/A |
+| Total Missing Integration Test Prescriptions | 1875 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1845 | N/A |
+| Total Missing Mutation Test Prescriptions | 1955 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **8023** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 31 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
@@ -10518,7 +10518,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (71 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (72 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -13903,6 +13903,44 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Multiple successor steps and live Woland execution are outside the slice.
 - [Adversary 2 - Mechanization] Live Woland replay with multiple successor steps is outside this slice.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] No separate mutation run is recorded.
+- [Adversary 2 - Mechanization] No separate mutation run is recorded.
+
+---
+
+#### `DER-370` — WOLAND-NEWEST-RECHECK: Woland newest replay pair across successors
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Selection returns the newest eligible replay pair for any finite history and supplied deterministic prefix replay....
+- Prose vs code gap: Rust mirrors reverse scanning and prefix truncation across an original acceptance and two successors....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Selection returns the newest eligible replay pair for any finite history and supplied deterministic prefix replay.
+- *Prose vs Code*: Rust mirrors reverse scanning and prefix truncation across an original acceptance and two successors.
+- *Boundaries & Assumptions*: The continuation markers are already admitted. The selector takes prefix replay as an input and precedes receipt validation.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] The fixture uses numeric action IDs and does not construct live action IDs.
+- [Adversary 2 - Mechanization] Live action ID construction is outside the numeric ID fixture.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The model takes next_action as an input. Runtime verification remains open.
+- [Adversary 2 - Mechanization] The model supplies the replay function.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Live admission and Woland run replay remain outside this slice.
+- [Adversary 2 - Mechanization] Live Woland admission and replay remain outside this slice.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] No separate mutation run is recorded.
@@ -25394,6 +25432,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-367` | `WOLAND-FINAL-CANDIDATE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-368` | `WOLAND-ACCEPTANCE-SUCCESSOR` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-369` | `WOLAND-SUCCESSOR-RECHECK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-370` | `WOLAND-NEWEST-RECHECK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
