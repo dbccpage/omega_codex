@@ -1,0 +1,122 @@
+{
+  "schema": "omega_codex.lggr_e15_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "0b1b5a0918376e8125446db9a2e21236a754c592",
+  "status": "FINITE_SLICE_VALIDATED_INTEGRATION_PENDING",
+  "scope": "E15 defect-kind normal form: equality of the complete five-field defect packet is equivalent to equality of the source NGD/PGD/ZDR kind. Kind plus either absolute verdict characterizes the diagnostic quotient and determines the other verdict; both kind/verdict pairs factor through that quotient. All seven source leaf statements, the kind and pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; three finite equivalences have constructive replacements, with original terms and prerequisites preserved and replayed separately. Explicit mutually inverse enum maps connect source kinds to current Omega negative/positive/zero kinds; full-packet and verdict bridges invoke existing Omega classification and reconstruction theorems. Actual source/Omega quotient functions, computation, correspondence, uniqueness and transported factor existence complete the import. Twenty-nine active declarations are checked: eighteen axiom-free, three using propext and eight using Quot.sound. Rust checks all eight traces, 64 ordered pairs, three exact normal forms, both verdict reconstruction directions and all 4096 signed-i8/four-Boolean packet inputs. Only three packets are admitted. This is a finite supplied-verdict classification, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers remain unchanged and LGGR deletion remains disabled.",
+  "results": {
+    "lean_census": {
+      "theorems": 29,
+      "axiom_free_theorems": 18,
+      "propext_only": 3,
+      "quot_sound_only": 8,
+      "actual_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 7,
+      "leaf_proof_terms_reused_verbatim": 4,
+      "source_kind_and_pair_definitions_retained": true,
+      "root_delegation_retained": true,
+      "active_leaf_proof_terms_replaced": 3,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 8,
+      "axiom_free": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9119/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "carrier_points": 8,
+      "ordered_pairs": 64,
+      "packet_equal_pairs": 26,
+      "diagnostic_equal_pairs": 20,
+      "kind_fibers": [
+        1,
+        3,
+        4
+      ],
+      "normal_forms": 3,
+      "packet_admission_cases": 4096,
+      "legal_packets": 3,
+      "malformed_packets": 4093,
+      "reconstruction_calls": 12,
+      "accepted_directions": 8,
+      "incompatible_directions": 4,
+      "corrupted_tables_rejected": 30,
+      "actual_lean_execution": true,
+      "actual_source_and_omega_quotient_factors": true,
+      "tests_passed": 3,
+      "record": "dag/derivations/09_information/der_9119/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 22,
+      "original_compiles": true,
+      "gated_execution_record_pending": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 424
+    },
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 556,
+      "bucket_counts": {
+        "DERIVED": 466,
+        "OWED": 80,
+        "IMAGINED": 10
+      },
+      "total_edges": 1775,
+      "requires_admission_edges": 680,
+      "lean_modules_verified": 349,
+      "total_lean_theorems": 9788,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 556,
+      "check_mode_passed": true
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9119/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted GitHub Actions (repository uses local gates)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; local-gate launcher unavailable in this workspace.",
+  "remote_import_semantics": "Remote branch verification will be recorded in LGGR after publication; this validation does not assert main integration.",
+  "repaired_attempts": [
+    "Initial source/Omega reconstruction bridges relied on definitional equality of local verdicts. Explicit source_verdicts transports fixed elaboration without changing source statements.",
+    "Initial Rust run was interrupted by a transient full disk; its incomplete log was retained and not accepted. Available space recovered without cleanup, and the explicit retry passed all three tests including actual Lean and all thirty corrupted tables.",
+    "Author review found the new scoped library was not part of the default Lake target list. Registered the module under the existing WitnessedDifference library and removed only the newly added redundant library block, then reran the full Lake build before recording integration receipts."
+  ],
+  "executed_commands": [],
+  "execution_log_sha256": {}
+}

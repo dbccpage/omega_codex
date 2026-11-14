@@ -339,3 +339,7 @@ Added [DER-9117](atlas_claim_ledger.md#der-9117), exact source witness, full pac
 ## 2026-11-14 — LGGR I E14 one-bit reconstruction
 
 Added [DER-9118](atlas_claim_ledger.md#der-9118), both reconstruction directions, both source/Omega quotient factors, exact source proof custody, guarded Rust admission and evidence links. Published papers and earlier receipts remain unchanged; LGGR deletion stays disabled.
+
+## 2026-11-14 — LGGR I E15 defect-kind normal form
+
+Added [DER-9119](atlas_claim_ledger.md#der-9119): exact source claims, inverse enum transport, both verdict reconstructions, actual quotient factors, guarded packet classification and evidence links. Published papers and earlier receipts remain unchanged; LGGR deletion stays disabled.

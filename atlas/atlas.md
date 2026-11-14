@@ -2206,6 +2206,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9116 · LGGR I E12: full defect packet through the diagnostic quotient](atlas_claim_ledger.md#der-9116) | DERIVED | Information | Yes |
 | [DER-9117 · LGGR I E13: full defect packet does not determine either verdict](atlas_claim_ledger.md#der-9117) | DERIVED | Information | Yes |
 | [DER-9118 · LGGR I E14: full packet plus either verdict reconstructs the dashboard](atlas_claim_ledger.md#der-9118) | DERIVED | Information | Yes |
+| [DER-9119 · LGGR I E15: exact defect-kind normal form and verdict reconstruction](atlas_claim_ledger.md#der-9119) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2277,3 +2278,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E14: one-bit reconstruction
 
 [DER-9118](atlas_claim_ledger.md#der-9118) retains both full packet/bit equivalences, both reconstruction implications and both quotient factors, plus the published root. Four leaf proof terms and the root are unchanged; two finite equivalence proofs keep their statements with constructive replacements and historical replay. Existing Omega reconstruction and diagnostic equivalence proofs are connected through explicit packet/bit adapters and actual quotient factors. Twenty-three active declarations and independent Rust/Lean checks of 8,192 packet/bit inputs in both directions support the [derivation and evidence](../dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md). Malformed packets and incompatible bits are refused; the result assumes supplied Boolean verdicts.
+
+## LGGR Volume I E15: defect-kind normal form
+
+[DER-9119](atlas_claim_ledger.md#der-9119) retains the full packet/kind equivalence, both kind/verdict diagnostic equivalences, both reconstruction directions and both quotient factors, plus the root. Four leaf proofs and the root are unchanged; three finite proofs are adapted constructively with original replay. Explicit inverse enum maps, existing Omega proofs and actual quotient factors connect all source claims. Twenty-nine active declarations and independent Rust/Lean checks support the [derivation and evidence](../dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md). The three packet classes remain distinct from four absolute diagnostic classes.

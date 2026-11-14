@@ -63,3 +63,5 @@ pub mod lggr_diagnostic_quotient;
 pub mod lggr_packet_insufficiency;
 
 pub mod lggr_one_bit_reconstruction;
+
+pub mod lggr_defect_kind;

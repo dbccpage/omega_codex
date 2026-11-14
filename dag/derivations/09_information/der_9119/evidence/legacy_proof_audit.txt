@@ -1,0 +1,20 @@
+'E15LegacyProofAudit.defect_packet_eq_iff_defect_kind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E15LegacyProofAudit.defect_kind_with_local_eq_iff_diagnostic_dashboard_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E15LegacyProofAudit.defect_kind_with_global_eq_iff_diagnostic_dashboard_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E15LegacyProofAudit.defect_kind_plus_local_determines_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E15LegacyProofAudit.defect_kind_plus_global_determines_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E15LegacyProofAudit.defect_kind_with_local_factors_through_diagnostic_dashboard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E15LegacyProofAudit.defect_kind_with_global_factors_through_diagnostic_dashboard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'E15LegacyProofAudit.E15_defect_packet_eq_iff_defect_kind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

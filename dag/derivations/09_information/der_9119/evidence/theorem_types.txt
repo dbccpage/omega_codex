@@ -1,0 +1,195 @@
+WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_packet_eq_iff_defect_kind_eq : ∀
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x =
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y ↔
+    WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind y
+'WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_packet_eq_iff_defect_kind_eq' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_with_local_eq_iff_diagnostic_dashboard_zero : ∀
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithLocal x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithLocal y ↔
+    WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_with_local_eq_iff_diagnostic_dashboard_zero' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_with_global_eq_iff_diagnostic_dashboard_zero : ∀
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithGlobal x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithGlobal y ↔
+    WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_with_global_eq_iff_diagnostic_dashboard_zero' does not depend on any axioms
+@WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_plus_local_determines_global : ∀
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple},
+  WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind y →
+    WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x =
+        WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y →
+      WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x =
+        WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y
+'WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_plus_local_determines_global' depends on axioms: [propext]
+@WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_plus_global_determines_local : ∀
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple},
+  WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind y →
+    WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x =
+        WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y →
+      WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x =
+        WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y
+'WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_plus_global_determines_local' depends on axioms: [propext]
+WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_with_local_factors_through_diagnostic_dashboard : ∃ F,
+  ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+    F (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithLocal x
+'WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_with_local_factors_through_diagnostic_dashboard' depends on axioms: [Quot.sound]
+WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_with_global_factors_through_diagnostic_dashboard : ∃ F,
+  ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+    F (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithGlobal x
+'WitnessedDifference.LggrIDefectKindNormalForm.Source.defect_kind_with_global_factors_through_diagnostic_dashboard' depends on axioms: [Quot.sound]
+WitnessedDifference.LggrIDefectKindNormalForm.E15_defect_packet_eq_iff_defect_kind_eq : ∀
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x =
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y ↔
+    WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind y
+'WitnessedDifference.LggrIDefectKindNormalForm.E15_defect_packet_eq_iff_defect_kind_eq' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.kind_left_inverse : ∀
+  (k : WitnessedDifference.LggrIDefectKindNormalForm.Source.DefectKind),
+  WitnessedDifference.LggrIDefectKindNormalForm.fromOmegaKind
+      (WitnessedDifference.LggrIDefectKindNormalForm.toOmegaKind k) =
+    k
+'WitnessedDifference.LggrIDefectKindNormalForm.kind_left_inverse' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.kind_right_inverse : ∀
+  (k : WitnessedDifference.EvaluatorGluingDefect.DefectKind),
+  WitnessedDifference.LggrIDefectKindNormalForm.toOmegaKind
+      (WitnessedDifference.LggrIDefectKindNormalForm.fromOmegaKind k) =
+    k
+'WitnessedDifference.LggrIDefectKindNormalForm.kind_right_inverse' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.kind_correspondence : ∀
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.toOmegaKind
+      (WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind x) =
+    WitnessedDifference.EvaluatorGluingDefect.kindOf (WitnessedDifference.LggrIMetricDefinitions.toOmega x)
+'WitnessedDifference.LggrIDefectKindNormalForm.kind_correspondence' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.packet_equivalence_via_omega : ∀
+  (x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket x =
+      WitnessedDifference.LggrIDiagnosticQuotient.Source.defectPacket y ↔
+    WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind y
+'WitnessedDifference.LggrIDefectKindNormalForm.packet_equivalence_via_omega' depends on axioms: [propext]
+WitnessedDifference.LggrIDefectKindNormalForm.pair_left_inverse : ∀
+  (p : WitnessedDifference.LggrIDefectKindNormalForm.Source.DefectKind × Bool),
+  WitnessedDifference.LggrIDefectKindNormalForm.fromOmegaPair
+      (WitnessedDifference.LggrIDefectKindNormalForm.toOmegaPair p) =
+    p
+'WitnessedDifference.LggrIDefectKindNormalForm.pair_left_inverse' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.source_local_pair : ∀
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.toOmegaPair
+      (WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithLocal x) =
+    WitnessedDifference.LggrIDefectKindNormalForm.omegaKindWithLocal
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega x)
+'WitnessedDifference.LggrIDefectKindNormalForm.source_local_pair' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.source_global_pair : ∀
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.toOmegaPair
+      (WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithGlobal x) =
+    WitnessedDifference.LggrIDefectKindNormalForm.omegaKindWithGlobal
+      (WitnessedDifference.LggrIMetricDefinitions.toOmega x)
+'WitnessedDifference.LggrIDefectKindNormalForm.source_global_pair' does not depend on any axioms
+@WitnessedDifference.LggrIDefectKindNormalForm.source_local_reconstruction_via_omega : ∀
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple},
+  WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind y →
+    WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x =
+        WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y →
+      WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x =
+        WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y
+'WitnessedDifference.LggrIDefectKindNormalForm.source_local_reconstruction_via_omega' does not depend on any axioms
+@WitnessedDifference.LggrIDefectKindNormalForm.source_global_reconstruction_via_omega : ∀
+  {x y : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple},
+  WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind x =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKind y →
+    WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple x =
+        WitnessedDifference.LggrICountGap.Source.isGlobalGreenTriple y →
+      WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple x =
+        WitnessedDifference.LggrICountGap.Source.isLocalGreenTriple y
+'WitnessedDifference.LggrIDefectKindNormalForm.source_global_reconstruction_via_omega' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.omega_local_pair_iff_diagnostic : ∀
+  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.omegaKindWithLocal x =
+      WitnessedDifference.LggrIDefectKindNormalForm.omegaKindWithLocal y ↔
+    WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y
+'WitnessedDifference.LggrIDefectKindNormalForm.omega_local_pair_iff_diagnostic' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.omega_global_pair_iff_diagnostic : ∀
+  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.omegaKindWithGlobal x =
+      WitnessedDifference.LggrIDefectKindNormalForm.omegaKindWithGlobal y ↔
+    WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y
+'WitnessedDifference.LggrIDefectKindNormalForm.omega_global_pair_iff_diagnostic' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.source_local_factor_mk : ∀
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.sourceLocalFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+    WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithLocal x
+'WitnessedDifference.LggrIDefectKindNormalForm.source_local_factor_mk' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.source_global_factor_mk : ∀
+  (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.sourceGlobalFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+    WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithGlobal x
+'WitnessedDifference.LggrIDefectKindNormalForm.source_global_factor_mk' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.omega_local_factor_mk : ∀
+  (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.omegaLocalFactor
+      (Quotient.mk WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid x) =
+    WitnessedDifference.LggrIDefectKindNormalForm.omegaKindWithLocal x
+'WitnessedDifference.LggrIDefectKindNormalForm.omega_local_factor_mk' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.omega_global_factor_mk : ∀
+  (x : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.LggrIDefectKindNormalForm.omegaGlobalFactor
+      (Quotient.mk WitnessedDifference.LggrIDiagnosticQuotient.omegaDiagnosticSetoid x) =
+    WitnessedDifference.LggrIDefectKindNormalForm.omegaKindWithGlobal x
+'WitnessedDifference.LggrIDefectKindNormalForm.omega_global_factor_mk' does not depend on any axioms
+WitnessedDifference.LggrIDefectKindNormalForm.local_factor_correspondence : ∀
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient),
+  WitnessedDifference.LggrIDefectKindNormalForm.toOmegaPair
+      (WitnessedDifference.LggrIDefectKindNormalForm.sourceLocalFactor q) =
+    WitnessedDifference.LggrIDefectKindNormalForm.omegaLocalFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient q)
+'WitnessedDifference.LggrIDefectKindNormalForm.local_factor_correspondence' depends on axioms: [Quot.sound]
+WitnessedDifference.LggrIDefectKindNormalForm.global_factor_correspondence : ∀
+  (q : WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient),
+  WitnessedDifference.LggrIDefectKindNormalForm.toOmegaPair
+      (WitnessedDifference.LggrIDefectKindNormalForm.sourceGlobalFactor q) =
+    WitnessedDifference.LggrIDefectKindNormalForm.omegaGlobalFactor
+      (WitnessedDifference.LggrIDiagnosticQuotient.toOmegaQuotient q)
+'WitnessedDifference.LggrIDefectKindNormalForm.global_factor_correspondence' depends on axioms: [Quot.sound]
+WitnessedDifference.LggrIDefectKindNormalForm.source_local_factor_unique : ∀
+  (F :
+    WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient →
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.DefectKind × Bool),
+  (∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      F (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+        WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithLocal x) →
+    F = WitnessedDifference.LggrIDefectKindNormalForm.sourceLocalFactor
+'WitnessedDifference.LggrIDefectKindNormalForm.source_local_factor_unique' depends on axioms: [Quot.sound]
+WitnessedDifference.LggrIDefectKindNormalForm.source_global_factor_unique : ∀
+  (F :
+    WitnessedDifference.LggrIDiagnosticQuotient.SourceQuotient →
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.DefectKind × Bool),
+  (∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      F (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+        WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithGlobal x) →
+    F = WitnessedDifference.LggrIDefectKindNormalForm.sourceGlobalFactor
+'WitnessedDifference.LggrIDefectKindNormalForm.source_global_factor_unique' depends on axioms: [Quot.sound]
+WitnessedDifference.LggrIDefectKindNormalForm.source_local_factor_via_omega : ∃ F,
+  ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+    F (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithLocal x
+'WitnessedDifference.LggrIDefectKindNormalForm.source_local_factor_via_omega' depends on axioms: [Quot.sound]
+WitnessedDifference.LggrIDefectKindNormalForm.source_global_factor_via_omega : ∃ F,
+  ∀ (x : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+    F (WitnessedDifference.LggrIDiagnosticQuotient.Source.diagnosticDashboardPrimitiveDifference.classOf x) =
+      WitnessedDifference.LggrIDefectKindNormalForm.Source.defectKindWithGlobal x
+'WitnessedDifference.LggrIDefectKindNormalForm.source_global_factor_via_omega' depends on axioms: [Quot.sound]

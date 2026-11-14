@@ -4292,6 +4292,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy remains outside this supplied finite reconstruction.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs."
+    },
+    "DER-9119": {
+      "soundness": "Author review; no independent second review asserted. Full packet/kind equivalence, both diagnostic equivalences, both reconstruction implications and both quotient factors are retained with the exact root.",
+      "prose_vs_code": "The kind and pair definitions, four leaf proof terms and the root are unchanged. Three finite equivalence statements have constructive proofs, with original terms and prerequisites replayed historically. Both enum directions and source/Omega quotient functions are explicit.",
+      "boundaries_assumptions": "Supplied Boolean verdicts. Only the three exact normal-form packets are admitted; three packet classes remain distinct from four absolute diagnostic classes. No evaluator adequacy or physical observation is inferred.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside this supplied finite classification.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21463,6 +21472,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs."
+      ]
+    },
+    "DER-9119": {
+      "id": "DER-9119",
+      "code": "LGGR-I-E15-DEFECT-KIND-NORMAL-FORM",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E15: exact defect-kind normal form and verdict reconstruction",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 29,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_defect_kind.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 7,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs."
       ]
     }
   }

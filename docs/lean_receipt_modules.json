@@ -3974,6 +3974,18 @@
         "WitnessedDifference.LggrIPacketInsufficiency"
       ],
       "receipt": "dag/derivations/09_information/der_9118/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIDefectKindNormalForm",
+      "namespace": "WitnessedDifference.LggrIDefectKindNormalForm.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIOneBitReconstruction"
+      ],
+      "receipt": "dag/derivations/09_information/der_9119/evidence/lean.json"
     }
   ]
 }
