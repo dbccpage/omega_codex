@@ -7,7 +7,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.ReachCertificate"
 lean_file: "lean4/Computation/ReachCertificate.lean"
-receipt: "docs/computation_reach_certificate_verification.json"
+receipt: "dag/derivations/08_spine/lean_receipts/computation_reach_certificate_verification.json"
 parents:
   - "OWE-01"
   - "DER-182"
@@ -52,7 +52,7 @@ of words, `Step (inRules RL)` replaces one occurrence of a left side by its righ
 ## §2. Lean Correspondence
 
 Module `Computation.ReachCertificate`, receipt
-`docs/computation_reach_certificate_verification.json`. This node's 13 theorems:
+`dag/derivations/08_spine/lean_receipts/computation_reach_certificate_verification.json`. This node's 13 theorems:
 `stripPrefix_eq_some_iff`, `applyMove_sound`, `applyMove_complete`, `run_append`,
 `run_sound`, `check_true_iff`, `check_sound`, `check_complete`,
 `swap_certificate_accepted`, `swap_reach`, `move_past_rules_refused`,

@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PairExcessCost"
 lean_file: "lean4/WitnessedDifference/PairExcessCost.lean"
-receipt: "docs/wdp_pair_excess_cost_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_pair_excess_cost_verification.json"
 parents:
   - "OWE-01"
   - "OWE-03"
@@ -74,7 +74,7 @@ Step 7 (negative fixtures). `two_changes_return`: `Reach oneTerm pairState 2 ∧
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.PairExcessCost` in `lean4/WitnessedDifference/PairExcessCost.lean`, receipt `docs/wdp_pair_excess_cost_verification.json`: the receipt records 94 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 52; none: 16; propext: 26. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.PairExcessCost` in `lean4/WitnessedDifference/PairExcessCost.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_pair_excess_cost_verification.json`: the receipt records 94 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 52; none: 16; propext: 26. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 94 theorems of the receipt are bound to this node.
 

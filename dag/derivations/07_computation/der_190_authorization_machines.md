@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C07M"
 lean_module: "Computation.AuthorizationMachines"
 lean_file: "lean4/Computation/AuthorizationMachines.lean"
-receipt: "docs/computation_authorization_machines_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json"
 parents:
   - "OWE-01"
   - "DER-189"
@@ -30,7 +30,7 @@ In lean4/Computation/AuthorizationMachines.lean (core-only reconstruction of TFQ
 
 ## §2. Lean Correspondence
 
-Module `Computation.AuthorizationMachines` in `lean4/Computation/AuthorizationMachines.lean`, receipt `docs/computation_authorization_machines_verification.json`: 51 theorems, axiom tally none: 35; propext: 16. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.AuthorizationMachines` in `lean4/Computation/AuthorizationMachines.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json`: 51 theorems, axiom tally none: 35; propext: 16. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

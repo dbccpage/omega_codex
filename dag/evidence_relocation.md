@@ -4,7 +4,7 @@ The [inventory](evidence_relocation_inventory.tsv) classifies all 1,929 tracked 
 
 | Directory | Moved | Destination review | Shared evidence | Owner review | Path or evidence review | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `docs/` | 7 | 5 | 5 | 4 | 497 | 518 |
+| `docs/` | 323 | 5 | 5 | 4 | 181 | 518 |
 | `research/` | 514 | 0 | 0 | 422 | 452 | 1,388 |
 | `audit/` | 21 | 0 | 0 | 0 | 2 | 23 |
 
@@ -20,7 +20,7 @@ For DER-345 and DER-346, the DAG identifies the owners of `docs/wdp_path_sum_ext
 
 | Source | Derivation or destination | What must be checked |
 | --- | --- | --- |
-| Active Lean receipts under `docs/` | Their registered module and all nodes that use it | Move each receipt once per module. Update the verifier registry, DAG `lean_inventory` and node artifact paths, correspondence audit, and Atlas ledger together. Preserve bytes and carry over applicable Git attributes. Verify each affected receipt against its source and import hashes. |
+| Active Lean receipts | Relocated beside the associated derivations. Modules shared across stages, and modules without a mapped derivation page, use [shared Lean receipts](derivations/integration/lean_receipts/). | The module registry and DAG paths point to the relocated receipts. The [path map](derivations/lean_receipt_relocations.json) lets gated execution verify historical receipt paths at the recorded commit and the identical bytes at the new path. |
 | `docs/gated_execution_receipts/` | The nodes named in each receipt | The Rust gate reads the directory as a unit. Keep it in place until the reader, writer, and tests support the proposed layout. Preserve the bytes and the Git commits and files each receipt binds. |
 | Receipt history directories under `docs/` | Historical receipt custody | Review each historical manifest and pinned path before moving the collection. The original records remain evidence for the revision at which they were written. |
 | `research/route/` | Shared by DER-31, DER-32 and DER-33. Moved as one package to [06_wdp/route](derivations/06_wdp/route/README.md). | All seven original files match their prior Git blobs. The Rust checker reads the relocated source-custody manifest. The package index links to the current Lean receipt and explains how to read the historical reports at their recorded paths. |

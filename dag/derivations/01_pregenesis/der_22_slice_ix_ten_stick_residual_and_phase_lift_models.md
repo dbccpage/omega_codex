@@ -67,7 +67,7 @@ Establish and check the invariant declarations in `ProfilePreorderAndGenerator` 
 ### 2.1 Lean 4 Module
 - **Module**: `ProfilePreorderAndGenerator`
 - **Source File**: `lean4/ProfilePreorderAndGenerator.lean`
-- **Verification Receipt**: `docs/profile_preorder_and_generator_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/lean_receipts/profile_preorder_and_generator_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `reflectIndex10_involutive`
@@ -102,7 +102,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProfilePreorderAndGenerator` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `docs/profile_preorder_and_generator_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProfilePreorderAndGenerator` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/lean_receipts/profile_preorder_and_generator_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

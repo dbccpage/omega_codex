@@ -7,9 +7,9 @@ Status: blueprint; counts are planned from the Phase 3 sources (`seam_slices.md`
 
 | Module | Path | Imports | Slices | Planned theorem count | Receipt | DAG node |
 |---|---|---|---|---|---|---|
-| `OmegaCodex.Core` | `lean4/OmegaCodex/Core.lean` | none | S1, S2, S3, S6, list-form dual bound, B1 (one sector) | 62 | `docs/omega_codex_core_verification.json` | DER-83 |
-| `OmegaCodex.Recovery` | `lean4/OmegaCodex/Recovery.lean` | `OmegaCodex.Core` | S4, S7 | 31 | `docs/omega_codex_recovery_verification.json` | DER-84 |
-| `OmegaCodex.Bridge` | `lean4/OmegaCodex/Bridge.lean` | `OmegaCodex.Recovery`, `WitnessedDifference.GaussianIntQuantumReadout`, `WitnessedDifference.DaggerObserverPairing` | S5, S8, B1, B2, B3 | 29 | `docs/omega_codex_bridge_verification.json` | DER-85 |
+| `OmegaCodex.Core` | `lean4/OmegaCodex/Core.lean` | none | S1, S2, S3, S6, list-form dual bound, B1 (one sector) | 62 | `dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json` | DER-83 |
+| `OmegaCodex.Recovery` | `lean4/OmegaCodex/Recovery.lean` | `OmegaCodex.Core` | S4, S7 | 31 | `dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json` | DER-84 |
+| `OmegaCodex.Bridge` | `lean4/OmegaCodex/Bridge.lean` | `OmegaCodex.Recovery`, `WitnessedDifference.GaussianIntQuantumReadout`, `WitnessedDifference.DaggerObserverPairing` | S5, S8, B1, B2, B3 | 29 | `dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json` | DER-85 |
 
 Planned totals: 122 new theorems; 1276 + 122 = 1398 theorems across 54 + 3 = 57 modules (Derived from the planned sources; receipts decide). Review repairs after c38a5ff add 23 (Core 9, Recovery 3, Bridge 11): 145 theorems in the three modules, 1421 across the 57.
 
@@ -67,9 +67,9 @@ roots = [
 
 | Receipt | Module | Allowed axioms | Generation (same checker and flags as the 44 `WitnessedDifference` receipts) |
 |---|---|---|---|
-| `docs/omega_codex_core_verification.json` | `OmegaCodex.Core` | `propext`, `Quot.sound` | `python scripts/check_primitive_difference.py --module OmegaCodex.Core --receipt docs/omega_codex_core_verification.json` |
-| `docs/omega_codex_recovery_verification.json` | `OmegaCodex.Recovery` | `propext`, `Quot.sound` | `--module OmegaCodex.Recovery --receipt docs/omega_codex_recovery_verification.json` |
-| `docs/omega_codex_bridge_verification.json` | `OmegaCodex.Bridge` | `propext`, `Quot.sound` | `--module OmegaCodex.Bridge --receipt docs/omega_codex_bridge_verification.json` |
+| `dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json` | `OmegaCodex.Core` | `propext`, `Quot.sound` | `python scripts/check_primitive_difference.py --module OmegaCodex.Core --receipt dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json` |
+| `dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json` | `OmegaCodex.Recovery` | `propext`, `Quot.sound` | `--module OmegaCodex.Recovery --receipt dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json` |
+| `dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json` | `OmegaCodex.Bridge` | `propext`, `Quot.sound` | `--module OmegaCodex.Bridge --receipt dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json` |
 
 Expected `#print axioms` (Derived from the proof scripts, confirmed by the receipt): theorems proved by `decide` alone report no axioms; theorems using `funext`, `omega`, `simp`, or `split` report `propext` and `Quot.sound`; no theorem reports `Classical.choice` (every case split uses a `Decidable` instance in scope). The three modules are registered in the checker's module table with this policy, the same way the `WitnessedDifference` modules are registered (a listed edit to `scripts/check_primitive_difference.py`; its exact form is read at implementation). CI gains three `--verify-receipt` calls.
 

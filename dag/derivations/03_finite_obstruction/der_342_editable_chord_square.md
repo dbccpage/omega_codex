@@ -59,7 +59,7 @@ occurs exactly when only the chord is editable and the face parities differ.
    where both authorized single flips violate the initially flat second face.
 
 The [Lean module](../../../lean4/WitnessedDifference/EditableChordSquare.lean)
-has nine public theorems. The [verification receipt](../../../lean4/WitnessedDifference/EditableChordSquare.verification.json)
+has nine public theorems. The [verification receipt](../../../dag/derivations/03_finite_obstruction/lean_receipts/EditableChordSquare.verification.json)
 records their individual axiom dependencies and source and import hashes.
 `assembles_iff_vertex_labels`, `minimumCost_spec`, and `local_false_green_iff`
 use `propext` and `Quot.sound`. The other six public theorems use `propext`.

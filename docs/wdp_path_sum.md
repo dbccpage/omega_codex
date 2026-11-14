@@ -2,7 +2,7 @@
 
 Node DER-344. Lean module `WitnessedDifference.PathSum`
 (`lean4/WitnessedDifference/PathSum.lean`, 15 theorems, receipt
-`docs/wdp_path_sum_verification.json`). Rust mirror
+`dag/derivations/08_succession/lean_receipts/wdp_path_sum_verification.json`). Rust mirror
 `code/rust/src/spine/succession/path_sum.rs`. Spine rung 3 (Succession).
 
 Tags used on this page: Witnessed (a Lean statement, checked in core Lean 4.33.0),

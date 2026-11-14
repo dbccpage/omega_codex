@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "3_POST_SEAL_SEPARATION_AND_RETENTION"
 lean_module: "WitnessedDifference.ObstructionReadings"
 lean_file: "lean4/WitnessedDifference/ObstructionReadings.lean"
-receipt: "docs/wdp_obstruction_readings_verification.json"
+receipt: "dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json"
 parents:
   - "OWE-01"
   - "OWE-03"
@@ -130,7 +130,7 @@ the same terms as `cleared` in the other order and is not one change from `given
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.ObstructionReadings` in `lean4/WitnessedDifference/ObstructionReadings.lean`, receipt `docs/wdp_obstruction_readings_verification.json`: 83 theorems, axiom tally Quot.sound, propext: 73; none: 6; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.ObstructionReadings` in `lean4/WitnessedDifference/ObstructionReadings.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json`: 83 theorems, axiom tally Quot.sound, propext: 73; none: 6; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 83 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

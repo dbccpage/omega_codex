@@ -20,7 +20,7 @@ ledger_rows:
   - "N08"
 lean_module: "WitnessedDifference.IdentificationObstruction"
 lean_file: "lean4/WitnessedDifference/IdentificationObstruction.lean"
-receipt: "docs/wdp_identification_obstruction_verification.json"
+receipt: "dag/derivations/01_pregenesis/lean_receipts/wdp_identification_obstruction_verification.json"
 lean_theorems:
   - "image_loop_iff"
   - "legal_image_iff"
@@ -113,7 +113,7 @@ For types `T`, `U` and a relation `R : T → T → Prop`:
 
 - **Module**: `WitnessedDifference.IdentificationObstruction`, file `lean4/WitnessedDifference/IdentificationObstruction.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
-- **Receipt**: `docs/wdp_identification_obstruction_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/wdp_identification_obstruction_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 13 theorems of the module; 13 are bound to this node in the DAG.
 

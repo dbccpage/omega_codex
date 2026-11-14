@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.RepresentativeCalibration"
 lean_file: "lean4/WitnessedDifference/RepresentativeCalibration.lean"
-receipt: "docs/wdp_representative_calibration_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json"
 parents:
   - "OWE-01"
   - "DER-69"
@@ -63,7 +63,7 @@ Step 5 (negative fixtures).
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.RepresentativeCalibration` in `lean4/WitnessedDifference/RepresentativeCalibration.lean`, receipt `docs/wdp_representative_calibration_verification.json`: the receipt records 28 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 19; none: 4; propext: 5. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.RepresentativeCalibration` in `lean4/WitnessedDifference/RepresentativeCalibration.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json`: the receipt records 28 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 19; none: 4; propext: 5. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 28 theorems of the receipt are bound to this node.
 

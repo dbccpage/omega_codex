@@ -22,7 +22,7 @@ ledger_rows:
   - "N17"
 lean_module: "WitnessedDifference.Regime4Uncollapse"
 lean_file: "lean4/WitnessedDifference/Regime4Uncollapse.lean"
-receipt: "docs/wdp_regime4_uncollapse_verification.json"
+receipt: "dag/derivations/06_wdp/lean_receipts/wdp_regime4_uncollapse_verification.json"
 lean_theorems:
   - "collapsed4_self"
   - "applyDelta4_nil"
@@ -158,7 +158,7 @@ The genesis floor is a lower bound and is stated with its frame, as the DAG stat
 
 - **Module**: `WitnessedDifference.Regime4Uncollapse`, file `lean4/WitnessedDifference/Regime4Uncollapse.lean`.
 - **Imports**: `Regime4Renaming`. No Mathlib.
-- **Receipt**: `docs/wdp_regime4_uncollapse_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_regime4_uncollapse_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 49 theorems of the module; 49 are bound to this node in the DAG.
 

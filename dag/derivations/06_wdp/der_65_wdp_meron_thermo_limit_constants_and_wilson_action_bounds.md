@@ -78,7 +78,7 @@ Establish and check the invariant declarations in `WitnessedDifference.MeronTher
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.MeronThermoLimitConstants`
 - **Source File**: `lean4/WitnessedDifference/MeronThermoLimitConstants.lean`
-- **Verification Receipt**: `docs/wdp_meron_thermo_limit_constants_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_meron_thermo_limit_constants_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `connected_series_converges`
@@ -122,7 +122,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.MeronThermoLimitConstants` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/meron_thermo.py`, or by a receipt hash mismatch in `docs/wdp_meron_thermo_limit_constants_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.MeronThermoLimitConstants` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/meron_thermo.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_meron_thermo_limit_constants_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

@@ -17,7 +17,7 @@ ledger_rows:
   - "N03"
 lean_module: "HornSoundnessTransfer"
 lean_file: "lean4/HornSoundnessTransfer.lean"
-receipt: "docs/horn_soundness_transfer_verification.json"
+receipt: "dag/derivations/01_pregenesis/lean_receipts/horn_soundness_transfer_verification.json"
 lean_theorems:
   - "diagonal_atoms"
   - "head_true_on_full"
@@ -123,7 +123,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `HornSoundnessTransfer`, file `lean4/HornSoundnessTransfer.lean`.
 - **Imports**: `PrimitiveDifference`. No Mathlib.
-- **Receipt**: `docs/horn_soundness_transfer_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/horn_soundness_transfer_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 25 theorems of the module; 25 are bound to this node in the DAG.
 

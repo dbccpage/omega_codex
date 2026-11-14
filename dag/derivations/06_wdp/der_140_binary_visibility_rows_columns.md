@@ -21,7 +21,7 @@ ledger_rows:
   - "N32"
 lean_module: "WitnessedDifference.BinaryVisibility"
 lean_file: "lean4/WitnessedDifference/BinaryVisibility.lean"
-receipt: "docs/wdp_binary_visibility_verification.json"
+receipt: "dag/derivations/06_wdp/lean_receipts/wdp_binary_visibility_verification.json"
 lean_theorems:
   - "binary_getD"
   - "slots_two_iff"
@@ -124,7 +124,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.BinaryVisibility`, file `lean4/WitnessedDifference/BinaryVisibility.lean`.
 - **Imports**: `WitnessedDifference.RungIso`. No Mathlib.
-- **Receipt**: `docs/wdp_binary_visibility_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_binary_visibility_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 24 theorems of the module; 24 are bound to this node in the DAG.
 

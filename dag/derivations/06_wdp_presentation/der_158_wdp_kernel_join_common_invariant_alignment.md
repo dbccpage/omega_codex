@@ -64,7 +64,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: An arbitrary `Q : Type` for the general statements; `Bool`, `Fin 3` and `Fin 4` for the fixtures; readouts `Fin 3 → Bool` for the non-identifiability and decision statements.
 
 ### 1.4 Governing Obligation
-Keep the 20 theorems of `WitnessedDifference.KernelJoin` (`lean4/WitnessedDifference/KernelJoin.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `docs/wdp_kernel_join_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 20 theorems of `WitnessedDifference.KernelJoin` (`lean4/WitnessedDifference/KernelJoin.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp_presentation/lean_receipts/wdp_kernel_join_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Formal distinction (the join of two observer kernels and its quotient) with countermodels on alignment, as named in the Lean header and the node statement. The header states that the module is not an operational specification of any channel and not a performed witnessing, and that it states nothing about how occurrences are aligned in practice. The non-identifiability theorems are statements about functions of the supplied data; the header says they are not undecidability statements.
@@ -81,7 +81,7 @@ Keep the 20 theorems of `WitnessedDifference.KernelJoin` (`lean4/WitnessedDiffer
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.KernelJoin`
 - **Source File**: `lean4/WitnessedDifference/KernelJoin.lean`
-- **Verification Receipt**: `docs/wdp_kernel_join_verification.json` (`verified`: true; `theorems_checked`: 20; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `ae77c839ac686cc9e0a9c3b568ab16a42ae763be639d7a2ac04fadbcda5c3e32`)
+- **Verification Receipt**: `dag/derivations/06_wdp_presentation/lean_receipts/wdp_kernel_join_verification.json` (`verified`: true; `theorems_checked`: 20; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `ae77c839ac686cc9e0a9c3b568ab16a42ae763be639d7a2ac04fadbcda5c3e32`)
 - **Direct imports recorded in the receipt**: `lean4/WitnessedDifference/ObserverResolution.lean`
 - **Legacy source and differences**: Cognitive Warfare repository at revision `15df75f8c153e30a7f5902447fef7e310ed10b2d`, `papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean`. Differences recorded in the Lean header: common invariants are observers under the existing `KernelLe`; `Join` carries `refl`, `symm` and `trans` constructors; the legacy's two separate directions of non-triviality are one iff; the quotient is also shown to be the least upper bound; the aligned decision is a function for all readouts `Fin 3 → Bool`, not two instances; an aligned control accompanies the Fin 4 misalignment.
 
@@ -138,7 +138,7 @@ All 20 theorems bound to this node, with the axiom dependencies the receipt reco
 - `r3A_not_le_r3B`: `propext`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `docs/wdp_kernel_join_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 20 theorems: Quot.sound: 1; Quot.sound, propext: 5; none: 4; propext: 10. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. `joinObserver` reports the class of a point in a `Quot` of the join, which is where `Quot.sound` enters; the separation of unjoined points goes through a `Prop`-valued lift, which uses `propext` (Lean header).
+The receipt `dag/derivations/06_wdp_presentation/lean_receipts/wdp_kernel_join_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 20 theorems: Quot.sound: 1; Quot.sound, propext: 5; none: 4; propext: 10. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. `joinObserver` reports the class of a point in a `Quot` of the join, which is where `Quot.sound` enters; the separation of unjoined points goes through a `Prop`-valued lift, which uses `propext` (Lean header).
 
 ---
 

@@ -77,6 +77,6 @@ Read the current [DER-04 entry](../../../atlas/atlas_claim_ledger.md#der-04) for
 - [Mirror non-identification](../../../dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md)
 - [MirrorNonIdentification.lean](../../../lean4/MirrorNonIdentification.lean)
 - [Finite Rust enumeration](../../../code/rust/checks/checks_g10/src/mirror_models.rs)
-- [Receipt](../../../docs/mirror_non_identification_verification.json)
+- [Receipt](../../../dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json)
 - [Derivation graph (DER-04)](../../../dag/derivation_dag.json)
 - Previous page: [Two things, no names](02_two_things_no_names.md)

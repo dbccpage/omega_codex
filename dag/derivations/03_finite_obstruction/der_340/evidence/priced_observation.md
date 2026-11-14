@@ -7,7 +7,7 @@ questions (below).
 
 Module: [`lean4/PricedObservation.lean`](../../../../../lean4/PricedObservation.lean), namespace
 `OmegaCodex.PricedObservation`. No imports; core Lean v4.33.0; no Mathlib.
-Receipt: [`priced_observation_verification.json`](../../../../../docs/priced_observation_verification.json).
+Receipt: [`priced_observation_verification.json`](../../../../../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json).
 Statement digests: [`priced_observation_statement_digests.json`](../../../../../docs/priced_observation_statement_digests.json).
 Mutations: [`code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs`](../../../../../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs).
 

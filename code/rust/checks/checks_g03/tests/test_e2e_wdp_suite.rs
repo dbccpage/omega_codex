@@ -1079,16 +1079,13 @@ fn tier1_f13_no_classical_choice_in_any_receipt() {
 
 #[test]
 fn tier1_f13_all_receipt_files_marked_verified() {
-    let docs = Source::repo().path("docs");
-    let mut count = 0;
-    for entry in std::fs::read_dir(docs).unwrap().flatten() {
-        let name = entry.file_name().to_string_lossy().into_owned();
-        if name.ends_with("_verification.json") {
-            count += 1;
-            assert!(load(&format!("docs/{name}")).g("verified").truthy(), "{name}");
-        }
+    let registry = load("docs/lean_receipt_modules.json");
+    let modules = registry.g("modules").items();
+    assert_eq!(modules.len(), inventory().len() + 1);
+    for module in modules {
+        let path = module.g("receipt").as_str().expect("registered receipt path");
+        assert!(load(path).g("verified").truthy(), "{path}");
     }
-    assert!(count >= 54);
 }
 
 // F14: claim hygiene

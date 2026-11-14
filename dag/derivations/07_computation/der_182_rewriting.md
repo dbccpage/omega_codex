@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C00"
 lean_module: "Computation.Rewriting"
 lean_file: "lean4/Computation/Rewriting.lean"
-receipt: "docs/computation_rewriting_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json"
 parents:
   - "OWE-01"
 children:
@@ -32,7 +32,7 @@ In lean4/Computation/Rewriting.lean (core-only restatement of the rewriting rela
 
 ## §2. Lean Correspondence
 
-Module `Computation.Rewriting` in `lean4/Computation/Rewriting.lean`, receipt `docs/computation_rewriting_verification.json`: 5 theorems, axiom tally none: 3; propext: 2. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.Rewriting` in `lean4/Computation/Rewriting.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json`: 5 theorems, axiom tally none: 3; propext: 2. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 

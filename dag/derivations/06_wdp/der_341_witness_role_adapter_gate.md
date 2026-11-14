@@ -50,7 +50,7 @@ branch establishes `same_role_passes_gate`. For unequal tags the equality
 branch is bypassed, and a case split on list membership establishes
 `cross_role_passes_gate_iff_declared` and `undeclared_cross_role_refuses`.
 The statements quantify over every declaration list. The
-[source-bound receipt](../../../lean4/WitnessedDifference/WitnessRoleAdapter.verification.json)
+[source-bound receipt](../../../dag/derivations/06_wdp/lean_receipts/WitnessRoleAdapter.verification.json)
 records `propext` for all three theorems.
 
 ## §3. Computational Complexity / Mechanics

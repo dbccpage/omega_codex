@@ -239,6 +239,29 @@ mod gated_execution {
     }
 
     #[test]
+    fn test_relocated_lean_receipt_preserves_original_commit_binding() {
+        let mut fx = Fixture::new();
+        let receipt = fx.record(Suite::Clean);
+        let old = "docs/fake_verification.json";
+        let new = "dag/derivations/01_pregenesis/lean_receipts/fake_verification.json";
+        let dest = fx.root().join(new);
+        std::fs::create_dir_all(dest.parent().unwrap()).unwrap();
+        std::fs::rename(fx.root().join(old), &dest).unwrap();
+        fx.nodes[0]["artifacts"]["receipt_json"] = json!(new);
+        assert_eq!(fx.status(), ge::STALE);
+        fx.write(
+            "dag/derivations/lean_receipt_relocations.json",
+            &json!({(old): new}).to_string(),
+        );
+        assert_eq!(fx.status(), ge::VERIFIED);
+        fx.write(new, "{\"changed\":true}\n");
+        assert_eq!(fx.status(), ge::STALE);
+        fx.write(new, "{}\n");
+        fx.store(&with_field(&receipt, "commit", json!("0".repeat(40))));
+        assert_eq!(fx.status(), ge::STALE);
+    }
+
+    #[test]
     fn test_receipt_goes_stale_when_bound_bytes_change() {
         let fx = Fixture::new();
         fx.record(Suite::Clean);

@@ -64,7 +64,7 @@ allows one report followed by one fixed edit. The observation claim applies to
 two feasible completions. Mixed-feasibility pairs are counted in the census.
 
 The [Lean module](../../../lean4/WitnessedDifference/HiddenChordSquare.lean)
-and [receipt](../../../lean4/WitnessedDifference/HiddenChordSquare.verification.json)
+and [receipt](../../../dag/derivations/03_finite_obstruction/lean_receipts/HiddenChordSquare.verification.json)
 contain seven public theorems. `observation_resolves_iff` uses `propext` and
 `Quot.sound`. `equal_finite_cost_iff`, `no_common_edit`, and `isMinimumEdit_spec`
 use `propext`. `completion_defect`, `outer_parity_same`, and `one_bit_observations`

@@ -1,7 +1,7 @@
 # The beginning as one occurrence with unglued ends
 
 Module: `lean4/WitnessedDifference/Beginning.lean`, DAG node DER-333.
-Receipt: `docs/wdp_beginning_verification.json` (35 theorems; 27 use no axiom, 7 use
+Receipt: `dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json` (35 theorems; 27 use no axiom, 7 use
 `Quot.sound` only, 1 uses `propext` and `Quot.sound`). `Quot.sound` is used by the quotient
 of ends by gluing (`ofEnds_injective`), by function extensionality in the uniqueness half of
 `oneOcc_initial`, and by the statements of DER-102 that later ones call (`d2_initial`,

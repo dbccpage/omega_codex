@@ -701,6 +701,52 @@ pub fn receipt_problems(data: &Value, check: &str, owner_nodes: &[Value], root: 
     problems
 }
 
+/// Resolve only the registered Lean receipt moves when checking the current bytes.
+/// The original receipt keys are still used to verify the recorded Git commit.
+fn current_bound_files(
+    recorded: &Map<String, Value>,
+    expected: &BTreeSet<String>,
+    historical_suite: Option<&str>,
+    root: &Path,
+) -> Option<bool> {
+    let aliases: BTreeMap<String, String> = std::fs::read(
+        root.join("dag/derivations/lean_receipt_relocations.json"),
+    )
+    .ok()
+    .and_then(|bytes| serde_json::from_slice(&bytes).ok())
+    .unwrap_or_default();
+    let mut resolved = BTreeSet::new();
+    let mut relocated = false;
+    for (original, digest) in recorded {
+        let current = if expected.contains(original) {
+            original
+        } else {
+            let target = aliases.get(original)?;
+            if !target.starts_with("dag/derivations/")
+                || !target.ends_with(".json")
+                || target.split('/').any(|part| matches!(part, "" | "." | ".."))
+                || target.contains('\\')
+                || Path::new(original).file_name() != Path::new(target).file_name()
+            {
+                return None;
+            }
+            relocated = true;
+            target
+        };
+        if !expected.contains(current) || !resolved.insert(current.clone()) {
+            return None;
+        }
+        let path = root.join(current);
+        if historical_suite == Some(current.as_str()) && !path.exists() {
+            continue;
+        }
+        if sha256_path(&path).as_deref() != digest.as_str() {
+            return None;
+        }
+    }
+    (resolved == *expected).then_some(relocated)
+}
+
 /// MATCH when the recorded commit holds the recorded bytes, MISMATCH when it does not,
 /// UNAVAILABLE when the commit is not in the local history (a shallow clone).
 pub fn commit_binding(data: &Value, root: &Path) -> String {
@@ -856,16 +902,16 @@ fn classify_v1(check: &str, data: &Value, owner_nodes: &[Value], root: &Path, en
     expected.remove(check);
     expected.insert(py.clone());
     let recorded = data["bound_sha256"].as_object().cloned().unwrap_or_default();
-    let same_set = recorded.keys().cloned().collect::<BTreeSet<_>>() == expected;
-    let current = |f: &String| root.join(f).is_file() && sha256_path(&root.join(f)).as_deref() == recorded[f].as_str();
     let py_present = root.join(&py).is_file();
-    let lean_current = expected.iter().filter(|f| **f != py).all(current);
-    if !same_set || !lean_current || (py_present && !current(&py)) {
+    let Some(relocated) = current_bound_files(&recorded, &expected, Some(&py), root) else {
         return done(rec, STALE, None);
-    }
+    };
     let binding = commit_binding(data, root);
     if binding == "MISMATCH" {
         return done(rec, MALFORMED, Some(vec!["bound bytes differ at the recorded commit".into()]));
+    }
+    if relocated && binding != "MATCH" {
+        return done(rec, STALE, Some(vec!["Original receipt paths could not be verified at the recorded commit".into()]));
     }
     if !py_present && binding != "MATCH" {
         let why = format!("{py} is not in the repository and the recorded commit is not available to read it");
@@ -926,14 +972,15 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
     }
     let expected: BTreeSet<String> = bound_files(check, owner_nodes, root).into_iter().collect();
     let recorded = data["bound_sha256"].as_object().cloned().unwrap_or_default();
-    let same_set = recorded.keys().cloned().collect::<BTreeSet<_>>() == expected;
-    let current = |f: &String| root.join(f).is_file() && sha256_path(&root.join(f)).as_deref() == recorded[f].as_str();
-    if !same_set || !expected.iter().all(current) {
+    let Some(relocated) = current_bound_files(&recorded, &expected, None, root) else {
         return done(rec, STALE, None);
-    }
+    };
     let binding = commit_binding(&data, root);
     if binding == "MISMATCH" {
         return done(rec, MALFORMED, Some(vec!["bound bytes differ at the recorded commit".into()]));
+    }
+    if relocated && binding != "MATCH" {
+        return done(rec, STALE, Some(vec!["Original receipt paths could not be verified at the recorded commit".into()]));
     }
     for k in ["commit", "tests_run", "skipped", "failures", "errors"] {
         rec.insert(k.into(), data[k].clone());

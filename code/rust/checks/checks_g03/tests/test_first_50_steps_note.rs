@@ -15,7 +15,7 @@ use std::sync::OnceLock;
 const NOTE: &str = "research/cosmos_beginning/FIRST_50_STEPS.md";
 const NODE: &str = "DER-333";
 const MODULE_FILE: &str = "lean4/WitnessedDifference/Beginning.lean";
-const RECEIPT: &str = "docs/wdp_beginning_verification.json";
+const RECEIPT: &str = "dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json";
 
 const TAGS: [&str; 4] = ["ADMIT", "FORCED", "TIE", "PRICED"];
 const TAG_COUNTS: [(&str, usize); 4] = [("ADMIT", 12), ("FORCED", 33), ("TIE", 3), ("PRICED", 2)];

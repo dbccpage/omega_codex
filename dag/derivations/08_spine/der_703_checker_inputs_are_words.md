@@ -7,7 +7,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.ReachCertificate"
 lean_file: "lean4/Computation/ReachCertificate.lean"
-receipt: "docs/computation_reach_certificate_verification.json"
+receipt: "dag/derivations/08_spine/lean_receipts/computation_reach_certificate_verification.json"
 parents:
   - "OWE-01"
   - "DER-702"
@@ -48,7 +48,7 @@ the Codex's own syntax and nothing else.
 ## §2. Lean Correspondence
 
 Module `Computation.ReachCertificate`, receipt
-`docs/computation_reach_certificate_verification.json`. This node's 14 theorems:
+`dag/derivations/08_spine/lean_receipts/computation_reach_certificate_verification.json`. This node's 14 theorems:
 `readWord_shift`, `length_encodeWords_cons`, `decodeWordsFuel_encode`,
 `decode_encodeWords`, `wordsToRules_rulesToWords`, `decode_encodeRules`,
 `wordsToCert_certToWords`, `decode_encodeCert`, `checkWord_encodeInput`, `checkWord_sound`,

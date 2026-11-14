@@ -21,7 +21,7 @@ ledger_rows:
   - "N04"
 lean_module: "WitnessedDifference.NineReadings"
 lean_file: "lean4/WitnessedDifference/NineReadings.lean"
-receipt: "docs/wdp_nine_readings_verification.json"
+receipt: "dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json"
 lean_theorems:
   - "factors_through_point_iff"
   - "D_iff_ne"
@@ -257,7 +257,7 @@ A `Setting` has `X`, `r : X → X → Prop`, `a b : X`, `ret prot : X → X → 
 
 - **Module**: `WitnessedDifference.NineReadings`, file `lean4/WitnessedDifference/NineReadings.lean`.
 - **Imports**: `WitnessedDifference.ApartnessSchemaPrices`. No Mathlib.
-- **Receipt**: `docs/wdp_nine_readings_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 146 theorems of the module; 146 are bound to this node in the DAG.
 

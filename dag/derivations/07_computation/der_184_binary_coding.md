@@ -8,7 +8,7 @@ status_detail: "LEAN4_AND_PYTHON_VERIFIED"
 placeholder: "C02"
 lean_module: "Computation.BinaryCoding"
 lean_file: "lean4/Computation/BinaryCoding.lean"
-receipt: "docs/computation_binary_coding_verification.json"
+receipt: "dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json"
 parents:
   - "OWE-01"
   - "DER-26"
@@ -30,7 +30,7 @@ In lean4/Computation/BinaryCoding.lean (core-only reconstruction of TFQM@fdf9bbd
 
 ## §2. Lean Correspondence
 
-Module `Computation.BinaryCoding` in `lean4/Computation/BinaryCoding.lean`, receipt `docs/computation_binary_coding_verification.json`: 19 theorems, axiom tally Quot.sound, propext: 14; none: 1; propext: 4. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.BinaryCoding` in `lean4/Computation/BinaryCoding.lean`, receipt `dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json`: 19 theorems, axiom tally Quot.sound, propext: 14; none: 1; propext: 4. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED):
 
