@@ -1,0 +1,15 @@
+'Unnamed.occurrence_forgets_labels' depends on axioms: [Quot.sound]
+'Unnamed.occurrence_iff_ends' does not depend on any axioms
+'Unnamed.relation_iff_ends' depends on axioms: [propext, Quot.sound]
+'Unnamed.unique_occurrence' depends on axioms: [Quot.sound]
+'Unnamed.raw_maps_not_unique' does not depend on any axioms
+'Unnamed.unique_map_class' depends on axioms: [Quot.sound]
+'Unnamed.no_invariant_selection' does not depend on any axioms
+'Unnamed.orient_initial' depends on axioms: [Quot.sound]
+'Unnamed.oriented_iso_oneOcc' depends on axioms: [Quot.sound]
+'Unnamed.extraction_iff_binary_selection' does not depend on any axioms
+'Unnamed.binary_selection_implies_unique_choice' does not depend on any axioms
+'Unnamed.partner_supported' does not depend on any axioms
+'Unnamed.rehouse_partner' does not depend on any axioms
+'Unnamed.iso_bool' does not depend on any axioms
+'Unnamed.selection_orients' depends on axioms: [Quot.sound]

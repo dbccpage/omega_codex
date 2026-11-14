@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 447 | 445 | 439 | 376 |
+| DERIVED | 448 | 446 | 440 | 377 |
 | OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 447 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 448 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## Architecture review checkpoint
 
@@ -9313,3 +9313,14 @@ E18: every list of supplied Boolean verdict triples has global-failure count equ
 ## LGGR Volume I F1: open empirical assessment
 
 F1 remains **EMPIRICAL_OPEN**. Its published prospective protocol includes no benchmark run, and the assessed current remote Omega results do not establish held-out predictive improvement. The [source assessment](../dag/derivations/archive_review/lggr_volume_i_f1/assessment.md) preserves all eight protocol requirements, related finite results, missing evidence and the same-trace target-leakage boundary. The [DAG review checkpoint](../dag/derivation_dag.json) records this assessment without adding a DERIVED node. No Lean proof or Rust experiment result is claimed; LGGR deletion remains disabled.
+<a id="der-370"></a>
+
+## DER-370 · Woland newest replay pair across successors
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+In a finite chronological Woland history with admitted continuation markers, replay at index i sees precisely the earlier observations and the markers effective at or before i. A pair is eligible when its observation carries a check or is blocked and the replayed action is a recheck with the same action ID. The selector returns the newest eligible pair, or none if every pair is ineligible. Later continuation markers leave earlier replay unchanged. A blocked eligible pair outranks any older completed check. The result concerns replay-pair selection; receipt binding and verdict evaluation follow selection.
+
+- [Written derivation](../dag/derivations/06_wdp/woland_newest_recheck/README.md)
+- [Lean source](../lean4/WitnessedDifference/WolandNewestRecheck.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json)
+- [Rust check](../code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json)

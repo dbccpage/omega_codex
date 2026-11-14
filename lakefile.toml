@@ -346,6 +346,7 @@ roots = [
   "WitnessedDifference.WolandFinalCandidate",
   "WitnessedDifference.WolandAcceptanceSuccessor",
   "WitnessedDifference.WolandSuccessorRecheck",
+  "WitnessedDifference.WolandNewestRecheck",
   "WitnessedDifference.SignedGraphBalance",
   "WitnessedDifference.InvolutionCancellation",
   "WitnessedDifference.DetectorAdmissionLemmas",

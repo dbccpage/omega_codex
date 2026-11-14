@@ -4022,6 +4022,15 @@
         "WitnessedDifference.LggrICountGap"
       ],
       "receipt": "dag/derivations/09_information/der_9122/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.WolandNewestRecheck",
+      "namespace": "WitnessedDifference.WolandNewestRecheck.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/06_wdp/woland_newest_recheck/lean_receipts/woland_newest_recheck_verification.json"
     }
   ]
 }

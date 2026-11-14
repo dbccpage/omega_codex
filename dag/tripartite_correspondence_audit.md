@@ -1,16 +1,16 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 559 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 560 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (352 modules, 9847 theorems).
-2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 470 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 762 Rust source files covering 243 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 182 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (38 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (353 modules, 9854 theorems).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 471 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 763 Rust source files covering 243 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 182 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (14 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 559 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 452 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 101 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 560 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 429 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 125 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
-- **Narrowest defensible claim**: All 452 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 243 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
+- **Narrowest defensible claim**: All 429 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 243 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
 - **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations.
 
 ---
@@ -19,11 +19,11 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **559** | 100.0% | Complete node population in `derivation_dag.json` |
-| **Perfected Nodes** | **452** | 80.9% | All three facets verified, unconditionally derived, zero open bridge dependencies |
+| **Total DAG Nodes** | **560** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Perfected Nodes** | **429** | 76.6% | All three facets verified, unconditionally derived, zero open bridge dependencies |
 | **Conditionally Perfected** | **6** | 1.1% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **101** | 18.1% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
-| — *DERIVED (Non-Perfected)* | 11 | 2.0% | Derived nodes with an incomplete facet |
+| **Non-Perfected Nodes** | **125** | 22.3% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
+| — *DERIVED (Non-Perfected)* | 35 | 6.2% | Derived nodes with an incomplete facet |
 | — *OWED (Supplied Premises and Choices)* | 6 | 1.1% | Priced host substrate, supplied modelling premises, and unfreezing choices |
 | — *OWED (Open Bridge Obligations)* | 69 | 12.3% | Questions awaiting a checked result |
 | — *OWED (Discharged Historical Obligations)* | 5 | 0.9% | Historical records linked to checked results |
@@ -33,9 +33,9 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 467 derived + 3 partial | 89 missing | 9847 theorems across 352 modules |
-| **Facet 2: Rust Mechanization** | 469 derived + 9 owed (243 Rust-mechanized) | 89 missing | 291 Rust checks + 762 Rust kernel files (presence; 38/182 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
-| **Facet 3: Mathematical Prose** | 559 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 468 derived + 3 partial | 89 missing | 9854 theorems across 353 modules |
+| **Facet 2: Rust Mechanization** | 470 derived + 9 owed (243 Rust-mechanized) | 89 missing | 292 Rust checks + 763 Rust kernel files (presence; 14/182 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
+| **Facet 3: Mathematical Prose** | 560 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -47,9 +47,9 @@ Each node in the derivation DAG is evaluated under three criteria:
 2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Are the Rust checks present, and does every environment-gated check (which an ungated run skips with exit code 0) have a current execution receipt with zero skipped, failed or errored tests?
 3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`requires_admission` edge from an `OWED` bridge node)?
 
-- **`PERFECTED` (452 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
+- **`PERFECTED` (429 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (6 nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
-- **`NON_PERFECTED` (101 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
+- **`NON_PERFECTED` (125 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Rust check relies on; the Rust implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
 
@@ -57,9 +57,9 @@ For these nodes the generator executed every computational check on its current 
 
 ---
 
-## Section 1: Perfected Nodes (452 Nodes)
+## Section 1: Perfected Nodes (429 Nodes)
 
-The following 452 nodes have a verified Lean 4 receipt, registered Rust checks present on disk, a validated receipt for every environment-gated check, and dedicated mathematical prose documentation, with zero open bridge dependencies.
+The following 429 nodes have a verified Lean 4 receipt, registered Rust checks present on disk, a validated receipt for every environment-gated check, and dedicated mathematical prose documentation, with zero open bridge dependencies.
 
 PERFECTED certifies:
 
@@ -501,35 +501,12 @@ The nodes:
 | `DER-361` | `COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ComponentHolonomy` | 3 | `code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs` | `dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md` |
 | `DER-362` | `GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `IncidenceGraphBudgets` | 2 | `code/rust/tests/spine/distinction.rs` | `dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md` |
 | `DER-348` | `ACT-RELABEL-NOETHER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RelabelNoether` | 10 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
-| `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIFiveTrace` | 15 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md` |
-| `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIFiveTraceSource` | 7 | `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs` | `dag/derivations/09_information/der_365_lggr_i_source_leaf.md` |
 | `DER-366` | `WDP-OBSERVER-READOUT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ObserverReadout` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/06_wdp/observer_readout/README.md` |
 | `DER-349` | `ACCOUNTABILITY-FIBRE-INSTANCES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.AccountabilityInstances` | 27 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `docs/research_map.md` |
 | `DER-367` | `WOLAND-FINAL-CANDIDATE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WolandFinalCandidate` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/06_wdp/woland_final_candidate/README.md` |
 | `DER-368` | `WOLAND-ACCEPTANCE-SUCCESSOR` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WolandAcceptanceSuccessor` | 4 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/06_wdp/woland_acceptance_successor/README.md` |
 | `DER-369` | `WOLAND-SUCCESSOR-RECHECK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WolandSuccessorRecheck` | 6 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/06_wdp/woland_successor_recheck/README.md` |
-| `DER-9101` | `LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIKernelComposition` | 13 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md` |
-| `DER-9102` | `LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIEvaluatorResidual` | 19 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md` |
-| `DER-9103` | `LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIFullResidual` | 16 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9103_lggr_i_d3_full_residual.md` |
-| `DER-9104` | `LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrICancellation` | 4 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9104_lggr_i_d4_cancellation.md` |
-| `DER-9105` | `LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIMetricDefinitions` | 27 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md` |
-| `DER-9106` | `LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrICountGap` | 9 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md` |
-| `DER-9107` | `LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrILocalDashboard` | 11 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md` |
-| `DER-9108` | `LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrILocalQuotient` | 31 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md` |
-| `DER-9109` | `LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrINormalForms` | 11 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md` |
-| `DER-9110` | `LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIZeroGate` | 13 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md` |
-| `DER-9111` | `LGGR-I-E7-ADDITIVE-DECOMPOSITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIDecomposition` | 11 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md` |
-| `DER-9112` | `LGGR-I-E8-SIGNED-DEFECT-BALANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrISignedBalance` | 13 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md` |
-| `DER-9113` | `LGGR-I-E9-TWO-RATE-DASHBOARD` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrITwoRateDashboard` | 9 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md` |
-| `DER-9114` | `LGGR-I-E10-DEFECT-MOMENTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIDefectMoments` | 9 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md` |
-| `DER-9115` | `LGGR-I-E11-NGD-EXPOSURE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrINgdExposure` | 9 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md` |
-| `DER-9116` | `LGGR-I-E12-DIAGNOSTIC-QUOTIENT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIDiagnosticQuotient` | 21 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md` |
-| `DER-9117` | `LGGR-I-E13-PACKET-INSUFFICIENCY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIPacketInsufficiency` | 16 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md` |
-| `DER-9118` | `LGGR-I-E14-ONE-BIT-RECONSTRUCTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIOneBitReconstruction` | 23 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md` |
-| `DER-9119` | `LGGR-I-E15-DEFECT-KIND-NORMAL-FORM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIDefectKindNormalForm` | 29 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md` |
-| `DER-9120` | `LGGR-I-E16-BOOL-KEY-MINIMALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIBoolKeyMinimality` | 19 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md` |
-| `DER-9121` | `LGGR-I-E17-CARRIER-KERNEL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `WitnessedDifference.LggrICarrierKernel` | 26 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md` |
-| `DER-9122` | `LGGR-I-E18-GLOBAL-FAILURE-PARTITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.LggrIGlobalFailure` | 14 | `code/rust/tests/spine/information.rs` | `dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md` |
+| `DER-370` | `WOLAND-NEWEST-RECHECK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WolandNewestRecheck` | 7 | `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/06_wdp/woland_newest_recheck/README.md` |
 
 ---
 
@@ -570,11 +547,11 @@ These 6 nodes have complete Lean 4 formalizations, executable Rust checks, and m
 
 ---
 
-## Section 3: Non-Perfected Nodes (101 Nodes)
+## Section 3: Non-Perfected Nodes (125 Nodes)
 
-The 101 non-perfected nodes include the following records.
+The 125 non-perfected nodes include the following records.
 
-### Group 3.1: DERIVED Nodes with an Incomplete Facet (11 Nodes)
+### Group 3.1: DERIVED Nodes with an Incomplete Facet (35 Nodes)
 
 | Node ID | Code | Mechanization | Prose Ref | Non-Perfection Rationale |
 |---|---|---|---|---|
@@ -589,6 +566,30 @@ The 101 non-perfected nodes include the following records.
 | `DER-24` | `OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE` |  | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md`, `docs/research_map.md`, `dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md` | Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet. |
 | `DER-340` | `WDP-FINITE-PRICED-OBSERVATION` | `code/rust/checks/checks_g09/tests/priced_observation_digests.rs`, `code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs` | `atlas/archive/claims/03_finite_obstruction/priced_observation.md`, `dag/derivations/03_finite_obstruction/der_340_priced_observation.md`, `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md`, `docs/priced_observation_statement_digests.json`, `dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json` | Rust checks cover the Lean artifacts. An independent Rust mechanization of the stated result is not registered. |
 | `DER-363` | `COMP-FIXED-BASIS-FIT-EXACT-FIXTURE` | `code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs`, `code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs` | `dag/derivations/07_computation/der_363_fixed_basis_fit_fixture.md`, `dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md` | Rust-only evidence (DER-363); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md`, `dag/derivations/09_information/der_364/evidence/source_custody.json`, `dag/derivations/09_information/der_364/evidence/b2_comparison.tsv` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_365_lggr_i_source_leaf.md`, `dag/derivations/09_information/der_364/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9101` | `LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md`, `dag/derivations/09_information/der_9101/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9102` | `LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md`, `dag/derivations/09_information/der_9102/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9103` | `LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9103_lggr_i_d3_full_residual.md`, `dag/derivations/09_information/der_9103/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9104` | `LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9104_lggr_i_d4_cancellation.md`, `dag/derivations/09_information/der_9104/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9105` | `LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md`, `dag/derivations/09_information/der_9105/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9106` | `LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md`, `dag/derivations/09_information/der_9106/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9107` | `LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md`, `dag/derivations/09_information/der_9107/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9108` | `LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md`, `dag/derivations/09_information/der_9108/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9109` | `LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md`, `dag/derivations/09_information/der_9109/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9110` | `LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md`, `dag/derivations/09_information/der_9110/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9111` | `LGGR-I-E7-ADDITIVE-DECOMPOSITION` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md`, `dag/derivations/09_information/der_9111/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9112` | `LGGR-I-E8-SIGNED-DEFECT-BALANCE` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md`, `dag/derivations/09_information/der_9112/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9113` | `LGGR-I-E9-TWO-RATE-DASHBOARD` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md`, `dag/derivations/09_information/der_9113/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9114` | `LGGR-I-E10-DEFECT-MOMENTS` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md`, `dag/derivations/09_information/der_9114/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9115` | `LGGR-I-E11-NGD-EXPOSURE` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md`, `dag/derivations/09_information/der_9115/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9116` | `LGGR-I-E12-DIAGNOSTIC-QUOTIENT` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md`, `dag/derivations/09_information/der_9116/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9117` | `LGGR-I-E13-PACKET-INSUFFICIENCY` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md`, `dag/derivations/09_information/der_9117/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9118` | `LGGR-I-E14-ONE-BIT-RECONSTRUCTION` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md`, `dag/derivations/09_information/der_9118/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9119` | `LGGR-I-E15-DEFECT-KIND-NORMAL-FORM` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md`, `dag/derivations/09_information/der_9119/evidence/source_custody.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9120` | `LGGR-I-E16-BOOL-KEY-MINIMALITY` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md`, `dag/derivations/09_information/der_9120/evidence/source_custody.json`, `dag/derivations/09_information/der_9120/evidence/claim_correction.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9121` | `LGGR-I-E17-CARRIER-KERNEL-QUOTIENT` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md`, `dag/derivations/09_information/der_9121/evidence/source_custody.json`, `dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-9122` | `LGGR-I-E18-GLOBAL-FAILURE-PARTITION` | `code/rust/tests/spine/information.rs`, `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`, `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md`, `dag/derivations/09_information/der_9122/evidence/source_custody.json`, `dag/derivations/09_information/der_9122/evidence/legacy_checker_reference.json` | Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence. |
 
 ### Group 3.2: OWED Supplied Premises and Choices (6 Nodes)
 
@@ -702,7 +703,7 @@ The 101 non-perfected nodes include the following records.
 
 ---
 
-## Section 4: Comprehensive Master Table of All 559 DAG Nodes
+## Section 4: Comprehensive Master Table of All 560 DAG Nodes
 
 | ID | Code | Bucket | Status Detail | Lean Module | Thms | Rust Checks | Classification |
 |---|---|---|---|---|---:|---|---|
@@ -1235,56 +1236,57 @@ The 101 non-perfected nodes include the following records.
 | `OWE-120` | `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-363` | `COMP-FIXED-BASIS-FIT-EXACT-FIXTURE` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 2 scripts | `NON_PERFECTED` |
 | `OWE-119` | `COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIFiveTrace` | 15 | 3 scripts | `PERFECTED` |
-| `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIFiveTraceSource` | 7 | 2 scripts | `PERFECTED` |
+| `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIFiveTrace` | 15 | 3 scripts | `NON_PERFECTED` |
+| `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIFiveTraceSource` | 7 | 2 scripts | `NON_PERFECTED` |
 | `DER-366` | `WDP-OBSERVER-READOUT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverReadout` | 4 | 2 scripts | `PERFECTED` |
 | `DER-349` | `ACCOUNTABILITY-FIBRE-INSTANCES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.AccountabilityInstances` | 27 | 4 scripts | `PERFECTED` |
 | `OWE-121` | `ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-367` | `WOLAND-FINAL-CANDIDATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WolandFinalCandidate` | 4 | 2 scripts | `PERFECTED` |
 | `DER-368` | `WOLAND-ACCEPTANCE-SUCCESSOR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WolandAcceptanceSuccessor` | 4 | 2 scripts | `PERFECTED` |
 | `DER-369` | `WOLAND-SUCCESSOR-RECHECK` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WolandSuccessorRecheck` | 6 | 2 scripts | `PERFECTED` |
-| `DER-9101` | `LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIKernelComposition` | 13 | 3 scripts | `PERFECTED` |
-| `DER-9102` | `LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIEvaluatorResidual` | 19 | 3 scripts | `PERFECTED` |
-| `DER-9103` | `LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIFullResidual` | 16 | 3 scripts | `PERFECTED` |
-| `DER-9104` | `LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrICancellation` | 4 | 3 scripts | `PERFECTED` |
-| `DER-9105` | `LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIMetricDefinitions` | 27 | 3 scripts | `PERFECTED` |
-| `DER-9106` | `LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrICountGap` | 9 | 3 scripts | `PERFECTED` |
-| `DER-9107` | `LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrILocalDashboard` | 11 | 3 scripts | `PERFECTED` |
-| `DER-9108` | `LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrILocalQuotient` | 31 | 3 scripts | `PERFECTED` |
-| `DER-9109` | `LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrINormalForms` | 11 | 3 scripts | `PERFECTED` |
-| `DER-9110` | `LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIZeroGate` | 13 | 3 scripts | `PERFECTED` |
-| `DER-9111` | `LGGR-I-E7-ADDITIVE-DECOMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIDecomposition` | 11 | 3 scripts | `PERFECTED` |
-| `DER-9112` | `LGGR-I-E8-SIGNED-DEFECT-BALANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrISignedBalance` | 13 | 3 scripts | `PERFECTED` |
-| `DER-9113` | `LGGR-I-E9-TWO-RATE-DASHBOARD` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrITwoRateDashboard` | 9 | 3 scripts | `PERFECTED` |
-| `DER-9114` | `LGGR-I-E10-DEFECT-MOMENTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIDefectMoments` | 9 | 3 scripts | `PERFECTED` |
-| `DER-9115` | `LGGR-I-E11-NGD-EXPOSURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrINgdExposure` | 9 | 3 scripts | `PERFECTED` |
-| `DER-9116` | `LGGR-I-E12-DIAGNOSTIC-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIDiagnosticQuotient` | 21 | 3 scripts | `PERFECTED` |
-| `DER-9117` | `LGGR-I-E13-PACKET-INSUFFICIENCY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIPacketInsufficiency` | 16 | 3 scripts | `PERFECTED` |
-| `DER-9118` | `LGGR-I-E14-ONE-BIT-RECONSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIOneBitReconstruction` | 23 | 3 scripts | `PERFECTED` |
-| `DER-9119` | `LGGR-I-E15-DEFECT-KIND-NORMAL-FORM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIDefectKindNormalForm` | 29 | 3 scripts | `PERFECTED` |
-| `DER-9120` | `LGGR-I-E16-BOOL-KEY-MINIMALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIBoolKeyMinimality` | 19 | 3 scripts | `PERFECTED` |
-| `DER-9121` | `LGGR-I-E17-CARRIER-KERNEL-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrICarrierKernel` | 26 | 3 scripts | `PERFECTED` |
-| `DER-9122` | `LGGR-I-E18-GLOBAL-FAILURE-PARTITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIGlobalFailure` | 14 | 3 scripts | `PERFECTED` |
+| `DER-9101` | `LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIKernelComposition` | 13 | 3 scripts | `NON_PERFECTED` |
+| `DER-9102` | `LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIEvaluatorResidual` | 19 | 3 scripts | `NON_PERFECTED` |
+| `DER-9103` | `LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIFullResidual` | 16 | 3 scripts | `NON_PERFECTED` |
+| `DER-9104` | `LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrICancellation` | 4 | 3 scripts | `NON_PERFECTED` |
+| `DER-9105` | `LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIMetricDefinitions` | 27 | 3 scripts | `NON_PERFECTED` |
+| `DER-9106` | `LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrICountGap` | 9 | 3 scripts | `NON_PERFECTED` |
+| `DER-9107` | `LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrILocalDashboard` | 11 | 3 scripts | `NON_PERFECTED` |
+| `DER-9108` | `LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrILocalQuotient` | 31 | 3 scripts | `NON_PERFECTED` |
+| `DER-9109` | `LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrINormalForms` | 11 | 3 scripts | `NON_PERFECTED` |
+| `DER-9110` | `LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIZeroGate` | 13 | 3 scripts | `NON_PERFECTED` |
+| `DER-9111` | `LGGR-I-E7-ADDITIVE-DECOMPOSITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIDecomposition` | 11 | 3 scripts | `NON_PERFECTED` |
+| `DER-9112` | `LGGR-I-E8-SIGNED-DEFECT-BALANCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrISignedBalance` | 13 | 3 scripts | `NON_PERFECTED` |
+| `DER-9113` | `LGGR-I-E9-TWO-RATE-DASHBOARD` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrITwoRateDashboard` | 9 | 3 scripts | `NON_PERFECTED` |
+| `DER-9114` | `LGGR-I-E10-DEFECT-MOMENTS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIDefectMoments` | 9 | 3 scripts | `NON_PERFECTED` |
+| `DER-9115` | `LGGR-I-E11-NGD-EXPOSURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrINgdExposure` | 9 | 3 scripts | `NON_PERFECTED` |
+| `DER-9116` | `LGGR-I-E12-DIAGNOSTIC-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIDiagnosticQuotient` | 21 | 3 scripts | `NON_PERFECTED` |
+| `DER-9117` | `LGGR-I-E13-PACKET-INSUFFICIENCY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIPacketInsufficiency` | 16 | 3 scripts | `NON_PERFECTED` |
+| `DER-9118` | `LGGR-I-E14-ONE-BIT-RECONSTRUCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIOneBitReconstruction` | 23 | 3 scripts | `NON_PERFECTED` |
+| `DER-9119` | `LGGR-I-E15-DEFECT-KIND-NORMAL-FORM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIDefectKindNormalForm` | 29 | 3 scripts | `NON_PERFECTED` |
+| `DER-9120` | `LGGR-I-E16-BOOL-KEY-MINIMALITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIBoolKeyMinimality` | 19 | 3 scripts | `NON_PERFECTED` |
+| `DER-9121` | `LGGR-I-E17-CARRIER-KERNEL-QUOTIENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrICarrierKernel` | 26 | 3 scripts | `NON_PERFECTED` |
+| `DER-9122` | `LGGR-I-E18-GLOBAL-FAILURE-PARTITION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIGlobalFailure` | 14 | 3 scripts | `NON_PERFECTED` |
+| `DER-370` | `WOLAND-NEWEST-RECHECK` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.WolandNewestRecheck` | 7 | 2 scripts | `PERFECTED` |
 
 ---
 
 ## Section 5: Facet-by-Facet Deep Audit Findings
 
 ### 5.1 Lean 4.33.0 Formalization Facet
-- **Total Modules Bound**: 352 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 9847 theorems checked in constructive core Lean 4.33.0.
-- **Axiom Audit**: Verified `#print axioms` across all 352 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
+- **Total Modules Bound**: 353 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
+- **Total Theorems Audited**: 9854 theorems checked in constructive core Lean 4.33.0.
+- **Axiom Audit**: Verified `#print axioms` across all 353 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt at its registered DAG artifact path matching the source file SHA-256 and direct import hashes.
-- **Coverage**: 467 of 469 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 2 (`DER-20`, `DER-363`).
+- **Coverage**: 468 of 470 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 2 (`DER-20`, `DER-363`).
 
 ### 5.2 Rust Mechanization Facet
-- **Rust Checks**: 291 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 470 nodes. The audit does not execute them; 469 nodes have ungated checks with no execution evidence recorded here.
-- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (762 Rust files total, covering 243 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
+- **Rust Checks**: 292 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 471 nodes. The audit does not execute them; 470 nodes have ungated checks with no execution evidence recorded here.
+- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (763 Rust files total, covering 243 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
-- **Coverage**: 461 of 469 DERIVED nodes list Rust checks (243 nodes also carry Rust kernel suites or `rust_modules`). 9 of 80 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
+- **Coverage**: 462 of 470 DERIVED nodes list Rust checks (243 nodes also carry Rust kernel suites or `rust_modules`). 9 of 80 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
-- **Documentation Coverage**: 559 of 559 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.
+- **Documentation Coverage**: 560 of 560 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.
 - **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.
 
 ---
@@ -1299,7 +1301,7 @@ The 101 non-perfected nodes include the following records.
 2. **Formalization of Empirical Baseline**:
    - Formalize the stated scope of each DERIVED node still without Lean: `DER-20`, `DER-363`. Closing one of these items alone does not establish full DERIVED-node Lean coverage.
 3. **Input to Adversarial Attack (Milestone 4)**:
-   - Provide this catalog of 452 perfected, 6 conditional, and 101 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
+   - Provide this catalog of 429 perfected, 6 conditional, and 125 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
 
 ---
 

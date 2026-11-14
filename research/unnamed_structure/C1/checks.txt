@@ -1,0 +1,154 @@
+Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+PASS-DEPENDENCY C2@589516215f268ba600eee672fb5055997e0f5063 exit=0
+'Unnamed.occurrence_forgets_labels' depends on axioms: [Quot.sound]
+'Unnamed.occurrence_iff_ends' does not depend on any axioms
+'Unnamed.relation_iff_ends' depends on axioms: [propext, Quot.sound]
+'Unnamed.unique_occurrence' depends on axioms: [Quot.sound]
+'Unnamed.raw_maps_not_unique' does not depend on any axioms
+'Unnamed.unique_map_class' depends on axioms: [Quot.sound]
+'Unnamed.no_invariant_selection' does not depend on any axioms
+'Unnamed.orient_initial' depends on axioms: [Quot.sound]
+'Unnamed.oriented_iso_oneOcc' depends on axioms: [Quot.sound]
+'Unnamed.extraction_iff_binary_selection' does not depend on any axioms
+'Unnamed.binary_selection_implies_unique_choice' does not depend on any axioms
+'Unnamed.partner_supported' does not depend on any axioms
+'Unnamed.rehouse_partner' does not depend on any axioms
+'Unnamed.iso_bool' does not depend on any axioms
+'Unnamed.selection_orients' depends on axioms: [Quot.sound]
+PASS-FILE research/unnamed_structure/C1/Yardstick.lean exit=0
+'UnnamedStructure.C1.local_iff_initial' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.arbitrary_collapse' does not depend on any axioms
+'UnnamedStructure.C1.interpretation_preorder' does not depend on any axioms
+'UnnamedStructure.C1.build_invariants' does not depend on any axioms
+'UnnamedStructure.C1.grammar_does_not_collapse' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.oneOcc_nontrivial' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.oneOcc_not_atom' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.spareBill_rehousing' does not depend on any axioms
+'UnnamedStructure.C1.oneOcc_no_container' does not depend on any axioms
+'UnnamedStructure.C1.injection_adds_unoccupied' does not depend on any axioms
+'UnnamedStructure.C1.oneOcc_local' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.beginningBill_not_local' does not depend on any axioms
+'UnnamedStructure.C1.oneOcc_not_noOrder' does not depend on any axioms
+'UnnamedStructure.C1.oneOcc_reflective_bool' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.u0_scope' does not depend on any axioms
+PASS-FILE research/unnamed_structure/C1/Mutants.lean exit=0
+'UnnamedStructure.C1.Mutants.refutesM01' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM02' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM03' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM04' depends on axioms: [Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM05' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM06' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM07' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM08' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM09' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM10' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM11' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM12' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM13' does not depend on any axioms
+'UnnamedStructure.C1.Mutants.refutesM14' depends on axioms: [propext, Quot.sound]
+'UnnamedStructure.C1.Mutants.refutesM15' does not depend on any axioms
+REJECTED research/unnamed_structure/C1/mutants/M01.lean exit=1
+research/unnamed_structure/C1/mutants/M01.lean:4:17: error: Type mismatch
+  local_iff_initial
+has type
+  ∀ (P : WitnessedDifference.PointedInitiality.PtdRel), localBill P ↔ WitnessedDifference.PointedInitiality.Initial P
+but is expected to have type
+  M01
+REJECTED research/unnamed_structure/C1/mutants/M02.lean exit=1
+research/unnamed_structure/C1/mutants/M02.lean:4:17: error: Type mismatch
+  arbitrary_collapse
+has type
+  ∀ (B C : Bill ?m.1), (∃ m, B m) → (∃ m, C m) → ArbitraryInterprets B C ∧ ArbitraryInterprets C B
+but is expected to have type
+  M02
+REJECTED research/unnamed_structure/C1/mutants/M03.lean exit=1
+research/unnamed_structure/C1/mutants/M03.lean:4:17: error: Type mismatch
+  interpretation_preorder.right
+has type
+  ∀ (A B C : PointedBill), A ⪯ B → B ⪯ C → A ⪯ C
+but is expected to have type
+  M03
+REJECTED research/unnamed_structure/C1/mutants/M04.lean exit=1
+research/unnamed_structure/C1/mutants/M04.lean:6:2: error: Type mismatch
+  (build_invariants h).left
+has type
+  P.a = P.b → Q.a = Q.b
+but is expected to have type
+  Q.a = Q.b
+REJECTED research/unnamed_structure/C1/mutants/M05.lean exit=1
+research/unnamed_structure/C1/mutants/M05.lean:4:17: error: Type mismatch
+  grammar_does_not_collapse.right.left
+has type
+  trivialBill ⪯ localBill
+but is expected to have type
+  M05
+REJECTED research/unnamed_structure/C1/mutants/M06.lean exit=1
+research/unnamed_structure/C1/mutants/M06.lean:4:17: error: Type mismatch
+  oneOcc_nontrivial.left
+has type
+  localBill WitnessedDifference.Beginning.oneOcc
+but is expected to have type
+  M06
+REJECTED research/unnamed_structure/C1/mutants/M07.lean exit=1
+research/unnamed_structure/C1/mutants/M07.lean:4:17: error: Type mismatch
+  oneOcc_not_atom.right.right.left
+has type
+  ¬Atom (fun x => True) localBill
+but is expected to have type
+  M07
+REJECTED research/unnamed_structure/C1/mutants/M08.lean exit=1
+research/unnamed_structure/C1/mutants/M08.lean:6:2: error: Type mismatch
+  spareBill_rehousing
+has type
+  ∀ (e : Housing ?m.6 ?m.7), spareBill ?m.6 ↔ spareBill ?m.7
+but is expected to have type
+  spareBill P ↔ spareBill Q
+REJECTED research/unnamed_structure/C1/mutants/M09.lean exit=1
+research/unnamed_structure/C1/mutants/M09.lean:4:17: error: Type mismatch
+  oneOcc_no_container.right
+has type
+  NoContainer oneQuiver
+but is expected to have type
+  M09
+REJECTED research/unnamed_structure/C1/mutants/M10.lean exit=1
+research/unnamed_structure/C1/mutants/M10.lean:4:17: error: Type mismatch
+  injection_adds_unoccupied.right
+has type
+  ¬WitnessedDifference.Beginning.Supported (fun o => some (oneQuiver.s o)) fun o => some (oneQuiver.t o)
+but is expected to have type
+  M10
+REJECTED research/unnamed_structure/C1/mutants/M11.lean exit=1
+research/unnamed_structure/C1/mutants/M11.lean:4:17: error: Type mismatch
+  oneOcc_local.left
+has type
+  localBill WitnessedDifference.Beginning.oneOcc
+but is expected to have type
+  M11
+REJECTED research/unnamed_structure/C1/mutants/M12.lean exit=1
+research/unnamed_structure/C1/mutants/M12.lean:4:17: error: Type mismatch
+  beginningBill_not_local
+has type
+  ¬Local WitnessedDifference.Beginning.beginningBill
+but is expected to have type
+  M12
+REJECTED research/unnamed_structure/C1/mutants/M13.lean exit=1
+research/unnamed_structure/C1/mutants/M13.lean:4:17: error: Type mismatch
+  oneOcc_not_noOrder
+has type
+  ¬NoOrder WitnessedDifference.Beginning.oneOcc
+but is expected to have type
+  M13
+REJECTED research/unnamed_structure/C1/mutants/M14.lean exit=1
+research/unnamed_structure/C1/mutants/M14.lean:4:17: error: Type mismatch
+  oneOcc_reflective_bool
+has type
+  Reflective localBill WitnessedDifference.PointedInitiality.d2
+but is expected to have type
+  M14
+REJECTED research/unnamed_structure/C1/mutants/M15.lean exit=1
+research/unnamed_structure/C1/mutants/M15.lean:4:17: error: Type mismatch
+  u0_scope.right.left
+has type
+  inhabitedU0 boolU0
+but is expected to have type
+  M15

@@ -1,0 +1,93 @@
+{
+  "baseline": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "toolchain": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "checked_utc": "2026-11-14T09:23:12.6579112Z",
+  "yardstick_sha256": "1cba3ce782accd1642b79c81e9e02f6eb8d72067856ecba97dce76155fdf2b4e",
+  "mutants_sha256": "85d7596da8895b2faa22eb26dea3050b9fc388c65ab83816f4a98b9dbe6e3a9e",
+  "c2_revision": "589516215f268ba600eee672fb5055997e0f5063",
+  "c2_source_sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+  "theorem_count": 15,
+  "falsity_certificate_count": 15,
+  "certified_false_mutants": 15,
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "results": [
+    {
+      "mutant": "M01",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M02",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M03",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M04",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M05",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M06",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M07",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M08",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M09",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M10",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M11",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M12",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M13",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M14",
+      "exit_code": 1,
+      "rejected": true
+    },
+    {
+      "mutant": "M15",
+      "exit_code": 1,
+      "rejected": true
+    }
+  ]
+}
