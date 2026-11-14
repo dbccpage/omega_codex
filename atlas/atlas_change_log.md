@@ -53,9 +53,11 @@ DER-349 registers the accountability instances of the fibre criterion. OWE-121 r
 
 Registered the [foundations-first review](atlas_claim_ledger.md#architecture-review-checkpoint) as review evidence for seven pinned repositories. It records 33 spine nodes and 524 source classifications across 3,360 candidate blob pairs. The Atlas and ledger still cover 534 mathematical DAG nodes.
 
+The next source comparison batch adds 26 classifications across the pinned sources, bringing the checkpoint to 550 of 3,360 candidate blob pairs. [Source comparisons](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#next-source-comparison-batch)
+
 ### Follow-up source review
 
-The checkpoint now classifies 787 of 3,360 candidate blob pairs. The report, spine records and compressed inventory carry forward the pinned comparisons and scoped Lean and Rust review checks. The remaining 2,573 pairs await source adjudication.
+The checkpoint now classifies 804 of 3,360 candidate blob pairs. The report, spine records and compressed inventory carry forward the pinned comparisons and scoped Lean and Rust review checks. The remaining 2,556 pairs await source adjudication.
 
 ## Papers and DOI inventory
 
