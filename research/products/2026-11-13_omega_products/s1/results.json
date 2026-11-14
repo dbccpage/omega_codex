@@ -1,0 +1,202 @@
+{
+  "schema": "omega.autop.s1.validation.v1",
+  "recorded_at_utc": "2026-11-14T00:39:17.8058699Z",
+  "implementation_base": "51089225b5af46283e956ddc5c77ea1f445ffadb",
+  "proposal_commit": "987e4453314c56525b85fd86b6cc88d41dff9189",
+  "legacy_reference": "a3303b18e23ca76ee95bdb864c8292b19657eda5",
+  "toolchain": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)"
+  },
+  "commands": [
+    {
+      "command": "cargo build --offline --manifest-path code/rust/Cargo.toml --workspace",
+      "exit_code": 0
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml --workspace",
+      "exit_code": 0,
+      "passed": 3432,
+      "failed": 0,
+      "ignored_by_default": 6
+    },
+    {
+      "command": "lake build",
+      "exit_code": 0,
+      "jobs": 382
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored --nocapture",
+      "exit_code": 0,
+      "passed": 14,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_editable_chord_square -- --nocapture",
+      "exit_code": 0,
+      "passed": 7,
+      "ignored": 3
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_editable_chord_square -- --ignored --nocapture",
+      "exit_code": 0,
+      "passed": 3,
+      "ignored": 0
+    },
+    {
+      "command": "code/rust/target/debug/check_primitive_difference.exe --module WitnessedDifference.{EditableChordSquare,HiddenChordSquare,PricedHiddenChordSquare} --verify-receipt (three separate invocations)",
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "theorems": [
+        9,
+        7,
+        9
+      ],
+      "artifacts": "lean_checks.json"
+    },
+    {
+      "command": "code/rust/target/debug/select_checks.exe --worktree",
+      "exit_code": 0,
+      "advisory_verdict": "INCOMPLETE",
+      "detail": "Selector reported 26 changed files, 25 checks and 1 Lean module before evidence files were added. New census and three proposal data files are unwatched. Explicit S1/Lean tests and required gates were run independently."
+    }
+  ],
+  "coverage": {
+    "word_mask_cases": 1024,
+    "minimum_cost_histogram_0_1_2_infeasible": [
+      256,
+      512,
+      120,
+      136
+    ],
+    "both_feasible_public_cases": 392,
+    "outside_profile_public_cases": 120,
+    "prices": "all triples in {0,1,2,3}^3",
+    "policy_cases": 25088,
+    "positive_price_policy_cases": 10584,
+    "checked_executions": 50176,
+    "resealed_semantic_mutations_rejected": 20,
+    "lean_minimum_edit_sets": 1024,
+    "lean_read_values": 96,
+    "lean_adaptive_price_cases_one_fixture": 64
+  },
+  "defaults": {
+    "local_gate": "Wrapper not installed on PATH; required Cargo and Lake commands were executed directly",
+    "expensive_environment_gated_mutations": "Not enabled",
+    "ignored_tests_explicitly_run": [
+      "lean_classifier_matches_direct_baseline",
+      "lean_hidden_chord_minima_match_direct_baseline",
+      "lean_priced_hidden_chord_matches_adaptive_search",
+      "lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices"
+    ],
+    "ignored_tests_not_run": [
+      "gated_execution::test_audit_gate_state_matches_the_receipts_on_disk",
+      "mutations_fail_at_the_mutated_statement"
+    ]
+  },
+  "evidence_scope": "Finite executable checks, a private simulated observation authority, and existing Lean theorem checks. Not a verified compiler, authenticated historical read, performed edit, physical measurement, or performance claim.",
+  "source_hashes": [
+    {
+      "path": "code/rust/autop_s1/Cargo.toml",
+      "sha256": "795d0f61da5f92a361b6659fa80e29816ce61f261e1d7305d8d48b742b249a64"
+    },
+    {
+      "path": "code/rust/autop_s1/contract.json",
+      "sha256": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c"
+    },
+    {
+      "path": "code/rust/autop_s1/examples/hidden_chord.atp",
+      "sha256": "d7a55c8ad91ad541e002bae4fee2f070b07806c35a6ad729f0879ab1ad150b19"
+    },
+    {
+      "path": "code/rust/autop_s1/README.md",
+      "sha256": "ddc2982cbf30f90a0cdb102c886860b34a0e53684b7cadda4facd427e54e7ded"
+    },
+    {
+      "path": "code/rust/autop_s1/src/kernel.rs",
+      "sha256": "2f80fc9198cb10da52cc61f76794e4eb5162a1a02cbb5c9372a798208fdbc367"
+    },
+    {
+      "path": "code/rust/autop_s1/src/lib.rs",
+      "sha256": "c3d6c629a9ee983ddf049b6e398d6323e4cca6cf94b45dbe6f80547e9bb1b18a"
+    },
+    {
+      "path": "code/rust/autop_s1/src/main.rs",
+      "sha256": "42969da7c6e3143597d2877ff379bf4a2cda89cc1403e525b1812b80b7a2624b"
+    },
+    {
+      "path": "code/rust/autop_s1/src/profile.rs",
+      "sha256": "99d7119016487046a7c9a12d3643d79fe23d7e4bb0a373c7bc383135adc1bd95"
+    },
+    {
+      "path": "code/rust/autop_s1/src/runtime.rs",
+      "sha256": "4adbae16d5219f7dcf0fc8beb5d7b6935dc34277502ae7239ef874830631a4d1"
+    },
+    {
+      "path": "code/rust/autop_s1/src/verify.rs",
+      "sha256": "9597dd61ed049300644f247bcda797e863f79d1a34fee432f38de9eff187f0bc"
+    },
+    {
+      "path": "code/rust/autop_s1/tests/cli.rs",
+      "sha256": "00138db3aaae0498e748336e22492ab4cb3824e196cf2b901eac854ef13c2189"
+    },
+    {
+      "path": "code/rust/autop_s1/tests/s1.rs",
+      "sha256": "b186fd841fcf95a91947d1ac7f14954c8ba0dddca24206caeec19509ae388aec"
+    },
+    {
+      "path": "code/rust/Cargo.lock",
+      "sha256": "d4eb1331cfe83dd6148cc38ca9ecf06b2f3db341743b5f0ffb2d61bcf47e1744"
+    },
+    {
+      "path": "code/rust/Cargo.toml",
+      "sha256": "46f84699869d0921f72c1b2b1cf5167ef3f8f4ce5357d5f5fc86561d46f2ce48"
+    },
+    {
+      "path": "lean4/AutoPHiddenChordCensus.lean",
+      "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e"
+    }
+  ],
+  "local_log_hashes": [
+    {
+      "local_path": ".lake/autop_s1_workspace_build.log",
+      "sha256": "2e1d2bec10d6c54afe1f6a78c89a541927cf59c6fc07e0084c202c2ebf7d0c02"
+    },
+    {
+      "local_path": ".lake/autop_s1_workspace_tests.log",
+      "sha256": "dc399e49488cf4a39fd08692f334f256eda4b96c85a56020c63a4aa33cd8b715"
+    },
+    {
+      "local_path": ".lake/autop_s1_lake_build.log",
+      "sha256": "e8f2fc1afa22a349b9639137f5b4ab31b62736a783618e394ed9c559b32b13d3"
+    },
+    {
+      "local_path": ".lake/autop_s1_tests.log",
+      "sha256": "21dc05d851f0e7bc18244eaf02d74735e45dff884f42739b8fc3f32440da20ac"
+    },
+    {
+      "local_path": ".lake/autop_s1_existing_lean_comparisons.log",
+      "sha256": "49797904dcf2aa2b0e4c176347be1cf3fc8b04775d6c0ad015f7982193e62e84"
+    },
+    {
+      "local_path": ".lake/autop_s1_receipt_EditableChordSquare.log",
+      "sha256": "428e080af68468950fac70f191c5607d802f3a07615c68cd652899c446a0f57b"
+    },
+    {
+      "local_path": ".lake/autop_s1_receipt_HiddenChordSquare.log",
+      "sha256": "0a386c9d9c24c3abd460953227de328b9d5dfbc3d152ffe41e03ab8d70ca7547"
+    },
+    {
+      "local_path": ".lake/autop_s1_receipt_PricedHiddenChordSquare.log",
+      "sha256": "04252bd27416fb8f8f94deb65ab3182099880b16b8afe23792f5bbf1baf93f53"
+    },
+    {
+      "local_path": ".lake/autop_s1_suggest_checks_worktree.log",
+      "sha256": "5c21805111c1b4bb55a02b188b5db62e2fa946491ac77597b08dbfb3a22a762a"
+    }
+  ]
+}

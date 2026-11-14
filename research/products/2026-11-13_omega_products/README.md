@@ -2,6 +2,10 @@
 
 Design record, 2026-11-13. This is the requested product map and proposal, not an implemented reconstruction slice. The source revisions, evidence boundaries, and checked declarations are in [PROVENANCE.md](PROVENANCE.md). The four legacy roots were inspected read-only; nothing was imported or removed.
 
+Subsequent agreed work: [S1 implementation and verification](s1/REPORT.md) records
+the shared hidden-chord contract and executable AutoP profile. The proposal
+below remains the original broader design; S2 and later slices have not begun.
+
 The viable common programme is **a mathematics of witnessed transformations, an executable language for those transformations, physical kernels for their expensive operations, and an agent system that composes them**. The common object carries a presentation, allowed observations, permitted transformations, certificates, residual obligations, and an explicit bill of resources.
 
 My proposed discipline name is **Witnessed Transformation Mathematics**, under the existing **Omega Codex** name. The language can be **AutoP/Ω**, with a versioned executable profile. **ATPU** remains the device family. **Omega Engine** composes agents and these tools. These are working names, not novelty claims.
