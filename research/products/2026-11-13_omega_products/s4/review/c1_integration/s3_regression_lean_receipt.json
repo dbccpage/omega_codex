@@ -51,7 +51,7 @@
     "code/rust/autop_s2/tests/s3_support/mod.rs": "b477859467e3b2db84e147df4bdb907b03c6bb40838b66230add3c4d854e1326",
     "code/rust/autop_s2/tests/semantics.rs": "fde85015f5a1a57ee3316a2268361627b57acf2ed3c71f9b816188954b684e37",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
-    "lakefile.toml": "bba76ee6c6de8cb40a83114c7d97f63165f5e307f4c8cd4d099e4ecac4160ed5",
+    "lakefile.toml": "61e4b9dc9fa3e998c458ae5f4d75ce498e2a52e87bfe5bce776f2f248058a237",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
     "lean4/WitnessedDifference/EditableChordSquare.lean": "6be0daf36750e150c93b866a530ef062d05d06d2f81a250bf22cb03bda9fa64f",

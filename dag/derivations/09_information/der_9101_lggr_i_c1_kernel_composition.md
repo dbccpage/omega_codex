@@ -111,8 +111,8 @@ G3 verdict on a zero-weight path, malformed rationals and checked overflow.
 Rust uses bounded i128 exact rationals; out-of-range arithmetic is refused,
 not silently interpreted as the unbounded algebraic theorem.
 
-The Lean mutation suite removes uniqueness/completeness, substitutes weaker
-G2/G3 conditions, reverses evaluator masking, duplicates a global row and
+The Lean mutation suite removes uniqueness/completeness, substitutes false
+G2/G3 alternatives, reverses evaluator masking, duplicates a global row and
 changes the non-vacuity total. Execution evidence is recorded separately from
 numerical correspondence.
 

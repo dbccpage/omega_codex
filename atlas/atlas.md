@@ -2188,6 +2188,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-367 · Woland final-candidate verdict refinement](atlas_claim_ledger.md#der-367) | DERIVED | Authority and receipts | Yes |
 | [DER-368 · Woland acceptance-successor verdict refinement](atlas_claim_ledger.md#der-368) | DERIVED | Authority and receipts | Yes |
 | [DER-369 · Woland successor recheck verdict](atlas_claim_ledger.md#der-369) | DERIVED | Authority and receipts | Yes |
+| [DER-9101 · LGGR I C1: evaluated kernel composition on independent complete finite corpora](atlas_claim_ledger.md#der-9101) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

@@ -69,5 +69,6 @@
     }
   ],
   "lggr_deletion_eligible": false,
-  "scope": "C1 / Theorem 1 conditional finite composition with complete corpora. No real-exponential instance or full Volume I package migration is asserted."
+  "scope": "C1 / Theorem 1 conditional finite composition with complete corpora. No real-exponential instance or full Volume I package migration is asserted.",
+  "omega_integrated_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
 }
