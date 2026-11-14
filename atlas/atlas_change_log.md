@@ -55,6 +55,8 @@ Registered the [foundations-first review](atlas_claim_ledger.md#architecture-rev
 
 The next source comparison batch adds 26 classifications across the pinned sources, bringing the checkpoint to 550 of 3,360 candidate blob pairs. [Source comparisons](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#next-source-comparison-batch)
 
+Reviewed the next 28 candidate blob pairs across 32 pinned path pairs, bringing the checkpoint to 578 of 3,360. [Source comparisons](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#source-comparisons-for-the-next-28-pairs)
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
