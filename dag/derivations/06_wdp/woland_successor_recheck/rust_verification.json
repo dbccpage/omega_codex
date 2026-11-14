@@ -1,0 +1,42 @@
+{
+  "schema": "omega_codex.woland_successor_recheck_rust_verification/1",
+  "source_commit": "f168b76e52a53578a6d48641b5745e3bcbfc1d8e",
+  "check": "code/rust/checks/checks_g08/tests/test_woland_successor_recheck.rs",
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g08",
+    "--test",
+    "test_woland_successor_recheck"
+  ],
+  "toolchains": {
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)"
+  },
+  "exit_status": 0,
+  "tests": {
+    "passed": [
+      "binding_mismatch_precedes_changed_manifest",
+      "blocked_successor_does_not_fall_back",
+      "failed_successor_on_changed_manifest_stays_open",
+      "failed_successor_on_final_manifest_fails",
+      "old_recheck_stays_open_for_either_exit",
+      "successful_successor_on_changed_manifest_stays_open",
+      "successful_successor_on_final_manifest_passes"
+    ],
+    "failed": 0,
+    "ignored": 0
+  },
+  "file_sha256": {
+    "code/rust/checks/checks_g08/tests/test_woland_successor_recheck.rs": "008069b317a6162420d26eeb8284a3136a90dc269096b018a812ba638701bf00",
+    "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "code/rust/Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+    "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be"
+  },
+  "scope": "One effective admitted successor, one original replay pair, and at most one newer successor replay pair. Seven tests exercise both earlier exits, blocked and mismatched checks, and both successor exits on each manifest relation."
+}

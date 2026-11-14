@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 536 nodes: 341 on the seven rungs, 190 in bands off the ladder, 5 unsorted.
+The DAG has 537 nodes: 341 on the seven rungs, 191 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ The DAG has 536 nodes: 341 on the seven rungs, 190 in bands off the ladder, 5 un
 | --- | --- | --- | --- | --- |
 | Obstruction geometry | Cochains, coboundaries, l1 repair minima and duality certificates. | 67 | 3 | 1 |
 | Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 64 | 3 | 8 |
-| Authority and receipts | Authorization boundaries, evaluators, policies. | 14 | 1 | 0 |
+| Authority and receipts | Authorization boundaries, evaluators, policies. | 15 | 1 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
 | Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 7 | 1 | 0 |
 | Roads tried and not needed | Side branches off the main line: an admission tested against a rung and shown unnecessary for it, kept with its price. | 1 | 1 | 0 |
@@ -126,11 +126,11 @@ Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined
 
 IMG-02, IMG-03, IMG-04, IMG-05, IMG-06, IMG-07, IMG-08, IMG-09, DER-61, DER-62, DER-63, DER-65, TFQ-0595, TFQ-0596, TFQ-0579, TFQ-0580, TFQ-1026, TFQ-0293, TFQ-0585, TFQ-0586, TFQ-1027, TFQ-0605, TFQ-0606, TFQ-0608, TFQ-0609, TFQ-0610, TFQ-0611, TFQ-0612, TFQ-0613, TFQ-0615, TFQ-0616, TFQ-0617, TFQ-0618, TFQ-0619, TFQ-0620, TFQ-0621, TFQ-0622, TFQ-0623, TFQ-0624, TFQ-0625, TFQ-0649, TFQ-0651, TFQ-0661, TFQ-0670, TFQ-0675, TFQ-0676, TFQ-0679, TFQ-0680, TFQ-0681, TFQ-0682, TFQ-0683, TFQ-0686, TFQ-0687, TFQ-0688, TFQ-0690, TFQ-0694, TFQ-0695, DER-94, DER-107, DER-113, DER-116, DER-164, OWE-46, OWE-60, OWE-61, DER-200, DER-201, DER-205, DER-257, DER-258, DER-259, DER-260, DER-261, DER-262, DER-263
 
-### Authority and receipts (15)
+### Authority and receipts (16)
 
 Authorization boundaries, evaluators, policies. Carried from the governance repositories. Not part of the theory's spine.
 
-TFQ-0589, TFQ-0590, TFQ-0592, TFQ-0570, TFQ-0626, TFQ-0653, TFQ-0684, DER-123, DER-189, DER-190, DER-366, DER-349, OWE-121, DER-367, DER-368
+TFQ-0589, TFQ-0590, TFQ-0592, TFQ-0570, TFQ-0626, TFQ-0653, TFQ-0684, DER-123, DER-189, DER-190, DER-366, DER-349, OWE-121, DER-367, DER-368, DER-369
 
 ### Replay, ledgers and syntheses (19)
 
