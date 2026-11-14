@@ -23,7 +23,7 @@
     },
     {
       "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
-      "sha256": "205c942143f95416bc6d706db7fb72c4ee8182eca7f3f8a09d4a785a1c05bdff"
+      "sha256": "5e4c5033b47e516bc451072a4d2a920010d9230834c6a185c6af7c1c8105594d"
     },
     {
       "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
@@ -52,5 +52,10 @@
   ],
   "scope": "Constructive ordered-field epsilon-delta limits, product derivatives and necessary interior stationarity. The ordered field and decidable comparison are supplied; Q is an explicit inhabited host, not the reals. The final activation-score derivation remains separate.",
   "complete_f2_import": false,
-  "lggr_deletion_eligible": false
+  "lggr_deletion_eligible": false,
+  "prior_layout": {
+    "commit": "708b717233b7ceadef78b5e18b910586ee58be7a",
+    "source_custody_snapshot": "dag/derivations/09_information/der_9125/evidence/source_custody_before_unconditional.json",
+    "reason": "Removed the optional environment gate from the shared kernel test; the Lean comparison now always executes."
+  }
 }

@@ -272,10 +272,7 @@ mod tests {
 
     #[test]
     fn calculus_actual_comparison() {
-        if std::env::var("OMEGA_TEST_LEAN_MUTATIONS").as_deref() != Ok("1") {
-            eprintln!("skipped calculus_actual_comparison: set OMEGA_TEST_LEAN_MUTATIONS=1");
-            return;
-        }
+        // This shared kernel comparison always runs; no conditional pass is recorded.
         let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
         let text = comparison_text();
         let saved = root.join("dag/derivations/09_information/der_9125/evidence/comparison.tsv");

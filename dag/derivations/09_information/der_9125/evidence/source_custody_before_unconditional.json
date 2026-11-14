@@ -1,0 +1,56 @@
+{
+  "schema": "omega_codex.ordered_field_calculus_custody/1",
+  "source_claim": "LGGR-PI-F2 calculus prerequisite only",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_main_reviewed": "3a321bc8ac73828e20c49252af9baa6d4dfae227",
+  "omega_parent_commit": "85b203f6da877533763fafde222fbedf36db8d28",
+  "reused_modules": [
+    {
+      "node": "DER-9123",
+      "module": "WitnessedDifference.ConstructiveOrderedField",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "node": "DER-9124",
+      "module": "WitnessedDifference.ConstructiveRationalHost",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+      "sha256": "ad0576a77cd0e304862f27a21023ae9257c1f5d670868fa8b6001b44e47001ff"
+    },
+    {
+      "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
+      "sha256": "205c942143f95416bc6d706db7fb72c4ee8182eca7f3f8a09d4a785a1c05bdff"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean",
+      "sha256": "9303e9f3073e0d87f4bcc04e522e3a85cae4766e05a4ba9a6ec8699bf188aab8"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9125/evidence/comparison.tsv",
+      "sha256": "6e9456bae73e45f29176506ac5ae07e126152c960ee531604a54ac86134d84e7"
+    }
+  ],
+  "scope": "Constructive ordered-field epsilon-delta limits, product derivatives and necessary interior stationarity. The ordered field and decidable comparison are supplied; Q is an explicit inhabited host, not the reals. The final activation-score derivation remains separate.",
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "omega_codex.ordered_field_calculus_comparison/1",
+  "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information ordered_field_calculus::tests:: -- --nocapture --test-threads=1",
+  "exit_code": 0,
+  "tests_passed": 4,
+  "skipped": 0,
+  "actual_lean_execution": true,
+  "oracle": "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean",
+  "fixture": "dag/derivations/09_information/der_9125/evidence/comparison.tsv",
+  "fixture_rows": 2169,
+  "polynomial_quotient_rows": 1440,
+  "affine_product_rows": 729,
+  "polynomial_difference_checks": 4356,
+  "epsilon_radius_checks": 13068,
+  "product_values": 6561,
+  "product_difference_checks": 26244,
+  "rejected_corrupted_tables": 13,
+  "source_hashes": {
+    "code/rust/src/spine/information/ordered_field_calculus.rs": "205c942143f95416bc6d706db7fb72c4ee8182eca7f3f8a09d4a785a1c05bdff",
+    "lean4/WitnessedDifference/OrderedFieldCalculus.lean": "ad0576a77cd0e304862f27a21023ae9257c1f5d670868fa8b6001b44e47001ff",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean": "9303e9f3073e0d87f4bcc04e522e3a85cae4766e05a4ba9a6ec8699bf188aab8",
+    "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+    "dag/derivations/09_information/der_9125/evidence/comparison.tsv": "6e9456bae73e45f29176506ac5ae07e126152c960ee531604a54ac86134d84e7",
+    "dag/derivations/09_information/der_9125/evidence/source_custody.json": "f0fde982801bce528c6d7fedff72fb4a96c8801c9d0a48a543d94e2df25e0bc9"
+  },
+  "log": "dag/derivations/09_information/der_9125/evidence/numerical_initial_execution.txt",
+  "log_sha256": "c6ae7349084ae75b3587165e55d5dbba3dc26a785627cb5b2227db393e298231",
+  "scope": "Finite exact execution with actual Lean comparison. Quantified limits and Fermat are proved in Lean; real completeness, final F2 import and LGGR deletion remain unasserted."
+}

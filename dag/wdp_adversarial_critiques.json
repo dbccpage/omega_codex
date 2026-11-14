@@ -4370,7 +4370,7 @@
       "prose_vs_code": "The proof is quantified over the declared host. Rational execution is bounded evidence and is not a real completion or the final activation-score claim.",
       "boundaries_assumptions": "Strict interior hypotheses are needed to turn relative interval extrema into two-sided extrema. Endpoint identity, cubic stationarity and absolute-value one-sided slopes are controls; stationarity alone is not optimality.",
       "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs. (2) Run code/rust/tests/spine/information.rs with ordered_field_calculus::tests:: filter.",
-      "missing_integration": "Integration: Apply the proved product and interior-extremum rules to the published F2 score in the next derivation.",
+      "missing_integration": "Integration: Apply the checked product and interior-extremum rules to the published F2 score in the next derivation.",
       "missing_e2e": "End-to-End: Complete F2 import and remote-main integration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs. (2) Run the executable Lean comparison and corrupted tables."
     }

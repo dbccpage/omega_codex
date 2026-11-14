@@ -11,3 +11,7 @@ The first Rust test layout incorrectly assumed dependencies in checks_g09. It wa
 Integration and final gate results are recorded in validation.json. This review does not close F2, authorize deletion, or claim a merged import. The next derivation must connect the published activation-score algebra and the epsilon-delta theorems.
 
 During final registry validation, the claim-hygiene scanner rejected the word "prove" even in a negative boundary sentence. The statement now states the finite execution scope and Lean dependency directly; the mathematical scope is unchanged.
+
+The test-catalog scanner also rejected "proved" in the new integration-review sentence. It now says "checked"; the underlying derivation, evidence and validator rules remain unchanged.
+
+The shared kernel initially made its Lean comparison optional under OMEGA_TEST_LEAN_MUTATIONS. The module-closure scanner therefore classified shared numerical runners as gated without receipts. The comparison now runs unconditionally, consistent with the other LGGR kernel tests; the scanner and its rules are unchanged. The earlier receipt and custody bytes are preserved with their binding commit. The numerical tests and proof/custody receipt must be replayed for this repaired layout.
