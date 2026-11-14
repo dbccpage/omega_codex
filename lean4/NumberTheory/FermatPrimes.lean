@@ -608,7 +608,7 @@ theorem fermat_factor_lucas_mod {n p : Nat} (hn : 2 ≤ n) (hp : isPrime p)
   rw [hpeq, Nat.add_mul_mod_self_left]
   exact Nat.mod_eq_of_lt hmod_gt
 
-/-! ## 4. Fast `O(log B)` Trial-Division Primality Helper & Concrete Witnesses -/
+/-! ## 4. Balanced trial division: O(B) trials, O(log B) recursion depth -/
 
 def noDivFuel : Nat → Nat → Nat → Nat → Bool
   | 0, _, _, len => len == 0
