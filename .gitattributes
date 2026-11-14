@@ -47,3 +47,6 @@ dag/derivations/**/lean_receipts/*.json -text -whitespace
 # Preserve the byte-exact LGGR B2 proof and finite comparison receipt.
 lean4/WitnessedDifference/LggrIFiveTraceSource.lean -text
 dag/derivations/09_information/der_364/evidence/b2_comparison.tsv -text
+
+# Preserve the Lean observer receipt bytes.
+dag/derivations/06_wdp/observer_readout/observer_readout_verification.json -text

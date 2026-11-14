@@ -3707,6 +3707,17 @@
         "WitnessedDifference.EvaluatorGluingDefect"
       ],
       "receipt": "dag/derivations/09_information/der_364/evidence/lean_adapter.json"
+    },
+    {
+      "module": "WitnessedDifference.ObserverReadout",
+      "namespace": "WitnessedDifference.ObserverReadout.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ProposalAdmissionBridge"
+      ],
+      "receipt": "dag/derivations/06_wdp/observer_readout/observer_readout_verification.json"
     }
   ]
 }

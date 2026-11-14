@@ -4076,6 +4076,15 @@
       "missing_integration": "Integration: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
       "missing_e2e": "End-to-End: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+    },
+    "DER-366": {
+      "soundness": "Local coverage review. Three theorem statements reduce over finite tables. The general conditional gate theorem still fixes the two-action codomain and an intact gate.",
+      "prose_vs_code": "The Lean module checks claim labels and request decisions. The 43,046,721-policy census and cost comparisons are Rust evidence.",
+      "boundaries_assumptions": "The external grant is a separate input whose validity is supplied. The theorem reasons about execution under the declared policy.",
+      "missing_unit": "Unit: An independent count of the two finite case lists inside Lean.",
+      "missing_integration": "Integration: A Lean result relating the finite case predicates to the full sender-policy census.",
+      "missing_e2e": "End-to-End: A repeatability check that reads the registered receipt and compares the tables in a fresh checkout.",
+      "missing_mutation": "Mutation: Check that the finite comparison fails when a classification label is changed in one reported row."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20427,6 +20436,37 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs."
+      ]
+    },
+    "DER-366": {
+      "id": "DER-366",
+      "code": "WDP-OBSERVER-READOUT",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Finite observer readouts and the external authorization gate",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_observer_readout.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Assert the number of distinct row keys before comparing the printed results."
+      ],
+      "missing_integration_tests": [
+        "A negative control for a duplicate or missing row in the Lean output."
+      ],
+      "missing_end_to_end_tests": [
+        "A recorded run of all seven tests bound to the two Lean files and the Rust suite."
+      ],
+      "missing_mutation_tests": [
+        "Confirm that the verifier rejects a change to the registered local import digest."
       ]
     }
   }
