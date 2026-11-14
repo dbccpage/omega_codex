@@ -5,6 +5,45 @@ use omega_autop_s2 as s2;
 use support::*;
 
 #[test]
+fn direct_capability_cannot_skip_firmware_identity_handshake() {
+    let m = s2::compile(SOURCE).unwrap();
+    let inv = s2::Invocation::new("resolve", INPUT, 7);
+    // A wrong expected fingerprint previously still produced AnswerChecked when
+    // callers used DeviceCapability directly instead of run::manual's HELLO.
+    for fingerprint in [FINGERPRINT, [1; 32]] {
+        let client = Client::new(Sim::new(false), fingerprint, [2; 16]).unwrap();
+        let mut c = DeviceCapability::new(client, spec(&m, inv)).unwrap();
+        if let Ok(receipt) = s2::invoke_with_capability(&m, inv, Some(&mut c)) {
+            assert_ne!(
+                s2::verify_with_capability(&m, inv, &receipt, Some(&c)),
+                Ok(s2::Verification::AnswerChecked)
+            );
+        }
+        assert!(c.sample.is_none());
+        assert!(c.client.traces.is_empty(), "ARM must not reach transport");
+    }
+    for mode in [
+        omega_atpu_c5_protocol::Mode::Bench,
+        omega_atpu_c5_protocol::Mode::Manual,
+    ] {
+        let mut c = client(Sim::new(false));
+        assert!(c.arm(mode, 8, 15, [3; 32]).is_err());
+        assert!(!c.live());
+        assert!(c.traces.is_empty());
+    }
+    let mut wrong = Client::new(Sim::new(false), [1; 32], [2; 16]).unwrap();
+    assert!(wrong.hello().is_err());
+    assert!(wrong
+        .arm(omega_atpu_c5_protocol::Mode::Bench, 8, 15, [3; 32])
+        .is_err());
+    assert_eq!(
+        wrong.traces.len(),
+        1,
+        "failed HELLO cannot be followed by ARM"
+    );
+}
+
+#[test]
 fn two_synthetic_sweeps_match_the_concrete_netlist_and_independent_oracle() {
     let report = run::bench(&mut client(Sim::new(false)));
     assert!(report.errors.is_empty(), "{:?}", report.errors);

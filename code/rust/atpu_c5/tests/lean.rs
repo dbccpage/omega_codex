@@ -260,14 +260,14 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
     let receipt = json!({"schema":"omega.atpu.c5.lean.v1","lean_version":"4.33.0","theorems":theorems,
         "netlist_matches":{"statement":netlist_statement,"axioms":[],"generated_source_lf_sha256":digest(proof.as_bytes())},
         "source_hashes_lf_sha256":hashes,"census_rows":512,"mutations":mutants,"physical_measurements":0});
-    let path =
-        root.join("research/products/2026-11-13_omega_products/s4/circuit_lean_receipt.json");
+    let path = root
+        .join("research/products/2026-11-13_omega_products/s4/review/circuit_lean_receipt.json");
     fs::write(
         dir.join("receipt.json"),
         serde_json::to_string_pretty(&receipt).unwrap() + "\n",
     )
     .unwrap();
-    if std::env::var("OMEGA_S4_RECORD_RECEIPTS").as_deref() == Ok("1") {
+    if std::env::var("OMEGA_S4_REVIEW_RECORD_RECEIPTS").as_deref() == Ok("1") {
         fs::create_dir_all(path.parent().unwrap()).unwrap();
         fs::write(
             &path,

@@ -14,7 +14,7 @@ ordering; keep the complete delivered basket at or below **US$300**.
 | 6 | TI SN74HC86N, PDIP-14; four used and two spare | 12 |
 | 2 + kit | Full-size 830-point solderless breadboards; male/male jumpers and 22 AWG solid hookup wire | 22 |
 | Kit | Passives, switch and jumper listed below | 12 |
-| 1 | Basic digital multimeter with DC voltage, resistance and audible continuity; probes included | 22 |
+| 1 | Olimex DIGITAL-MULTIMETER 9205, probes and a separate 9 V battery; DC voltage and audible continuity | 22 |
 | 1 | Basic USB logic analyser explicitly compatible with **3.3 V** signals, eight channels, leads/clips and host software | 20 |
 | Kit | Temperature-controlled soldering iron, stand, solder, eye protection, flush cutters and perfboard; optional until breadboard acceptance | 45 |
 | 1 | USB voltage/current meter and matching connectors; coarse whole-board readings only | 12 |
@@ -54,3 +54,29 @@ small logic circuit. Do not connect the logic rail to USB VBUS.
 The analyser and USB meter support debugging, not nanosecond propagation or
 per-gate energy claims. A scope is not in this budget. Soldering is deferred
 until the breadboard passes; buying that kit can also wait.
+
+## Buy first: $83 allowance before shipping/tax
+
+Buy only the first five table rows for the first bench session. The analyser,
+soldering kit and USB meter can wait. The $83 essentials plus the full $60
+contingency reserve is $143; adding the remaining $77 equipment later gives
+the same $220 planned total, leaving $80 inside the cap. These are allowances,
+not a delivered quotation.
+
+Listings inspected on 2026-11-14:
+
+- [PiShop US Pico 2 with Header, SC1632 / SKU 3061](https://www.pishop.us/product/raspberry-pi-pico-2-with-header/):
+  $6.00, shown in stock. Add a Micro-B **data** cable suitable for the laptop.
+- [DigiKey TI SN74HC86N, 296-8375-5-ND](https://www.digikey.com/en/products/detail/texas-instruments/SN74HC86N/376842):
+  $1.13 each at the single-unit tier; six cost $6.78 before fees, shown in stock.
+- [Adafruit 830-point breadboard, #239](https://www.adafruit.com/product/239):
+  $5.95 each; two cost $11.90 before fees. Add male/male jumpers and solid wire.
+- [DigiKey Olimex DIGITAL-MULTIMETER 9205](https://www.digikey.com/en/products/detail/olimex-ltd/DIGITAL-MULTIMETER-9205/22078305):
+  $17.47, shown in stock, test leads included. The
+  [manufacturer specifies a buzzer and a separate 9 V battery](https://www.olimex.com/Products/Tools/Meters/DIGITAL-MULTIMETER-9205/).
+  Include the battery in the $22 meter allowance.
+
+Passives and connectors must meet the quantities/specifications above; ordinary
+through-hole components suffice. Stock, tariffs, tax and delivery can change.
+Inspect the final basket total and delivery dates before paying. Nothing has
+been ordered or added to a cart by this review.

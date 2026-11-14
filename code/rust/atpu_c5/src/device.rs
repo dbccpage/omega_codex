@@ -127,6 +127,7 @@ pub struct Client<T: Transport> {
     context: [u8; 32],
     next: u32,
     live: bool,
+    identity_verified: bool,
     armed: bool,
     pub traces: Vec<Trace>,
 }
@@ -142,6 +143,7 @@ impl<T: Transport> Client<T> {
             context: [0; 32],
             next: 1,
             live: true,
+            identity_verified: false,
             armed: false,
             traces: Vec::new(),
         })
@@ -163,6 +165,7 @@ impl<T: Transport> Client<T> {
     }
     pub fn invalidate(&mut self) {
         self.live = false;
+        self.identity_verified = false;
     }
     fn exchange(&mut self, q: Frame) -> Result<Frame, String> {
         if !self.live {
@@ -223,7 +226,9 @@ impl<T: Transport> Client<T> {
             r.len == 37
                 && r.data[1..33] == self.fingerprint
                 && r.data[33..37] == p::WIRING_REVISION.to_le_bytes(),
-        )
+        )?;
+        self.identity_verified = true;
+        Ok(())
     }
     pub fn arm(
         &mut self,
@@ -232,6 +237,10 @@ impl<T: Transport> Client<T> {
         offers: u8,
         context: [u8; 32],
     ) -> Result<(), String> {
+        if !self.identity_verified {
+            self.invalidate();
+            return Err("successful firmware identity HELLO required before arming".into());
+        }
         if self.armed {
             self.invalidate();
             return Err("already armed".into());

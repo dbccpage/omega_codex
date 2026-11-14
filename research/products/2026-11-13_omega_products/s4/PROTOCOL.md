@@ -38,14 +38,20 @@ one status byte: 1 state, 2 context, 3 sequence, 4 shape, 5 mode, 6 unoffered
 instrument, 7 instability, 8 I/O. Zero is success. Malformed undecodable
 frames need not receive a reply; host timeout is an explicit failure.
 
-HELLO is allowed only while idle. ARM requires sequence 1 and nonzero session
+HELLO is allowed only while idle. The host Client requires a successful HELLO
+matching the expected fingerprint and wiring revision before either ARM; a
+skipped/failed identity check cannot issue a command or accepted reading.
+This is a host invariant, not device authentication: the raw firmware state
+machine still trusts its caller and does not attest the host. ARM requires sequence 1 and nonzero session
 and context. After ARM, sequence starts at 2 and must increase exactly once.
 There is one armed session; mode cannot change while armed. CLOSE or any
-error releases all drive pins and invalidates that session. A firmware reset,
+firmware command error releases all drive pins and invalidates that session. A firmware reset,
 USB deconfiguration, DTR drop, two seconds of inactivity, or partial-frame
 expiry also releases pins. The host uses one absolute two-second deadline per
 exchange, records partial received bytes and invalidates its live ledger on
 failure. It never automatically retries.
+Local host refusal does not itself send a release command; if already armed,
+the device's DTR/inactivity/reset path releases outputs.
 
 ## Sampling and modes
 

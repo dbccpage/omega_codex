@@ -19,6 +19,14 @@ the firmware/protocol sources, manifests, lockfile, compiler version, target,
 profile and flags. It is a build fingerprint, not an image hash or attestation.
 The S4 artifact manifest separately hashes the ELF and UF2 bytes.
 
+Use the corrected [review bundle](../../../research/products/2026-11-13_omega_products/s4/firmware/review/manifest.json).
+PR #119 review found that pinned HAL function changes reset IO_CTRL overrides:
+disabling OE before converting to an output did not keep startup high impedance.
+Drivers now remain `FunctionSioInput`; OUTOVER sets their value and OEOVER
+explicitly enables only the allowed pins after arming. Release forces OE off.
+The original bundle is preserved as history and must not be used for testing.
+Host tests check bundle consistency; they do not measure electrical behavior.
+
 Clock/USB setup adapts the rp-rs HAL's
 [USB example](https://github.com/rp-rs/rp-hal/blob/main/rp235x-hal-examples/src/bin/usb.rs),
 inspected Git blob `c1a243f77f9f66831e2b996ff17603de22a1e62d` on 2026-11-14.

@@ -58,7 +58,7 @@ disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5", "--", "--include-ignored", "--test-threads=1"]
 paths = ["code/rust/atpu_c5/**", "code/rust/atpu_c5_protocol/**", "code/rust/atpu_c5_firmware/**", "code/rust/autop_s1/**", "code/rust/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "ci/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/WitnessedDifference/**", "research/products/2026-11-13_omega_products/atpu_c5_netlist.tsv", "research/products/2026-11-13_omega_products/s4/**"]
 timeout = 1200
-why = "Run the bounded protocol, synthetic GPIO host/evidence tests, actual Lean circuit census, generated netlist proof, axiom/source audit and semantic wiring mutants. No device is opened or physically tested."
+why = "Run the bounded protocol, synthetic GPIO host/evidence tests, distributed firmware source/image consistency, actual Lean circuit census, generated netlist proof, axiom/source audit and semantic wiring mutants. No device is opened or physically tested."
 
 [[gate]]
 id = "atpu_s4_firmware"

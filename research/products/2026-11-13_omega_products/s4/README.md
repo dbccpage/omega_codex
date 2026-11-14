@@ -3,15 +3,17 @@
 **Software delivery; physical acceptance pending.** The user approved this
 implementation on 2026-11-14 and requested results and parts before physical
 testing. No device has been flashed, connected, measured or ordered for this
-delivery. [RESULTS.md](RESULTS.md) records the performed checks.
+delivery. [The review](review/REVIEW.md) records the corrected implementation and
+current checks; [RESULTS.md](RESULTS.md) preserves the earlier delivery results.
 
 ## Scope and source
 
 S4 implements the [agreed proposal](../S4_PROPOSAL.md): a fixed C5 XOR circuit,
 bounded USB observation protocol, Pico 2 firmware and AutoP capability adapter.
 It starts from S3 commit `3a876b9ec4842614933755db68495a88b5dbe8f2`
-([PR #115](https://github.com/dbccpage/omega_codex/pull/115)); the S4 PR is stacked
-on that branch while S3 awaits review. This delivery does not merge S3.
+([PR #115](https://github.com/dbccpage/omega_codex/pull/115)). Review integrates
+S3's merge into main at `dbaa640902b195a997979360f88dd8e731d5da26`; #119 now
+targets main. Earlier source and evidence pins remain historical records.
 
 The [original netlist](../atpu_c5_netlist.tsv),
 [schematic](../atpu_c5_schematic.svg), [design calculation](../design_check.json),
@@ -56,10 +58,12 @@ machine; the production CLI has no simulated-device fallback.
 - `code/rust/atpu_c5/lean`: seven circuit theorems and a 512-row executable.
   The gate also translates the actual TSV into Lean and checks an eighth,
   generated equality theorem. Exact signatures and axiom sets are in
-  [circuit_lean_receipt.json](circuit_lean_receipt.json).
+  [the current circuit receipt](review/circuit_lean_receipt.json).
 
-The source-bound [S3 regression receipt](s3_regression_lean_receipt.json)
-checks the modified S2 source closure without replacing S3's original evidence.
+The source-bound [S3 regression receipt](review/s3_regression_lean_receipt.json)
+checks the modified S2 source closure without replacing earlier S3/S4 evidence.
+Direct library callers must successfully check HELLO identity before arming;
+this requirement is enforced by Client as well as the CLI workflow.
 
 ## Build and check
 
@@ -77,9 +81,13 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml --workspace
 ```
 
 The firmware binary is feature-gated out of ordinary host tests.
-[firmware/manifest.json](firmware/manifest.json) binds the delivered UF2 and ELF
+[firmware/review/manifest.json](firmware/review/manifest.json) binds the corrected UF2 and ELF
 hashes, source/build fingerprint, compiler and conversion tool. The UF2 and its
-identity file are in [firmware/](firmware/). A source fingerprint is not device
+identity file are in [firmware/review/](firmware/review/). The earlier firmware
+is preserved but superseded; do not flash it. The ordinary S4 gate recomputes
+the bundle's source/build fingerprint and checks image/identity hashes, rejecting
+the stale original image and mutated inputs. This is artifact consistency,
+not a proof of binary correctness. A source fingerprint is not device
 attestation. The Arm execution mode does not install secure-boot keys or OTP.
 
 Conversion uses the official [picotool 2.3.1 Windows archive](https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.3.1-0/picotool-2.3.1-x64-win.zip).
@@ -96,7 +104,8 @@ fingerprint/image; always keep the image, identity and manifest together.
 
 ## Handoff and limits
 
-Use the [parts list](PARTS.md), [assembly/acceptance guide](ASSEMBLY.md), and
+Start with [the physical testing plan](PHYSICAL_TEST_PLAN.md), then the
+[parts list](PARTS.md), [assembly/acceptance guide](ASSEMBLY.md), and
 [wire protocol](PROTOCOL.md) when physical testing is agreed. The protocol
 returns GPIO samples, never calculated expected outputs. Bench mode compares
 all 512 inputs twice. Manual mode exposes one offered bit once per armed

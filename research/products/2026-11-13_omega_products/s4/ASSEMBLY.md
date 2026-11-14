@@ -1,7 +1,7 @@
 # Physical assembly and acceptance handoff
 
-**Prepared instructions, not performed measurements.** Physical testing starts
-only after the software results and parts list have been reviewed. Keep each
+**Prepared instructions, not performed measurements.** Start with the
+[buy-first and first-session plan](PHYSICAL_TEST_PLAN.md). Keep each
 failed run, photograph and measurement; do not overwrite an earlier record.
 
 ## Assembly stages
@@ -37,8 +37,8 @@ electrical references. GPIO numbers and physical header numbers differ.
 
 ## Firmware and first full bench run
 
-Keep the [UF2](firmware/atpu-c5.uf2),
-[identity](firmware/firmware-identity.json) and [manifest](firmware/manifest.json)
+Use only the corrected [UF2](firmware/review/atpu-c5.uf2),
+[identity](firmware/review/firmware-identity.json) and [manifest](firmware/review/manifest.json)
 together. Once flashing is agreed, use Pico BOOTSEL drag-and-drop for this UF2;
 do not run OTP or secure-boot provisioning. Identify the resulting COM port
 in Windows Device Manager. The development USB ID is 16c0:27dd and the product
@@ -49,7 +49,7 @@ command will perform the later experiment. Replace COM7 with the observed
 port and choose a new output path in an existing folder:
 
 ```powershell
-$identity = 'research/products/2026-11-13_omega_products/s4/firmware/firmware-identity.json'
+$identity = 'research/products/2026-11-13_omega_products/s4/firmware/review/firmware-identity.json'
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 --bin atpu-c5 -- bench COM7 $identity .lake/s4/physical-bench-001.json
 ```
 

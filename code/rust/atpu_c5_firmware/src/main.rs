@@ -1,7 +1,6 @@
 #![no_std]
 #![no_main]
-use embedded_hal::digital::OutputPin;
-use hal::gpio::{DynPinId, FunctionSioOutput, OutputEnableOverride, Pin, PinState, PullNone};
+use hal::gpio::{DynPinId, FunctionSioInput, OutputEnableOverride, OutputOverride, Pin, PullNone};
 use omega_atpu_c5_protocol::{self as wire, Io, Machine, Mode, Status};
 use rp235x_hal as hal;
 use usb_device::{class_prelude::*, prelude::*};
@@ -17,7 +16,10 @@ fn panic(_: &core::panic::PanicInfo) -> ! {
     cortex_m::peripheral::SCB::sys_reset()
 }
 
-type DrivePin = Pin<DynPinId, FunctionSioOutput, PullNone>;
+// Keep SIO direction as input throughout. HAL function changes reset IO_CTRL
+// overrides; changing to SIO output after Disable can briefly drive the pin.
+// Explicit OUTOVER/OEOVER writes avoid any such function transition.
+type DrivePin = Pin<DynPinId, FunctionSioInput, PullNone>;
 struct BoardIo {
     // Exact order: GP2..GP6 = h01,h13,h32,h20,BENCH_H03; GP7..GP10 = u0..u3.
     outputs: [DrivePin; 9],
@@ -34,17 +36,16 @@ impl Io for BoardIo {
     fn configure(&mut self, mode: Mode, outer: u8) -> Result<(), Status> {
         self.release();
         for (i, pin) in self.outputs.iter_mut().enumerate() {
-            pin.set_state(if i < 4 && outer & (1 << i) != 0 {
-                PinState::High
+            pin.set_output_override(if i < 4 && outer & (1 << i) != 0 {
+                OutputOverride::AlwaysHigh
             } else {
-                PinState::Low
-            })
-            .map_err(|_| Status::Io)?;
+                OutputOverride::AlwaysLow
+            });
         }
         for (i, pin) in self.outputs.iter_mut().enumerate() {
             // GP6 stays electrically high impedance throughout manual mode.
             if wire::drive_enable(mode) & (1 << i) != 0 {
-                pin.set_output_enable_override(OutputEnableOverride::Normal);
+                pin.set_output_enable_override(OutputEnableOverride::Enable);
             }
         }
         self.mode = Some(mode);
@@ -56,12 +57,11 @@ impl Io for BoardIo {
         }
         let bits = (edges as u16) | ((labels as u16) << 5);
         for (i, pin) in self.outputs.iter_mut().enumerate() {
-            pin.set_state(if bits & (1 << i) != 0 {
-                PinState::High
+            pin.set_output_override(if bits & (1 << i) != 0 {
+                OutputOverride::AlwaysHigh
             } else {
-                PinState::Low
-            })
-            .map_err(|_| Status::Io)?;
+                OutputOverride::AlwaysLow
+            });
         }
         Ok(())
     }
@@ -115,8 +115,8 @@ fn main() -> ! {
         ($p:expr) => {{
             let mut p = $p.into_floating_input();
             p.set_output_enable_override(OutputEnableOverride::Disable);
-            p.into_push_pull_output_in_state(PinState::Low)
-                .into_dyn_pin()
+            p.set_output_override(OutputOverride::AlwaysLow);
+            p.into_dyn_pin()
         }};
     }
     let outputs = [
