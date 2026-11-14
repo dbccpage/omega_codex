@@ -2197,6 +2197,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9107 · LGGR I E3: local-pass count does not determine global, NGD or signed counts](atlas_claim_ledger.md#der-9107) | DERIVED | Information | Yes |
 | [DER-9108 · LGGR I E4: the local-only quotient cannot carry global verdict or signed defect](atlas_claim_ledger.md#der-9108) | DERIVED | Information | Yes |
 | [DER-9109 · LGGR I E5: exact arithmetic and Boolean defect normal forms](atlas_claim_ledger.md#der-9109) | DERIVED | Information | Yes |
+| [DER-9110 · LGGR I E6: exact arbitrary-list EGD zero gate](atlas_claim_ledger.md#der-9110) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2232,3 +2233,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E5 normal forms
 
 [DER-9109](atlas_claim_ledger.md#der-9109) retains the complete source proof and derives all three arithmetic iff statements through current Omega Boolean predicates. It also reuses the existing signed partition and zero-defect proofs. See the [derivation](../dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md), [claim ledger](atlas_claim_ledger.md) and [evidence](../dag/derivations/09_information/der_9109/evidence/validation.json). The published paper is unchanged; no LGGR deletion is eligible.
+
+## LGGR I E6: arbitrary-list zero gate
+
+[DER-9110](atlas_claim_ledger.md#der-9110) derives the exact source zero-count iff all-ZDR condition through current Omega for every finite list, including empty and repeated inputs. The source classical proof is preserved and separately audited; its active statement is derived constructively, with four other source proofs and the root delegation reused. Actual Lean/Rust agreement on 37,449 lists and mutation checks remain distinct from the arbitrary-list theorem. [Derivation and limits](../dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md).

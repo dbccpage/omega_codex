@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 456 derived results (checked by 9635 constructive Lean 4.33.0 theorems across 339 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 457 derived results (checked by 9648 constructive Lean 4.33.0 theorems across 340 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 546-node derivation DAG is explicitly typed as DERIVED (456), OWED (80), or IMAGINED (10), all 9635 theorems across 339 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 547-node derivation DAG is explicitly typed as DERIVED (457), OWED (80), or IMAGINED (10), all 9648 theorems across 340 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 456,
+      "count": 457,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3467,6 +3467,16 @@
       "receipt": "dag/derivations/09_information/der_9109/evidence/lean.json",
       "theorems_checked": 11,
       "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIZeroGate",
+      "source": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "receipt": "dag/derivations/09_information/der_9110/evidence/lean.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
         "propext"
       ]
     }
@@ -38601,6 +38611,56 @@
           "dag/derivations/09_information/der_9109/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9110",
+      "code": "LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E6: exact arbitrary-list EGD zero gate",
+      "statement": "For every finite list of supplied Boolean evaluation triples, the exact source EGD count is zero iff every member is ZDR, including empty lists and repeated occurrences. Source definitions, four matching leaf proofs and the complete root statement/delegation are retained unchanged after LF normalization. The original source induction elaborates with Classical.choice; its original archived bytes and proof text remain preserved, while the active proof of the unchanged statement explicitly reuses current Omega egd_zero_iff_all_zdr through count and quantified-membership adapters. Thirteen Lean declarations are checked: seven axiom-free and six using only propext and Quot.sound. An executable all check is related to the quantified source condition. The cancelling source list has signed sum zero, positive EGD count and fails all-ZDR. Rust independently computes nonzero occurrence counts from exact signed defects and the quantified Boolean condition; actual Lean source/Omega calculations agree on all 37449 ordered lists of lengths zero through five. Eleven corrupted tables and twelve false Lean variants are rejected. The finite numerical census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input, weighted-kernel or complete publication-migration claim is made.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+        "lean_module": "WitnessedDifference.LggrIZeroGate",
+        "receipt_json": "dag/derivations/09_information/der_9110/evidence/lean.json",
+        "lean_theorems": [
+          "source_nonzero",
+          "source_egd_count",
+          "source_all_zdr",
+          "source_zero_gate_from_omega",
+          "egd_false_iff_zdr_true",
+          "egd_true_iff_zdr_false",
+          "egd_count_zero_iff_all_zdr",
+          "cancellation_sample_zero_delta_but_positive_egd",
+          "zero_mean_delta_does_not_force_zero_egd",
+          "E6_egd_zero_iff_all_zdr",
+          "all_zdr_bool_iff",
+          "empty_list_gate",
+          "cancellation_is_not_all_zdr"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_zero_gate.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md",
+          "dag/derivations/09_information/der_9110/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -48905,6 +48965,30 @@
       "to": "DER-9109",
       "kind": "derives",
       "note": "Exact source-to-Omega signed-defect correspondence."
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean evaluator domain and finite lists.",
+      "to": "DER-9110"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing arbitrary-list egd_zero_iff_all_zdr constructive proof.",
+      "to": "DER-9110"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source predicates, source class-count transport and ZDR predicate correspondence.",
+      "to": "DER-9110"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact source signed-sum definition and checked Rust signed-defect implementation.",
+      "to": "DER-9110"
     }
   ],
   "admissions_catalog": {

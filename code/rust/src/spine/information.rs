@@ -45,3 +45,5 @@ pub mod lggr_local_dashboard;
 pub mod lggr_local_quotient;
 
 pub mod lggr_normal_forms;
+
+pub mod lggr_zero_gate;

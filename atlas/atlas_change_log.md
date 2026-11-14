@@ -303,3 +303,7 @@ Added DER-9108 with 31 Lean declarations, retained source proof blocks, inverse 
 ## 2026-11-14 — LGGR I E5 predicate and embedding correspondence
 
 Added DER-9109 with eleven Lean declarations, exact source proof reuse, independent arithmetic/Boolean Rust checks and actual Lean comparison over all eight inputs. Linked the [Atlas](atlas.md), [claim ledger](atlas_claim_ledger.md) and [derivation](../dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md). Previous evidence and the published archive remain unchanged.
+
+## 2026-11-14 — LGGR I E6
+
+Registered [DER-9110](atlas_claim_ledger.md#der-9110): exact arbitrary-list EGD zero gate, explicit constructive replacement of the archived classical induction, count/membership correspondence, Rust comparison, mutations and custody. Historical source and receipts retained; no LGGR deletion or remote-main migration closure.

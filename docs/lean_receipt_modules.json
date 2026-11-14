@@ -3868,6 +3868,18 @@
         "WitnessedDifference.LggrICountGap"
       ],
       "receipt": "dag/derivations/09_information/der_9109/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIZeroGate",
+      "namespace": "WitnessedDifference.LggrIZeroGate.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrICountGap"
+      ],
+      "receipt": "dag/derivations/09_information/der_9110/evidence/lean.json"
     }
   ]
 }

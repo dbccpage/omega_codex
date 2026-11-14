@@ -66,3 +66,6 @@ mod lggr_local_quotient;
 
 #[path = "../../src/spine/information/lggr_normal_forms.rs"]
 mod lggr_normal_forms;
+
+#[path = "../../src/spine/information/lggr_zero_gate.rs"]
+mod lggr_zero_gate;

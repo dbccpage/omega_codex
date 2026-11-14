@@ -1,0 +1,78 @@
+{
+  "schema": "omega_codex.lggr_e6_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "d9e30658ed4e95e1f9037745b79b7f091d1197dc",
+  "status": "SLICE_CHECKED_INTEGRATION_PENDING",
+  "scope": "Complete arbitrary-list E6 iff, including empty lists and repeated occurrences. Exact source definitions, four matching leaf proofs and root delegation retained. One original classical proof is archived unchanged and replaced actively by explicit count and universal-membership transport through current Omega. Numerical evidence is bounded to lengths zero through five; it does not replace the arbitrary-list theorem, establish empirical evaluator adequacy or complete publication migration.",
+  "results": {
+    "lean_census": {
+      "theorems": 13,
+      "axiom_free_theorems": 7,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": false
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9110/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 4,
+      "ordered_lists": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "corrupted_tables_rejected": 11,
+      "actual_lean_execution": true,
+      "record": "dag/derivations/09_information/der_9110/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 12,
+      "original_compiles": true,
+      "receipt": null
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 415
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9110/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [
+    {
+      "check": "Exact-copy source axiom census",
+      "detail": "Original induction compiled but used Classical.choice. Preserve its archived proof and audit; derive the same arbitrary-list statement through current Omega and explicit adapters.",
+      "log": "e6-census.log"
+    },
+    {
+      "check": "DAG prose and Atlas registration",
+      "detail": "Rephrased a technically quantified use of the forbidden word universal without changing the claim, and supplied the exact ledger status/link format required by Atlas validation.",
+      "logs": [
+        "e6-dag-validator.log",
+        "e6-atlas-generate.log"
+      ]
+    }
+  ],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence."
+}

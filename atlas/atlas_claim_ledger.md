@@ -9139,3 +9139,16 @@ For supplied Boolean local and global verdicts, the complete source E5 statement
 - [Derivation](../dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md) and [DAG](../dag/derivation_dag.json).
 - [Lean source](../lean4/WitnessedDifference/LggrINormalForms.lean), [receipt](../dag/derivations/09_information/der_9109/evidence/lean.json), [full types](../dag/derivations/09_information/der_9109/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9109/evidence/source_custody.json).
 - [Rust checks](../code/rust/src/spine/information/lggr_normal_forms.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs), [comparison](../dag/derivations/09_information/der_9109/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9109/evidence/validation.json).
+
+<a id="der-9110"></a>
+
+## DER-9110 · LGGR I E6: exact arbitrary-list EGD zero gate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+For every finite list of supplied Boolean evaluation triples, the exact source EGD count is zero iff every member is ZDR, including empty lists and repeated occurrences. Source definitions, four matching leaf proofs and the complete root statement/delegation are retained unchanged after LF normalization. The original source induction elaborates with Classical.choice; its original archived bytes and proof text remain preserved, while the active proof of the unchanged statement explicitly reuses current Omega egd_zero_iff_all_zdr through count and quantified-membership adapters. Thirteen Lean declarations are checked: seven axiom-free and six using only propext and Quot.sound. An executable all check is related to the quantified source condition. The cancelling source list has signed sum zero, positive EGD count and fails all-ZDR. Rust independently computes nonzero occurrence counts from exact signed defects and the quantified Boolean condition; actual Lean source/Omega calculations agree on all 37449 ordered lists of lengths zero through five. Eleven corrupted tables and twelve false Lean variants are rejected. The finite numerical census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input, weighted-kernel or complete publication-migration claim is made.
+
+- Admission: S0_lean_core_host.
+- [Derivation](../dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md) and [DAG](../dag/derivation_dag.json).
+- [Lean source](../lean4/WitnessedDifference/LggrIZeroGate.lean), [receipt](../dag/derivations/09_information/der_9110/evidence/lean.json), [full types](../dag/derivations/09_information/der_9110/evidence/theorem_types.txt) and [custody](../dag/derivations/09_information/der_9110/evidence/source_custody.json).
+- [Rust checks](../code/rust/src/spine/information/lggr_zero_gate.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs), [comparison](../dag/derivations/09_information/der_9110/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9110/evidence/validation.json).

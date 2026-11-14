@@ -1,0 +1,2 @@
+'E6LegacyProofAudit.egd_count_zero_iff_all_zdr' depends on axioms: [propext, Classical.choice, Quot.sound]
+E6LegacyProofAudit.egd_count_zero_iff_all_zdr (samples : List EvalTriple) : egdCount samples = 0 ↔ allZDR samples

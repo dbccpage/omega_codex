@@ -4211,6 +4211,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy is outside the finite classification.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs."
+    },
+    "DER-9110": {
+      "soundness": "Author review; no independent second review asserted. The complete arbitrary-list iff is retained. One original source proof uses Classical.choice and stays archived; its active proof explicitly reuses the existing Omega constructive theorem with exact count and membership transport.",
+      "prose_vs_code": "Four matching source proofs and the root delegation are unchanged. Thirteen current declarations have seven empty axiom sets and six using propext and Quot.sound. Actual Lean and Rust agree on 37449 bounded list cases; the arbitrary-list theorem is separately derived.",
+      "boundaries_assumptions": "Boolean verdicts, finite occurrence lists, empty-list vacuity and no deduplication. A signed sum of zero does not imply zero EGD. The census does not establish empirical evaluator adequacy.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact list theorem.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21067,6 +21076,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs."
+      ]
+    },
+    "DER-9110": {
+      "id": "DER-9110",
+      "code": "LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E6: exact arbitrary-list EGD zero gate",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 13,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_zero_gate.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs."
       ]
     }
   }
