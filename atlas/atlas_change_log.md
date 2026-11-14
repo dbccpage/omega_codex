@@ -119,6 +119,8 @@ The benchmark review now records the [miniF2F template census and H3 sensitivity
 
 The [LGGR delivery and grading replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-three-arm-delivery-and-grading-replay) checks 840 scripted slots, verifies 280 host grades against the pinned LGGR grader and rejects 14 delivery or grade mutations. The public development corpus and receipt are stored with the derivation.
 
+The [Woland native-intake replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-operation-validation-and-the-v4-intake-gate) corrects the earlier run label, exercises the real Rust term validator through the pinned one-shot FFI, and records the actual v4 gate action after Hella.
+
 ## Woland verdict from the selected recheck
 
 [DER-371](atlas_claim_ledger.md#der-371) connects historical replay selection to the verdict for the effective acceptance. The seven Lean theorems and seven Rust tests have source-bound receipts. The Atlas and ledger cover 539 nodes.

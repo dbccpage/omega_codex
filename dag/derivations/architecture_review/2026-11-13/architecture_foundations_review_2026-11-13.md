@@ -4194,7 +4194,7 @@ print(json.dumps(report,indent=2))
 
 [ran] The dummy private marker was absent from all three requests in the normal and repair fixtures. Deliberately putting it in the public objective made it appear in the positive control. [inferred] This covers the captured request text for these v3 actions. Actual process containment, tool outputs, inter-arm parity and final scoring require separate checks.
 
-[ran] The v4 plan reached operation-binding validation before its build action and returned HOST_BINARY_NOT_FOUND. The v3 replay reached the build action without that binding. [inferred] The v4 preflight must supply the matching native Symbol Game host and record its digest. Preserve its intake and gate decisions when substituting canned provider replies. The Claude Code comparison arms still require their own transport replay. [Native validation call](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/operad_binding.py#L100) [Deterministic intake](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_retinue.py#L168)
+[ran] The operation-bound plan reached validation before its build action and returned HOST_BINARY_NOT_FOUND. The unbound v3 replay reached the build action. The operation-bound fixture also constructed a v3 run because it did not supply a native gate binding. [inferred] The v4 preflight must supply the matching native Symbol Game host and record its digest. Preserve its intake and gate decisions when substituting canned provider replies. The Claude Code comparison arms still require their own transport replay. [Native validation call](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/operad_binding.py#L100) [Deterministic intake](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_retinue.py#L168)
 
 <details>
 <summary>Source-bound replay</summary>
@@ -4385,6 +4385,198 @@ if __name__=="__main__":
 [ran] Recomputed the exact multinomial acceptance probabilities for the primary sign test plus observed margin. With equal marginal planning rates against A and C, write p for either one-comparator pass probability. Without assuming dependence between comparisons, the joint primary pass probability lies between max(0, 2p − 1) and p. At the original alternatives, outward-rounded bounds are 6.19–53.10% for H1, 0–47.46% for H2 and 0–49.20% for H3. At the stronger alternatives above, they are 89.60–94.81%, 94.88–97.45% and 89.74–94.88%, respectively. These bounds cover the primary criterion alone. Adding guards or caps can lower the full endpoint probability.
 
 [inferred] Treat the zero-deterioration guards as observed finite-cohort gates under the current protocol. A population claim of noninferiority would need a specified margin, analysis unit and simultaneous decision rule for the relevant paired outcomes. To plan power for the full endpoint, use held-out data to estimate the joint A/B/C outcome distribution, including the guard metrics, and account for any family clustering. The direction test plus an observed effect margin tests the specified decision rule. Evidence for the population margin requires a confidence bound at that margin.
+
+### Woland operation validation and the v4 intake gate
+
+[read] Run schema is selected by the native gate binding. A bound retinue plan alone leaves a run on v3. The production v4 constructor binds the plan and native gates separately and schedules the native intake batch after Hella. [Run schema](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/run.py#L170) [v4 constructor](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_retinue.py#L111) [Intake transition](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L688)
+
+[ran] The actual v4 constructor with forge organization explicitly disabled admitted Hella's operation through the pinned Python operation validator and one-shot native FFI. The fixture executable called the pinned Rust `operad_runtime::execute` and `omega_operad_theory`, supplying the single-action runtime envelope and framed input digest. The next action was `host_native_gates`, kind `native_gates`, phase `native_intake`. The executable implemented only `workflow_graph` with command `operad`. The v4 gate batch remained pending. [Runtime action](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/port_host.rs#L142) [Rust validator](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operads/src/operad_runtime.rs#L369) [Receipt](evidence/woland_native_intake/receipt.json)
+
+[ran] The operation-bound v3 fixture reached transport and replayed the normal, repair, wrong-scope and intentional exposure controls. The six observed valid native subprocess calls across both exercises carried no sentinel. The wrong input colour returned `BOUNDARY_MISMATCH`. A mutated input digest was refused by the pinned FFI with `HOST_INPUT_BINDING_MISMATCH`. The normal and one-repair scripted replies still rated six and twelve synthetic micro-USD. [FFI digest admission](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operating_system/adapters/rust_host/ffi.py#L716)
+
+[ran] Rust 1.99.0 built the scoped fixture offline and Python 3.13.11 ran the pinned adapters with canned transport bytes. Initial probe assumptions about the run schema, the refusal label and the next action were corrected before the passing run. The receipt binds 43 native source or routing files, 288 Python/resource files and the observed process transcripts. [inferred] The remaining boundary is the full native gate batch, which needs the pinned Symbol Game executable or an explicitly narrowed replay of its admitted gate predicates. Comparing production arms still requires the full host, the vendor request path, isolation checks and host scoring.
+
+For reproduction, run from the previous Woland scratch replay directory with its pinned module loader, prior `replay.py`, and the same public fixture. Export the native source manifest by Git blob into `native-operad-fixture/pinned`, stripping the `omega_engine/crates_rs/` prefix. Build the scratch package with `cargo build --offline --manifest-path native-operad-fixture/Cargo.toml` and invoke `python -I -B replay_native.py PATH_TO_FIXTURE_EXE`. The receipt records the tested lock and executable digests.
+
+<details>
+<summary>Scratch fixture source</summary>
+
+
+```toml
+[package]
+name = "woland_operad_fixture"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+members = ["pinned/omega_operad_theory"]
+
+[workspace.package]
+version = "0.1.0"
+license = "Apache-2.0"
+
+[dependencies]
+omega_operad_theory = { path = "pinned/omega_operad_theory" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+hex = "0.4"
+sha2 = "0.10"
+```
+
+```rust
+use serde_json::{json, Value};
+use std::{env, io, io::Read};
+use sha2::{Digest, Sha256};
+
+#[derive(Debug)]
+pub struct Refusal {
+    pub code: String,
+    pub message: String,
+}
+impl Refusal {
+    pub fn new(code: &str, message: impl Into<String>) -> Self {
+        Self { code: code.into(), message: format!("{code}: {}", message.into()) }
+    }
+}
+#[path = "../pinned/omega_operads/src/operad_runtime.rs"]
+mod operad_runtime;
+
+fn main() {
+    assert_eq!(env::args().skip(1).collect::<Vec<_>>(), ["invoke"]);
+    let mut input = String::new();
+    io::stdin().read_to_string(&mut input).unwrap();
+    let request: Value = serde_json::from_str(&input).unwrap();
+    assert_eq!(request["schema_version"], "omega.symbol-game.runtime-request.v1");
+    assert_eq!(request["action"], "workflow_graph");
+    assert_eq!(request["payload"]["command"], "operad");
+    let payload = serde_json::to_vec(&request["payload"]).unwrap();
+    let domain = b"omega.native.port-input.v1";
+    let mut hash = Sha256::new();
+    hash.update((domain.len() as u32).to_be_bytes());
+    hash.update(domain);
+    hash.update((payload.len() as u64).to_be_bytes());
+    hash.update(payload);
+    let mut digest = hex::encode(hash.finalize());
+    if env::var_os("WOLAND_FIXTURE_WRONG_DIGEST").is_some() {
+        digest = "0".repeat(64);
+    }
+    let (outcome, refusal) = match operad_runtime::execute(&request["payload"]) {
+        Ok(value) => (value, Value::Null),
+        Err(error) => (Value::Null, json!({"code":error.code,"message":error.message})),
+    };
+    println!("{}", json!({"schema_version":"omega.symbol-game.runtime-outcome.v1",
+        "action":"workflow_graph","success":true,"error":null,
+        "result":{"input_digest":digest,"outcome":outcome,"refusal":refusal},
+        "authority_effect":"None"}));
+}
+```
+
+```python
+from collections import Counter
+from pathlib import Path
+import hashlib
+import json
+import os
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import replay as pinned
+
+from omega_engine_operads.skill_operad.resolver import native_runtime
+from omega_engine_operating_system.adapters.rust_host.ffi import RustSymbolGameHost
+from omega_engine_operations.domain.rop.result import Err
+
+binary = Path(sys.argv[1]).resolve(strict=True)
+captures = []
+process_env = {k: os.environ[k] for k in ("SystemRoot", "WINDIR") if k in os.environ}
+variant = {}
+
+def capture(event):
+    request = json.loads(event["stdin_bytes"])
+    response = json.loads(event["stdout_bytes"])
+    assert event["exit_code"] == 0 and event["stderr_bytes"] == b""
+    wire = request["payload"]["wire"]
+    result = response["result"]
+    captures.append({
+        "operation": wire["op"],
+        "request_sha256": hashlib.sha256(event["stdin_bytes"]).hexdigest(),
+        "response_sha256": hashlib.sha256(event["stdout_bytes"]).hexdigest(),
+        "outcome": (result.get("outcome") or {}).get("status"),
+        "refusal": (result.get("refusal") or {}).get("code"),
+        "sentinel": pinned.MARKER.encode() in event["stdin_bytes"] + event["stdout_bytes"],
+    })
+
+def native_host():
+    return RustSymbolGameHost(binary, timeout_seconds=4.0, process_environ=process_env | variant,
+                              process_observer=capture, use_daemon=False)
+
+# Only the binary/transport factory changes. Keep the pinned Python verifier and term checker.
+native_runtime.RustSymbolGameHost = native_host
+
+from omega_engine_woland.infrastructure.teamwork_retinue import create_teamwork_run
+from omega_engine_woland.use_cases.teamwork import TeamworkBrief
+
+def check_v4_cut():
+    os.environ["OMEGA_SYMBOL_GAME_HOST"] = str(binary)
+    run = create_teamwork_run("Decode the frozen development fixture", executor="anthropic",
+        run_id="offline-v4-intake-cut", brief=TeamworkBrief(forge_organization=False, context_profile="bounded-v1"),
+        acceptance_check=pinned.bind_acceptance("offline.fixture", (sys.executable, "-c", "raise SystemExit(0)")))
+    assert run.schema_version == "omega.woland.teamwork.v4"
+    first = pinned.next_action(run)
+    assert first.role_id == "hella" and first.operation_required
+    run = pinned.observe(run, pinned.run_hella_check(first))
+    second = pinned.next_action(run)
+    assert second is not None and second.workflow_version == "omega.woland.teamwork.v4"
+    return {"run_schema":run.schema_version, "plan_schema":run.retinue_plan.schema_version,
+            "passed_role":first.role_id, "next_role":second.role_id,
+            "next_action_kind":second.kind, "next_phase":second.phase, "next_communication":second.communication}
+
+try:
+    from contextlib import redirect_stdout
+    from io import StringIO
+    previous_runs = StringIO()
+    with redirect_stdout(previous_runs):
+        pinned.main()
+    adapter_cases = {name.replace("v4-","operad-bound-v3-"):row
+                     for name,row in json.loads(previous_runs.getvalue()).items()}
+    assert len(adapter_cases) == 8
+    assert all(row["workflow"] == "omega.woland.teamwork.v3" for row in adapter_cases.values())
+    actual_v4_cut = check_v4_cut()
+    assert captures and all(row["outcome"] == "VALID" for row in captures)
+    previous = list(captures)
+    captures.clear()
+    case = next(iter(previous))
+    assert case["operation"].startswith("woland.")
+    from omega_engine_woland.infrastructure.operad_binding import operation_binding
+    binding = operation_binding("hella", "v4", deterministic=True)
+    bad = {"command":"operad", "inventory_json":json.dumps(binding["inventory"], sort_keys=True, separators=(",", ":")),
+           "wire":{"op":"woland.hella", "args":["WrongColour"]}}
+    result = native_host().invoke_runtime("workflow_graph", bad)
+    assert not isinstance(result, Err), result
+    refusal = result.value["result"]["refusal"]["code"]
+    assert refusal == "BOUNDARY_MISMATCH", refusal
+    variant["WOLAND_FIXTURE_WRONG_DIGEST"] = "1"
+    term = {"op":"woland.hella", "args":["State"]}
+    result = native_host().invoke_runtime("workflow_graph", bad | {"wire":term})
+    assert isinstance(result, Err) and result.error.code == "HOST_INPUT_BINDING_MISMATCH", result
+    summary = {
+        "native_subprocesses": len(previous),
+        "actual_v4_cut": actual_v4_cut,
+        "adapter_cases": adapter_cases,
+        "valid_operations": dict(sorted(Counter(row["operation"] for row in previous).items())),
+        "native_transcript_sha256": hashlib.sha256(json.dumps(previous, sort_keys=True, separators=(",", ":")).encode()).hexdigest(),
+        "native_private_markers": sum(row["sentinel"] for row in previous),
+        "bad_colour_refusal": refusal,
+        "bad_digest_refusal": result.error.code,
+        "native_binary_sha256": hashlib.sha256(binary.read_bytes()).hexdigest(),
+        "transport":"pinned Python one-shot v1 adapter with test-owned narrow native executable",
+    }
+    print(json.dumps(summary,indent=2))
+    Path("v4-native-events.json").write_text(json.dumps(previous+captures, indent=2), encoding="utf-8")
+finally:
+    Path("v4-modules-read.json").write_text(json.dumps(pinned.read_files,sort_keys=True,indent=2), encoding="utf-8")
+```
+
+</details>
 
 ### miniF2F statement grouping and H3 sensitivity
 
@@ -4806,7 +4998,7 @@ run_cmd do
 
 - [ran] The [RSI and Bell custody comparison](#rsi-and-bell-package-custody) checked six relocated trees and replayed eight Lean declarations and 17 Python tests in the Institutions paper.
 
-- [ran] The [Woland transport replay](#woland-offline-transport-replay) covered four v3 controls through the public executor and accounted gateway. It recorded the v4 native intake refusal.
+- [ran] The [Woland transport replay](#woland-offline-transport-replay) covered four v3 controls through the public executor and accounted gateway. The operation-bound v3 fixture recorded an unavailable host. The [native-intake follow-up](#woland-operation-validation-and-the-v4-intake-gate) corrected the run label and reached the actual v4 intake gate with a narrow executable.
 
 - [ran] The [adapter admission preflight](#benchmark-adapter-cost-and-checker-boundaries) exercised two source budget boundaries, the configured checker child and vendor CLI help. Cross-arm adapter and isolation integration remain open.
 

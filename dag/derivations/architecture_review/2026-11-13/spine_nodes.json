@@ -24767,6 +24767,14 @@
           "'historicalMarginHeadroom' does not depend on any axioms"
         ]
       },
+      "woland_native_intake_replay": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "receipt": "dag/derivations/architecture_review/2026-11-13/evidence/woland_native_intake/receipt.json",
+        "sha256": "8b18bf3ab32bf2cf808641b966dcfbee78eee675190ffb14a817f3ae01063bcb",
+        "v4_next_action": "host_native_gates/native_intake",
+        "linked_predecessor": "woland_transport_replay"
+      },
       "woland_transport_replay": {
         "status": "VERIFIED_FINITE",
         "evidence_tag": "ran",

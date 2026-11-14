@@ -22,6 +22,8 @@ The source review classifies all 3,360 indexed cross-language candidate blob pai
 
 [The LGGR delivery and grading replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-three-arm-delivery-and-grading-replay) records one finite executable checkpoint under ARCH-REVIEW-2026-11-13. The DAG binds the public development corpus, replay receipt and Rust source by SHA-256. The report links the pinned LGGR reference grader. The replay adds no Lean theorem or axiom dependency.
 
+[The Woland native-intake replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-operation-validation-and-the-v4-intake-gate) adds a finite host-path observation under ARCH-REVIEW-2026-11-13. The gate batch and full host remain open. The observation adds no Lean theorem or axiom dependency.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
