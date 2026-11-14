@@ -1,0 +1,158 @@
+//! Statement mutations across Wave-1 and Wave-2 Lean modules (`NumberTheory.FermatPrimes`,
+//! `WitnessedDifference.IncrementalF2Repair`, and `OmegaCodex.WitnessedPackageComposition`).
+//!
+//! `wave1_wave2_mutation_anchors` needs no Lean toolchain and always runs; the compiling
+//! checks run when `OMEGA_TEST_LEAN_MUTATIONS=1` and prebuild all three Lean target modules once
+//! via a shared `std::sync::Once` helper (`Harness::prebuild` is set to `None` on each harness).
+
+use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
+use codex_check_common::repo_root;
+use std::process::{Command, Stdio};
+use std::sync::Once;
+
+static WAVE_PREBUILD: Once = Once::new();
+
+fn ensure_wave_prebuild() {
+    WAVE_PREBUILD.call_once(|| {
+        let targets = [
+            "NumberTheory.FermatPrimes",
+            "WitnessedDifference.IncrementalF2Repair",
+            "OmegaCodex.WitnessedPackageComposition",
+        ];
+        let status = Command::new("lake")
+            .arg("build")
+            .args(targets)
+            .current_dir(repo_root())
+            .stdout(Stdio::null())
+            .status()
+            .unwrap_or_else(|e| panic!("cannot run lake: {e}"));
+        assert!(status.success(), "lake build {targets:?} failed");
+    });
+}
+
+const FERMAT_HARNESS: Harness = Harness::new(
+    "lean4/NumberTheory/FermatPrimes.lean",
+    "Wave2FermatPrimesMutant.lean",
+);
+
+const REPAIR_HARNESS: Harness = Harness::new(
+    "lean4/WitnessedDifference/IncrementalF2Repair.lean",
+    "Wave2IncrementalF2RepairMutant.lean",
+);
+
+const PACKAGE_HARNESS: Harness = Harness::new(
+    "lean4/OmegaCodex/WitnessedPackageComposition.lean",
+    "Wave2WitnessedPackageCompositionMutant.lean",
+);
+
+const FERMAT_MUTATIONS: &[Mutation] = &[
+    (
+        "F1_pepin_iff_drop_n_ge_1",
+        "theorem pepin_iff {n : Nat} (hn : 1 ≤ n) :\n    isPrime (fermatNum n) ↔ 3 ^ ((fermatNum n - 1) / 2) % fermatNum n = fermatNum n - 1 :=\n",
+        "theorem pepin_iff {n : Nat} :\n    isPrime (fermatNum n) ↔ 3 ^ ((fermatNum n - 1) / 2) % fermatNum n = fermatNum n - 1 :=\n",
+    ),
+    (
+        "F2_pepin_fermat_1_wrong_remainder",
+        "theorem pepin_fermat_1 :\n    3 ^ ((fermatNum 1 - 1) / 2) % fermatNum 1 = fermatNum 1 - 1 :=\n",
+        "theorem pepin_fermat_1 :\n    3 ^ ((fermatNum 1 - 1) / 2) % fermatNum 1 = fermatNum 1 - 2 :=\n",
+    ),
+    (
+        "F3_pepin_necessary_remainder_one",
+        "theorem pepin_necessary {n : Nat} (hn : 1 ≤ n) (hp : isPrime (fermatNum n)) :\n    3 ^ ((fermatNum n - 1) / 2) % fermatNum n = fermatNum n - 1 := by\n",
+        "theorem pepin_necessary {n : Nat} (hn : 1 ≤ n) (hp : isPrime (fermatNum n)) :\n    3 ^ ((fermatNum n - 1) / 2) % fermatNum n = 1 := by\n",
+    ),
+];
+
+const REPAIR_MUTATIONS: &[Mutation] = &[
+    (
+        "I1_coupled_wrong_adjoint_indices",
+        "theorem coupled_colAdd_rowAdd_mul {nC nE nV : Nat}\n    (D1 : F2Mat nC nE) (D0 : F2Mat nE nV) (dst src : Fin nE) (hne : dst ≠ src) :\n    matMul (colAdd D1 src dst) (rowAdd D0 dst src) = matMul D1 D0 := by\n",
+        "theorem coupled_colAdd_rowAdd_mul {nC nE nV : Nat}\n    (D1 : F2Mat nC nE) (D0 : F2Mat nE nV) (dst src : Fin nE) (hne : dst ≠ src) :\n    matMul (colAdd D1 dst src) (rowAdd D0 dst src) = matMul D1 D0 := by\n",
+    ),
+    (
+        "I2_uncoupled_diamond_claims_chainLaw",
+        "theorem uncoupled_diamond_breaks_chainLaw :\n    ¬ ChainLaw diamondD1 (rowAdd diamondD0 0 3) := by decide\n",
+        "theorem uncoupled_diamond_breaks_chainLaw :\n    ChainLaw diamondD1 (rowAdd diamondD0 0 3) := by decide\n",
+    ),
+    (
+        "I3_coupled_cocycle_wrong_bit_order",
+        "theorem coupled_cocycle_transport {nC nE : Nat}\n    (D1 : F2Mat nC nE) (z : F2Vec nE) (dst src : Fin nE) (hne : dst ≠ src) :\n    matVec (colAdd D1 src dst) (vecAddBit z dst src) = matVec D1 z := by\n",
+        "theorem coupled_cocycle_transport {nC nE : Nat}\n    (D1 : F2Mat nC nE) (z : F2Vec nE) (dst src : Fin nE) (hne : dst ≠ src) :\n    matVec (colAdd D1 src dst) (vecAddBit z src dst) = matVec D1 z := by\n",
+    ),
+];
+
+const PACKAGE_MUTATIONS: &[Mutation] = &[
+    (
+        "W1_pentachoron_strict_optimal_false",
+        "theorem pentachoron_certificate_optimal (gamma : Fin 5 → Int) :\n    pentachoronSystem.primalObjective pentachoronCertificate.gammaStar ≤\n      pentachoronSystem.primalObjective gamma :=\n",
+        "theorem pentachoron_certificate_optimal (gamma : Fin 5 → Int) :\n    pentachoronSystem.primalObjective pentachoronCertificate.gammaStar <\n      pentachoronSystem.primalObjective gamma :=\n",
+    ),
+    (
+        "W2_pentachoron_zero_gauge_reversed",
+        "theorem pentachoron_zero_gauge_suboptimal :\n    pentachoronShiftedSystem.primalObjective pentachoronGaugeStar <\n      pentachoronShiftedSystem.primalObjective (fun _ => 0) := by\n",
+        "theorem pentachoron_zero_gauge_suboptimal :\n    pentachoronShiftedSystem.primalObjective pentachoronGaugeStar >\n      pentachoronShiftedSystem.primalObjective (fun _ => 0) := by\n",
+    ),
+    (
+        "W3_count_5_6_below_threshold",
+        "theorem count_5_4_and_5_6 :\n    circuitCount 5 4 = 25401600 ∧ ¬ circuitCount 5 6 < 2 ^ 2 ^ 5 :=\n",
+        "theorem count_5_4_and_5_6 :\n    circuitCount 5 4 = 25401600 ∧ circuitCount 5 6 < 2 ^ 2 ^ 5 :=\n",
+    ),
+    (
+        "W4_five_input_bound_pushed_to_6",
+        "theorem five_input_fn_needs_six :\n    ∃ f : (Fin 5 → Bool) → Bool, ∀ s' c, s' ≤ 5 → WF 5 s' c →\n      ∃ x : Fin 5 → Bool, eval c x ≠ f x := by\n",
+        "theorem five_input_fn_needs_six :\n    ∃ f : (Fin 5 → Bool) → Bool, ∀ s' c, s' ≤ 6 → WF 5 s' c →\n      ∃ x : Fin 5 → Bool, eval c x ≠ f x := by\n",
+    ),
+];
+
+#[test]
+fn wave1_wave2_mutation_anchors() {
+    assert!(FERMAT_HARNESS.prebuild.is_none());
+    assert!(REPAIR_HARNESS.prebuild.is_none());
+    assert!(PACKAGE_HARNESS.prebuild.is_none());
+    assert!(FERMAT_MUTATIONS.len() >= 2);
+    assert!(REPAIR_MUTATIONS.len() >= 2);
+    assert!(PACKAGE_MUTATIONS.len() >= 2);
+    assert!(FERMAT_MUTATIONS.len() + REPAIR_MUTATIONS.len() + PACKAGE_MUTATIONS.len() >= 6);
+
+    FERMAT_HARNESS.assert_table_well_formed(FERMAT_MUTATIONS);
+    REPAIR_HARNESS.assert_table_well_formed(REPAIR_MUTATIONS);
+    PACKAGE_HARNESS.assert_table_well_formed(PACKAGE_MUTATIONS);
+}
+
+#[test]
+fn wave1_wave2_originals_compile() {
+    if !gate_on("wave1_wave2_originals_compile") {
+        return;
+    }
+    ensure_wave_prebuild();
+    FERMAT_HARNESS.assert_original_compiles();
+    REPAIR_HARNESS.assert_original_compiles();
+    PACKAGE_HARNESS.assert_original_compiles();
+}
+
+#[test]
+fn fermat_primes_mutations_fail_to_compile() {
+    if !gate_on("fermat_primes_mutations_fail_to_compile") {
+        return;
+    }
+    ensure_wave_prebuild();
+    FERMAT_HARNESS.assert_mutations_fail(FERMAT_MUTATIONS);
+}
+
+#[test]
+fn incremental_f2_repair_mutations_fail_to_compile() {
+    if !gate_on("incremental_f2_repair_mutations_fail_to_compile") {
+        return;
+    }
+    ensure_wave_prebuild();
+    REPAIR_HARNESS.assert_mutations_fail(REPAIR_MUTATIONS);
+}
+
+#[test]
+fn witnessed_package_composition_mutations_fail_to_compile() {
+    if !gate_on("witnessed_package_composition_mutations_fail_to_compile") {
+        return;
+    }
+    ensure_wave_prebuild();
+    PACKAGE_HARNESS.assert_mutations_fail(PACKAGE_MUTATIONS);
+}

@@ -1,5 +1,7 @@
 import OmegaCodex.Presentation
 import Computation.ReachCertificate
+import ProjectionObstruction.DualWitness.GeneralCertificate
+import Computation.CircuitCounting
 
 /-!
 # Witnessed Package Composition and Additive Certificate Cost (HYP-A-M2 / OWE-M2)
@@ -411,6 +413,284 @@ theorem fin_package_transport_obstruction
   let w : DistinguishingWitness p q := DistinguishingWitness.transport pkgP pkgQ ⟨word, hne⟩
   exact ⟨w.refutes_same, word, hover, hlt, w.separates⟩
 
+/-! ### Part 6: Non-Unit L1 Dual Witness on the Pentachoron K5 (HYP-A-M1) -/
+
+open ProjectionObstruction.DualWitness
+
+/-- Ordered edges of the complete graph `K₅` (5 vertices, 10 oriented edges `(u, v)` with `u < v`). -/
+def pentachoronEdges : Fin 10 → Fin 5 × Fin 5
+  | ⟨0, _⟩ => (⟨0, by decide⟩, ⟨1, by decide⟩)
+  | ⟨1, _⟩ => (⟨0, by decide⟩, ⟨2, by decide⟩)
+  | ⟨2, _⟩ => (⟨0, by decide⟩, ⟨3, by decide⟩)
+  | ⟨3, _⟩ => (⟨0, by decide⟩, ⟨4, by decide⟩)
+  | ⟨4, _⟩ => (⟨1, by decide⟩, ⟨2, by decide⟩)
+  | ⟨5, _⟩ => (⟨1, by decide⟩, ⟨3, by decide⟩)
+  | ⟨6, _⟩ => (⟨1, by decide⟩, ⟨4, by decide⟩)
+  | ⟨7, _⟩ => (⟨2, by decide⟩, ⟨3, by decide⟩)
+  | ⟨8, _⟩ => (⟨2, by decide⟩, ⟨4, by decide⟩)
+  | ⟨9, _⟩ => (⟨3, by decide⟩, ⟨4, by decide⟩)
+
+/-- Discrete coboundary operator `(d₀ γ)(u, v) = γ(v) - γ(u)` on `K₅`. -/
+def pentachoronCoboundary (gamma : Fin 5 → Int) (e : Fin 10) : Int :=
+  let (u, v) := pentachoronEdges e
+  gamma v - gamma u
+
+/-- Non-unit positive edge weights on `K₅`: `(2, 3, 1, 4, 2, 2, 3, 2, 1, 1)`. -/
+def pentachoronWeights : Fin 10 → Nat
+  | ⟨0, _⟩ => 2
+  | ⟨1, _⟩ => 3
+  | ⟨2, _⟩ => 1
+  | ⟨3, _⟩ => 4
+  | ⟨4, _⟩ => 2
+  | ⟨5, _⟩ => 2
+  | ⟨6, _⟩ => 3
+  | ⟨7, _⟩ => 2
+  | ⟨8, _⟩ => 1
+  | ⟨9, _⟩ => 1
+
+/-- Frustrated defect curvature on `K₅`: `(2, -4, 3, 0, 1, 0, 0, 0, -2, 2)`. -/
+def pentachoronCurvature : Fin 10 → Int
+  | ⟨0, _⟩ => 2
+  | ⟨1, _⟩ => -4
+  | ⟨2, _⟩ => 3
+  | ⟨3, _⟩ => 0
+  | ⟨4, _⟩ => 1
+  | ⟨5, _⟩ => 0
+  | ⟨6, _⟩ => 0
+  | ⟨7, _⟩ => 0
+  | ⟨8, _⟩ => -2
+  | ⟨9, _⟩ => 2
+
+/-- Non-unit weighted L1 discrete linear system on `K₅`. -/
+def pentachoronSystem : DiscreteLinearSystem 10 5 where
+  applyM := pentachoronCoboundary
+  curvatureK := pentachoronCurvature
+  weights := pentachoronWeights
+
+/-- Cycle cocycle `Y = 2*(0→1→2→0) + (0→3→4→2→0)` on `K₅`: `(2, -3, 1, 0, 2, 0, 0, 0, -1, 1)`. -/
+def pentachoronCocycle : Fin 10 → Int
+  | ⟨0, _⟩ => 2
+  | ⟨1, _⟩ => -3
+  | ⟨2, _⟩ => 1
+  | ⟨3, _⟩ => 0
+  | ⟨4, _⟩ => 2
+  | ⟨5, _⟩ => 0
+  | ⟨6, _⟩ => 0
+  | ⟨7, _⟩ => 0
+  | ⟨8, _⟩ => -1
+  | ⟨9, _⟩ => 1
+
+theorem pentachoronCocycle_box :
+    ∀ e : Fin 10, Int.natAbs (pentachoronCocycle e) ≤ pentachoronSystem.weights e := by
+  decide
+
+theorem pentachoronCocycle_is_cocycle (gamma : Fin 5 → Int) :
+    dotProduct pentachoronCocycle (pentachoronSystem.applyM gamma) = 0 := by
+  simp [dotProduct, finSum, pentachoronSystem, pentachoronCoboundary, pentachoronEdges,
+    pentachoronCocycle]
+  omega
+
+/-- Dual-witness certificate for `pentachoronSystem` constructed via `ofBoxCocycle` at `γ* = 0`. -/
+def pentachoronCertificate : DualWitnessCertificateCore pentachoronSystem :=
+  DualWitnessCertificateCore.ofBoxCocycle pentachoronSystem
+    (fun _ => 0)
+    pentachoronCocycle
+    pentachoronCocycle_box
+    pentachoronCocycle_is_cocycle
+    (by decide)
+
+theorem pentachoron_certificate_optimal (gamma : Fin 5 → Int) :
+    pentachoronSystem.primalObjective pentachoronCertificate.gammaStar ≤
+      pentachoronSystem.primalObjective gamma :=
+  ofBoxCocycle_optimal pentachoronSystem
+    (fun _ => 0)
+    pentachoronCocycle
+    pentachoronCocycle_box
+    pentachoronCocycle_is_cocycle
+    (by decide)
+    gamma
+
+/-- Non-zero target gauge `(0, 2, -1, 3, -2)` on `K₅`. -/
+def pentachoronGaugeStar : Fin 5 → Int
+  | ⟨0, _⟩ => 0
+  | ⟨1, _⟩ => 2
+  | ⟨2, _⟩ => -1
+  | ⟨3, _⟩ => 3
+  | ⟨4, _⟩ => -2
+
+/-- Gauge-shifted `K₅` system whose optimal gauge is non-zero `pentachoronGaugeStar`. -/
+def pentachoronShiftedSystem : DiscreteLinearSystem 10 5 where
+  applyM := pentachoronCoboundary
+  curvatureK := fun e => pentachoronCurvature e + pentachoronCoboundary pentachoronGaugeStar e
+  weights := pentachoronWeights
+
+theorem pentachoronShifted_residual_eq (e : Fin 10) :
+    pentachoronShiftedSystem.residual pentachoronGaugeStar e = pentachoronCurvature e := by
+  simp [DiscreteLinearSystem.residual, pentachoronShiftedSystem]
+
+theorem pentachoron_shifted_cocycle (gamma : Fin 5 → Int) :
+    dotProduct pentachoronCocycle (pentachoronShiftedSystem.applyM gamma) = 0 :=
+  pentachoronCocycle_is_cocycle gamma
+
+def pentachoronShiftedCertificate : DualWitnessCertificateCore pentachoronShiftedSystem :=
+  DualWitnessCertificateCore.ofBoxCocycle pentachoronShiftedSystem
+    pentachoronGaugeStar
+    pentachoronCocycle
+    pentachoronCocycle_box
+    pentachoron_shifted_cocycle
+    (by decide)
+
+theorem pentachoron_shifted_certificate_optimal (gamma : Fin 5 → Int) :
+    pentachoronShiftedSystem.primalObjective pentachoronGaugeStar ≤
+      pentachoronShiftedSystem.primalObjective gamma :=
+  ofBoxCocycle_optimal pentachoronShiftedSystem
+    pentachoronGaugeStar
+    pentachoronCocycle
+    pentachoronCocycle_box
+    pentachoron_shifted_cocycle
+    (by decide)
+    gamma
+
+theorem pentachoron_zero_gauge_suboptimal :
+    pentachoronShiftedSystem.primalObjective pentachoronGaugeStar <
+      pentachoronShiftedSystem.primalObjective (fun _ => 0) := by
+  decide
+
+/-- Bottleneck weights shrinking edge `e₀ = (0, 1)` capacity from `2` to `1`. -/
+def pentachoronBottleneckWeights : Fin 10 → Nat
+  | ⟨0, _⟩ => 1
+  | e => pentachoronWeights e
+
+/-- Bottleneck `K₅` system sharing curvature `pentachoronCurvature` with tighter weight on `e₀`. -/
+def pentachoronBottleneckSystem : DiscreteLinearSystem 10 5 where
+  applyM := pentachoronCoboundary
+  curvatureK := pentachoronCurvature
+  weights := pentachoronBottleneckWeights
+
+theorem pentachoron_bottleneck_breaks_naive_cocycle :
+    ¬ (∀ e : Fin 10, Int.natAbs (pentachoronCocycle e) ≤ pentachoronBottleneckSystem.weights e) := by
+  intro h
+  have h0 := h ⟨0, by decide⟩
+  revert h0
+  decide
+
+/-- Rerouted cocycle `(1, -3, 1, 1, 2, 0, -1, 0, -1, 1)` shifting 1 unit onto path `0 → 4 → 1`. -/
+def pentachoronReroutedCocycle : Fin 10 → Int
+  | ⟨0, _⟩ => 1
+  | ⟨1, _⟩ => -3
+  | ⟨2, _⟩ => 1
+  | ⟨3, _⟩ => 1
+  | ⟨4, _⟩ => 2
+  | ⟨5, _⟩ => 0
+  | ⟨6, _⟩ => -1
+  | ⟨7, _⟩ => 0
+  | ⟨8, _⟩ => -1
+  | ⟨9, _⟩ => 1
+
+theorem pentachoronReroutedCocycle_box :
+    ∀ e : Fin 10,
+      Int.natAbs (pentachoronReroutedCocycle e) ≤ pentachoronBottleneckSystem.weights e := by
+  decide
+
+theorem pentachoronReroutedCocycle_is_cocycle (gamma : Fin 5 → Int) :
+    dotProduct pentachoronReroutedCocycle (pentachoronBottleneckSystem.applyM gamma) = 0 := by
+  simp [dotProduct, finSum, pentachoronBottleneckSystem, pentachoronCoboundary,
+    pentachoronEdges, pentachoronReroutedCocycle]
+  omega
+
+def pentachoronReroutedCertificate :
+    DualWitnessCertificateCore pentachoronBottleneckSystem :=
+  DualWitnessCertificateCore.ofBoxCocycle pentachoronBottleneckSystem
+    (fun _ => 0)
+    pentachoronReroutedCocycle
+    pentachoronReroutedCocycle_box
+    pentachoronReroutedCocycle_is_cocycle
+    (by decide)
+
+theorem pentachoron_rerouted_certificate_optimal (gamma : Fin 5 → Int) :
+    pentachoronBottleneckSystem.primalObjective pentachoronReroutedCertificate.gammaStar ≤
+      pentachoronBottleneckSystem.primalObjective gamma :=
+  ofBoxCocycle_optimal pentachoronBottleneckSystem
+    (fun _ => 0)
+    pentachoronReroutedCocycle
+    pentachoronReroutedCocycle_box
+    pentachoronReroutedCocycle_is_cocycle
+    (by decide)
+    gamma
+
+/-! ### Part 7: 5-Input Circuit Counting Lower Bound and Package Obstruction (HYP-A-M3) -/
+
+open OmegaCodex.Computation.CircuitCounting
+
+/-- Exact circuit count at `n = 5, s = 4` (`25401600`, note `5^2 * 6^2 * 7^2 * 8^2 * 9`),
+    and counting failure at `n = 5, s = 6` (`251475840000 ≥ 2^32`). -/
+theorem count_5_4_and_5_6 :
+    circuitCount 5 4 = 25401600 ∧ ¬ circuitCount 5 6 < 2 ^ 2 ^ 5 :=
+  ⟨rfl, by decide⟩
+
+/-- Constructive 5-input Boolean function separation against all `≤ 5`-gate 2-input NAND
+    circuits, built directly from `OmegaCodex.Computation.CircuitCounting.five_input_needs_six`
+    (`propext`, `Quot.sound` only). -/
+theorem five_input_fn_needs_six :
+    ∃ f : (Fin 5 → Bool) → Bool, ∀ s' c, s' ≤ 5 → WF 5 s' c →
+      ∃ x : Fin 5 → Bool, eval c x ≠ f x := by
+  obtain ⟨t, ht, hno⟩ := OmegaCodex.Computation.CircuitCounting.five_input_needs_six
+  have htl : t.length = (bitLists 5).length := by
+    rw [length_bitLists]
+    exact (mem_bitLists _ t).1 ht
+  refine ⟨fun x => lookupD (bitLists 5) t (List.ofFn x), fun s' c hs hwf => ?_⟩
+  by_cases hex : ∃ l, l ∈ bitLists 5 ∧ evalL c l ≠ lookupD (bitLists 5) t l
+  · obtain ⟨l, hl, hne⟩ := hex
+    have hlen := (mem_bitLists 5 l).1 hl
+    refine ⟨fun i => l[i.val]'(Nat.lt_of_lt_of_eq i.isLt hlen.symm), ?_⟩
+    simp only [eval, ofFn_of_length l 5 hlen]
+    exact hne
+  · exfalso
+    apply hno s' c hs hwf
+    rw [← map_lookupD (bitLists 5) t (nodup_bitLists 5) htl]
+    apply List.map_congr_left
+    intro l hl
+    apply Decidable.byContradiction
+    intro hne
+    exact hex ⟨l, hl, hne⟩
+
+/-- One-step pointed presentation evaluating a Boolean function `f : (Fin n → Bool) → Bool`
+    on any singleton context `[x]`. -/
+def boolFnPointed {n : Nat} (f : (Fin n → Bool) → Bool) :
+    Pointed.{0, 0, 0} (Fin n → Bool) Bool where
+  pres := {
+    State := Bool
+    act := fun x _ => f x
+    observe := id
+  }
+  start := false
+
+theorem boolFnPointed_emission_singleton {n : Nat} (f : (Fin n → Bool) → Bool)
+    (x : Fin n → Bool) :
+    (boolFnPointed f).emission [x] = f x :=
+  rfl
+
+/-- Transport of the 5-input `≤ 5`-gate circuit separation along witnessed compression packages
+    into any pair of pointed presentations `(p, q)`. -/
+theorem five_input_package_obstruction :
+    ∃ f : (Fin 5 → Bool) → Bool,
+      ∀ (s' : Nat) (c : Circuit), s' ≤ 5 → WF 5 s' c →
+        ∀ {Adm Eff : Type}
+          (p : Pointed.{0, 0, 0} (Fin 5 → Bool) Bool)
+          (q : Pointed.{0, 0, 0} (Fin 5 → Bool) Bool),
+          WitnessedPackage Adm Eff p (boolFnPointed f) →
+          WitnessedPackage Adm Eff q (boolFnPointed (fun x : Fin 5 → Bool => eval c x)) →
+          ¬ Same p q ∧ ∃ x : Fin 5 → Bool, p.emission [x] ≠ q.emission [x] := by
+  obtain ⟨f, hf⟩ := five_input_fn_needs_six
+  refine ⟨f, fun s' c hs hwf Adm Eff p q pkgP pkgQ => ?_⟩
+  obtain ⟨x, hne⟩ := hf s' c hs hwf
+  have hsep : (boolFnPointed f).emission [x] ≠
+      (boolFnPointed (fun y : Fin 5 → Bool => eval c y)).emission [x] := by
+    rw [boolFnPointed_emission_singleton, boolFnPointed_emission_singleton]
+    exact fun h => hne h.symm
+  let w : DistinguishingWitness p q := DistinguishingWitness.transport pkgP pkgQ ⟨[x], hsep⟩
+  exact ⟨w.refutes_same, x, w.separates⟩
+
 end OmegaCodex.WitnessedPackageComposition
 
 #print axioms OmegaCodex.WitnessedPackageComposition.WitnessedPackage.same
@@ -428,3 +708,18 @@ end OmegaCodex.WitnessedPackageComposition
 #print axioms OmegaCodex.WitnessedPackageComposition.transport_via_packages
 #print axioms OmegaCodex.WitnessedPackageComposition.obstruction_of_decideSame_false
 #print axioms OmegaCodex.WitnessedPackageComposition.fin_package_transport_obstruction
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoronCocycle_box
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoronCocycle_is_cocycle
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoron_certificate_optimal
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoronShifted_residual_eq
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoron_shifted_cocycle
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoron_shifted_certificate_optimal
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoron_zero_gauge_suboptimal
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoron_bottleneck_breaks_naive_cocycle
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoronReroutedCocycle_box
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoronReroutedCocycle_is_cocycle
+#print axioms OmegaCodex.WitnessedPackageComposition.pentachoron_rerouted_certificate_optimal
+#print axioms OmegaCodex.WitnessedPackageComposition.count_5_4_and_5_6
+#print axioms OmegaCodex.WitnessedPackageComposition.five_input_fn_needs_six
+#print axioms OmegaCodex.WitnessedPackageComposition.boolFnPointed_emission_singleton
+#print axioms OmegaCodex.WitnessedPackageComposition.five_input_package_obstruction

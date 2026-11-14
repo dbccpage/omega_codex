@@ -50,6 +50,31 @@ fn bench_behavioral_quotient_quick_json_passes() {
         r128["depth1_classes"].as_u64().unwrap() < r128["true_classes"].as_u64().unwrap(),
         "expected depth-1 aliasing to strictly under-separate vs true behavioral quotient at N=128"
     );
+
+    let hc = &parsed["hopcroft_comparison"];
+    assert_eq!(hc["all_zero_alloc"].as_bool(), Some(true));
+    assert_eq!(hc["all_oracle_matched"].as_bool(), Some(true));
+    assert!(hc["family_b_hopcroft_crossover_n"].as_u64().is_some());
+    for fam in ["aliased_bursty_k16", "deep_chain_splitter"] {
+        let rows = hc[fam].as_array().expect("hopcroft family array");
+        assert_eq!(rows.len(), 4);
+        for row in rows {
+            assert_eq!(row["radix_allocs"].as_u64(), Some(0));
+            assert_eq!(row["hopcroft_allocs"].as_u64(), Some(0));
+            assert_eq!(row["oracle_matched"].as_bool(), Some(true));
+            assert_eq!(row["c"].as_u64(), Some(8));
+        }
+    }
+    let fb_128 = hc["deep_chain_splitter"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|r| r["n"].as_u64() == Some(128))
+        .expect("Family B N=128");
+    assert!(
+        fb_128["hopcroft_ops"].as_u64().unwrap() * 5 < fb_128["radix_ops"].as_u64().unwrap(),
+        "Family B N=128 expected hopcroft_ops*5 < radix_ops"
+    );
 }
 
 #[test]
@@ -71,6 +96,55 @@ fn bench_behavioral_quotient_full_grid_json_passes() {
     assert_eq!(parsed["summary"]["all_controls_passed"].as_bool(), Some(true));
     assert_eq!(parsed["summary"]["all_zero_alloc"].as_bool(), Some(true));
     assert_eq!(parsed["summary"]["all_oracle_matched"].as_bool(), Some(true));
+
+    let hc = &parsed["hopcroft_comparison"];
+    assert_eq!(hc["all_zero_alloc"].as_bool(), Some(true));
+    assert_eq!(hc["all_oracle_matched"].as_bool(), Some(true));
+    for fam in ["aliased_bursty_k16", "deep_chain_splitter"] {
+        let rows = hc[fam].as_array().expect("hopcroft family array");
+        assert_eq!(rows.len(), 7);
+        for row in rows {
+            assert_eq!(row["radix_allocs"].as_u64(), Some(0));
+            assert_eq!(row["hopcroft_allocs"].as_u64(), Some(0));
+            assert_eq!(row["oracle_matched"].as_bool(), Some(true));
+        }
+    }
+    let fb = hc["deep_chain_splitter"].as_array().unwrap();
+    for target_n in [512u64, 1024u64] {
+        let row = fb
+            .iter()
+            .find(|r| r["n"].as_u64() == Some(target_n))
+            .expect("target N row");
+        let hop = row["hopcroft_ops"].as_u64().unwrap();
+        let rad = row["radix_ops"].as_u64().unwrap();
+        assert!(
+            hop * 5 < rad,
+            "Family B N={target_n}: expected hopcroft_ops*5 ({}) < radix_ops ({rad})",
+            hop * 5
+        );
+    }
+}
+
+#[test]
+fn committed_hyp_b1_report_json_satisfies_hopcroft_invariants() {
+    let path = workspace_root().join("research/benchmarks/2026-11-14_hyp_b1_quotient/report.json");
+    let raw = std::fs::read_to_string(&path).expect("read research/benchmarks/2026-11-14_hyp_b1_quotient/report.json");
+    let parsed: Value = serde_json::from_str(&raw).expect("parse committed HYP-B1 report.json");
+    assert_eq!(parsed["ok"].as_bool(), Some(true));
+    assert_eq!(parsed["summary"]["all_zero_alloc"].as_bool(), Some(true));
+    assert_eq!(parsed["summary"]["all_oracle_matched"].as_bool(), Some(true));
+    let hc = &parsed["hopcroft_comparison"];
+    assert_eq!(hc["all_zero_alloc"].as_bool(), Some(true));
+    assert_eq!(hc["all_oracle_matched"].as_bool(), Some(true));
+    let fb = hc["deep_chain_splitter"].as_array().unwrap();
+    assert_eq!(fb.len(), 7);
+    for target_n in [512u64, 1024u64] {
+        let row = fb
+            .iter()
+            .find(|r| r["n"].as_u64() == Some(target_n))
+            .expect("target N row in committed report.json");
+        assert!(row["hopcroft_ops"].as_u64().unwrap() * 5 < row["radix_ops"].as_u64().unwrap());
+    }
 }
 
 #[test]
@@ -212,6 +286,8 @@ fn watched_hyp_b1_report_and_witnessed_package_composition_lean_anchors() {
     for required in [
         "import OmegaCodex.Presentation",
         "import Computation.ReachCertificate",
+        "import ProjectionObstruction.DualWitness.GeneralCertificate",
+        "import Computation.CircuitCounting",
         "structure WitnessedPackage",
         "def compose",
         "theorem compose_preserves_same",
@@ -227,10 +303,163 @@ fn watched_hyp_b1_report_and_witnessed_package_composition_lean_anchors() {
         "theorem total_certSteps_le_workCost",
         "theorem obstruction_of_decideSame_false",
         "theorem fin_package_transport_obstruction",
+        "def pentachoronEdges",
+        "def pentachoronCoboundary",
+        "def pentachoronSystem",
+        "def pentachoronCocycle",
+        "def pentachoronCertificate",
+        "theorem pentachoron_certificate_optimal",
+        "def pentachoronShiftedSystem",
+        "def pentachoronGaugeStar",
+        "theorem pentachoron_shifted_certificate_optimal",
+        "theorem pentachoron_zero_gauge_suboptimal",
+        "theorem pentachoron_bottleneck_breaks_naive_cocycle",
+        "def pentachoronReroutedCertificate",
+        "theorem pentachoron_rerouted_certificate_optimal",
+        "theorem count_5_4_and_5_6",
+        "theorem five_input_fn_needs_six",
+        "def boolFnPointed",
+        "theorem five_input_package_obstruction",
     ] {
         assert!(
             contains_lean_anchor(&lean_code, required),
             "WitnessedPackageComposition.lean missing required declaration `{required}`"
         );
     }
+}
+
+const PENTACHORON_EDGES: [(usize, usize); 10] = [
+    (0, 1),
+    (0, 2),
+    (0, 3),
+    (0, 4),
+    (1, 2),
+    (1, 3),
+    (1, 4),
+    (2, 3),
+    (2, 4),
+    (3, 4),
+];
+
+fn pentachoron_coboundary(gamma: &[i64; 5]) -> [i64; 10] {
+    let mut out = [0i64; 10];
+    for (idx, &(u, v)) in PENTACHORON_EDGES.iter().enumerate() {
+        out[idx] = gamma[v] - gamma[u];
+    }
+    out
+}
+
+fn pentachoron_primal(weights: &[i64; 10], k: &[i64; 10], gamma: &[i64; 5]) -> i64 {
+    let d0 = pentachoron_coboundary(gamma);
+    (0..10).map(|e| weights[e] * (k[e] - d0[e]).abs()).sum()
+}
+
+fn pentachoron_dual(y: &[i64; 10], k: &[i64; 10]) -> i64 {
+    (0..10).map(|e| y[e] * k[e]).sum()
+}
+
+fn pentachoron_is_cocycle(y: &[i64; 10]) -> bool {
+    let mut div = [0i64; 5];
+    for (idx, &(u, v)) in PENTACHORON_EDGES.iter().enumerate() {
+        div[v] += y[idx];
+        div[u] -= y[idx];
+    }
+    div.iter().all(|&d| d == 0)
+}
+
+fn sweep_bounded_gauge<F>(mut f: F)
+where
+    F: FnMut([i64; 5]),
+{
+    for g1 in -6..=6 {
+        for g2 in -6..=6 {
+            for g3 in -6..=6 {
+                for g4 in -6..=6 {
+                    f([0, g1, g2, g3, g4]);
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn pentachoron_k5_non_unit_l1_dual_witness_and_countermodel() {
+    let weights: [i64; 10] = [2, 3, 1, 4, 2, 2, 3, 2, 1, 1];
+    let k_base: [i64; 10] = [2, -4, 3, 0, 1, 0, 0, 0, -2, 2];
+    let y_base: [i64; 10] = [2, -3, 1, 0, 2, 0, 0, 0, -1, 1];
+
+    // Exact cycle cocycle + non-unit box feasibility check.
+    assert!(pentachoron_is_cocycle(&y_base), "y_base must annihilate coboundaries");
+    for e in 0..10 {
+        assert!(y_base[e].abs() <= weights[e], "y_base violates box bound on edge {e}");
+    }
+    let zero_gauge = [0i64; 5];
+    let p_star = pentachoron_primal(&weights, &k_base, &zero_gauge);
+    let d_star = pentachoron_dual(&y_base, &k_base);
+    assert_eq!(p_star, 25);
+    assert_eq!(d_star, 25);
+
+    // Exhaustive bounded gauge sweep: gamma in {0} x [-6, 6]^4.
+    let mut min_base = i64::MAX;
+    let mut swept = 0usize;
+    sweep_bounded_gauge(|g| {
+        let p = pentachoron_primal(&weights, &k_base, &g);
+        assert!(p >= d_star, "weak duality failed on base system at {g:?}: {p} < {d_star}");
+        min_base = min_base.min(p);
+        swept += 1;
+    });
+    assert_eq!(swept, 13usize.pow(4));
+    assert_eq!(min_base, 25);
+
+    // Gauge-shifted K5 system with non-zero optimal gaugeStar = [0, 2, -1, 3, -2].
+    let gamma_star: [i64; 5] = [0, 2, -1, 3, -2];
+    let shift = pentachoron_coboundary(&gamma_star);
+    let mut k_shifted = [0i64; 10];
+    for e in 0..10 {
+        k_shifted[e] = k_base[e] + shift[e];
+    }
+    let p_shifted_star = pentachoron_primal(&weights, &k_shifted, &gamma_star);
+    let p_shifted_zero = pentachoron_primal(&weights, &k_shifted, &zero_gauge);
+    let d_shifted = pentachoron_dual(&y_base, &k_shifted);
+    assert_eq!(d_shifted, 25, "cocycle dual objective must remain invariant under coboundary shift");
+    assert_eq!(p_shifted_star, 25);
+    assert!(
+        p_shifted_zero > p_shifted_star,
+        "zero gauge must be strictly suboptimal after coboundary shift ({p_shifted_zero} vs {p_shifted_star})"
+    );
+    let mut min_shifted = i64::MAX;
+    sweep_bounded_gauge(|g| {
+        let p = pentachoron_primal(&weights, &k_shifted, &g);
+        assert!(p >= d_shifted, "weak duality failed on shifted system at {g:?}: {p} < {d_shifted}");
+        min_shifted = min_shifted.min(p);
+    });
+    assert_eq!(min_shifted, 25);
+
+    // Bottleneck countermodel: shrinking capacity on edge 0 breaks y_base box feasibility
+    // and requires rerouting dual flow along 0 -> 4 -> 1.
+    let mut w_bottleneck = weights;
+    w_bottleneck[0] = 1;
+    assert!(
+        y_base[0].abs() > w_bottleneck[0],
+        "bottleneck must reject naive cocycle y_base on edge 0"
+    );
+    let y_rerouted: [i64; 10] = [1, -3, 1, 1, 2, 0, -1, 0, -1, 1];
+    assert!(pentachoron_is_cocycle(&y_rerouted), "rerouted witness must be a cocycle");
+    for e in 0..10 {
+        assert!(
+            y_rerouted[e].abs() <= w_bottleneck[e],
+            "rerouted cocycle violates bottleneck box on edge {e}"
+        );
+    }
+    let p_bottle_star = pentachoron_primal(&w_bottleneck, &k_base, &zero_gauge);
+    let d_bottle_star = pentachoron_dual(&y_rerouted, &k_base);
+    assert_eq!(p_bottle_star, 23);
+    assert_eq!(d_bottle_star, 23);
+    let mut min_bottle = i64::MAX;
+    sweep_bounded_gauge(|g| {
+        let p = pentachoron_primal(&w_bottleneck, &k_base, &g);
+        assert!(p >= d_bottle_star, "weak duality failed on bottleneck system at {g:?}: {p} < {d_bottle_star}");
+        min_bottle = min_bottle.min(p);
+    });
+    assert_eq!(min_bottle, 23);
 }
