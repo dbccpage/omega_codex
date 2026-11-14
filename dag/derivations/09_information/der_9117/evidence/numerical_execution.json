@@ -1,7 +1,7 @@
 {
   "schema": "omega_codex.lggr_e13_numerical_execution/1",
   "date": "2026-11-14",
-  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --lib lggr_packet_insufficiency -- --include-ignored --test-threads=1",
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e13_ -- --include-ignored --test-threads=1",
   "environment": {},
   "exit_code": 0,
   "tests_passed": 4,
@@ -34,8 +34,9 @@
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 16,
-    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_packet_insufficiency -- --test-threads=1",
-    "receipt": "PENDING"
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_packet_insufficiency.json",
+    "commit": "fbb29e1586a60e5deab8baa68e61ca632e7e3a67"
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45",
@@ -66,7 +67,7 @@
     "code/rust/src/spine/information/lggr_diagnostic_quotient.rs": "13f0836ad02f53e10a2ea23826db56fedb92dd6759ceb805e1346395461a366f",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
   },
-  "log_sha256": "b238efacabb6728853ab15a53bf1e903521e4d029837cc4f46f73f24709d03d5",
+  "log_sha256": "3f1d95a44a834ca46e1c63bb89e7053337696a20f89f952625d17940ff28d734",
   "log_path": "dag/derivations/09_information/der_9117/evidence/numerical_execution.txt",
   "scope": "E13 full defect-packet non-sufficiency: the exact source triples 111 and 000 have equal signed delta, NGD, PGD, ZDR and EGD fields, while both local and global verdicts differ. All five source leaf statements and the published root are retained; four leaf proof terms and the root are reused verbatim after LF normalization. One finite proof is adapted constructively; the complete original leaf and its E12 quotient prerequisites are preserved and replayed historically. Full-packet/delta/kind bridges reuse current Omega delta_not_determine_local, delta_not_determine_global and kind_eq_iff_delta_eq; named-witness transport keeps both inequalities. Source and Omega no-factor theorems exclude any packet-to-Bool readout recovering either verdict on all eight traces. Sixteen active declarations are checked: fifteen axiom-free and one using only propext. Rust checks all 64 ordered pairs, the six diagnostic collisions, all eight Boolean readouts on the three legal packet values, and rejects malformed packets. The source theorem named local_pass_count is an individual Boolean-verdict claim, not a general list-count or empirical sufficiency theorem. Published papers remain unchanged; no LGGR deletion or complete publication migration is certified."
 }
