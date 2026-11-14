@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 450 derived results (checked by 9542 constructive Lean 4.33.0 theorems across 333 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 451 derived results (checked by 9546 constructive Lean 4.33.0 theorems across 334 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 540-node derivation DAG is explicitly typed as DERIVED (450), OWED (80), or IMAGINED (10), all 9542 theorems across 333 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 541-node derivation DAG is explicitly typed as DERIVED (451), OWED (80), or IMAGINED (10), all 9546 theorems across 334 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 450,
+      "count": 451,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3414,6 +3414,13 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.LggrICancellation",
+      "source": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "receipt": "dag/derivations/09_information/der_9104/evidence/lean.json",
+      "theorems_checked": 4,
+      "allowed_axioms": []
     }
   ],
   "nodes": [
@@ -38231,6 +38238,47 @@
           "dag/derivations/09_information/der_9103/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9104",
+      "code": "LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I D4: cancellation retains nonzero pointwise defects",
+      "statement": "The exact published two-trace fixture has Boolean verdicts (true,true,false) and (false,false,true), giving integer defects -1 and +1. Their signed residual is zero while each defect is nonzero and their nonzero-defect count is two. D4_cancellation_not_pointwise_zero is obtained directly from the existing DER-162 cancellation_countermodel; source_delta_matches_omega and source_fixture_matches_omega prove correspondence to the byte-preserved LGGR arithmetic definitions and exact source fixture. All four adapter theorems have empty axiom sets. Independent Rust retains every pointwise defect separately from both signed count and weighted residual. Actual Lean and Rust agree on all 1600 ordered pairs of Boolean triples and nonnegative rational weights from {0,1/3,1,5/2,7}; unequal weights, zero-weight defects, reordered occurrences, empty and singleton lists, malformed rationals and arithmetic overflow are tested. The counterexample refutes residual-zero implying pointwise-zero, even at strictly positive unit weights. It is not a semantic adequacy criterion or a claim about empirical frequencies. The exact published root source edition is preserved additionally because it differs from the older Omega archive; neither version is overwritten and no LGGR deletion is certified.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "lean_module": "WitnessedDifference.LggrICancellation",
+        "receipt_json": "dag/derivations/09_information/der_9104/evidence/lean.json",
+        "lean_theorems": [
+          "source_delta_matches_omega",
+          "source_fixture_matches_omega",
+          "D4_cancellation_not_pointwise_zero",
+          "retained_defect_count"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_cancellation.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9104_lggr_i_d4_cancellation.md",
+          "dag/derivations/09_information/der_9104/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -48397,6 +48445,24 @@
       "to": "DER-9103",
       "kind": "derives",
       "note": "Generic finite sum map/add lemmas; no fixed-transition amplitude model is assumed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9104",
+      "kind": "requires_admission",
+      "note": "Lean core host with the supplied Boolean verdict and integer arithmetic presentation."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9104",
+      "kind": "derives",
+      "note": "Reuse cancellation_countermodel directly, including nonzero pointwise defects and EGD two."
+    },
+    {
+      "from": "DER-365",
+      "to": "DER-9104",
+      "kind": "derives",
+      "note": "Byte-preserved source arithmetic definitions; correspondence to the Omega defect function."
     }
   ],
   "admissions_catalog": {

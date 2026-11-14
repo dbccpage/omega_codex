@@ -1,0 +1,20 @@
+WitnessedDifference.LggrICancellation.source_delta_matches_omega : ∀ (e1 e2 eg : Bool),
+  Eq.{1} (PaperAE004.deltaEval e1 e2 eg)
+    (WitnessedDifference.EvaluatorGluingDefect.delta { e1 := e1, e2 := e2, eg := eg })
+'WitnessedDifference.LggrICancellation.source_delta_matches_omega' does not depend on any axioms
+WitnessedDifference.LggrICancellation.source_fixture_matches_omega : Eq.{1}
+  (List.map.{0, 0} WitnessedDifference.EvaluatorGluingDefect.delta
+    WitnessedDifference.EvaluatorGluingDefect.cancelSample)
+  (List.cons.{0} WitnessedDifference.LggrICancellation.Source.cancellationDeltaNeg
+    (List.cons.{0} WitnessedDifference.LggrICancellation.Source.cancellationDeltaPos List.nil.{0}))
+'WitnessedDifference.LggrICancellation.source_fixture_matches_omega' does not depend on any axioms
+WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero : Eq.{1}
+    (HAdd.hAdd.{0, 0, 0} WitnessedDifference.LggrICancellation.Source.cancellationDeltaNeg
+      WitnessedDifference.LggrICancellation.Source.cancellationDeltaPos)
+    0 ∧
+  Ne.{1} WitnessedDifference.LggrICancellation.Source.cancellationDeltaNeg 0 ∧
+    Ne.{1} WitnessedDifference.LggrICancellation.Source.cancellationDeltaPos 0
+'WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero' does not depend on any axioms
+WitnessedDifference.LggrICancellation.retained_defect_count : Eq.{1}
+  (WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.cancelSample) 2
+'WitnessedDifference.LggrICancellation.retained_defect_count' does not depend on any axioms

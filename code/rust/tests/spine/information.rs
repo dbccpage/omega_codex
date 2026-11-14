@@ -47,3 +47,6 @@ mod lggr_evaluator_residual;
 
 #[path = "../../src/spine/information/lggr_full_residual.rs"]
 mod lggr_full_residual;
+
+#[path = "../../src/spine/information/lggr_cancellation.rs"]
+mod lggr_cancellation;

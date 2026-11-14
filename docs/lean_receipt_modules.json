@@ -3797,6 +3797,16 @@
         "WitnessedDifference.LggrIEvaluatorResidual"
       ],
       "receipt": "dag/derivations/09_information/der_9103/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrICancellation",
+      "namespace": "WitnessedDifference.LggrICancellation.",
+      "allowed_axioms": [],
+      "imports": [
+        "WitnessedDifference.LggrIFiveTraceSource",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/09_information/der_9104/evidence/lean.json"
     }
   ]
 }

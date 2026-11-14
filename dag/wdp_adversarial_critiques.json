@@ -4157,6 +4157,15 @@
       "missing_integration": "Integration: An operational corpus admission bridge remains outside this declared finite model.",
       "missing_e2e": "End-to-End: Complete remote-main migration remains pending; C1 and D2 are unmerged dependencies.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs."
+    },
+    "DER-9104": {
+      "soundness": "Author review; no independent second review is asserted. The exact source conclusion is projected from the current remote Omega cancellation_countermodel. Both the arithmetic and ordered source fixture have explicit correspondence theorems.",
+      "prose_vs_code": "The signed residual is zero but the two pointwise defects are -1 and +1, with EGD two. All four adapter axiom sets are empty. Nonnegative weighted Rust cases are supplementary finite execution, not a universal weighted theorem.",
+      "boundaries_assumptions": "Supplied Boolean verdicts, finite observations and exact arithmetic. Unit positive weights already refute the implication. Zero weights are additionally tested without dropping observations. No semantic adequacy, empirical prevalence or complete migration is asserted.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
+      "missing_integration": "Integration: Complete publication migration is a separate obligation; the two root source editions are retained separately.",
+      "missing_e2e": "End-to-End: Remote-main integration remains pending while this and earlier PRs remain unmerged.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20803,6 +20812,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs."
+      ]
+    },
+    "DER-9104": {
+      "id": "DER-9104",
+      "code": "LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I D4: cancellation retains nonzero pointwise defects",
+      "review_provenance": "Same author, integration perspective; no independent reviewer is asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_cancellation.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs."
+      ],
+      "missing_integration_tests": [
+        "No statement about operational evaluator adequacy follows from this formal counterexample."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs."
       ]
     }
   }

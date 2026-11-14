@@ -63,3 +63,6 @@ dag/derivations/06_wdp/woland_successor_recheck/rust_verification.json -text
 
 # Preserve the recorded C1 numerical execution output verbatim.
 dag/derivations/09_information/der_9101/evidence/numerical_execution.txt -text -whitespace
+
+# Preserve the exact LGGR D4 source edition; the older archive remains unchanged.
+dag/derivations/09_information/der_9104/evidence/source/*.lean -text -whitespace
