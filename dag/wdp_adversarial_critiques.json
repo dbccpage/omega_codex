@@ -4148,6 +4148,15 @@
       "missing_integration": "Integration: An operational corpus admission bridge remains outside the declared finite model.",
       "missing_e2e": "End-to-End: Complete remote-main publication migration remains pending; this branch depends on unmerged C1.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs."
+    },
+    "DER-9103": {
+      "soundness": "Author review; no independent second review is asserted. The published expansion is retained unchanged and instantiated with discrepancies computed from actual inputs. Independent-corpus reindexing follows from G1; neither G2 nor G3 is a premise.",
+      "prose_vs_code": "The integer theorem expands four signed terms. The carrier-general version explicitly supplies an additive inverse and defines the weight discrepancy from actual weights. Both are applied to the typed example, and omitting its interaction term changes the result.",
+      "boundaries_assumptions": "Finite complete duplicate-free corpora, decidable equality, G1, carrier laws, supplied weights and verdicts are explicit. Rust uses bounded nonnegative rational inputs and signed residuals. Neither real-exponential realization nor empirical adequacy follows from the finite comparisons.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs.",
+      "missing_integration": "Integration: An operational corpus admission bridge remains outside this declared finite model.",
+      "missing_e2e": "End-to-End: Complete remote-main migration remains pending; C1 and D2 are unmerged dependencies.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20759,6 +20768,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs."
+      ]
+    },
+    "DER-9103": {
+      "id": "DER-9103",
+      "code": "LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I D3: four-term correction for evaluator and weight gluing failures",
+      "review_provenance": "Same author, integration perspective; no independent reviewer is asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 16,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_full_residual.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs."
+      ],
+      "missing_integration_tests": [
+        "The analytic real-exponential specialization remains outside this algebraic identity."
+      ],
+      "missing_end_to_end_tests": [
+        "Independent validation of an operational trace corpus is outside this finite theorem."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs."
       ]
     }
   }

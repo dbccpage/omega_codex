@@ -9049,3 +9049,15 @@ Given the G1 boundary-slice equivalence, independent complete duplicate-free cor
 - [Derivation](../dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md) and [DAG](../dag/derivation_dag.json).
 - [Lean source](../lean4/WitnessedDifference/LggrIEvaluatorResidual.lean), [receipt](../dag/derivations/09_information/der_9102/evidence/lean.json) and [source custody](../dag/derivations/09_information/der_9102/evidence/source_custody.json).
 - [Rust checks](../code/rust/src/spine/information/lggr_evaluator_residual.rs), [Lean mutation checks](../code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs), [comparison table](../dag/derivations/09_information/der_9102/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9102/evidence/validation.json).
+
+<a id="der-9103"></a>
+
+## DER-9103 · LGGR I D3: four-term correction for evaluator and weight gluing failures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+With a supplied G1 boundary-slice equivalence and independent complete duplicate-free finite corpora, the evaluated global path sum equals the boundary sum of local kernel products plus evaluator, weight and interaction residual sums. Neither G2 weight factorization nor G3 evaluator conjunction is assumed. The integer theorem defines weight defect from actual global weight minus the local product and reuses the published four-term proof. A carrier-general theorem constructs this discrepancy using an explicitly supplied additive inverse. Both new theorems apply to a typed example with totals 63 = 63 - 10 + 12 - 2, failures of G2 and G3, and a necessary interaction term. Rust validates G1 before separately computing all four terms; 65536 exact integer/rational cases cover independent verdicts and four global-weight patterns, including zero and mixed signed discrepancies, with actual Lean comparison. This is conditional finite bookkeeping over supplied weights, verdicts and corpora; it does not establish real-exponential realization, operational corpus adequacy or complete publication migration.
+
+- [Derivation](../dag/derivations/09_information/der_9103_lggr_i_d3_full_residual.md) and [DAG](../dag/derivation_dag.json).
+- [Lean source](../lean4/WitnessedDifference/LggrIFullResidual.lean), [receipt](../dag/derivations/09_information/der_9103/evidence/lean.json), [source custody](../dag/derivations/09_information/der_9103/evidence/source_custody.json) and [full types](../dag/derivations/09_information/der_9103/evidence/theorem_types.txt).
+- [Rust checks](../code/rust/src/spine/information/lggr_full_residual.rs), [mutations](../code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs), [comparison table](../dag/derivations/09_information/der_9103/evidence/comparison.tsv) and [validation](../dag/derivations/09_information/der_9103/evidence/validation.json).

@@ -3785,6 +3785,18 @@
         "WitnessedDifference.EvaluatorGluingDefect"
       ],
       "receipt": "dag/derivations/09_information/der_9102/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIFullResidual",
+      "namespace": "WitnessedDifference.LggrIFullResidual.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrIEvaluatorResidual"
+      ],
+      "receipt": "dag/derivations/09_information/der_9103/evidence/lean.json"
     }
   ]
 }

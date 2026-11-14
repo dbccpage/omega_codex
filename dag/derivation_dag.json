@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 449 derived results (checked by 9526 constructive Lean 4.33.0 theorems across 332 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 450 derived results (checked by 9542 constructive Lean 4.33.0 theorems across 333 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 539-node derivation DAG is explicitly typed as DERIVED (449), OWED (80), or IMAGINED (10), all 9526 theorems across 332 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 540-node derivation DAG is explicitly typed as DERIVED (450), OWED (80), or IMAGINED (10), all 9542 theorems across 333 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 449,
+      "count": 450,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3400,6 +3400,16 @@
       "source": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
       "receipt": "dag/derivations/09_information/der_9102/evidence/lean.json",
       "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIFullResidual",
+      "source": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+      "receipt": "dag/derivations/09_information/der_9103/evidence/lean.json",
+      "theorems_checked": 16,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -38167,6 +38177,60 @@
           "dag/derivations/09_information/der_9102/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9103",
+      "code": "LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I D3: four-term correction for evaluator and weight gluing failures",
+      "statement": "With a supplied G1 boundary-slice equivalence and independent complete duplicate-free finite corpora, the evaluated global path sum equals the boundary sum of local kernel products plus evaluator, weight and interaction residual sums. Neither G2 weight factorization nor G3 evaluator conjunction is assumed. The integer theorem defines weight defect from actual global weight minus the local product and reuses the published four-term proof. A carrier-general theorem constructs this discrepancy using an explicitly supplied additive inverse. Both new theorems apply to a typed example with totals 63 = 63 - 10 + 12 - 2, failures of G2 and G3, and a necessary interaction term. Rust validates G1 before separately computing all four terms; 65536 exact integer/rational cases cover independent verdicts and four global-weight patterns, including zero and mixed signed discrepancies, with actual Lean comparison. This is conditional finite bookkeeping over supplied weights, verdicts and corpora; it does not establish real-exponential realization, operational corpus adequacy or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "path_amplitude_carrier"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "lean_module": "WitnessedDifference.LggrIFullResidual",
+        "receipt_json": "dag/derivations/09_information/der_9103/evidence/lean.json",
+        "lean_theorems": [
+          "pointwise_full_defect_expansion",
+          "fully_corrected_kernel_identity",
+          "weight_reconstruct",
+          "pointwise_four_term",
+          "carrier_weight_reconstruct",
+          "evaluated_add",
+          "pointwise_four_term_carrier",
+          "carrier_weight_int",
+          "D3_fully_corrected_independent_kernel",
+          "D3_fully_corrected_over_carrier",
+          "g2_fails",
+          "g3_fails",
+          "example_four_term_identity",
+          "example_generic_four_term_identity",
+          "example_four_terms_nonzero",
+          "cross_term_is_required"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_full_residual.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9103_lggr_i_d3_full_residual.md",
+          "dag/derivations/09_information/der_9103/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -48303,6 +48367,36 @@
       "kind": "derives",
       "note": "Explicitly identify the signed Boolean defect with the existing evaluator gluing defect.",
       "to": "DER-9102"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9103",
+      "kind": "requires_admission",
+      "note": "Lean core host."
+    },
+    {
+      "from": "OWE-118",
+      "to": "DER-9103",
+      "kind": "requires_admission",
+      "note": "Supplied amplitude carrier; additive inverse and cancellation law are explicit additional arguments."
+    },
+    {
+      "from": "DER-9101",
+      "to": "DER-9103",
+      "kind": "derives",
+      "note": "Independent complete-corpus reindexing and product-of-sums identity."
+    },
+    {
+      "from": "DER-9102",
+      "to": "DER-9103",
+      "kind": "derives",
+      "note": "Signed Boolean residual identities, source helper proofs and explicit carrier cancellation."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-9103",
+      "kind": "derives",
+      "note": "Generic finite sum map/add lemmas; no fixed-transition amplitude model is assumed."
     }
   ],
   "admissions_catalog": {

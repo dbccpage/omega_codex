@@ -1,0 +1,32 @@
+{
+  "schema": "omega_codex.lggr_d3_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "e3cb274cdcfdecd145870714b6ba3b6b8328e2cd",
+  "status": "VERIFICATION_IN_PROGRESS",
+  "scope": "D3 exact four-term finite identity for arbitrary supplied local/global weights and Boolean evaluators. G1 remains explicit; neither G2 nor G3 is assumed. Generic carrier theorem explicitly supplies an additive inverse. No analytic real-exponential realization or empirical corpus adequacy is asserted.",
+  "results": {
+    "lean_census": {
+      "theorems": 16,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "classical_choice": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 6,
+      "integer_cases": 32768,
+      "rational_cases": 32768,
+      "actual_lean_execution": true
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 7,
+      "original_compiles": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false
+}
