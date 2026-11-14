@@ -191,6 +191,7 @@ roots = [
   "WitnessedDifference.LegacyObserverAdapters",
   "WitnessedDifference.PolicyObserverAdapter",
   "WitnessedDifference.ProposalAdmissionBridge",
+  "WitnessedDifference.ObserverReadout",
   "WitnessedDifference.RefinementFactorization",
   "WitnessedDifference.DistinctImageCompletion",
   "WitnessedDifference.LocalObservationCompletion",
