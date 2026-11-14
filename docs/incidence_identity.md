@@ -57,7 +57,7 @@ cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin che
 cargo test --offline --manifest-path code/rust/Cargo.toml --test spine_distinction incidence_identity -- --nocapture
 ```
 
-Lean 4.33.0 accepted the module. The census binds the source and all its theorem names and axiom dependencies. [Verification receipt](incidence_identity_verification.json)
+Lean 4.33.0 accepted the module. The census binds the source and all its theorem names and axiom dependencies. [Verification receipt](../dag/derivations/integration/lean_receipts/incidence_identity_verification.json)
 
 The table lists the axiom dependencies of the main statements.
 

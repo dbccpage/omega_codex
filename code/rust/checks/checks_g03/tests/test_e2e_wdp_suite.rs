@@ -961,13 +961,13 @@ fn tier1_f09_transport_norm_contraction_bound() {
 #[test]
 fn tier1_f10_canonical_dag_is_acyclic() {
     let order = dag_order();
-    assert_eq!(order.len(), 528);
-    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 528);
+    assert_eq!(order.len(), 529);
+    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 529);
 }
 
 #[test]
 fn tier1_f10_bucket_counts_exact_partition() {
-    assert_eq!(bucket_counts(), (440, 78, 10));
+    assert_eq!(bucket_counts(), (440, 79, 10));
 }
 
 #[test]
@@ -977,7 +977,7 @@ fn tier1_f10_admission_edges_exact_count() {
 
 #[test]
 fn tier1_f10_total_edges_exact_count() {
-    assert_eq!(dag().g("edges").items().len(), 1659);
+    assert_eq!(dag().g("edges").items().len(), 1664);
 }
 
 // F11: Lean sources and receipts
@@ -1020,7 +1020,7 @@ fn tier1_f11_every_inventory_receipt_is_marked_verified() {
 #[test]
 fn tier1_f12_dag_and_audit_hold_the_same_nodes() {
     assert_eq!(id_set(dag().g("nodes")), id_set(audit().g("nodes")));
-    assert_eq!(id_set(dag().g("nodes")).len(), 528);
+    assert_eq!(id_set(dag().g("nodes")).len(), 529);
 }
 
 #[test]
@@ -1036,7 +1036,7 @@ fn tier1_f12_conditional_nodes_exact_enumeration() {
 
 #[test]
 fn tier1_f12_non_perfected_nodes_exact_count() {
-    assert_eq!(summary("non_perfected_count"), Some(99));
+    assert_eq!(summary("non_perfected_count"), Some(100));
 }
 
 #[test]
@@ -1048,11 +1048,11 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
         .filter(|n| n.g("bucket").as_str() == Some("OWED"))
         .map(|n| text(n.g("id")).to_string())
         .collect();
-    // OWE-01..OWE-63 without OWE-11, OWE-110..OWE-119, and the spine rung blocks
+    // OWE-01..OWE-63 without OWE-11, OWE-110..OWE-120, and the spine rung blocks
     // OWE-200..OWE-202, OWE-250..OWE-251 and OWE-350.
     let expected: BTreeSet<String> =
-        (1..=63).filter(|k| *k != 11).chain(110..=119).chain(200..=202).chain(250..=251).chain([350]).map(|k| format!("OWE-{k:02}")).collect();
-    assert_eq!(expected.len(), 78);
+        (1..=63).filter(|k| *k != 11).chain(110..=120).chain(200..=202).chain(250..=251).chain([350]).map(|k| format!("OWE-{k:02}")).collect();
+    assert_eq!(expected.len(), 79);
     assert_eq!(owed, expected);
 }
 
@@ -1079,16 +1079,13 @@ fn tier1_f13_no_classical_choice_in_any_receipt() {
 
 #[test]
 fn tier1_f13_all_receipt_files_marked_verified() {
-    let docs = Source::repo().path("docs");
-    let mut count = 0;
-    for entry in std::fs::read_dir(docs).unwrap().flatten() {
-        let name = entry.file_name().to_string_lossy().into_owned();
-        if name.ends_with("_verification.json") {
-            count += 1;
-            assert!(load(&format!("docs/{name}")).g("verified").truthy(), "{name}");
-        }
+    let registry = load("docs/lean_receipt_modules.json");
+    let modules = registry.g("modules").items();
+    assert_eq!(modules.len(), inventory().len() + 1);
+    for module in modules {
+        let path = module.g("receipt").as_str().expect("registered receipt path");
+        assert!(load(path).g("verified").truthy(), "{path}");
     }
-    assert!(count >= 54);
 }
 
 // F14: claim hygiene
@@ -1370,7 +1367,7 @@ fn tier2_f12_boundary_admissions_catalog_providers_are_owe_or_img() {
 
 #[test]
 fn tier2_f12_boundary_audit_summary_total() {
-    assert_eq!(summary("total_nodes"), Some(528));
+    assert_eq!(summary("total_nodes"), Some(529));
 }
 
 #[test]
@@ -1504,13 +1501,13 @@ fn tier3_cross10_scope_says_constructive_and_refuses_the_continuum() {
 
 #[test]
 fn tier4_scenario01_dag_and_tripartite_audit_census() {
-    assert_eq!(dag_order().len(), 528);
-    assert_eq!(bucket_counts(), (440, 78, 10));
+    assert_eq!(dag_order().len(), 529);
+    assert_eq!(bucket_counts(), (440, 79, 10));
     assert_eq!(admission_edges(), 651);
-    assert_eq!(dag().g("edges").items().len(), 1659);
+    assert_eq!(dag().g("edges").items().len(), 1664);
     assert_eq!(summary("perfected_count"), Some(423));
     assert_eq!(summary("conditionally_perfected_count"), Some(6));
-    assert_eq!(summary("non_perfected_count"), Some(99));
+    assert_eq!(summary("non_perfected_count"), Some(100));
 }
 
 #[test]

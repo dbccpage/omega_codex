@@ -23,11 +23,11 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-341 · Adapter gate for the seven Rust witness tags
 
-The [Atlas claim](../../../atlas/claims/06_wdp/witness_role_adapter_gate.md)
+The [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-341)
 corresponds to DER-341 in the [DAG JSON](../../derivation_dag.json).
 Its source is WDP-CH02-P01 in the
-[archived ledger](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
-and [Chapter 2, §2.2](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-02)
+[archived ledger](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
+and [Chapter 2, §2.2](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-02)
 at Omega Codex revision `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`.
 The archive supplies the nominal adapter rule. The reconstruction fixes the
 carrier to the Rust tags. TFQ-0539 retains its existing retention and refusal
@@ -50,7 +50,7 @@ branch establishes `same_role_passes_gate`. For unequal tags the equality
 branch is bypassed, and a case split on list membership establishes
 `cross_role_passes_gate_iff_declared` and `undeclared_cross_role_refuses`.
 The statements quantify over every declaration list. The
-[source-bound receipt](../../../lean4/WitnessedDifference/WitnessRoleAdapter.verification.json)
+[source-bound receipt](../../../dag/derivations/06_wdp/lean_receipts/WitnessRoleAdapter.verification.json)
 records `propext` for all three theorems.
 
 ## §3. Computational Complexity / Mechanics

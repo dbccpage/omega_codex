@@ -88,7 +88,7 @@ Edges:
 
 - from `DER-146` (motivates_bridge): The three outcomes are carried as a relation with exclusivity and the totality of the classification is not stated.
 
-No Lean file, module or receipt is attached to this node. Node doc reference: `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
+No Lean file, module or receipt is attached to this node. Node doc reference: `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
 ## §6. Source Provenance
 

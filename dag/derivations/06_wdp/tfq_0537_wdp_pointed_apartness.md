@@ -31,10 +31,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0537 · Relatedness and distinctness of a pointed pair
 
-The [Atlas claim](../../../atlas/claims/06_wdp/pointed_relations.md) corresponds
+The [Atlas claim](../../../atlas/atlas_claim_ledger.md#tfq-0537) corresponds
 to node TFQ-0537 in the [DAG JSON](../../derivation_dag.json). The archived
-source is WDP-CH01-P02 in the [claim ledger](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
-and [Chapter 1, §1.4](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-01)
+source is WDP-CH01-P02 in the [claim ledger](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
+and [Chapter 1, §1.4](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-01)
 at Omega Codex revision `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`.
 
 ## §1. Mathematical Statement
@@ -55,7 +55,7 @@ establishes the third clause separately as `irreflexive_related_implies_distinct
 on any sort. It gives universe-polymorphic non-implications in
 `pointed_relation_independence` using the `PUnit` self-loop and
 `ULift Bool` empty-relation countermodels. The
-[receipt](../../../docs/wdp_pointed_relation_verification.json) records
+[receipt](../../../dag/derivations/06_wdp/lean_receipts/wdp_pointed_relation_verification.json) records
 `propext` for the bundled finite statement and no axioms for the other
 six declarations.
 

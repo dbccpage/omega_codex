@@ -1,7 +1,7 @@
 //! Executable definitions used by the orbit-decomposed L1 weight tests (DER-27 to DER-30).
 //!
 //! A port of the functions those tests call from
-//! `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`: weighted L1 costs on edge
+//! `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`: weighted L1 costs on edge
 //! cochains, the guarded horizon world and the represented world with their step functions,
 //! the pair-to-three-point quotients, and the triangle and tetrahedron coboundaries. The rest
 //! of that audit file (its OQ-05 and OQ-06 sections and its own check runners) is not ported

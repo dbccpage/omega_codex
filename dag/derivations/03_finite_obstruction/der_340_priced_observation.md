@@ -30,12 +30,12 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
-The [Atlas claim](../../../atlas/claims/03_finite_obstruction/priced_observation.md)
+The [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-340)
 corresponds to `DER-340` in the [DAG JSON](../../derivation_dag.json).
 This derivation registers the exact finite part of GEN-WDP-47, §14.6 of the
-[archived WDP text](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md)
+[archived WDP text](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md)
 at Omega Codex revision `23625844698e11754968b147eaed837790862152`. The
-[original OBL-03 report](../../../docs/priced_observation.md) gives the
+[original OBL-03 report](der_340/evidence/priced_observation.md) gives the
 source-to-theorem correspondence, including the historical scope decisions.
 
 States are `Fin n`, instruments are `Fin k`, and equality on report, answer,
@@ -75,7 +75,7 @@ separates every such pair.
    infeasibility on the submitted negative example.
 
 The [Lean source](../../../lean4/PricedObservation.lean) and its
-[source-bound receipt](../../../docs/priced_observation_verification.json)
+[source-bound receipt](../../../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json)
 cover 99 theorems. The receipt records 17 with no axioms, 29 using only
 `propext`, and 53 using `propext` and `Quot.sound`. DER-339 uses this
 generic decision-tree model via its repair-correctness equivalence.

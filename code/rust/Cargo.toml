@@ -72,7 +72,7 @@ name = "spine_supply"
 path = "tests/spine/supply.rs"
 
 [workspace]
-members = [".", "checks/*"]
+members = [".", "checks/*", "autop_s1"]
 resolver = "2"
 
 # One profile for the whole workspace (member crates cannot set their own). The exact-rational

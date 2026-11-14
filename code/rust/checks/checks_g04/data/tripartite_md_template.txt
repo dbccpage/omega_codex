@@ -86,7 +86,7 @@ These {n_cond} nodes have complete Lean 4 formalizations, executable Rust checks
 
 1. **`DER-12` (`RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM`)**:
    - *Checked in Lean*: `lean4/RetentionAndRefusal.lean` (`oq08_refinement_commutes_at_zero_adm_ret_cost`, `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost`, 8 theorems total).
-   - *Checked in Rust*: `code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs`. The historical Python script `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` is kept as a record under `legacy_audit_scripts` and is not run.
+   - *Checked in Rust*: `code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs`. The historical Python script `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py` is kept as a record under `legacy_audit_scripts` and is not run.
    - *Why Conditional*: Replay commutation is verified for zero admission/retention cost (`cAdm = 0, cRet = 0`) and singleton views. Unconditional discharge requires bridge `OWE-12` (non-singleton multi-locus view translation and positive admission/retention cost-accounting reconciliation).
 
 2. **`DER-22` (`SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS`)**:
@@ -156,7 +156,7 @@ The {n_non} non-perfected nodes include the following records.
 - **Total Modules Bound**: {total_lean_modules} Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
 - **Total Theorems Audited**: {total_lean_theorems} theorems checked in constructive core Lean 4.33.0.
 - **Axiom Audit**: Verified `#print axioms` across all {total_lean_modules} modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
-- **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
+- **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt at its registered DAG artifact path matching the source file SHA-256 and direct import hashes.
 - **Coverage**: {fc_lean_verified} of {derived_total} DERIVED nodes bind to verified Lean theorems. {fc_lean_partial} OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: {derived_without_lean_count} ({derived_without_lean_ids}).
 
 ### 5.2 Rust Mechanization Facet

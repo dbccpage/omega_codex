@@ -71,7 +71,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: Residues as `Nat` with explicit bounds; characters as maps on `Nat` (and `Nat × Nat`) that vanish on the periods, so that they factor through the finite groups (`Character.period`).
 
 ### 1.4 Governing Obligation
-Keep the 27 theorems of `FiniteToContinuum.FiniteCyclicDuality` (`lean4/FiniteToContinuum/FiniteCyclicDuality.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `docs/ftc_finite_cyclic_duality_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 27 theorems of `FiniteToContinuum.FiniteCyclicDuality` (`lean4/FiniteToContinuum/FiniteCyclicDuality.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: The node record and the Lean header do not name one of the four kinds (formal distinction, structural obstruction, operational specification, performed witnessing). Read by content, and this is a reading of this manuscript and not a recorded label: formal distinction on declared finite carriers, namely an exact correspondence between indices and additive maps and a separation statement. It is not an operational specification and not a performed witnessing. The DAG gives it `evidence_class` `FORMALLY_CORRESPONDENT`.
@@ -88,7 +88,7 @@ Keep the 27 theorems of `FiniteToContinuum.FiniteCyclicDuality` (`lean4/FiniteTo
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.FiniteCyclicDuality`
 - **Source File**: `lean4/FiniteToContinuum/FiniteCyclicDuality.lean`
-- **Verification Receipt**: `docs/ftc_finite_cyclic_duality_verification.json` (`verified`: true; `theorems_checked`: 27; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `a8d3d416a99a75d5eda2f15e3970f84e095380dcb4305db9e3fa0f96f972d696`)
+- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json` (`verified`: true; `theorems_checked`: 27; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `a8d3d416a99a75d5eda2f15e3970f84e095380dcb4305db9e3fa0f96f972d696`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: New statements for stages 0 and 1 of `atlas/finite_to_continuum/code/pontryagin_duality.py` and of `atlas/finite_to_continuum/code/coda_2d_pontryagin.py`; the node statement says the classes `DiscreteLatticeFourier` and `Discrete2DTorusFourier` there loop without evaluating a character. Those two Python files are not present at these paths in this checkout, so the comparison is taken from the node statement and the Lean header.
 
@@ -153,7 +153,7 @@ All 27 theorems bound to this node, with the axiom dependencies the receipt reco
 - `index2_injective`: `propext`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `docs/ftc_finite_cyclic_duality_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 27 theorems: Quot.sound, propext: 8; none: 6; propext: 13. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. 
+The receipt `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 27 theorems: Quot.sound, propext: 8; none: 6; propext: 13. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`.
 
 ---
 

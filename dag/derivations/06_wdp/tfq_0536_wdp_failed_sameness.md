@@ -26,10 +26,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0536 · Failed sameness under a reflexive comparison
 
-The [Atlas claim](../../../atlas/claims/06_wdp/failed_sameness.md) corresponds
+The [Atlas claim](../../../atlas/atlas_claim_ledger.md#tfq-0536) corresponds
 to node TFQ-0536 in the [DAG JSON](../../derivation_dag.json). The archived
-source is WDP-CH01-P01 in the [claim ledger](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
-and [Chapter 1, §1.2](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-01)
+source is WDP-CH01-P01 in the [claim ledger](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
+and [Chapter 1, §1.2](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#chapter-01)
 at Omega Codex revision `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`.
 
 ## §1. Mathematical Statement
@@ -48,7 +48,7 @@ the local claim, and the reconstruction makes this hypothesis explicit.
 
 [Lean](../../../lean4/WitnessedDifference/WdpBatch2.lean) establishes the conjunction
 as `WitnessedDifference.WdpBatch2.failed_sameness_not_interchangeable`.
-The [receipt](../../../docs/wdp_batch2_verification.json) lists no axioms
+The [receipt](../../../dag/derivations/06_wdp/lean_receipts/wdp_batch2_verification.json) lists no axioms
 for this declaration. Other declarations share the module's batch receipt.
 
 ## §3. Computational Complexity / Mechanics

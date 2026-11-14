@@ -1,7 +1,7 @@
 # The pointing floor: what one supplied pair, or one supplied token, already gives
 
 Module: `lean4/WitnessedDifference/PointingFloor.lean`, DAG node DER-331.
-Receipt: `docs/wdp_pointing_floor_verification.json` (41 theorems; 29 use no axiom, 12 use
+Receipt: `dag/derivations/01_pregenesis/lean_receipts/wdp_pointing_floor_verification.json` (41 theorems; 29 use no axiom, 12 use
 `propext` only, all of those through `decide` on `Fin 2` or `Fin 3` or through `D_iff_ne`).
 The checker's allowed set for this module is `propext` alone, so a later use of `Quot.sound`
 fails the receipt.

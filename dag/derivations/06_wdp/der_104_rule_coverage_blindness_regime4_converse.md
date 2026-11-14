@@ -18,7 +18,7 @@ ledger_rows:
   - "N17"
 lean_module: "RuleCoverageBlindness"
 lean_file: "lean4/RuleCoverageBlindness.lean"
-receipt: "docs/rule_coverage_blindness_verification.json"
+receipt: "dag/derivations/06_wdp/lean_receipts/rule_coverage_blindness_verification.json"
 lean_theorems:
   - "covered_context_identifies"
   - "full_coverage_no_rule_separation"
@@ -115,7 +115,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `RuleCoverageBlindness`, file `lean4/RuleCoverageBlindness.lean`.
 - **Imports**: `MinimalSeparation`. No Mathlib.
-- **Receipt**: `docs/rule_coverage_blindness_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/06_wdp/lean_receipts/rule_coverage_blindness_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `d6264c94595882bf3fd61c2636eb965affa1134006d892b1c83030eee40b44b0` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 19 theorems of the module; 19 are bound to this node in the DAG.
 

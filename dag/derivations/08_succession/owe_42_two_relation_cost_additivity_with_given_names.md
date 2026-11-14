@@ -86,7 +86,7 @@ Edges:
 
 Contextual relationship with DER-95, exposed here and not recorded as an edge. The node's statement cites DER-95 alongside DER-99: DER-99 carries the half with a second relation and nothing given (`cost_adds_up`), and DER-95 (`WitnessedDifference.ObstructionReadings`) carries the half with two names on one relation: the cost definitions `costA`, `costB` and the lower bounds `cost_lower_bound_A`, `cost_lower_bound_B` on `Reach17`. The two halves are on different carriers, and no theorem joins them; that join is exactly what this node owes. DER-95 is therefore the source of the named-cost definitions the owed item 1 reads, and its attainment question is OWE-41. It is not a completed bridge: no statement of this node follows from DER-95 today, and nothing is imported from it into a combined carrier, because no combined carrier exists. DER-99 is the one recorded parent (`motivates_bridge`). No DAG edge from DER-95 is added or proposed here.
 
-No Lean file, module or receipt is attached to this node. Node doc reference: `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
+No Lean file, module or receipt is attached to this node. Node doc reference: `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
 ## §6. Source Provenance
 

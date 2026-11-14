@@ -43,7 +43,7 @@ can be a crossing while the composite is a loop.
 
 Lean 4.33.0 checks the seven declarations named above in
 [FamilyRelations.lean](../../../lean4/WitnessedDifference/FamilyRelations.lean).
-The [source-bound receipt](../../../docs/wdp_family_relations_verification.json)
+The [source-bound receipt](../../../dag/derivations/08_spine/lean_receipts/wdp_family_relations_verification.json)
 records only `propext` and `Quot.sound` where used.
 
 The [Rust census](../../../code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs)
@@ -59,7 +59,7 @@ in the readout map.
 ## §4. Provenance and scope
 
 The four legacy questions CF-18 and the crossing question are recorded in
-[the Wave 4 ledger](../../../research/integration/legacy_2026-11-09/WAVE4_OWED.md).
+[the Wave 4 ledger](../../../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md).
 The legacy source is 19L57G1 at `217130a61a1c591d42f746f7508ffa27b6f7b03b`,
 `research/closed_family/CLAIM_LEDGER.md` and `STATUS.md`, and
 `research/family_embedding/STATUS.md`. The record laws had already been

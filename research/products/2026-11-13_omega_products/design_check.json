@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-13",
+  "kind": "combinational design calculation, not physical test or Lean proof",
+  "input_cases": 512,
+  "disagreements": 0,
+  "zero_residual_pairs": 16,
+  "flat_face_pairs": 128,
+  "used_xor_gates": 15,
+  "packages": 4,
+  "pin_groups_checked": 16,
+  "netlist_sha256": "19ef28ea750b4da7c3da1974f604fbf2535dca0267e303aad49bb54dda1b3fab",
+  "schematic_sha256": "ac39d025feadd2d2a83d8a58247860883d378ea759e25521bc88299a304f9f99",
+  "worked_fixture_checked": true,
+  "worked_fixture": [
+    {
+      "hidden_chord": 0,
+      "permitted_edge_mask": 5,
+      "unique_successful_edit_mask": 4,
+      "minimum_flips": 1
+    },
+    {
+      "hidden_chord": 1,
+      "permitted_edge_mask": 5,
+      "unique_successful_edit_mask": 1,
+      "minimum_flips": 1
+    }
+  ],
+  "schematic_visually_inspected": true
+}

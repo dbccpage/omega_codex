@@ -87,7 +87,7 @@ Edges:
 - from `DER-144` (motivates_bridge): The record-state change minimum is carried without any map to the aggregate totals.
 - from `DER-145` (motivates_bridge): One-way reachability on the record state uses the mass bound, with the aggregate analogue cited and not imported.
 
-No Lean file, module or receipt is attached to this node. Node doc reference: `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
+No Lean file, module or receipt is attached to this node. Node doc reference: `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
 ## §6. Source Provenance
 

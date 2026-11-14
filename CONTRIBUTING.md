@@ -14,7 +14,7 @@ checks independent finite outputs and rejected mutations. Use `--report PATH`
 and `--walk PATH` to save fresh evidence. On Windows hosts with a restricted
 default temporary directory, point `TEMP` and `TMP` at a writable directory
 under `.lake/` before invoking the checker. See
-[the implementation report](research/route/2026-11-06-admission-replay-report.md).
+[the admission replay package](dag/derivations/06_wdp/route/README.md).
 
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
 - Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
@@ -24,11 +24,11 @@ under `.lake/` before invoking the checker. See
 - Local environment: no project dependency on PFP's environment.
 - CI: per-PR gates run through local-gate (`ci/gates.toml`); hosted Actions are not used.
 
-The source-bound receipt in `docs/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
+The source-bound receipt in `dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
 
 ## Local commands
 
-Per-PR gate: run `local-gate run` (see `scripts/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). Deeper execution checks are opt-in.
+Per-PR gate: run `local-gate run` (see `scripts/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. Other deeper execution checks are opt-in.
 
 From the repository root, with Lean/Elan available:
 
@@ -96,7 +96,7 @@ Before implementation, the discussion should settle whether this is the right ne
 
 ## Approved mirror slice
 
-The user approved the two-model mirror proposal: identical accessible observations, an exact non-identification theorem, and an extra-observation completion criterion. See [the implementation report](docs/mirror_non_identification.md). The four-step lift and the older one-position reconstruction remain deferred. This approval covers that slice only; review its result before choosing the next one.
+The user approved the two-model mirror proposal: identical accessible observations, an exact non-identification theorem, and an extra-observation completion criterion. See [the implementation report](dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md). The four-step lift and the older one-position reconstruction remain deferred. This approval covers that slice only; review its result before choosing the next one.
 
 After `lake build`, run the existing census and also `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module MirrorNonIdentification`. The finite example is `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g10 --bin mirror_models --`; the full test command includes its five tests alongside archive, finite-quotient and receipt regressions.
 
@@ -108,7 +108,7 @@ The [research map](docs/research_map.md#proposed-next-slice-for-discussion-not-i
 
 The user approved the bounded quotient bridge described in [zero_equivalence.md](docs/zero_equivalence.md). It reconstructs E and its quotient, arbitrary-equivalence descent criteria, named-readout obstructions, the four fixtures, the reverse-bridge limit, relabeling invariance, and the static continuation boundary. It imports only PrimitiveDifference and uses the pinned toolchain. No internal evaluator or later Genesis layer is inferred.
 
-The checker has a module-specific axiom policy: only `propext` for the two previous modules, and `propext` plus `Quot.sound` for ZeroEquivalence. It verifies the declared import list and all theorem declarations. The new source-bound receipt is `docs/zero_equivalence_verification.json`; normal checks do not rewrite it or the earlier receipts.
+The checker has a module-specific axiom policy: only `propext` for the two previous modules, and `propext` plus `Quot.sound` for ZeroEquivalence. It verifies the declared import list and all theorem declarations. The new source-bound receipt is `dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json`; normal checks do not rewrite it or the earlier receipts.
 
 The next step is the three-way adversarial review of the coarsest-identification theorem and four-case classification. Completing this slice does not authorize torsor implementation or a continuation engine.
 
@@ -148,7 +148,7 @@ mutations in the Lean job; the offline archive job does not require Lean.
 
 Agreed by the user on 2026-11-10 as ticket OBL-03 (decisions CODEX-C option A and
 CODEX-C-SLICE): Lean for GEN-WDP-47, section 14.6 of the WDP text at `2362584`. See
-[docs/priced_observation.md](docs/priced_observation.md). It adds
+[dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md). It adds
 `lean4/PricedObservation.lean` (no imports; axioms within `propext`, `Quot.sound`), its
 receipt, a statement-digest table and a statement-mutation test. Run
 `lake build PricedObservation`,

@@ -78,7 +78,7 @@ fn sha256_known_vectors() {
 #[test]
 fn po_receipts_verify_lean_receipt_file() {
     let root = repo_root();
-    let rec = root.join("docs").join("po_dual_witness_zero_gap_verification.json");
+    let rec = root.join("dag/derivations/03_finite_obstruction/lean_receipts/po_dual_witness_zero_gap_verification.json");
     let data = verify_lean_receipt_file(&rec, &root, false).expect("receipt verifies");
     assert_eq!(data.get("verified"), Some(&Json::Bool(true)));
 }

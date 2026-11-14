@@ -10,7 +10,7 @@ The toy stops matching in one place. In the move, items are carried over. Here n
 
 ## Play with it
 
-1. Open `research/integration/legacy_2026-11-09/PLAN.md`. Read the opening paragraph: the verdict words (INTEGRATE_LEAN, INTEGRATE_CHECK, INTEGRATE_DOC, DUPLICATE, REFERENCE, SKIP) are the four destinations plus two.
+1. Open `dag/derivations/integration/legacy_2026-11-09/PLAN.md`. Read the opening paragraph: the verdict words (INTEGRATE_LEAN, INTEGRATE_CHECK, INTEGRATE_DOC, DUPLICATE, REFERENCE, SKIP) are the four destinations plus two.
 2. Open `WAVE1_REPORT.md`. Each row of its slice table is one box: a module, a node id, a theorem count, a receipt. Its section "Fixes applied during merge" shows boxes were not shelved as they arrived: one node listed 9 of 27 theorems.
 3. Open `WAVE4_OWED.md` and read the "Counts" table. This is the storage room with notes.
 4. Now try the failing case. In `PLAN.md` find section 4, "Errors, overclaims and false OPEN cells". Pick one entry, for example "DER-70 claims budget conservation", and ask: if I had trusted the label, what would be on my shelf? The label said one thing; the packing list said another.
@@ -27,7 +27,7 @@ Source repositories. Facts from the Library file `repo_catalog_README_START_HERE
 
 | Key | What it is | State of integration |
 |---|---|---|
-| 19L57G1 | "Genesis". Archival copy kept at `atlas/finite_obstruction_calculus/genesis` (never edited). Pin 217130a | Done: legacy waves 1 to 4 (PRs #25, #31, #37, #38) |
+| 19L57G1 | "Genesis". Archival copy kept at `atlas/archive/finite_obstruction_calculus/genesis` (never edited). Pin 217130a | Done: legacy waves 1 to 4 (PRs #25, #31, #37, #38) |
 | H3V7N5QF | "Genesis ongoing". Pin e38945d | Done, with 19L57G1 |
 | LGGR | `local_green_global_red_lggr`, pin 0b026fa | Partly done: waves A (#35) and B (#36) merged; C and D have no prompt yet |
 | PFP | `proposal_fidelity_protocol_pfp`, pin 8050c66; about 2% is mathematics | Same waves as LGGR |
@@ -52,7 +52,7 @@ Timeline. Dates and PR numbers are from `git log` and the reports; ranges are as
 
 Single slices beside the waves: DER-173 (`RelativePhaseWitness`, PR #40) and DER-195 (`RelativeHolonomyBridge`).
 
-Claim registry (`research/integration/legacy_2026-11-09/claim_registry.json`): 40 units, 1455 claims from 19L57G1 and H3V7N5QF, 247 verifier corrections applied.
+Claim registry (`dag/derivations/integration/legacy_2026-11-09/claim_registry.json`): 40 units, 1455 claims from 19L57G1 and H3V7N5QF, 247 verifier corrections applied.
 
 | Verdict | Claims |
 |---|---|
@@ -102,10 +102,10 @@ Pick one row of the wave 3 slice table. Find its module and its DER node in `dag
 
 ## Where this lives
 
-- [Legacy plan, 2026-11-09](../../../research/integration/legacy_2026-11-09/PLAN.md)
-- [Wave 1 report](../../../research/integration/legacy_2026-11-09/WAVE1_REPORT.md), [Wave 2](../../../research/integration/legacy_2026-11-09/WAVE2_REPORT.md), [Wave 3](../../../research/integration/legacy_2026-11-09/WAVE3_REPORT.md), [Wave 4](../../../research/integration/legacy_2026-11-09/WAVE4_REPORT.md)
-- [Wave 4 open items](../../../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
-- [Claim registry](../../../research/integration/legacy_2026-11-09/claim_registry.json)
+- [Legacy plan, 2026-11-09](../../../dag/derivations/integration/legacy_2026-11-09/PLAN.md)
+- [Wave 1 report](../../../dag/derivations/integration/legacy_2026-11-09/WAVE1_REPORT.md), [Wave 2](../../../dag/derivations/integration/legacy_2026-11-09/WAVE2_REPORT.md), [Wave 3](../../../dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md), [Wave 4](../../../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md)
+- [Wave 4 open items](../../../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- [Claim registry](../../../dag/derivations/integration/legacy_2026-11-09/claim_registry.json)
 - [Plan, waves A to D](../../../research/integration/legacy_2026-11-10/PLAN.md), [Wave A report](../../../research/integration/legacy_2026-11-10/WAVEA_REPORT.md), [Wave B report](../../../research/integration/legacy_2026-11-10/WAVEB_REPORT.md)
 - [Computation wave report](../../../research/integration/computation_2026-11-11/REPORT.md)
 - [Finite to continuum report](../../../research/integration/finite_to_continuum_2026-11-11/REPORT.md)

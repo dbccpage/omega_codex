@@ -50,7 +50,7 @@ open in this slice.
 
 Lean verifies the three declarations in
 [ComponentHolonomy.lean](../../../lean4/WitnessedDifference/ComponentHolonomy.lean).
-See the [source-bound receipt](../../../docs/wdp_component_holonomy_verification.json).
+See the [source-bound receipt](../../../dag/derivations/08_spine/lean_receipts/wdp_component_holonomy_verification.json).
 The [Rust census](../../../code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs)
 checks finite extension counts independently for every root in its test
 graphs. Its two-object identity and swap controls verify that the local
@@ -60,7 +60,7 @@ establishes the implication for arbitrary propositions.
 
 ## §4. Provenance and scope
 
-[OWE-28 in the Wave 4 ledger](../../../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+[OWE-28 in the Wave 4 ledger](../../../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 traces to 19L57G1 at `217130a61a1c591d42f746f7508ffa27b6f7b03b`,
 `research/natural_sections/STATUS.md`. DER-132 already constructs natural
 sections using roots constant along arrows. The new proofs use that

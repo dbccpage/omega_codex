@@ -25,7 +25,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
-The [Atlas account](../../../atlas/claims/03_finite_obstruction/hidden_chord_square.md) states the result for DER-338 in the [DAG JSON](../../derivation_dag.json). The direct source is the DER-342 editable-edge module
+The [Atlas account](../../../atlas/atlas_claim_ledger.md#der-338) states the result for DER-338 in the [DAG JSON](../../derivation_dag.json). The direct source is the DER-342 editable-edge module
 and its source-bound receipt. DER-342 specializes DER-133 from Omega Codex
 revision `9297a5b31b0753e3445125f261b3ecadcf39946c`, with legacy provenance at
 19L57G1 revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`.
@@ -64,7 +64,7 @@ allows one report followed by one fixed edit. The observation claim applies to
 two feasible completions. Mixed-feasibility pairs are counted in the census.
 
 The [Lean module](../../../lean4/WitnessedDifference/HiddenChordSquare.lean)
-and [receipt](../../../lean4/WitnessedDifference/HiddenChordSquare.verification.json)
+and [receipt](../../../dag/derivations/03_finite_obstruction/lean_receipts/HiddenChordSquare.verification.json)
 contain seven public theorems. `observation_resolves_iff` uses `propext` and
 `Quot.sound`. `equal_finite_cost_iff`, `no_common_edit`, and `isMinimumEdit_spec`
 use `propext`. `completion_defect`, `outer_parity_same`, and `one_bit_observations`

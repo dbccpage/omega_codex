@@ -16,10 +16,10 @@ How to read a rule.
 | Id | Rule | Source unit | Omega tie |
 | --- | --- | --- | --- |
 | R1 | A success rate uses all assigned allowed tasks as its denominator. | PFP-07 | `AGENTS.md:21` (comparison class) |
-| R2 | A cost or query count states the free information it starts from and checks the compatible fiber first. | PFP-07 | `AGENTS.md:21` extended; `docs/priced_observation.md:59` |
+| R2 | A cost or query count states the free information it starts from and checks the compatible fiber first. | PFP-07 | `AGENTS.md:21` extended; `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md:59` |
 | R3 | An efficiency gain is measured against the strongest direct baseline, not only enumeration. | PFP-07 | `AGENTS.md:21` extended |
 | R4 | A bound is reported with its endpoint and parameter range; a zero lower bound at an endpoint is not a zero value. | PFP-07 | `AGENTS.md:21` extended, `AGENTS.md:27` |
-| R5 | Acceptance or uniqueness is stated relative to a declared family and evidence record. | PFP-07 (verifier) | `AGENTS.md:21` extended; `docs/mirror_non_identification.md:18` |
+| R5 | Acceptance or uniqueness is stated relative to a declared family and evidence record. | PFP-07 (verifier) | `AGENTS.md:21` extended; `dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md:18` |
 | R6 | A constraint with no evidence is NOT_APPLICABLE or UNVERIFIABLE, never satisfied, and does not count as covered. | PFP-10 | `AGENTS.md:20`, `AGENTS.md:27` |
 | R7 | A count of named checks that passed is not a count of degrees of freedom, and a pin supplied by the caller is not an independent pin. | PFP-10 | `AGENTS.md:21`, `AGENTS.md:27` |
 | R8 | A regular-expression match on Lean source text is not a Lean check. | PFP-10 | `AGENTS.md:27`; `scripts/check_primitive_difference.py:1587` |
@@ -47,7 +47,7 @@ How to read a rule.
 
 **Legacy witness (historical).** With a constant free report, two different answers stay compatible and a query is needed. If the free report is p(x) = x, it reveals the answer, and the fixed and adaptive observation costs are both zero (a 0-query answer leaf). Admissions: the free report is admitted, and the candidate set is finite.
 
-**Omega tie.** `AGENTS.md:21` requires a lower bound or minimum to state its task; it does not mention free or initial information. R2 extends that line by requiring the task statement to include the information the task starts from. Omega already states its adaptive task this way: `docs/priced_observation.md:59` to `:61` gives the task as "a correct decision tree on `C` (after the free report, on each report fiber)", and `docs/priced_observation.md:146` records boundary examples for an unresolved and a resolved free measurement. The rule asks every cost report to do the same. This is the nearest Omega counterpart; the spec listed none.
+**Omega tie.** `AGENTS.md:21` requires a lower bound or minimum to state its task; it does not mention free or initial information. R2 extends that line by requiring the task statement to include the information the task starts from. Omega already states its adaptive task this way: `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md:59` to `:61` gives the task as "a correct decision tree on `C` (after the free report, on each report fiber)", and `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md:146` records boundary examples for an unresolved and a resolved free measurement. The rule asks every cost report to do the same. This is the nearest Omega counterpart; the spec listed none.
 
 ### R3. Direct baseline before an efficiency gain (PFP-07/direct-baseline-efficiency)
 
@@ -77,7 +77,7 @@ How to read a rule.
 
 **Legacy witness (historical).** A recorded replay: with evidence and per-candidate discrepancies held fixed, family {A} returns ACCEPTED, family {A, B} returns UNDERDETERMINED, and family {B} returns ACCEPTED (`AP_MD_004_unfixed_comparison_class.md:35` to `:37`). Two candidates that agree on the evidence can each be "uniquely accepted" by shrinking the family.
 
-**Omega tie.** `AGENTS.md:21` names the comparison class for lower bounds and minima only. The PFP-07 verifier found that this line does not cover acceptance relative to a declared family, and that the claimed Lean witness `L57-research-00/fixed-family-cheap` has no Omega counterpart. This rule extends the comparison-class requirement to acceptance and uniqueness statements. Omega precedent for the wording: `docs/mirror_non_identification.md:18` ("a specified comparison class and observation boundary").
+**Omega tie.** `AGENTS.md:21` names the comparison class for lower bounds and minima only. The PFP-07 verifier found that this line does not cover acceptance relative to a declared family, and that the claimed Lean witness `L57-research-00/fixed-family-cheap` has no Omega counterpart. This rule extends the comparison-class requirement to acceptance and uniqueness statements. Omega precedent for the wording: `dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md:18` ("a specified comparison class and observation boundary").
 
 ### R6. No vacuous decisions (PFP-10/no-vacuous-decisions)
 
@@ -156,7 +156,7 @@ These rows come from the PFP-10#2 slice goal ("record PFP-10 counterparts and ov
 
 - Target path: the unit slices name `research/integration/legacy_2026-11-09/reporting_rules.md`; the file is written at `research/integration/legacy_2026-11-10/reporting_rules.md`, as the D02 spec and the plan (`PLAN.md:153`) ask.
 - R5 (declared-family acceptance) is added from the PFP-07 verifier note; the PFP-07 map had marked it DUPLICATE of `AGENTS.md:21`.
-- R2: the spec gives no Omega counterpart for the free-information rule; `docs/priced_observation.md:59` to `:61` and `:146` are cited as the nearest one.
+- R2: the spec gives no Omega counterpart for the free-information rule; `dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md:59` to `:61` and `:146` are cited as the nearest one.
 - R10: the spec's counterpart `research/integration/legacy_2026-11-09/PLAN.md` holds no outage rule and is not cited; `tests/test_lean_receipts.py:67` is cited as the nearest Omega practice.
 - R7 and R8 are rules drawn from the PFP-10 overclaims (the map's `errors_or_overclaims` list); the separate file `research/integration/legacy_2026-11-10_pfp/PFP-10_ledger.md` named in the PFP-10#2 slice is not written, and its rows are the table above.
 - The unit slice for PFP-43#3 says "in the claim ledger"; `claim_registry.json` is generated by `build_registry.py` and takes no hand-written rows (`PLAN.md`, section 2, Ledgers row), so the three rules are recorded here instead.

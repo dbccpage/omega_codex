@@ -44,8 +44,7 @@ fool themselves, so every page of this wiki prints the pile next to the sentence
 | ARGUED | Reasoned in prose. No machine checked it. | The document that makes the argument. |
 | NOT YET IN THE REPOSITORY | Lives in the project Library or a neighbouring repository. | Where it lives and its date. |
 
-The derivation graph in `dag/` uses three wider buckets, DERIVED, OWED and IMAGINED.
-[Reading the map](reading_the_map.md) explains those.
+The [claim ledger](../../../atlas/atlas_claim_ledger.md) uses the DAG buckets DERIVED, OWED and IMAGINED. An OWED node may record a supplied assumption or an open obligation. A DERIVED node may carry a conditional Lean theorem, finite Rust evidence, or a historical custody record. [Reading the map](reading_the_map.md) shows how to tell which evidence supports an entry.
 
 ## What this does not say
 

@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
+  "nodes": [
+    "DER-340"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "priced_observation_digests",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "e7aef57f3b25144b4cfecd794fad9956c490c558",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-14T00:02:50+00:00",
+  "exit_code": 0,
+  "tests_run": 1,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/priced_observation_digests.rs": "be560c488b6d59accbbe3a2a2fddc9492e6945019981ac7eadb2ee7ffecef8f9",
+    "docs/priced_observation_verification.json": "823baa6503c0833e87e047bd00e93a84db231e330893a5684f66e021f9dd97a4",
+    "lean4/PricedObservation.lean": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

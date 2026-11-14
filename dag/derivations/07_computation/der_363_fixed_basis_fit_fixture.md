@@ -75,7 +75,7 @@ Commands:
 
 Source: Jeremy's proposal of 2026-11-13, "presentation-indexed hardness, one
 worked case", entered as
-[the atlas worked example](../../../atlas/computation_complexity_pvnp/fixed_basis_fit_worked_example.md).
+[the worked example](der_363/evidence/fixed_basis_fit_worked_example.md).
 There is no legacy repository source. The fixture is new and synthetic.
 
 Edges: from `OWE-01` (requires_admission; the DAG requires the Lean core host

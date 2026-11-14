@@ -25,7 +25,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
-The [Atlas account](../../../atlas/claims/03_finite_obstruction/editable_chord_square.md) states the result for DER-342 in the [DAG JSON](../../derivation_dag.json). The fixed topology and section theorem
+The [Atlas account](../../../atlas/atlas_claim_ledger.md#der-342) states the result for DER-342 in the [DAG JSON](../../derivation_dag.json). The fixed topology and section theorem
 are from DER-133 at Omega Codex revision `9297a5b31b0753e3445125f261b3ecadcf39946c`.
 That source traces the chord-square to 19L57G1 revision
 `217130a61a1c591d42f746f7508ffa27b6f7b03b`. This specialization supplies a binary
@@ -59,7 +59,7 @@ occurs exactly when only the chord is editable and the face parities differ.
    where both authorized single flips violate the initially flat second face.
 
 The [Lean module](../../../lean4/WitnessedDifference/EditableChordSquare.lean)
-has nine public theorems. The [verification receipt](../../../lean4/WitnessedDifference/EditableChordSquare.verification.json)
+has nine public theorems. The [verification receipt](../../../dag/derivations/03_finite_obstruction/lean_receipts/EditableChordSquare.verification.json)
 records their individual axiom dependencies and source and import hashes.
 `assembles_iff_vertex_labels`, `minimumCost_spec`, and `local_false_green_iff`
 use `propext` and `Quot.sound`. The other six public theorems use `propext`.

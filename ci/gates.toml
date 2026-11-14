@@ -1,7 +1,7 @@
 # Gates for local-gate (dbccpage/local-gate): `local-gate run` in this checkout.
-# Per PR, only these are REQUIRED: the Rust compiles, the Lean builds, and (when their paths
-# change) the two DER-336 Fisher test targets compile.
-# The deeper checks (Lean mutation suites, receipt replays, the Rust check suites) are opt-in until the math settles;
+# Per PR, REQUIRED checks include the Rust and Lean builds and the path-scoped
+# Fisher compilation and AutoP S1 execution gates below.
+# Other deeper checks (Lean mutation suites, receipt replays, Rust check suites) are opt-in until the math settles;
 # `suggest_checks` lists which of them a change reaches, without running them.
 
 [[gate]]
@@ -29,6 +29,14 @@ timeout = 3600
 why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
 
 [[gate]]
+id = "autop_s1"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s1", "--", "--include-ignored"]
+paths = ["code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "lean4/AutoPHiddenChordCensus.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "lake-manifest.json", "research/products/2026-11-13_omega_products/atpu_c5_netlist.tsv", "research/products/2026-11-13_omega_products/atpu_c5_schematic.svg", "research/products/2026-11-13_omega_products/design_check.json"]
+timeout = 1200
+why = "Execute S1's independent finite checker, CLI controls, committed circuit calculation, and explicit Lean comparison. The Lean test builds its own scoped census target before executing it, so this gate does not depend on gate order or an existing .lake cache."
+
+[[gate]]
 id = "suggest_checks"
 disposition = "ADVISORY"
 run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "--bin", "select_checks"]
@@ -39,6 +47,6 @@ why = "Lists the deeper checks this change reaches and any changed file no check
 id = "atlas_receipts"
 disposition = "ADVISORY"
 run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "tools/atlas_receipts/Cargo.toml", "--", "--root", ".", "--check"]
-paths = ["atlas/GENESIS.md", "atlas/codex/**", "dag/**", "tools/atlas_receipts/**"]
+paths = ["atlas/atlas.md", "atlas/atlas_claim_ledger.md", "atlas/atlas_change_log.md", "dag/**", "tools/atlas_receipts/**"]
 timeout = 600
-why = "Every node the Atlas story cites exists in the DAG, the declared page inventory is complete, and each page's receipts table (evidence pointers) matches the DAG."
+why = "The three active Atlas files link together, and the Atlas citations, index, and claim ledger match the DAG."

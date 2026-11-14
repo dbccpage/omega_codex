@@ -7,7 +7,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.SourceCoding"
 lean_file: "lean4/Computation/SourceCoding.lean"
-receipt: "docs/computation_source_coding_verification.json"
+receipt: "dag/derivations/09_information/lean_receipts/computation_source_coding_verification.json"
 parents:
   - "OWE-01"
   - "DER-184"
@@ -94,7 +94,7 @@ Sorting matters for the divisibility: after a block of size `2^(L − l)` is han
 
 ## §3. Lean Correspondence
 
-Module `Computation.SourceCoding` in `lean4/Computation/SourceCoding.lean`, receipt `docs/computation_source_coding_verification.json` (62 theorems for the module; 24 bound to this node, the other 38 to DER-502). Axiom tally for the 24: Quot.sound, propext: 17; propext: 6; none: 1. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.SourceCoding` in `lean4/Computation/SourceCoding.lean`, receipt `dag/derivations/09_information/lean_receipts/computation_source_coding_verification.json` (62 theorems for the module; 24 bound to this node, the other 38 to DER-502). Axiom tally for the 24: Quot.sound, propext: 17; propext: 6; none: 1. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED), as written in Lean:
 

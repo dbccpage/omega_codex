@@ -1,7 +1,7 @@
 # Morphism classes and initiality of two-element candidates (19L57G1 S9.2)
 
 Module: `lean4/WitnessedDifference/MorphismClasses.lean`, DAG node DER-335.
-Receipt: `docs/wdp_morphism_classes_verification.json` (34 theorems; 25 use no axiom, 8 use
+Receipt: `dag/derivations/01_pregenesis/lean_receipts/wdp_morphism_classes_verification.json` (34 theorems; 25 use no axiom, 8 use
 `propext` and `Quot.sound`, through `decide` on `Fin 3`, `simp_all` on `Bool` cases, and the
 statements that depend on them, and 1 uses `Quot.sound` alone, through function
 extensionality).
@@ -15,7 +15,7 @@ sweep.
 
 Source: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, file
 `research/s9_obligations/lean/S9Obligations/MorphismClasses.lean`. The claim registry of
-2026-11-09 (`research/integration/legacy_2026-11-09/claim_registry.json`, unit
+2026-11-09 (`dag/derivations/integration/legacy_2026-11-09/claim_registry.json`, unit
 L57-research-18) lists five entries of this file as INTEGRATE_LEAN: the positive cells,
 the countermodels, the irreflexive cells, the per-class statements and the classification.
 Its bounded table (entry `morphism-table-bounded`) is REFERENCE and is not carried.

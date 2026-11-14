@@ -18,7 +18,7 @@ ledger_rows:
   - "N04"
 lean_module: "WitnessedDifference.Beginning"
 lean_file: "lean4/WitnessedDifference/Beginning.lean"
-receipt: "docs/wdp_beginning_verification.json"
+receipt: "dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json"
 lean_theorems:
   - "related_are_ends"
   - "unoccupied_unrelated"
@@ -145,7 +145,7 @@ The note `FIRST_50_STEPS.md` orders 50 steps after the beginning as a reading; o
 
 - **Module**: `WitnessedDifference.Beginning`, file `lean4/WitnessedDifference/Beginning.lean`.
 - **Imports**: `WitnessedDifference.PointingFloor`. No Mathlib.
-- **Receipt**: `docs/wdp_beginning_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 35 theorems of the module; 35 are bound to this node in the DAG.
 

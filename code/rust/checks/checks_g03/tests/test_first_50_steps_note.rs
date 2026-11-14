@@ -15,7 +15,7 @@ use std::sync::OnceLock;
 const NOTE: &str = "research/cosmos_beginning/FIRST_50_STEPS.md";
 const NODE: &str = "DER-333";
 const MODULE_FILE: &str = "lean4/WitnessedDifference/Beginning.lean";
-const RECEIPT: &str = "docs/wdp_beginning_verification.json";
+const RECEIPT: &str = "dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json";
 
 const TAGS: [&str; 4] = ["ADMIT", "FORCED", "TIE", "PRICED"];
 const TAG_COUNTS: [(&str, usize); 4] = [("ADMIT", 12), ("FORCED", 33), ("TIE", 3), ("PRICED", 2)];
@@ -56,7 +56,7 @@ const NOT_DECLARATIONS: [(&str, &str); 12] = [
 const SAID_TO_OCCUR_IN: [(&str, &str); 3] = [
     ("Occurred", "lean4/OccurrenceLadder.lean"),
     ("require", "lean4/RequirementChannel.lean"),
-    ("two_arises", "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Breaking.lean"),
+    ("two_arises", "atlas/archive/finite_obstruction_calculus/genesis/lean4/Derivation/Breaking.lean"),
 ];
 /// Lean names the note cites from the Genesis repository that this repository does not hold.
 const OUTSIDE_REPOSITORY: [&str; 0] = [];

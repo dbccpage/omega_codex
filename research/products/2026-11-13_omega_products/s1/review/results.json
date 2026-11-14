@@ -1,0 +1,312 @@
+{
+  "schema": "omega.autop.s1.review.v1",
+  "recorded_at_utc": "2026-11-14T01:08:21.2656237Z",
+  "reviewed_head": "b1b0088274aea41b95829e2eaba57a6ec442459a",
+  "integrated_main": "34ed28a8659b2d51a5d2eba4b553fa0d5657a7dd",
+  "integration_commit": "f035a9ca03d7bf258f0aaae1db4d46085d5f22eb",
+  "scope": "Review fixes to required test integration, reproducible circuit evidence and relocated links; no production S1 semantic changes",
+  "commands": [
+    {
+      "command": "cargo build --offline --manifest-path code/rust/Cargo.toml --workspace",
+      "exit_code": 0
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml --workspace",
+      "attempt": "initial",
+      "exit_code": 101,
+      "failure": "Existing gate-catalog test still expected exactly three required gates; fixed to assert the new fourth gate and critical dependencies."
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g06 --test test_local_ci required_gates_cover_workspace_builds_and_fisher_tests",
+      "exit_code": 0,
+      "passed": 1
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml --workspace",
+      "attempt": "final",
+      "exit_code": 0,
+      "passed": 3452,
+      "failed": 0,
+      "ignored": 6,
+      "harness_results": 368
+    },
+    {
+      "command": "lake build",
+      "exit_code": 0,
+      "jobs": 385
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored --nocapture",
+      "exit_code": 0,
+      "passed": 15,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_editable_chord_square -- --include-ignored --nocapture",
+      "exit_code": 0,
+      "passed": 10,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": "code/rust/target/debug/select_checks.exe --worktree",
+      "exit_code": 0,
+      "advisory_verdict": "INCOMPLETE",
+      "detail": "The legacy selector does not discover the autop_s1 test crate. The required autop_s1 gate independently executes its comparisons; historical evidence is not recertified by this selector."
+    }
+  ],
+  "coverage": {
+    "s1_word_mask_cases": 1024,
+    "priced_policy_cases": 25088,
+    "checked_executions": 50176,
+    "resealed_mutations_rejected": 20,
+    "circuit_input_cases": 512,
+    "circuit_exact_candidate_pairs": 16,
+    "circuit_flat_face_pairs": 128,
+    "circuit_pin_groups": 16
+  },
+  "lean_checks": [
+    {
+      "module": "EditableChordSquare",
+      "verified": true,
+      "source_sha256": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
+      "theorems_checked": 9,
+      "dependencies": {
+        "faceDefect_eq_flux": [
+          "propext"
+        ],
+        "assembles_iff": [
+          "propext"
+        ],
+        "assembles_iff_vertex_labels": [
+          "propext",
+          "Quot.sound"
+        ],
+        "faceDefect_applyEdit": [
+          "propext"
+        ],
+        "repair_iff": [
+          "propext"
+        ],
+        "minimumCost_spec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "locallyRepairable_iff_separate_edits": [
+          "propext"
+        ],
+        "local_false_green_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "repair_requires_breaking_flat_face": [
+          "propext"
+        ]
+      },
+      "exit_code": 0
+    },
+    {
+      "module": "HiddenChordSquare",
+      "verified": true,
+      "source_sha256": "9e77f974c33cab668767e136baa3383b212f268e435e30a50200c71b13d6a10e",
+      "theorems_checked": 7,
+      "dependencies": {
+        "completion_defect": [],
+        "outer_parity_same": [],
+        "equal_finite_cost_iff": [
+          "propext"
+        ],
+        "no_common_edit": [
+          "propext"
+        ],
+        "observation_resolves_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "one_bit_observations": [],
+        "isMinimumEdit_spec": [
+          "propext"
+        ]
+      },
+      "exit_code": 0
+    },
+    {
+      "module": "PricedHiddenChordSquare",
+      "verified": true,
+      "source_sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9",
+      "theorems_checked": 9,
+      "dependencies": {
+        "read_separates": [
+          "propext",
+          "Quot.sound"
+        ],
+        "repairCorrect_iff_correct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "readOnce_has_decoder": [
+          "propext",
+          "Quot.sound"
+        ],
+        "readOnce_correct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "readOnce_cost": [
+          "propext",
+          "Quot.sound"
+        ],
+        "every_repair_policy_pays": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cheapest_adaptive_policy": [
+          "propext",
+          "Quot.sound"
+        ],
+        "adaptiveOpt_eq_cheapest": [
+          "propext",
+          "Quot.sound"
+        ],
+        "equal_unit_total_optimum": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "exit_code": 0
+    }
+  ],
+  "original_evidence": "Unchanged snapshots in the parent s1 directory and original proposal",
+  "remaining_limits": [
+    "No hosted GitHub checks; local-gate wrapper unavailable; required commands executed directly.",
+    "Four default-ignored relevant Lean comparisons explicitly pass; two unrelated ignored tests remain unrun.",
+    "Expensive environment-gated mutations not enabled.",
+    "No physical board, authenticated historical observation, committed edit, verified compiler, or performance claim.",
+    "S2 has not been implemented."
+  ],
+  "source_hashes": [
+    {
+      "path": ".gitattributes",
+      "sha256": "a87e6e8b8073a27ac84abe589ada72abafaedc6145977672aa4929c1486d6cab"
+    },
+    {
+      "path": "ci/gates.toml",
+      "sha256": "264a2bb650563009c9bf3f53039211e661d7e0f60e6d33a206c2a45b59c41f95"
+    },
+    {
+      "path": "code/rust/autop_s1/Cargo.toml",
+      "sha256": "795d0f61da5f92a361b6659fa80e29816ce61f261e1d7305d8d48b742b249a64"
+    },
+    {
+      "path": "code/rust/autop_s1/contract.json",
+      "sha256": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c"
+    },
+    {
+      "path": "code/rust/autop_s1/examples/hidden_chord.atp",
+      "sha256": "d7a55c8ad91ad541e002bae4fee2f070b07806c35a6ad729f0879ab1ad150b19"
+    },
+    {
+      "path": "code/rust/autop_s1/README.md",
+      "sha256": "12525b1bd049b1f055a77680e58089b2ac76577ce4044c1320550d9a728d1d4b"
+    },
+    {
+      "path": "code/rust/autop_s1/src/kernel.rs",
+      "sha256": "2f80fc9198cb10da52cc61f76794e4eb5162a1a02cbb5c9372a798208fdbc367"
+    },
+    {
+      "path": "code/rust/autop_s1/src/lib.rs",
+      "sha256": "c3d6c629a9ee983ddf049b6e398d6323e4cca6cf94b45dbe6f80547e9bb1b18a"
+    },
+    {
+      "path": "code/rust/autop_s1/src/main.rs",
+      "sha256": "42969da7c6e3143597d2877ff379bf4a2cda89cc1403e525b1812b80b7a2624b"
+    },
+    {
+      "path": "code/rust/autop_s1/src/profile.rs",
+      "sha256": "99d7119016487046a7c9a12d3643d79fe23d7e4bb0a373c7bc383135adc1bd95"
+    },
+    {
+      "path": "code/rust/autop_s1/src/runtime.rs",
+      "sha256": "4adbae16d5219f7dcf0fc8beb5d7b6935dc34277502ae7239ef874830631a4d1"
+    },
+    {
+      "path": "code/rust/autop_s1/src/verify.rs",
+      "sha256": "9597dd61ed049300644f247bcda797e863f79d1a34fee432f38de9eff187f0bc"
+    },
+    {
+      "path": "code/rust/autop_s1/tests/cli.rs",
+      "sha256": "00138db3aaae0498e748336e22492ab4cb3824e196cf2b901eac854ef13c2189"
+    },
+    {
+      "path": "code/rust/autop_s1/tests/product_evidence.rs",
+      "sha256": "38557b4ca4772011f59e0a91119ec32e946a95f97203f61fd8ef92e0346ccbc9"
+    },
+    {
+      "path": "code/rust/autop_s1/tests/s1.rs",
+      "sha256": "f1665bf56ff417f3fc59c34198ad5f806b88d402732ad2ee8988a291dcc6d97b"
+    },
+    {
+      "path": "code/rust/Cargo.lock",
+      "sha256": "d4eb1331cfe83dd6148cc38ca9ecf06b2f3db341743b5f0ffb2d61bcf47e1744"
+    },
+    {
+      "path": "code/rust/Cargo.toml",
+      "sha256": "46f84699869d0921f72c1b2b1cf5167ef3f8f4ce5357d5f5fc86561d46f2ce48"
+    },
+    {
+      "path": "code/rust/checks/checks_g06/tests/test_local_ci.rs",
+      "sha256": "607ce6ddffa6304676097d9de84aa48e54e2cbb0bcc7a0d928b22acac2a0a08f"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "17ba575a2d13f97fb68ffea423bdd8ebc39ef127af0214ed10eeb2ad584aa83e"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "43d86a0ddc2ee79cc4ca0a8316b1863cfbc4b1e30cab636c4f3c2ed8fbb3602f"
+    },
+    {
+      "path": "lean4/AutoPHiddenChordCensus.lean",
+      "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e"
+    },
+    {
+      "path": "scripts/local_ci/README.md",
+      "sha256": "05501b42111717705fcee7c5b6f069c7352574d7db39fd8dd77721f557f283c4"
+    }
+  ],
+  "local_log_hashes": [
+    {
+      "local_path": ".lake/pr95_review_build.log",
+      "sha256": "74029b1ff12bf60d348c3d67c5a5cdf04c9abbaf1529ac3f84b104d6e1db60fa"
+    },
+    {
+      "local_path": ".lake/pr95_review_workspace_tests.log",
+      "sha256": "508d90bcacb40d04670efef5d6506e5318b5b561c91e64ef78e7eebe22492e26"
+    },
+    {
+      "local_path": ".lake/pr95_review_workspace_final.log",
+      "sha256": "e1a549a356297b8d470cc6d6044d352869c721695712d66145c076b9f2053514"
+    },
+    {
+      "local_path": ".lake/pr95_review_gate_regression.log",
+      "sha256": "99866b1fbd35ba36922d0ff809f72893fd3959aa0697d990382ba99c633cd118"
+    },
+    {
+      "local_path": ".lake/pr95_review_lake_final.log",
+      "sha256": "6c68dc7cfb5dd7f8db38791cfcf122cecfde4acf9898a62b69b2fce05a7cd27a"
+    },
+    {
+      "local_path": ".lake/pr95_review_s1.log",
+      "sha256": "e8fc88bb00c833d67295a0bcd32a5eaf3bfbe46a2631f6e80171de284c41c22e"
+    },
+    {
+      "local_path": ".lake/pr95_review_existing_c5.log",
+      "sha256": "14e4caec79a07843f0062bdf57a9379a67eedbe7957e807b51c3a448ef91aa23"
+    },
+    {
+      "local_path": ".lake/pr95_review_selector.log",
+      "sha256": "abc4ee4ecececa1a171655f2dd4da414214b0dc3a78912ef3ff5c2f35afd1de4"
+    }
+  ]
+}
