@@ -3635,6 +3635,131 @@ def main (args : List String) : IO UInt32 := do
 
 </details>
 
+### miniF2F statement locks for H3
+
+[ran] Verified six source blobs at the pinned DeepMind release, including its Test and Valid splits, import root, Lean toolchain and Lake dependency files. A Rust scan located all 244 Test declarations and 256 Valid declarations. For Test, the spine records each theorem name, byte span and SHA-256 of the exact signature bytes from the end of its original name up to the proof assignment. It also hashes the generated header, which uses a fixed submission name, the pinned import, Nat and Real scopes, and both disabled implicit-variable options from Lake. Independent recomputation matched all 244 signature and header hashes. Changing one byte of each signature produced 244 different hashes. [Pinned test source](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/Test.lean#L6) [Lake options](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/lakefile.lean#L7) [Dependency lock](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/lake-manifest.json)
+
+[ran] Test has 242 placeholder bodies and two published proofs. The arithmetic proof uses a term after the assignment, and the complex arithmetic proof uses a tactic block. The lock ends before either body. Valid has a declaration under a one-command Polynomial scope, so the Test preamble cannot be reused blindly to lock Valid. [read] Both splits and the two proofs are public. [Published remainder proof](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/Test.lean#L1271) [Published complex proof](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/Test.lean#L1437) [Scoped validation theorem](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/Valid.lean#L1531)
+
+[ran] Lean 4.33.0 accepted the exact arithmetic statement as a renamed core declaration without axioms. Using the earlier declaration grader, the real proof was accepted, an altered conclusion received wrong-type, and a placeholder with the correct type received forbidden-axiom sorryAx. Here the public arithmetic problem supplies a real statement control. The pinned benchmark dependencies require Lean 4.27.0. [inferred] Acceptance for H3 still requires type checks on all 244 headers in that exact environment and execution of the isolated benchmark feedback paths. [Benchmark toolchain](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/lean-toolchain) [Pinned import root](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/ProblemImports.lean)
+
+<details>
+<summary>Source lock replay</summary>
+
+[ran] Recompute Git blob IDs as SHA-1 over the Git blob header and bytes. Rust 1.99.0 built the following pinned-file scanner with rustc --edition=2021 -O -C debuginfo=0 scan.rs -o scan.exe. Run scan.exe on each split. The tab-separated fields are theorem name, source line, signature start byte, assignment start byte, body start byte, placeholder flag and local scope flag. Hash the exact UTF-8 range from signature start through the byte before assignment. For the generated Test header, prepend the locked public preamble and theorem submission and append the assignment and LF. The scanner handles the layouts observed in these immutable input files. Lean parsing and type equality are separate checks.
+
+```rust
+use std::{env, fs};
+
+#[derive(Debug, PartialEq)]
+struct Token<'a> {
+    bytes: &'a str,
+    start: usize,
+    line: usize,
+    column: usize,
+    depth: usize,
+}
+
+fn tokens(s: &str) -> Vec<Token<'_>> {
+    let mut out = Vec::new();
+    let mut at = 0;
+    let (mut line, mut column) = (1, 1);
+    let mut delimiters = Vec::new();
+    let bytes = s.as_bytes();
+    while at < bytes.len() {
+        let start = at;
+        let rest = &s[at..];
+        let c = rest.chars().next().unwrap();
+        let mut emit = true;
+        if c.is_whitespace() {
+            at += c.len_utf8();
+            emit = false;
+        } else if rest.starts_with("--") {
+            at += rest.find('\n').unwrap_or(rest.len());
+            emit = false;
+        } else if rest.starts_with("/-") {
+            at += 2;
+            let mut nesting: usize = 1;
+            while nesting > 0 {
+                let two = bytes.get(at..at + 2).expect("unfinished block comment");
+                match two {
+                    b"/-" => { nesting += 1; at += 2; }
+                    b"-/" => { nesting -= 1; at += 2; }
+                    _ => at += 1,
+                }
+            }
+            emit = false;
+        } else if c == '"' {
+            at += 1;
+            loop {
+                match *bytes.get(at).expect("unfinished string") {
+                    b'\\' => { at += 2; }
+                    b'"' => { at += 1; break; }
+                    _ => at += 1,
+                }
+            }
+        } else if rest.starts_with(":=") {
+            at += 2;
+        } else if c.is_alphabetic() || c == '_' || c.is_ascii_digit() {
+            at += rest.char_indices().skip(1).find(|(_, x)| {
+                !(x.is_alphanumeric() || matches!(x, '_' | '\'' | '.' | '\u{2080}'..='\u{209f}'))
+            }).map_or(rest.len(), |(i, _)| i);
+        } else {
+            at += c.len_utf8();
+        }
+        if emit {
+            let depth = delimiters.len();
+            match c {
+                '(' | '[' | '{' | '⟨' => delimiters.push(c),
+                ')' => assert_eq!(delimiters.pop(), Some('(')),
+                ']' => assert_eq!(delimiters.pop(), Some('[')),
+                '}' => assert_eq!(delimiters.pop(), Some('{')),
+                '⟩' => assert_eq!(delimiters.pop(), Some('⟨')),
+                _ => {}
+            }
+            out.push(Token { bytes: &s[start..at], start, line, column, depth });
+        }
+        for x in s[start..at].chars() {
+            if x == '\n' { line += 1; column = 1; } else { column += 1; }
+        }
+    }
+    assert!(delimiters.is_empty());
+    out
+}
+
+fn main() {
+    let file = env::args().nth(1).expect("file argument");
+    let input = fs::read_to_string(file).expect("UTF-8 input");
+    let parsed = tokens(&input);
+    let beginnings: Vec<_> = parsed.iter().enumerate()
+        .filter(|(_, t)| t.bytes == "theorem" && t.depth == 0 && t.column == 1)
+        .map(|(i, _)| i).collect();
+    for (index, &i) in beginnings.iter().enumerate() {
+        let stop = beginnings.get(index + 1).copied().unwrap_or(parsed.len());
+        assert!(i + 2 < stop);
+        let theorem = &parsed[i];
+        let name = &parsed[i + 1];
+        let possible: Vec<_> = (i + 2..stop - 1)
+            .filter(|&j| parsed[j].depth == 0 && parsed[j].bytes == ":=" && (parsed[j + 1].bytes == "by" || (parsed[j + 1].bytes == "rfl" && parsed[j + 1].line > parsed[j].line))).collect();
+        let j = *possible.first().unwrap_or_else(|| panic!("no theorem body separator: {}", name.bytes));
+        assert_eq!(possible.len(), 1, "multiple top-level proof starts: {}", name.bytes);
+        let start_body = if parsed[j + 1].bytes == "by" { j + 2 } else { j + 1 };
+        let next_command = (start_body..stop).find(|&k| parsed[k].column == 1).unwrap_or(stop);
+        let body = &parsed[start_body..next_command];
+        assert!(!body.is_empty(), "empty body: {}", name.bytes);
+        let placeholder = body.len() == 1 && body[0].bytes == "sorry";
+        let contextual = i >= 4 && parsed[i - 4].column == 1
+            && parsed[i - 4].bytes == "open" && parsed[i - 3].bytes == "scoped"
+            && parsed[i - 1].bytes == "in";
+        println!("{}\t{}\t{}\t{}\t{}\t{}\t{}", name.bytes, theorem.line,
+            name.start + name.bytes.len(), parsed[j].start,
+            parsed[start_body].start, usize::from(placeholder), usize::from(contextual));
+    }
+}
+```
+
+</details>
+
 ### Paired effect margins and unresolved grades
 
 [inferred] The exact sign test compares favorable with unfavorable discordant pairs. Use it for the directional question. The stated 10-, 12- and 20-point claims concern the net favorable rate across all assigned pairs. For each comparator, define W=1 when only B solves for H1/H3 or only the comparator makes a false success for H2. Define L=1 for the reverse and set both to zero on a tie. The benefit is Pr(W=1) − Pr(L=1). Use the assigned cohort denominator. [LGGR exact scoring](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L22) [LGGR defer rule](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L126) [PFP matched public-check control](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L72) [miniF2F pinned test](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/MiniF2F/Test.lean#L13)
@@ -3716,6 +3841,8 @@ def main (args : List String) : IO UInt32 := do
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The [miniF2F source locks](#minif2f-statement-locks-for-h3) bind all 244 Test headers. The public core arithmetic case passed the exact-type and axiom controls in Lean 4.33.0.
 
 - [ran] The [earlier-pin follow-up](#checks-at-the-earlier-anomalon-pin) checked the four merge commits, the 25 embedded gate files, the Codex source mentions and ten terminalizer tests. The exact commands and source hashes are in the spine.
 

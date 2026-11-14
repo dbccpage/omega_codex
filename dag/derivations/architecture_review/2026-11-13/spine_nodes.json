@@ -19135,6 +19135,2875 @@
         ],
         "assumptions": "Equal marginal planning rates for each comparator. IID paired units within each marginal calculation. Joint dependence unspecified. Primary test and observed margin only. Guards and caps may reduce full endpoint power."
       },
+      "h3_pinned_statement_locks": {
+        "status": "VERIFIED_FINITE",
+        "evidence_tag": "ran",
+        "scope": "Byte locks and generated header identities for the pinned public Test split. One published arithmetic statement checked using Lean core. Benchmark-wide kernel typing and isolation remain open.",
+        "benchmark_pin": "f0a20e14c1eeccd859d51bb4c2b3ee487889c303",
+        "sources": [
+          {
+            "path": "MiniF2F/Test.lean",
+            "blob": "7d3a756cb3da856fc26096c8da440f086653cfc1",
+            "bytes": 75287,
+            "sha256": "8e135204947654a6f5234ee3da830ea7b72337f33dc29229fd8be6c69ac1c0b7"
+          },
+          {
+            "path": "MiniF2F/Valid.lean",
+            "blob": "97f0ea048e0805434b13b157bedffc99ea7ddb4e",
+            "bytes": 79060,
+            "sha256": "57fd247dd3539ce91e6c9659d00490c5b473b4d1aafae53f46455c92419b8850"
+          },
+          {
+            "path": "MiniF2F/ProblemImports.lean",
+            "blob": "bcd437e5d12dc670ce53021e53c67214bca15b7a",
+            "bytes": 121,
+            "sha256": "ed4eb9efdfe3698c65ccd225e804a32f4027f32d64e47376df20681f268024d6"
+          },
+          {
+            "path": "lake-manifest.json",
+            "blob": "09f703ea6d928153060c4e5c105a579930b09484",
+            "bytes": 3464,
+            "sha256": "cad92c205de4f395f68f2a2e5e13807f85c0bb5c53cd4a473fde91bea07ae40b"
+          },
+          {
+            "path": "lean-toolchain",
+            "blob": "5249182c0dd885dfd2c6fb87ed4b4113a2449a6c",
+            "bytes": 25,
+            "sha256": "d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb"
+          },
+          {
+            "path": "lakefile.lean",
+            "blob": "a9dbf04723ac20db8e1a1bafdf9126e627533ee5",
+            "bytes": 405,
+            "sha256": "b5d3fa8d15d85907c0f5fd027d7b03d7e6d683ad405f09d43ec10b78f099d5ab"
+          }
+        ],
+        "toolchain": "leanprover/lean4:v4.27.0",
+        "dependencies": [
+          [
+            "formal_conjectures",
+            "f564f8d7a6d28bfeea4deeb0c12aa81348da6d73"
+          ],
+          [
+            "mathlib",
+            "a3a10db0e9d66acbebf76c5e6a135066525ac900"
+          ],
+          [
+            "plausible",
+            "009dc1e6f2feb2c96c081537d80a0905b2c6498f"
+          ],
+          [
+            "LeanSearchClient",
+            "5ce7f0a355f522a952a3d678d696bd563bb4fd28"
+          ],
+          [
+            "importGraph",
+            "8f497d55985a189cea8020d9dc51260af1e41ad2"
+          ],
+          [
+            "proofwidgets",
+            "c04225ee7c0585effbd933662b3151f01b600e40"
+          ],
+          [
+            "aesop",
+            "cb837cc26236ada03c81837bebe0acd9c70ced7d"
+          ],
+          [
+            "Qq",
+            "bd58c9efe2086d56ca361807014141a860ddbf8c"
+          ],
+          [
+            "batteries",
+            "b25b36a7caf8e237e7d1e6121543078a06777c8a"
+          ],
+          [
+            "Cli",
+            "55c37290ff6186e2e965d68cf853a57c0702db82"
+          ]
+        ],
+        "locked_public_preamble": "import MiniF2F.ProblemImports\nset_option autoImplicit false\nset_option relaxedAutoImplicit false\nopen scoped Nat\nopen scoped Real\n\n",
+        "test": {
+          "locks": [
+            {
+              "id": "mathd_algebra_478",
+              "line": 13,
+              "signature_start": 554,
+              "assignment_start": 682,
+              "body_start": 690,
+              "signature_sha256": "6c612219a4881a8bb2cf6d8408632d9862aab5de553cbc1e5e320b00bda2f914",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "896191cead89a0207919c0bdd232b06f8db39b39dab8a8c281d8e46cde2638f0"
+            },
+            {
+              "id": "numbertheory_4x3m7y3neq2003",
+              "line": 17,
+              "signature_start": 732,
+              "assignment_start": 778,
+              "body_start": 786,
+              "signature_sha256": "d2e163c71e70f591c44f295d71e988f19326f9b53d4d1a8b61b7c3acf474637d",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "66df08c990f49691ce9467c639d72e79fc0132fd62cdb449481cbd2eb2ba0220"
+            },
+            {
+              "id": "aime_1983_p1",
+              "line": 22,
+              "signature_start": 994,
+              "assignment_start": 1216,
+              "body_start": 1224,
+              "signature_sha256": "d6f33570f870d037a04ab1874860c6e768cc4f377eca242ac29a0646c7baa2cf",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b4a05b59a45142cfe4b69f01baab182eaccf714499365c5236b3df3bdc8aceb2"
+            },
+            {
+              "id": "amc12_2001_p5",
+              "line": 30,
+              "signature_start": 1570,
+              "assignment_start": 1701,
+              "body_start": 1709,
+              "signature_sha256": "ef0b51f5e3038de52b7e9886d43ba3d3f1d3e7ff73245450a49e164c3250f1a9",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5c61036f4ee2b6adaaea1846dc01f0dd4da3f614ae351473754eb759784a689e"
+            },
+            {
+              "id": "mathd_algebra_141",
+              "line": 37,
+              "signature_start": 1885,
+              "assignment_start": 1971,
+              "body_start": 1979,
+              "signature_sha256": "19d8908439dcaf130738321598b0629cf387fec50fc8e3ebd7bc337ad5eeac91",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "581e85e2ea2cd83b2f76a4e021f00bd701da1891916209ccd5d1a43eeb686017"
+            },
+            {
+              "id": "mathd_numbertheory_3",
+              "line": 42,
+              "signature_start": 2108,
+              "assignment_start": 2161,
+              "body_start": 2169,
+              "signature_sha256": "8b9fad12a69a7c2ef326b3fbe01fac138040cca4b373fe5c312e3a431909c91a",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "fd99aa7505bcf99b17337bc429d661834094d2afe47686af064c52362f381f5a"
+            },
+            {
+              "id": "imo_1969_p2",
+              "line": 47,
+              "signature_start": 2428,
+              "assignment_start": 2649,
+              "body_start": 2657,
+              "signature_sha256": "85d1aa6b16484fe8b0449f5d6afbceafb0dbf0903b543ff1cf7f5cdbff06c473",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7f569a74fd65bcd07f85eac29d7b1d2f3f05dff9168022a52be66d243bb6bce3"
+            },
+            {
+              "id": "mathd_algebra_209",
+              "line": 53,
+              "signature_start": 2785,
+              "assignment_start": 2897,
+              "body_start": 2905,
+              "signature_sha256": "1b468db873bf3b4f242cdcbfad206723472f62a21fdde03ae1215f68280f6c9e",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7c17324745391db82adc17e2ac619161efe1aa81991ce80396eee4001ef9b160"
+            },
+            {
+              "id": "mathd_numbertheory_1124",
+              "line": 58,
+              "signature_start": 3037,
+              "assignment_start": 3102,
+              "body_start": 3110,
+              "signature_sha256": "ba25e66d42f6d4871b118642b65c2bf23354ad1a6b72c8bca08c2039cfa9f2e7",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5c1903a5c94a94a03f4c0385542bf4a047e199c54ea77b9db447bb72d1a77e1f"
+            },
+            {
+              "id": "imo_1983_p6",
+              "line": 65,
+              "signature_start": 3321,
+              "assignment_start": 3504,
+              "body_start": 3512,
+              "signature_sha256": "6a9ec183d362e988900e8ac59b870a11eb1670eb2d295058508f51dd87a13915",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "285a198392faf0f544a8a97ea5f55a14c56db1531dfa5c4f88a2ae90249f50f3"
+            },
+            {
+              "id": "mathd_numbertheory_237",
+              "line": 70,
+              "signature_start": 3627,
+              "assignment_start": 3670,
+              "body_start": 3678,
+              "signature_sha256": "111d92d7d3edfec5290a540abdbf1809ce6da39445f0fc82aa17cbe041bbd25c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c4457e744badc1471e39abf8e9ad6b3a2b4a8d0c396640aaa50d5a8b972ee594"
+            },
+            {
+              "id": "mathd_algebra_33",
+              "line": 75,
+              "signature_start": 3812,
+              "assignment_start": 3912,
+              "body_start": 3920,
+              "signature_sha256": "cd8651660bb3056b2b9936006e613db73b39f7970b2f303f0576ccccf4a76d22",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c73fe758bfb76fab7af8e8433c5360b452c906d46f1721514f1136479df1aed2"
+            },
+            {
+              "id": "amc12b_2021_p3",
+              "line": 83,
+              "signature_start": 4205,
+              "assignment_start": 4284,
+              "body_start": 4292,
+              "signature_sha256": "703667e87240d9a6239c333bd78afc473616c8fc3ae521ab04c23c8f2ada2e8f",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "296aced1f039793f5956fa165d92a35c1ca093bd1fdb0aa0f4249bd0643a9077"
+            },
+            {
+              "id": "mathd_numbertheory_299",
+              "line": 87,
+              "signature_start": 4417,
+              "assignment_start": 4457,
+              "body_start": 4465,
+              "signature_sha256": "156295de35c9e2f241fced5e57255a75aa30bd698479e4c59873a2ba7ea88ddc",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "cf3051edbef64f3108b6bdeed6733e63bd2e1ea71804573fc4b05d5afae2c28a"
+            },
+            {
+              "id": "amc12b_2020_p2",
+              "line": 93,
+              "signature_start": 4793,
+              "assignment_start": 4906,
+              "body_start": 4914,
+              "signature_sha256": "e08bb8c9a06c88a1d258721a6a520005efd59bdc89701515a63059ec39789e7c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "3b6bb8f1032183fae0bcbaa736d6cfced4e6cd247c8c71c33ebf6b10e1126fe7"
+            },
+            {
+              "id": "algebra_sqineq_unitcircatbpabsamblt1",
+              "line": 98,
+              "signature_start": 4965,
+              "assignment_start": 5037,
+              "body_start": 5045,
+              "signature_sha256": "a50545be99616057e22f3bbea710a2bed236c5b693c360cc83edcff2bf3583a6",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "38584554476e458f2a6e6c6d1e9dd7e36ed92f533f3a71e6f0855e66a6d5f160"
+            },
+            {
+              "id": "imo_1977_p6",
+              "line": 104,
+              "signature_start": 5298,
+              "assignment_start": 5418,
+              "body_start": 5426,
+              "signature_sha256": "dc5d708e22368f39fecd22eb0119bbc906748a616dfdab9520786c22aa11d1a1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "bf5a26d227824d3a6820e51b3aa78266dc91aa2013e0a7b2f44df8d860b2c64a"
+            },
+            {
+              "id": "mathd_algebra_419",
+              "line": 109,
+              "signature_start": 5520,
+              "assignment_start": 5597,
+              "body_start": 5605,
+              "signature_sha256": "6514958e696043edf08aabffc0a24525d274e2810f912024abc754b085531fc0",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e4273185282610df9772e35005e0ffec259549dda77c7de5a015f58aabd08397"
+            },
+            {
+              "id": "amc12a_2020_p10",
+              "line": 117,
+              "signature_start": 5906,
+              "assignment_start": 6037,
+              "body_start": 6045,
+              "signature_sha256": "5cd8b08b94082697bcc9f866d09dad42ad5ea21b211a5f7a9a486fdde46950a4",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "835a078ad6f72b6e65aa64e63f2039e6ebea0126e693824c5c42765d1d84a62c"
+            },
+            {
+              "id": "imo_1960_p2",
+              "line": 124,
+              "signature_start": 6199,
+              "assignment_start": 6386,
+              "body_start": 6394,
+              "signature_sha256": "454fc23d335b6f9698f56f0d04a80de844ab7e8a6dd6f73471fee18e08a6ac0e",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c8dc4f45dc30024ff5b807bafa183a01f19a464f97e46f4f0a39f315df9d62c0"
+            },
+            {
+              "id": "mathd_numbertheory_427",
+              "line": 132,
+              "signature_start": 6546,
+              "assignment_start": 6678,
+              "body_start": 6686,
+              "signature_sha256": "5b38f2c6ec66b3ea2178ca14bdba29717f56f44dd2172b2910f14ae2e4100c29",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "fce70e57bde313dc20fa01d34b6f5f46a50aecc0bedc010a48d219cd4836a5cd"
+            },
+            {
+              "id": "numbertheory_x5neqy2p4",
+              "line": 136,
+              "signature_start": 6723,
+              "assignment_start": 6758,
+              "body_start": 6766,
+              "signature_sha256": "ff613cc3fe10e7fc6d1224ff0a6b85e5e67ce07236634cb017bad9fcc083d1da",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e16f3e9c4c85c98d94a1b1bccdf2f9b2ab953ef159b733ea4544b112cd775b2d"
+            },
+            {
+              "id": "imoshortlist_2007_algebra_p6",
+              "line": 144,
+              "signature_start": 7080,
+              "assignment_start": 7248,
+              "body_start": 7256,
+              "signature_sha256": "705b80ce02fab272290ae5778be298b030169e3e19bdf5fd0c88cb84b001c41d",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "351233b0dc271eb2d3c065d27e60b5b866cd05834e9eeebe72813e0218a01a43"
+            },
+            {
+              "id": "mathd_algebra_398",
+              "line": 151,
+              "signature_start": 7392,
+              "assignment_start": 7511,
+              "body_start": 7519,
+              "signature_sha256": "60228ac059dfce1b210eb329f35d277324e6fbf1f34312188d0dd2e8ff49f136",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "be10bf992dc94c35a404c4a7c6df0908de999087e76f6d71e5dca58518f12950"
+            },
+            {
+              "id": "imo_1963_p5",
+              "line": 156,
+              "signature_start": 7639,
+              "assignment_start": 7716,
+              "body_start": 7724,
+              "signature_sha256": "65c479821af0a9f058c57e1ee2a8c34d795a2ece75db491f9327b3ecf4f84fc6",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "055b41641c1d59bebe94efeee44f008724c10e087c472566736ef12b979df22d"
+            },
+            {
+              "id": "mathd_numbertheory_430",
+              "line": 161,
+              "signature_start": 8049,
+              "assignment_start": 8309,
+              "body_start": 8317,
+              "signature_sha256": "caa5be3e2e27a3def3fce01a5c2fe36f1e12aab6f6581c63fb4df1b8b3f5b641",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "78d466cd3b1587b97730df581d3dce1bced5de8cc84581e962f45551cc65bf81"
+            },
+            {
+              "id": "mathd_algebra_459",
+              "line": 168,
+              "signature_start": 9092,
+              "assignment_start": 9255,
+              "body_start": 9263,
+              "signature_sha256": "84ddddec984f8c7191d215c80d178549a60279463ee0c09a56bf01d9235e27b8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "08e0df2768bc318228d366bc75e0a187bcaae220e911dbd0e7fbd564e4161176"
+            },
+            {
+              "id": "induction_12dvd4expnp1p20",
+              "line": 172,
+              "signature_start": 9303,
+              "assignment_start": 9340,
+              "body_start": 9348,
+              "signature_sha256": "8ac2e2b488e648082e6ecc768a5e8d8f46ff44f8c2c77c6177f7b035422a8e9f",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "ba210e223ef8f9299c6d68434ce4a50068cf7e7e4a9a7b4da2c0a0b03b25a63b"
+            },
+            {
+              "id": "mathd_algebra_320",
+              "line": 178,
+              "signature_start": 9658,
+              "assignment_start": 9891,
+              "body_start": 9899,
+              "signature_sha256": "da13928a55fcfd58db1eb512622a445d38688122f166832a339ae146a238a1d1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6c786dd7c8b1a3038b7ec00933478e68ef3aa82e2f892a6ec3d6ae6ae29649d0"
+            },
+            {
+              "id": "mathd_algebra_137",
+              "line": 185,
+              "signature_start": 10117,
+              "assignment_start": 10191,
+              "body_start": 10199,
+              "signature_sha256": "093ec3b71427b6d8bb3ff1f3e8a2ad896f26e2d78c3c449aedfd17a17cea214c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "1698f82ede37a70fb447b6224be08eb111bfbf836e3ac0f300d9b979e8f93080"
+            },
+            {
+              "id": "imo_1997_p5",
+              "line": 189,
+              "signature_start": 10324,
+              "assignment_start": 10450,
+              "body_start": 10458,
+              "signature_sha256": "3b36ef6d92309a04b2c264e5c0f1447058a1706d06b546f252fc9866f049b351",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2b45a090b4d434a7ee09fca3742c6a00466aa6a52c6187531738b522f0ca7fa7"
+            },
+            {
+              "id": "mathd_numbertheory_277",
+              "line": 196,
+              "signature_start": 10661,
+              "assignment_start": 10776,
+              "body_start": 10784,
+              "signature_sha256": "2cbc760179b7b121cba351b8b10b1a7c777b2a9afca2c511d7cd5eda5bcc92e4",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "ae645f7153daf3eb32166c869ef99e8cec7b16311a7022a6bc33dc1ee10e92f7"
+            },
+            {
+              "id": "mathd_numbertheory_559",
+              "line": 204,
+              "signature_start": 11023,
+              "assignment_start": 11114,
+              "body_start": 11122,
+              "signature_sha256": "d0498963145beb93b791a0d5c6c786147605b5a6971428d8b6bc99c6be7c059d",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e04d73af1e8306c7795a77e0bb1955d2d6cbf67f0394cd240db426068fd52e1b"
+            },
+            {
+              "id": "mathd_algebra_160",
+              "line": 210,
+              "signature_start": 11434,
+              "assignment_start": 11510,
+              "body_start": 11518,
+              "signature_sha256": "16e984fa0d6b08341680a3fd8c7058b7706e08c131f17e86481c8b03c452fe26",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "de706a3984b2005acfdbc60cb27ad251e7bb603b991ad9d469c1903c521f621b"
+            },
+            {
+              "id": "mathd_algebra_24",
+              "line": 215,
+              "signature_start": 11723,
+              "assignment_start": 11766,
+              "body_start": 11774,
+              "signature_sha256": "445640374c93c4962a8b5f097c61982d94eec2f5f7791b8314012d09d62a0499",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "430d63a4183abbaeb3cdb834ef332a22662ff799e94bae9cc82674c824577266"
+            },
+            {
+              "id": "mathd_algebra_176",
+              "line": 219,
+              "signature_start": 11851,
+              "assignment_start": 11904,
+              "body_start": 11912,
+              "signature_sha256": "1ad735c976e6c12ca3f3fc52ed1e7818f7347ea529381160af19a7f151be71ff",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "754692f9774b03c176598ba3033652c14fc8e130f83c7557a6cf032ec5a54d0c"
+            },
+            {
+              "id": "induction_nfactltnexpnm1ngt3",
+              "line": 222,
+              "signature_start": 11955,
+              "assignment_start": 12003,
+              "body_start": 12011,
+              "signature_sha256": "e755a25a445c4e7d2523e7c62a55ccec5c5a8a122fa72f2b3aee1ad1bebd0d55",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c395af98fb349b8994ecc6fa664de78d88bdcfb8d118e14729bf6860d6b212ba"
+            },
+            {
+              "id": "mathd_algebra_208",
+              "line": 226,
+              "signature_start": 12121,
+              "assignment_start": 12176,
+              "body_start": 12184,
+              "signature_sha256": "470f80c12a428f1280014fdaa3f36132a06aaa2d8484ac76c94a033d2810089b",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5720811505474c6a8c7ebf17210207848ec5895731e1a33e159d490f6dc2c3c4"
+            },
+            {
+              "id": "mathd_numbertheory_353",
+              "line": 230,
+              "signature_start": 12308,
+              "assignment_start": 12381,
+              "body_start": 12389,
+              "signature_sha256": "10d39eaa571b8ce279b919b35c38654d47161c3ed1f54a235c46a1374a7f09c0",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7f465e9843d84cb9872fc380d5c88749881b77efde9299e5729ac11a9644d6fb"
+            },
+            {
+              "id": "numbertheory_notequiv2i2jasqbsqdiv8",
+              "line": 233,
+              "signature_start": 12439,
+              "assignment_start": 12531,
+              "body_start": 12539,
+              "signature_sha256": "634113b83f4f879ba284a6716eda0b1684c4e3a578bfb74cafa061db1f5f3b21",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a2f1fef814f98e1e7d7387e2a1c510d980f381b1d3bcdc3754076c211b95b6ff"
+            },
+            {
+              "id": "mathd_algebra_156",
+              "line": 239,
+              "signature_start": 12726,
+              "assignment_start": 12912,
+              "body_start": 12920,
+              "signature_sha256": "59d41df5b955eb59c02d8226740293e235afac670fdaae0220f49d9df6070806",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "ba263e0d6d9e6c03be446013c8a9a85f2bfb2af27d9a59d0720c7889ae25f918"
+            },
+            {
+              "id": "mathd_numbertheory_12",
+              "line": 245,
+              "signature_start": 13020,
+              "assignment_start": 13098,
+              "body_start": 13106,
+              "signature_sha256": "483aeb028acb3a8d8f4755d3d88e30eec140380fd7873a6244166f64f9189ab3",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "4620e8303d00ff6ac91c65cc0efc9491e5276a886435cd134aca9bd275e96aca"
+            },
+            {
+              "id": "mathd_numbertheory_345",
+              "line": 250,
+              "signature_start": 13233,
+              "assignment_start": 13293,
+              "body_start": 13301,
+              "signature_sha256": "99ab3ba1251fef68e3635a09d99b1725c4b3ce026e2b6fb56f8df2a063a65985",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2b46140aa1220f1c851f78f4ff955c68c6bb157613aab96b3a0616aa24c21c40"
+            },
+            {
+              "id": "mathd_numbertheory_447",
+              "line": 254,
+              "signature_start": 13431,
+              "assignment_start": 13512,
+              "body_start": 13520,
+              "signature_sha256": "5b3ae0482a61f8e7f70b02877f4140f2ad74a5af98726e3a813c362ff730549e",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5ade3ba618ec5194930eb7296e3b34eac6ce1a2b8be976124964379ca425d626"
+            },
+            {
+              "id": "mathd_numbertheory_328",
+              "line": 259,
+              "signature_start": 13633,
+              "assignment_start": 13655,
+              "body_start": 13663,
+              "signature_sha256": "ce5151e62d576842aecd0c63decfbc72a16e4d3bbc4f16b3649285f56d4551c3",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7fbdb4e9c539433134af441e432029cab244918f156f68f157c430ab3a6e388e"
+            },
+            {
+              "id": "mathd_numbertheory_451",
+              "line": 264,
+              "signature_start": 13972,
+              "assignment_start": 14179,
+              "body_start": 14187,
+              "signature_sha256": "5da421e01305123362d3ff6e09e5bf98844a681314901921c7d1100efe67ece4",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "fe88e15c9c267154d7513b18fe3c97bac49232c485224e1a0a50549ae42775e5"
+            },
+            {
+              "id": "aime_1997_p9",
+              "line": 274,
+              "signature_start": 14576,
+              "assignment_start": 14742,
+              "body_start": 14750,
+              "signature_sha256": "2e85b59298a16be345a6fd342571c44ea7c103d598a28ce81c244a2c48020984",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e60e87d5b242d62303974c8fefd71dad9ad4e3532db4cd999ba58657224af203"
+            },
+            {
+              "id": "algebra_sqineq_at2malt1",
+              "line": 279,
+              "signature_start": 14788,
+              "assignment_start": 14819,
+              "body_start": 14827,
+              "signature_sha256": "70610931f33cce173745ab15f1e775c9f212b28468857ecc89463409cecc6b4c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6754ed9400eb39f55c52513b1fccb22dd115709a85394a4ae9b25206d0a3252d"
+            },
+            {
+              "id": "algebra_apbmpcneq0_aeq0anbeq0anceq0",
+              "line": 282,
+              "signature_start": 14877,
+              "assignment_start": 15038,
+              "body_start": 15046,
+              "signature_sha256": "ca4172a76a69730df719cfda1d9be06a264793b7ab480384db84012fcb14ed08",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "ddda7b3da816b8c72f73ba46c903ffab6423c6e861bb1377a0339be0be38ac44"
+            },
+            {
+              "id": "mathd_algebra_171",
+              "line": 287,
+              "signature_start": 15137,
+              "assignment_start": 15198,
+              "body_start": 15206,
+              "signature_sha256": "0ee41bfc0185eca4444fc2a58a20b80193255bfae8da07bc5d0dd071117f4e6c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "da6302050e3be2e25d63c9c51f72b9c6bbe7390887481236789c25a71699a616"
+            },
+            {
+              "id": "mathd_numbertheory_227",
+              "line": 292,
+              "signature_start": 15544,
+              "assignment_start": 15616,
+              "body_start": 15624,
+              "signature_sha256": "6057bacc2cee49a7acc16ededf7e81343b4519fafdbd7ba6c9a3bb0c60be3eb1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "68aaeef9d43daffadc8e714e2f7ecbc7ea9cd008ea1bf7b3d3b9ee3f7256b5c0"
+            },
+            {
+              "id": "mathd_algebra_188",
+              "line": 298,
+              "signature_start": 15775,
+              "assignment_start": 15834,
+              "body_start": 15842,
+              "signature_sha256": "76b9293daa0fdcc87417419591fa98ec5be8ecf94f36c5ceab649092bd940f49",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a4d5d41e5fd97f8cd8c7d5ddea5c3ad8c7528e5b0c3ac59fa906a44e2c4a46f8"
+            },
+            {
+              "id": "mathd_numbertheory_765",
+              "line": 302,
+              "signature_start": 15970,
+              "assignment_start": 16032,
+              "body_start": 16040,
+              "signature_sha256": "d68ccd9ea55197970e79e64a088c0cc6d560c33ae0d0eb7211ff8a31a8f88d10",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5ac7c53ea267d787e37e9cc3c78e6b53eb4891c59a4ec4bee9a632e1db31abec"
+            },
+            {
+              "id": "imo_1959_p1",
+              "line": 307,
+              "signature_start": 16175,
+              "assignment_start": 16241,
+              "body_start": 16249,
+              "signature_sha256": "5a05b88eaba8381bde1480c61451e43917929142af788ad56cbaffaa90dfe2c6",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f35fa7d78d0ab2111658cc60508fdb80987412617ff625d54d6430ec1fba30c6"
+            },
+            {
+              "id": "mathd_numbertheory_175",
+              "line": 311,
+              "signature_start": 16332,
+              "assignment_start": 16353,
+              "body_start": 16361,
+              "signature_sha256": "6562d4fd06a8895b020d2ae38822bb28eefbfefe9382f0c754141072289c4eae",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e680d93a2b1534fd1ea98a78c6552f1c3f1602f0810e5ebbb61ccff5bbc1bd95"
+            },
+            {
+              "id": "induction_sumkexp3eqsumksq",
+              "line": 314,
+              "signature_start": 16402,
+              "assignment_start": 16487,
+              "body_start": 16495,
+              "signature_sha256": "139a01c5fa7e20df7739e1799b40762b456d4cd82a0b5279183bdd33038c75d3",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b0d25c11dc0858e868a5660cc07535ed5302e5d04e9ae64b00b85c0771f5d26b"
+            },
+            {
+              "id": "numbertheory_fxeq4powxp6powxp9powx_f2powmdvdf2pown",
+              "line": 318,
+              "signature_start": 16560,
+              "assignment_start": 16711,
+              "body_start": 16719,
+              "signature_sha256": "4e97b5c33bcfa9e0675d3f01da1697995e8aecd3d48bddcda22839e5b0677bc5",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "4a8ecf48357adf9c11b13076e68f3982e32e51abc2161baa30819f3bde449a81"
+            },
+            {
+              "id": "imo_1992_p1",
+              "line": 325,
+              "signature_start": 16862,
+              "assignment_start": 17041,
+              "body_start": 17049,
+              "signature_sha256": "5b856bd1bd7d96c5f121f3d92da0d4f3b28346c697485b081e255bf0cde7242a",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e8ed6275377f298a031d6b1dffa0b04f49f777429fcefb13f851b6359641c33d"
+            },
+            {
+              "id": "imo_1982_p1",
+              "line": 333,
+              "signature_start": 17286,
+              "assignment_start": 17495,
+              "body_start": 17503,
+              "signature_sha256": "9a5028017f7ca8bd3a52f86d4ad2111bdbde1b3554b19a7df319be0b042de0ed",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "780ea4ad0fa86b0db32c2c3b4c608ed4b32d7275e2813c3b6b1972afc2608527"
+            },
+            {
+              "id": "aime_1987_p5",
+              "line": 339,
+              "signature_start": 17623,
+              "assignment_start": 17724,
+              "body_start": 17732,
+              "signature_sha256": "e200653ef235c19ff3abadee443570c805200cecb586cdba4d7194a53ed87d53",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "ee6bdfe59280f103dd264a4baff14f32f29215872cdbb4a3d57b834e99d43877"
+            },
+            {
+              "id": "mathd_algebra_346",
+              "line": 344,
+              "signature_start": 17841,
+              "assignment_start": 17944,
+              "body_start": 17952,
+              "signature_sha256": "f9bcfd171591dc19ccf34bb48f7089d83fe98be5bdf19750af2c05d3da5750f5",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c255fb0b5887b9ec54befd2827c5e291e578d7e3be7bca9ed5c3f90270c238dd"
+            },
+            {
+              "id": "mathd_algebra_487",
+              "line": 349,
+              "signature_start": 18066,
+              "assignment_start": 18235,
+              "body_start": 18243,
+              "signature_sha256": "9efff4a7437deeacf14ca05e9a6eabdd4945c36dd5cd6c53c919cb526f510b4a",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "85bf62f595e296b8cbd94b0e5933bc52ce0228401abd8aa69c780d336ecfce67"
+            },
+            {
+              "id": "mathd_numbertheory_728",
+              "line": 354,
+              "signature_start": 18324,
+              "assignment_start": 18354,
+              "body_start": 18362,
+              "signature_sha256": "893d15a95c45a598f531b78a460205495b79f9f55f7a6dbe27a152cf93f15391",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "04c91a5805c8396411ddfcb7c28f133792e67a6ac76f6671faedda8b2c2b4256"
+            },
+            {
+              "id": "mathd_algebra_184",
+              "line": 359,
+              "signature_start": 18511,
+              "assignment_start": 18627,
+              "body_start": 18635,
+              "signature_sha256": "62afd407fc36712a666f060e3ebfd5796e2cbc47678713b1996f4cf8ec954b6e",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2bf4ac0236b605bbc03c3b8287a0eb5a5735253101e8ef7c92a9a07795b172fe"
+            },
+            {
+              "id": "mathd_numbertheory_552",
+              "line": 365,
+              "signature_start": 18872,
+              "assignment_start": 19085,
+              "body_start": 19093,
+              "signature_sha256": "85a0b794e79dcf011d8b4aca8e858f4fc2353c84f615377c0cb4814fbeeffa56",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5a940c84eb87558669fd1713e02ec0b33f6f2a49101d58f654398a1869770634"
+            },
+            {
+              "id": "amc12b_2021_p9",
+              "line": 373,
+              "signature_start": 19333,
+              "assignment_start": 19469,
+              "body_start": 19477,
+              "signature_sha256": "22bf483d5fbfcbe2a9046265e3680e6251346bdafb72eb973c15d94473de71dd",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "817a47a3629bc7c0c562840611d523b67aac9eef9ce9c3717d4c37785e9fa881"
+            },
+            {
+              "id": "aime_1994_p3",
+              "line": 381,
+              "signature_start": 19672,
+              "assignment_start": 19770,
+              "body_start": 19778,
+              "signature_sha256": "967c481c5704f82261fc6a97d57cf3aa1ca5988feefbdad9b0d5cb2a62560f68",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "81660c46fefe914919b4c53f3e7ff4801f57e221a3999926b1c0345f9e419107"
+            },
+            {
+              "id": "mathd_algebra_44",
+              "line": 387,
+              "signature_start": 19935,
+              "assignment_start": 20012,
+              "body_start": 20020,
+              "signature_sha256": "453031f02f651d4280d0ff7ddc7ad08038329feb5a38db7253a50c6a46237940",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b944afe9424a8c8ce94d0eb645d48872a1b700a2a1270ef902a2ef42b1497586"
+            },
+            {
+              "id": "mathd_algebra_215",
+              "line": 391,
+              "signature_start": 20127,
+              "assignment_start": 20223,
+              "body_start": 20231,
+              "signature_sha256": "ae239151be97962b57065bd6a7c9c0c7f253c784ceb18edf5dbb255c8cb57ae1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "442630a8290c340100750664ca95d1ec30734712f214d48f15c9c542564b3812"
+            },
+            {
+              "id": "mathd_numbertheory_293",
+              "line": 397,
+              "signature_start": 20371,
+              "assignment_start": 20445,
+              "body_start": 20453,
+              "signature_sha256": "d0db0d02477ae2f8524dc5e40cbef52e64266719c231c01c4c3a8d315de18659",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2ecd0794b77d0f1bb8059f3511cc5fce358ca19ad70e8c09871a250bdb90be29"
+            },
+            {
+              "id": "mathd_numbertheory_769",
+              "line": 401,
+              "signature_start": 20563,
+              "assignment_start": 20596,
+              "body_start": 20604,
+              "signature_sha256": "7c70162956093a5fd1ca4f228b92cb1db63ed17f49173fd6fe60942fa9c6bdee",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a3a0d1bcdc4855870c3e07e54de9fa0540c55b3ecf82da0186ee7c3cc2dc884c"
+            },
+            {
+              "id": "mathd_algebra_452",
+              "line": 406,
+              "signature_start": 20762,
+              "assignment_start": 20899,
+              "body_start": 20907,
+              "signature_sha256": "7b6982ae66d1f17d2ad6abfc7560fb4368ab852369447b9cf0c783a0d80609af",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "75de88975cdc42af1b9fdaef195eb8fba4a24aaf1139b236b31270fc6234594f"
+            },
+            {
+              "id": "mathd_numbertheory_5",
+              "line": 412,
+              "signature_start": 21044,
+              "assignment_start": 21140,
+              "body_start": 21148,
+              "signature_sha256": "f7510619f4f8dfc7ebc9a9adcea15b1db076934369a4a8f7a0d11d8c21fb8cd5",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2f45a8334217a975c67814fd9ad47a0ba734952cebc925b907c70fe3b74d251a"
+            },
+            {
+              "id": "mathd_numbertheory_207",
+              "line": 417,
+              "signature_start": 21220,
+              "assignment_start": 21251,
+              "body_start": 21259,
+              "signature_sha256": "1a1956c810156c13aaa6e24b894c4a030e84966447701401930723fa39fd31d7",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "9cc383f3fd53a8153d2e9ceb83f7a0d70c0366df4c21c52de76621e99c505cd0"
+            },
+            {
+              "id": "mathd_numbertheory_342",
+              "line": 421,
+              "signature_start": 21342,
+              "assignment_start": 21356,
+              "body_start": 21364,
+              "signature_sha256": "aad29b2bbbc83ba8f0b6620137d7be8ebfa3e5f77ba453ec9af41194670634e7",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c0fd2302158177aad79eb3610ffc5348eb470530ed83f1e0262c9865a788858e"
+            },
+            {
+              "id": "mathd_numbertheory_483",
+              "line": 426,
+              "signature_start": 21614,
+              "assignment_start": 21731,
+              "body_start": 21739,
+              "signature_sha256": "16ffcb45623656ba3bdd0294c8313bd732dbfe2f6828280d7721ca76badde01b",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "3dc360159c991df3552378c4f25eb21fbfa3084260ac98d4d951d292780a8139"
+            },
+            {
+              "id": "amc12b_2020_p21",
+              "line": 434,
+              "signature_start": 22049,
+              "assignment_start": 22181,
+              "body_start": 22189,
+              "signature_sha256": "e7694621eb1780749f828f42d60b7d9587f3bec37822ea1921873d8d311139cf",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2a5659897d73862cf72db77daff731c52296fd0eb271fe1699148d21972070ee"
+            },
+            {
+              "id": "amc12a_2003_p5",
+              "line": 445,
+              "signature_start": 22438,
+              "assignment_start": 22603,
+              "body_start": 22611,
+              "signature_sha256": "2b6b9d9b4d4030e3b0b6b2510264288db9f8eb1d9e4fdd54ec0740565f3196d3",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b5a1c35011858d86bd203e7d7e2edc1ab89b6d8bebeb71f4b5c6b8ab99a3be8c"
+            },
+            {
+              "id": "mathd_numbertheory_495",
+              "line": 454,
+              "signature_start": 22906,
+              "assignment_start": 23105,
+              "body_start": 23113,
+              "signature_sha256": "e8dd2260ae237d291c25c77d048b26f27106f5806ee16ebb04d44819c2d82c09",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "cb60eabae88690de907d4de4d5e214b7c6849626b1e47260f3789511e4ff4be1"
+            },
+            {
+              "id": "mathd_algebra_296",
+              "line": 467,
+              "signature_start": 23279,
+              "assignment_start": 23338,
+              "body_start": 23346,
+              "signature_sha256": "2cc3c0f9f18a9fb5cfbc8239bcda945de5acb8281f665e8a42d7941f585bc2e1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "ddad58098209bb93ea5c8eced8f1f189a3faf4dca238a47d06e589e5466c28db"
+            },
+            {
+              "id": "algebra_abpbcpcageq3_sumaonsqrtapbgeq3onsqrt2",
+              "line": 470,
+              "signature_start": 23406,
+              "assignment_start": 23593,
+              "body_start": 23601,
+              "signature_sha256": "b4ca38df38dbcab595a2fa50a8a52c2b45078fe9fd9aaa7e3813425a042b2c66",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "d6943ed9439152166be7927e0946cb2b1ceffe6589a023ca189200a20d1ef5a9"
+            },
+            {
+              "id": "algebra_2varlineareq_fp3zeq11_3tfm1m5zeqn68_feqn10_zeq7",
+              "line": 475,
+              "signature_start": 23671,
+              "assignment_start": 23767,
+              "body_start": 23775,
+              "signature_sha256": "754d1050b9833d79498dd1cf89e8aec673594fd7ca9a9c7da34cb7d0d9425990",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "4965cc99e129a6c7d3273a4322413d5b9cd5968c1517f52937e7ba4c16b02735"
+            },
+            {
+              "id": "mathd_numbertheory_247",
+              "line": 481,
+              "signature_start": 23925,
+              "assignment_start": 23973,
+              "body_start": 23981,
+              "signature_sha256": "f26995f5f073509816d9ec70721bd12893f55070c30a6ca3244c976c344f8692",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b7ce5ff26b166f70d77cd093300fe0f4a1e4a6014055b226c794e6f136e6e973"
+            },
+            {
+              "id": "induction_pord1p1on2powklt5on2",
+              "line": 484,
+              "signature_start": 24026,
+              "assignment_start": 24116,
+              "body_start": 24124,
+              "signature_sha256": "c92b6567b5511017bd438fe56743035cd87304c34d900aa361a3c2fb8f86d335",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c67dd3a280b78370b7c374575d19932ff0719ac35d8309451dbcaaadfb4602b4"
+            },
+            {
+              "id": "mathd_algebra_107",
+              "line": 489,
+              "signature_start": 24234,
+              "assignment_start": 24330,
+              "body_start": 24338,
+              "signature_sha256": "1912baabdb353f7806ecd6b35b762fd94fed48cd67e68bd499d79a14c492510c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7adcd26b82064dc6c703e980dc2ea3915a20c85cd8567a84035f85a765c0aa27"
+            },
+            {
+              "id": "numbertheory_2pownm1prime_nprime",
+              "line": 493,
+              "signature_start": 24385,
+              "assignment_start": 24460,
+              "body_start": 24468,
+              "signature_sha256": "ef3358d994c368e6b79c0c46df874d465d81a5585ac3f45cfc69573e832ff969",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "26b8bca2da4293cb4c04acb08c1506f5906627fe637ad5b896ce9d1d656170e1"
+            },
+            {
+              "id": "mathd_algebra_412",
+              "line": 499,
+              "signature_start": 24603,
+              "assignment_start": 24665,
+              "body_start": 24673,
+              "signature_sha256": "fc0a252bab02290e1bc38abd45effd30fc6017147eca4b25be5bf6c10385b5b9",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "47868b48d33d69bc24bc7d2cae25a77bca1076044a96c54b45149bbcfad32693"
+            },
+            {
+              "id": "amc12a_2013_p4",
+              "line": 505,
+              "signature_start": 24905,
+              "assignment_start": 24970,
+              "body_start": 24978,
+              "signature_sha256": "1c902f51b88b8e88cd4efe40b350c60fc448354910fd29adf86e7bc0123c5061",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "8ac689e9a38427eb06c697b82f444eb5666818287a27f8ea6a2b1e02ad67fbf7"
+            },
+            {
+              "id": "mathd_algebra_392",
+              "line": 510,
+              "signature_start": 25149,
+              "assignment_start": 25305,
+              "body_start": 25313,
+              "signature_sha256": "89d54eb6eb086da960b4833b04122bd2d400ef16b7034de19ff2aecd50334964",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "8c55894a29b1eb69f5922de0d1339447ecdd89ad23feb667e0bfb229a924f068"
+            },
+            {
+              "id": "mathd_numbertheory_314",
+              "line": 522,
+              "signature_start": 25600,
+              "assignment_start": 25701,
+              "body_start": 25709,
+              "signature_sha256": "8bc92251d96159cc4a2eaa250d390f09bb5704d0248786ff0288edff65d4a234",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7f2799c5c01da250e076526cddba4a8fa65723d5f85146934b786e4823f455c4"
+            },
+            {
+              "id": "induction_prod1p1onk3le3m1onn",
+              "line": 526,
+              "signature_start": 25753,
+              "assignment_start": 25860,
+              "body_start": 25868,
+              "signature_sha256": "c161d2fef4a072ad16529e206e3ce97c47856548e2512fe95db05f9399e36924",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "467206f8b6a4f15e4ad3b47756ce856e1591b72d6a5ff64549b9deb4613e5938"
+            },
+            {
+              "id": "mathd_numbertheory_343",
+              "line": 531,
+              "signature_start": 25996,
+              "assignment_start": 26048,
+              "body_start": 26056,
+              "signature_sha256": "9b85429378cb9c44a868aee7f330c4f39d7c7a0d7ffaf900c7362e2383d7dfd9",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "affda63fce97543429570ee9f07e4ca5f2fed9f068082acd1acb50f5a53f84ee"
+            },
+            {
+              "id": "mathd_algebra_756",
+              "line": 535,
+              "signature_start": 26140,
+              "assignment_start": 26216,
+              "body_start": 26224,
+              "signature_sha256": "56a43125ea9445cd0068dd2984b32523f2c8afcd6a8dca451dcc176dfa423a92",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6842efd273c0c5540c6c0672433f9b0e0880feb6a3cc4f629e01b0fca9b9b1f1"
+            },
+            {
+              "id": "amc12b_2002_p7",
+              "line": 546,
+              "signature_start": 26490,
+              "assignment_start": 26650,
+              "body_start": 26658,
+              "signature_sha256": "2c526ca63011620e1a5aa7ceb61e48f3f187b23e76d2aa6b171fcdaf4de7b94b",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "331298054d4ecceec2271902ce06f46bf887e0ee3a1a6c1e346936e56d0029fd"
+            },
+            {
+              "id": "mathd_algebra_80",
+              "line": 551,
+              "signature_start": 26733,
+              "assignment_start": 26803,
+              "body_start": 26811,
+              "signature_sha256": "d5d3f13ec5dce731be7568e918c37533a33351c26148b5d0048f51c3964ffdd8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6aca7b8a060159cf39ffd02cf6870c9005899d068e09855b3e84c9e246441086"
+            },
+            {
+              "id": "mathd_numbertheory_457",
+              "line": 555,
+              "signature_start": 26926,
+              "assignment_start": 26976,
+              "body_start": 26984,
+              "signature_sha256": "2f191712335e75d7a81f2dcb322e679bbce0317b3016f6832974e7c480cf523c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "491fac7ac7216ca2c1d9bf24511873dcf9c7ff85b0def22220314a4e86e4b650"
+            },
+            {
+              "id": "amc12_2000_p12",
+              "line": 562,
+              "signature_start": 27314,
+              "assignment_start": 27432,
+              "body_start": 27440,
+              "signature_sha256": "80172bb65c9c472b4f69411caec3bc79e13073d3f6b4fee5ea7fe7f48bfa091c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "598c822683f29762ae1fed17671181c093ed7c8fbebd6dc1548b1d9f4cfea42d"
+            },
+            {
+              "id": "mathd_numbertheory_135",
+              "line": 570,
+              "signature_start": 27724,
+              "assignment_start": 28010,
+              "body_start": 28018,
+              "signature_sha256": "222969c1e708eb1d9e3af3f758b8f0746524a7817d040989bddafee5c744a8a9",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "26c667ec00ea89cfbb79252bf0cf318812dba8ea1b39415139f51efcb4bfcbc4"
+            },
+            {
+              "id": "mathd_algebra_275",
+              "line": 578,
+              "signature_start": 28200,
+              "assignment_start": 28328,
+              "body_start": 28336,
+              "signature_sha256": "52d866a8d3a6cde52fadc3463f14ba4913176eec7d47b981e342a5f32e32f873",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "3c0447ee1328a687ee9c4dd68dc687972dcb7c41a1fe119bfc5db80f6b50c7b6"
+            },
+            {
+              "id": "mathd_algebra_388",
+              "line": 590,
+              "signature_start": 28453,
+              "assignment_start": 28555,
+              "body_start": 28563,
+              "signature_sha256": "c46a6fdf7adfb043d0bf618c1c7fb460292fed5108b637a31335d453f7bdb48a",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "d1f8abb3ea3a800d2c1bfb42e8e89d00727321e81c2017ef43ce6e3aa0e4c4f7"
+            },
+            {
+              "id": "amc12a_2020_p7",
+              "line": 598,
+              "signature_start": 29107,
+              "assignment_start": 29399,
+              "body_start": 29407,
+              "signature_sha256": "05aa7a86156994be9f95aeab07c42bfec3415052b2a4d0247a8ae729f13c2b60",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "1a93c00a4308ea97dff30af1f16bb6fbde3f2293a23f8483b06e68f897742e20"
+            },
+            {
+              "id": "imo_1981_p6",
+              "line": 605,
+              "signature_start": 29586,
+              "assignment_start": 29782,
+              "body_start": 29790,
+              "signature_sha256": "5b54c2f8f661612e95343646d4b755595c9dd5485be496392a96fafcf14be750",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "d0671ca9633814b55ce0b42a03566903fd5be6c794ab0a60f1b48d593f999f07"
+            },
+            {
+              "id": "mathd_algebra_263",
+              "line": 610,
+              "signature_start": 29859,
+              "assignment_start": 29945,
+              "body_start": 29953,
+              "signature_sha256": "0b38f2ef3b082f76694ceec21d091068c76b784be6dee7065ff58c5309006911",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "bac99411e01d285d0897ee19a8409c977dc9be8465b18cee7aba97c9d19eaada"
+            },
+            {
+              "id": "mathd_numbertheory_34",
+              "line": 616,
+              "signature_start": 30094,
+              "assignment_start": 30156,
+              "body_start": 30164,
+              "signature_sha256": "044c909110f8bede7edb1daf19bc8e3371a5ade51c38f5728ec133b747fc1de1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2ab66518b6583be735e4761a93aa751a6a9b351ec3b13b69380e48e5615612e3"
+            },
+            {
+              "id": "mathd_numbertheory_764",
+              "line": 621,
+              "signature_start": 30373,
+              "assignment_start": 30508,
+              "body_start": 30516,
+              "signature_sha256": "ba47ee2cee13d5c9ed086650df0b02209a7643d047a2967b7368bbd4267b0658",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "44e6e661463d5dd1f0bc389ab45320254a720559584bf2a56a9c454f6cbe589a"
+            },
+            {
+              "id": "amc12b_2021_p4",
+              "line": 629,
+              "signature_start": 31000,
+              "assignment_start": 31134,
+              "body_start": 31142,
+              "signature_sha256": "dfad3fa5d4a811f6dffba75b8bba94511aaffa29ddc446e40470e377b369c890",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "4ea95d8df4d8585a9ce84827c570b6929fc41ceca50f2613414e1524ab2fcef3"
+            },
+            {
+              "id": "imo_1962_p2",
+              "line": 635,
+              "signature_start": 31277,
+              "assignment_start": 31418,
+              "body_start": 31426,
+              "signature_sha256": "5c6b3a0814c64d6d836f6675bb21980ee2c6362c154e8341cf89b50c2be2fb26",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "98464e706e33e6df98f7ce94ac5df7064a698030ad4b0f3617284d444f5a9ef6"
+            },
+            {
+              "id": "mathd_algebra_170",
+              "line": 641,
+              "signature_start": 31527,
+              "assignment_start": 31624,
+              "body_start": 31632,
+              "signature_sha256": "55b29bcdcea96519396c3a6ad434ff0bd3d0bd282c33d1bb60ad39739416c0c0",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "765fda61841764cbd6cdefbd68158a06b40c397cc82f14c37f3a8e2b49612903"
+            },
+            {
+              "id": "mathd_algebra_432",
+              "line": 646,
+              "signature_start": 31693,
+              "assignment_start": 31745,
+              "body_start": 31753,
+              "signature_sha256": "788537687b649251f876e2ac397bfbffb70fccf7c629534d7cad9d11cfda6428",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "899dacf1557fce8b8fd5649c5530762819a2dbbc810ba694aacd5929b2dc39ac"
+            },
+            {
+              "id": "mathd_algebra_598",
+              "line": 651,
+              "signature_start": 31889,
+              "assignment_start": 32042,
+              "body_start": 32050,
+              "signature_sha256": "a8d72466a37a2262e5ed76d62127e2923f1848f83771b1b6b419f1b82d5a3296",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2cbc9fec16c785a72106a696bb66c7c524f8c7035e56fa4294ec4ef621a56802"
+            },
+            {
+              "id": "algebra_bleqa_apbon2msqrtableqambsqon8b",
+              "line": 655,
+              "signature_start": 32104,
+              "assignment_start": 32223,
+              "body_start": 32231,
+              "signature_sha256": "f64200f5937cebefae6fb518f05c65a31b490f82d3ad2018c25550ba43bdaaa8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "93e814cece7c354549ce75224fc3443c5c48f4447758c370a9833e8b63aacfff"
+            },
+            {
+              "id": "mathd_algebra_276",
+              "line": 661,
+              "signature_start": 32382,
+              "assignment_start": 32486,
+              "body_start": 32494,
+              "signature_sha256": "57f2ff004c63c2051bbc14e3af3b7037c8671d883ab5ac3b9bac3fafa6ee8699",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5725d50c8b9ac48debdd08e204d2739716122e2c0edb8f0d3256b08acb40827c"
+            },
+            {
+              "id": "amc12a_2021_p14",
+              "line": 669,
+              "signature_start": 32790,
+              "assignment_start": 32935,
+              "body_start": 32943,
+              "signature_sha256": "46e1a3deb1a4c5622310ebaa5d8b954c805d1e903e53cad46f4482b2b380a260",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "1f8e20fa80de3a5db8ededf5fb59e28ab94af5ce6c270b5c65a4daca14059ad6"
+            },
+            {
+              "id": "algebra_sum1onsqrt2to1onsqrt10000lt198",
+              "line": 675,
+              "signature_start": 32996,
+              "assignment_start": 33063,
+              "body_start": 33071,
+              "signature_sha256": "810362318966307648702c7a289f7b3c185d968c643223fdc421e99f7f0c8db9",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b9f1793a558b7d5642d583867e9df579519ebf07ba0576266c051ce06428a556"
+            },
+            {
+              "id": "mathd_numbertheory_618",
+              "line": 681,
+              "signature_start": 33354,
+              "assignment_start": 33489,
+              "body_start": 33497,
+              "signature_sha256": "6ee0df05368e7ea622c4df8e07807da1db0e71d50974a05cd2c22a380ffb1654",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b4b9184ae4131f6e883dfa68a062c57f859c25139dfc72584f55d49bbc57e74e"
+            },
+            {
+              "id": "amc12a_2020_p4",
+              "line": 689,
+              "signature_start": 33793,
+              "assignment_start": 33958,
+              "body_start": 33966,
+              "signature_sha256": "f8ea20ed981fcc249d806dce1cd1b9b07810d4b97262ae1f3f49798407084e61",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "4e4ede56eb5f61ede2a6893313039d763e1c71587b9eb94e93e0ec136169450d"
+            },
+            {
+              "id": "amc12b_2020_p6",
+              "line": 699,
+              "signature_start": 34319,
+              "assignment_start": 34406,
+              "body_start": 34414,
+              "signature_sha256": "e0367d4de398b4a26db5cbd223fde7bb373fc6f13740e9299624f0489a794947",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "acd650bb45c89e37c0289baec9109627c8e4d767d800e05c00e15a1790e1147c"
+            },
+            {
+              "id": "mathd_numbertheory_435",
+              "line": 704,
+              "signature_start": 34606,
+              "assignment_start": 34794,
+              "body_start": 34802,
+              "signature_sha256": "9b4d6b828449f06fd8d6365feab995325dc6ae23567bf10c34acd03a4709731a",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "15ea2a7947611f6db2dd078c5071f38efbbe24c7ed8310d7b23e23fa44b9446f"
+            },
+            {
+              "id": "algebra_others_exirrpowirrrat",
+              "line": 709,
+              "signature_start": 34846,
+              "assignment_start": 34913,
+              "body_start": 34921,
+              "signature_sha256": "6aaad756724cbe46f2489dd7b128e60ac41e33d736c624057099a82b57cc5cf4",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "30a08bb0829ab7d77af5f665bc9157c0aed0624b60cce90bdef94dff74e1a6e4"
+            },
+            {
+              "id": "mathd_algebra_427",
+              "line": 713,
+              "signature_start": 35052,
+              "assignment_start": 35164,
+              "body_start": 35172,
+              "signature_sha256": "df4f5a735fd33beacde4dcbdc5ef8f6c4340cf478a2d103f1defe38d231f030c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b4922fd7aee7de35bcb357b6ce8a626b06d648bd0951686ff2f75c04d00c2a3d"
+            },
+            {
+              "id": "mathd_algebra_76",
+              "line": 723,
+              "signature_start": 35394,
+              "assignment_start": 35517,
+              "body_start": 35525,
+              "signature_sha256": "007f94f37b761cca1df61996cbd3865332b79c4dedb506623277e20da2608f02",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "cba3c914f1c67ea24527988f161b79135d2a0003d38118bf1bea4f62398000fc"
+            },
+            {
+              "id": "mathd_numbertheory_99",
+              "line": 729,
+              "signature_start": 35675,
+              "assignment_start": 35725,
+              "body_start": 35733,
+              "signature_sha256": "5d9f22a3575bcfe54aefd572c6abe3b75e2013ea0b8b51709f746ec3a58dbe2f",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a86298347c82f45ed0ba77b5d43a661ecec475aff28de3c46d37648c63d3c93a"
+            },
+            {
+              "id": "algebra_9onxpypzleqsum2onxpy",
+              "line": 732,
+              "signature_start": 35776,
+              "assignment_start": 35892,
+              "body_start": 35900,
+              "signature_sha256": "0345aa2bccbd71bb14a348fa9cdd603cd1c3965c93925c04524efbe96a13f452",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "53ae7855f76f3eb5a8a36099a3b9e79c5cf1c5d5f5d44b76e2572a420eb48400"
+            },
+            {
+              "id": "mathd_numbertheory_233",
+              "line": 738,
+              "signature_start": 36106,
+              "assignment_start": 36158,
+              "body_start": 36166,
+              "signature_sha256": "b1210dd9eecbfc7411494c5a2a6783c094a457155bb25be0bfb2976da119fc57",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "4c65b11879ac7c6409547c910b91d71441017f5f7fd4d4740451e521bd9119fc"
+            },
+            {
+              "id": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+              "line": 741,
+              "signature_start": 36223,
+              "assignment_start": 36320,
+              "body_start": 36328,
+              "signature_sha256": "3621634a4ef3a519ed1eb9d32a5cfa2d11b2aea2f566280ad190bcd9ca8f5b9f",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "deae50407928595b70f1274703fc94583914ea3b74fde4a140e179516507a1a1"
+            },
+            {
+              "id": "imo_1984_p6",
+              "line": 747,
+              "signature_start": 36511,
+              "assignment_start": 36742,
+              "body_start": 36750,
+              "signature_sha256": "e36e93ef1e307db97cd46c882eeb553e8f5f7f33a915f1beacb623d49312706e",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "173f987a4a95dd72a3655f688e747780ea9bc29a7e7676e61b0ac83256a79fc2"
+            },
+            {
+              "id": "imo_2001_p6",
+              "line": 754,
+              "signature_start": 36913,
+              "assignment_start": 37113,
+              "body_start": 37121,
+              "signature_sha256": "f96bdf4d4b5a2b8a7fb145a24366038e4ec9e42e71a1312604e950817d4a70f5",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b31b9e2716cdf97356ab6d97471038a6ed42dc075bbe336c488443f8768883c9"
+            },
+            {
+              "id": "mathd_numbertheory_321",
+              "line": 761,
+              "signature_start": 37304,
+              "assignment_start": 37354,
+              "body_start": 37362,
+              "signature_sha256": "139b6288eb7aa513feec8dcab0c40e724403f6629a213888ea6c56b7a3cd0e95",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "9f976ab8a7a47ff7776eac259a8e234df1a412047dca014cf924bc7c30b1569e"
+            },
+            {
+              "id": "mathd_algebra_17",
+              "line": 765,
+              "signature_start": 37468,
+              "assignment_start": 37584,
+              "body_start": 37592,
+              "signature_sha256": "1d492088e818d7c13a622b8f1c8dc205cf4e156b9f87bb30a5de55b8bf85bebb",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "be6a6ef280d83ca2c32dca034356d866df2e1f5f3cba7c8d79245609cbf2f269"
+            },
+            {
+              "id": "mathd_algebra_153",
+              "line": 772,
+              "signature_start": 37903,
+              "assignment_start": 38040,
+              "body_start": 38048,
+              "signature_sha256": "59ccc9af70c592be6fb9fc868033035ddc1e66bfbf5bb552f3fae44142afaeb2",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "583b14c9c754bb359537faea230eb497157781b1761517c4a4ac4ad28736924c"
+            },
+            {
+              "id": "algebra_sqineq_unitcircatbpamblt1",
+              "line": 777,
+              "signature_start": 38096,
+              "assignment_start": 38164,
+              "body_start": 38172,
+              "signature_sha256": "8aef263d8d78f995b39f67624bcfa6131cf182d29c371c89e9866ed441049fe5",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "d95eefc5037f912137f6df0935bb2e29a6c84c25042bccddbafeb54285a264b3"
+            },
+            {
+              "id": "amc12a_2021_p18",
+              "line": 785,
+              "signature_start": 38674,
+              "assignment_start": 38816,
+              "body_start": 38824,
+              "signature_sha256": "99e616839509d961b015db4a15cf0da1fe00af33f3c59f82349aa9dd493f2241",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "754d1b9ecc3a2840b3c60e0140dbdb705075057418d42cd3a19cd9e661d3bc80"
+            },
+            {
+              "id": "mathd_algebra_329",
+              "line": 791,
+              "signature_start": 39015,
+              "assignment_start": 39087,
+              "body_start": 39095,
+              "signature_sha256": "65501b169cd3b9ea99e8c4741086129ca82fd896665d0688d5c472cc0c55b9f8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e825ee3820588c3a29ea1ecda5ed0bc0465cd7d4bafaf1c23ff15a93f34686a4"
+            },
+            {
+              "id": "induction_pprime_pdvdapowpma",
+              "line": 794,
+              "signature_start": 39138,
+              "assignment_start": 39205,
+              "body_start": 39213,
+              "signature_sha256": "0e272b5bb7c61b72a0dd2f0600aa34db7f2196342da5c082058cffa907e0ca99",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b4267d7974378e032f07634750687c64283f4b894d20601b7e4787ce545ed3d3"
+            },
+            {
+              "id": "amc12a_2021_p9",
+              "line": 801,
+              "signature_start": 39568,
+              "assignment_start": 39641,
+              "body_start": 39649,
+              "signature_sha256": "52e3f7bee7612b78f8b8b240d0884d4935ba665dfee2e474ea0b84712473d9ec",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e059ef687783fb86499e016edbda49fc592f1a2919d5f0f0af06093b6bd5cdc8"
+            },
+            {
+              "id": "aime_1984_p1",
+              "line": 806,
+              "signature_start": 39869,
+              "assignment_start": 40028,
+              "body_start": 40036,
+              "signature_sha256": "47054639845015f56bbf726aefd386cc3a49ac38ae9e5835ecb965e725b2d843",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "261e9db45e45b8d987f9cd8411611167473d5df9edd9e2fff3577af437eee354"
+            },
+            {
+              "id": "amc12a_2021_p22",
+              "line": 814,
+              "signature_start": 40416,
+              "assignment_start": 40653,
+              "body_start": 40661,
+              "signature_sha256": "f790cff86ba7aeb8e23b5c0ac1b9668648e1e4a90029af48e77ba712623b370b",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "d1cdedabc2aa963e69f36140472543a9ef0b9fed069457c0aca22e02702b8c49"
+            },
+            {
+              "id": "mathd_numbertheory_229",
+              "line": 822,
+              "signature_start": 40758,
+              "assignment_start": 40776,
+              "body_start": 40784,
+              "signature_sha256": "994bd7db7cc685234e7c47c8b4fdfc74879aca281e40990476241f7c56d51435",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "eb99fc0cc7ada66c28ab7190115a5b7044d3f9460dd4d480deca5ba2f8ae5503"
+            },
+            {
+              "id": "mathd_numbertheory_100",
+              "line": 826,
+              "signature_start": 40897,
+              "assignment_start": 40991,
+              "body_start": 40999,
+              "signature_sha256": "41b2a325af76d5a29c100955da51607780d54ba09977c06e0bbce46e99656a3d",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "3c8c5eb9aca366b787cd05e5587cba347ca3e376fcd26129db760514a2443318"
+            },
+            {
+              "id": "mathd_algebra_313",
+              "line": 832,
+              "signature_start": 41255,
+              "assignment_start": 41379,
+              "body_start": 41387,
+              "signature_sha256": "f5bdf992c4fc60521e46293000729053e0a66eeb5740934fd4d824525e466166",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "bd109672d634bf96f56f016b5ad8c1470aa97417b30f27a881439cad94e2109c"
+            },
+            {
+              "id": "amc12b_2002_p4",
+              "line": 844,
+              "signature_start": 41773,
+              "assignment_start": 41896,
+              "body_start": 41904,
+              "signature_sha256": "56a1b093a2970720719dea0daa455eab66b340410b0404be266039f3b49057c2",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "71aad7966e35f97b89bdc6f476876af4df7fde0d362b2b682bb21d268b884965"
+            },
+            {
+              "id": "amc12a_2002_p6",
+              "line": 852,
+              "signature_start": 42189,
+              "assignment_start": 42257,
+              "body_start": 42265,
+              "signature_sha256": "01a0e4dc8a78f421310259886a4e36a866a9b76cf62ca9f9009a0c89d2a4c2f8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "413ae100d53a5741fabbe87156fdbde6d33e0c05c8ace5e1ece64ba8cf3bc444"
+            },
+            {
+              "id": "amc12a_2003_p23",
+              "line": 858,
+              "signature_start": 42510,
+              "assignment_start": 42639,
+              "body_start": 42647,
+              "signature_sha256": "4e5cf051cb5fe34d8e4960100098e1199df1d7215036ce8d308ea9f5ff6d72ec",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c5eb24581c7c86d1b180d9a02e1f308cd70df01cd77b77b6854af18c156edf00"
+            },
+            {
+              "id": "mathd_algebra_129",
+              "line": 863,
+              "signature_start": 42736,
+              "assignment_start": 42811,
+              "body_start": 42819,
+              "signature_sha256": "f1d84ad2bdaffea29e3d3c0ddf2a3f65ed24139779671e41bbe61fc980bafae3",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "776d53bb93b96ba86e08c3b946a23c0489bdf4d81231ad5ffc70a5d7c65813ea"
+            },
+            {
+              "id": "amc12b_2021_p18",
+              "line": 872,
+              "signature_start": 43117,
+              "assignment_start": 43247,
+              "body_start": 43255,
+              "signature_sha256": "8e2f4238fe95141e1a15393b6a1188fd59ce630bc3feb7fc48e2d639cf9c6979",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "94800ce045bee01edc2391dee1d6dfb2f99c6957227b2454d86f1eb94f2bf551"
+            },
+            {
+              "id": "mathd_algebra_484",
+              "line": 878,
+              "signature_start": 43315,
+              "assignment_start": 43347,
+              "body_start": 43355,
+              "signature_sha256": "30eb28844e830c17996e7cc170cc995b80e7671f07df65d41097d4b756923e28",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f202d7369165fe28a3bb8dbd6393f8418caf0ea6eff8c6533b3f3d62e6342785"
+            },
+            {
+              "id": "mathd_numbertheory_551",
+              "line": 882,
+              "signature_start": 43440,
+              "assignment_start": 43456,
+              "body_start": 43464,
+              "signature_sha256": "dfc0f9aaf4067623f30ebccdc79a242ef63571bdee94f7a52dd2c0cca4456ffe",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "9b140a5eaae104779128a39368fa9d6347da185173d214c46d92b4a822a3a80f"
+            },
+            {
+              "id": "mathd_algebra_304",
+              "line": 886,
+              "signature_start": 43532,
+              "assignment_start": 43549,
+              "body_start": 43557,
+              "signature_sha256": "bfe57cbbce8ce42b335c3d263e17ee107c8c9bd4fc5a00575d30ee10fe403ba7",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "9c860250ed6d7963ee28600b96215cff30c1a5ef15df2d4e45e14d8b663e1bf9"
+            },
+            {
+              "id": "amc12a_2021_p8",
+              "line": 893,
+              "signature_start": 43970,
+              "assignment_start": 44145,
+              "body_start": 44153,
+              "signature_sha256": "0080249e119dfc8821d8ea90643cde78acd9014a70b51b176f3f691a1d6181d5",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f261e45e98278b5bb627ef84d64525c1fde3013bf2903d2459bd778bcd955b57"
+            },
+            {
+              "id": "algebra_ineq_nto1onlt2m1on",
+              "line": 897,
+              "signature_start": 44194,
+              "assignment_start": 44262,
+              "body_start": 44270,
+              "signature_sha256": "83f19d758477cc19ebdd473e7c23a76bd7c35b99cb58358f111366fdc0a67c94",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "48d3f882c85f5e3b33b3b34578af546bb380ddbf5cc03743e418c9a8c3e02448"
+            },
+            {
+              "id": "amc12b_2002_p19",
+              "line": 908,
+              "signature_start": 44574,
+              "assignment_start": 44727,
+              "body_start": 44735,
+              "signature_sha256": "8bca753b1946993614ffbf963e54454d04eccc4c9127ca70f113724561b5c05d",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e933aa3e82f93c0c98ab5a7910cc3ccdcf74915db067188852307cd1d26af264"
+            },
+            {
+              "id": "mathd_numbertheory_341",
+              "line": 913,
+              "signature_start": 44865,
+              "assignment_start": 44994,
+              "body_start": 45002,
+              "signature_sha256": "b19efd1e1985232085d1cc9e2babfead587658b0a498d07bfa0d67e26274ea02",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f1124113deba48216dafc7e82327cfbb9eff22681acc69589ba9e4d4c43ae132"
+            },
+            {
+              "id": "mathd_numbertheory_711",
+              "line": 919,
+              "signature_start": 45205,
+              "assignment_start": 45359,
+              "body_start": 45367,
+              "signature_sha256": "80001887eca0a57673f8f6b658f44ff924410d1a568ce5c91b0b23cb1506fdb0",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "1c123d01757f0ef28351c33215526602dee028f595506877930825677c4d3e43"
+            },
+            {
+              "id": "amc12b_2020_p22",
+              "line": 931,
+              "signature_start": 45642,
+              "assignment_start": 45724,
+              "body_start": 45732,
+              "signature_sha256": "6e81d05499e30d3a88b1634ac327005e3f6cc6d973032b8a27c2ddde26ecc354",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "593328350480f56d66d432570ec33b03106778032c8e6de0e90e8e9837217516"
+            },
+            {
+              "id": "mathd_algebra_113",
+              "line": 938,
+              "signature_start": 45837,
+              "assignment_start": 45892,
+              "body_start": 45900,
+              "signature_sha256": "b032c283f49e24810c25e6c74dec00eaf66d838dc70f1c4a321b0ad683795530",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "dbfaab32e44552aa35f3db3602c085fe83ca55944225d20b9427c5798f574efb"
+            },
+            {
+              "id": "amc12a_2020_p9",
+              "line": 945,
+              "signature_start": 46154,
+              "assignment_start": 46297,
+              "body_start": 46305,
+              "signature_sha256": "13446ff63bea2f346649785091aed1cfc9357032f17b13ab58ae8dac937b33f8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e6cfb76deb7b5e9c18005fcdd8a85ecfc3f313ae3fd50a1ad36a3eaf6d95ad68"
+            },
+            {
+              "id": "amc12_2000_p1",
+              "line": 959,
+              "signature_start": 46988,
+              "assignment_start": 47190,
+              "body_start": 47198,
+              "signature_sha256": "4edd862b548cc8eaa0fc54fab984b35b9d12ca05031f32b21babe3180ee224e6",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "532116ab807bed0ae17b97fa6638f90ad21927ec8b95e89f14ecfef569e39f6c"
+            },
+            {
+              "id": "amc12a_2021_p19",
+              "line": 973,
+              "signature_start": 47495,
+              "assignment_start": 47722,
+              "body_start": 47730,
+              "signature_sha256": "79cb19ef0feee29abc05c5bafad1ad75386136964c84f2aceb3a4c554c7a4bd1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f11f7b52dbd8d84aee93fd633ff1f0ac245423e469c0a724eb1bdb65900d55a3"
+            },
+            {
+              "id": "algebra_amgm_sumasqdivbgeqsuma",
+              "line": 983,
+              "signature_start": 47775,
+              "assignment_start": 47907,
+              "body_start": 47915,
+              "signature_sha256": "f9143bc6e8ef94af3fd83db465940c778337758c492a01d705df75ad5e3f06c4",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f74003cdf2e14cf1a17b74d1464e25916c9cbbcc102c239552de13043896f43c"
+            },
+            {
+              "id": "mathd_numbertheory_212",
+              "line": 988,
+              "signature_start": 48024,
+              "assignment_start": 48064,
+              "body_start": 48072,
+              "signature_sha256": "f289bfbbda0806a6daf03c8bf4bd6c2f5b18cd4ea4de543166af36bcf2e12bd6",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "825bd6974efc939e172a87ee6c0d71826c896202882b0730f8855ca83d64a344"
+            },
+            {
+              "id": "mathd_numbertheory_320",
+              "line": 992,
+              "signature_start": 48194,
+              "assignment_start": 48259,
+              "body_start": 48267,
+              "signature_sha256": "f8a55b6cec7e2eed2cc4d34a64d0a896342ded80376a1fbb0f1c6f286f1313f2",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7edb034a0ff0d245dd0b78d8951f7332b44c2ea1a21e8e7e52997c3300bf81df"
+            },
+            {
+              "id": "mathd_algebra_125",
+              "line": 997,
+              "signature_start": 48437,
+              "assignment_start": 48555,
+              "body_start": 48563,
+              "signature_sha256": "e2b5b16dbd2b3b129cc29e59130147ea3145b871bfad000fab39c475a5c6ce40",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "55ddc009735f8e1c641528e97aeb28df9146de4575a4161c4e1f17c2659f2e86"
+            },
+            {
+              "id": "induction_1pxpownlt1pnx",
+              "line": 1001,
+              "signature_start": 48601,
+              "assignment_start": 48696,
+              "body_start": 48704,
+              "signature_sha256": "4c8ea8c99291665f51297977cd231f02a6403268395971001046f30c96477cb8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "4cb07bcd4a90e59ac102c982a240864f73e31bec17c8e1f6e6c9f39a7fd7d23b"
+            },
+            {
+              "id": "mathd_algebra_148",
+              "line": 1006,
+              "signature_start": 48803,
+              "assignment_start": 48905,
+              "body_start": 48913,
+              "signature_sha256": "7337f68b146bdccf95f3514e72ddce9f0cddaade22b0ecae429cb0baf2533a94",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "abfa50c2520c0ec209bb7616d53cf389bdb520bee1778080412ffcc9653ba2a5"
+            },
+            {
+              "id": "amc12a_2019_p12",
+              "line": 1014,
+              "signature_start": 49214,
+              "assignment_start": 49387,
+              "body_start": 49395,
+              "signature_sha256": "cdbf5ca0802ed28c147061fa3dccb48fb1cc6b21751ff64a930bf09242ced9d8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f4ffb53d5c459bc9a056d31e6af67e98b17139492d13bdd5cdba2e174f076e25"
+            },
+            {
+              "id": "induction_11div10tonmn1ton",
+              "line": 1019,
+              "signature_start": 49436,
+              "assignment_start": 49480,
+              "body_start": 49488,
+              "signature_sha256": "dce723baea221048bfb0ee5b8a1f8da1bb0f637ba707ee0eea808f7b526589ce",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6a9e814e032974f8101f061f4c76ad2320d3ef3a58065c37b4d3af6ffab91fa1"
+            },
+            {
+              "id": "algebra_amgm_sum1toneqn_prod1tonleq1",
+              "line": 1022,
+              "signature_start": 49539,
+              "assignment_start": 49656,
+              "body_start": 49664,
+              "signature_sha256": "2df29342af2d43f4d1ea2eef0fcd16a0ccd46be6476ccde0c206908c399ae52c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e2243aff32cd553c4359e63afb1286b4296689899081152358c76c19012e51cd"
+            },
+            {
+              "id": "imo_1985_p6",
+              "line": 1028,
+              "signature_start": 49910,
+              "assignment_start": 50111,
+              "body_start": 50119,
+              "signature_sha256": "61b1981f96b5fe44235185ff3e1fed9490c0a14bd794a728f23dce09a3493b9c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "af205267166489d08cf1a6b555773a02234e25744f5968630049c784efc458ad"
+            },
+            {
+              "id": "amc12a_2020_p15",
+              "line": 1037,
+              "signature_start": 50506,
+              "assignment_start": 50672,
+              "body_start": 50680,
+              "signature_sha256": "331df8f32f4008f5d951427fa3446d4cd4316d5e881457c0590f92d5624f760e",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b0856b0318242d1cd2588533f93bacd259f0bd6c2af7ac9b24e0721790ffed18"
+            },
+            {
+              "id": "mathd_algebra_332",
+              "line": 1047,
+              "signature_start": 50826,
+              "assignment_start": 50932,
+              "body_start": 50940,
+              "signature_sha256": "d984a991a2b3f6af7378ebb179686d45c1201eacf33c2f3d8637ee6654b90d69",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "40ee930ea0948fe2a2a6bb35cfeb56f1cee2bec606c22c3ce743dc3262a4e28e"
+            },
+            {
+              "id": "algebra_cubrtrp1oncubrtreq3_rcubp1onrcubeq5778",
+              "line": 1051,
+              "signature_start": 51001,
+              "assignment_start": 51121,
+              "body_start": 51129,
+              "signature_sha256": "a8f90137e05f5daf4a05a9967831c495f7032fe129b7ff73d405af107d290919",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "357f0c06b5f6e89fa0fba935c0140ce94332d982ac5281a7de8e6de9b8efdad1"
+            },
+            {
+              "id": "mathd_algebra_293",
+              "line": 1060,
+              "signature_start": 51464,
+              "assignment_start": 51575,
+              "body_start": 51583,
+              "signature_sha256": "750a81488053bea6aa82d1788fdc852379cc5d8a3d5f988c50fbdb5b0bef3e2c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "54df2bb40fb0feae52f4a35ca12f1898ea0890f4ee501ac3038dc406a1636d8b"
+            },
+            {
+              "id": "mathd_algebra_440",
+              "line": 1066,
+              "signature_start": 51782,
+              "assignment_start": 51829,
+              "body_start": 51837,
+              "signature_sha256": "832c157cbd043deee1e850fafd9f71ae1b9fcc8aa9a6b9c1bf3e547217cadff9",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "fdc2fdd34c9db7df8f8d4325c357b907b27c323f60425d7a434de6a85868a5a4"
+            },
+            {
+              "id": "mathd_numbertheory_254",
+              "line": 1071,
+              "signature_start": 52184,
+              "assignment_start": 52213,
+              "body_start": 52221,
+              "signature_sha256": "d338d7021f2d3e8a205cebb3b235b1390744882b27b33a84a1a2f4cc0fbdd00a",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e0b44501cbed6e784097e0b80d33ccb6967e6e6a8c4d1a9e63294c344fdce718"
+            },
+            {
+              "id": "amc12_2000_p6",
+              "line": 1078,
+              "signature_start": 52539,
+              "assignment_start": 52705,
+              "body_start": 52713,
+              "signature_sha256": "33db407efb9ec6094893709649b6a6a0774b42486a1f676f7a7f1b0b91a96c94",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7256e69cc3e8809683b402ff650e57bf512bc65e3faedf8ab237a103c207cba2"
+            },
+            {
+              "id": "aime_1988_p8",
+              "line": 1086,
+              "signature_start": 53003,
+              "assignment_start": 53220,
+              "body_start": 53228,
+              "signature_sha256": "15d2079c39e8f2b9763e276547f6ae4dce421d16e602bcf94798a3d6c49b4a86",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "8a6ea45429144f67afb67152754eec42344e9f6b75e82853d36b07c3f06913e1"
+            },
+            {
+              "id": "mathd_algebra_114",
+              "line": 1092,
+              "signature_start": 53343,
+              "assignment_start": 53430,
+              "body_start": 53438,
+              "signature_sha256": "f1ba89b4ba9688057474e267f2a6192d12b7bb6f4980bc7d7e47d9fec1e19455",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7c2bb51d727f4f9b996485a117fad4a01db6248f0b455d417e744c7ae99ed4b9"
+            },
+            {
+              "id": "imo_2019_p1",
+              "line": 1099,
+              "signature_start": 53687,
+              "assignment_start": 53812,
+              "body_start": 53820,
+              "signature_sha256": "7a34fa755fae66bde9022b29dd66c9be605a905e52026ccce488fe44d2fd0202",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5e7d51790cb6beb00e87888cde2610f9c3a6fba63a67f9ca71cdd0d6e783c6c1"
+            },
+            {
+              "id": "mathd_algebra_513",
+              "line": 1104,
+              "signature_start": 53949,
+              "assignment_start": 54026,
+              "body_start": 54034,
+              "signature_sha256": "df0cb8d406f0f63fcd578b39a6e189cd0899712ebcf6cc20d3657a6102760cf3",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b3fba3f775157ea66e605b1b096d4de4d6554ea4a44a7a5f9a89bca9717ccb92"
+            },
+            {
+              "id": "mathd_algebra_143",
+              "line": 1108,
+              "signature_start": 54145,
+              "assignment_start": 54244,
+              "body_start": 54252,
+              "signature_sha256": "d781a376c1e9c470073f00f686571af9a1f319a6cf857dad16c1672cfd92eeb9",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6360107b0632a318ee2ee6af44cf56b7eae8f4ab0a7f08a3a1aea638dd1881e3"
+            },
+            {
+              "id": "mathd_algebra_354",
+              "line": 1114,
+              "signature_start": 54403,
+              "assignment_start": 54488,
+              "body_start": 54496,
+              "signature_sha256": "9186d5f9326e232357c43ff28a1629cab82be6e5e4d095ac36b0b0f27dba35b2",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a62f850a649a03ad5fd3d6fb7c790ca0e8ecff8ab57a8bd9a832c4e11600272d"
+            },
+            {
+              "id": "aime_1984_p7",
+              "line": 1120,
+              "signature_start": 54707,
+              "assignment_start": 54835,
+              "body_start": 54843,
+              "signature_sha256": "24e62cfab745261c667dd7cb895b966ceee9092c8d58b38053c2ec0db914ff1f",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a6a6fa09c585097938c9df57ed0c6a6986afd07328c8b252fe2a6b3b4024b175"
+            },
+            {
+              "id": "mathd_algebra_246",
+              "line": 1125,
+              "signature_start": 54955,
+              "assignment_start": 55072,
+              "body_start": 55080,
+              "signature_sha256": "be2def47d05b9bbcd45ae7fb853c7398cc5647893712645f6e4370df99a1d63b",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "476da15a09b08792f2095610eb0fdabd7edf2e80baa3a58223dfd90a02e4c753"
+            },
+            {
+              "id": "aime_1983_p3",
+              "line": 1131,
+              "signature_start": 55218,
+              "assignment_start": 55405,
+              "body_start": 55413,
+              "signature_sha256": "c715d917500d25a5cad932e3e1b2d2ec2896d7ea421af1b0fd5b7641c8620a69",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c9189aa9dc0267b02daaf2d71c1df544f5f24d381aeaefb94a2a366ca42e6fdb"
+            },
+            {
+              "id": "numbertheory_3pow2pownm1mod2pownp3eq2pownp2",
+              "line": 1136,
+              "signature_start": 55471,
+              "assignment_start": 55547,
+              "body_start": 55555,
+              "signature_sha256": "adc50bccf6cbebb714d54fcae02f8a49256193fe165ed48b50ed33d44aabd267",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7f283ef46ab31736f129e57de869fc2c533580280fed23ba3ebcd139e27e7d57"
+            },
+            {
+              "id": "mathd_numbertheory_85",
+              "line": 1142,
+              "signature_start": 55730,
+              "assignment_start": 55772,
+              "body_start": 55780,
+              "signature_sha256": "19baefc3b588d2283e9476a42b6ad0a0f8a7b7b4bbb76eab487b90622fa01291",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "fca5cf3406bf633a27819d5cfb2a75f8e81c54e08e31ebfe3217b5d0b9fdb7c5"
+            },
+            {
+              "id": "amc12_2001_p21",
+              "line": 1151,
+              "signature_start": 56132,
+              "assignment_start": 56295,
+              "body_start": 56303,
+              "signature_sha256": "08efb748657de0f9122d233cb3e072bba74715dc063ed0b570fb65b2a409ed23",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "7da49f5a446364f95a0b3055a32d11eef4478c7dbc0b021a9c392f7fbce2ae49"
+            },
+            {
+              "id": "mathd_numbertheory_239",
+              "line": 1157,
+              "signature_start": 56458,
+              "assignment_start": 56500,
+              "body_start": 56508,
+              "signature_sha256": "3fd86e9b990a70fcdf942e0eccb99f54d1c62a811eb7c41d2d21f47d24b609cf",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b8a3ee6e9cf98000cc2266eca204faa8559c5b4efdf1687d433630e14e03a368"
+            },
+            {
+              "id": "amc12b_2002_p2",
+              "line": 1164,
+              "signature_start": 56745,
+              "assignment_start": 56836,
+              "body_start": 56844,
+              "signature_sha256": "a855298fb3277bf5805fe38d3fb26b1ac9a6200bf83757316c2020f9bf3b0305",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "175c74e432c61a3888e164c0c52da0ccdcccd7779000f60f4bf35bf730dd6adc"
+            },
+            {
+              "id": "mathd_algebra_196",
+              "line": 1169,
+              "signature_start": 56941,
+              "assignment_start": 57034,
+              "body_start": 57042,
+              "signature_sha256": "653097743d11cec0b340afba6cf2a55fc0ee262b74bcc75325a76908c10c1145",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "4663c9767ae4f886877f279e294aaed6babb34fd7e8b541658df83405be6f072"
+            },
+            {
+              "id": "mathd_algebra_342",
+              "line": 1175,
+              "signature_start": 57250,
+              "assignment_start": 57386,
+              "body_start": 57394,
+              "signature_sha256": "ba03dba1bb55e99dd8f6b293bd8c4710287ac9b2e0c8a0a3c0674f136f354829",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a8e6535c12c3bd82851aca3b91111d64e7d87348f0be6d565ee0892d485cd563"
+            },
+            {
+              "id": "mathd_numbertheory_517",
+              "line": 1180,
+              "signature_start": 57494,
+              "assignment_start": 57521,
+              "body_start": 57529,
+              "signature_sha256": "d39b5a0c0526c9170d9f17f9c459c9df0cc175afaa8abea73d4f5235c3b685ab",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "d6b41007191b05e559d127ee529f75755835a51d39afea013766c74b79b6d77a"
+            },
+            {
+              "id": "amc12a_2009_p7",
+              "line": 1191,
+              "signature_start": 57851,
+              "assignment_start": 58060,
+              "body_start": 58068,
+              "signature_sha256": "e1c753cb6424893b82646cf8edec5fd036596feb7b237e928b3bee2483b14f29",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a6f2585b22dabf925795d83ab0d1d271acbe7b2ba28a9f8029d7f391e9d1a057"
+            },
+            {
+              "id": "mathd_algebra_270",
+              "line": 1197,
+              "signature_start": 58156,
+              "assignment_start": 58238,
+              "body_start": 58246,
+              "signature_sha256": "0c6988191d1a489a710ca15e4ed5577656ddcf79b1fec3c83bab7972bd1e0afd",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "adab09a91ccb2af8673aa85a3fb2e2169859db435dd8f7b0f01bfbe2e5b1bbe0"
+            },
+            {
+              "id": "amc12a_2021_p12",
+              "line": 1205,
+              "signature_start": 58521,
+              "assignment_start": 58745,
+              "body_start": 58753,
+              "signature_sha256": "491f1946e21290aa3be4930ed025414527ed3b994eac10eca143a8313f4dba44",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "fbb2d13368bc4e1d1ef8e35cf02b3ba6c3aaafec7e14e31ea714c554410c6435"
+            },
+            {
+              "id": "mathd_algebra_362",
+              "line": 1212,
+              "signature_start": 58898,
+              "assignment_start": 58992,
+              "body_start": 59000,
+              "signature_sha256": "773df8d92dec5935ec2f36e9ed87330adb231f312dc0c7904a4e5cd7a5adc1c0",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "2f8bf51f2073e8cc1edebe7683392203c4b8308ce2aba803731627c27720624c"
+            },
+            {
+              "id": "mathd_numbertheory_521",
+              "line": 1218,
+              "signature_start": 59147,
+              "assignment_start": 59245,
+              "body_start": 59253,
+              "signature_sha256": "bf13b9dc4cd3934538298619859bb51dc7492533101a6aa1fb91d8fd15aebbc3",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "558a5be5735df005c764cb3f3d4c1c6118350c47298426e8948ebfc53e68866f"
+            },
+            {
+              "id": "amc12a_2002_p13",
+              "line": 1226,
+              "signature_start": 59526,
+              "assignment_start": 59665,
+              "body_start": 59673,
+              "signature_sha256": "0bc11cc4c34f985938ce192ad7e8b21790fc774747d4adf4d23d7f38003bd75e",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "9eafcae2c06dd316bea1c9cc3479bec3a57a0846090966091e245cf89568dc52"
+            },
+            {
+              "id": "imo_1964_p2",
+              "line": 1232,
+              "signature_start": 59812,
+              "assignment_start": 60011,
+              "body_start": 60019,
+              "signature_sha256": "2620ea4baa52e2d51c2d0d4d348c1013a4d85975fe45542b1379d32447379b9f",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a5f6719814b133a76efe20540342797163337081dd84d964cb02ff25d524a02b"
+            },
+            {
+              "id": "mathd_algebra_289",
+              "line": 1239,
+              "signature_start": 60245,
+              "assignment_start": 60437,
+              "body_start": 60445,
+              "signature_sha256": "6350be3777269df2fe3288ef7b0a0ea8fbb6bfadd035d4ea1e74ab1dba6f9780",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b2d40670986282ba801777beae39d47b38828731fdd38ee6e5bc6940080cf478"
+            },
+            {
+              "id": "amc12a_2021_p3",
+              "line": 1248,
+              "signature_start": 60821,
+              "assignment_start": 60929,
+              "body_start": 60937,
+              "signature_sha256": "781dd11637d638af27f71ad3f64c38e138b7924a79a387079c0955ef77622f31",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6be6fa0d127f07de840d69539a7ccdee0d00a759dfd85a37a2ac1f0c5d6d0718"
+            },
+            {
+              "id": "amc12a_2008_p25",
+              "line": 1260,
+              "signature_start": 61471,
+              "assignment_start": 61667,
+              "body_start": 61675,
+              "signature_sha256": "a00957cb09fd391c9cb0da871e3e71152e94c700920b3cde72af92ecc7cec7ea",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "17b7ea872435190a9ae2ff3554b322f493ab9e8fba7fa3a44adaf028af716f0a"
+            },
+            {
+              "id": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+              "line": 1265,
+              "signature_start": 61744,
+              "assignment_start": 61936,
+              "body_start": 61944,
+              "signature_sha256": "225fe04d89ca336c39bbefdfd75da480fc719a5fef71b976e117089c4dd056ce",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "8ea1371d5209c1ab0448e893e41a6e6089b1c4ab41db7de081e533dca230192f"
+            },
+            {
+              "id": "mathd_numbertheory_66",
+              "line": 1271,
+              "signature_start": 62028,
+              "assignment_start": 62044,
+              "body_start": 62049,
+              "signature_sha256": "2a0b85f39e2426c0a18a17db77f4d6dfe77460879852ec0b10e441a3ffff678f",
+              "placeholder": false,
+              "contextual": false,
+              "generated_header_sha256": "69983c55430550b66e0e5d61370f08777faace999127a22aeff6e5e27fb47b4e"
+            },
+            {
+              "id": "amc12b_2021_p1",
+              "line": 1277,
+              "signature_start": 62238,
+              "assignment_start": 62333,
+              "body_start": 62341,
+              "signature_sha256": "41bceb0022e7ce1c2c72fb0979c12ac91f5580aec77790b1c9469af1478456c5",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "415c6081dc279037f9a98bcf131cd5437ffd62a1ce4d14243764115090007e51"
+            },
+            {
+              "id": "algebra_apbon2pownleqapownpbpowon2",
+              "line": 1281,
+              "signature_start": 62390,
+              "assignment_start": 62501,
+              "body_start": 62509,
+              "signature_sha256": "76231606d8279e81eeafd7881389f4fe4d7cb9e36dd63015da0b1bb375331645",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "3327f532534934f1e84e84b7e6499e2a80de056ff62c4f6489d22c25a8a83023"
+            },
+            {
+              "id": "imo_1968_p5_1",
+              "line": 1288,
+              "signature_start": 62782,
+              "assignment_start": 62928,
+              "body_start": 62936,
+              "signature_sha256": "0926e34f12003d593f816a57fb4ff2a5a12e0c43ff279125b1de89dc9471ab98",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6c46c16f000af9bea47329038dc6a0847d21bc19bbbcdc246126452cf357ccfc"
+            },
+            {
+              "id": "aime_1990_p15",
+              "line": 1294,
+              "signature_start": 63172,
+              "assignment_start": 63360,
+              "body_start": 63368,
+              "signature_sha256": "eec36ec7b0a8bbb39d1110c87cb1ab8d1a246cbfe1937617adf841023bac4908",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "712a2eca829d4c989e27292883c941230a679e2f0fee906d2053d43c44953835"
+            },
+            {
+              "id": "mathd_numbertheory_235",
+              "line": 1300,
+              "signature_start": 63465,
+              "assignment_start": 63497,
+              "body_start": 63505,
+              "signature_sha256": "2d76f970a8f905b9e895ff00bf8c1e6cb0ecf9b8ce907920087f4280e2b96ac6",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "3a03563e17af95a9688e2f7cfae182f91bf8591abc0c17ad9acfddc7e0697512"
+            },
+            {
+              "id": "amc12b_2020_p13",
+              "line": 1306,
+              "signature_start": 63797,
+              "assignment_start": 63948,
+              "body_start": 63956,
+              "signature_sha256": "c49e879cff465dd8e522d26d478ef37452839d77e876c249f60a8b0bf6ac7b56",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "459f95c552c1831fe8968725b8e805bc6e0ee8263ae7027c1910df12436a3469"
+            },
+            {
+              "id": "amc12b_2021_p13",
+              "line": 1315,
+              "signature_start": 64203,
+              "assignment_start": 64360,
+              "body_start": 64368,
+              "signature_sha256": "9bf933f22f9d85652bfde13c910ef48a1be8b1b6798dd134734ec753d675cca8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f4f93949c7767e9689c17547daf5a329a782e1657b457bfd77d61f0347c070dd"
+            },
+            {
+              "id": "mathd_numbertheory_234",
+              "line": 1323,
+              "signature_start": 64507,
+              "assignment_start": 64613,
+              "body_start": 64621,
+              "signature_sha256": "9c8f7c9ede684cd1942b3d8ae8cd5f24972db6f007f4eb42eff5f19ff92df124",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6de14717e4be30b72133589ca3af3d1f1a1f636f1f59cc61ecd157bdc6a04581"
+            },
+            {
+              "id": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+              "line": 1327,
+              "signature_start": 64672,
+              "assignment_start": 64755,
+              "body_start": 64763,
+              "signature_sha256": "29056055a687aafb972beec407877e4f1d7fcea6457c141fb73e91ccb8b19ca1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "d954ca644ed990049de6e4376e719fad4f95fd34f6127548fe9e82830edf79f7"
+            },
+            {
+              "id": "mathd_numbertheory_222",
+              "line": 1332,
+              "signature_start": 64960,
+              "assignment_start": 65042,
+              "body_start": 65050,
+              "signature_sha256": "892178003c464818a5130136193f16be286204af1fe648eedbec99b9ca8fcf29",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "41a6a0305f44b6f25f5ed97a8c32b0e0ff7d275024ca62f1b57a619222ce1bb4"
+            },
+            {
+              "id": "aime_1999_p11",
+              "line": 1338,
+              "signature_start": 65270,
+              "assignment_start": 65463,
+              "body_start": 65471,
+              "signature_sha256": "38170496bd6343b19b603769cf669c2007944c75c166cd044d6a3909237cefcd",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "34ab5d683cc9f542ba031cc25b77b5f36b2b9dfc35c714475a2deee05dfc4a12"
+            },
+            {
+              "id": "mathd_algebra_359",
+              "line": 1344,
+              "signature_start": 65582,
+              "assignment_start": 65629,
+              "body_start": 65637,
+              "signature_sha256": "57fe8de8adf8f6a6dbb853a5efb004b1da420996f70dbd1ec55b30b7154f4569",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "efad3e0a676ddcd12f4c0940f56012e77c2cd77d78a3a5469ae8d90a8da7b7ea"
+            },
+            {
+              "id": "imo_1965_p2",
+              "line": 1357,
+              "signature_start": 66126,
+              "assignment_start": 66541,
+              "body_start": 66549,
+              "signature_sha256": "cd85ac1984693cc882d1f7f5365e9b78fe8057d0163f6e70d9a7ee31422bcc2c",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "aa9ca132aafc6775aabf741ed95b9b83b8d144369866cf06727bc0194c09fce8"
+            },
+            {
+              "id": "mathd_algebra_288",
+              "line": 1366,
+              "signature_start": 66814,
+              "assignment_start": 67002,
+              "body_start": 67010,
+              "signature_sha256": "f6557a1c4a0f3d8578c98e3670afb0ba9d4544b092f9d9c4d40886c52861f680",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "f733977201c0a2b38f38be807bd39b521c2b5844a923f6c0c71b9941789ca46c"
+            },
+            {
+              "id": "mathd_numbertheory_127",
+              "line": 1372,
+              "signature_start": 67133,
+              "assignment_start": 67180,
+              "body_start": 67188,
+              "signature_sha256": "73854719fee380205307f912c8ab5986977be0eee2ac25debeae594f2fe5ef4a",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "723b44db83f7c403f875af8bd07e1a8907def1e2bfb7b9eabff47959722014d0"
+            },
+            {
+              "id": "imo_1974_p3",
+              "line": 1377,
+              "signature_start": 67344,
+              "assignment_start": 67450,
+              "body_start": 67458,
+              "signature_sha256": "b56ecaa46684e7905fcb616cab3cdb473c5e3d88c0bcf01c600bb9fb7595e6f5",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "92703b4d4d0b4c8552c9b9b2bae91b3c8b55a016f80b12fc14e3876e01eed2cc"
+            },
+            {
+              "id": "aime_1991_p9",
+              "line": 1383,
+              "signature_start": 67617,
+              "assignment_start": 67757,
+              "body_start": 67765,
+              "signature_sha256": "fb72ded0427eafae088ba00f97940741a87a3287957b777a0e4a39692063fde8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a64525e5bc94f8d523a46718007b5fd9dee9b1b712c196492817cb566e5327bd"
+            },
+            {
+              "id": "amc12a_2009_p6",
+              "line": 1395,
+              "signature_start": 68068,
+              "assignment_start": 68164,
+              "body_start": 68172,
+              "signature_sha256": "e292d03bceedfde71d8950d05043b4da139aba5a2d27ee138aac4c28d5f7e1e0",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "fd2c240acde3fd4cb9e7752ae00f5a38b93c2e36e4321aa29186ba78bda4117c"
+            },
+            {
+              "id": "mathd_algebra_158",
+              "line": 1401,
+              "signature_start": 68365,
+              "assignment_start": 68517,
+              "body_start": 68525,
+              "signature_sha256": "27a8e6aae712e8d5f640647499648660c95bd6678dbb58c3515caf4ab7015342",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "cf4a0adb95a3fbf0e1759ed9c94799ab7e4731e28abf7441c3f7c6b6110c7c1b"
+            },
+            {
+              "id": "algebra_absxm1pabsxpabsxp1eqxp2_0leqxleq1",
+              "line": 1406,
+              "signature_start": 68581,
+              "assignment_start": 68669,
+              "body_start": 68677,
+              "signature_sha256": "bb6aa87c1083d2b9170bfe466d0a7beb61a1cffc8552851c31127aa6bebeb0e2",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "12afc19d2f9f4a41e7258d66856044011c09c6df2242d129b2e4bc9b73f4a57a"
+            },
+            {
+              "id": "aime_1990_p4",
+              "line": 1412,
+              "signature_start": 68808,
+              "assignment_start": 69055,
+              "body_start": 69063,
+              "signature_sha256": "ef12887f4a39c4b5a165c3ab862e5c2d5b48d26d8749bdf7d19034348436fc42",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "5817fc4df346c9b5016da5023a2c97f0cad424463e9570fb37ab42f478b593ff"
+            },
+            {
+              "id": "mathd_numbertheory_541",
+              "line": 1420,
+              "signature_start": 69218,
+              "assignment_start": 69301,
+              "body_start": 69309,
+              "signature_sha256": "f4ea193a7850d0ee2714cf7a883c109613703c450eb5340d49029e7846ffe8ef",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "c7c7cb863a8a76be19f95978d0fc136cfb24812601614e242371ecc6d61c8014"
+            },
+            {
+              "id": "mathd_algebra_314",
+              "line": 1425,
+              "signature_start": 69421,
+              "assignment_start": 69496,
+              "body_start": 69504,
+              "signature_sha256": "c6562728bd21ea07bd25135b7996871e83ee1076bbae28ee6bbc9e90de13f240",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a12ea654521f7bf32eb988c4f1f46a8c6aba78e85576081453e7f3e3af837d20"
+            },
+            {
+              "id": "amc12_2000_p20",
+              "line": 1432,
+              "signature_start": 69813,
+              "assignment_start": 69956,
+              "body_start": 69964,
+              "signature_sha256": "cd66695cc076470593d92c5de5a02643c531d45d925a400d348707bde1307665",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "dfc02f322f718449e154c8db8549455f36e77ae5565971c46feb0efdd3dabf8f"
+            },
+            {
+              "id": "mathd_algebra_302",
+              "line": 1437,
+              "signature_start": 70042,
+              "assignment_start": 70076,
+              "body_start": 70084,
+              "signature_sha256": "6ce2a12d2746d6eb156a48e719aa4b7d6c3d8ed64688e174678af2b768e90528",
+              "placeholder": false,
+              "contextual": false,
+              "generated_header_sha256": "69e2daa0ac8c97cb1d40560279e791c6c421ddcd0c7497e31019e28dc2cd5c47"
+            },
+            {
+              "id": "aime_1983_p2",
+              "line": 1442,
+              "signature_start": 70286,
+              "assignment_start": 70446,
+              "body_start": 70454,
+              "signature_sha256": "956d99ca3ae336faec85c2c2581287003bcd9a9214fb4f1337d2c461ff2ab1ef",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a74a64b0c64ff5b4936b190ad10541334b63a8411092ae412a84f5f38ca23552"
+            },
+            {
+              "id": "mathd_algebra_139",
+              "line": 1448,
+              "signature_start": 70612,
+              "assignment_start": 70734,
+              "body_start": 70742,
+              "signature_sha256": "0ad5c81d885cfb2cccf8c099552ad755a757a8ae8155523455aa8499542cbb1f",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "04ef80be1b3929e2499612527cc5ffb21c814e02ff2c69c412c26ffd980515c6"
+            },
+            {
+              "id": "amc12a_2021_p25",
+              "line": 1457,
+              "signature_start": 71250,
+              "assignment_start": 71446,
+              "body_start": 71454,
+              "signature_sha256": "63568bd1f784125f954dabc2bf3d3672ab5467c199f7d840af5df6a50d4d6081",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "eaca97bfec9e569b6637314a6d15f7a4a336959b944d7292582af39da9cb2f76"
+            },
+            {
+              "id": "amc12a_2020_p25",
+              "line": 1466,
+              "signature_start": 71996,
+              "assignment_start": 72166,
+              "body_start": 72174,
+              "signature_sha256": "0bcbb887a841076f8e525353fc651e693dcfba1329c9deb6bb92edf00e183e1e",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "89e83b16fac3d969aebd064e61c1ca7709513220e22e0a521e44b06f10bdbe90"
+            },
+            {
+              "id": "mathd_numbertheory_150",
+              "line": 1473,
+              "signature_start": 72323,
+              "assignment_start": 72367,
+              "body_start": 72375,
+              "signature_sha256": "c11c70e6d425aedb7cce984cbef2ab533c10cd22cc2664651eaeb77adad79b2f",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "62f43f634e48422922171dc6b469b941e2aa3a53da3fb5e46350cc6f218b781c"
+            },
+            {
+              "id": "aime_1989_p8",
+              "line": 1478,
+              "signature_start": 72735,
+              "assignment_start": 73059,
+              "body_start": 73067,
+              "signature_sha256": "2f8150f24e7bdf88a5f1a9eead3c0a75c6c528728d44a25e35ead487e4eef48a",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "b96186827600bf96c46d1ff5243b56d75a9530c8e8fffd1c4fe1bd7a6ab4a63a"
+            },
+            {
+              "id": "mathd_numbertheory_296",
+              "line": 1487,
+              "signature_start": 73222,
+              "assignment_start": 73300,
+              "body_start": 73308,
+              "signature_sha256": "f66f46c233cf251f544aa3799e7d2cedcccbfabb1a8f4bdcac3bbfca37cd98b8",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "0131c0253bf7a2087b5a62621ed3ed384b70d0ea5bb75f58834b47c356a80b1d"
+            },
+            {
+              "id": "mathd_algebra_142",
+              "line": 1492,
+              "signature_start": 73491,
+              "assignment_start": 73564,
+              "body_start": 73572,
+              "signature_sha256": "c4a0315316f12f3d9256d899b8e501760787af580dc64640d385c48a23ea9acf",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "3e6edbc438e05304f357c33ebbca2557efe462e307a1eb79ce16e3c4d6ec5337"
+            },
+            {
+              "id": "numbertheory_exk2powkeqapb2mulbpa2_aeq1",
+              "line": 1495,
+              "signature_start": 73626,
+              "assignment_start": 73730,
+              "body_start": 73738,
+              "signature_sha256": "4d7c2ba340045037c6cbf92d946dd32b97acf42ee56362ef89641e506a23e44d",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "e9dd4f725883027d87c6625a03355c6c6be255be6764c7da11cc6e86ef33b60d"
+            },
+            {
+              "id": "mathd_algebra_400",
+              "line": 1500,
+              "signature_start": 73842,
+              "assignment_start": 73906,
+              "body_start": 73914,
+              "signature_sha256": "7f54e317f36dd65e8daa327145775847402ea3eab997848a73f34001fc5c35a1",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "766a27dca929b62905c396c943fd68e942f7c8405b712d8e7c06f1206b9856d3"
+            },
+            {
+              "id": "aime_1995_p7",
+              "line": 1505,
+              "signature_start": 74129,
+              "assignment_start": 74359,
+              "body_start": 74367,
+              "signature_sha256": "1b3cc9c7da282a6438820a33f60abb46db9146fb7162fb6989d379254b891d05",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "0973f9490a9817060da4b5d6fcd9e9c26093663f712ffba70a2cefc7df5300ea"
+            },
+            {
+              "id": "mathd_numbertheory_185",
+              "line": 1512,
+              "signature_start": 74523,
+              "assignment_start": 74569,
+              "body_start": 74577,
+              "signature_sha256": "1c72b5566c5b1b5e50eb18fe7f2bbb659ec22fb7814df66b62f89c43d84c81f3",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "762be6002f889559fe1dc45d3a0a45823fe982f74be48582aacfe4fa4a6d78bd"
+            },
+            {
+              "id": "mathd_algebra_441",
+              "line": 1516,
+              "signature_start": 74708,
+              "assignment_start": 74798,
+              "body_start": 74806,
+              "signature_sha256": "1cce23e673b1665f2ef57886099a60bb52c573bc375446c22e2ef421549a8b55",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "a8303cf28c2b002a571792960a6bc3775a4b0dc19f38e3ed9372c390d8bef2a5"
+            },
+            {
+              "id": "mathd_numbertheory_582",
+              "line": 1522,
+              "signature_start": 74957,
+              "assignment_start": 75042,
+              "body_start": 75050,
+              "signature_sha256": "7076b12c785bd922828e1c7277919d261d20b437cbc14240d445713d5ce71e63",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "702d6df21315bcb6e1b689d3b13ec97f9b6850cb386aeb3cd165a159cd5205f6"
+            },
+            {
+              "id": "mathd_algebra_338",
+              "line": 1527,
+              "signature_start": 75153,
+              "assignment_start": 75273,
+              "body_start": 75281,
+              "signature_sha256": "ac8b604365a0af7fa42eb0caec4c3046b6d9aaf1d7385fa8336163a3d92d375b",
+              "placeholder": true,
+              "contextual": false,
+              "generated_header_sha256": "6a97a157ccfae63d34c917d7505188fe19ca6b8a4d025c2b9fe972b9f538f6c8"
+            }
+          ],
+          "source_sha256": "8e135204947654a6f5234ee3da830ea7b72337f33dc29229fd8be6c69ac1c0b7"
+        },
+        "validation": {
+          "count": 256,
+          "multiple_local_scopes": [
+            {
+              "id": "amc12a_2002_p1.variants.Polynomial",
+              "line": 1532
+            }
+          ]
+        },
+        "present_public_proofs": [
+          {
+            "id": "mathd_numbertheory_66",
+            "line": 1271
+          },
+          {
+            "id": "mathd_algebra_302",
+            "line": 1437
+          }
+        ],
+        "core_control": {
+          "id": "mathd_numbertheory_66",
+          "signature_sha256": "2a0b85f39e2426c0a18a17db77f4d6dfe77460879852ec0b10e441a3ffff678f",
+          "header": "theorem submission : 194 % 11 = 7 :="
+        },
+        "hash_checks": {
+          "headers": 244,
+          "one_byte_mutations_rejected": 244
+        },
+        "core_check": {
+          "tool": "Lean 4.33.0",
+          "axiom_output": "'submission' does not depend on any axioms",
+          "decisions": {
+            "Good": "accepted",
+            "WrongType": "wrong-type",
+            "Placeholder": "forbidden-axiom sorryAx"
+          },
+          "source": "set_option autoImplicit false\nset_option relaxedAutoImplicit false\ntheorem submission : 194 % 11 = 7 :=\n  rfl\n\n#print axioms submission\n",
+          "fixtures": {
+            "Task.lean": "set_option autoImplicit false\nset_option relaxedAutoImplicit false\ntheorem locked_remainder : 194 % 11 = 7 :=\n  rfl\n",
+            "Good.lean": "import Task\ntheorem submission : 194 % 11 = 7 :=\n  rfl\n",
+            "WrongType.lean": "import Task\ntheorem submission : 194 % 11 = 8 := by\n  sorry\n",
+            "Placeholder.lean": "import Task\ntheorem submission : 194 % 11 = 7 := by\n  sorry\n"
+          }
+        },
+        "tools": {
+          "rustc": "1.99.0 (b940084d7 2026-09-28)",
+          "node": "25.3.0"
+        },
+        "command_results": [
+          [
+            "rustc --edition=2021 -O -C debuginfo=0 scan.rs -o scan.exe",
+            0
+          ],
+          [
+            "scan.exe Test.lean",
+            0
+          ],
+          [
+            "scan.exe Valid.lean",
+            0
+          ],
+          [
+            "node pack.cjs",
+            0
+          ],
+          [
+            "node recheck.cjs",
+            0
+          ],
+          [
+            "lean CoreLock.lean",
+            0
+          ],
+          [
+            "lean -o MODULE.olean MODULE.lean (Task, Good, WrongType, Placeholder)",
+            0
+          ],
+          [
+            "lean --run Grader.lean MODULE locked_remainder (three separate invocations)",
+            0
+          ]
+        ],
+        "digests": {
+          "scan.rs": "e520164bd3b801cbb735fd6af7430d5c0782585cccde62fbc3eaa81ec85e21d2",
+          "locks.json": "a3c189cd5c1242995f0aa32f240f910d2d6dfe9280dc5f468fc21aa2500414fa",
+          "CoreLock.lean": "dda779e52885e2a9609632e94848b285928f4406471d8975d39175151bbd472c",
+          "Grader.lean": "970e95e5e3806f6645e0f596a47ac87334abc0b2d02137dc8e9e60ccad00e0ff",
+          "test.tsv": "722cc67c686fa833b5639dfcafcd2b28fb784f703548209708539063642ff2ce",
+          "valid.tsv": "0cc487f59275ad56c6ce0797a1c08556d98fa631ee2afaf5bb445a073805968e"
+        },
+        "first_scan_refusal": "The initial scanner accepted tactic bodies only and stopped at mathd_numbertheory_66. The pinned split also has a term proof written as rfl.",
+        "remaining": "Run all emitted Test headers in the pinned Lean 4.27.0 and Mathlib environment, compare elaborated types against independently loaded upstream statements, and exercise the three actual adapters with a separate compiler and grader process. Treat upstream published proofs as disclosed."
+      },
       "h3_statement_template_sensitivity": {
         "repo": "google-deepmind/miniF2F",
         "revision": "f0a20e14c1eeccd859d51bb4c2b3ee487889c303",
