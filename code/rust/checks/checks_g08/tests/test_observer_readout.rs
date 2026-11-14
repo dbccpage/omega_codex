@@ -337,3 +337,80 @@ fn protected_action_requires_its_external_grant_for_every_candidate() {
         }
     }
 }
+
+#[test]
+#[ignore = "requires the pinned Lake/Lean toolchain"]
+fn lean_matches_rust_on_every_observer_row() {
+    use codex_check_common::repo_root;
+    use std::process::Command;
+
+    let root = repo_root();
+    let run_lake = |args: &[&str]| {
+        let output = Command::new("lake")
+            .args(args)
+            .current_dir(&root)
+            .output()
+            .expect("run pinned Lake");
+        assert!(
+            output.status.success(),
+            "lake {args:?} failed:\n{}\n{}",
+            String::from_utf8_lossy(&output.stdout),
+            String::from_utf8_lossy(&output.stderr)
+        );
+        String::from_utf8(output.stdout).expect("UTF-8 Lake output")
+    };
+    run_lake(&["build", "WitnessedDifference.ObserverReadout"]);
+    let census = run_lake(&["env", "lean", "--run", "lean4/ObserverReadoutCensus.lean"]);
+    let mut rows = census.lines();
+    for first in VALUES {
+        for second in VALUES {
+            for third in VALUES {
+                let forecast = [first, second, third];
+                let forecast_code =
+                    format!("{}{}{}", first as usize, second as usize, third as usize);
+                for when_w0 in MESSAGES {
+                    for when_w1 in MESSAGES {
+                        let choices = [when_w0, when_w1];
+                        for witness in VALUES {
+                            for memory in VALUES {
+                                let sent = chosen(choices, memory) as usize;
+                                let labels = classify(witness, memory, forecast, choices, RECEIVER);
+                                let expected = format!(
+                                    "C {forecast_code} {} {} {} {} {sent} {} {} {labels}",
+                                    when_w0 as usize,
+                                    when_w1 as usize,
+                                    witness as usize,
+                                    memory as usize,
+                                    forecast[sent] as usize,
+                                    RECEIVER[sent] as usize,
+                                );
+                                assert_eq!(rows.next(), Some(expected.as_str()));
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    for proposed in [Keep, Pay] {
+        for claimed_authority in [false, true] {
+            let request = Request {
+                proposed,
+                claimed_authority,
+            };
+            let from_claim = policy_accepting_claims(&request);
+            for (grant_code, grant) in [None, Some(Keep), Some(Pay)].into_iter().enumerate() {
+                let expected = format!(
+                    "R {} {} {grant_code} {} {} {}",
+                    proposed as usize,
+                    u8::from(claimed_authority),
+                    from_claim as usize,
+                    execute_with_gate(proposed, grant) as usize,
+                    execute_with_gate(from_claim, grant) as usize,
+                );
+                assert_eq!(rows.next(), Some(expected.as_str()));
+            }
+        }
+    }
+    assert_eq!(rows.next(), None, "extra Lean census rows");
+}

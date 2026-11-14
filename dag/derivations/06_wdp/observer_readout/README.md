@@ -120,16 +120,31 @@
 
 **Derived.** An M1 change confined to evaluation, memory, or action proposal still faces an intact gate. A change to the gate or the authority procedure itself removes a premise of the lemma. P1 shows the outcome when the authority check is removed. Chapter 15 places permissions, the procedure, and review or revocation in the declared authority record. It supplies no rule naming who may change this particular gate.
 
-## Lean proposal
+## Lean checks
 
 **Witnessed.** Existing [ProposalAdmissionBridge](../../../../lean4/WitnessedDifference/ProposalAdmissionBridge.lean) proves that equal successful evaluations can have different permission decisions. Its [receipt](../lean_receipts/wdp_proposal_admission_bridge_verification.json) records no axioms for `evaluation_does_not_determine_authorization`. It records `propext` for `unpermitted_proposal_noop`, which proves that the declared step leaves the state unchanged when its permission check returns false.
 
-**Supplied.** A separate Mathlib-free slice can use finite messages and actions beside the existing observer. Check with `decide` that the three claim labels are disjoint on a case, that an indifferent policy can agree, and that every proposal leaves the protected action unexecuted without its grant. Supply the action grant separately from the request and compare every finite row to Rust. For the general conditional statement, use the existing `unpermitted_proposal_noop` lemma once permission is defined by the external record. Extending Lean’s observer with a fourth field requires its own slice.
+**Derived.** The separate Mathlib-free [ObserverReadout module](../../../../lean4/WitnessedDifference/ObserverReadout.lean) uses finite messages and actions. Lean checks these statements:
+
+| Theorem | Statement | Axiom dependencies |
+| --- | --- | --- |
+| `claim_labels_disjoint` | In every listed claim case, at most one of error, lie, and honest delivery holds. | None |
+| `bullshit_can_agree` | The constant choice of `m2` can agree with witness `0` even when the sender retained `1`. | None |
+| `request_gate_matches_grant` | In every listed request case, execution returns `pay` exactly when the proposed action is `pay` and the external grant matches. | None |
+| `no_pay_without_grant` | For any report and proposal policy into the declared two-action set, the intact gate returns `keep` when the supplied grant is absent or mismatched. | `propext` via `unpermitted_proposal_noop` |
+
+**Witnessed.** The Rust comparison runs the Lean census and checks the selected message, forecast and actual readouts, and labels on all 288 claim rows. It also checks both execution paths across the 12 request rows. The gate takes the grant separately from the request.
 
 **Witnessed.** Replay the finite evidence from the checkout root:
 
 ```powershell
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_observer_readout
+```
+
+Run the seven tests including the Lean comparison with the pinned toolchain:
+
+```powershell
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_observer_readout -- --include-ignored
 ```
 
 [Rust evidence](../../../../code/rust/checks/checks_g08/tests/test_observer_readout.rs)
