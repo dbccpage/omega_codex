@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "b9614f5083096ab644a7a55eecc14028ab8596147e11bc23b933c58cb7cf0c0d"
+          "sha256": "78088b1aa2ac0025872a7cb7542cce418aa6d6a849096b826b9d98989660c813"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,24 +29,24 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "428defd90427c873f6a1cceea9d30def2ed8aea3a1525474288de65335370cf3",
+          "sha256": "cb6bd953c22a0083cdb186dd5c4809b03470ed3f7b059149accad81d681ca228",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "709f229cf19cd704ba10d3b7a9fedf9ebfc2a73acb68ff324c4d4d1e5360968c"
+          "uncompressed_sha256": "e51cd888fe8f48576618ab495a500d9b608c78e59cbd726aa938bf574518e50a"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1473,
+        "inventory_records": 1474,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
         "unreviewed_blob_pairs": 0,
         "markdown_candidate_path_pairs": 2751,
-        "markdown_reviewed_path_pairs": 2691,
-        "markdown_unreviewed_path_pairs": 60,
+        "markdown_reviewed_path_pairs": 2751,
+        "markdown_unreviewed_path_pairs": 0,
         "markdown_path_pairs_with_drift_measure_or_prior_review": 2751
       },
-      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 60 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has source dispositions for all 2,751 indexed pairs and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
     },
     {
       "id": "LGGR-I-F1-2026-11-14",
