@@ -1,0 +1,142 @@
+{
+  "schema": "omega_codex.lggr_e12_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "7dc26aa287e7d264a4cfe26b9747107f3c5a439c",
+  "status": "INTEGRATION_CHECKS_PENDING",
+  "scope": "Complete E12 diagnostic quotient sufficiency for the full five-field packet: signed delta, NGD, PGD, ZDR and EGD. All source definitions, the original existential proof and root delegation are retained unchanged after LF normalization. Four finite source proof terms are replaced constructively without changing their statements; the complete original leaf and its quotient prerequisites remain preserved and replayed historically. The active generic criterion reuses current Omega unary_descends_iff on the exact E4 source setoid. Explicit source/Omega packet and relation maps, inverse quotient maps, factor computations and uniqueness connect the full claim to current Omega delta_determined_by_diag_class and unaryFactor machinery. Twenty-one active declarations are checked: seven axiom-free and fourteen using only propext and Quot.sound. Independent Rust uses all five packet fields and the existing finite factor constructor, with deliberately reversed target enumeration. Actual Lean replay checks eight packets, all 64 ordered pairs and 256 Boolean readouts; exactly 16 descend through the diagnostic quotient. The four diagnostic classes can carry a three-valued packet; packet equality need not recover the dashboard. Factorability alone does not establish truth on the traces. No empirical evaluator adequacy, arbitrary evaluator input or complete publication-migration claim.",
+  "results": {
+    "lean_census": {
+      "theorems": 21,
+      "axiom_free_theorems": 7,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 5,
+      "leaf_proof_terms_reused_verbatim": 1,
+      "source_definitions_retained": true,
+      "root_delegation_retained": true,
+      "active_leaf_proof_terms_replaced": 4,
+      "statements_unchanged": true,
+      "generic_criterion_reuses_current_omega": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 6,
+      "leaf_theorems": 5,
+      "root_included": true,
+      "axiom_free": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 5,
+      "carrier_points": 8,
+      "ordered_pairs": 64,
+      "boolean_readouts": 256,
+      "diagnostic_classes": 4,
+      "packet_values": 3,
+      "descending_boolean_readouts": 16,
+      "coarse_descending_boolean_readouts": 4,
+      "corrupted_tables_rejected": 16,
+      "actual_lean_execution": true,
+      "checks": [
+        "all five packet fields and exact signed values",
+        "actual quotient maps and both roundtrips",
+        "source/Omega factor computations",
+        "refinement of the local-only quotient",
+        "all Boolean readout factor decisions",
+        "shape, nonequivalence, invalid classes and per-field conflicts rejected",
+        "signed i8 endpoints preserved",
+        "factorability distinct from trace truth; packet equality distinct from diagnostic equality"
+      ],
+      "record": "dag/derivations/09_information/der_9116/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 17,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 421
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 553,
+      "edges": 1757,
+      "modules": 346,
+      "theorems": 9720
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 553
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9116/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [
+    {
+      "check": "Source kernel namespace reuse",
+      "detail": "Abbreviation-only aliases did not support the source field notation; exports then exposed missing positive helpers. Active code now reuses the existing Omega criterion on the exact E4 kernel. Historical replay retains the complete original kernel helpers.",
+      "logs": [
+        "e12-historical-initial.log",
+        "e12-historical-export.log"
+      ]
+    },
+    {
+      "check": "Lean library registration",
+      "detail": "An initially separate library entry lacked the existing source directory. Registered the module in the existing WitnessedDifference library roots.",
+      "log": "e12-census.log"
+    },
+    {
+      "check": "Constructive finite decisions",
+      "detail": "The ZeroRel wrappers needed an explicit definitional change to Boolean equality before constructive decision synthesis.",
+      "log": "e12-census-library.log"
+    },
+    {
+      "check": "Carrier adapter names",
+      "detail": "Qualified E4 adapter names after a selective-open ambiguity; no statements changed.",
+      "log": "e12-census-explicit.log"
+    },
+    {
+      "check": "README census edit review",
+      "detail": "Repaired a count-edit substitution that touched a historical DER-345 identifier before committing."
+    },
+    {
+      "check": "DAG and Atlas registration",
+      "detail": "Initial validation found a stale DERIVED bucket count and a missing prose citation in atlas.md. Updated both to include DER-9116.",
+      "logs": [
+        "e12-dag-validator.log",
+        "e12-atlas-generate.log"
+      ]
+    }
+  ],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence."
+}

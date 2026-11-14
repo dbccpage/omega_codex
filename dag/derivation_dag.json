@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 462 derived results (checked by 9699 constructive Lean 4.33.0 theorems across 345 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 463 derived results (checked by 9720 constructive Lean 4.33.0 theorems across 346 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 552-node derivation DAG is explicitly typed as DERIVED (462), OWED (80), or IMAGINED (10), all 9699 theorems across 345 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 553-node derivation DAG is explicitly typed as DERIVED (463), OWED (80), or IMAGINED (10), all 9720 theorems across 346 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 462,
+      "count": 463,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3522,6 +3522,16 @@
       "source": "lean4/WitnessedDifference/LggrINgdExposure.lean",
       "receipt": "dag/derivations/09_information/der_9115/evidence/lean.json",
       "theorems_checked": 9,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LggrIDiagnosticQuotient",
+      "source": "lean4/WitnessedDifference/LggrIDiagnosticQuotient.lean",
+      "receipt": "dag/derivations/09_information/der_9116/evidence/lean.json",
+      "theorems_checked": 21,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -38944,6 +38954,64 @@
           "dag/derivations/09_information/der_9115/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9116",
+      "code": "LGGR-I-E12-DIAGNOSTIC-QUOTIENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E12: full defect packet through the diagnostic quotient",
+      "statement": "Complete E12 diagnostic quotient sufficiency for the full five-field packet: signed delta, NGD, PGD, ZDR and EGD. All source definitions, the original existential proof and root delegation are retained unchanged after LF normalization. Four finite source proof terms are replaced constructively without changing their statements; the complete original leaf and its quotient prerequisites remain preserved and replayed historically. The active generic criterion reuses current Omega unary_descends_iff on the exact E4 source setoid. Explicit source/Omega packet and relation maps, inverse quotient maps, factor computations and uniqueness connect the full claim to current Omega delta_determined_by_diag_class and unaryFactor machinery. Twenty-one active declarations are checked: seven axiom-free and fourteen using only propext and Quot.sound. Independent Rust uses all five packet fields and the existing finite factor constructor, with deliberately reversed target enumeration. Actual Lean replay checks eight packets, all 64 ordered pairs and 256 Boolean readouts; exactly 16 descend through the diagnostic quotient. The four diagnostic classes can carry a three-valued packet; packet equality need not recover the dashboard. Factorability alone does not establish truth on the traces. No empirical evaluator adequacy, arbitrary evaluator input or complete publication-migration claim.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIDiagnosticQuotient.lean",
+        "lean_module": "WitnessedDifference.LggrIDiagnosticQuotient",
+        "receipt_json": "dag/derivations/09_information/der_9116/evidence/lean.json",
+        "lean_theorems": [
+          "invariantFactor_exists_iff_invariantCongruent",
+          "diagnostic_dashboard_zero_iff_same_local_and_global",
+          "diagnostic_dashboard_refines_local_dashboard",
+          "diagnostic_dashboard_separates_all_green_and_lggr",
+          "defect_packet_invariant_on_diagnostic_dashboard",
+          "defect_packet_factors_through_diagnostic_dashboard_quotient",
+          "E12_diagnostic_dashboard_factors",
+          "source_packet",
+          "source_relation",
+          "omega_packet_congruent",
+          "quotient_to_mk",
+          "quotient_from_mk",
+          "quotient_left_inverse",
+          "quotient_right_inverse",
+          "source_factor_mk",
+          "omega_factor_mk",
+          "factor_correspondence",
+          "source_factor_unique",
+          "omega_factor_unique",
+          "omega_packet_descends",
+          "source_factor_via_omega"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md",
+          "dag/derivations/09_information/der_9116/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -49446,6 +49514,48 @@
       "kind": "derives",
       "note": "Retains the original source import context through defect moment reconstruction.",
       "to": "DER-9115"
+    },
+    {
+      "from": "OWE-01",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, Boolean verdict triples and exact equality.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-05",
+      "kind": "derives",
+      "note": "Existing unary descent, factor construction and uniqueness for a supplied setoid.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-162",
+      "kind": "derives",
+      "note": "Existing diagnostic class and defect-value congruence.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-9105",
+      "kind": "derives",
+      "note": "Exact source verdict carrier, packet classifier definitions and carrier adapter.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-9106",
+      "kind": "derives",
+      "note": "Exact local/global verdict correspondence.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-9108",
+      "kind": "derives",
+      "note": "Exact source primitive difference kernel, local-only quotient and inverse carrier maps.",
+      "to": "DER-9116"
+    },
+    {
+      "from": "DER-9115",
+      "kind": "derives",
+      "note": "Preserves the original source import context through local exposure decomposition.",
+      "to": "DER-9116"
     }
   ],
   "admissions_catalog": {

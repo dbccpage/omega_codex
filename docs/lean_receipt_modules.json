@@ -3937,6 +3937,19 @@
         "WitnessedDifference.LggrIDefectMoments"
       ],
       "receipt": "dag/derivations/09_information/der_9115/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIDiagnosticQuotient",
+      "namespace": "WitnessedDifference.LggrIDiagnosticQuotient.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LggrINgdExposure",
+        "WitnessedDifference.LggrILocalQuotient"
+      ],
+      "receipt": "dag/derivations/09_information/der_9116/evidence/lean.json"
     }
   ]
 }

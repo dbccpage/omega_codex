@@ -4265,6 +4265,15 @@
       "missing_integration": "Integration: Operational evaluator adequacy remains outside this exact finite count decomposition.",
       "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs."
+    },
+    "DER-9116": {
+      "soundness": "Author review; no independent second review asserted. All five source claims and the root are retained. The complete packet, quotient maps and inverse transports close the earlier classifier-only gap.",
+      "prose_vs_code": "Source definitions, existential proof term and root delegation are unchanged. Four finite statements have constructive proof replacements; full original proofs and generic quotient helpers are historically replayed. The active criterion directly reuses current Omega descent machinery.",
+      "boundaries_assumptions": "Supplied Boolean verdict carrier. Diagnostic equality implies packet equality; the reverse is false. Factorability alone does not establish that supplied packet values match actual trace calculations.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
+      "missing_integration": "Integration: Operational evaluator adequacy remains outside the exact quotient statement.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21331,6 +21340,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs."
+      ]
+    },
+    "DER-9116": {
+      "id": "DER-9116",
+      "code": "LGGR-I-E12-DIAGNOSTIC-QUOTIENT",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E12: full defect packet through the diagnostic quotient",
+      "review_provenance": "Same author, integration perspective; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 21,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 7,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs."
+      ],
+      "missing_integration_tests": [
+        "Supplied verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs."
       ]
     }
   }

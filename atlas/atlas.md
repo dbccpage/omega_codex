@@ -2203,6 +2203,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9113 · LGGR I E9: exact two-rate dashboard counterexample](atlas_claim_ledger.md#der-9113) | DERIVED | Information | Yes |
 | [DER-9114 · LGGR I E10: exact defect moment reconstruction](atlas_claim_ledger.md#der-9114) | DERIVED | Information | Yes |
 | [DER-9115 · LGGR I E11: NGD exposure decomposition and local-pass bound](atlas_claim_ledger.md#der-9115) | DERIVED | Information | Yes |
+| [DER-9116 · LGGR I E12: full defect packet through the diagnostic quotient](atlas_claim_ledger.md#der-9116) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2262,3 +2263,7 @@ The [E3 derivation](../dag/derivations/09_information/der_9107_lggr_i_e3_local_d
 ## LGGR Volume I E11: NGD exposure bound
 
 [DER-9115](atlas_claim_ledger.md#der-9115) retains the complete source local = LGG + NGD decomposition, NGD bound and zero/positive exposure implications. Four leaf proofs and the root delegation are reused unchanged; one exact-statement induction is made constructive while its original remains preserved. The existing Omega bound and exact LGG maps are reused. Nine active declarations and actual Lean/Rust replay on 37,449 lists are connected to the [derivation and evidence](../dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md). Zero local exposure leaves the conditional rate undefined; arithmetic admission alone does not identify the actual traces.
+
+## LGGR Volume I E12: full packet through the diagnostic quotient
+
+[DER-9116](atlas_claim_ledger.md#der-9116) carries all five source claims and the full root through explicit source/Omega packet and quotient correspondence. The existing Omega classifier and generic descent/uniqueness proofs support actual full-packet factors and inverse quotient maps. All source definitions, the existential proof and root delegation are retained; four finite proofs keep their exact statements with constructive replacements, while the full original leaf is replayed historically. Twenty-one active declarations and actual Lean/Rust checks of eight packets, 64 pairs and 256 Boolean readouts are connected in the [derivation and evidence](../dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md). Factorability alone is distinct from truth on the traces, and packet equality is coarser than the four-class diagnostic dashboard.

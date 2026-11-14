@@ -57,3 +57,5 @@ pub mod lggr_two_rate_dashboard;
 pub mod lggr_defect_moments;
 
 pub mod lggr_ngd_exposure;
+
+pub mod lggr_diagnostic_quotient;

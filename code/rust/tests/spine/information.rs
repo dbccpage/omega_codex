@@ -84,3 +84,6 @@ mod lggr_defect_moments;
 
 #[path = "../../src/spine/information/lggr_ngd_exposure.rs"]
 mod lggr_ngd_exposure;
+
+#[path = "../../src/spine/information/lggr_diagnostic_quotient.rs"]
+mod lggr_diagnostic_quotient;
