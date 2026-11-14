@@ -74,9 +74,11 @@ checks the source-bound theorem receipt, and rejects semantic definition mutants
 The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
 Normal checks leave the committed receipt unchanged. Explicitly setting
-`OMEGA_S3_RECORD_RECEIPT=1` records a new S3 receipt after an intentional source
-change; it is not a substitute for reviewing that change. S4 needs a separate
-discussion and agreement.
+`OMEGA_S3_REVIEW_RECORD_RECEIPT=1` records the separately reviewed source closure
+in `s3/review/lean_receipt.json`; the original S3 receipt remains unchanged.
+The current gate selects this review receipt after integrating main. Recording
+is not a substitute for reviewing a change. S4 has a separate implementation
+and review in PR #119.
 
 ## The discussion loop
 

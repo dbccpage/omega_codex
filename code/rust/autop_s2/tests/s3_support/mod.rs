@@ -11,7 +11,9 @@ use std::{
 };
 
 const LEAN: &str = "code/rust/autop_s2/lean";
-const RECEIPT: &str = "research/products/2026-11-13_omega_products/s3/lean_receipt.json";
+// Preserve the original S3 receipt. Review integrates current main and therefore
+// checks a separate source closure, even when the theorem statements are unchanged.
+const RECEIPT: &str = "research/products/2026-11-13_omega_products/s3/review/lean_receipt.json";
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];
 
 fn read(root: &Path, path: &str) -> String {
@@ -320,7 +322,8 @@ pub fn run(root: &Path, dir: &Path) -> Value {
         serde_json::to_string_pretty(&receipt).unwrap() + "\n",
     )
     .unwrap();
-    if std::env::var("OMEGA_S3_RECORD_RECEIPT").as_deref() == Ok("1") {
+    if std::env::var("OMEGA_S3_REVIEW_RECORD_RECEIPT").as_deref() == Ok("1") {
+        fs::create_dir_all(root.join(RECEIPT).parent().unwrap()).unwrap();
         fs::write(
             root.join(RECEIPT),
             serde_json::to_string_pretty(&receipt).unwrap() + "\n",

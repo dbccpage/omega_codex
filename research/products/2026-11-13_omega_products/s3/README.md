@@ -115,6 +115,10 @@ tested separately. Ordinary `Evaluated` results retain their S2 evidence status.
 
 ## Reproducible checks
 
+The PR #115 review integrates main and checks the current source closure against
+`review/lean_receipt.json`. The original `lean_receipt.json` remains the earlier
+record. See [the review report](review/REVIEW.md) for findings and merge checks.
+
 From the repository root:
 
 ```powershell
