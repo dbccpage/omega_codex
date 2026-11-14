@@ -28538,7 +28538,7 @@
           "code/rust/checks/checks_g04/tests/test_check_obstruction_readings_census.rs"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
           "dag/derivations/08_succession/der_165_obstruction_readings_census.md"
         ]
       }
@@ -28578,7 +28578,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -28623,7 +28623,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
           "dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md"
         ],
         "rust_modules": [
@@ -28665,7 +28665,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
           "dag/derivations/08_succession/der_168_orbit_periodicity_census.md"
         ],
         "rust_modules": [
@@ -28709,7 +28709,7 @@
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md"
         ]
       }
     },
@@ -28753,7 +28753,7 @@
           "code/rust/checks/checks_g08/tests/test_check_chord_square_repair_census.rs"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md"
         ]
       }
     },
@@ -28789,7 +28789,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
           "dag/derivations/09_information/der_171_probe_acquisition_census.md"
         ],
         "rust_modules": [
@@ -28836,7 +28836,7 @@
           "code/rust/checks/checks_g07/tests/test_check_identification_undo_census.rs"
         ],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
           "dag/derivations/08_succession/der_172_identification_undo_census.md"
         ]
       }
@@ -28866,7 +28866,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md"
         ]
       }
@@ -28896,7 +28896,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md"
         ]
       }
@@ -28931,7 +28931,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -28961,7 +28961,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -28991,7 +28991,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29021,7 +29021,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29052,7 +29052,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29082,7 +29082,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29111,7 +29111,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md"
         ]
       }
@@ -29142,7 +29142,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29173,7 +29173,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29204,7 +29204,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29235,7 +29235,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md",
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29266,7 +29266,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29297,7 +29297,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29328,7 +29328,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29357,7 +29357,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md"
         ]
       }
@@ -29387,7 +29387,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md"
         ]
       }
@@ -29417,7 +29417,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/08_succession/owe_36_leftover_classification_totality.md"
         ]
       }
@@ -29448,7 +29448,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29477,7 +29477,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md"
         ]
       }
@@ -29508,7 +29508,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29538,7 +29538,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md"
         ]
       }
@@ -29568,7 +29568,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md"
         ]
       }
@@ -29598,7 +29598,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md"
         ]
       }
@@ -29628,7 +29628,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
           "dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md"
         ]
       }
@@ -29640,7 +29640,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The four implications into the located reading Bl of the nine readings, in core logic",
-      "statement": "OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -> Bl S, Bs S -> Bl S, Bc S -> Bl S and F S -> Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; research/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell. Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.",
+      "statement": "OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -> Bl S, Bs S -> Bl S, Bc S -> Bl S and F S -> Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; dag/derivations/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell. Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.",
       "research_map_refs": [
         "N03",
         "N04"
@@ -29658,7 +29658,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29686,7 +29686,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },
@@ -29715,7 +29715,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
     },

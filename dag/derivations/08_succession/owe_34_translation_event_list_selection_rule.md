@@ -84,13 +84,13 @@ Edges:
 
 - from `DER-127` (motivates_bridge): The commuting translation carries runs and cycles but takes its target event lists as supplied data.
 
-No Lean file, module or receipt is attached to this node. Node doc reference: `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
+No Lean file, module or receipt is attached to this node. Node doc reference: `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
 ## §6. Source Provenance
 
 Recorded in the node: 19L57G1@217130a `research/native_bridge/CLAIMS.md` (event selection), and
 `WAVE3_REPORT.md` section 8 (SimulationCycleCollapse) of this repository's integration notes.
-The integration note `research/integration/legacy_2026-11-09/WAVE4_OWED.md` records that this
+The integration note `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md` records that this
 node covers NB-15 only (NB-17 was dropped there), and that OWE-12, which the module docstring
 mentions, is about a different bridge and is not a duplicate.
 

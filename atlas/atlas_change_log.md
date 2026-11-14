@@ -25,6 +25,8 @@ The [minimal-chain audit](../dag/derivations/01_pregenesis/der_19/evidence/minim
 
 The seven-file [admission replay research package](../dag/derivations/06_wdp/route/README.md) moved into the WDP derivations. The package index links to the current checker and Lean receipt.
 
+The 132-file [November 9 legacy integration package](../dag/derivations/integration/README.md) moved into the shared derivation evidence directory. The Rust registry builder now reads its manifest and verifies the stored registry at the new location.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.

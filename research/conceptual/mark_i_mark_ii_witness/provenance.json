@@ -17,7 +17,7 @@
     "endorsement": "Historical wording retained; corrections are in the companion note"
   },
   "registry": {
-    "path": "research/integration/legacy_2026-11-09/claim_registry.json",
+    "path": "dag/derivations/integration/legacy_2026-11-09/claim_registry.json",
     "claim_id": "L57-research-13/notes-mark-peirce",
     "source_commit": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
     "historical_verdict": "SKIP",

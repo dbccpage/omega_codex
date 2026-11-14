@@ -64,7 +64,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node: 19L57G1 at revision `217130a`, `research/two_theorems/CLAIMS.md` rows TT-07, TT-07c and TT-07o. The integration record is `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
+Recorded in the node: 19L57G1 at revision `217130a`, `research/two_theorems/CLAIMS.md` rows TT-07, TT-07c and TT-07o. The integration record is `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
 ## §6. Limits and What Is Not Claimed
 

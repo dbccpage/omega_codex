@@ -20,7 +20,7 @@ in Rust, independently of Lean.
 
 Source: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, file
 `research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean`. The claim registry of
-2026-11-09 (`research/integration/legacy_2026-11-09/claim_registry.json`) listed these
+2026-11-09 (`dag/derivations/integration/legacy_2026-11-09/claim_registry.json`) listed these
 results as REFERENCE and INTEGRATE_DOC: entries `L57-research-00/two-history-character` and
 `L57-research-00/conditional-sign`. Its correction note records that DER-02 states the C2
 torsor but does not classify its characters and does not state that the laws allow the

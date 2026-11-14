@@ -59,7 +59,7 @@ in the readout map.
 ## §4. Provenance and scope
 
 The four legacy questions CF-18 and the crossing question are recorded in
-[the Wave 4 ledger](../../../research/integration/legacy_2026-11-09/WAVE4_OWED.md).
+[the Wave 4 ledger](../../../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md).
 The legacy source is 19L57G1 at `217130a61a1c591d42f746f7508ffa27b6f7b03b`,
 `research/closed_family/CLAIM_LEDGER.md` and `STATUS.md`, and
 `research/family_embedding/STATUS.md`. The record laws had already been

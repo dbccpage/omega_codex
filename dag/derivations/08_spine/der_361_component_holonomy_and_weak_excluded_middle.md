@@ -60,7 +60,7 @@ establishes the implication for arbitrary propositions.
 
 ## §4. Provenance and scope
 
-[OWE-28 in the Wave 4 ledger](../../../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+[OWE-28 in the Wave 4 ledger](../../../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 traces to 19L57G1 at `217130a61a1c591d42f746f7508ffa27b6f7b03b`,
 `research/natural_sections/STATUS.md`. DER-132 already constructs natural
 sections using roots constant along arrows. The new proofs use that

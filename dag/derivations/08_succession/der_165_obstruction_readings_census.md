@@ -106,7 +106,7 @@ Edges:
 Recorded in the node: H3V7N5QF@e38945d (no file path is given in the node for the census source).
 The node says the census counts are new. The script is `scripts/check_obstruction_readings_census.py`
 with its test `tests/test_check_obstruction_readings_census.py`; the node's doc reference is
-`research/integration/legacy_2026-11-09/WAVE4_REPORT.md`.
+`dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md`.
 
 ## §6. Limits and What Is Not Claimed
 

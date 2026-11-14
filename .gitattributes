@@ -34,3 +34,6 @@ dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/** -text -whitespace
 
 # Preserve the relocated admission replay research package.
 dag/derivations/06_wdp/route/** -text -whitespace
+
+# Preserve the relocated legacy integration registry and its inputs.
+dag/derivations/integration/legacy_2026-11-09/** -text -whitespace

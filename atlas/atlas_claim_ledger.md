@@ -6038,7 +6038,7 @@ FINITE_COMPUTATION. Enumerated all labelled one-relation states with 1 to 3 term
 - Lean declarations: `hasXrx_iff_not_loopFree`, `m1_imp_m2`, `m1_iff_m2_of_loopFree`, `loopy_disagree`, `Reach17.loopFree`, `no_xrx_unobstructed`, `refusal_does_not_enter`, `perform_first_givenA`, `identify_given_eq`
 - Verification receipt: [docs/wdp_obstruction_readings_verification.json](../docs/wdp_obstruction_readings_verification.json)
 - Rust checks: [code/rust/checks/checks_g04/src/bin/check_obstruction_readings_census.rs](../code/rust/checks/checks_g04/src/bin/check_obstruction_readings_census.rs), [code/rust/checks/checks_g04/tests/test_check_obstruction_readings_census.rs](../code/rust/checks/checks_g04/tests/test_check_obstruction_readings_census.rs)
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_REPORT.md](../research/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/08_succession/der_165_obstruction_readings_census.md](../dag/derivations/08_succession/der_165_obstruction_readings_census.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/08_succession/der_165_obstruction_readings_census.md](../dag/derivations/08_succession/der_165_obstruction_readings_census.md)
 
 <a id="der-166"></a>
 
@@ -6055,7 +6055,7 @@ FINITE_COMPUTATION. Enumerated every labelled simple graph on 2, 3, 4 and 5 site
 - Verification receipt: [docs/wdp_signed_graph_balance_verification.json](../docs/wdp_signed_graph_balance_verification.json)
 - Rust checks: [code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs](../code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs), [code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs](../code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs), [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs)
 - Rust modules: [code/rust/src/spine/distinction.rs](../code/rust/src/spine/distinction.rs)
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_REPORT.md](../research/integration/legacy_2026-11-09/WAVE4_REPORT.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md)
 
 <a id="der-167"></a>
 
@@ -6072,7 +6072,7 @@ FINITE_COMPUTATION. Enumerated: (1) on carriers of 3 and 4 points, every table (
 - Verification receipt: [docs/wdp_family_knowledge_verification.json](../docs/wdp_family_knowledge_verification.json)
 - Rust checks: [code/rust/checks/checks_g05/src/bin/check_sharp_observer_census.rs](../code/rust/checks/checks_g05/src/bin/check_sharp_observer_census.rs), [code/rust/checks/checks_g05/tests/test_check_sharp_observer_census.rs](../code/rust/checks/checks_g05/tests/test_check_sharp_observer_census.rs), [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs)
 - Rust modules: [code/rust/src/spine/information/family_knowledge.rs](../code/rust/src/spine/information/family_knowledge.rs)
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_REPORT.md](../research/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md](../dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md](../dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md)
 
 <a id="der-168"></a>
 
@@ -6089,7 +6089,7 @@ FINITE_COMPUTATION. Enumerated (A) the 64 deterministic programs on a recorded 3
 - Verification receipt: [docs/wdp_prefix_threads_verification.json](../docs/wdp_prefix_threads_verification.json)
 - Rust checks: [code/rust/checks/checks_g07/src/bin/check_orbit_periodicity_census.rs](../code/rust/checks/checks_g07/src/bin/check_orbit_periodicity_census.rs), [code/rust/checks/checks_g07/tests/test_check_orbit_periodicity_census.rs](../code/rust/checks/checks_g07/tests/test_check_orbit_periodicity_census.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/prefix_threads.rs](../code/rust/src/spine/succession/prefix_threads.rs)
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_REPORT.md](../research/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/08_succession/der_168_orbit_periodicity_census.md](../dag/derivations/08_succession/der_168_orbit_periodicity_census.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/08_succession/der_168_orbit_periodicity_census.md](../dag/derivations/08_succession/der_168_orbit_periodicity_census.md)
 
 <a id="der-169"></a>
 
@@ -6105,7 +6105,7 @@ FINITE_COMPUTATION. Part A (added here): every assignment of permutations of k p
 - Lean declarations: `section_iff_loops_fixed`, `section_iff_generators`, `chainFlip_const_natural`, `squareFlip_no_natural_section`, `starFlip_no_natural_section`, `square3_no_section`, `star3_has_section`, `adjacency_separation_two_labels`
 - Verification receipt: [docs/wdp_natural_section_holonomy_verification.json](../docs/wdp_natural_section_holonomy_verification.json)
 - Rust checks: [code/rust/checks/checks_g04/src/bin/check_natural_section_holonomy_census.rs](../code/rust/checks/checks_g04/src/bin/check_natural_section_holonomy_census.rs), [code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs](../code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs)
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_REPORT.md](../research/integration/legacy_2026-11-09/WAVE4_REPORT.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md)
 
 <a id="der-170"></a>
 
@@ -6121,7 +6121,7 @@ FINITE_COMPUTATION. Chord square (arrows e01, e13, e32, e20, e03; faces v0 v1 v3
 - Lean declarations: `section_iff_faces_flat`, `outer_flux_eq_sum`, `outer_zero_but_obstructed`, `repair_mass_zero_iff_faces_flat`, `repair_mass_zero_iff_section`, `repair_mass_le_one_iff`, `repair_mass_le_two`, `z3_outer_zero_obstructed`, `z3_price_zero_exact`, `z3_price_one_exact`, `z3_price_two_exact`
 - Verification receipt: [docs/wdp_chord_square_repair_price_verification.json](../docs/wdp_chord_square_repair_price_verification.json)
 - Rust checks: [code/rust/checks/checks_g08/src/bin/check_chord_square_repair_census.rs](../code/rust/checks/checks_g08/src/bin/check_chord_square_repair_census.rs), [code/rust/checks/checks_g08/tests/test_check_chord_square_repair_census.rs](../code/rust/checks/checks_g08/tests/test_check_chord_square_repair_census.rs)
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_REPORT.md](../research/integration/legacy_2026-11-09/WAVE4_REPORT.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md)
 
 <a id="der-171"></a>
 
@@ -6138,7 +6138,7 @@ FINITE_COMPUTATION. Exhaustive minimax, partitions of n &lt;= 6 points; task: de
 - Verification receipt: [docs/wdp_probe_acquisition_verification.json](../docs/wdp_probe_acquisition_verification.json)
 - Rust checks: [code/rust/checks/checks_g07/src/bin/check_probe_acquisition_census.rs](../code/rust/checks/checks_g07/src/bin/check_probe_acquisition_census.rs), [code/rust/checks/checks_g07/tests/test_check_probe_acquisition_census.rs](../code/rust/checks/checks_g07/tests/test_check_probe_acquisition_census.rs), [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs)
 - Rust modules: [code/rust/src/spine/information/probe_acquisition.rs](../code/rust/src/spine/information/probe_acquisition.rs)
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_REPORT.md](../research/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/09_information/der_171_probe_acquisition_census.md](../dag/derivations/09_information/der_171_probe_acquisition_census.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/09_information/der_171_probe_acquisition_census.md](../dag/derivations/09_information/der_171_probe_acquisition_census.md)
 
 <a id="der-172"></a>
 
@@ -6154,7 +6154,7 @@ FINITE_COMPUTATION. Enumerated all states with at most 4 terms and at most 3 ass
 - Lean declarations: `undone_identify_iff_bare`, `undone_of_bare`, `bare_of_undone`, `exact_undo_gives_bare`, `addition_nothing_left`, `removal_clearable`, `identify_clearable_iff`, `identify_uncleared_iff`, `outcomes_exclusive_nl_cl`, `outcomes_exclusive_cl_un`, `twoEmpty_identify_restored`
 - Verification receipt: [docs/wdp_identification_undo_verification.json](../docs/wdp_identification_undo_verification.json)
 - Rust checks: [code/rust/checks/checks_g07/src/bin/check_identification_undo_census.rs](../code/rust/checks/checks_g07/src/bin/check_identification_undo_census.rs), [code/rust/checks/checks_g07/tests/test_check_identification_undo_census.rs](../code/rust/checks/checks_g07/tests/test_check_identification_undo_census.rs)
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_REPORT.md](../research/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/08_succession/der_172_identification_undo_census.md](../dag/derivations/08_succession/der_172_identification_undo_census.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md), [dag/derivations/08_succession/der_172_identification_undo_census.md](../dag/derivations/08_succession/der_172_identification_undo_census.md)
 
 <a id="owe-18"></a>
 
@@ -6169,7 +6169,7 @@ OWED: A rule R : Tr -&gt; Eval on the ProbeAcquisition carrier, computed from th
 - Derivation: [dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md](../dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md](../dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md](../dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md)
 
 <a id="owe-19"></a>
 
@@ -6184,7 +6184,7 @@ OWED: For all 1 &lt;= N &lt;= n, let A(n,N) be the actors p : Nat -&gt; Nat that
 - Derivation: [dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md](../dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md](../dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md](../dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md)
 
 <a id="owe-20"></a>
 
@@ -6199,7 +6199,7 @@ OWED: For every finite simple graph G on sites, let M(G) be the two-occupant exc
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-21"></a>
 
@@ -6214,7 +6214,7 @@ OWED: For every RungRegime r and every declared Stake S, a Boolean function dema
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-22"></a>
 
@@ -6229,7 +6229,7 @@ OWED: For every well-formed RungRegime r in which every admitted form has arity 
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-23"></a>
 
@@ -6244,7 +6244,7 @@ OWED: For each of the five rules E2, E5, E6, E7 and E9 of the stake menu (WdpBat
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-24"></a>
 
@@ -6259,7 +6259,7 @@ OWED: For the class allEngines of 144 engine declarations (108 seed-literal), a 
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-25"></a>
 
@@ -6274,7 +6274,7 @@ OWED: On the stake-menu rules of WdpBatch9 (StakeMenuRule), a capability list pe
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-26"></a>
 
@@ -6289,7 +6289,7 @@ OWED: For states g and h of FeedbackRecordCost.RSt, both well formed, if g has n
 - Derivation: [dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md](../dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md](../dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md](../dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md)
 
 <a id="owe-27"></a>
 
@@ -6304,7 +6304,7 @@ OWED: For every RungRegime r and any two lists l and l' with Reps r l and Reps r
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-28"></a>
 
@@ -6319,7 +6319,7 @@ OPEN: Does every HFamily with loop-fixed values at all objects have a natural se
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md](../dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md](../dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md), [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-29"></a>
 
@@ -6334,7 +6334,7 @@ Discharged by DER-360. The heterogeneous_crossing_decided fixture supplies an in
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-30"></a>
 
@@ -6349,7 +6349,7 @@ Discharged by DER-700. Presentation isomorphism records are determined by their 
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md](../dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md](../dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md), [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-31"></a>
 
@@ -6364,7 +6364,7 @@ Discharged by DER-360 for a declared family and sound equations between parallel
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-32"></a>
 
@@ -6379,7 +6379,7 @@ Discharged by DER-360. Heterogeneous closure uses walks over the declared family
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-33"></a>
 
@@ -6394,7 +6394,7 @@ Discharged by DER-360. Every closed-walk action on the admissible pairs of an ob
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-34"></a>
 
@@ -6409,7 +6409,7 @@ OWED: For a source step system and a target step system, a rule that produces fr
 - Derivation: [dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md](../dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md](../dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md](../dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md)
 
 <a id="owe-35"></a>
 
@@ -6424,7 +6424,7 @@ OWED: A map totals from the record state RSt (a state with a list of recorded le
 - Derivation: [dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md](../dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md](../dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md](../dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md)
 
 <a id="owe-36"></a>
 
@@ -6439,7 +6439,7 @@ OWED: For every change from a state G to a state H of the four-change system, at
 - Derivation: [dag/derivations/08_succession/owe_36_leftover_classification_totality.md](../dag/derivations/08_succession/owe_36_leftover_classification_totality.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_36_leftover_classification_totality.md](../dag/derivations/08_succession/owe_36_leftover_classification_totality.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_36_leftover_classification_totality.md](../dag/derivations/08_succession/owe_36_leftover_classification_totality.md)
 
 <a id="owe-37"></a>
 
@@ -6454,7 +6454,7 @@ OWED: A translation of the n^2 ordered pairs of a state (loops included, integer
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-38"></a>
 
@@ -6469,7 +6469,7 @@ OWED: For a state s and a list of m distinct terms such that every two of them a
 - Derivation: [dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md](../dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md](../dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md](../dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md)
 
 <a id="owe-39"></a>
 
@@ -6484,7 +6484,7 @@ OWED: Decide, for stakes S : Stake, whether 'for every pair of regimes r, s of R
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-40"></a>
 
@@ -6499,7 +6499,7 @@ OWED: For RungRegime r, an event e with stepRung r e = some r', and a form f bel
 - Derivation: [dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md](../dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md](../dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md](../dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md)
 
 <a id="owe-41"></a>
 
@@ -6514,7 +6514,7 @@ OWED: On the carrier St of WitnessedDifference.ObstructionReadings, for every st
 - Derivation: [dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md](../dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md](../dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md](../dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md)
 
 <a id="owe-42"></a>
 
@@ -6529,7 +6529,7 @@ OWED: On a two-relation state carrier with terms, two named terms a and b, and a
 - Derivation: [dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md](../dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md](../dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md](../dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md)
 
 <a id="owe-43"></a>
 
@@ -6544,7 +6544,7 @@ OWED: For every k &gt;= 1 and d &gt;= 0, a colouring with values below k on the 
 - Derivation: [dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md](../dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md](../dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md), [dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md](../dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md)
 
 <a id="owe-44"></a>
 
@@ -6552,14 +6552,14 @@ OWED: For every k &gt;= 1 and d &gt;= 0, a colouring with values below k on the 
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Distinction
 
-OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -&gt; Bl S, Bs S -&gt; Bl S, Bc S -&gt; Bl S and F S -&gt; Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; research/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell. Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.
+OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -&gt; Bl S, Bs S -&gt; Bl S, Bc S -&gt; Bl S and F S -&gt; Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; dag/derivations/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell. Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.
 
 - Admissions: `located_relation_admission`
 - Defines admissions: `located_relation_admission`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-45"></a>
 
@@ -6574,7 +6574,7 @@ OWED: For every ClauseSet phi of HornSoundnessTransfer with TransfersAbovePoint 
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-46"></a>
 
@@ -6589,7 +6589,7 @@ OWED: Over a carrier of real configurations with a differentiable weight (action
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md](../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="der-174"></a>
 

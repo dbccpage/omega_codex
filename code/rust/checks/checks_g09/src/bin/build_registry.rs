@@ -1,4 +1,4 @@
-//! Build or check `research/integration/legacy_2026-11-09/claim_registry.json`.
+//! Build or check `dag/derivations/integration/legacy_2026-11-09/claim_registry.json`.
 //! See `checks_g09::build_registry` for the rules and exit codes.
 
 fn main() {
