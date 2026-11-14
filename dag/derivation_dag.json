@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "bd58816fe327d2c46649f924cb647c92b103f3c7bcb3066d1b616b9b347e43ee"
+          "sha256": "5f7aef303fb3c15d4693551fd42f77c0141be09fc01c1c8c11e28acddc4c2f5d"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,18 +29,18 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "5c95b589be94526463f548943219820d6a95b6488b7f3953175dc5ed66f81409",
+          "sha256": "88a746e86edc47ed0b3542e4f4baff7695096e9cb88686239d29daf33d5f61b3",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "e6acc030e5f40a216359d4917fa701511001bc38837d90be5e22581ad5db2689"
+          "uncompressed_sha256": "31eb61b346d32fd3eb6e1165ac7039b5ed00039728274416d76a5c7766c150e7"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1282,
+        "inventory_records": 1288,
         "cross_language_candidate_blob_pairs": 3360,
-        "source_classified_blob_pairs": 2991,
-        "unreviewed_blob_pairs": 369
+        "source_classified_blob_pairs": 2999,
+        "unreviewed_blob_pairs": 361
       },
       "open": "Semantic duplicate adjudication across the seven pinned repositories remains incomplete."
     }
