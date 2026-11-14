@@ -1,0 +1,13 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 0.60s
+     Running tests\test_ordered_field_calculus.rs (code\rust\target\debug\deps\test_ordered_field_calculus-609d6d0478196f77.exe)
+
+running 4 tests
+test calculus_anchors ... ok
+test calculus_false_variants ... ok
+test calculus_original ... ok
+test calculus_source_custody ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 65.29s
+

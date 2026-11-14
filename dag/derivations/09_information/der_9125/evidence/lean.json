@@ -1,0 +1,177 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+  "source_sha256": "ad0576a77cd0e304862f27a21023ae9257c1f5d670868fa8b6001b44e47001ff",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 45,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "abs_nonneg": [
+      "propext"
+    ],
+    "abs_zero": [
+      "propext"
+    ],
+    "abs_eq_self": [
+      "propext"
+    ],
+    "le_abs": [
+      "propext"
+    ],
+    "neg_abs_le": [
+      "propext"
+    ],
+    "abs_neg": [
+      "propext"
+    ],
+    "abs_pos": [
+      "propext"
+    ],
+    "ne_zero_of_abs_pos": [
+      "propext"
+    ],
+    "abs_add": [
+      "propext"
+    ],
+    "abs_eq_neg": [
+      "propext"
+    ],
+    "abs_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_radius": [
+      "propext"
+    ],
+    "half_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scale_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tends_const": [
+      "propext"
+    ],
+    "tends_id": [
+      "propext"
+    ],
+    "tends_congr": [
+      "propext"
+    ],
+    "tends_zero_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tends_zero_mul_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tends_zero_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_zero": [
+      "propext"
+    ],
+    "tends_iff_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tends_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tends_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tends_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tends_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_cancel": [],
+    "deriv_const": [
+      "propext"
+    ],
+    "deriv_id": [
+      "propext"
+    ],
+    "deriv_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_continuous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abs_lt_bounds": [
+      "propext"
+    ],
+    "fermat_max": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_min": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interior_radius": [
+      "propext"
+    ],
+    "deriv_within_unit": [],
+    "interior_deriv": [
+      "propext"
+    ],
+    "interior_max": [
+      "propext"
+    ],
+    "interior_min": [
+      "propext"
+    ],
+    "endpoint_max_nonstationary": [
+      "propext"
+    ],
+    "rational_host_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polynomial_derivative": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

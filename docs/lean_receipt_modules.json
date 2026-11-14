@@ -4047,6 +4047,19 @@
         "WitnessedDifference.FiniteHermitianization"
       ],
       "receipt": "dag/derivations/09_information/der_9124/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.OrderedFieldCalculus",
+      "namespace": "WitnessedDifference.OrderedFieldCalculus.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveOrderedField",
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/09_information/der_9125/evidence/lean.json"
     }
   ]
 }

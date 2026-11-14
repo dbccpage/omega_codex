@@ -69,14 +69,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 471 derived results (checked by 9880 constructive Lean 4.33.0 theorems across 354 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 472 derived results (checked by 9925 constructive Lean 4.33.0 theorems across 355 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 561-node derivation DAG is explicitly typed as DERIVED (471), OWED (80), or IMAGINED (10), all 9880 theorems across 354 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 562-node derivation DAG is explicitly typed as DERIVED (472), OWED (80), or IMAGINED (10), all 9925 theorems across 355 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 471,
+      "count": 472,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3635,6 +3635,16 @@
       "source": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
       "receipt": "dag/derivations/09_information/der_9124/evidence/lean.json",
       "theorems_checked": 11,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.OrderedFieldCalculus",
+      "source": "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+      "receipt": "dag/derivations/09_information/der_9125/evidence/lean.json",
+      "theorems_checked": 45,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -39573,6 +39583,88 @@
           "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean"
         ]
       }
+    },
+    {
+      "id": "DER-9125",
+      "code": "CONSTRUCTIVE-ORDERED-FIELD-CALCULUS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Constructive ordered-field calculus: product derivatives and necessary interior stationarity",
+      "statement": "In an explicitly supplied linearly ordered field with decidable comparison, strict punctured two-sided epsilon-delta limits give the constant, identity, sum, negation, difference and product derivative rules and differentiability implies continuity. A differentiable two-sided local maximum or minimum has derivative zero; relative derivatives and extrema on [0,1] lift to these results only at strict interior points. The identity at endpoint 1 has a relative maximum and derivative 1, preserving the boundary. Horner polynomials have their recursively computed derivative at every host point, with the existing rational quotient supplying an inhabited example. Forty-five Lean theorems use only propext and Quot.sound (two use no axioms), without Classical.choice or sorryAx. Exact Rust checks cover 4356 polynomial differences, 13068 epsilon-radius samples, 6561 product-rule values and 26244 product differences. Actual Lean agrees on 2169 ordered rational records; thirteen corrupted tables and thirty-two altered Lean statements are rejected. Finite execution does not prove a quantified limit or an optimum. No real completion, mean-value theorem, sufficient optimum condition, final F2 import or LGGR deletion is asserted.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+        "lean_module": "WitnessedDifference.OrderedFieldCalculus",
+        "receipt_json": "dag/derivations/09_information/der_9125/evidence/lean.json",
+        "lean_theorems": [
+          "abs_nonneg",
+          "abs_zero",
+          "abs_eq_self",
+          "le_abs",
+          "neg_abs_le",
+          "abs_neg",
+          "abs_pos",
+          "ne_zero_of_abs_pos",
+          "abs_add",
+          "abs_eq_neg",
+          "abs_mul",
+          "common_radius",
+          "half_positive",
+          "scale_positive",
+          "tends_const",
+          "tends_id",
+          "tends_congr",
+          "tends_zero_add",
+          "tends_zero_mul_const",
+          "tends_zero_mul",
+          "sub_zero",
+          "tends_iff_zero",
+          "tends_add",
+          "tends_mul",
+          "tends_neg",
+          "tends_sub",
+          "quotient_cancel",
+          "deriv_const",
+          "deriv_id",
+          "deriv_add",
+          "deriv_neg",
+          "deriv_sub",
+          "deriv_continuous",
+          "deriv_mul",
+          "abs_lt_bounds",
+          "fermat_max",
+          "fermat_min",
+          "interior_radius",
+          "deriv_within_unit",
+          "interior_deriv",
+          "interior_max",
+          "interior_min",
+          "endpoint_max_nonstationary",
+          "rational_host_example",
+          "polynomial_derivative"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/ordered_field_calculus.rs"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9125_ordered_field_calculus.md",
+          "dag/derivations/09_information/der_9125/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9125/evidence/validation.json",
+          "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean"
+        ]
+      }
     }
   ],
   "edges": [
@@ -50333,6 +50425,24 @@
       "to": "DER-9124",
       "kind": "derives",
       "note": "Reuses the unchanged constructive Q quotient, arithmetic and inverse laws, order and decidable comparisons. Adds standard core field/order interfaces without reimplementing or modifying Q."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9125",
+      "kind": "requires_admission",
+      "note": "Quantified core host with supplied ordered-field laws and decidable order. Completeness, the real numbers and physical meaning are not supplied."
+    },
+    {
+      "from": "DER-9123",
+      "to": "DER-9125",
+      "kind": "derives",
+      "note": "Reuses constructive order, sign, inverse and quotient identities in the epsilon-delta proofs."
+    },
+    {
+      "from": "DER-9124",
+      "to": "DER-9125",
+      "kind": "derives",
+      "note": "Reuses the existing rational quotient field and order instances for the explicit inhabited polynomial example and executable comparison."
     }
   ],
   "admissions_catalog": {

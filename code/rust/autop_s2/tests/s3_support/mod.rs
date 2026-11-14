@@ -14,7 +14,7 @@ const LEAN: &str = "code/rust/autop_s2/lean";
 // Preserve all earlier S3/S4 receipts. The D3 integration checks the same theorems
 // against the updated Lake target list and integrated main source closure.
 const RECEIPT: &str =
-    "research/products/2026-11-13_omega_products/s4/review/f2_host_integration/s3_regression_lean_receipt.json";
+    "research/products/2026-11-13_omega_products/s4/review/f2_calculus_integration/s3_regression_lean_receipt.json";
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];
 
 fn read(root: &Path, path: &str) -> String {

@@ -1,0 +1,91 @@
+import WitnessedDifference.OrderedFieldCalculus
+#check @WitnessedDifference.OrderedFieldCalculus.abs_nonneg
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_nonneg
+#check @WitnessedDifference.OrderedFieldCalculus.abs_zero
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_zero
+#check @WitnessedDifference.OrderedFieldCalculus.abs_eq_self
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_eq_self
+#check @WitnessedDifference.OrderedFieldCalculus.le_abs
+#print axioms WitnessedDifference.OrderedFieldCalculus.le_abs
+#check @WitnessedDifference.OrderedFieldCalculus.neg_abs_le
+#print axioms WitnessedDifference.OrderedFieldCalculus.neg_abs_le
+#check @WitnessedDifference.OrderedFieldCalculus.abs_neg
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_neg
+#check @WitnessedDifference.OrderedFieldCalculus.abs_pos
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_pos
+#check @WitnessedDifference.OrderedFieldCalculus.ne_zero_of_abs_pos
+#print axioms WitnessedDifference.OrderedFieldCalculus.ne_zero_of_abs_pos
+#check @WitnessedDifference.OrderedFieldCalculus.abs_add
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_add
+#check @WitnessedDifference.OrderedFieldCalculus.abs_eq_neg
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_eq_neg
+#check @WitnessedDifference.OrderedFieldCalculus.abs_mul
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_mul
+#check @WitnessedDifference.OrderedFieldCalculus.common_radius
+#print axioms WitnessedDifference.OrderedFieldCalculus.common_radius
+#check @WitnessedDifference.OrderedFieldCalculus.half_positive
+#print axioms WitnessedDifference.OrderedFieldCalculus.half_positive
+#check @WitnessedDifference.OrderedFieldCalculus.scale_positive
+#print axioms WitnessedDifference.OrderedFieldCalculus.scale_positive
+#check @WitnessedDifference.OrderedFieldCalculus.tends_const
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_const
+#check @WitnessedDifference.OrderedFieldCalculus.tends_id
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_id
+#check @WitnessedDifference.OrderedFieldCalculus.tends_congr
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_congr
+#check @WitnessedDifference.OrderedFieldCalculus.tends_zero_add
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_zero_add
+#check @WitnessedDifference.OrderedFieldCalculus.tends_zero_mul_const
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_zero_mul_const
+#check @WitnessedDifference.OrderedFieldCalculus.tends_zero_mul
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_zero_mul
+#check @WitnessedDifference.OrderedFieldCalculus.sub_zero
+#print axioms WitnessedDifference.OrderedFieldCalculus.sub_zero
+#check @WitnessedDifference.OrderedFieldCalculus.tends_iff_zero
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_iff_zero
+#check @WitnessedDifference.OrderedFieldCalculus.tends_add
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_add
+#check @WitnessedDifference.OrderedFieldCalculus.tends_mul
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_mul
+#check @WitnessedDifference.OrderedFieldCalculus.tends_neg
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_neg
+#check @WitnessedDifference.OrderedFieldCalculus.tends_sub
+#print axioms WitnessedDifference.OrderedFieldCalculus.tends_sub
+#check @WitnessedDifference.OrderedFieldCalculus.quotient_cancel
+#print axioms WitnessedDifference.OrderedFieldCalculus.quotient_cancel
+#check @WitnessedDifference.OrderedFieldCalculus.deriv_const
+#print axioms WitnessedDifference.OrderedFieldCalculus.deriv_const
+#check @WitnessedDifference.OrderedFieldCalculus.deriv_id
+#print axioms WitnessedDifference.OrderedFieldCalculus.deriv_id
+#check @WitnessedDifference.OrderedFieldCalculus.deriv_add
+#print axioms WitnessedDifference.OrderedFieldCalculus.deriv_add
+#check @WitnessedDifference.OrderedFieldCalculus.deriv_neg
+#print axioms WitnessedDifference.OrderedFieldCalculus.deriv_neg
+#check @WitnessedDifference.OrderedFieldCalculus.deriv_sub
+#print axioms WitnessedDifference.OrderedFieldCalculus.deriv_sub
+#check @WitnessedDifference.OrderedFieldCalculus.deriv_continuous
+#print axioms WitnessedDifference.OrderedFieldCalculus.deriv_continuous
+#check @WitnessedDifference.OrderedFieldCalculus.deriv_mul
+#print axioms WitnessedDifference.OrderedFieldCalculus.deriv_mul
+#check @WitnessedDifference.OrderedFieldCalculus.abs_lt_bounds
+#print axioms WitnessedDifference.OrderedFieldCalculus.abs_lt_bounds
+#check @WitnessedDifference.OrderedFieldCalculus.fermat_max
+#print axioms WitnessedDifference.OrderedFieldCalculus.fermat_max
+#check @WitnessedDifference.OrderedFieldCalculus.fermat_min
+#print axioms WitnessedDifference.OrderedFieldCalculus.fermat_min
+#check @WitnessedDifference.OrderedFieldCalculus.interior_radius
+#print axioms WitnessedDifference.OrderedFieldCalculus.interior_radius
+#check @WitnessedDifference.OrderedFieldCalculus.deriv_within_unit
+#print axioms WitnessedDifference.OrderedFieldCalculus.deriv_within_unit
+#check @WitnessedDifference.OrderedFieldCalculus.interior_deriv
+#print axioms WitnessedDifference.OrderedFieldCalculus.interior_deriv
+#check @WitnessedDifference.OrderedFieldCalculus.interior_max
+#print axioms WitnessedDifference.OrderedFieldCalculus.interior_max
+#check @WitnessedDifference.OrderedFieldCalculus.interior_min
+#print axioms WitnessedDifference.OrderedFieldCalculus.interior_min
+#check @WitnessedDifference.OrderedFieldCalculus.endpoint_max_nonstationary
+#print axioms WitnessedDifference.OrderedFieldCalculus.endpoint_max_nonstationary
+#check @WitnessedDifference.OrderedFieldCalculus.rational_host_example
+#print axioms WitnessedDifference.OrderedFieldCalculus.rational_host_example
+#check @WitnessedDifference.OrderedFieldCalculus.polynomial_derivative
+#print axioms WitnessedDifference.OrderedFieldCalculus.polynomial_derivative

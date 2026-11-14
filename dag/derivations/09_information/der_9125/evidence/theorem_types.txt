@@ -1,0 +1,243 @@
+@WitnessedDifference.OrderedFieldCalculus.abs_nonneg : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (x : R), 0 ≤ WitnessedDifference.OrderedFieldCalculus.abs x
+'WitnessedDifference.OrderedFieldCalculus.abs_nonneg' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.abs_zero : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R], WitnessedDifference.OrderedFieldCalculus.abs 0 = 0
+'WitnessedDifference.OrderedFieldCalculus.abs_zero' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.abs_eq_self : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {x : R}, 0 ≤ x → WitnessedDifference.OrderedFieldCalculus.abs x = x
+'WitnessedDifference.OrderedFieldCalculus.abs_eq_self' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.le_abs : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (x : R), x ≤ WitnessedDifference.OrderedFieldCalculus.abs x
+'WitnessedDifference.OrderedFieldCalculus.le_abs' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.neg_abs_le : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (x : R), -WitnessedDifference.OrderedFieldCalculus.abs x ≤ x
+'WitnessedDifference.OrderedFieldCalculus.neg_abs_le' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.abs_neg : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (x : R),
+  WitnessedDifference.OrderedFieldCalculus.abs (-x) = WitnessedDifference.OrderedFieldCalculus.abs x
+'WitnessedDifference.OrderedFieldCalculus.abs_neg' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.abs_pos : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {x : R}, x ≠ 0 → 0 < WitnessedDifference.OrderedFieldCalculus.abs x
+'WitnessedDifference.OrderedFieldCalculus.abs_pos' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.ne_zero_of_abs_pos : ∀ {R : Type u_1} [inst : Lean.Grind.Field R]
+  [inst_1 : LE R] [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {x : R}, 0 < WitnessedDifference.OrderedFieldCalculus.abs x → x ≠ 0
+'WitnessedDifference.OrderedFieldCalculus.ne_zero_of_abs_pos' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.abs_add : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (x y : R),
+  WitnessedDifference.OrderedFieldCalculus.abs (x + y) ≤
+    WitnessedDifference.OrderedFieldCalculus.abs x + WitnessedDifference.OrderedFieldCalculus.abs y
+'WitnessedDifference.OrderedFieldCalculus.abs_add' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.abs_eq_neg : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {x : R}, x ≤ 0 → WitnessedDifference.OrderedFieldCalculus.abs x = -x
+'WitnessedDifference.OrderedFieldCalculus.abs_eq_neg' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.abs_mul : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (x y : R),
+  WitnessedDifference.OrderedFieldCalculus.abs (x * y) =
+    WitnessedDifference.OrderedFieldCalculus.abs x * WitnessedDifference.OrderedFieldCalculus.abs y
+'WitnessedDifference.OrderedFieldCalculus.abs_mul' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.common_radius : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  {a b : R}, 0 < a → 0 < b → ∃ δ, 0 < δ ∧ δ ≤ a ∧ δ ≤ b
+'WitnessedDifference.OrderedFieldCalculus.common_radius' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.half_positive : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  {ε : R}, 0 < ε → ∃ η, 0 < η ∧ η + η = ε
+'WitnessedDifference.OrderedFieldCalculus.half_positive' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.scale_positive : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  {ε b : R}, 0 < ε → 0 < b → ∃ η, 0 < η ∧ b * η = ε
+'WitnessedDifference.OrderedFieldCalculus.scale_positive' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.tends_const : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (a : R), WitnessedDifference.OrderedFieldCalculus.TendsTo (fun x => a) a
+'WitnessedDifference.OrderedFieldCalculus.tends_const' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.tends_id : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R], WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => h) 0
+'WitnessedDifference.OrderedFieldCalculus.tends_id' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.tends_congr : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R} {a : R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f a →
+    (∀ (h : R), h ≠ 0 → f h = g h) → WitnessedDifference.OrderedFieldCalculus.TendsTo g a
+'WitnessedDifference.OrderedFieldCalculus.tends_congr' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.tends_zero_add : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f 0 →
+    WitnessedDifference.OrderedFieldCalculus.TendsTo g 0 →
+      WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => f h + g h) 0
+'WitnessedDifference.OrderedFieldCalculus.tends_zero_add' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.tends_zero_mul_const : ∀ {R : Type u_1} [inst : Lean.Grind.Field R]
+  [inst_1 : LE R] [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f 0 →
+    ∀ (c : R), WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => f h * c) 0
+'WitnessedDifference.OrderedFieldCalculus.tends_zero_mul_const' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.tends_zero_mul : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f 0 →
+    WitnessedDifference.OrderedFieldCalculus.TendsTo g 0 →
+      WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => f h * g h) 0
+'WitnessedDifference.OrderedFieldCalculus.tends_zero_mul' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.sub_zero : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  (a : R), a - 0 = a
+'WitnessedDifference.OrderedFieldCalculus.sub_zero' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.tends_iff_zero : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a : R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f a ↔
+    WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => f h - a) 0
+'WitnessedDifference.OrderedFieldCalculus.tends_iff_zero' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.tends_add : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R} {a b : R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f a →
+    WitnessedDifference.OrderedFieldCalculus.TendsTo g b →
+      WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => f h + g h) (a + b)
+'WitnessedDifference.OrderedFieldCalculus.tends_add' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.tends_mul : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R} {a b : R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f a →
+    WitnessedDifference.OrderedFieldCalculus.TendsTo g b →
+      WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => f h * g h) (a * b)
+'WitnessedDifference.OrderedFieldCalculus.tends_mul' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.tends_neg : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a : R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f a →
+    WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => -f h) (-a)
+'WitnessedDifference.OrderedFieldCalculus.tends_neg' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.tends_sub : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R} {a b : R},
+  WitnessedDifference.OrderedFieldCalculus.TendsTo f a →
+    WitnessedDifference.OrderedFieldCalculus.TendsTo g b →
+      WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => f h - g h) (a - b)
+'WitnessedDifference.OrderedFieldCalculus.tends_sub' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.quotient_cancel : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  (v h : R), h ≠ 0 → v / h * h = v
+'WitnessedDifference.OrderedFieldCalculus.quotient_cancel' does not depend on any axioms
+@WitnessedDifference.OrderedFieldCalculus.deriv_const : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (c a : R), WitnessedDifference.OrderedFieldCalculus.HasDerivAt (fun x => c) a 0
+'WitnessedDifference.OrderedFieldCalculus.deriv_const' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.deriv_id : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (a : R), WitnessedDifference.OrderedFieldCalculus.HasDerivAt (fun x => x) a 1
+'WitnessedDifference.OrderedFieldCalculus.deriv_id' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.deriv_add : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R} {a df dg : R},
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a df →
+    WitnessedDifference.OrderedFieldCalculus.HasDerivAt g a dg →
+      WitnessedDifference.OrderedFieldCalculus.HasDerivAt (fun x => f x + g x) a (df + dg)
+'WitnessedDifference.OrderedFieldCalculus.deriv_add' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.deriv_neg : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a d : R},
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a d →
+    WitnessedDifference.OrderedFieldCalculus.HasDerivAt (fun x => -f x) a (-d)
+'WitnessedDifference.OrderedFieldCalculus.deriv_neg' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.deriv_sub : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R} {a df dg : R},
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a df →
+    WitnessedDifference.OrderedFieldCalculus.HasDerivAt g a dg →
+      WitnessedDifference.OrderedFieldCalculus.HasDerivAt (fun x => f x - g x) a (df - dg)
+'WitnessedDifference.OrderedFieldCalculus.deriv_sub' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.deriv_continuous : ∀ {R : Type u_1} [inst : Lean.Grind.Field R]
+  [inst_1 : LE R] [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a d : R},
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a d →
+    WitnessedDifference.OrderedFieldCalculus.TendsTo (fun h => f (a + h)) (f a)
+'WitnessedDifference.OrderedFieldCalculus.deriv_continuous' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.deriv_mul : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f g : R → R} {a df dg : R},
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a df →
+    WitnessedDifference.OrderedFieldCalculus.HasDerivAt g a dg →
+      WitnessedDifference.OrderedFieldCalculus.HasDerivAt (fun x => f x * g x) a (df * g a + f a * dg)
+'WitnessedDifference.OrderedFieldCalculus.deriv_mul' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.abs_lt_bounds : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {x r : R}, WitnessedDifference.OrderedFieldCalculus.abs x < r → -r < x ∧ x < r
+'WitnessedDifference.OrderedFieldCalculus.abs_lt_bounds' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.fermat_max : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a d : R},
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a d →
+    WitnessedDifference.OrderedFieldCalculus.IsLocalMax f a → d = 0
+'WitnessedDifference.OrderedFieldCalculus.fermat_max' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.fermat_min : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a d : R},
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a d →
+    WitnessedDifference.OrderedFieldCalculus.IsLocalMin f a → d = 0
+'WitnessedDifference.OrderedFieldCalculus.fermat_min' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.interior_radius : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {a : R},
+  0 < a → a < 1 → ∃ δ, 0 < δ ∧ ∀ (h : R), WitnessedDifference.OrderedFieldCalculus.abs h < δ → 0 < a + h ∧ a + h < 1
+'WitnessedDifference.OrderedFieldCalculus.interior_radius' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.deriv_within_unit : ∀ {R : Type u_1} [inst : Lean.Grind.Field R]
+  [inst_1 : LE R] [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a d : R},
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a d →
+    WitnessedDifference.OrderedFieldCalculus.HasDerivWithinUnit f a d
+'WitnessedDifference.OrderedFieldCalculus.deriv_within_unit' does not depend on any axioms
+@WitnessedDifference.OrderedFieldCalculus.interior_deriv : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a d : R},
+  0 < a →
+    a < 1 →
+      WitnessedDifference.OrderedFieldCalculus.HasDerivWithinUnit f a d →
+        WitnessedDifference.OrderedFieldCalculus.HasDerivAt f a d
+'WitnessedDifference.OrderedFieldCalculus.interior_deriv' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.interior_max : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a : R},
+  0 < a →
+    a < 1 →
+      WitnessedDifference.OrderedFieldCalculus.IsLocalMaxOnUnit f a →
+        WitnessedDifference.OrderedFieldCalculus.IsLocalMax f a
+'WitnessedDifference.OrderedFieldCalculus.interior_max' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.interior_min : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : R → R} {a : R},
+  0 < a →
+    a < 1 →
+      WitnessedDifference.OrderedFieldCalculus.IsLocalMinOnUnit f a →
+        WitnessedDifference.OrderedFieldCalculus.IsLocalMin f a
+'WitnessedDifference.OrderedFieldCalculus.interior_min' depends on axioms: [propext]
+@WitnessedDifference.OrderedFieldCalculus.endpoint_max_nonstationary : ∀ {R : Type u_1} [inst : Lean.Grind.Field R]
+  [inst_1 : LE R] [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R],
+  WitnessedDifference.OrderedFieldCalculus.HasDerivWithinUnit (fun x => x) 1 1 ∧
+    WitnessedDifference.OrderedFieldCalculus.IsLocalMaxOnUnit (fun x => x) 1 ∧ 1 ≠ 0
+'WitnessedDifference.OrderedFieldCalculus.endpoint_max_nonstationary' depends on axioms: [propext]
+WitnessedDifference.OrderedFieldCalculus.rational_host_example : WitnessedDifference.OrderedFieldCalculus.HasDerivAt
+  (fun x => x * x) 1 2
+'WitnessedDifference.OrderedFieldCalculus.rational_host_example' depends on axioms: [propext, Quot.sound]
+@WitnessedDifference.OrderedFieldCalculus.polynomial_derivative : ∀ {R : Type u_1} [inst : Lean.Grind.Field R]
+  [inst_1 : LE R] [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] (cs : List R) (a : R),
+  WitnessedDifference.OrderedFieldCalculus.HasDerivAt (WitnessedDifference.OrderedFieldCalculus.polynomial cs) a
+    (WitnessedDifference.OrderedFieldCalculus.polynomialDerivative cs a)
+'WitnessedDifference.OrderedFieldCalculus.polynomial_derivative' depends on axioms: [propext, Quot.sound]

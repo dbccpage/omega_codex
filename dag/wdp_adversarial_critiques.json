@@ -4346,6 +4346,15 @@
       "missing_integration": "Integration: Connect the ordered-field support and this concrete host in the later epsilon-delta calculus derivation.",
       "missing_e2e": "End-to-End: Complete F2 import and remote-main integration remain pending.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs."
+    },
+    "DER-9125": {
+      "soundness": "Author review only; no independent reviewer asserted. Strict punctured epsilon-delta definitions support product derivatives and the two-sided Fermat sign contradiction. Supplied field/order laws and decidable comparison are explicit.",
+      "prose_vs_code": "The proof is quantified over the declared host. Rational execution is bounded evidence and is not a real completion or the final activation-score claim.",
+      "boundaries_assumptions": "Strict interior hypotheses are needed to turn relative interval extrema into two-sided extrema. Endpoint identity, cubic stationarity and absolute-value one-sided slopes are controls; stationarity alone is not optimality.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs. (2) Run code/rust/tests/spine/information.rs with ordered_field_calculus::tests:: filter.",
+      "missing_integration": "Integration: Apply the proved product and interior-extremum rules to the published F2 score in the next derivation.",
+      "missing_e2e": "End-to-End: Complete F2 import and remote-main integration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs. (2) Run the executable Lean comparison and corrupted tables."
     }
   },
   "ADV2_WDP_NODES": {
@@ -21676,7 +21685,7 @@
         "rust_modules": [],
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "missing_unit_tests": [
         "Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs."
@@ -21708,7 +21717,7 @@
         "rust_modules": [],
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "missing_unit_tests": [
         "Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs."
@@ -21721,6 +21730,43 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs."
+      ]
+    },
+    "DER-9125": {
+      "id": "DER-9125",
+      "code": "CONSTRUCTIVE-ORDERED-FIELD-CALCULUS",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Constructive ordered-field calculus: product derivatives and necessary interior stationarity",
+      "review_provenance": "Implementation author; no independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 45,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/ordered_field_calculus.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs.",
+        "Run code/rust/tests/spine/information.rs with ordered_field_calculus::tests:: filter."
+      ],
+      "missing_integration_tests": [
+        "Connect the generic calculus to the source activation score in DER-9126."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete F2 import and remote-main integration remain pending."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs.",
+        "Run the actual Lean comparison with its thirteen corrupted tables."
       ]
     }
   }

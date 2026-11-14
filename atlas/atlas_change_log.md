@@ -367,3 +367,7 @@ Added [DER-9123](../dag/derivations/09_information/der_9123_constructive_ordered
 ## 2026-11-14 · F2 rational-host prerequisite
 
 Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md), reusing the unchanged current Omega rational quotient and proof terms through standard field/order instances. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG, source custody and exact executable comparison. F2 remains incomplete; published artifacts and all LGGR files remain preserved.
+
+### 2026-11-14 — DER-9125 ordered-field calculus
+
+[DER-9125](../dag/derivations/09_information/der_9125_ordered_field_calculus.md) adds 45 constructive epsilon-delta theorems, exact polynomial Rust checks and the 2169-row executable comparison. The claim ledger and DAG record the actual field and rational-host dependencies. Strict-interior and endpoint boundaries are explicit. This is the third F2 prerequisite, not a completed F2 import or permission to delete LGGR.
