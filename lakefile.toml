@@ -377,6 +377,7 @@ roots = [
   "WitnessedDifference.SignatureCensus",
   "WitnessedDifference.SmithCertificate",
   "WitnessedDifference.F2WitnessTrichotomy",
+  "WitnessedDifference.IncrementalF2Repair",
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
   # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
