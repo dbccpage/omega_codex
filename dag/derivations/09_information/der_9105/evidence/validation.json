@@ -1,0 +1,47 @@
+{
+  "schema": "omega_codex.lggr_e1_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "97d1972a3500726e42081ae4c3d46008596dd8f2",
+  "status": "SLICE_CHECKS_PASSED_INTEGRATION_IN_PROGRESS",
+  "results": {
+    "lean_census": {
+      "theorems": 27,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "numerical_comparison": {
+      "tests_passed": 6,
+      "sample_cases": 4681,
+      "scalar_cases": 245,
+      "mode_domain_cases": 2205,
+      "corrupted_tables_rejected": 7,
+      "actual_lean_execution": true,
+      "record": "dag/derivations/09_information/der_9105/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 9,
+      "original_compiles": true
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 410
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "pending": [
+    "Required regression gates finishing",
+    "Commit-bound gated execution",
+    "DAG/Atlas/catalog integration validation",
+    "Remote PR verification"
+  ],
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9105/evidence/author_review.md"
+  }
+}

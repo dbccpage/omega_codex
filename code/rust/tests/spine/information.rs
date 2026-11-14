@@ -50,3 +50,6 @@ mod lggr_full_residual;
 
 #[path = "../../src/spine/information/lggr_cancellation.rs"]
 mod lggr_cancellation;
+
+#[path = "../../src/spine/information/lggr_metric_definitions.rs"]
+mod lggr_metric_definitions;

@@ -283,3 +283,7 @@ Added DER-9103 with the unchanged published expansion proofs, integer and carrie
 ## 2026-11-14 — LGGR I D4 cancellation correspondence
 
 Added [DER-9104](atlas_claim_ledger.md#der-9104): exact source-to-Omega correspondence, reuse of the existing DER-162 proof, four axiom-free adapter theorems and independent Rust checks with 1600 actual Lean comparisons. Connected the DAG, [derivation](../dag/derivations/09_information/der_9104_lggr_i_d4_cancellation.md), custody, full theorem types and execution evidence. Preserved the exact LGGR root edition additionally without changing the older Omega archive. No paper changes or LGGR deletion.
+
+## 2026-11-14 — LGGR I E1 metric definitions
+
+Added [DER-9105](atlas_claim_ledger.md#der-9105): complete named metric definitions, exact source partition correspondence, existing Omega proof reuse, 27 constructive Lean theorems and independent Rust checks. Explicit empty/conditional/normalization guards and the rate-gap versus kernel-error distinction accompany 4681 sample and 245 scalar comparisons, 2205 mode decisions, seven corrupted-table challenges and nine false Lean variants. Source excerpts and both earlier root editions remain bound by custody. No paper changes or LGGR deletion.

@@ -35,3 +35,5 @@ pub mod lggr_evaluator_residual;
 pub mod lggr_full_residual;
 
 pub mod lggr_cancellation;
+
+pub mod lggr_metric_definitions;

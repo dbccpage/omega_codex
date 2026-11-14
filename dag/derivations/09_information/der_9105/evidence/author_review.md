@@ -1,0 +1,11 @@
+# E1 author review
+
+This is the implementation author's review; no independent reviewer is asserted.
+
+The full source E1 statement is retained with a namespace adapter. Source predicates and counters are copied exactly; their correspondence to DER-162 is explicit. Existing partition, EGD and global-minus-local proofs are reused. All named source metrics have exact definitions, including the nonempty sample requirement, conditional NGD denominator and absent value, and the direct-plus-epsilon normalization. The deprecated report alias is distinguished from kernel RKE by an explicit two-NGD example.
+
+Review repair: core Rat arithmetic introduced Classical.choice. Replaced it with the existing TFQ-0617 constructive quotient, not an expanded axiom budget. The final census checks all 27 theorem dependency sets within propext and Quot.sound. The raw signed scalar formula and separately admitted nonnegative matching-mode interface have distinct behavior; mode labels are supplied, not authenticated. Zero-denominator refusal and exact decimal arithmetic are explicitly distinguished from Python exception/binary64 behavior.
+
+The Rust classifier is independent of Lean counters. Actual Lean compares every numerical field, identity and row count for 4681 samples, 245 scalar cases and 2205 mode decisions. Seven corrupted tables fail at the expected semantic boundary. Nine false Lean variants fail after the original compiles. Duplicate, permutation, malformed rational and overflow checks supplement this comparison. Review repaired the executable oracle's missing Inhabited Q instance without altering its comparisons; Q equality compares exact quotient values without selecting representatives.
+
+The source excerpts retain the exact LF text and source revision. Five earlier preserved files, both distinct root source editions, and current remote proof sources retain their custody bindings. No manuscript is changed. The Atlas statement matches the DAG, registered theorem types and documented admissions. D4 is a Git-stack dependency and reused Rust data type, not a proof premise. S3/S4 integration receipts are separate new evidence, with all previous receipts retained. Complete remote-main import and full Volume I migration are not asserted, and no LGGR deletion is eligible.

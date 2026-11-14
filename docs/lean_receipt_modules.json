@@ -3807,6 +3807,20 @@
         "WitnessedDifference.EvaluatorGluingDefect"
       ],
       "receipt": "dag/derivations/09_information/der_9104/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIMetricDefinitions",
+      "namespace": "WitnessedDifference.LggrIMetricDefinitions.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.LggrIFiveTraceSource",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json"
     }
   ]
 }

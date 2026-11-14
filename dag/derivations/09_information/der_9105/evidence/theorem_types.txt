@@ -1,0 +1,143 @@
+WitnessedDifference.LggrIMetricDefinitions.qAbs_zero_iff : ∀ (a : Rat),
+  WitnessedDifference.LggrIMetricDefinitions.qAbs a = 0 ↔ a = 0
+WitnessedDifference.LggrIMetricDefinitions.q_cast_sub : ∀ (a b : Int),
+  WitnessedDifference.FiniteHermitianization.Q.ofInt (a - b) =
+    WitnessedDifference.FiniteHermitianization.Q.ofInt a - WitnessedDifference.FiniteHermitianization.Q.ofInt b
+WitnessedDifference.LggrIMetricDefinitions.source_ngd : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple t =
+    WitnessedDifference.EvaluatorGluingDefect.ngd (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+WitnessedDifference.LggrIMetricDefinitions.source_pgd : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple t =
+    WitnessedDifference.EvaluatorGluingDefect.pgd (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+WitnessedDifference.LggrIMetricDefinitions.source_zdr : ∀
+  (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple t =
+    WitnessedDifference.EvaluatorGluingDefect.zdr (WitnessedDifference.LggrIMetricDefinitions.toOmega t)
+WitnessedDifference.LggrIMetricDefinitions.source_class_count : ∀
+  (s : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple)
+  (cls : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple → Bool)
+  (p : WitnessedDifference.EvaluatorGluingDefect.EvalTriple → Bool),
+  (∀ (t : WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+      cls t = p (WitnessedDifference.LggrIMetricDefinitions.toOmega t)) →
+    WitnessedDifference.LggrIMetricDefinitions.Source.classCount cls s =
+      WitnessedDifference.EvaluatorGluingDefect.cnt p (List.map WitnessedDifference.LggrIMetricDefinitions.toOmega s)
+WitnessedDifference.LggrIMetricDefinitions.E1_ngd_pgd_zdr_partition : ∀
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple),
+  WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples +
+        WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples +
+      WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple samples =
+    samples.length
+WitnessedDifference.LggrIMetricDefinitions.empty_sample_refused : WitnessedDifference.LggrIMetricDefinitions.metrics
+    [] =
+  none
+WitnessedDifference.LggrIMetricDefinitions.nonempty_sample_accepted : ∀
+  (ts : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple) (h : 0 < ts.length),
+  WitnessedDifference.LggrIMetricDefinitions.metrics ts =
+    some (WitnessedDifference.LggrIMetricDefinitions.rates { traces := ts, positive := h })
+WitnessedDifference.LggrIMetricDefinitions.E1_rate_definitions : ∀
+  (s : WitnessedDifference.LggrIMetricDefinitions.NonemptySample),
+  (WitnessedDifference.LggrIMetricDefinitions.rates s).lpr =
+      WitnessedDifference.LggrIMetricDefinitions.countRate
+        (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc s.traces)
+        s.traces.length ∧
+    (WitnessedDifference.LggrIMetricDefinitions.rates s).gpr =
+        WitnessedDifference.LggrIMetricDefinitions.countRate
+          (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass s.traces)
+          s.traces.length ∧
+      (WitnessedDifference.LggrIMetricDefinitions.rates s).meanDelta =
+          ↑(WitnessedDifference.EvaluatorGluingDefect.sumDelta s.traces) / ↑s.traces.length ∧
+        (WitnessedDifference.LggrIMetricDefinitions.rates s).ngdAll =
+            WitnessedDifference.LggrIMetricDefinitions.countRate
+              (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd s.traces)
+              s.traces.length ∧
+          (WitnessedDifference.LggrIMetricDefinitions.rates s).pgdRate =
+              WitnessedDifference.LggrIMetricDefinitions.countRate
+                (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd s.traces)
+                s.traces.length ∧
+            (WitnessedDifference.LggrIMetricDefinitions.rates s).zdrRate =
+                WitnessedDifference.LggrIMetricDefinitions.countRate
+                  (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr s.traces)
+                  s.traces.length ∧
+              (WitnessedDifference.LggrIMetricDefinitions.rates s).egdRate =
+                WitnessedDifference.LggrIMetricDefinitions.countRate
+                  (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                      s.traces +
+                    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd
+                      s.traces)
+                  s.traces.length
+WitnessedDifference.LggrIMetricDefinitions.conditional_ngd_none_iff : ∀
+  (ts : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.LggrIMetricDefinitions.ngdConditional ts = none ↔
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc ts = 0
+WitnessedDifference.LggrIMetricDefinitions.conditional_ngd_formula : ∀
+  (ts : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc ts ≠ 0 →
+    WitnessedDifference.LggrIMetricDefinitions.ngdConditional ts =
+      some
+        (WitnessedDifference.LggrIMetricDefinitions.countRate
+          (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd ts)
+          (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc ts))
+WitnessedDifference.LggrIMetricDefinitions.absolute_defect_rate_from_omega : ∀
+  (s : WitnessedDifference.LggrIMetricDefinitions.NonemptySample),
+  (WitnessedDifference.LggrIMetricDefinitions.rates s).egdRate =
+    WitnessedDifference.LggrIMetricDefinitions.countRate (WitnessedDifference.EvaluatorGluingDefect.egd s.traces)
+      s.traces.length
+WitnessedDifference.LggrIMetricDefinitions.sub_div : ∀ (a b c : Rat), a / c - b / c = (a - b) / c
+WitnessedDifference.LggrIMetricDefinitions.normalized_count_balance : ∀
+  (s : WitnessedDifference.LggrIMetricDefinitions.NonemptySample),
+  (WitnessedDifference.LggrIMetricDefinitions.rates s).gpr - (WitnessedDifference.LggrIMetricDefinitions.rates s).lpr =
+    (WitnessedDifference.LggrIMetricDefinitions.rates s).meanDelta
+WitnessedDifference.LggrIMetricDefinitions.pass_rate_gap_formula : ∀
+  (s : WitnessedDifference.LggrIMetricDefinitions.NonemptySample),
+  WitnessedDifference.LggrIMetricDefinitions.absolutePassRateGap s =
+    WitnessedDifference.LggrIMetricDefinitions.qAbs
+      ((WitnessedDifference.LggrIMetricDefinitions.rates s).gpr -
+        (WitnessedDifference.LggrIMetricDefinitions.rates s).lpr)
+WitnessedDifference.LggrIMetricDefinitions.rke_zero_iff : ∀ (a b : Rat),
+  WitnessedDifference.LggrIMetricDefinitions.rke a b = 0 ↔ a = b
+WitnessedDifference.LggrIMetricDefinitions.nrke_zero_denominator : ∀ (a b e : Rat),
+  a + e = 0 → WitnessedDifference.LggrIMetricDefinitions.nrke a b e = none
+WitnessedDifference.LggrIMetricDefinitions.nrke_formula : ∀ (a b e : Rat),
+  a + e ≠ 0 →
+    WitnessedDifference.LggrIMetricDefinitions.nrke a b e =
+      some (WitnessedDifference.LggrIMetricDefinitions.qAbs (a - b) / (a + e))
+WitnessedDifference.LggrIMetricDefinitions.nrke_defined_iff : ∀ (a b e : Rat),
+  WitnessedDifference.LggrIMetricDefinitions.nrke a b e ≠ none ↔ a + e ≠ 0
+WitnessedDifference.LggrIMetricDefinitions.default_epsilon_positive : 0 <
+  WitnessedDifference.LggrIMetricDefinitions.defaultEpsilon
+WitnessedDifference.LggrIMetricDefinitions.mismatched_modes_refused : ∀
+  (a b : WitnessedDifference.LggrIMetricDefinitions.KernelValue) (e : Rat),
+  a.mode ≠ b.mode → WitnessedDifference.LggrIMetricDefinitions.checkedKernelMetrics a b e = none
+WitnessedDifference.LggrIMetricDefinitions.checked_kernel_formula : ∀
+  (a b : WitnessedDifference.LggrIMetricDefinitions.KernelValue) (e : Rat),
+  a.mode = b.mode →
+    ¬a.mass < 0 →
+      ¬b.mass < 0 →
+        ¬e < 0 →
+          a.mass + e ≠ 0 →
+            WitnessedDifference.LggrIMetricDefinitions.checkedKernelMetrics a b e =
+              some
+                { absolute := WitnessedDifference.LggrIMetricDefinitions.qAbs (a.mass - b.mass),
+                  normalized := WitnessedDifference.LggrIMetricDefinitions.qAbs (a.mass - b.mass) / (a.mass + e),
+                  denominator := a.mass + e }
+WitnessedDifference.LggrIMetricDefinitions.rate_gap_is_not_kernel_error : WitnessedDifference.LggrIMetricDefinitions.absolutePassRateGap
+      WitnessedDifference.LggrIMetricDefinitions.twoNegative =
+    1 ∧
+  WitnessedDifference.LggrIMetricDefinitions.rke 0 2 = 2 ∧
+    WitnessedDifference.LggrIMetricDefinitions.absolutePassRateGap
+        WitnessedDifference.LggrIMetricDefinitions.twoNegative ≠
+      WitnessedDifference.LggrIMetricDefinitions.rke 0 2
+WitnessedDifference.LggrIMetricDefinitions.zero_kernels_default_normalization : WitnessedDifference.LggrIMetricDefinitions.nrke
+    0 0 WitnessedDifference.LggrIMetricDefinitions.defaultEpsilon =
+  some 0
+WitnessedDifference.LggrIMetricDefinitions.zero_direct_positive_composed : WitnessedDifference.LggrIMetricDefinitions.nrke
+    0 2 WitnessedDifference.LggrIMetricDefinitions.defaultEpsilon =
+  some 2000000000000
+WitnessedDifference.LggrIMetricDefinitions.zero_epsilon_zero_direct_refused : WitnessedDifference.LggrIMetricDefinitions.nrke
+    0 2 0 =
+  none

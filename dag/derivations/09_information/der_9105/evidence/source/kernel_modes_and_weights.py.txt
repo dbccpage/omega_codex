@@ -1,0 +1,116 @@
+VALID_KERNEL_MODES: Set[str] = {"action", "proposal_cost_risk", "hybrid"}
+
+
+class EvaluatedPathKernel:
+    """Computes evaluated path kernels Z_theta and evaluates composition error."""
+
+    @staticmethod
+    def four_term_contribution(
+        e1: int,
+        e2: int,
+        w1: float,
+        w2: float,
+        delta_e: int,
+        delta_w: float,
+    ) -> float:
+        """Return the exact two-channel expansion from manuscript Section 4.
+
+        With ``E_g = E_1 E_2 + delta_e`` and
+        ``w_g = w_1 w_2 + delta_w``, this computes
+
+        ``E_1 E_2 w_1 w_2 + delta_e w_1 w_2
+        + E_1 E_2 delta_w + delta_e delta_w``.
+
+        The method is deliberately algebraic: signed weight defects are
+        allowed, while every supplied scalar must be finite and the evaluator
+        inputs must have their stated finite ranges.
+        """
+        e1_clean = _validate_binary_verdict(e1, "e1")
+        e2_clean = _validate_binary_verdict(e2, "e2")
+        if delta_e not in (-1, 0, 1):
+            raise ValueError(f"delta_e must lie in {{-1, 0, 1}}, got {delta_e!r}")
+        scalars = (float(w1), float(w2), float(delta_w))
+        if not all(np.isfinite(value) for value in scalars):
+            raise ValueError("w1, w2, and delta_w must be finite")
+        local_e = e1_clean * e2_clean
+        return float(
+            local_e * scalars[0] * scalars[1]
+            + delta_e * scalars[0] * scalars[1]
+            + local_e * scalars[2]
+            + delta_e * scalars[2]
+        )
+
+    @staticmethod
+    def compute_action_kernel(
+        trajectories: Sequence[TrajectorySegment],
+        evaluator: EvaluatorFn,
+        beta: float = 1.0,
+    ) -> float:
+        """Section 2 unweighted action kernel: Z_beta(S_b | S_a) = sum_{gamma} E(gamma) * exp(-beta * A[gamma])."""
+        return EvaluatedPathKernel.compute_kernel(trajectories, evaluator, beta=beta, lam=0.0, mu=0.0, mode="action")
+
+    @staticmethod
+    def compute_proposal_cost_risk_kernel(
+        trajectories: Sequence[TrajectorySegment],
+        evaluator: EvaluatorFn,
+        lam: float = 1.0,
+        mu: float = 1.0,
+    ) -> float:
+        """Section 11 canonical kernel: Z_{lam,mu}^theta(S_b | S_a) = sum_{gamma} E(gamma) * P_theta(gamma) * exp(-lam * C - mu * R)."""
+        return EvaluatedPathKernel.compute_kernel(trajectories, evaluator, beta=0.0, lam=lam, mu=mu, mode="proposal_cost_risk")
+
+    @staticmethod
+    def compute_hybrid_kernel(
+        trajectories: Sequence[TrajectorySegment],
+        evaluator: EvaluatorFn,
+        beta: float = 1.0,
+        lam: float = 1.0,
+        mu: float = 1.0,
+    ) -> float:
+        """Tempered hybrid extension: sum_{gamma} E(gamma) * P_theta(gamma) * exp(-beta * A - lam * C - mu * R)."""
+        return EvaluatedPathKernel.compute_kernel(trajectories, evaluator, beta=beta, lam=lam, mu=mu, mode="hybrid")
+
+    @staticmethod
+    def compute_kernel(
+        trajectories: Sequence[TrajectorySegment],
+        evaluator: EvaluatorFn,
+        beta: float = 1.0,
+        lam: float = 0.0,
+        mu: float = 0.0,
+        mode: str = "hybrid",
+    ) -> float:
+        """
+        Computes evaluated path kernel mass over trajectory segments.
+
+        Modes:
+        - "action": Section 2 unweighted action kernel: sum E(gamma) * exp(-beta * A)
+        - "proposal_cost_risk": Section 11 canonical kernel: sum E(gamma) * P_theta(gamma) * exp(-lam * C - mu * R)
+        - "hybrid": Tempered hybrid kernel: sum E(gamma) * P_theta(gamma) * exp(-beta * A - lam * C - mu * R)
+        """
+        if mode not in VALID_KERNEL_MODES:
+            raise ValueError(f"Invalid mode '{mode}'. Must be one of {sorted(VALID_KERNEL_MODES)}")
+        if not all(np.isfinite(x) for x in (beta, lam, mu)):
+            raise ValueError("Kernel coefficients must be finite (cannot be NaN or infinite)")
+        if beta < 0 or lam < 0 or mu < 0:
+            raise ValueError(f"Kernel coefficients must be non-negative: beta={beta}, lam={lam}, mu={mu}")
+
+        total_mass = 0.0
+        for traj in trajectories:
+            if np.isnan(traj.raw_action) or np.isnan(traj.cost) or np.isnan(traj.risk) or np.isnan(traj.proposal_prob):
+                raise ValueError(f"Trajectory contains NaN metrics: {traj}")
+            e_raw = evaluator(traj)
+            e_val = _validate_binary_verdict(e_raw, "evaluator_output")
+            if e_val == 1:
+                if mode == "action":
+                    action_term = 0.0 if beta == 0.0 else beta * traj.raw_action
+                    weight = float(np.exp(-action_term))
+                elif mode == "proposal_cost_risk":
+                    cost_term = (0.0 if lam == 0.0 else lam * traj.cost) + (0.0 if mu == 0.0 else mu * traj.risk)
+                    weight = traj.proposal_prob * float(np.exp(-cost_term))
+                else:  # hybrid
+                    cost_term = (0.0 if lam == 0.0 else lam * traj.cost) + (0.0 if mu == 0.0 else mu * traj.risk)
+                    action_term = (0.0 if beta == 0.0 else beta * traj.raw_action) + cost_term
+                    weight = traj.proposal_prob * float(np.exp(-action_term))
+                total_mass += weight
+        return float(total_mass)
+

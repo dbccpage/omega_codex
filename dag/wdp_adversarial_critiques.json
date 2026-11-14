@@ -4166,6 +4166,15 @@
       "missing_integration": "Integration: Complete publication migration is a separate obligation; the two root source editions are retained separately.",
       "missing_e2e": "End-to-End: Remote-main integration remains pending while this and earlier PRs remain unmerged.",
       "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs."
+    },
+    "DER-9105": {
+      "soundness": "Author review; no independent second review is asserted. The exact source E1 conclusion uses the current remote DER-162 partition, with explicit source-to-Omega predicate and count correspondence. Existing EGD and count-balance proofs identify the exact rates.",
+      "prose_vs_code": "All named metrics and denominator guards are explicit. Conditional NGD is absent if local-pass count is zero. The deprecated rate-gap alias is distinct from kernel RKE. Core Rat was replaced by existing TFQ-0617 constructive arithmetic after its axiom census exposed Classical.choice; the final 27 theorem sets stay within propext and Quot.sound.",
+      "boundaries_assumptions": "Nonempty finite samples and supplied verdicts/masses. Raw signed scalar algebra and a separate nonnegative matching-mode interface are explicit. Matching tags do not establish weight-generation correctness; binary64 and exponential realization are outside this slice.",
+      "missing_unit": "Unit: (1) Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
+      "missing_integration": "Integration: Exponential realization and operational adequacy remain separate obligations; finite definitions do not supply them.",
+      "missing_e2e": "End-to-End: Remote-main integration and complete publication migration remain pending.",
+      "missing_mutation": "Mutation: (1) Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -20847,6 +20856,41 @@
       ],
       "missing_mutation_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs."
+      ]
+    },
+    "DER-9105": {
+      "id": "DER-9105",
+      "code": "LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E1: exact sample rates and kernel-error normalization",
+      "review_provenance": "Same author, integration perspective; no independent reviewer is asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 27,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_metric_definitions.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs."
+      ],
+      "missing_integration_tests": [
+        "Exact supplied-mass formulas do not reconstruct exponential weights or authenticate mode tags."
+      ],
+      "missing_end_to_end_tests": [
+        "Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs."
       ]
     }
   }

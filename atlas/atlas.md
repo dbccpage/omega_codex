@@ -2192,6 +2192,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9102 · LGGR I D2: defect-corrected kernel identity on independent finite corpora](atlas_claim_ledger.md#der-9102) | DERIVED | Information | Yes |
 | [DER-9103 · LGGR I D3: four-term correction for evaluator and weight gluing failures](atlas_claim_ledger.md#der-9103) | DERIVED | Information | Yes |
 | [DER-9104 · LGGR I D4: cancellation retains nonzero pointwise defects](atlas_claim_ledger.md#der-9104) | DERIVED | Information | Yes |
+| [DER-9105 · LGGR I E1: exact sample rates and kernel-error normalization](atlas_claim_ledger.md#der-9105) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2207,3 +2208,7 @@ LGGR I D3 adds [four-term correction](../dag/derivations/09_information/der_9103
 ### LGGR I D4: signed cancellation retains defects
 
 The two published traces have defects -1 and +1. Their signed total is zero, yet both defects remain nonzero. The exact D4 conclusion is projected from Omega's existing cancellation countermodel [DER-162, DER-9104], using the byte-preserved source arithmetic [DER-365]. Rust retains the pointwise defects separately from the signed and weighted totals; 1600 actual Lean comparisons cover ordered Boolean pairs and five rational weights. The result refutes an implication about supplied verdicts, without asserting semantic adequacy. Both editions of the published root source remain preserved, and no LGGR deletion is eligible.
+
+### LGGR I E1: exact rates and kernel-error denominators
+
+The [E1 derivation](../dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md) connects all named sample rates, conditional NGD and kernel-error definitions [DER-9105]. It reuses the evaluator partition and count identities [DER-162], the preserved source arithmetic [DER-365] and existing constructive rational quotient [TFQ-0617]. Undefined conditional rates and zero normalization denominators remain explicit. The deprecated pass-rate-gap alias is distinguished from weighted kernel RKE. Actual Lean/Rust comparisons cover 4681 samples, 245 scalar cases and 2205 mode decisions; exponential realization, supplied-tag authenticity and empirical adequacy remain separate. The paper remains unchanged.

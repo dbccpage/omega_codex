@@ -46,14 +46,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 451 derived results (checked by 9546 constructive Lean 4.33.0 theorems across 334 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 452 derived results (checked by 9573 constructive Lean 4.33.0 theorems across 335 modules with 100% theorem coverage and Rust check programs), 80 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 69 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 541-node derivation DAG is explicitly typed as DERIVED (451), OWED (80), or IMAGINED (10), all 9546 theorems across 334 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 542-node derivation DAG is explicitly typed as DERIVED (452), OWED (80), or IMAGINED (10), all 9573 theorems across 335 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 451,
+      "count": 452,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3421,6 +3421,16 @@
       "receipt": "dag/derivations/09_information/der_9104/evidence/lean.json",
       "theorems_checked": 4,
       "allowed_axioms": []
+    },
+    {
+      "module": "WitnessedDifference.LggrIMetricDefinitions",
+      "source": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "nodes": [
@@ -38279,6 +38289,70 @@
           "dag/derivations/09_information/der_9104/evidence/source_custody.json"
         ]
       }
+    },
+    {
+      "id": "DER-9105",
+      "code": "LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I E1: exact sample rates and kernel-error normalization",
+      "statement": "For a supplied nonempty finite list of Boolean evaluator triples, LPR, GPR, mean defect, unconditional NGD, PGD, ZDR and EGD are their named integer counts divided by sample size. Conditional NGD is absent when local-pass count is zero and otherwise divides NGD count by local-pass count. The exact source class-partition statement is transported from DER-162 using unchanged source predicates and counters; the existing EGD decomposition and global-minus-local identity identify the corresponding normalized metrics. RKE is the absolute discrepancy of supplied direct and composed kernel masses; nRKE divides it by direct mass plus epsilon, with an explicit absent result at a zero denominator. The exact decimal default epsilon is 1/1000000000000. A checked paper interface additionally requires matching supplied mode tags and nonnegative masses and epsilon. The deprecated source MetricReport.rke alias is only the absolute pass-rate gap: two unit-weight NGD traces have rate gap one and kernel RKE two. All 27 Lean theorems use the existing constructive rational quotient from TFQ-0617 and have dependencies within propext and Quot.sound. Independent exact Rust output is checked by actual Lean on 4681 samples, 245 signed scalar cases and 2205 mode/domain decisions; seven corrupted comparison challenges and nine false Lean variants are rejected. These are finite definitions and checks on supplied data, not exponential-weight realization, binary64 emulation, validation of mode-label authenticity, empirical adequacy or complete publication migration.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "lean_module": "WitnessedDifference.LggrIMetricDefinitions",
+        "receipt_json": "dag/derivations/09_information/der_9105/evidence/lean.json",
+        "lean_theorems": [
+          "qAbs_zero_iff",
+          "q_cast_sub",
+          "source_ngd",
+          "source_pgd",
+          "source_zdr",
+          "source_class_count",
+          "E1_ngd_pgd_zdr_partition",
+          "empty_sample_refused",
+          "nonempty_sample_accepted",
+          "E1_rate_definitions",
+          "conditional_ngd_none_iff",
+          "conditional_ngd_formula",
+          "absolute_defect_rate_from_omega",
+          "sub_div",
+          "normalized_count_balance",
+          "pass_rate_gap_formula",
+          "rke_zero_iff",
+          "nrke_zero_denominator",
+          "nrke_formula",
+          "nrke_defined_iff",
+          "default_epsilon_positive",
+          "mismatched_modes_refused",
+          "checked_kernel_formula",
+          "rate_gap_is_not_kernel_error",
+          "zero_kernels_default_normalization",
+          "zero_direct_positive_composed",
+          "zero_epsilon_zero_direct_refused"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/lggr_metric_definitions.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md",
+          "dag/derivations/09_information/der_9105/evidence/source_custody.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -48463,6 +48537,30 @@
       "to": "DER-9104",
       "kind": "derives",
       "note": "Byte-preserved source arithmetic definitions; correspondence to the Omega defect function."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9105",
+      "kind": "requires_admission",
+      "note": "Supplied Lean host, exact finite lists, Boolean verdicts and rational masses."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9105",
+      "kind": "derives",
+      "note": "Existing class-partition, EGD-count and signed-count identities."
+    },
+    {
+      "from": "DER-365",
+      "to": "DER-9105",
+      "kind": "derives",
+      "note": "Byte-preserved source arithmetic for the unchanged source predicates."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-9105",
+      "kind": "derives",
+      "note": "Constructive RawRat and rational quotient arithmetic; no Hermitian-space premise is used."
     }
   ],
   "admissions_catalog": {
