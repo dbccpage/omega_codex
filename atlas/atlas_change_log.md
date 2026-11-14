@@ -55,9 +55,11 @@ Registered the [foundations-first review](atlas_claim_ledger.md#architecture-rev
 
 The next source comparison batch adds 26 classifications across the pinned sources, bringing the checkpoint to 550 of 3,360 candidate blob pairs. [Source comparisons](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#next-source-comparison-batch)
 
-### Follow-up source review
+Reviewed the next 28 candidate blob pairs across 32 pinned path pairs, bringing the checkpoint to 578 of 3,360. [Source comparisons](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#source-comparisons-for-the-next-28-pairs)
 
 The checkpoint now classifies 804 of 3,360 candidate blob pairs. The report, spine records and compressed inventory carry forward the pinned comparisons and scoped Lean and Rust review checks. The remaining 2,556 pairs await source adjudication.
+
+The checkpoint now classifies 1,110 of 3,360 candidate blob pairs across 1,284 path pairs. The remaining 2,250 await adjudication. The [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#custody-records-review-checks-and-ordered-transport) and the compressed inventory preserve the overlapping PR #118 records.
 
 ## Papers and DOI inventory
 

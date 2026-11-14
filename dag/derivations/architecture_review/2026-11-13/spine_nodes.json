@@ -275,7 +275,31 @@
     ],
     "hypotheses": [
       "OperatorSpace, pairing, chosen observable, residuals, indexed discrete trajectory and one-step bounds are supplied. Rational executable instances are a narrower carrier."
-    ]
+    ],
+    "weighted_l1_certificate_review": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "statement": "For the supplied finite integer DiscreteLinearSystem, an integer witness in the weight box that annihilates all gauge images and has equal primal and dual value certifies the chosen gauge against every integer gauge.",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:167",
+          "theorem": "ProjectionObstruction.DualWitness.ofBoxCocycle_optimal",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "tool": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+          "source_blob": "56114cce6f68d0731258b59af54ce7efe433098e"
+        }
+      ],
+      "code_ref": [
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp/obstruction.rs:447",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g03/src/cf_negative_mass.rs:523",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp/obstruction.rs:255"
+      ],
+      "scope": "The Rust quotient checker uses exact rationals. The theorem is on the declared integer carrier. The separate standard-LP verifier checks primal feasibility and objective recomputation.",
+      "missing_edge": "State and prove denominator clearing for the same finite rows, weights, transported witness and comparison class, then bind that map to one Rust quotient receipt."
+    }
   },
   {
     "id": "CODA",
@@ -758,6 +782,68 @@
       ],
       "scope": "Supplied transition relation, labels and exact report equality. Theorems cover quotient successors, stable refinement and nonempty reachability. The finite replay checks four Rust kernels on three states, one label and binary reports.",
       "missing_edge": "A real observer needs a source-bound transition and report interpretation. These statements do not supply either map."
+    },
+    "deterministic_congruence_review": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "statement": "For a supplied deterministic update and readout, agreement after every finite word implies agreement now, is preserved by each update, and contains every readout-respecting relation preserved by updates.",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/FiniteDistinction.lean:234",
+          "theorem": "Wd2.poly_word_kernel_agreement",
+          "axioms": [],
+          "evidence_tag": "ran",
+          "tool": "Lean 4.35.0"
+        },
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/FiniteDistinction.lean:604",
+          "theorem": "Wd2.rInfinity_coarsest_congruence",
+          "axioms": [],
+          "evidence_tag": "ran",
+          "tool": "Lean 4.35.0"
+        }
+      ],
+      "code_ref": [
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/tests/omega_wdp/derivation_controls/rev_smrm_p1_quotient.rs:23"
+      ],
+      "finite_check": {
+        "status": "VERIFIED_FINITE",
+        "instances": 61440,
+        "state_pair_checks": 368640,
+        "source_body_sha256": "c7e2c5668643bfa8bf42fa8fcff967f052189d07be1d092643bca8fa0290420f",
+        "exit_code": 0
+      },
+      "scope": "A single deterministic action and readout pairing the initial observation block with the goal bit. The Python signature also carries per-action costs and sets of successor blocks.",
+      "missing_edge": "For a source-bound game or host observer, establish the admitted report, costs, transitions and correspondence to the wider Python signature. The deterministic replay does not establish that wider correspondence."
+    },
+    "group_holonomy_reversal_review": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "statement": "For a supplied group record and edge labelling U with U(v,u)=inv(U(u,v)), reversing the vertex list inverts pathHol.",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean:281",
+          "theorem": "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy.pathHol_reverse",
+          "axioms": [
+            "propext"
+          ],
+          "tool": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+          "source_blob": "4f19a99ab9a65545c5e2fa68d0362c669f156d2f"
+        }
+      ],
+      "code_ref": [
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_symbol_game_runtime/src/homology_holonomy.rs:120",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_symbol_game_runtime/src/homology_holonomy.rs:174",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_symbol_game/src/invoke/exact.rs:220"
+      ],
+      "finite_check": {
+        "status": "VERIFIED_FINITE",
+        "orthogonal_cases": 21824,
+        "nonorthogonal_control": 1,
+        "body_sha256": "4e4b3190e1e26c68c298b9c0b07b1f76dd5781803c7efd2e8b19254341611085",
+        "adapter": "Exact integer matrix API for the tested bounded entries"
+      },
+      "missing_edge": "Bind a host table family to an admitted group representation, verify transpose is inverse for each table, and bind indexed orientations to the formal vertex path and product order. The host route directly invokes the shape-checked product."
     }
   },
   {
@@ -1051,6 +1137,46 @@
         ]
       ],
       "limit": "Confirms tracked source and dependency identity for the historical verifier run. It is not a fresh Lean run."
+    },
+    "seat_robustness_review": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "statement": "On the supplied D, Q, q and k, every family obtained by at most k seat replacements (respectively deletions) knows q iff every q-distinct pair in D is separated by at least k+1 member positions of Q.",
+      "lean_ref": [
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ObserverRedundancy.lean:369",
+          "theorem": "WitnessedDifference.ObserverRedundancy.robust_iff",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "status": "PROVED",
+          "evidence_tag": "ran"
+        },
+        {
+          "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ObserverRedundancy.lean:459",
+          "theorem": "WitnessedDifference.ObserverRedundancy.deletion_robust_iff",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "status": "PROVED",
+          "evidence_tag": "ran"
+        }
+      ],
+      "code_ref": [
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/information/family_knowledge.rs:87"
+      ],
+      "finite_check": {
+        "status": "VERIFIED_FINITE",
+        "family_question_pairs": 4680,
+        "deletion_budget_cases": 18056,
+        "tool": "rustc 1.93.1 (01f6ddf75 2026-02-11)",
+        "exit_code": 0
+      },
+      "tool": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "source_blob": "3ef5e3ddd0688c116521b4ef35d4a969f0122915",
+      "missing_edge": "Show that the actual seat observation and omission policy is represented by these fixed presentations and their deletion relation, and that the hidden task property factors through their joint signature. The theorem supplies no scheduling or empirical advantage guarantee."
     }
   },
   {
@@ -16210,6 +16336,27 @@
         ]
       },
       "missing_edge": "Prove that any possible finding in the omitted seats appears in the retained prefix on the admitted task domain, or measure losses against a full cohort using frozen identical candidate inputs. A sound separate host check can decide the target without preserving every advisory finding."
+    },
+    "seat_redundancy_condition": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "depends_on": [
+        "ACTORS_POOL"
+      ],
+      "statement": "If the frozen seat roster realizes the stipulated presentations and the scheduler only deletes at most k seats, the deletion theorem reduces retention of the named question to at least k+1 separating seats on each q-distinct pair.",
+      "missing_edge": "Show that the actual seat observation and omission policy is represented by these fixed presentations and their deletion relation, and that the hidden task property factors through their joint signature. The theorem supplies no scheduling or empirical advantage guarantee."
+    },
+    "host_checker_claim_scope": {
+      "status": "CONDITIONAL",
+      "evidence_tag": "inferred",
+      "statement": "A matching host exit status supports a named task claim when that exact checker is sound for the claim on the final artifact domain. The standard-LP feasibility fixture shows why binding and exit status alone cannot extend the checked proposition to optimality.",
+      "code_ref": [
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126",
+        "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:158",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp/obstruction.rs:255",
+        "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g03/src/cf_negative_mass.rs:523"
+      ],
+      "missing_edge": "For a frozen task, specify the exact checker predicate, prove its implication to the hidden task property, and check the wrapper preserves evidence of each required witness."
     }
   },
   {
