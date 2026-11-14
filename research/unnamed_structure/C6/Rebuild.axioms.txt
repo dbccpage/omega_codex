@@ -1,0 +1,8 @@
+'Unnamed.Rebuild.bool_orientation_is_d2' does not depend on any axioms
+'Unnamed.Rebuild.d2_initial_rebuilt' depends on axioms: [Quot.sound]
+'Unnamed.Rebuild.oriented_local_iff_decidable_eq' depends on axioms: [propext, Quot.sound]
+'Unnamed.Rebuild.selection_rebuilds_local' depends on axioms: [propext, Quot.sound]
+'Unnamed.Rebuild.ne_forced_rebuilt' does not depend on any axioms
+'Unnamed.Rebuild.bill_leaves_open_from_pair' does not depend on any axioms
+'Unnamed.Rebuild.floor_supply_iff_pair_embeds' does not depend on any axioms
+'Unnamed.Rebuild.floor_supply_iff_bool_embeds_rebuilt' does not depend on any axioms
