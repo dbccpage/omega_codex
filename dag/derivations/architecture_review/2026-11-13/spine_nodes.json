@@ -22266,6 +22266,106 @@
         "remaining": "The replay isolates the scheduling helpers. It leaves the full driver, model behavior, terminal verdict and empirical finding-loss rate open."
       }
     },
+    "quorum_transcript_condition": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "scope": "Deterministic reports on a declared carrier, fixed ordered finite roster, shared initial scheduler state, and scheduler decisions based on prior reports. A supplied section on the realized transcript image gives the decoder sufficiency direction.",
+      "statement": "Two traced executions agree exactly when the reports agree wherever the run from the first world executes a seat. A Boolean target has a decoder exactly when each target-distinct pair fails that pathwise agreement, given a section.",
+      "lean_tool": "Lean 4.33.0",
+      "rust_tool": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "source_pin_manifest": [
+        {
+          "p": "lean4/WitnessedDifference/ComponentReports.lean",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "git_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+          "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
+        },
+        {
+          "p": "code/rust/src/spine/information/family_knowledge.rs",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "git_blob": "4a1894d816661e38fdbd23769e59412d25324df0",
+          "sha256": "3e588c2024a795bd981ed2c05abd159239d0836071ac71bd05a34a1881f9c58d"
+        }
+      ],
+      "runtime_refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml",
+          "line": 29
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork_schedule.py",
+          "line": 83
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+          "line": 652
+        }
+      ],
+      "axiom_reports": [
+        "'QuorumTranscript.quorum3_skips_three_separators' does not depend on any axioms",
+        "'QuorumTranscript.trace_eq_iff' depends on axioms: [propext]",
+        "'QuorumTranscript.decoder_iff_ran_seats_separate' depends on axioms: [propext]",
+        "'QuorumTranscript.quorum3_with_required_report_collision' does not depend on any axioms",
+        "'QuorumTranscript.full_roster_separates_fixture' does not depend on any axioms"
+      ],
+      "rust_output": [
+        "decoder_comparisons=131072",
+        "path_pair_comparisons=1179648",
+        "full_knows_quorum_loses=[10020, 2292, 348, 0]",
+        "six_seat_control_threshold=3"
+      ],
+      "rust_scope": {
+        "worlds": 3,
+        "boolean_seat_tables": 4096,
+        "ordered_optional_seats": 4,
+        "constant_required_seats": 1,
+        "boolean_targets": 8,
+        "quorum_range": [
+          1,
+          4
+        ],
+        "decoder_comparisons": 131072,
+        "path_pair_comparisons": 1179648,
+        "full_only_by_quorum": [
+          10020,
+          2292,
+          348,
+          0
+        ],
+        "separate_control_retains_two_deletions": true
+      },
+      "commands": [
+        [
+          "lean -o ComponentReports.olean ComponentReports.lean",
+          0
+        ],
+        [
+          "lean QuorumTranscript.lean",
+          0
+        ],
+        [
+          "rustc --edition=2021 -A dead_code -C debuginfo=0 -O census.rs -o census.exe",
+          0
+        ],
+        [
+          "census.exe",
+          0
+        ]
+      ],
+      "files": {
+        "QuorumTranscript.lean": "407cd59435e78c5da40d9cc4ad9689150e77039b8bd7c45fe27d705edd65eaec",
+        "census.rs": "ed334cd8b4abadbd5d77253a51f85b00ae6a0a2c6f06c7f6ec58abc7cd36952f",
+        "axioms.txt": "c9f9444b0d15950accc5fbca5e74d4fa4b7bf18fa35e1382387c1a12e80e1552",
+        "rust.txt": "cbb0b694cb66ddd1e685e25b6df36eaaa0b07308e3ce0f11e5c31a8e3974cdc7"
+      },
+      "missing_edge": "Bind a frozen candidate, realized report functions or histories, allowed worlds and host target. If a required terminal report supplies extra information, include it in the transcript readout and prove it separates the remaining mixed fibers. No cost, authority or live-model effect follows from this model."
+    },
     "seat_redundancy_condition": {
       "status": "CONDITIONAL",
       "evidence_tag": "inferred",

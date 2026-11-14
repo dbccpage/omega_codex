@@ -1886,6 +1886,216 @@ flowchart LR
 
 [ran] In a Lean model of one sequential cohort of eligible quorum seats with fixed candidate and fixed post-normalization reports, the retained prefix preserves the full set of findings iff every omitted finding already occurs in the prefix. Three clean reviews followed by a new finding give a counterexample at quorum three. The partition and equivalence use `propext`. The concrete counterexample uses `propext` and `Quot.sound`. An independent Rust window-and-union baseline matched 349,524 cases over two possible findings, zero to eight seats and quorums one to four. At quorum three, 5,108 of the 87,381 lists shorten and 2,399 lose at least one finding. The enumeration gives counts for the declared finite model. [inferred] Certifying retention for a real cohort requires proving coverage of the omitted reports under the admitted task and seat interfaces. The host check has a separate decision predicate. [Sequential selection](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L378) [Pinned scheduler fixture](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/tests/test_teamwork_schedule.py#L49) [Verdict route](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L126)
 
+### Quorum transcript and target recovery
+
+[read] The pinned quorum3 preset uses three consecutive clean reviews to stop optional reviewers and keeps the required Woland review. [ran] In the scratch model, each ordered seat has a fixed report function and the scheduler starts in the same state. It chooses whether to run each seat using its current state, and updates that state from an executed seat’s report. Lean proves transcript equality iff reports agree at every position executed along the first world’s run. Given a section on the realized transcript image, Lean then proves that a Boolean target has a decoder iff every pair with distinct targets disagrees at an executed seat along that run. Both results use propext. [Quorum preset](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml#L29) [Stop rule](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork_schedule.py#L83) [Streak update](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L652) [Realized-image decoder theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37)
+
+[ran] In the two-world control, three clean reports skip the only separating optional seat. Appending the same required report on both worlds still leaves a collision. Lean checked that collision and that the full roster separates the pair without axioms. A second control puts three separating seats after the same clean prefix. The full six-seat roster then survives any two seat deletions, as checked by exhaustive Rust search. Lean proved without axioms that the scheduled transcripts still coincide. In this control three deletions are possible under the stop rule. [Deletion criterion](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ObserverRedundancy.lean#L459) [Finite deletion baseline](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/family_knowledge.rs#L87)
+
+[ran] Across 4,096 ordered panels of four Boolean tables on three worlds, eight Boolean targets and quorum thresholds one through four, the path condition agreed with exhaustive decoder enumeration in all 131,072 cases. The pairwise comparison used 1,179,648 checks. The full roster could decode and the scheduled one could not in 10,020, 2,292, 348 and zero cases by threshold. Each transcript included a constant required report. These counts describe the enumerated tables. [inferred] For a specific Woland task, bind the roster’s report functions or histories on the frozen domain and check the completed transcript against the actual host target. Any information supplied by a required reviewer or host checker belongs in the completed transcript. The pinned stop rule supplies no such separation premise.
+
+<details>
+<summary>Lean and Rust scratch replay</summary>
+
+[ran] Export the two sources in the spine manifest by their pinned blobs. With Lean 4.33.0, set LEAN_PATH to scratch, compile ComponentReports.lean to ComponentReports.olean, then check the following QuorumTranscript.lean. Rust 1.99.0 compiled census.rs with the exported family_knowledge.rs beside it. The spine records the commands, digests, outputs and all five axiom reports.
+
+```lean
+import ComponentReports
+
+namespace QuorumTranscript
+
+variable {X R St : Type}
+
+def trace (active : St → Bool) (advance : St → R → St)
+    (x : X) : List (X → R) → St → List (Option R)
+  | [], _ => []
+  | r :: rs, s =>
+    if active s then
+      some (r x) :: trace active advance x rs (advance s (r x))
+    else
+      none :: trace active advance x rs s
+
+def agreesOnRun (active : St → Bool) (advance : St → R → St)
+    (x y : X) : List (X → R) → St → Prop
+  | [], _ => True
+  | r :: rs, s =>
+    if active s then
+      r x = r y ∧ agreesOnRun active advance x y rs (advance s (r x))
+    else
+      agreesOnRun active advance x y rs s
+
+theorem trace_eq_iff (active : St → Bool) (advance : St → R → St)
+    (x y : X) (rs : List (X → R)) (s : St) :
+    trace active advance x rs s = trace active advance y rs s ↔
+      agreesOnRun active advance x y rs s := by
+  induction rs generalizing s with
+  | nil => simp [trace, agreesOnRun]
+  | cons r rs ih =>
+    cases h : active s with
+    | false =>
+      simpa [trace, agreesOnRun, h] using ih s
+    | true =>
+      simp only [trace, agreesOnRun, h, if_true, List.cons.injEq, Option.some.injEq]
+      constructor
+      · rintro ⟨hr, ht⟩
+        refine ⟨hr, (ih _).mp ?_⟩
+        rwa [← hr] at ht
+      · rintro ⟨hr, ha⟩
+        exact ⟨hr, hr ▸ (ih _).mpr ha⟩
+
+open WitnessedDifference.ComponentReports
+
+theorem decoder_iff_ran_seats_separate (active : St → Bool) (advance : St → R → St)
+    (rs : List (X → R)) (s : St) (q : X → Bool)
+    (sec : Image (fun x => trace active advance x rs s) → X)
+    (hsec : ∀ a, trace active advance (sec a) rs s = a.1) :
+    (∃ d, IsDecoder (fun x => trace active advance x rs s) q d) ↔
+      ∀ x y, q x ≠ q y → ¬ agreesOnRun active advance x y rs s := by
+  rw [decoder_exists_iff_fiber_constant _ _ sec hsec]
+  constructor
+  · intro hc x y hne hagree
+    exact hne (hc x y ((trace_eq_iff active advance x y rs s).mpr hagree))
+  · intro h x y htrace
+    by_cases hq : q x = q y
+    · exact hq
+    · exact False.elim (h x y hq ((trace_eq_iff active advance x y rs s).mp htrace))
+
+def cleanQuorum (n : Nat) : Nat → Bool := fun streak => decide (streak < n)
+def countClean (streak : Nat) (finding : Bool) : Nat :=
+  if finding then 0 else streak + 1
+
+theorem quorum3_with_required_report_collision :
+    trace (cleanQuorum 3) countClean false
+        [fun _ => false, fun _ => false, fun _ => false, id] 0 ++ [some false] =
+      trace (cleanQuorum 3) countClean true
+        [fun _ => false, fun _ => false, fun _ => false, id] 0 ++ [some false] ∧
+    (false : Bool) ≠ true := by decide
+
+theorem full_roster_separates_fixture :
+    trace (fun _ : Nat => true) countClean false
+        [fun _ => false, fun _ => false, fun _ => false, id] 0 ≠
+      trace (fun _ : Nat => true) countClean true
+        [fun _ => false, fun _ => false, fun _ => false, id] 0 := by decide
+
+theorem quorum3_skips_three_separators :
+    trace (cleanQuorum 3) countClean false
+        [fun _ => false, fun _ => false, fun _ => false, id, id, id] 0 =
+      trace (cleanQuorum 3) countClean true
+        [fun _ => false, fun _ => false, fun _ => false, id, id, id] 0 := by decide
+
+#print axioms quorum3_skips_three_separators
+#print axioms trace_eq_iff
+#print axioms decoder_iff_ran_seats_separate
+#print axioms quorum3_with_required_report_collision
+#print axioms full_roster_separates_fixture
+
+end QuorumTranscript
+```
+
+```rust
+#[path = "family_knowledge.rs"]
+mod family_knowledge;
+
+type Seat = [bool; 3];
+
+fn transcript(seats: &[Seat; 4], world: usize, quorum: usize) -> [Option<bool>; 5] {
+    let mut seen = [None; 5];
+    let mut streak = 0;
+    for (i, seat) in seats.iter().enumerate() {
+        if streak >= quorum {
+            break;
+        }
+        let finding = seat[world];
+        seen[i] = Some(finding);
+        streak = if finding { 0 } else { streak + 1 };
+    }
+    seen[4] = Some(false);
+    seen
+}
+
+fn separates_on_path(seats: &[Seat; 4], quorum: usize, x: usize, y: usize) -> bool {
+    let mut consecutive_clean = 0;
+    for seat in seats {
+        if consecutive_clean == quorum {
+            return false;
+        }
+        if seat[x] != seat[y] {
+            return true;
+        }
+        consecutive_clean = if seat[x] { 0 } else { consecutive_clean + 1 };
+    }
+    false
+}
+
+fn admits_decoder(reports: &[[Option<bool>; 5]; 3], target: Seat) -> bool {
+    let mut groups = Vec::new();
+    let ids: Vec<usize> = reports.iter().map(|report| {
+        if let Some(label) = groups.iter().position(|old| old == report) {
+            label
+        } else {
+            groups.push(*report);
+            groups.len() - 1
+        }
+    }).collect();
+    (0..(1 << groups.len())).any(|bits| {
+        ids.iter().enumerate().all(|(world, label)| ((bits >> label) & 1 != 0) == target[world])
+    })
+}
+
+fn seat(word: usize) -> Seat {
+    std::array::from_fn(|i| (word >> i) & 1 != 0)
+}
+
+fn main() {
+    let carrier = [0, 1, 2];
+    let mut examined = 0;
+    let mut pair_checks = 0;
+    let mut full_knows_skipped_loses = [0; 4];
+    for panel in 0..4096 {
+        let seats = std::array::from_fn(|i| seat((panel >> (3 * i)) & 7));
+        let full_tables: Vec<_> = seats.iter().map(|p: &Seat| p.iter().map(|&b| usize::from(b)).collect()).collect();
+        for bits in 0..8 {
+            let target = seat(bits);
+            let targets: Vec<_> = target.into_iter().map(usize::from).collect();
+            let full = family_knowledge::knows(&carrier, &full_tables, &targets);
+            for quorum in 1..=4 {
+                let reports = std::array::from_fn(|x| transcript(&seats, x, quorum));
+                let mut path_property = true;
+                for x in carrier {
+                    for y in carrier {
+                        let separates = separates_on_path(&seats, quorum, x, y);
+                        assert_eq!(separates, reports[x] != reports[y]);
+                        path_property &= target[x] == target[y] || separates;
+                        pair_checks += 1;
+                    }
+                }
+                let direct = admits_decoder(&reports, target);
+                assert_eq!(path_property, direct);
+                assert!(!direct || full);
+                if quorum == 4 {
+                    assert_eq!(direct, full);
+                }
+                if full && !direct {
+                    full_knows_skipped_loses[quorum - 1] += 1;
+                }
+                examined += 1;
+            }
+        }
+    }
+    let tables = vec![vec![0, 0], vec![0, 0], vec![0, 0], vec![0, 1], vec![0, 1], vec![0, 1]];
+    assert_eq!(family_knowledge::robustness(&[0, 1], &tables, &vec![0, 1]), Some(3));
+    assert!(family_knowledge::survives_deletions(&[0, 1], &tables, &vec![0, 1], 2));
+    assert!(!family_knowledge::survives_deletions(&[0, 1], &tables, &vec![0, 1], 3));
+    assert!(!family_knowledge::knows(&[0, 1], &tables[..3], &vec![0, 1]));
+    println!("decoder_comparisons={examined}");
+    println!("path_pair_comparisons={pair_checks}");
+    println!("full_knows_quorum_loses={full_knows_skipped_loses:?}");
+    println!("six_seat_control_threshold=3");
+}
+```
+
+</details>
+
 ### Native gate continuation and final verdict
 
 [read] The Woland Python wrapper dispatches summary computation to the Rust host. The native action stops on incomplete coverage and, under require_pass, on an unsuccessful complete summary. The final checker verdict reads the last replayed recheck and requires current checker identity and the exact final artifact manifest. [inferred] A complete gate summary and an admissible checker verdict concern different predicates. A claim of task correctness additionally needs the bound checker to decide the protected predicate. [Python dispatch](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/domain/native_gate_check.py#L489) [Native summary](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs#L181) [Continuation policy](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/actions.py#L787) [Final verdict](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L126)
@@ -3482,6 +3692,8 @@ def main (args : List String) : IO UInt32 := do
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] The [quorum transcript check](#quorum-transcript-and-target-recovery) proved a pathwise recovery condition and matched 131,072 bounded Rust cases against direct decoder search.
 
 - [ran] The [RSI and Bell custody comparison](#rsi-and-bell-package-custody) checked six relocated trees and replayed eight Lean declarations and 17 Python tests in the Institutions paper.
 
