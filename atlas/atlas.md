@@ -22,7 +22,7 @@ Three habits run through every chapter, and they are the point of the exercise.
 
 ## Architecture review checkpoint
 
-The [foundations-first review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md) traces 33 mathematical spine nodes across seven pinned repositories and records gaps between those results and Woland’s runtime mechanisms. The [claim ledger](atlas_claim_ledger.md#architecture-review-checkpoint) records the checkpoint’s scope and links its evidence. The duplicate inventory records source classifications for all 3,360 indexed candidate blob pairs. [Latest checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#h2-false-accept-headroom-and-certification)
+The [foundations-first review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md) traces 33 mathematical spine nodes across seven pinned repositories and records gaps between those results and Woland’s runtime mechanisms. The [claim ledger](atlas_claim_ledger.md#architecture-review-checkpoint) records the checkpoint’s scope and links its evidence. The duplicate inventory records source classifications for all 3,360 indexed candidate blob pairs. [Latest checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#h3-lean-statement-and-axiom-admission)
 
 ## The story in brief
 

@@ -2514,7 +2514,82 @@ fn main() {
 
 [ran] I recomputed H3 power with exact integer arithmetic for the same one-comparator planning alternatives. At 244 paired units the chance of clearing the sign test and observed margin is 49.19% under the original rates and 94.87% under the stronger rates, rounded down to a basis point. At 239 hypothetical iid units those numbers are 52.15% and 95.39%. The observed-margin rule rounds up the required net wins to 25 and 24, respectively. The smaller sample lowers sign-test-only power in both scenarios. This is a sensitivity calculation under supplied rates.
 
-[inferred] Freeze the evaluation policy before assigning arms. Report per-statement outcomes on the fixed public benchmark and a sensitivity analysis that groups the detected templates using a rule fixed before seeing arm outcomes. Exact textual disjointness from Valid leaves semantic overlap, cross-corpus exposure and model exposure open. The sealed grading wrapper and its source and axiom checks remain open. H3 still compares both baselines and keeps the declared false-success and cost guards.
+[inferred] Freeze the evaluation policy before assigning arms. Report per-statement outcomes on the fixed public benchmark and a sensitivity analysis that groups the detected templates using a rule fixed before seeing arm outcomes. Exact textual disjointness from Valid leaves semantic overlap, cross-corpus exposure and model exposure open. The [fixture-level Lean admission check](#h3-lean-statement-and-axiom-admission) exercises the declaration policy. The production sealed grading wrapper remains open. H3 still compares both baselines and keeps the declared false-success and cost guards.
+
+### H3 Lean statement and axiom admission
+
+[ran] On Lean 4.33.0 core fixtures, the scratch checker imported each compiled fixture in a separate Lean process and inspected the theorem declaration directly. It checked the declaration’s home module and kind, compared universe arity and kernel-definitional type equality, and inspected transitive axiom dependencies. It also checked direct import names and refused fresh axiom declarations in the submitted module. Six of 16 fixtures passed and ten were refused. These counts include positive and negative controls. The fixture allowlist contains propext, Quot.sound and Classical.choice. H3 still needs an explicit axiom policy for the pinned Mathlib environment. [Lean axiom dependencies](https://lean-lang.org/doc/reference/latest/Axioms/#displaying-axiom-dependencies)
+
+[ran] The type test accepts a renamed binder, a renamed universe parameter and the change from `∀ n : Nat, n + 0 = n` to the definitionally equal `∀ n : Nat, n = n`. It refuses a different proposition and a universe-monomorphic substitute. It rejects an incomplete proof through sorryAx and a proof that uses a fresh axiom through an intermediate theorem. It also refuses an unused fresh axiom, an unapproved direct import and a theorem supplied only by an imported module. The first matrix run expected rejection of the definitionally equal case. The final matrix adds a genuinely different proposition and keeps the equal case as a positive control.
+
+[inferred] Have the host emit the entire header from the locked template and accept only the proof field. Verify that field and the final theorem in the pinned environment, and bind the final source, checker and result to the run. The executable check above establishes the stated declaration policy on core fixtures. The preflight still needs pinned Lean 4.27.0 and Mathlib, verified statement locks, a separate sandbox for compilation and grading, and comparable public feedback through all three adapters. The fixture environment trusts host-built artifacts. Direct import-name checks do not establish dependency byte custody or process isolation. [MiniF2F toolchain pin](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/lean-toolchain) [MiniF2F dependency lock](https://github.com/google-deepmind/miniF2F/blob/f0a20e14c1eeccd859d51bb4c2b3ee487889c303/lake-manifest.json)
+
+<details>
+<summary>Lean fixture matrix and checker</summary>
+
+[ran] The WOLAND spine record contains all fixture files. Put them beside Grader.lean. Set LEAN_PATH to the scratch directory. With Lean 4.33.0, compile Task, FixtureHelper and ForeignProof in that order, then compile each case with `lean -o CASE.olean CASE.lean`. Check each with `lean --run Grader.lean CASE LOCK`. The program emits a structured decision string on exit zero and the matrix runner compares it with the expected value. Negative cases intentionally elaborate to allow inspection of the policy decision.
+
+| Case | Locked declaration | Observed decision |
+| --- | --- | --- |
+| Valid | `locked` | `accepted` |
+| RenamedBinder | `locked` | `accepted` |
+| Different | `locked` | `accepted` |
+| Missing | `locked` | `missing` |
+| AxiomOnly | `locked` | `wrong-kind` |
+| Hole | `locked` | `forbidden-axiom sorryAx` |
+| Dependency | `locked` | `forbidden-axiom localFact` |
+| Redundant | `locked` | `unapproved-added-axiom unusedFact` |
+| Definition | `locked` | `wrong-kind` |
+| UniverseGood | `lockedPoly` | `accepted` |
+| UniverseNarrow | `lockedPoly` | `wrong-type` |
+| Allowed | `lockedExt` | `accepted` |
+| NewImport | `locked` | `unapproved-import FixtureHelper` |
+| Foreign | `locked` | `foreign-declaration` |
+| ExplicitAlias | `locked` | `accepted` |
+| WrongStatement | `locked` | `wrong-type` |
+
+```lean
+import Lean
+
+open Lean
+
+private def admittedAxioms : List Name := [`propext, `Quot.sound, `Classical.choice]
+
+private def check (moduleName lockedName : Name) : IO String := do
+  let env ← importModules #[{ module := moduleName }] {}
+  let some moduleIdx := env.getModuleIdx? moduleName | return "missing-module"
+  let some data := env.header.moduleData[moduleIdx.toNat]? | return "missing-module-data"
+  if let some extra := data.imports.find? (fun imp => !([`Init, `Task, `ForeignProof] : List Name).contains imp.module) then
+    return "unapproved-import " ++ extra.module.toString
+  let cand := `submission
+  let some actual := env.find? cand | return "missing"
+  let .thmInfo proof := actual | return "wrong-kind"
+  let some actualModule := env.getModuleIdxFor? cand | return "missing-provenance"
+  if env.header.moduleNames[actualModule.toNat]? != some moduleName then
+    return "foreign-declaration"
+  let some expected := env.find? lockedName | return "missing-lock"
+  if proof.levelParams.length != expected.levelParams.length then
+    return "wrong-type"
+  let levels := expected.levelParams.map Level.param
+  let actualType := proof.type.instantiateLevelParams proof.levelParams levels
+  let ctx : PPContext := { env }
+  let typeMatches := Kernel.isDefEqGuarded env {} actualType expected.type
+  if !typeMatches then return "wrong-type"
+  let deps ← ctx.runCoreM (collectAxioms cand)
+  if let some forbidden := deps.find? (fun a => !admittedAxioms.contains a) then
+    return "forbidden-axiom " ++ forbidden.toString
+  if let some extra := data.constants.find? (fun ci => match ci with | .axiomInfo _ => true | _ => false) then
+    return "unapproved-added-axiom " ++ extra.name.toString
+  return "accepted"
+
+def main (args : List String) : IO UInt32 := do
+  let [candidateModule, lockedName] := args | return 2
+  initSearchPath (← findSysroot)
+  IO.println (← check candidateModule.toName lockedName.toName)
+  return 0
+```
+
+</details>
 
 ### Paired effect margins and unresolved grades
 
@@ -2585,6 +2660,8 @@ fn main() {
 [ran] The bounded lexical inventory has zero unclassified blob or path pairs.
 
 ## Execution record
+
+- [ran] Lean 4.33.0 returned the expected decisions on 16 core declaration-admission fixtures. The [H3 fixture matrix](#h3-lean-statement-and-axiom-admission) records the commands, final return values and the statement-equivalence control.
 
 - [ran] Rust 1.99.0 replayed the historical H2 quotas and enumerated affordable observation subsets. Lean 4.33.0 checked the resulting headroom and guard inequalities. See the [H2 evidence](#h2-false-accept-headroom-and-certification).
 
