@@ -3362,6 +3362,49 @@
         "Quot.sound"
       ],
       "missing_edge": "The Lean theorem is for the recursive cut census. Equality to the native bitmask implementation was checked on 1,014 retained cases through n=12. A general refinement theorem for the executable implementation remains open."
+    },
+    "graph_output_validation": {
+      "status": "VERIFIED_FINITE",
+      "evidence_tag": "ran",
+      "inventory_record": "Decode receipt schemas and graph witness shape",
+      "counts": {
+        "finite_cases": 210,
+        "finite_valid": 36,
+        "finite_invalid": 69,
+        "claim_refusals": 105,
+        "graph_shape_cases": 40,
+        "graph_shape_valid": 5,
+        "zero_vector_shape_control": 1,
+        "digest_control": 1,
+        "existing_tests": 16
+      },
+      "source": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/pfp/src/decode_v2.rs",
+          "blob": "e3c4f26943de8b17a9bb7a1c9585d88f4edef39d",
+          "line": 149,
+          "scratch_path": "src/decode_v2.rs"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_kernel/src/exact.rs",
+          "blob": "40eb24ac50de7dfa9f0e63074085091b72fcd2f8",
+          "line": 32,
+          "scratch_path": "src/exact.rs"
+        }
+      ],
+      "math_check": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "code/rust/pfp/src/graph.rs",
+        "blob": "b6d33f78a53153b87973c27ececce64782d5dae7",
+        "line": 214
+      },
+      "graph_scope": "Graph shape accepts the declared candidate reference and a well-formed rational vector. The challenge action checks the dual bound and rejects a zero value for consistency.",
+      "missing_edge": "Show that the Woland caller keeps the candidate and exact mathematical check bound to the same frozen task. A V2 decode receipt carries no generation-enforcement assertion."
     }
   },
   {
