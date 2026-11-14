@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 542 Derivation DAG Nodes",
-  "generated_at": "2026-11-14T11:21:34.200007+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 543 Derivation DAG Nodes",
+  "generated_at": "2026-11-14T11:43:52.715765+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 542 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 543 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 542,
-    "perfected_nodes": 435,
+    "total_nodes_audited": 543,
+    "perfected_nodes": 436,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 101,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2346,
-    "total_missing_integration_tests": 1881,
-    "total_missing_end_to_end_tests": 1851,
+    "total_missing_integration_tests": 1883,
+    "total_missing_end_to_end_tests": 1853,
     "total_missing_mutation_tests": 1953,
-    "total_missing_test_items": 8031,
-    "existing_tests_with_sufficient_execution_evidence": 55,
+    "total_missing_test_items": 8035,
+    "existing_tests_with_sufficient_execution_evidence": 59,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
@@ -34517,6 +34517,80 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
+    "DER-9106": {
+      "id": "DER-9106",
+      "code": "LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR I E2: pass-count gap equals the signed defect sum",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Author review; no independent second review is asserted. The complete source E2 integer identity is obtained from current remote DER-162 after exact predicate/count/map-sum correspondence. Empty lists and negative integer gaps remain in scope.",
+        "prose_vs_code": "The Rust defect sum is computed from per-trace verdicts independently of both pass counts. Actual Lean compares the source and Omega counters/sums, identities and ordered defects with fresh Rust for 37449 samples. Eight adapter/boundary axiom sets are empty; the identity inherits only propext and Quot.sound.",
+        "boundaries_and_assumptions": "Supplied Boolean verdicts and finite lists. Occurrences retain multiplicity; subtraction is in Int. No N>0, rational denominator or weight premise is added. Evaluator adequacy and complete publication migration remain separate."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Author review; no independent second review is asserted. The complete source E2 integer identity is obtained from current remote DER-162 after exact predicate/c...",
+        "Prose vs code gap: The Rust defect sum is computed from per-trace verdicts independently of both pass counts. Actual Lean compares the source and Omega counters/sums, identities a...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Operational evaluator adequacy is outside this integer bookkeeping theorem.",
+        "[Adversary 2 - Mechanization] Supplied Boolean verdicts do not establish operational evaluator adequacy."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Remote-main integration and complete publication migration remain pending.",
+        "[Adversary 2 - Mechanization] Complete remote-main import and publication reconciliation remain separate."
+      ],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
