@@ -105,3 +105,7 @@ review. The integration preserves both U0 and F2, and regenerates the combined
 census (580 nodes, 10,048 theorems, 372 modules). Original proof, custody and
 validation receipts remain historical records; the new review supplements them.
 The real-valued specialization remains open. No next F2 slice is implemented.
+
+## Original helper compatibility
+
+[The source helper port](f2_activation_helper.md) binds the original two-case fixture and scalar binary64 tolerance behavior to an unconditional Rust/Lean software-model comparison. It reuses ActivationScore and does not change the theorem statements or close the real-valued specialization gap.

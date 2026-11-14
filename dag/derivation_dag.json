@@ -40495,10 +40495,17 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_activation_foc.rs"
         ],
         "doc_refs": [
-          "dag/derivations/09_information/f2_local_calculus.md"
+          "dag/derivations/09_information/f2_local_calculus.md",
+          "dag/derivations/09_information/f2_activation_helper.md",
+          "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
+          "dag/derivations/09_information/der_9126/helper_port/validation.json"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/activation_foc.rs"
         ]
       }
     }

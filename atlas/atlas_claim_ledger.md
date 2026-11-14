@@ -9534,3 +9534,7 @@ For supplied field-valued C and D differentiable at a with derivatives c and d, 
 
 - [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/ActivationScore.lean), [receipt](../dag/derivations/09_information/der_9126/evidence/lean.json).
 - Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
+
+### 2026-11-14 — DER-9126 original helper port
+
+[The F2 helper supplement](../dag/derivations/09_information/f2_activation_helper.md) preserves the original two-case scalar binary64 fixture and strict tolerance behavior. The unconditional Rust/Lean software-model check covers 729 declared cases, with three exact rational values from the existing ActivationScore definitions. The DAG links the Rust implementation, checks, custody and execution evidence. The real-valued host gap remains open; no published source or prior receipt is changed, and no LGGR deletion is eligible.

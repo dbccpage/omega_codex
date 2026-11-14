@@ -4,7 +4,7 @@
   "claim_hygiene_scope": {
     "supports": "A strict, deterministic audit of all 580 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 459 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 115 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 459 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 243 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 459 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 244 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 68 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -39,18 +39,18 @@
       "gated_nodes": 186,
       "gated_execution_verified": 42,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 243,
+      "rust_mechanized": 244,
       "prose_documented": 580,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 476
     },
     "lean_formalized_total_theorems": 10048,
     "lean_formalized_total_modules": 372,
-    "unique_rust_checks": 297,
+    "unique_rust_checks": 298,
     "nodes_with_rust_checks_count": 477,
     "rust_verified": true,
-    "rust_files_present": 768,
-    "rust_mechanized_nodes_count": 243
+    "rust_files_present": 770,
+    "rust_mechanized_nodes_count": 244
   },
   "perfected_nodes": [
     "DER-52",
@@ -60042,10 +60042,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_activation_foc.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -60070,16 +60071,24 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_activation_foc.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g09/src/activation_foc.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 4,
           "doc_files": [
-            "dag/derivations/09_information/f2_local_calculus.md"
+            "dag/derivations/09_information/f2_local_calculus.md",
+            "dag/derivations/09_information/f2_activation_helper.md",
+            "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
+            "dag/derivations/09_information/der_9126/helper_port/validation.json"
           ],
           "research_map_refs": [
             "N29"

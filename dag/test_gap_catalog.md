@@ -22,8 +22,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing Unit Test Prescriptions | 2384 | N/A |
 | Total Missing Integration Test Prescriptions | 1957 | N/A |
 | Total Missing End-to-End Test Prescriptions | 1927 | N/A |
-| Total Missing Mutation Test Prescriptions | 1991 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **8259** | **100.0%** |
+| Total Missing Mutation Test Prescriptions | 1992 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **8260** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 133 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
@@ -25154,16 +25154,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9126` — LGGR-F2-ACTIVATION-SCORE: LGGR F2: derivative and necessary interior condition
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_f2_calculus.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+- **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_f2_calculus.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_activation_foc.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximu...
-- Prose vs code gap: Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof....
+- Prose vs code gap: Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof. The original scalar binary64 he...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.
-- *Prose vs Code*: Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof.
+- *Prose vs Code*: Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof. The original scalar binary64 helper is ported separately; f2_activation_helper.md records operation order, strict tolerance, nonfinite behavior and the exact scope of the 729-case software-model comparison.
 - *Boundaries & Assumptions*: Supplied decidable linear order and field; no completeness or real specialization. An interior maximum and differentiability are hypotheses, not existence conclusions.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -25186,6 +25186,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Ten targeted definition/statement mutants; mutation rejection is elaboration evidence, not a new theorem.
 - [Adversary 2 - Mechanization] The suite covers ten targeted mutations, not every possible weakening.
+- [Adversary 2 - Mechanization] The helper has eight behavioral counterexamples and fifteen rejected tables; the 729-case execution comparison covers only the declared corpus.
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_f2_calculus.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
@@ -27135,7 +27136,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-812` | `U0-REFLECTION-BRIDGES` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-203` | `R1-SUPPLIED-FREE-SINGLE-ORBIT` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9125` | `LOCAL-ORDERED-FIELD-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 44 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-9126` | `LGGR-F2-ACTIVATION-SCORE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 15 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-9126` | `LGGR-F2-ACTIVATION-SCORE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 15 | NO | 2 | 2 | 2 | 3 | **9** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

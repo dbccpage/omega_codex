@@ -121,3 +121,7 @@ dag/derivations/09_information/der_9125/evidence/** -text
 dag/derivations/09_information/der_9126/evidence/** -text
 dag/derivations/09_information/der_9125/evidence/theorem_types.txt whitespace=cr-at-eol
 dag/derivations/09_information/der_9126/evidence/theorem_types.txt whitespace=cr-at-eol
+
+# F2 helper fixture and raw execution evidence retain their exact bytes.
+dag/derivations/09_information/der_9126/helper_port/** -text
+dag/derivations/09_information/der_9126/helper_port/*_execution.txt -text -whitespace
