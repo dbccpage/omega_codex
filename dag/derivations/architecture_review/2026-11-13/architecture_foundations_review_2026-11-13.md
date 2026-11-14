@@ -2,6 +2,8 @@
 
 2026-11-13 · Seven pinned repositories · AuthorityEffect: None.
 
+The report summarizes findings at the seven source pins. Since that review, [PR #97](https://github.com/dbccpage/omega_codex/pull/97) archived the Anomalon comparison and [PR #114](https://github.com/dbccpage/omega_codex/pull/114) closed OBL-04 for the declared finite families and witnesses. The Fano witness covers fixed suites. See the [DER-340 closure and mutation evidence](../../03_finite_obstruction/der_340_priced_observation.md#external-obl-04-execution-record). The OBL-04 action items below record the status at the review pins.
+
 ## Summary
 
 - [read] The Genesis inscription `<>` is supplied. The first constructive results begin with a supplied relation or a typed admission.
@@ -10,7 +12,7 @@
 - [inferred] Put mathematical ownership in Omega Codex, protocol semantics in PFP and deployment in Anomalon. Keep LGGR independent until approved imports have exact correspondence.
 - [inferred] Test three endpoints against both a single-session and a budget-matched vendor baseline. Score hidden task success separately from workflow completion and public checker status.
 
-The [spine records](spine_nodes.json) give every node's hypotheses, source, theorem, axioms, implementation, owners and missing edge. The [duplicate inventory](dual_homes.json) gives pinned paths and drift measurements. The detailed evidence and execution log follow the main review.
+The [spine records](spine_nodes.json) give every node's hypotheses, source, theorem, axioms, implementation, owners and missing edge. The [compressed duplicate inventory](dual_homes.json.gz) gives pinned paths and drift measurements. The detailed evidence and execution log follow the main review.
 
 ## T1. Pinned inventory and dual homes
 

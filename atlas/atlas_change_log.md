@@ -37,6 +37,22 @@ Moved the 324 active Lean receipts next to their derivation stages or into the s
 
 PR #94 adds DER-363 (two exact rational Rust fixtures, no Lean) and the open presentation-search question OWE-119. The [worked example](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md) lives beside DER-363's evidence and retains its original status table. Review corrected the rank-bound counterexample, the constrained/unconstrained normal-equation distinction and the interpretation of local fit values. The Atlas and ledger now cover 529 nodes, including OWE-120 and the receipt relocations through main at `a608dbcc`.
 
+## Finite observer checks
+
+[DER-366](atlas_claim_ledger.md#der-366) registers the four Lean observer declarations from PR #111 at main revision `c4e436bb`. The [receipt](../dag/derivations/06_wdp/observer_readout/observer_readout_verification.json) binds the module and its local import. The Atlas and ledger cover 532 nodes.
+
+## Accountability instances
+
+DER-349 registers the accountability instances of the fibre criterion. OWE-121 records the outstanding operational and institutional obligations. The Atlas and ledger cover 534 nodes.
+
+## Finite priced-observation correspondence
+
+[DER-340](atlas_claim_ledger.md#der-340) now records OBL-04 as closed for Anomalon's declared finite families and witnesses. The comparison reported 376,306 agreements and zero disagreements, including the fixed-suite Fano witness. All three required Rust mutation classes were detected. [Execution record archived in PR #97](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) · [Pinned Anomalon mutation report](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md#mutations-each-inside-f-each-failed-by-name-and-passed-when-reverted)
+
+## Architecture review checkpoint
+
+Registered the [foundations-first review](atlas_claim_ledger.md#architecture-review-checkpoint) as review evidence for seven pinned repositories. It records 33 spine nodes and 524 source classifications across 3,360 candidate blob pairs. The Atlas and ledger still cover 534 mathematical DAG nodes.
+
 ## Papers and DOI inventory
 
 Scope: files tracked under the Atlas collections at the source revision. Figures, historical copies and draft files appear alongside papers. DOI entries quote local metadata. “Other DOI mentions” includes citations, earlier or proposed deposits, and identifiers described in prose. Local versions and those mentions are recorded independently. Publication status and byte identity with Zenodo require checking the relevant record and deposit.
@@ -219,3 +235,7 @@ These labels come from READMEs next to publication metadata. A DOI may describe 
 - [projection_obstruction/so_k_invariant_gauge_classification/scripts/paper_template.tex](archive/projection_obstruction/so_k_invariant_gauge_classification/scripts/paper_template.tex)
 - [projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.tex](archive/projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.tex)
 - [projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.tex](archive/projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.tex)
+
+## 2026-11-14 · LGGR I B2 exact fixture import
+
+Added [DER-364](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md): byte-identical standalone source proofs, explicit Omega counter adapters, exact rational wrappers, independent Rust fixture checks and direct Lean/Rust agreement. Source custody and actual axiom dependencies are recorded beside the derivation. The [Atlas](atlas.md) and [claim ledger](atlas_claim_ledger.md) include this bounded slice. No LGGR publication, historical evidence or source file was changed or deleted.

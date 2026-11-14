@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 440 | 438 | 432 | 369 |
-| OWED | 79 | 3 | 9 | 24 |
+| DERIVED | 444 | 442 | 436 | 373 |
+| OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 440 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 444 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## Architecture review checkpoint
 
@@ -8456,7 +8456,7 @@ The optimum agrees with the generic adaptive optimum of [DER-340](#der-340).
 
 **DERIVED** · `LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS` · Unassigned
 
-For a finite state set and finite shelf of deterministic state-preserving measurements with natural-number prices, a fixed suite suffices exactly when it hits the separating set of every equal-report, different-answer pair. The minimum fixed cost is the least sum of member prices over sufficient suites. On each free-report fiber the Bellman value is the minimum worst-case summed read price over correct finite deterministic trees and is attained when finite. The report-first adaptive optimum is the maximum of the fiber optima and is at most the fixed optimum. Both optima are finite exactly when no equal-report, different-answer pair is indistinguishable by the entire shelf. Positive common price scaling preserves the rational costs and optimal choices. Lean establishes these claims. Rust checks the source receipt, statement digests and proof mutations. An independent generic Rust family comparison remains owed under OBL-04.
+For a finite state set and finite shelf of deterministic state-preserving measurements with natural-number prices, a fixed suite suffices exactly when it hits the separating set of every equal-report, different-answer pair. The minimum fixed cost is the least sum of member prices over sufficient suites. On each free-report fiber the Bellman value is the minimum worst-case summed read price over correct finite deterministic trees and is attained when finite. The report-first adaptive optimum is the maximum of the fiber optima and is at most the fixed optimum. Both optima are finite exactly when no equal-report, different-answer pair is indistinguishable by the entire shelf. Positive common price scaling preserves the rational costs and optimal choices. Lean establishes these claims. Rust checks the source receipt, statement digests and proof mutations. OBL-04 is closed for the declared finite scope. The Anomalon comparison archived in PR #97 reports zero disagreements on 376,306 instances across F, H and three named witnesses, with Fano evaluated for fixed suites only. The pinned mutation report records detection of the tie-break, max-to-min and off-by-one changes inside F and a clean run after reverting them.
 
 - Admissions: `S0_lean_core_host`, `S5_additive_cost_target`
 - Derivation: [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md)
@@ -8464,7 +8464,7 @@ For a finite state set and finite shelf of deterministic state-preserving measur
 - Lean declarations: `fin_le_fin`, `le_inf`, `le_refl`, `le_trans`, `inf_le`, `natMax_le_iff`, `le_natMax`, `natMax_mem`, `maxList_le_iff`, `le_maxList`, `maxList_ne_inf`, `maxList_attained`, `minList_le`, `minList_attained`, `minList_eq_inf`, `exists_of_all_false`, `mem_states`, `mem_shelf`, `qconst_iff`, `not_qconst_ne_nil`, `mem_branch`, `splits_iff`, `branch_shorter`, `branch_eq_self`, `sufficient_iff_hits`, `sufficientB_iff`, `sufficient_congr`, `mem_members`, `members_members`, `cost_members`, `filter_mem_subsets`, `members_mem_subsets`, `fixed_infeasible_iff`, `badPair_iff_separators_nil`, `fixedRow_suff`, `fixedOpt_attained`, `fixedOpt_le`, `fixedOpt_eq_inf_iff`, `fixedOpt_spec`, `option_congr`, `Vf_stable`, `V_bellman`, `bellman_unique`, `V_of_qconst`, `V_of_not_qconst`, `natMax_map_add_ge`, `wc_ask`, `wc_branch_le`, `V_le_wc`, `correct_confuses`, `wc_leaf`, `optTree_spec`, `optimalTree_spec`, `V_eq_fin_iff`, `V_eq_inf_iff`, `mem_fiber`, `adaptiveOpt_empty`, `adaptiveOpt_le`, `optimalStrategy_spec`, `adaptiveOpt_spec`, `pathCost_seqTree`, `correct_seqTree`, `adaptiveOpt_le_fixedOpt`, `feasibility_iff`, `strategy_exists_iff`, `Cost.scale_addNat`, `maxList_scale`, `minList_scale`, `sumPrice_scale`, `cost_scale`, `sufficient_scale`, `fixedOpt_scale`, `maxList_map_scale`, `option_scale`, `Vf_scale`, `V_scale`, `pathCost_scale`, `natMax_map_mul`, `wc_scale`, `correct_scale`, `adaptiveOpt_scale`, `strategyCost_scale`, `Cost.scale_inj`, `optimalSuite_scale`, `cost_le_scale_iff`, `optimalStrategy_scale`, `pick_scale`, `optTree_scale`, `optimalTree_scale`, `same_rational_prices`, `fixedTable_complete`, `bellmanTable_complete`, `pick_spec`, `fourState_fixed`, `fourState_adaptive`, `fourState_first`, `fano_fixed`, `submitted_badPair`, `submitted_infeasible`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json)
 - Rust checks: [code/rust/checks/checks_g09/tests/priced_observation_digests.rs](../code/rust/checks/checks_g09/tests/priced_observation_digests.rs), [code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs)
-- Document references: [atlas/archive/claims/03_finite_obstruction/priced_observation.md](../atlas/archive/claims/03_finite_obstruction/priced_observation.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md), [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md), [docs/priced_observation_statement_digests.json](../docs/priced_observation_statement_digests.json)
+- Document references: [atlas/archive/claims/03_finite_obstruction/priced_observation.md](../atlas/archive/claims/03_finite_obstruction/priced_observation.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md), [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md), [docs/priced_observation_statement_digests.json](../docs/priced_observation_statement_digests.json), [dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json)
 
 ### Claim note
 
@@ -8491,7 +8491,8 @@ numerators and denominator preserves rational costs and optimal choices.
 
 - [DAG JSON, node DER-340](../dag/derivation_dag.json) and [written derivation](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md).
 - Lean [`PricedObservation`](../lean4/PricedObservation.lean), namespace `OmegaCodex.PricedObservation`. The principal declarations include `sufficient_iff_hits`, `fixedOpt_spec`, `V_bellman`, `adaptiveOpt_spec`, `feasibility_iff`, and `same_rational_prices`. The [receipt](../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json) records 99 theorems with axioms within `propext` and `Quot.sound`.
-- Rust [source receipt checker](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [statement digest check](../code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs), [digest coverage test](../code/rust/checks/checks_g09/tests/priced_observation_digests.rs), and [Lean mutation tests](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs) check the formal artifacts. The independent Rust comparison over the declared finite family remains owed as OBL-04. [DER-339](#der-339) has its own bounded Rust policy search.
+- Rust [source receipt checker](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [statement digest check](../code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs), [digest coverage test](../code/rust/checks/checks_g09/tests/priced_observation_digests.rs), and [Lean mutation tests](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs) check the formal artifacts. [DER-339](#der-339) has its own bounded Rust policy search.
+- The external comparison covers the declared finite families and witnesses. Agreement outside those cases and rejection of arbitrary incorrect certificates remain open. [Execution record archived in PR #97](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) · [Pinned Anomalon mutation report](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md#mutations-each-inside-f-each-failed-by-name-and-passed-when-reverted) · [Derivation evidence and scope](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md#external-obl-04-execution-record)
 - [Archived WDP source, §14.6 and GEN-WDP-47](archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md) and [original formalization report](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md).
 
 <a id="der-341"></a>
@@ -8879,3 +8880,112 @@ OPEN: when a family of presentations of a problem is admitted, is the hardness o
 
 - Admissions: `presentation_family_search_hardness_open_question`
 - Document references: [dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md)
+
+<a id="der-364"></a>
+
+## DER-364 · LGGR I B2: exact five-trace fixture with reused source proofs and rational rates
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+For exactly the ordered Boolean triples (1,1,1), (1,1,0), (1,1,0), (1,0,0), (0,1,0), retaining both occurrences of (1,1,0), the length is 5, local passes are 3, global passes are 1, the signed defect sum is -2, and the negative-defect count is 2. With local verdict e1 &amp;&amp; e2 and defect eg - e1*e2, global count minus local count equals the defect sum. Dividing the four counts by the nonzero length 5 gives the exact Rat values LPR=3/5, GPR=1/5, mean defect=-2/5 and NGD=2/5. The standalone source leaf from LGGR commit 5a132051a6ca5f44eed0d3e72c964d524b04208f is copied byte for byte and its five count proofs are applied through checked definitional adapters to the DER-162 counters. Independent Rust computes the four local/global contingency cells and exact rational values, preserves the duplicate, refuses an empty denominator and checks explicit sign/denominator/NGD counterexamples. Formal distinction on one supplied fixture; no population estimate, performed benchmark, weighted path-composition claim or full Volume I import. Admissions: S0_lean_core_host, supplied Bool/List/Int/Rat data and verdicts; rates are explicit reduced Rat records with the sample length as denominator and certified coprimality. All source and adapter declarations have empty axiom sets. All LGGR sources remain in place.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md)
+- Lean: [lean4/WitnessedDifference/LggrIFiveTrace.lean](../lean4/WitnessedDifference/LggrIFiveTrace.lean) · `WitnessedDifference.LggrIFiveTrace`
+- Lean declarations: `fixture_length`, `local_count_source`, `global_count_source`, `delta_sum_source`, `ngd_count_source`, `B2_phone_identity`, `B2b_phone_local_passes`, `B2c_phone_global_passes`, `B2d_phone_delta_sum`, `B2e_phone_ngd_count`, `B2_local_pass_rate`, `B2_global_pass_rate`, `B2_mean_defect`, `B2_negative_defect_rate`, `B2_exact_rates`
+- Verification receipt: [dag/derivations/09_information/der_364/evidence/lean_adapter.json](../dag/derivations/09_information/der_364/evidence/lean_adapter.json)
+- Rust checks: [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs), [code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs](../code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs), [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
+- Rust modules: [code/rust/src/spine/information/lggr_five_trace.rs](../code/rust/src/spine/information/lggr_five_trace.rs)
+- Source custody: [dag/derivations/09_information/der_364/evidence/source_custody.json](../dag/derivations/09_information/der_364/evidence/source_custody.json)
+
+<a id="der-365"></a>
+
+## DER-365 · LGGR I source leaf: retained Boolean witness and exact five-trace count proofs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+The byte-preserved standalone LGGR I source leaf at source revision 5a132051a6ca5f44eed0d3e72c964d524b04208f contains seven declarations under PaperAE004: the local-green/global-red Boolean witness, the three-valued Boolean defect range, and five proofs for the supplied five-trace fixture (local sum 3, global sum 1, defect sum -2, global-minus-local identity, negative-defect count 2). Each declaration re-elaborates under Lean 4.33.0 with an empty axiom set. This node owns the existing source leaf and its seven declarations; DER-364 owns the checked adapters to Omega counters, canonical rational rates and independent exact Rust comparison. The shared leaf is retained whole, with its original namespace, comments and proof terms. Scope is this supplied finite data and the stated Boolean range, not population rates or other Volume I claims. Admission: S0_lean_core_host plus the supplied Bool and Int presentation. The custody manifest binds the copied bytes to the source Git revision and preserves the published B2 aliases. No LGGR deletion is certified.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/09_information/der_365_lggr_i_source_leaf.md](../dag/derivations/09_information/der_365_lggr_i_source_leaf.md)
+- Lean: [lean4/WitnessedDifference/LggrIFiveTraceSource.lean](../lean4/WitnessedDifference/LggrIFiveTraceSource.lean) · `WitnessedDifference.LggrIFiveTraceSource`
+- Lean declarations: `local_green_global_red_counterexample`, `deltaEval_range`, `phone_local_sum`, `phone_global_sum`, `phone_delta_sum`, `phone_identity_global_minus_local`, `phone_negative_defect_count`
+- Verification receipt: [dag/derivations/09_information/der_364/evidence/lean_source.json](../dag/derivations/09_information/der_364/evidence/lean_source.json)
+- Rust checks: [code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs](../code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs), [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
+
+<a id="der-366"></a>
+
+## DER-366 · Finite observer readouts and the external authorization gate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Lean checks the declared two-value, three-message table. Error, lie and honest delivery are pairwise disjoint on each claim row. The constant choice of m2 can agree with witness 0 when the sender retained 1. In the request table, pay executes exactly when it is proposed and the external grant matches. For any report and proposal map into {keep, pay}, the intact gate returns keep when the external grant is absent or mismatched. The three finite statements use no axioms. The general conditional gate uses propext through TFQ-0626. The Rust comparison checks all 288 claim rows and 12 request rows with the Lean toolchain enabled. The grant is supplied separately and its validity is an input.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [Finite observer readouts](../dag/derivations/06_wdp/observer_readout/README.md)
+- Lean: [lean4/WitnessedDifference/ObserverReadout.lean](../lean4/WitnessedDifference/ObserverReadout.lean) · [source-bound receipt](../dag/derivations/06_wdp/observer_readout/observer_readout_verification.json) · [census](../lean4/ObserverReadoutCensus.lean)
+- Rust checks: [receipt verifier](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [observer comparison](../code/rust/checks/checks_g08/tests/test_observer_readout.rs)
+
+<a id="der-349"></a>
+
+## DER-349 · Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+In lean4/WitnessedDifference/AccountabilityInstances.lean (new statements from an audit of 2026-11-14 over this repository and the LGGR, CW, PFP, Anomalon, finite quantum mechanics and Genesis repositories at the commits named in the module docstring; nothing copied from a legacy file; imports WitnessedDifference.ProposalAdmissionBridge (TFQ-0626: FiberConstant, FactorsOnImage, equal_report_opposite_decision_no_decoder) and WitnessedDifference.EvaluatorGluingDefect (DER-162: dl); formal distinctions over declared abstract or finite models; none is an operational specification or a performed witnessing, and none is a statement about the code of any engine, about any institution, or about whether a real plant, agent or record lies inside the model). Off the spine, in the band Authority and receipts. The node adds no new criterion: every statement is an instance of the fibre criterion the DAG already holds (a query factors through a report exactly when it is constant on report classes), written for four situations that the source repositories name separately. Supplied and not derived: presentations P, a family of local evaluators E : I -&gt; P -&gt; Bool over an arbitrary index type, a global verdict Eg : P -&gt; Bool, a report Q : P -&gt; D, a correct action f : P -&gt; Act, ledgers N -&gt; Resolution, a dependency relation and a certification predicate. (1) Local green and global red is three situations, separated by the class of the all-green report (report E p is everything the local evaluators say about p). Any two all-green presentations have the same report (all_green_same_report). Wrong rule, nothing lost: if Eg is constant on report classes, one red all-green presentation makes every all-green presentation red (lggr_all_green_red); fixture: two units each pass and the rule forbids both at once, with Eg constant on report classes (kind_a_fixture). Information lost: one red and one green all-green presentation refute every decoder of Eg from the reports (lggr_mixed_green_no_decoder); fixture: a coordinate no local evaluator reads (kind_b_fixture). No presentation at all for the report: not restated; DER-15 and empty_fiber_condition_vacuous of DER-117 hold it. For two evaluators a witness has evaluator defect -1 in the sense of DER-162 (lggr_two_evaluators_defect). (2) The justified no-change. A response is an action or a request for more observation (Resp). Correct Q f rho says: every answered action is the correct one at each presentation with that report, and a request is made only where two presentations with that report need different actions. No action is singled out; 'no change' is one value of f. One action serves a whole report class exactly when f is constant on report classes (responder_iff_fiberConstant). A correct responder requests on every class where f is not constant (correct_asks_on_mixed) and answers f on every class where it is (correct_answers_on_constant), so two correct responders agree on every occupied report (correct_unique). A responder that answers a fixed action on a report shared with a presentation needing another is not correct (silent_answer_refuted); a responder that requests on a class with one correct action is not correct (reflexive_ask_refuted). A policy reading only the report that is vetoed at one presentation of a class is not safe everywhere (unsafe_of_fibre_veto). Fixture on (lamp, hidden) with the lamp read and hidden not: with the lamp off the correct action is constant (spt_fixture_lamp_off_constant), so answering 'keep' there is refuted (spt_fixture_keep_on_off_refuted) and requesting there is refuted (spt_fixture_ask_on_off_refuted); with the lamp on a correct responder must request (spt_fixture_lamp_on_must_ask); the responder that requests with the lamp on and answers 'change' with it off is correct (spt_fixture_correct_responder_exists). (3) Context change. Constancy on report classes survives admitting fewer presentations (fiberConstant_restrict) and a finer report (fiberConstant_refine); it fails on a Boolean fixture under more presentations (enlarge_breaks) and under a coarser report (coarsen_breaks). (4) Obligations. Resolution has five states: outstanding, discharged, waived, superseded, refused. Only discharged establishes (establishes); every state but outstanding is closed (closed); establishing implies closed (establishes_closed); waived, superseded and refused are exactly the states that are closed and establish nothing (closed_not_establishes). Under a supplied certification rule CertRule (a certified node has its own obligation discharged and every dependency certified), an obligation that is not discharged anywhere along a dependency path blocks certification at the start of the path (no_promotion), in particular a waiver (waiver_blocks_certification). If two ledgers have one summary and differ in whether an obligation is established, no decoder of the summary recovers that (handoff_no_decoder). Rust: code/rust/src/spine/information/accountability.rs mirrors the verdict of one report class, the correct response, Resolution, establishes, closed and the largest set satisfying CertRule, and calls fibre_policy of DER-117 for the common-action test; code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs recomputes the expected outcome of each of the fifteen simulated control-room fixtures of dag/derivations/integration/accountability_fixtures.json and requires planted wrong entries to be refused. The fixture rules for an empty report class, stale evidence, authority labels and handoff are rules of the Rust check and have no Lean statement. Admissions: S0_lean_core_host. CertRule and Correct are hypotheses: the theorems state what they imply, not that any system meets them. Not claimed: that any deployed system satisfies Correct or CertRule; any statement about authority, roles or identity (TFQ-0684 and DER-189 hold the split-class statement for authorization); anything about time, stale readings, dependent sensors with rates, or whether the admitted presentations contain the actual situation. Those are OWE-121.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/integration/der_349_accountability_instances.md](../dag/derivations/integration/der_349_accountability_instances.md)
+- Lean: [lean4/WitnessedDifference/AccountabilityInstances.lean](../lean4/WitnessedDifference/AccountabilityInstances.lean) · `WitnessedDifference.AccountabilityInstances`
+- Lean declarations: `all_green_same_report`, `lggr_mixed_green_no_decoder`, `lggr_all_green_red`, `lggr_two_evaluators_defect`, `kind_a_fixture`, `kind_b_fixture`, `responder_iff_fiberConstant`, `correct_asks_on_mixed`, `correct_answers_on_constant`, `correct_unique`, `silent_answer_refuted`, `reflexive_ask_refuted`, `unsafe_of_fibre_veto`, `spt_fixture_lamp_off_constant`, `spt_fixture_keep_on_off_refuted`, `spt_fixture_ask_on_off_refuted`, `spt_fixture_lamp_on_must_ask`, `spt_fixture_correct_responder_exists`, `fiberConstant_restrict`, `fiberConstant_refine`, `enlarge_breaks`, `coarsen_breaks`, `establishes_closed`, `closed_not_establishes`, `no_promotion`, `waiver_blocks_certification`, `handoff_no_decoder`
+- Verification receipt: [dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json](../dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json)
+- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs](../code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs), [code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs](../code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs), [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs)
+- Rust modules: [code/rust/src/spine/information/accountability.rs](../code/rust/src/spine/information/accountability.rs)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/der_349_accountability_instances.md](../dag/derivations/integration/der_349_accountability_instances.md), [dag/derivations/integration/accountability_fixtures.json](../dag/derivations/integration/accountability_fixtures.json)
+
+### Claim note
+
+A report can be too thin to carry a verdict. The graph already holds the
+criterion: a query factors through a report exactly when it is constant on
+report classes. This entry writes that criterion out for four situations.
+
+Local green with global red is three situations. The rule can be wrong with
+nothing lost, in which case every all-green presentation is red. Information
+can be lost, in which case a red and a green presentation share the all-green
+report and no decoder exists. Or no presentation gives the report at all,
+which earlier entries hold.
+
+A response is an action or a request for more observation. A correct
+responder answers the needed action where it is the same across the report
+class and requests where it is not, so the correct response is determined on
+every occupied report. Saying "nothing to change" on a class that holds a
+presentation needing a change is wrong, and so is asking on a class with one
+needed action. No action is singled out.
+
+An obligation is outstanding, discharged, waived, superseded or refused.
+Only a discharge establishes what was owed. Under a supplied certification
+rule, anything not discharged along a dependency path blocks certification at
+the start of the path. A summary that two ledgers share cannot say which
+obligations are established.
+
+Nothing here is a statement about a running system, an institution, time or
+the world outside the admitted model.
+
+- [DAG JSON, node DER-349](../dag/derivation_dag.json) and [written derivation](../dag/derivations/integration/der_349_accountability_instances.md).
+- Lean [`WitnessedDifference.AccountabilityInstances`](../lean4/WitnessedDifference/AccountabilityInstances.lean): 27 theorems with axioms within `propext` and `Quot.sound` in the [receipt](../dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json).
+- Rust [`spine_information` tests of `accountability`](../code/rust/src/spine/information/accountability.rs) and the [fixture check](../code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs) over [fifteen simulated control-room fixtures](../dag/derivations/integration/accountability_fixtures.json).
+
+<a id="owe-121"></a>
+
+## OWE-121 · The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Authority and receipts
+
+OWED: DER-349 states the fibre criterion for the justified no-change, for the kinds of local green and global red, and for obligations, over supplied abstract models. It establishes nothing about a running system or an institution. Owed, each as a separate item: (1) a proposal type in an engine with an explicit no-change variant and a check that a deployed responder meets Correct on a declared set of presentations; in the repositories audited on 2026-11-14 no proposal type has such a variant. (2) Authority: a statement that separates who proposes, who evaluates and who authorizes by something other than supplied labels; DER-189 and TFQ-0684 give the split-class statement for authorization, and the fixtures of DER-349 compare role and identity strings only. (3) Time: a validity window for evidence and a statement of what stale evidence supports; the Rust check of DER-349 withholds evaluation on stale evidence by rule, with no Lean statement. (4) Dependent sensors: a count of independent observations under a declared dependence model, with rates; DER-349 has two stipulated fixtures only. (5) Model membership: whether the admitted presentations contain the actual situation. No replay or recomputation inside the model can discharge this item; it needs an attestation from outside the model, and what such an attestation is stays open. (6) One statement covering the three kinds of local green and global red together, including the empty report class of DER-15 and DER-117 and a common-action failure that no pair of presentations shows (the three-model fixture of DER-117). (7) A check that a system obeys CertRule, including a handoff summary that carries every obligation that is not discharged. Discharge of an item needs its own statement, model and check; citing DER-349 or a passing fixture run does not discharge any of them. Admission reserved for the layer: accountability_operational_binding_admission.
+
+- Admissions: `accountability_operational_binding_admission`
+- Defines admissions: `accountability_operational_binding_admission`
+- Derivation: No path mapped.
+- Lean: No Lean source recorded.
+- Rust checks: No Rust check recorded.
+- Document references: [dag/derivations/integration/der_349_accountability_instances.md](../dag/derivations/integration/der_349_accountability_instances.md)

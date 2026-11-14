@@ -1,0 +1,115 @@
+{
+  "schema": "omega_codex.lggr_b2_validation/1",
+  "recorded_at": "2026-11-14T03:45:16.470Z",
+  "scope": "B2 exact supplied five-row fixture and the whole retained source leaf. No full Volume I migration, empirical claim, or LGGR deletion is certified.",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "implementation_commit": "d7c2964ef936a5a4d3e03c2bc0e0de2010e8cb5c",
+  "integrated_remote_main": "c4e436bbd2b594bb2ff5d3256e6443208210f03e",
+  "integration_commit": "fc653e6c3c68447e44b87a4b66e92c60b18aa977",
+  "toolchains": {
+    "lean": "leanprover/lean4:v4.33.0",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  },
+  "evidence": {
+    "source_custody": "source_custody.json",
+    "source_census": "lean_source.json",
+    "adapter_census": "lean_adapter.json",
+    "full_types": "theorem_types.txt",
+    "comparison": "b2_comparison.tsv",
+    "mutation_execution": "../../../../../docs/gated_execution_receipts/test_lggr_five_trace.json"
+  },
+  "results": {
+    "source_proof_declarations": 7,
+    "adapter_declarations": 15,
+    "all_22_axiom_sets_empty": true,
+    "independent_rust_tests": {
+      "passed": 5,
+      "failed": 0,
+      "ignored": 0,
+      "real_lean_comparison_enabled": true
+    },
+    "lean_mutation_suite": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "original_compiled": true,
+      "false_variants_rejected": 7
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 388
+    },
+    "rust_workspace_build": {
+      "exit_code": 0
+    },
+    "dag_validation": {
+      "exit_code": 0,
+      "nodes": 531,
+      "edges": 1668,
+      "modules": 325,
+      "theorems": 9449
+    },
+    "dag_tests": {
+      "passed": 22
+    },
+    "scope_count_tests": {
+      "passed": 5
+    },
+    "autop_s1_required_gate": {
+      "passed": 15,
+      "explicit_lean_comparison": true
+    },
+    "fisher_test_compilation": {
+      "exit_code": 0
+    },
+    "tripartite_audit": {
+      "exit_code": 0,
+      "b2_nodes": [
+        "DER-364",
+        "DER-365"
+      ],
+      "registry_classification": "PERFECTED",
+      "classification_scope": "Registered proof, Rust, prose and execution facets only; no independent review or global completeness claim."
+    },
+    "tripartite_regressions": {
+      "passed": 6
+    },
+    "paper_audit_and_catalog_tests": {
+      "passed": 9
+    },
+    "kernel_receipt_refresh": {
+      "debug_passed": 9,
+      "release_passed": 9,
+      "receipt": "../../../../../docs/rust_kernels_verification.json",
+      "historical_receipt_preserved": true
+    },
+    "catalog_regressions": {
+      "passed": 13
+    },
+    "atlas_receipts": {
+      "exit_code": 0,
+      "nodes": 531
+    }
+  },
+  "commands": [
+    "lake build",
+    "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+    "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information b2_ -- --include-ignored",
+    "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 --bin gated_execution -- record code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+    "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+    "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+    "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+    "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+    "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g04 --bin generate_tripartite_correspondence_audit",
+    "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --bin generate_test_gap_catalog"
+  ],
+  "limits": [
+    "The local-gate launcher was unavailable; applicable required gate commands were executed directly. Hosted Actions are not used by this repository.",
+    "build_dag --check reports existing builder drift (50 existing-node changes); CONTRIBUTING.md says the builder is stale. The canonical DAG validator and graph regressions pass. No bare builder rewrite was performed.",
+    "The complete Rust workspace was built; the entire workspace test suite was not run. Named relevant targets and required path gates were executed.",
+    "Author review notes use the catalog legacy two-perspective schema; no independent second review is asserted.",
+    "The shared source leaf includes two B1 declarations for byte preservation; B2 is the authorized reconstructed fixture.",
+    "Remote branch verification and merge into main are separate steps; this local record does not attest either."
+  ],
+  "lggr_deletion_eligible": false
+}

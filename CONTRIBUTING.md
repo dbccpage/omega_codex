@@ -28,7 +28,7 @@ The source-bound receipt in `dag/derivations/01_pregenesis/lean_receipts/primiti
 
 ## Local commands
 
-Per-PR gate: run `local-gate run` (see `scripts/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. Other deeper execution checks are opt-in.
+Per-PR gate: run `local-gate run` (see `scripts/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/autop_s2/README.md). Other deeper execution checks are opt-in.
 
 From the repository root, with Lean/Elan available:
 
@@ -156,5 +156,7 @@ receipt, a statement-digest table and a statement-mutation test. Run
 `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --bin priced_observation_digests -- --check` and, with
 `OMEGA_TEST_LEAN_MUTATIONS=1`,
 `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_priced_observation_mutations`.
-It does not authorize OBL-04 (the Rust comparison over the declared family) or the
-report-monotonicity, LP-bound and approximate-decoding parts it lists as not attempted.
+The Lean slice records the OBL-03 work. The
+[DER-340 correspondence record](dag/derivations/03_finite_obstruction/der_340_priced_observation.md#external-obl-04-execution-record)
+records the separate OBL-04 closure for the declared finite scope.
+Report monotonicity, the LP bound and approximate decoding are outside both closures.

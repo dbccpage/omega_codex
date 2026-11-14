@@ -911,6 +911,8 @@ Obstructions of the triangle kind recur. On a three-window cover, presentation d
 
 Gluing can also be measured after the fact. For a triple of Boolean verdicts $(e_1, e_2, e_g)$ with defect $\delta = e_g - e_1 e_2$, $\delta \in \{-1, 0, 1\}$ and exactly one of three defect classes holds; on a list, global passes minus local passes equals the defect sum [DER-162]. The node's minimum: the task is to key the (local, global) classes exactly, the comparison class is keys into Bool, $\mathrm{Fin}\ 3$ and $\mathrm{Fin}\ 4$, the cost measure is the number of key values; 2 do not suffice, 3 do not suffice, 4 do [DER-162]. The node gives this no organisational reading.
 
+The exact five-trace fixture in LGGR Volume I B2 is carried with its original Lean count proofs [DER-365] and checked adapters [DER-364]. Its ordered rows include two separate occurrences of (1,1,0). They give local and global pass rates 3/5 and 1/5, mean defect -2/5, and NGD 2/5. An independent Rust contingency-table calculation agrees with executable Lean output. These are fixed-sample fractions, not empirical estimates. Every reused source proof and adapter, including the canonical rational fractions, has an empty axiom set. See [the derivation and custody evidence](../dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md). The rest of Volume I and every LGGR file remain in place.
+
 ### Histories that commute
 
 A last group concerns identity of histories: when two orders of the same events present the same outcome. Guarded history coherence holds across parallel path comparisons, with exact boundary annihilation on coherent 2-cells and a positive defect lower bound whenever parallel guarded histories disagree on a declared cochain functional [DER-42]; its swap invariance is the canonical chapter node [TFQ-0640]. For supplied read and write footprints that are disjoint in the Bernstein sense, respected by the operations, the two operations commute, and this discharges the commutation hypothesis of the guarded swap. Yet on a two-point system two schedules reach the same datum and record different tapes (`square_on_the_outcome`, `square_fails_on_the_tape`) [DER-128]. Sameness of outcome is not sameness of record.
@@ -1192,6 +1194,8 @@ On the square with two triangular faces sharing a chord, supply five edge bits a
 Hide the chord and keep the visible bits and mask fixed. When both hidden completions are feasible, a report permits a decoder to return a minimum repair exactly when it separates them. Either full face parity or the chord bit separates them, even on pairs for which the minimum cost agrees [DER-338]. Give each of those three reads a price. Among deterministic read trees that return a minimum edit for both completions, the minimum worst-case read cost is the cheapest of the three prices [DER-339].
 
 For a general finite state set with free reports, required answers, and deterministic measurements that leave the state unchanged, a fixed suite must separate every pair with equal reports and different answers. An adaptive strategy can choose its next read from the results so far. The Bellman recursion gives the minimum worst-case sum of prices among decision trees on each report fiber, with the same feasibility condition as for fixed suites [DER-340].
+
+OBL-04 is closed for the declared finite scope. Anomalon's Lean evaluator and Rust solver agreed on all 376,306 declared instances, including all 368,464 in family F. The Fano witness covers fixed suites only. The tie-break, max-to-min, and off-by-one mutations each failed the comparison, and the restored solver passed [DER-340]. [Execution record archived in PR #97](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json) · [Pinned Anomalon mutation report](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md#mutations-each-inside-f-each-failed-by-name-and-passed-when-reverted)
 
 ### Certificates: how a minimum is witnessed
 
@@ -1507,6 +1511,8 @@ $$ \rho(x) = \rho(y) \;\Longrightarrow\; v(x) = v(y), $$
 
 so one fiber with two validity values blocks every report-only decision (`split_fiber_blocks_total_authorization`), while the identity report decides every validity. For a terminalizer into three values, authorized, rejected and unresolved, the acceptance bit decides validity if and only if the terminalizer is acceptance-sound and acceptance-complete (`acceptance_bit_decides_iff`). Under a supplied premise that no total decider exists in a declared class, no terminalizer whose acceptance bit lies in that class is acceptance-sound, rejection-sound and closed at once, and countermodels on Bool show that each of the five hypotheses is needed [DER-189]. The premise is an input. The node says in terms that no Rice or halting theorem is used and that no minimum is claimed. It also records that site labels play no part: report-only authorization does not read them, so separation of sites is neither needed nor sufficient in the toy model, by definition. Over the zero-equivalence kernel of rung 2 [DER-05], a decision reading only the residual class exists if and only if validity is constant on its classes (`pd_quotient_decision_exists_iff`) [DER-189].
 
+The finite observer table checks which claim labels can coexist and gives an indifferent policy that agrees with the witness. An intact payment gate requires its external grant for every proposal [DER-366]. The [observer derivation](../dag/derivations/06_wdp/observer_readout/README.md) records the Lean declarations and the 300 rows compared with Rust.
+
 #### Machines, codes and replay binding
 
 The extension to machines is an operational specification with finite obstructions, and it disclaims Turing completeness, any halting or Rice statement and any P versus NP statement [DER-190]. A direct machine with a declared halt state halts in one step exactly when its configuration is in that state. A machine encoded as a halt token followed by one five-token frame per rule decodes back to itself, so the encoder is injective, with length
@@ -1524,6 +1530,20 @@ Four canonical-chapter nodes say the same thing at the level of receipts. Observ
 The policy node is a formal distinction, and its words knows, authorization, determination and truth are labels for definitions [DER-123]. The response policy asserts a claim if and only if the family knows it, and otherwise demurs with a retained residual list; a demurral carries a pair of data with equal signatures and unequal claim (`demur_carries_witness`). Under the named admission ScopedSound, which is a hypothesis on the rule, no rule authorizes a claim with a residual. On a nonempty carrier the rule `knowsB` authorizes two constant claims that agree nowhere (`authorization_not_correctness`), and every family knows two claims that agree nowhere (`determination_not_truth`). For pair claims, sameness is never supported and apartness is never refuted, and sameness survives all extensions if and only if $x = y$ (`same_survives_iff_eq`). No minimum is claimed, and any derivation of ScopedSound is listed as open [DER-123].
 
 The last entry concerns games: a belief game quotient over declared finite carriers, with the transport theorems `reach_transport` and `budget_transport` [TFQ-0653].
+
+#### No change, and what is owed
+
+One entry writes the fibre criterion out for four situations that the governance repositories name separately, and adds no criterion of its own [DER-349]. Local green with global red is three situations: a wrong rule with nothing lost, where one red all-green presentation makes every all-green presentation red (`lggr_all_green_red`); lost information, where a red and a green presentation share the all-green report and no decoder exists (`lggr_mixed_green_no_decoder`); and a report that no presentation gives, which earlier nodes hold [DER-15, DER-117].
+
+A response is an action or a request for more observation. With $Q$ the report and $f$ the needed action, a responder $\rho$ is correct when
+
+$$ \rho(Q(p)) = \mathrm{act}(a) \Rightarrow a = f(p), \qquad \rho(Q(p)) = \mathrm{ask} \Rightarrow \exists q,\; Q(q) = Q(p) \wedge f(q) \ne f(p). $$
+
+A correct responder answers $f$ where it is constant on the report class and asks where it is not, so two correct responders agree on every occupied report (`correct_unique`). Saying "nothing to change" on a class that holds a presentation needing a change is refuted, and so is asking on a class with one needed action (`silent_answer_refuted`, `reflexive_ask_refuted`). No action is singled out: no change is one value of $f$.
+
+An obligation is outstanding, discharged, waived, superseded or refused, and only a discharge establishes what was owed. Under a supplied certification rule, an obligation that is not discharged anywhere along a dependency path blocks certification at the start of the path (`no_promotion`). Two ledgers with one summary that differ in what is established refute every decoder of that from the summary (`handoff_no_decoder`). Fifteen simulated control-room fixtures are recomputed in Rust, with planted errors refused; their rules for an empty report class, stale evidence, authority labels and handoff have no Lean statement [DER-349].
+
+The statements are over supplied models. A proposal type with a no-change variant in a running engine, authority beyond supplied labels, time and stale evidence, dependent sensors, and whether the admitted model contains the actual situation are owed, and the last cannot be discharged by replay inside the model [OWE-121].
 
 ### Outside models and analysis
 
@@ -1567,7 +1587,7 @@ Nothing in these bands is forced in the spine's sense, because none of them is a
 
 Admitted throughout is the host [OWE-01]. The ledger band also uses the cost, retention, multiplicity, family and dynamics admissions [OWE-03, OWE-04]. The governance band supplies its no-decider premise and the ScopedSound hypothesis as inputs [DER-189, DER-123]. The analysis band admits the reading of integer statements as rational ones and treats continuum numbers as host values [DER-194, DER-179].
 
-Missing are two named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The spine counts 18 derived and 1 owed in the ledger band, 10 derived and none owed in the governance band, and 7 derived and 1 owed in the analysis band.
+Missing are three named debts. The bridge from the prose world to the legacy represented world is open, with four residual admissions listed [OWE-12]. The regularity constants behind every defect carrier and extrapolation are declared, not derived [OWE-50]. The operational and institutional layer of the accountability instances is open in every item [OWE-121]. The spine counts 18 derived and 1 owed in the ledger band, 12 derived and 1 owed in the governance band, and 7 derived and 1 owed in the analysis band.
 
 ### Where these bands touch the ladder
 
@@ -2141,6 +2161,11 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [OWE-120 · The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation](atlas_claim_ledger.md#owe-120) | OWED | Succession | Yes |
 | [DER-363 · Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point](atlas_claim_ledger.md#der-363) | DERIVED | Own language | Yes |
 | [OWE-119 · Hardness of the search over an admitted family of presentations against the unpresented problem: open](atlas_claim_ledger.md#owe-119) | OWED | Own language | Yes |
+| [DER-364 · LGGR I B2: exact five-trace fixture with reused source proofs and rational rates](atlas_claim_ledger.md#der-364) | DERIVED | Information | Yes |
+| [DER-365 · LGGR I source leaf: retained Boolean witness and exact five-trace count proofs](atlas_claim_ledger.md#der-365) | DERIVED | Information | Yes |
+| [DER-366 · Finite observer readouts and the external authorization gate](atlas_claim_ledger.md#der-366) | DERIVED | Authority and receipts | Yes |
+| [DER-349 · Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It](atlas_claim_ledger.md#der-349) | DERIVED | Authority and receipts | Yes |
+| [OWE-121 · The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation](atlas_claim_ledger.md#owe-121) | OWED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

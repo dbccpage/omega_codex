@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "source_repository": "dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "a7b2c3c1a69cd6ae1c8796f8457135af201d3839",
+  "scope": "LGGR I B2 only: ordered five-row fixture, five reused integer/count proofs, rational rate adapters, and independent Rust checks. Complete Volume I package migration is not established.",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223,
+      "source_url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean"
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223,
+      "source_url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean"
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921,
+      "source_url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md"
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519,
+      "source_url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md"
+    },
+    {
+      "source": "LICENSE",
+      "destination": "dag/derivations/09_information/der_364/evidence/SOURCE_LICENSE",
+      "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+      "bytes": 11366,
+      "source_url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/LICENSE"
+    }
+  ],
+  "preserved_passages": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "source_start_line": 35,
+      "source_end_line": 58,
+      "destination": "dag/derivations/09_information/der_364/evidence/published_B2_aliases.lean.txt",
+      "destination_start_line": 1,
+      "destination_end_line": 24,
+      "sha256_lf": "9bebe1566207e4ee17605a1e467d9b4bc7130df26d2d68fb4dffaa04948828fc"
+    }
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "sha256_lf": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_five_trace.rs",
+      "sha256_lf": "d3345648f3d68fb4662d10c8bdcd344951b9dd490e91cb620dd9454c9b8272e4"
+    },
+    {
+      "path": "dag/derivations/09_information/der_364/evidence/FiveTraceOracle.lean",
+      "sha256_lf": "f592cf6ad91c9a4b71f495840830d6def5c8d3632fc70ea421dbeeedad23eb45"
+    },
+    {
+      "path": "dag/derivations/09_information/der_364/evidence/b2_comparison.tsv",
+      "sha256_lf": "3269ea48898256e82b5257a55ef57be47842eb60760d5a860e045b928203028b"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
+      "sha256_lf": "c03d6c58a109407e88e6aaac3834a11f9a1cc868188ce8feec32426386545135"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "proof_reuse": [
+    {
+      "source_declaration": "PaperAE004.phone_identity_global_minus_local",
+      "source_alias": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity",
+      "target_declaration": "WitnessedDifference.LggrIFiveTrace.B2_phone_identity",
+      "method": "Existing proof applied after checked equality between the source scalar and Omega list count."
+    },
+    {
+      "source_declaration": "PaperAE004.phone_local_sum",
+      "source_alias": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes",
+      "target_declaration": "WitnessedDifference.LggrIFiveTrace.B2b_phone_local_passes",
+      "method": "Existing proof applied after checked equality between the source scalar and Omega list count."
+    },
+    {
+      "source_declaration": "PaperAE004.phone_global_sum",
+      "source_alias": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes",
+      "target_declaration": "WitnessedDifference.LggrIFiveTrace.B2c_phone_global_passes",
+      "method": "Existing proof applied after checked equality between the source scalar and Omega list count."
+    },
+    {
+      "source_declaration": "PaperAE004.phone_delta_sum",
+      "source_alias": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum",
+      "target_declaration": "WitnessedDifference.LggrIFiveTrace.B2d_phone_delta_sum",
+      "method": "Existing proof applied after checked equality between the source scalar and Omega list count."
+    },
+    {
+      "source_declaration": "PaperAE004.phone_negative_defect_count",
+      "source_alias": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count",
+      "target_declaration": "WitnessedDifference.LggrIFiveTrace.B2e_phone_ngd_count",
+      "method": "Existing proof applied after checked equality between the source scalar and Omega list count."
+    }
+  ]
+}

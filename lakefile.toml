@@ -191,6 +191,7 @@ roots = [
   "WitnessedDifference.LegacyObserverAdapters",
   "WitnessedDifference.PolicyObserverAdapter",
   "WitnessedDifference.ProposalAdmissionBridge",
+  "WitnessedDifference.ObserverReadout",
   "WitnessedDifference.RefinementFactorization",
   "WitnessedDifference.DistinctImageCompletion",
   "WitnessedDifference.LocalObservationCompletion",
@@ -326,6 +327,8 @@ roots = [
   "WitnessedDifference.RecordDetermination",
   "WitnessedDifference.TseitinParity",
   "WitnessedDifference.EvaluatorGluingDefect",
+  "WitnessedDifference.LggrIFiveTraceSource",
+  "WitnessedDifference.LggrIFiveTrace",
   "WitnessedDifference.CompletionRelativeObstruction",
   "WitnessedDifference.CfNegativeMassFixtures",
   # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.
@@ -389,6 +392,10 @@ roots = [
   # Side branch off Rung 1 (DER-337, OWE-117): the external witness (SelD) tried against the
   # two-point floor and shown unnecessary for it; core only, imports PointedInitiality only.
   "WitnessedDifference.ExternalWitness",
+  # Accountability instances of the fibre criterion (DER-349, OWE-121), off the spine: kinds of
+  # local green and global red, the justified no-change, context change, obligations; core only,
+  # imports ProposalAdmissionBridge and EvaluatorGluingDefect.
+  "WitnessedDifference.AccountabilityInstances",
   # Where action first appears, slices 1 to 3 (DER-343): pairing, additive action and phase on the
   # finite paths of Succession; core only, imports Succession only.
   "WitnessedDifference.PathAction",

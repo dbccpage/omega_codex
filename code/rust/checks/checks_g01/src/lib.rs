@@ -106,8 +106,8 @@ fn is_nonempty_string(v: Option<&Value>) -> bool {
 /// Shape errors of the two tables, one line each; empty when the shape is as documented.
 ///
 /// Checked: both tables have the same ids; every first-adversary entry has exactly the seven
-/// string fields, each non-empty; every second-adversary entry has exactly its ten fields plus
-/// `current_coverage`, with the stated types, non-empty strings, and an `id` equal to its key.
+/// string fields, each non-empty; every second-adversary entry has its ten fields plus
+/// `current_coverage` and optional non-empty `review_provenance`, with an `id` equal to its key.
 pub fn shape_errors(c: &Critiques) -> Vec<String> {
     let mut errs = Vec::new();
     for id in c.adv1.keys().filter(|k| !c.adv2.contains_key(*k)) {
@@ -138,8 +138,15 @@ pub fn shape_errors(c: &Critiques) -> Vec<String> {
             errs.push(format!("{id}: {ADV2_KEY} entry is not an object"));
             continue;
         };
-        if !exact_keys(obj, &adv2_fields) {
-            errs.push(format!("{id}: {ADV2_KEY} entry does not have exactly the eleven fields"));
+        let allowed = if obj.contains_key("review_provenance") {
+            obj.len() == adv2_fields.len() + 1
+                && adv2_fields.iter().all(|field| obj.contains_key(*field))
+                && is_nonempty_string(obj.get("review_provenance"))
+        } else {
+            exact_keys(obj, &adv2_fields)
+        };
+        if !allowed {
+            errs.push(format!("{id}: {ADV2_KEY} entry has invalid fields or review provenance"));
         }
         for f in ADV2_STRING_FIELDS {
             if !is_nonempty_string(obj.get(f)) {

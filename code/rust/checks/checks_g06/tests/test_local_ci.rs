@@ -649,14 +649,14 @@ fn list_of(gate: &[(String, Toml)], key: &str) -> Vec<String> {
     }
 }
 
-/// Required gates cover workspace builds, Fisher compilation, and the S1 census.
+/// Required gates cover workspace builds, Fisher compilation, and S1/S2 execution.
 #[test]
 fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let gates = load_gates();
     let required: Vec<&Vec<(String, Toml)>> = gates.iter().filter(|g| text_of(g, "disposition") == "REQUIRED").collect();
     let mut ids: Vec<String> = required.iter().map(|g| text_of(g, "id")).collect();
     ids.sort();
-    assert_eq!(ids, ["autop_s1", "lean_build", "rust_build", "rust_fisher_check_tests_build"]);
+    assert_eq!(ids, ["autop_s1", "autop_s2", "lean_build", "rust_build", "rust_fisher_check_tests_build"]);
     let by_id = |id: &str| *required.iter().find(|g| text_of(g, "id") == id).unwrap();
     assert_eq!(
         list_of(by_id("rust_build"), "run").join(" "),
@@ -679,6 +679,12 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     );
     for path in ["code/rust/autop_s1/**", "lean4/AutoPHiddenChordCensus.lean", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "research/products/2026-11-13_omega_products/atpu_c5_netlist.tsv"] {
         assert!(list_of(autop, "paths").contains(&path.to_string()), "unwatched S1 dependency: {path}");
+    }
+    let s2 = by_id("autop_s2");
+    assert_eq!(list_of(s2, "run").join(" "),
+        "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2");
+    for path in ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "ci/gates.toml"] {
+        assert!(list_of(s2, "paths").contains(&path.to_string()), "unwatched S2 dependency: {path}");
     }
 }
 

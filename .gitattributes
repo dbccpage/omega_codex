@@ -44,5 +44,13 @@ dag/derivations/integration/recovered_sources/** -text -whitespace
 # Preserve committed bytes for relocated Lean verification receipts.
 dag/derivations/**/lean_receipts/*.json -text -whitespace
 
+# Preserve the byte-exact LGGR B2 proof and finite comparison receipt.
+lean4/WitnessedDifference/LggrIFiveTraceSource.lean -text
+dag/derivations/09_information/der_364/evidence/b2_comparison.tsv -text
+
+# Preserve the Lean observer receipt bytes.
+dag/derivations/06_wdp/observer_readout/observer_readout_verification.json -text
+dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json -text
+
 # Preserve the recorded SHA-256 of the architecture review artifacts.
 dag/derivations/architecture_review/2026-11-13/** -text

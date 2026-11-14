@@ -3534,6 +3534,19 @@
       "receipt": "dag/derivations/integration/lean_receipts/wdp_external_witness_verification.json"
     },
     {
+      "module": "WitnessedDifference.AccountabilityInstances",
+      "namespace": "WitnessedDifference.AccountabilityInstances.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ProposalAdmissionBridge",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json"
+    },
+    {
       "module": "WitnessedDifference.PathAction",
       "namespace": "WitnessedDifference.PathAction.",
       "allowed_axioms": [
@@ -3689,6 +3702,35 @@
         "WitnessedDifference.ObserverResolution"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/incidence_graph_budgets_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIFiveTraceSource",
+      "namespace": "PaperAE004.",
+      "allowed_axioms": [],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/der_364/evidence/lean_source.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrIFiveTrace",
+      "namespace": "WitnessedDifference.LggrIFiveTrace.",
+      "allowed_axioms": [],
+      "imports": [
+        "Init.Data.Rat",
+        "WitnessedDifference.LggrIFiveTraceSource",
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
+      "receipt": "dag/derivations/09_information/der_364/evidence/lean_adapter.json"
+    },
+    {
+      "module": "WitnessedDifference.ObserverReadout",
+      "namespace": "WitnessedDifference.ObserverReadout.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ProposalAdmissionBridge"
+      ],
+      "receipt": "dag/derivations/06_wdp/observer_readout/observer_readout_verification.json"
     }
   ]
 }
