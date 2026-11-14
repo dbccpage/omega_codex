@@ -31,7 +31,7 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 | TFQ | [ran] 1,759 Lean paths including imports. Active Rust scope includes 277,736 nonblank source lines and 4,530 test attributes. The vendored engine is separate. | [read] TFQ-2621 records a theorem and finite replay. Fresh full build is OPEN. |
 
 - [ran] Anomalon and PFP have 31 matched Rust crate pairs plus four candidate overlaps. EIS has 18 changed shared paths with 907 added and 118 removed lines, plus five Anomalon-only paths. WDP has 160 changed paths with 692 added and 474 removed lines. Receipt admission, exact arithmetic boundaries and identifiers also diverge. [inferred] Generate pinned Anomalon consumers from a versioned PFP contract for PCIV, EIS and operads. Keep runtime host policies and deployed integrations in Anomalon. [Appendix A](#appendix-a-pinned-inventory-and-dual-homes)
-- [ran] The seven-tree census found 10,665 shared cross-repository Git blobs. Source review classifies all **3,360** indexed Python–Rust candidate blob pairs. The inventory also tracks same-language Rust bodies, contract IDs and Lean headers. The paragraph crosswalk found 2,751 nonidentical Markdown path pairs across the seven trees. Source dispositions cover 511. [Challenge package custody](#challenge-package-identity-and-checker-custody) [Contract Markdown custody](#contract-markdown-custody-and-packet-routing) [Operad skill audit](#operad-skill-corpus-and-host-projections) [LGGR paper custody](#lggr-paper-and-release-custody) Independently worded claims still require a semantic comparison. [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) [Appendix A](#appendix-a-pinned-inventory-and-dual-homes)
+- [ran] The seven-tree census found 10,665 shared cross-repository Git blobs. Source review classifies all **3,360** indexed Python–Rust candidate blob pairs. The inventory also tracks same-language Rust bodies, contract IDs and Lean headers. The paragraph crosswalk found 2,751 nonidentical Markdown path pairs across the seven trees. Source dispositions cover 907. [Operad rename lineage](#operad-skill-lineage-through-the-pfp-rename) [Challenge package custody](#challenge-package-identity-and-checker-custody) [Contract Markdown custody](#contract-markdown-custody-and-packet-routing) [Operad skill audit](#operad-skill-corpus-and-host-projections) [LGGR paper custody](#lggr-paper-and-release-custody) Independently worded claims still require a semantic comparison. [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) [Appendix A](#appendix-a-pinned-inventory-and-dual-homes)
 - [inferred] Keep Genesis sealed. Move approved mathematical statements and their evidence into Codex, including CODA foundations and later LGGR slices. Preserve archived sources and independent LGGR and institutional reference evidence. Treat TFQ and Anomalon vendored copies as version-pinned consumers. [Appendix A](#appendix-a-pinned-inventory-and-dual-homes)
 
 ## T2. Mathematical spine
@@ -1753,6 +1753,23 @@ fn check_all_boolean_readings() {
 [inferred] PFP should own the portable operad contracts. Anomalon should own deployed routes and generate its host views from its editable skill root. A future cross-repository export needs contract and consumer checks. The sample found both naming changes and separate host bindings, plus two paragraph collisions between different skills. [PFP component scope](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/README.md#L27)
 
 [ran] The Markdown inventory now records 231 path-level dispositions from inspected pairs and exact normalized-text matches. Another 988 path pairs have measured text drift and still need a semantic disposition. The remaining 1,532 have only initial paragraph-index evidence. At the close of the skill audit, 2,520 path pairs awaited source dispositions. The [LGGR paper custody](#lggr-paper-and-release-custody) resolves another 131.
+
+#### Operad skill lineage through the PFP rename
+
+[ran] Compared the 247 previously unresolved Operad blob pairs with the PFP import tree, the parent and result of its private-name rewrite, and the PFP review pin. The import and rename-parent skill trees have the same tree object ID. Pinned Anomalon bytes match the mapped import file in 111 groups. Of those, 99 also match the pinned PFP bytes at the rewrite result. Those 99 add 396 path-level dispositions because each group has four byte-identical Anomalon presentations. The inventory records original and rewritten paths, blob IDs, and the full prior line deltas. [PFP import](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/commit/f4a9f27fe54c02c41193a31aa4880b6097187edd) [PFP private-name rewrite](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/commit/4203492d3879af969c1314326d4c97e6ce9674cd)
+
+| Imported bytes match pinned Anomalon | Rewrite-result bytes match pinned PFP | Distinct groups |
+| --- | --- | ---: |
+| Yes | Yes | 99 |
+| Yes | No | 12 |
+| No | Yes | 99 |
+| No | No | 37 |
+
+[ran] Within the 99 exact lineages, 89 rewrites kept the same PFP relative path at the rewrite commit and ten changed paths. Four changed simple one-line frontmatter fields, including names, an invocation description and a family label. Each pair also differs outside frontmatter. The highest line delta is 476 additions and 476 removals in the referenced mathematical spine index. This localizes the source change to the rewrite commit without treating its size as semantic drift. [read] The commit description says prior byte digests no longer verify after renaming. [Rewrite and custody note](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/commit/4203492d3879af969c1314326d4c97e6ce9674cd)
+
+[ran] The later changes to the pedagogy skill and model-interaction guide match the source history of the snake-case and vendor-label commits. Both are among the twelve groups whose import bytes match but whose pinned bytes changed after the rewrite. These two samples document why matching only the import is insufficient. The other 148 groups still need individual source dispositions. [Snake-case update](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/commit/9ad04cdf9292767001308c5fb10b5e38e3a9ffd0) [Vendor-label update](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/commit/3ba3e601745edd60aed49ccd8159c835183f9dae)
+
+[inferred] A future cross-repository export can use these pinned transformations as provenance. It needs an approved map for executable bindings and typed metadata, with separate controls for renamed and changed inputs. The existing Anomalon host copies remain generated from their local editable root.
 
 #### LGGR paper and release custody
 
@@ -4583,9 +4600,11 @@ run_cmd do
 
 [read] The single solid arrow has a direct proof application. The priced hidden-chord proof applies the priced-observation specification at its concrete instance. In the other 46 links the report records a prerequisite or a proposed correspondence and names the missing admission or refinement where needed. [Pinned proof application](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PricedHiddenChordSquare.lean#L212)
 
-[ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records 511 Markdown path pairs with source dispositions and 2,240 awaiting them.
+[ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records 907 Markdown path pairs with source dispositions and 1,844 awaiting them.
 
 ## Execution record
+
+- [ran] The [Operad rename lineage](#operad-skill-lineage-through-the-pfp-rename) audit verified four historical Git bindings for each of 99 Operad blob groups, covering 396 additional Markdown path pairs.
 
 - [ran] The [Benchmark assignment freeze](#freeze-the-benchmark-assignment) replay checked four axiom-free Lean statements, 216 Rust encodings and six mutation controls.
 
