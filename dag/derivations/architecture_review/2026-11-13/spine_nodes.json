@@ -2935,7 +2935,150 @@
           "line": 364
         }
       ],
-      "scope": "Pinned populations, hashes and exact selected fixture values. The Rust build gates and protocol generators were read. Cross-repository semantic parity remains open."
+      "scope": "Pinned populations, hashes and exact selected fixture values. The Rust build gates and protocol generators were read. Cross-repository semantic parity remains open.",
+      "namespace_text_census": {
+        "evidence_tag": "ran",
+        "rule": "In pinned UTF-8 content replace lowercase omega/core tokens delimited by non-alphanumeric characters. Compare all other bytes literally. The optional second pass normalizes CRLF to LF.",
+        "rows": [
+          [
+            0,
+            1,
+            333,
+            0,
+            231,
+            231
+          ],
+          [
+            0,
+            6,
+            334,
+            334,
+            334,
+            334
+          ],
+          [
+            1,
+            6,
+            344,
+            0,
+            232,
+            232
+          ]
+        ],
+        "encoding": [
+          "left_repo",
+          "right_repo",
+          "shared_path_count",
+          "byte_identical",
+          "token_translation_identical",
+          "token_translation_and_line_endings_identical"
+        ]
+      }
+    },
+    "turn_driver_descent_correspondence": {
+      "status": "REFUTED",
+      "evidence_tag": "inferred",
+      "claim": "The declared two-coordinate descent test and the measured three-coordinate descent test are equivalent.",
+      "lean": {
+        "status": "PROVED",
+        "evidence_tag": "ran",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "theorems": [
+          "declared_descent_does_not_force_measured_descent",
+          "measured_defect_drop_can_leave_first_two_fixed"
+        ],
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "scope": "Two finite predicates transcribed for local stdin checks. Host APIs inspected at the three pins."
+      },
+      "example_declared_only": {
+        "before": [
+          2,
+          1,
+          2
+        ],
+        "declared": [
+          1,
+          1,
+          2
+        ],
+        "measured": [
+          2,
+          1,
+          2
+        ]
+      },
+      "example_defect_only": {
+        "before": [
+          2,
+          1,
+          2
+        ],
+        "declared": [
+          2,
+          1,
+          2
+        ],
+        "measured": [
+          2,
+          1,
+          1
+        ]
+      },
+      "missing_edge": "Bind a proposal to checked before and after measurements, require declared values to match the measured first two coordinates, and bind the measured defect count to the outstanding obligations.",
+      "sources": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_pfp/tests/test_turn_driver_controller.py",
+          "blob": "55cb6e66a921c8cf4917dbeeacc0a4cbdb2b8df5",
+          "line": 194
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "pfp/tests/test_turn_driver_controller.py",
+          "blob": "1b11aa78d7cf1c3c72f93e8a469809465be5ed97",
+          "line": 194
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/driver.rs",
+          "blob": "efbd8951523272ba2c06c9121a5206588e8de3f3",
+          "line": 328
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/driver.rs",
+          "blob": "efbd8951523272ba2c06c9121a5206588e8de3f3",
+          "line": 343
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/driver.rs",
+          "blob": "efbd8951523272ba2c06c9121a5206588e8de3f3",
+          "line": 394
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/pfp_runtime/src/driver.rs",
+          "blob": "f1ae4d19379cd75410701bf5ee51f9b14e81339b",
+          "line": 292
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "vendor/engine/engine_symbol_host_runtime/src/driver.rs",
+          "blob": "1d2bcfcc75a919c6b3b2ada8952d445d51570fe3",
+          "line": 292
+        }
+      ]
     }
   },
   {
