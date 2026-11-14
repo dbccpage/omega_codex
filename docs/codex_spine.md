@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.
 
-The DAG has 561 nodes: 363 on the seven rungs, 193 in bands off the ladder, 5 unsorted.
+The DAG has 562 nodes: 363 on the seven rungs, 194 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ The DAG has 561 nodes: 363 on the seven rungs, 193 in bands off the ladder, 5 un
 | Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 64 | 3 | 8 |
 | Authority and receipts | Authorization boundaries, evaluators, policies. | 17 | 1 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
-| Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 7 | 1 | 0 |
+| Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 8 | 1 | 0 |
 | Roads tried and not needed | Side branches off the main line: an admission tested against a rung and shown unnecessary for it, kept with its price. | 1 | 1 | 0 |
 
 ## Rung 1. Floor
