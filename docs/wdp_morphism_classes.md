@@ -15,7 +15,7 @@ sweep.
 
 Source: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, file
 `research/s9_obligations/lean/S9Obligations/MorphismClasses.lean`. The claim registry of
-2026-11-09 (`research/integration/legacy_2026-11-09/claim_registry.json`, unit
+2026-11-09 (`dag/derivations/integration/legacy_2026-11-09/claim_registry.json`, unit
 L57-research-18) lists five entries of this file as INTEGRATE_LEAN: the positive cells,
 the countermodels, the irreflexive cells, the per-class statements and the classification.
 Its bounded table (entry `morphism-table-bounded`) is REFERENCE and is not carried.

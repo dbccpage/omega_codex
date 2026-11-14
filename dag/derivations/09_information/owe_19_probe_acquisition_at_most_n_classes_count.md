@@ -71,7 +71,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node: 19L57G1 at revision `217130a`, `research/actor_institution/CLAIMS.md` rows AI-19c and AI-19o, and `model.py` function `acquisition_values`. The integration record is `research/integration/legacy_2026-11-09/WAVE4_OWED.md`.
+Recorded in the node: 19L57G1 at revision `217130a`, `research/actor_institution/CLAIMS.md` rows AI-19c and AI-19o, and `model.py` function `acquisition_values`. The integration record is `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`.
 
 ## §6. Limits and What Is Not Claimed
 

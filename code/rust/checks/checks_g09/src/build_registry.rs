@@ -1,5 +1,5 @@
 //! Build or check `claim_registry.json` from the pinned unit maps
-//! (`research/integration/legacy_2026-11-09`).
+//! (`dag/derivations/integration/legacy_2026-11-09`).
 //!
 //! Registry shape: Repository -> Commit -> File -> Theorem -> Admissions -> Result
 //! -> Countermodel -> Open obligations.
@@ -26,7 +26,7 @@ pub const SCHEMA: &str =
     "Repository -> Commit -> File -> Theorem -> Admissions -> Result -> Countermodel -> Open obligations";
 pub const FIELDS: [&str; 8] =
     ["statement", "kind", "status", "source", "admissions", "omega_counterpart", "verdict", "reason"];
-pub const HERE: &str = "research/integration/legacy_2026-11-09";
+pub const HERE: &str = "dag/derivations/integration/legacy_2026-11-09";
 
 /// A refusal: the inputs do not determine a registry.
 #[derive(Debug, Clone, PartialEq)]
@@ -340,7 +340,7 @@ pub fn render(registry: &J) -> Vec<u8> {
 }
 
 /// Command line: `[--units DIR] [--wave PATH] [--out PATH] [--check]`.
-/// Defaults are the committed files under `research/integration/legacy_2026-11-09`.
+/// Defaults are the committed files under `dag/derivations/integration/legacy_2026-11-09`.
 pub fn main(args: &[String]) -> i32 {
     let mut units: PathBuf = repo_path(HERE).join("units");
     let mut wave: PathBuf = repo_path(HERE).join("wave1.json");
