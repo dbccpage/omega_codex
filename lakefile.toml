@@ -5,6 +5,7 @@ defaultTargets = [
   "MirrorNonIdentification",
   "IncidenceIdentity",
   "IncidenceBudgets",
+  "IncidenceGraphBudgets",
   "ZeroEquivalence",
   "TorsorAndOperations",
   "MinimalSeparation",
@@ -54,6 +55,10 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "IncidenceBudgets"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "IncidenceGraphBudgets"
 srcDir = "lean4"
 
 [[lean_lib]]
@@ -281,6 +286,8 @@ roots = [
   "WitnessedDifference.PresentationIdentity",
   "WitnessedDifference.FamilyEmbedding",
   "WitnessedDifference.NaturalSectionHolonomy",
+  "WitnessedDifference.FamilyRelations",
+  "WitnessedDifference.ComponentHolonomy",
   "WitnessedDifference.ChordSquareRepairPrice",
   "WitnessedDifference.EditableChordSquare",
   "WitnessedDifference.HiddenChordSquare",
@@ -383,7 +390,10 @@ roots = [
   # Succession and its composition law; core only, imports PathAction only.
   "WitnessedDifference.PathSum",
   "WitnessedDifference.PathSumExtensions",
-  "WitnessedDifference.QuadraticPathSum"
+  "WitnessedDifference.QuadraticPathSum",
+  # Where action first appears, slice 6 (DER-348): a finite Noether statement for one relabelling
+  # that keeps the step cost; core only, imports PathSum only.
+  "WitnessedDifference.RelabelNoether"
 ]
 
 [[lean_lib]]

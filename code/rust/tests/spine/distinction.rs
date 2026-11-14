@@ -3495,4 +3495,71 @@ mod incidence_identity {
             }
         }
     }
+
+    fn palette_coloring(vertices: usize, edges: &[Link], k: usize) -> bool {
+        (0..k.pow(vertices as u32)).any(|encoding| {
+            edges.iter().all(|&(a, b)| {
+                let color = |v| (encoding / k.pow(v as u32)) % k;
+                color(a) != color(b)
+            })
+        })
+    }
+
+    fn graph_incidence_budget(vertices: usize, edges: &[Link], k: usize) -> bool {
+        let tags: Vec<_> = (0..vertices).flat_map(|v| [v, vertices + v])
+            .chain(edges.iter().flat_map(|&(a, b)| [a, b]))
+            .collect();
+        let shared: Vec<_> = (0..tags.len()).flat_map(|p| {
+            let t = &tags;
+            (p + 1..t.len()).filter_map(move |q| (t[p] == t[q]).then_some((p, q)))
+        }).collect();
+        let equality = generated_identity(tags.len(), &shared);
+        let mut indices = vec![0; tags.len()];
+        let mut classes = 0;
+        for (p, row) in equality.iter().enumerate() {
+            let first = row.iter().position(|&same| same).unwrap();
+            if first == p {
+                indices[p] = classes;
+                classes += 1;
+            } else {
+                indices[p] = indices[first];
+            }
+        }
+        let constraints: Vec<_> = indices.chunks_exact(2).map(|p| (p[0], p[1])).collect();
+        palette_coloring(classes, &constraints, k)
+    }
+
+    #[test]
+    fn graph_encodings_preserve_budgets_with_loops_and_isolates() {
+        let mut cases = 0;
+        for vertices in 0..=4 {
+            let possible: Vec<_> = (0..vertices)
+                .flat_map(|v| (v..vertices).map(move |w| (v, w)))
+                .collect();
+            for mask in 0..(1 << possible.len()) {
+                let edges: Vec<_> = possible.iter().copied().enumerate()
+                    .filter_map(|(bit, e)| (mask & (1 << bit) != 0).then_some(e))
+                    .collect();
+                for k in 2..=4 {
+                    assert_eq!(palette_coloring(vertices, &edges, k),
+                        graph_incidence_budget(vertices, &edges, k),
+                        "vertices {vertices}, edges {edges:?}, budget {k}");
+                    cases += 1;
+                }
+            }
+        }
+        assert_eq!(cases, 3 * (1 + 2 + 8 + 64 + 1024));
+    }
+
+    #[test]
+    fn clique_encodings_require_more_than_two_occupants() {
+        for vertices in 2..=4 {
+            let edges: Vec<_> = (0..vertices).flat_map(|v| {
+                (0..vertices).filter(move |&w| v != w).map(move |w| (v, w))
+            }).collect();
+            for k in 0..=vertices + 1 {
+                assert_eq!(graph_incidence_budget(vertices, &edges, k), vertices <= k);
+            }
+        }
+    }
 }

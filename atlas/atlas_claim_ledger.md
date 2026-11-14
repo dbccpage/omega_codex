@@ -1,6 +1,6 @@
 # Atlas claim ledger
 
-Source: [derivation DAG](../dag/derivation_dag.json) at `e7aef57f3b25144b4cfecd794fad9956c490c558`. Each node has one entry, in DAG order. The [Atlas index](atlas.md#dag-index) links to the same entries.
+Source: [derivation DAG](../dag/derivation_dag.json) including main at `6793db8c`. Each node has one entry, in DAG order. The [Atlas index](atlas.md#dag-index) links to the same entries.
 
 Statements and statuses are transcribed from the DAG. Evidence links show what the DAG records and which paths exist in this checkout. A receipt checker, finite test, diagnostic, and Lean proof each have their own scope. See the statement and linked evidence for the claim each artifact supports.
 
@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 435 | 434 | 427 | 364 |
-| OWED | 77 | 3 | 9 | 17 |
+| DERIVED | 439 | 438 | 431 | 368 |
+| OWED | 77 | 3 | 9 | 23 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 435 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and has no Lean source in the DAG.
+Among the 439 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and has no Lean source in the DAG.
 
 <a id="der-52"></a>
 
@@ -500,7 +500,7 @@ The 76-file Genesis seed audit in dag/derivations/01_pregenesis/der_20_seed_audi
 - Derivation: [dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md](../dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md), [dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md](../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration.md](../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json](../dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json)
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs](../code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs), [code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs](../code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs)
-- Document references: [atlas/claims/01_pregenesis/genesis_seed_audit.md](#der-20), [dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md](../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration.md](../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json](../dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json), [dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md](../dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md), [docs/genesis_discussion.md](../docs/genesis_discussion.md), [docs/research_map.md](../docs/research_map.md)
+- Document references: [atlas/archive/claims/01_pregenesis/genesis_seed_audit.md](../atlas/archive/claims/01_pregenesis/genesis_seed_audit.md), [dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md](../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration.md](../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json](../dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json), [dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md](../dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md), [docs/genesis_discussion.md](../docs/genesis_discussion.md), [docs/research_map.md](../docs/research_map.md)
 
 ### Claim note
 
@@ -1867,7 +1867,7 @@ There exists a relation on Fin 1 with a related pair whose endpoints are equal, 
 - Verification receipt: [docs/wdp_pointed_relation_verification.json](../docs/wdp_pointed_relation_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/tests/spine/floor.rs](../code/rust/tests/spine/floor.rs), [code/rust/tests/port/wdp.rs](../code/rust/tests/port/wdp.rs)
 - Rust modules: [code/rust/src/spine/floor.rs](../code/rust/src/spine/floor.rs)
-- Document references: [atlas/claims/06_wdp/pointed_relations.md](#tfq-0537), [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md](../dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md)
+- Document references: [atlas/archive/claims/06_wdp/pointed_relations.md](../atlas/archive/claims/06_wdp/pointed_relations.md), [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md](../dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md)
 
 ### Claim note
 
@@ -2293,7 +2293,7 @@ For a type P of presentations, a supplied Boolean comparison SameK on P is refle
 - Verification receipt: [docs/wdp_batch2_verification.json](../docs/wdp_batch2_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs), [code/rust/tests/port/wdp.rs](../code/rust/tests/port/wdp.rs)
 - Rust modules: [code/rust/src/spine/distinction.rs](../code/rust/src/spine/distinction.rs)
-- Document references: [atlas/claims/06_wdp/failed_sameness.md](#tfq-0536), [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md](../dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md)
+- Document references: [atlas/archive/claims/06_wdp/failed_sameness.md](../atlas/archive/claims/06_wdp/failed_sameness.md), [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md](../dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md)
 
 ### Claim note
 
@@ -6312,89 +6312,89 @@ OWED: For every RungRegime r and any two lists l and l' with Reps r l and Reps r
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Identity of presentations
 
-OWED: For every heterogeneous family D and every forest T on D (no hypothesis that roots are constant along arrows), a natural section of D exists exactly when some assignment of admissible pairs at the roots is fixed by every closed walk at its root. DER-132 carries this equivalence only under the extra hypothesis hroot (section_iff_loops_fixed), together with the generator criterion section_iff_generators and the one-object recovery through the trivial forest, and states that hroot is sufficient and not shown necessary. The module docstring of NaturalSectionHolonomy says the statement without hroot holds classically by selecting a base root in each walk-component; no Lean theorem of the repository states this, and no core-only derivation of it is carried. Nothing is claimed here about whether a choice-free derivation exists. Source: 19L57G1@217130a:research/natural_sections/lean/NaturalSections.lean (holonomy form with hroot) and research/natural_sections/STATUS.md; WAVE3_REPORT.md section 3 and the Not carried or open line of NaturalSectionHolonomy. Admission: a choice of one base root per walk-component of the forest (Classical.choice), used if the criterion is applied without hroot before a core-only derivation exists. Discharge: a core-only Lean theorem of the shape (exists sigma, HIsNatural D sigma) iff (exists p, forall a, LoopFixed D (T.root a) (p (T.root a))) for every Forest T with no hroot argument.
+OPEN: Does every HFamily with loop-fixed values at all objects have a natural section without supplied component representatives and routes? DER-361 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. This is a necessary logical condition. Sufficiency of weak excluded middle and a host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.
 
 - Admissions: `holonomy_root_choice_admission`
 - Defines admissions: `holonomy_root_choice_admission`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md](../dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-29"></a>
 
 ## OWE-29 · Natural Sections Across Arrows Between Objects of Different Carrier Types (Heterogeneous Crossing)
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Identity of presentations
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Identity of presentations
 
-OWED: Exhibit and decide natural-section existence for an HFamily with two distinct carrier types and an inhabited arrow between them. DER-130 and DER-132 declare HFamily with a carrier per object and state walk transport, the generator criterion and re-presentation invariance over an arbitrary HFamily (section_iff_generators, section_iff_represent), so those statements already range over families with differing carriers; DER-131 carries the embedding of a flat family into a heterogeneous one with natural-section existence preserved both ways (natural_section_iff_embed). No carried instance has an inhabited arrow between objects of different carrier types, and the note of FamilyEmbedding on crossing carriers is not discharged. Source: 19L57G1@217130a research/family_embedding/STATUS.md and research/natural_sections/STATUS.md (which says the crossing-carrier case is covered as far as HFamily reaches). Admission: a supplied PresIso (explicit two-sided bijection of carriers and readouts) for each crossing arrow, as for the one-carrier fixtures. Discharge: a core-only Lean fixture for an HFamily with two carrier types and an inhabited Hom cell whose natural-section existence is decided, or a core-only statement relating the embedding of DER-131 to such families.
+Discharged by DER-360. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied. Source obligation: 19L57G1 at 217130a, research/family_embedding/STATUS.md and the legacy Wave 4 ledger.
 
 - Admissions: `heterogeneous_crossing_carrier_admission`
 - Defines admissions: `heterogeneous_crossing_carrier_admission`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-30"></a>
 
 ## OWE-30 · Record-level laws on presentation isomorphisms: equality of PresIso records for refl, symm and trans
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Identity of presentations
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Identity of presentations
 
-OWED: Equality of PresIso records for the operations refl, symm and trans (associativity of trans, refl as a unit on both sides, symm as an inverse), as equalities of the structures and not only of the transported pair map. DER-130 carries the laws on mapPair (mapPair_refl, mapPair_trans, mapPair_comp, mapPair_inv) and says no theorem there states that two PresIso records are equal. Source: 19L57G1@217130a research/closed_family/CLAIM_LEDGER.md (row CF-18, one of its four parts) and STATUS.md; the OPEN paragraph of the FamilyClosureNaturality module. Admission: the reading that the operation laws hold on the transported pair map only (the declared reading of the legacy ledger item CF-17), used as is until record equality is stated. Discharge: core-only Lean theorems of the record equalities, or a carried pair of PresIso records with equal pair maps that are not equal as records.
+Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-360 uses the record laws for the interpretation of parallel words. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.
 
 - Admissions: `presentation_record_equality_admission`
 - Defines admissions: `presentation_record_equality_admission`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md](../dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-31"></a>
 
 ## OWE-31 · Closure and naturality for a declared family with relations among its arrows
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Identity of presentations
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Identity of presentations
 
-OWED: A definition of a declared family with relations among its arrows (two words of arrows declared equal), its closure, and the statement that naturality for the family is equivalent to naturality for its closure. DER-130 carries the closure of a family with free arrows (closureInv, closureComp with mapPair_closureInv and mapPair_closureComp) and the equivalence of naturality for a family and its closure; relations among arrows are not declared there. Source: 19L57G1@217130a research/closed_family/CLAIM_LEDGER.md (row CF-18, one of its four parts) and STATUS.md; the OPEN paragraph of the FamilyClosureNaturality module. Admission: arrows of a declared family are taken as free generators; a relation among arrows enters as a supplied equation where one is used. Discharge: a core-only Lean definition of families with relations and the naturality equivalence for their closure, or a carried family with relations for which the equivalence fails.
+Discharged by DER-360 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.
 
 - Admissions: `family_arrow_relations_admission`
 - Defines admissions: `family_arrow_relations_admission`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-32"></a>
 
 ## OWE-32 · Closure of a heterogeneous family and its naturality equivalence
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Identity of presentations
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Identity of presentations
 
-OWED: A definition of the closure of a heterogeneous HFamily (carrier per object) under inverses and composites of its arrows, and the statement that HIsNatural for the family is equivalent to HIsNatural for its closure. DER-130 declares HFamily, HSec and HIsNatural and states nothing about them; it carries the closure and the naturality equivalence for the flat Family only. DER-131 and DER-132 use the declared HFamily and never close it. Source: 19L57G1@217130a research/closed_family/CLAIM_LEDGER.md (row CF-18, one of its four parts) and STATUS.md; the OPEN paragraph of the FamilyClosureNaturality module. Admission: closure is taken on flat families only; a closed heterogeneous family is a supplied datum where one is used. Discharge: a core-only Lean definition of the closure of an HFamily with the naturality equivalence, or a carried HFamily for which it fails.
+Discharged by DER-360. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.
 
 - Admissions: `heterogeneous_family_closure_admission`
 - Defines admissions: `heterogeneous_family_closure_admission`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-33"></a>
 
 ## OWE-33 · Invariance of the fixed-point obstruction witness data under closing a family
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Identity of presentations
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Identity of presentations
 
-OWED: A statement of whether the witness data of the fixed-point obstruction of a declared family is invariant under closing the family, as the legacy item asks for its pinned obstruction. DER-130 carries that closing does not manufacture a section (negFam_closure_no_natural beside negFam_no_natural) and the equivalence of naturality for a family and its closure; it states nothing about the witness data. Source: 19L57G1@217130a research/closed_family/CLAIM_LEDGER.md (row CF-18, one of its four parts) and STATUS.md; the OPEN paragraph of the FamilyClosureNaturality module. Admission: the obstruction witness is read on the declared family, before closing. Discharge: a core-only Lean theorem relating the obstruction witness of a family to that of its closure, or a carried family whose witness data differs after closing.
+Discharged by DER-360. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.
 
 - Admissions: `obstruction_witness_under_closure_admission`
 - Defines admissions: `obstruction_witness_under_closure_admission`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md), [research/integration/legacy_2026-11-09/WAVE4_OWED.md](../research/integration/legacy_2026-11-09/WAVE4_OWED.md)
 
 <a id="owe-34"></a>
 
@@ -8378,7 +8378,7 @@ Fix four visible outer labels and an editable-edge mask on the binary chord-squa
 - Lean declarations: `completion_defect`, `outer_parity_same`, `equal_finite_cost_iff`, `no_common_edit`, `observation_resolves_iff`, `one_bit_observations`, `isMinimumEdit_spec`
 - Verification receipt: [lean4/WitnessedDifference/HiddenChordSquare.verification.json](../lean4/WitnessedDifference/HiddenChordSquare.verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_editable_chord_square.rs](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs)
-- Document references: [atlas/claims/03_finite_obstruction/hidden_chord_square.md](#der-338), [dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md](../dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md)
+- Document references: [atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md](../atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md), [dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md](../dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md)
 
 ### Claim note
 
@@ -8418,7 +8418,7 @@ For a fixed visible record and mask in DER-338, assume both hidden chord complet
 - Lean declarations: `read_separates`, `repairCorrect_iff_correct`, `readOnce_has_decoder`, `readOnce_correct`, `readOnce_cost`, `every_repair_policy_pays`, `cheapest_adaptive_policy`, `adaptiveOpt_eq_cheapest`, `equal_unit_total_optimum`
 - Verification receipt: [lean4/WitnessedDifference/PricedHiddenChordSquare.verification.json](../lean4/WitnessedDifference/PricedHiddenChordSquare.verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_editable_chord_square.rs](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs)
-- Document references: [atlas/claims/03_finite_obstruction/priced_hidden_chord_square.md](#der-339), [dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md](../dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md)
+- Document references: [atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md](../atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md), [dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md](../dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md)
 
 ### Claim note
 
@@ -8456,7 +8456,7 @@ For a finite state set and finite shelf of deterministic state-preserving measur
 - Lean declarations: `fin_le_fin`, `le_inf`, `le_refl`, `le_trans`, `inf_le`, `natMax_le_iff`, `le_natMax`, `natMax_mem`, `maxList_le_iff`, `le_maxList`, `maxList_ne_inf`, `maxList_attained`, `minList_le`, `minList_attained`, `minList_eq_inf`, `exists_of_all_false`, `mem_states`, `mem_shelf`, `qconst_iff`, `not_qconst_ne_nil`, `mem_branch`, `splits_iff`, `branch_shorter`, `branch_eq_self`, `sufficient_iff_hits`, `sufficientB_iff`, `sufficient_congr`, `mem_members`, `members_members`, `cost_members`, `filter_mem_subsets`, `members_mem_subsets`, `fixed_infeasible_iff`, `badPair_iff_separators_nil`, `fixedRow_suff`, `fixedOpt_attained`, `fixedOpt_le`, `fixedOpt_eq_inf_iff`, `fixedOpt_spec`, `option_congr`, `Vf_stable`, `V_bellman`, `bellman_unique`, `V_of_qconst`, `V_of_not_qconst`, `natMax_map_add_ge`, `wc_ask`, `wc_branch_le`, `V_le_wc`, `correct_confuses`, `wc_leaf`, `optTree_spec`, `optimalTree_spec`, `V_eq_fin_iff`, `V_eq_inf_iff`, `mem_fiber`, `adaptiveOpt_empty`, `adaptiveOpt_le`, `optimalStrategy_spec`, `adaptiveOpt_spec`, `pathCost_seqTree`, `correct_seqTree`, `adaptiveOpt_le_fixedOpt`, `feasibility_iff`, `strategy_exists_iff`, `Cost.scale_addNat`, `maxList_scale`, `minList_scale`, `sumPrice_scale`, `cost_scale`, `sufficient_scale`, `fixedOpt_scale`, `maxList_map_scale`, `option_scale`, `Vf_scale`, `V_scale`, `pathCost_scale`, `natMax_map_mul`, `wc_scale`, `correct_scale`, `adaptiveOpt_scale`, `strategyCost_scale`, `Cost.scale_inj`, `optimalSuite_scale`, `cost_le_scale_iff`, `optimalStrategy_scale`, `pick_scale`, `optTree_scale`, `optimalTree_scale`, `same_rational_prices`, `fixedTable_complete`, `bellmanTable_complete`, `pick_spec`, `fourState_fixed`, `fourState_adaptive`, `fourState_first`, `fano_fixed`, `submitted_badPair`, `submitted_infeasible`
 - Verification receipt: [docs/priced_observation_verification.json](../docs/priced_observation_verification.json)
 - Rust checks: [code/rust/checks/checks_g09/tests/priced_observation_digests.rs](../code/rust/checks/checks_g09/tests/priced_observation_digests.rs), [code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs)
-- Document references: [atlas/claims/03_finite_obstruction/priced_observation.md](#der-340), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md), [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md), [docs/priced_observation_statement_digests.json](../docs/priced_observation_statement_digests.json)
+- Document references: [atlas/archive/claims/03_finite_obstruction/priced_observation.md](../atlas/archive/claims/03_finite_obstruction/priced_observation.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md), [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md), [docs/priced_observation_statement_digests.json](../docs/priced_observation_statement_digests.json)
 
 ### Claim note
 
@@ -8501,7 +8501,7 @@ For the seven Rust witness tags Registration, Distinction, Residual, Observation
 - Verification receipt: [lean4/WitnessedDifference/WitnessRoleAdapter.verification.json](../lean4/WitnessedDifference/WitnessRoleAdapter.verification.json)
 - Rust checks: [code/rust/tests/port/wdp.rs](../code/rust/tests/port/wdp.rs)
 - Rust modules: [code/rust/src/wdp/chapters/ch02_residuals_witness.rs](../code/rust/src/wdp/chapters/ch02_residuals_witness.rs)
-- Document references: [atlas/claims/06_wdp/witness_role_adapter_gate.md](#der-341), [dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md](../dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md), [atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md](archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md), [atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md](archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md)
+- Document references: [atlas/archive/claims/06_wdp/witness_role_adapter_gate.md](../atlas/archive/claims/06_wdp/witness_role_adapter_gate.md), [dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md](../dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md), [atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md](../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md), [atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md](../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md)
 
 ### Claim note
 
@@ -8535,7 +8535,7 @@ Specializes DER-133 to binary edge labels and a supplied editable-edge mask. The
 - Lean declarations: `faceDefect_eq_flux`, `assembles_iff`, `assembles_iff_vertex_labels`, `faceDefect_applyEdit`, `repair_iff`, `minimumCost_spec`, `locallyRepairable_iff_separate_edits`, `local_false_green_iff`, `repair_requires_breaking_flat_face`
 - Verification receipt: [lean4/WitnessedDifference/EditableChordSquare.verification.json](../lean4/WitnessedDifference/EditableChordSquare.verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_editable_chord_square.rs](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs)
-- Document references: [atlas/claims/03_finite_obstruction/editable_chord_square.md](#der-342), [dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md](../dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md)
+- Document references: [atlas/archive/claims/03_finite_obstruction/editable_chord_square.md](../atlas/archive/claims/03_finite_obstruction/editable_chord_square.md), [dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md](../dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md)
 
 ### Claim note
 
@@ -8577,7 +8577,7 @@ In lean4/WitnessedDifference/PathAction.lean (new statements for the first three
 - Verification receipt: [docs/wdp_path_action_verification.json](../docs/wdp_path_action_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_path_action_mutations.rs](../code/rust/checks/checks_g09/tests/test_path_action_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/path_action.rs](../code/rust/src/spine/succession/path_action.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/08_succession/der_343/evidence/wdp_path_action.md](../dag/derivations/08_succession/der_343/evidence/wdp_path_action.md), [dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md](../dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md), [atlas/claims/08_succession/path_action.md](#der-343)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/08_succession/der_343/evidence/wdp_path_action.md](../dag/derivations/08_succession/der_343/evidence/wdp_path_action.md), [dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md](../dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md), [atlas/archive/claims/08_succession/path_action.md](../atlas/archive/claims/08_succession/path_action.md)
 
 ### Claim note
 
@@ -8621,7 +8621,7 @@ In lean4/WitnessedDifference/PathSum.lean (new statements for the fourth slice o
 - Verification receipt: [docs/wdp_path_sum_verification.json](../docs/wdp_path_sum_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs](../code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/path_sum.rs](../code/rust/src/spine/succession/path_sum.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [docs/wdp_path_sum.md](../docs/wdp_path_sum.md), [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md), [atlas/claims/08_succession/path_sum.md](#der-344)
+- Document references: [docs/research_map.md](../docs/research_map.md), [docs/wdp_path_sum.md](../docs/wdp_path_sum.md), [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md), [atlas/archive/claims/08_succession/path_sum.md](../atlas/archive/claims/08_succession/path_sum.md)
 
 ### Claim note
 
@@ -8664,7 +8664,7 @@ Supplied for DER-344. AmpCarrier extends the PhaseCarrier of DER-343, whose prod
 - Derivation: [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [docs/wdp_path_sum.md](../docs/wdp_path_sum.md), [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md), [atlas/claims/08_succession/path_sum.md](#der-344)
+- Document references: [docs/wdp_path_sum.md](../docs/wdp_path_sum.md), [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md), [atlas/archive/claims/08_succession/path_sum.md](../atlas/archive/claims/08_succession/path_sum.md)
 
 <a id="der-347"></a>
 
@@ -8681,7 +8681,7 @@ In lean4/WitnessedDifference/QuadraticPathSum.lean (new statements for the fifth
 - Verification receipt: [docs/wdp_quadratic_path_sum_verification.json](../docs/wdp_quadratic_path_sum_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs](../code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/quadratic_path_sum.rs](../code/rust/src/spine/succession/quadratic_path_sum.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md](../dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md), [dag/derivations/08_succession/der_347_quadratic_middle_sum.md](../dag/derivations/08_succession/der_347_quadratic_middle_sum.md), [atlas/claims/08_succession/quadratic_path_sum.md](#der-347)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md](../dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md), [dag/derivations/08_succession/der_347_quadratic_middle_sum.md](../dag/derivations/08_succession/der_347_quadratic_middle_sum.md), [atlas/archive/claims/08_succession/quadratic_path_sum.md](../atlas/archive/claims/08_succession/quadratic_path_sum.md)
 
 ### Claim note
 
@@ -8741,3 +8741,95 @@ Three Lean results extend the supplied model of two poles per incidence, a link 
 - Verification receipt: [docs/incidence_budgets_verification.json](../docs/incidence_budgets_verification.json)
 - Rust checks: [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs)
 - Document references: [docs/incidence_budgets.md](../docs/incidence_budgets.md), [docs/incidence_identity.md](../docs/incidence_identity.md)
+
+<a id="der-360"></a>
+
+## DER-360 · Heterogeneous presentation families, compatible arrow equations, and loop actions
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+For a declared HFamily, the free closure uses walks as arrows and imposes exactly the original section equations. Quotienting walks by the groupoid congruence generated by supplied equations gives unit, inverse and associative composition on classes. Full presentation isomorphism records descend exactly when the supplied equations preserve both forward maps. The related closure preserves naturality. Free closure preserves the entire set of actions of closed walks on admissible pairs. In the Bool to Fin 2 crossing fixture, a single supplied crossing admits a section and adding its flipped parallel crossing obstructs one. The latter family has no declared endomorphisms, while free closure contains a fixed-point-free endomorphism represented by a pre-existing walk.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md)
+- Lean: [lean4/WitnessedDifference/FamilyRelations.lean](../lean4/WitnessedDifference/FamilyRelations.lean) · `WitnessedDifference.FamilyRelations`
+- Lean declarations: `heterogeneous_closure_naturality`, `groupoid_laws`, `relation_descent_iff`, `related_closure_naturality`, `closed_walk_actions_iff`, `heterogeneous_crossing_decided`, `closure_exposes_undeclared_obstruction`
+- Verification receipt: [docs/wdp_family_relations_verification.json](../docs/wdp_family_relations_verification.json)
+- Rust checks: [code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs](../code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs)
+- Document references: [dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md](../dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md)
+
+<a id="der-361"></a>
+
+## DER-361 · Unique componentwise gluing and a weak excluded middle lower bound
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+For any supplied forest, loop-fixed assignments at its selected roots exist exactly when there is a loop-fixed assignment at every object. Given component representatives, routes, and a component map constant along declared arrows, prescribed loop-fixed values at the representatives extend uniquely to a natural section, and every such section forces those loop fixes. An unrestricted local-to-global principle for all HFamily instances implies weak excluded middle: on two objects, an identity crossing carries a proof of p and a flipped crossing carries a proof of not p. Each local pair is loop-fixed, and comparing first Boolean coordinates of a natural section recovers not p or not not p.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md](../dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md)
+- Lean: [lean4/WitnessedDifference/ComponentHolonomy.lean](../lean4/WitnessedDifference/ComponentHolonomy.lean) · `WitnessedDifference.ComponentHolonomy`
+- Lean declarations: `root_loop_pairs_iff`, `component_values_iff_unique_section`, `unrestricted_gluing_implies_weak_excluded_middle`
+- Verification receipt: [docs/wdp_component_holonomy_verification.json](../docs/wdp_component_holonomy_verification.json)
+- Rust checks: [code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs](../code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs)
+- Document references: [dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md](../dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md)
+
+<a id="der-362"></a>
+
+## DER-362 · Graph colouring reduces to incidence budgets, with exact clique budgets
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+For a graph given by vertex and edge types with two declared endpoints per edge, encode each edge as an incidence. A private incidence for each vertex supplies a second pole even for isolated vertices. Linking poles that name the same tagged vertex gives a locally distinct filling with palette Fin k exactly when the graph has a proper k-colouring, for k at least two. The complete graph on Fin n with n at least two has least occupant budget n for this encoding, among fillings respecting the declared links, measured by palette size.
+
+- Admissions: `S0_lean_core_host`
+- Derivation: [dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md](../dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md)
+- Lean: [lean4/IncidenceGraphBudgets.lean](../lean4/IncidenceGraphBudgets.lean) · `IncidenceGraphBudgets`
+- Lean declarations: `graph_coloring_iff_incidence_budget`, `clique_budget_iff`
+- Verification receipt: [docs/incidence_graph_budgets_verification.json](../docs/incidence_graph_budgets_verification.json)
+- Rust checks: [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs)
+- Document references: [dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md](../dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md)
+
+<a id="der-348"></a>
+
+## DER-348 · A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Succession
+
+In lean4/WitnessedDifference/RelabelNoether.lean (new statements for the sixth slice of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.PathSum (DER-344), of which the full step relation Full is used, and through it FinitePath and duration of TFQ-0550 and Relabel, push and total_kept of DER-343; formal statements about integer costs on an arbitrary type of configurations; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a derivative, a limit or an equation of motion). Supplied and not derived: a type V of configurations; a cost L : V -&gt; V -&gt; Int on steps (S5_additive_cost_target); two maps s, t : V -&gt; V with Symmetry L s t, which says t (s x) = x, s (t x) = x and L (s x) (s y) = L x y for all x, y. No phase and no amplitude carrier is used. (1) Definitions. twoStepCost L x0 x x2 = L x0 x + L x x2. charge L s t u v = L u (s v) - L u (t v): the cost of the step with its far end moved forward by s, minus the cost with it moved back by t. StationaryAt L s t x0 x x2 says twoStepCost L x0 (s x) x2 = twoStepCost L x0 (t x) x2. This is the only variation considered: the middle configuration moved one place forward and one place back along the relabelling. (2) The action is kept. Under Symmetry L s t the duration of every FinitePath over the full step relation, with step cost L, equals the duration of its image under s (action_kept, by total_kept of DER-343), and t keeps every step cost as well (keep_inverse). (3) Noether at one configuration. Under Symmetry L s t, twoStepCost L x0 (s x) x2 - twoStepCost L x0 (t x) x2 = charge L s t x0 x - charge L s t x x2 (odd_variation). So StationaryAt L s t x0 x x2 holds exactly when charge L s t x0 x = charge L s t x x2 (stationary_iff_charge_kept). (4) Noether along a path. For p : Nat -&gt; V and n, if StationaryAt holds at (p i, p (i + 1), p (i + 2)) for every i &lt; n, then charge L s t (p i) (p (i + 1)) = charge L s t (p 0) (p 1) for every i &lt;= n (charge_conserved). (5) A relabelling that is its own inverse carries no charge: charge L s s u v = 0, with no hypothesis on L (involution_charge_zero). (6) Fixture. On the integers, quad a x y = a (y - x)^2 is kept by the shift x + 1 with inverse x - 1 (shift_symmetry); the charge of the step u -&gt; v is 4 a (v - u), stated as a sum of four equal terms (quad_charge); for a not zero, a path with stationary interior has equal steps (quad_stationary_has_equal_steps). (7) The symmetry is needed. For the cost x y on the integers, which the shift does not keep, the configuration 5 between 1 and -1 is stationary for the shift while the charges of the two steps differ (needs_symmetry). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the cost is an input). The relabelling and its inverse are hypotheses of each statement, not an admission of the DAG. Witnessed in the Rust mirror only, not Lean statements: on 342 pairs of a cost table on three or four residues and a rotation that keeps it, the interior of a path of five configurations is stationary exactly when the charge is the same on every step (the converse direction of (4) on these instances). Compared and not imported: DER-107 (charge_const: a first-order statement on integer polynomial weights over pairs of integers, with a supplied generator and dual numbers; the statement here uses no derivative, any configuration type and a relabelling with an inverse); DER-345 (amp_relabel: a mapped list with its transported kernel keeps the amplitude). OPEN/OWED, not carried: the statement over real configurations with a one-parameter group and a derivative (OWE-46); a relabelling without an inverse; a variation of the middle configuration other than along the relabelling; a charge for a symmetry that keeps the cost only up to a difference of a function of the ends; any link from the charge to a phase or to the path sum of DER-344; every limit.
+
+- Admissions: `S0_lean_core_host`, `S5_additive_cost_target`
+- Derivation: [dag/derivations/08_succession/der_348_relabel_noether.md](../dag/derivations/08_succession/der_348_relabel_noether.md)
+- Lean: [lean4/WitnessedDifference/RelabelNoether.lean](../lean4/WitnessedDifference/RelabelNoether.lean) · `WitnessedDifference.RelabelNoether`
+- Lean declarations: `action_kept`, `keep_inverse`, `odd_variation`, `stationary_iff_charge_kept`, `charge_conserved`, `involution_charge_zero`, `shift_symmetry`, `quad_charge`, `quad_stationary_has_equal_steps`, `needs_symmetry`
+- Verification receipt: [docs/wdp_relabel_noether_verification.json](../docs/wdp_relabel_noether_verification.json)
+- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs](../code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
+- Rust modules: [code/rust/src/spine/succession/relabel_noether.rs](../code/rust/src/spine/succession/relabel_noether.rs)
+- Document references: [docs/research_map.md](../docs/research_map.md), [docs/wdp_relabel_noether.md](../docs/wdp_relabel_noether.md), [dag/derivations/08_succession/der_348_relabel_noether.md](../dag/derivations/08_succession/der_348_relabel_noether.md), [atlas/archive/claims/08_succession/relabel_noether.md](../atlas/archive/claims/08_succession/relabel_noether.md)
+
+### Claim note
+
+Configurations are any type and a cost assigns an integer to each step. Take
+a relabelling `s` with inverse `t` that keeps every step cost. It keeps the
+action of every path.
+
+The charge of a step `u → v` is the cost with the far end moved forward by
+`s` minus the cost with it moved back by `t`. A middle configuration is
+stationary for the relabelling when moving it forward and moving it back
+give the same two-step cost. That holds exactly when the charge of the step
+into it equals the charge of the step out of it. So along a path whose
+interior configurations are all stationary, every step carries the charge of
+the first step.
+
+For the quadratic cost `a (y - x)^2` and the shift of the integers the
+charge is `4a` times the step, and for `a` not zero such a path has equal
+steps. A relabelling that is its own inverse carries no charge. The cost
+`x y`, which the shift does not keep, has a stationary configuration across
+which the charge changes.
+
+No phase, no derivative and no limit is used or stated here.
+
+- [DAG JSON, node DER-348](../dag/derivation_dag.json) and [written derivation](../dag/derivations/08_succession/der_348_relabel_noether.md).
+- Lean [`WitnessedDifference.RelabelNoether`](../lean4/WitnessedDifference/RelabelNoether.lean): `action_kept`, `odd_variation`, `stationary_iff_charge_kept`, `charge_conserved`, `involution_charge_zero`, `quad_charge`, `quad_stationary_has_equal_steps`, `needs_symmetry`, with axioms within `propext` and `Quot.sound` in the [receipt](../docs/wdp_relabel_noether_verification.json).
+- Rust [`spine_succession` tests of `relabel_noether`](../code/rust/src/spine/succession/relabel_noether.rs) check the statements on every cost table on three and four residues that a rotation keeps, and the quadratic fixture on a range of integers.
+- Page with sources, readings and limits: [docs/wdp_relabel_noether.md](../docs/wdp_relabel_noether.md).

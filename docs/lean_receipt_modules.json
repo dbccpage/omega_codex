@@ -3570,6 +3570,18 @@
       "receipt": "docs/wdp_quadratic_path_sum_verification.json"
     },
     {
+      "module": "WitnessedDifference.RelabelNoether",
+      "namespace": "WitnessedDifference.RelabelNoether.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.PathSum"
+      ],
+      "receipt": "docs/wdp_relabel_noether_verification.json"
+    },
+    {
       "module": "WitnessedDifference.EditableChordSquare",
       "namespace": "WitnessedDifference.EditableChordSquare.",
       "allowed_axioms": [
@@ -3639,6 +3651,44 @@
         "FiniteToContinuum.CharacterOrthogonality"
       ],
       "receipt": "docs/wdp_path_sum_extensions_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.FamilyRelations",
+      "namespace": "WitnessedDifference.FamilyRelations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.NaturalSectionHolonomy",
+        "WitnessedDifference.PresentationIdentity"
+      ],
+      "receipt": "docs/wdp_family_relations_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ComponentHolonomy",
+      "namespace": "WitnessedDifference.ComponentHolonomy.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.NaturalSectionHolonomy"
+      ],
+      "receipt": "docs/wdp_component_holonomy_verification.json"
+    },
+    {
+      "module": "IncidenceGraphBudgets",
+      "namespace": "OmegaCodex.IncidenceGraphBudgets.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "IncidenceIdentity",
+        "WitnessedDifference.ObserverResolution"
+      ],
+      "receipt": "docs/incidence_graph_budgets_verification.json"
     }
   ]
 }

@@ -30,7 +30,7 @@ A **mutation test** makes a deliberate change, such as dropping an assumption wh
 
 ## What the project actually establishes
 
-At this Atlas revision, the DAG has 522 nodes: 435 DERIVED, 77 OWED and 10 IMAGINED. The 77 owed entries include 71 open proof obligations. The graph records 1,637 edges, including 645 edges for required admissions. The Lean inventory lists 319 modules and 9,405 theorems.
+At this Atlas revision, the DAG has 526 nodes: 439 DERIVED, 77 OWED and 10 IMAGINED. The 77 owed entries include 66 open proof obligations. The graph records 1,657 edges, including 650 edges for required admissions. The Lean inventory lists 323 modules and 9,427 theorems.
 
 The [claim ledger](../../../atlas/atlas_claim_ledger.md) maps each node to its recorded evidence. Lean checks statements under their stated assumptions. Rust checks can compute finite instances, compare a mirror against an independent baseline, or verify an evidence file. Check which job the linked Rust source performs.
 

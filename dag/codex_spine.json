@@ -58,9 +58,9 @@
       "about": "Isomorphism, transport, natural sections, holonomy and gluing.",
       "exit_test": "A univalence statement for finite presentations, or a recorded obstruction to one.",
       "status": "PARTLY_MET",
-      "forced": "A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701).",
-      "admitted": "Family closure (OWE-31, OWE-32), heterogeneous crossing (OWE-29). The identity type is Lean's, where an equality has at most one proof.",
-      "missing": "The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Deciding isomorphism of finite presentations is checked by search in two independent Rust censuses, not in Lean."
+      "forced": "A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701). Heterogeneous closures preserve naturality and free closure preserves loop actions (DER-360). With component data, loop-fixed values extend uniquely (DER-361). Incidence budgets encode graph colouring (DER-362).",
+      "admitted": "Per-arrow isomorphisms and parallel equations, with equality of interpretations for descent (DER-360). Component index, representatives and routes for unique gluing (DER-361).",
+      "missing": "The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Unrestricted holonomy gluing remains open and implies weak excluded middle (OWE-28, DER-361). Deciding finite presentation isomorphism is checked in two Rust censuses."
     },
     {
       "key": "R7",
@@ -628,6 +628,10 @@
     "OWE-118": "R3",
     "DER-347": "R3",
     "DER-345": "R3",
-    "DER-346": "R6"
+    "DER-346": "R6",
+    "DER-360": "R6",
+    "DER-361": "R6",
+    "DER-362": "R6",
+    "DER-348": "R3"
   }
 }

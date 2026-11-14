@@ -7,9 +7,13 @@
 - Transcribed all 522 nodes into [the claim ledger](atlas_claim_ledger.md), including 11 existing claim notes and the available paths to written derivations, Lean declarations, receipts, and Rust evidence.
 - Inventoried 43 tracked PDFs, 48 tracked TeX files, and 47 local metadata or citation files below. PDF SHA-256 values identify the local bytes.
 
+## Main integration
+
+Integrated DER-348 and DER-360 through DER-362 from main at `6793db8c`. The Atlas and ledger now cover all 526 DAG nodes.
+
 ## Archive relocation
 
-The original Genesis introduction, Codex chapters, claim pages, and four paper collections now live in [the archive](archive/). Their files retain their original bytes. Links embedded in these snapshots use their original layout. For historical navigation, use the source revision recorded above.
+The Genesis introduction, Codex chapters, claim pages, and four paper collections now live in [the archive](archive/). The archive matches the source files on main at 6793db8c byte for byte. Links embedded in these snapshots use their original layout. For historical navigation, use the source revision recorded above.
 
 The [Atlas](atlas.md) and [claim ledger](atlas_claim_ledger.md) are the current reading and evidence entry points. Local inventory links below point to the relocated files.
 

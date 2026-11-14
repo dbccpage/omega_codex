@@ -8,7 +8,7 @@ This book follows the seven rungs of the [Codex spine](../docs/codex_spine.md), 
 
 Bracketed IDs refer to nodes in the [derivation DAG](../dag/derivation_dag.json). The [claim ledger](atlas_claim_ledger.md) gives the recorded statement, status, evidence, and admissions for each node. The chapter prose includes known differences between DAG descriptions and their evidence. The [change log](atlas_change_log.md) records this consolidation and the repository revision it uses.
 
-The integrated graph sorts its 522 nodes into three buckets: 435 DERIVED, 77 OWED and 10 IMAGINED.
+The integrated graph sorts its 526 nodes into three buckets: 439 DERIVED, 77 OWED and 10 IMAGINED.
 
 - **DERIVED** nodes are statements checked in constructive Lean 4 (no `sorry`, no `Classical.choice`) or by finite checks, in a model the node declares. The finite checks are now Rust; some older nodes were first checked by Python scripts, and those historical runs are not counted as Rust runs. Some are **conditional**: checked, but with a premise that is an owed node, which the chapter then names.
 - **OWED** nodes are debts. Some are admissions supplied on purpose and priced, such as the host logic itself [OWE-01]. The rest are open obligations: statements the Codex needs and does not yet have.
@@ -499,6 +499,8 @@ On two configurations with signs and the squared difference as cost, the sum ove
 
 For the quadratic cost a ((x - x0)^2 + (x2 - x)^2), a sufficient condition for factoring the middle sum is that n divides 2a(2v - 1) for an integer v. This covers odd n and n = 2. The period-four Lean fixture fixes x0 = 0 and checks x2 in {0,1,2,3}; Rust checks all sixteen residue endpoint pairs. At period three, the Eisenstein-integer factor is -1 - 2w [DER-347]. The general converse, evaluation of the factor, and a link to the variation theorem of DER-107 remain open.
 
+A finite Noether statement needs no phase. Take an integer cost on steps and a relabelling s with inverse t that keeps every step cost; it then keeps the action of every path. The charge of a step is its cost with the far end moved forward by s minus its cost with the far end moved back by t. A middle configuration is stationary for the relabelling, meaning that moving it forward and moving it back give the same two-step cost, exactly when the charge of the step into it equals the charge of the step out of it. Along a path whose interior configurations are all stationary, every step carries the charge of the first step. For the quadratic cost a (y - x)^2 and the shift of the integers the charge is 4a times the step, so for a not zero such a path has equal steps. The cost x y, which the shift does not keep, has a stationary configuration across which the charge changes [DER-348]. The statement over real configurations with a derivative stays owed [OWE-46].
+
 ### What is forced, what is admitted, what is missing
 
 The exit test asks for counting and the naturals recovered from the succession of occurrences, with the composition law priced. The spine's verdict is partly met.
@@ -875,7 +877,7 @@ and a pair is fixed by every closed walk at $a$ exactly when its image under $g_
 
 A bounded census supports the two criteria as a finite computation: over 665064 assignments of permutations to the arrows of small chains, a triangle, a square, a star and a ladder, an exhaustive section search and the holonomy criterion agree with 0 disagreements, and all 23816 chain assignments admit a section [DER-169]. The node warns that a pass shows nothing about the criterion without the constant-roots hypothesis or for larger graphs.
 
-Two debts sit here. The holonomy criterion without the constant-roots hypothesis is said to hold classically by choosing a base root in each walk-component; no Lean theorem states it and no core-only derivation is carried, so its use would admit a choice [OWE-28]. And although the statements range over families with a carrier per object, no carried instance has an inhabited arrow between objects of different carrier types; the heterogeneous crossing is owed, with a supplied `PresIso` per crossing arrow as its admission [OWE-29].
+For arbitrary roots, loop-fixed assignments at the roots and at all objects are equivalent. With a representative and routes in each component, loop-fixed values extend uniquely. The unrestricted gluing principle implies weak excluded middle [DER-361, OWE-28]. The crossing from a Boolean observer to a `Fin 2` observer has a natural section when the single supplied isomorphism is the only arrow. A second, flipped crossing rules that out [DER-360, OWE-29].
 
 ### Flux, faces and the price of repair
 
@@ -913,9 +915,9 @@ In the guarded 3-cube all six paths commute, and puncturing a 2-face breaks cohe
 
 **Forced, given the admissions.** A natural section exists iff an admissible pair is fixed: at one object by the endomorphism [DER-15], and over declared many-object families by the generators of a forest or, with constant roots, by every closed walk at each root [DER-132]. Readings are invariant under isomorphism: collapse and separability on `Regime4` [DER-105], counts, derivability, separability, collapse and uniform-stake demand on `RungRegime` [DER-106], and the readings E1, E3, E4, E8 [DER-135]. Hom-sets of a connected groupoid are coordinatised by the automorphisms of a root, uniquely iff those are trivial [DER-256].
 
-**Admitted.** In every one of these the isomorphisms are supplied data: invertible per-arrow maps, declared families and forests, supplied `Iso` inhabitants, connectors [DER-106, DER-132, DER-256]. The operation laws on presentation isomorphisms are admitted in the reading that they hold on the transported pair map only [OWE-30]. Arrows of a family are free generators, and closure is taken on flat families only [OWE-31, OWE-32]. Whether the witness data of the fixed-point obstruction is invariant under closing is not stated [OWE-33]. Crossing between carriers of different types has no carried instance [OWE-29], and the holonomy criterion without constant roots would cost a choice [OWE-28].
+The models take per-arrow isomorphisms, declared families, forests and connectors as data [DER-106, DER-132, DER-256]. Heterogeneous closure preserves naturality. Equations between parallel walks descend when their isomorphism records agree, and the related closure preserves the same natural sections [DER-360, OWE-31, OWE-32]. Free closure preserves all closed-walk actions on pairs. One action can become a single endomorphism after closure through the composition of two crossings [DER-360, OWE-33].
 
-The record-level associativity, unit and inverse laws of PresIso, and the failure of the pair map to determine its record, are now carried [DER-700]. Isomorphic presentations are identified in the quotient, while the untruncated form using Lean equality holds exactly at rigid presentations [DER-701]. Nontrivial automorphisms exhibit a limit of that host identity type; they are not a general obstruction for the Codex. A host with univalent identity types remains an explicitly open track [OWE-350]. The older record-law obligation [OWE-30] is preserved with the new discharge evidence; its bucket is not silently changed. R6 is partly met.
+The record-level associativity, unit and inverse laws of PresIso, and the failure of the pair map to determine its record, are now carried [DER-700]. Isomorphic presentations are identified in the quotient, while the untruncated form using Lean equality holds exactly at rigid presentations [DER-701]. Nontrivial automorphisms exhibit a limit of that host identity type; they are not a general obstruction for the Codex. A host with univalent identity types remains an explicitly open track [OWE-350]. The record laws discharge the historical obligation [OWE-30]. R6 is partly met.
 
 The off-image example gives two PresIso records with the same pair map but different forward maps [DER-700]. The Bool xor automorphism supplies the stated limit of Lean equality [DER-701]. Neither is a general obstruction to identifying presentations in another host; that is the open track [OWE-350].
 
@@ -926,7 +928,7 @@ The next rung asks whether the Omega engine builds from the Codex alone. It now 
 For locally distinct incidences, the minimum occupant budget is the colouring
 budget of the quotient incompatibility graph whenever a finite colouring exists.
 For a rooted connected parity graph with decidable odd reachability, two occupants
-suffice exactly when every closed walk has even parity [DER-346].
+suffice exactly when every closed walk has even parity [DER-346]. In the other direction, every graph gives an incidence system with the same colourability for each budget of at least two. A clique on n vertices forces n occupants in its encoding [DER-362].
 
 <a id="chapter-7"></a>
 
@@ -2120,6 +2122,10 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-347 · The Middle Sum for the Quadratic Cost: When the Number of Units to the Turn Divides 2a(2v - 1) for Some Integer v, the Sum over One Middle Configuration Is a Phase of the Ends Times a Factor That Does Not Depend on the Ends; This Covers Every Odd Number of Units and Two Units, and Fails at Four](atlas_claim_ledger.md#der-347) | DERIVED | Succession | Yes |
 | [DER-345 · Reindexing, gauge covariance, and quadratic composition of finite path sums](atlas_claim_ledger.md#der-345) | DERIVED | Succession | Yes |
 | [DER-346 · Occupant budgets, quotient colouring, and parity for locally distinct incidences](atlas_claim_ledger.md#der-346) | DERIVED | Identity of presentations | Yes |
+| [DER-360 · Heterogeneous presentation families, compatible arrow equations, and loop actions](atlas_claim_ledger.md#der-360) | DERIVED | Identity of presentations | Yes |
+| [DER-361 · Unique componentwise gluing and a weak excluded middle lower bound](atlas_claim_ledger.md#der-361) | DERIVED | Identity of presentations | Yes |
+| [DER-362 · Graph colouring reduces to incidence budgets, with exact clique budgets](atlas_claim_ledger.md#der-362) | DERIVED | Identity of presentations | Yes |
+| [DER-348 · A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step](atlas_claim_ledger.md#der-348) | DERIVED | Succession | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
