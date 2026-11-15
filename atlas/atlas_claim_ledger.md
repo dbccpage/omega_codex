@@ -110,6 +110,8 @@ The [Python module context audit](../dag/derivations/architecture_review/2026-11
 
 The [packet schema identity review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#packet-schema-identity-and-llm-turn-admission) records 12 namespace pairs and the acceptance differences between the pinned packet schemas, PFP normal form and typed value. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/receipt.json) binds 138 case-layer outcomes to exact source revisions.
 
+The [LLM-turn consumer audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#llm-turn-schema-consumers-and-historical-custody) traces the typed CLI and persistence routes, packet conformance selectors, and the removal of Anomalon’s older normal-form schema. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/consumer_receipt.json) binds both typed implementations to the same 23 cases, records their distinct native digest namespaces, and preserves the retired bytes.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
