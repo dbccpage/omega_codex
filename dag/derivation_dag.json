@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "91307bbe9abcd6003a7476b086c8e26e71389a0c08cbd018cb67d10c1d07871f"
+          "sha256": "b68fb6845bbc1696eddd1f597aa2322ded26a67fb746e7e7e9bad8e7993d10e7"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,9 +29,9 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "bf2f372d198e258b158d4eeb717dae365b78bd771bb8fcf374266491c0fa54c6",
+          "sha256": "dc32a79eafbcf1c1a07394bd9bd32531da3be7e4f4f07f49799334aba40f31d1",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "e6b396be9fbbe9ba25ba21b5840cfa9f39259c0ed66763dbba6341932c13d09a"
+          "uncompressed_sha256": "24af2445a34101178e4e98f405c3c4a69c5b0c2e49cf7bb547ed4eee09559c3a"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "1773b1e6abe6e931556cbc58c6804cd3b8f611240ddb3082035c2cf8f85eab5d"
+          "sha256": "dcd18f2fac55cad50e3989a9d7ed513a192f8d9ea768a30dbc38f26d153de477"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -210,12 +210,21 @@
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/paper_release_tool_custody/file_pairs.json.gz",
           "sha256": "f7bf672b1da08bc01831721051f0dd66b0658ded6a00723760329c7bcff44c93",
           "uncompressed_sha256": "b31684fe94605750a5fad8eeefe49e4d3c741cddee92296308b1fccd3ca9b84a"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/receipt.json",
+          "sha256": "9e77915e7613678e8c424700fc4cf2ceefa28447d6aef80576cfc8dc2d235acf"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/pair_attachments.json.gz",
+          "sha256": "1d6977eb416ae27543fd0fc3c5ad0f93f358569697410355ffbdf88dc9302271",
+          "uncompressed_sha256": "9d40eb8b7f2226ce170cb2ec3cbdc3e244070395d1f584f3c465ca804646ecdb"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1660,
+        "inventory_records": 1663,
         "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
