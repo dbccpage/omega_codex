@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "ed8c6bf96fce9c9b3665e6b169945fc002b1b664836f861154f74d5f8d2c948f"
+          "sha256": "b8ecfb02d966df3468580c509c8fc393e387399a383af5ed20d0d4ac726da7dd"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,9 +29,9 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "335b3aa24c8b2b164e6954320b10f7c6001784f67fc876bf818e3e9187294ee4",
+          "sha256": "1768d426452b4aa0d32d93faf2540d307fb968ed67df78bc2901d6001d3bb808",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "2c899aa51cbb78e889459798593b6ac5e5a3aa8eaabcc4c5ef164cc3da293687"
+          "uncompressed_sha256": "765c2630599ce9637bda42abf5dbe74fb9e86db264e0d67100b4665e6e9cfa8f"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "c25e502a66082ac40f7feaa1feb5f23a69c598be53c9bcb94714cb53f9ac7675"
+          "sha256": "4e56d588a94ec83d57b4a1941da9b37a055c138fea5e672e3354b7110517fbfd"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -284,12 +284,16 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/core_propositions_receipt.json",
           "sha256": "4051a78ea3aa609f6927e5a80a4dc1aeebcab9fecd0a857eaade865e9d7a9c35"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/graph_cochain_receipt.json",
+          "sha256": "2f7eb7093b437e9c6910b2ab0c3665f92a048dbe44765b087687cfecac010619"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1700,
+        "inventory_records": 1703,
         "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,

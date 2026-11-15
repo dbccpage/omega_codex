@@ -1,0 +1,1634 @@
+{
+  "schema": "omega_codex.architecture_review.graph_cochain_correspondence.v1",
+  "task": "T1/T2",
+  "authority_effect": "None",
+  "evidence_tag": "ran",
+  "publication_base": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "prior_receipts": [
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/index.json.gz",
+      "sha256": "16bccf89d34ae75568dfb0be712a8882f03f58bdf52aa4f0a77ec1077d53474a",
+      "uncompressed_sha256": "c3694ae4473591cff66b0804d2eff4a6bd2e8eba81729db46838852d5c9a2266"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/receipt.json",
+      "sha256": "c5b8d7392ddf124474e7fcb236ccf845c7d93f8aee973ad3fad05ce0950b0d31"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/genesis_context_receipt.json",
+      "sha256": "48b3dcab9bb10a6f2e68eb467789fad2cc4bba890f8fba24e9f305bd52d3da53"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/core_propositions_receipt.json",
+      "sha256": "4051a78ea3aa609f6927e5a80a4dc1aeebcab9fecd0a857eaade865e9d7a9c35"
+    }
+  ],
+  "prior_candidate_groups_reviewed": 50,
+  "candidate_groups_reviewed": 3,
+  "remaining_candidate_groups": 33,
+  "groups": [
+    {
+      "id": "3b842ecf659fb52ac6e1c5180ba7466adae7a2f5c7a717bb9b0faf8c63bfe377",
+      "concept": "Inverse of an automorphism of a finite simple graph",
+      "claim": "Coordinate maps copy symmetric loopless Boolean adjacency. Under the maps, equality of corresponding Boolean entries is equivalent to the iff of their truth predicates. The two directions of the vertex inverse remain separate premises.",
+      "proof": "BinderStructureProbe.Graphs.automorphism_agrees",
+      "bindings": {
+        "id": "DER-332",
+        "dag": {
+          "repo": "omega_codex",
+          "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+          "path": "dag/derivation_dag.json",
+          "line": 35357
+        },
+        "derivations": [
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "dag/derivations/integration/lean_receipts/wdp_leibnizian_graph_verification.json",
+            "sha256": "8054820861e4ddf1515a861fea346134e03878cf22cae9c6c9ecee9fac612b20"
+          }
+        ],
+        "lean": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+        "rust_checks": [
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs",
+            "sha256": "dfa5774d4eb6f24cdc1e210df0dd9d8d3df55a0adfa30bd40edac9a071959343"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g07/tests/test_check_leibnizian_graph.rs",
+            "sha256": "e4be78b4e2ef4405f80612328d23c98b3c9206c86501fa561f6616deef2d02b9"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs",
+            "sha256": "fa50e4e4386dbdbd24b2fa9f447b6ed314ef4cf61679f9cb39d5aaf1d7bf356b"
+          }
+        ]
+      },
+      "relation_checked": "Lean checked the recorded correspondence on the stated representation, within the explicit source prefix where applicable.",
+      "coordinates": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+          "aliases": 1,
+          "blob": "6cb86f79c7c55cda39b317584afb8c4e0d91f9e1",
+          "name": "IsAut.inv",
+          "line": 86,
+          "end_line": 86,
+          "rawKey": "15d27c49e01d2045950ad7bf0047ccbd2340020944a03310742ce038b10fb611",
+          "header": "{ G : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut G σ τ ) : IsAut G τ σ",
+          "source_sha256": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
+          "statement_text": "theorem IsAut.inv {G : Graph n} {σ τ : Fin n → Fin n} (h : IsAut G σ τ) : IsAut G τ σ",
+          "replay": "native Lean statement and axiom replay"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/control.lean",
+          "aliases": 1,
+          "blob": "4185b2c5e7be3ca5170a8f6b5cf755b37edb80ae",
+          "name": "isAut_symm",
+          "line": 124,
+          "end_line": 124,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "7ba4f3cfdc013d752fd40b45634409b271734f9cc6265c2e4e13189f4e67a25f",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m1.lean",
+          "aliases": 1,
+          "blob": "267783c0efbcd7e5a40dfb60739dc2a49c640ddf",
+          "name": "isAut_symm",
+          "line": 124,
+          "end_line": 124,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "a2856870599326f44cfce2bbe24af98303702dc35fa272371f0f3f296cb7e3e4",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m2.lean",
+          "aliases": 1,
+          "blob": "0298a862b74696c7c49b86741f899daef06369be",
+          "name": "isAut_symm",
+          "line": 124,
+          "end_line": 124,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "883659ddc480d0b7b25f90e98bf71e053b22a76c9acbc1ae44d3f0596497ad97",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m2_equivalent.lean",
+          "aliases": 1,
+          "blob": "7cf2346ae9f58aa0ab8ccb9c5dc1b0a10e358415",
+          "name": "isAut_symm",
+          "line": 118,
+          "end_line": 118,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "eec71a3107096fe97c6e05b0da06e27dfd9b3a548566226362e664be85f69da8",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m3.lean",
+          "aliases": 1,
+          "blob": "6f9306ebf8f22a2647128f176079b0bd2d584647",
+          "name": "isAut_symm",
+          "line": 124,
+          "end_line": 124,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "052f9cce9481ed2563d02f310727331288f2407225a847092c8a5334e71befcb",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m4.lean",
+          "aliases": 1,
+          "blob": "a46a46f270ed2bca5ba86b2605e7abf95b924074",
+          "name": "isAut_symm",
+          "line": 124,
+          "end_line": 124,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "d927ab6e9d30a8ffc2aba5c0176428e1b164684edbc3a78c440b5e44e66461fd",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m5.lean",
+          "aliases": 1,
+          "blob": "dfa1c21f65f1ccc33999660bcd2d3b300f7ef5af",
+          "name": "isAut_symm",
+          "line": 124,
+          "end_line": 124,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "090634adfd32d7ae258c0542a2ee565b274dfcebb31e2920db2ef901bb6f4905",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m6.lean",
+          "aliases": 1,
+          "blob": "1c389fcee071f4d0167811ec4a0f4e67f1f99c91",
+          "name": "isAut_symm",
+          "line": 124,
+          "end_line": 124,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "d325d7e88f07251a4577e19c50049924b3ff6d59c3caa7ab3dbbd58065c060d6",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/VarietyGraph.lean",
+          "aliases": 1,
+          "blob": "cdd989f3c397e5606d7279f62f49ec2b9b44d662",
+          "name": "isAut_symm",
+          "line": 124,
+          "end_line": 124,
+          "rawKey": "4b4cba94225f17d8ec6f1fa2dc07d8fc0c7883dcec20621f653fec8a4510c7c1",
+          "header": "{ g : Graph n } { σ τ : Fin n → Fin n } ( h : IsAut g σ τ ) : IsAut g τ σ",
+          "source_sha256": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
+          "statement_text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ",
+          "replay": "native Lean statement and axiom replay"
+        }
+      ],
+      "rust": {
+        "executed": {
+          "repo": "omega_codex",
+          "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+          "path": "code/rust/checks/checks_g07/tests/test_check_leibnizian_graph.rs",
+          "sha256": "e4be78b4e2ef4405f80612328d23c98b3c9206c86501fa561f6616deef2d02b9"
+        },
+        "tests_passed": 9,
+        "limit": "The finite graph suite covers the registered graph fixtures and does not independently prove predicate transport."
+      }
+    },
+    {
+      "id": "8498d18e0e6e213c33f18b6ec3ac4d532d3e55445bddb38f489d4b16e1bc51a7",
+      "concept": "Gauge invariance under restriction to an oriented triangular face",
+      "claim": "The tetrahedral cochain has four vertex values, six oriented edge values and four face values. The comparison restricts to vertices 0, 1 and 2, sends e02 to -e20 through the orientation reversal, and reads f012. Vertex coboundary, edge addition and edge coboundary commute with the restriction.",
+      "proof": "BinderStructureProbe.Faces.face_gauge_identity",
+      "bindings": {
+        "id": "DER-53",
+        "dag": {
+          "repo": "omega_codex",
+          "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+          "path": "dag/derivation_dag.json",
+          "line": 4217
+        },
+        "derivations": [
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "dag/derivations/06_wdp/der_53_wdp_discrete_gauss_bonnet_and_regge_curvature_split.md",
+            "sha256": "01e6aca7e0843386ceefde6e9969c19ad6d6a41865243af479710182c9803482"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "dag/derivations/06_wdp/lean_receipts/wdp_discrete_gauss_bonnet_verification.json",
+            "sha256": "c9fcda87cbebb93566620674db439de9c58dd58a737f2a6424b9b82f7e58949a"
+          }
+        ],
+        "lean": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+        "rust_checks": [
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+            "sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+            "sha256": "b608858524502d04d8bb8359731e45535c4285d4e8913fb07fbccf44788f3438"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g07/src/bin/check_cayley_menger_volume.rs",
+            "sha256": "d17fc6ee005007e46054d0e025197c1555d52acfd00cb5de236c4153f038dee9"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g06/src/bin/check_regge_rational_turn.rs",
+            "sha256": "4351306a2fd27c3c48365589cd2d2c1231453a883a3473f11e5c55f54b8d1867"
+          }
+        ]
+      },
+      "relation_checked": "Lean checked the recorded correspondence on the stated representation, within the explicit source prefix where applicable.",
+      "coordinates": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+          "aliases": 1,
+          "blob": "dd61ab57e7f1e40fcd1142c604b71ede52df8344",
+          "name": "cochain_curvature_gauge_invariant",
+          "line": 125,
+          "end_line": 126,
+          "rawKey": "8372bd4543c0da0f7fed900a5a9af81df38ff8e7f9e30379ccd1a5587e7c4ca5",
+          "header": "( ω : Cochain1 ) ( φ : Cochain0 ) : d1 ( add1 ω ( d0 φ ) ) = d1 ω",
+          "source_sha256": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10",
+          "statement_text": "theorem cochain_curvature_gauge_invariant (ω : Cochain1) (φ : Cochain0) :\n    d1 (add1 ω (d0 φ)) = d1 ω",
+          "replay": "native Lean statement and axiom replay"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/FiniteCochain.lean",
+          "aliases": 1,
+          "blob": "c007e20cc5a09f5301017ef5e8cca1cdc2cb6b38",
+          "name": "d1_add_coboundary",
+          "line": 45,
+          "end_line": 46,
+          "rawKey": "930fed96f742006c853046d89b6e8e549e19077316f764f3f4bcba27486003e4",
+          "header": "( b : Cochain1 ) ( a : Cochain0 ) : d1 ( add1 b ( d0 a ) ) = d1 b",
+          "source_sha256": "344749ef8c272d08ff04702031ce24e3cc5b41709f6c47d5f95afb2c3bf6d9f8",
+          "statement_text": "theorem d1_add_coboundary (b : Cochain1) (a : Cochain0) :\n    d1 (add1 b (d0 a)) = d1 b",
+          "replay": "native Lean statement and axiom replay"
+        }
+      ],
+      "rust": {
+        "linked_checks": [
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+            "sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+            "sha256": "b608858524502d04d8bb8359731e45535c4285d4e8913fb07fbccf44788f3438"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g07/src/bin/check_cayley_menger_volume.rs",
+            "sha256": "d17fc6ee005007e46054d0e025197c1555d52acfd00cb5de236c4153f038dee9"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g06/src/bin/check_regge_rational_turn.rs",
+            "sha256": "4351306a2fd27c3c48365589cd2d2c1231453a883a3473f11e5c55f54b8d1867"
+          }
+        ],
+        "scope": "The DER-53 derivation links these Rust suites. The face restriction crossover was checked in Lean in this checkpoint."
+      }
+    },
+    {
+      "id": "96809aaff6bd9a638e9099573b86086dd49586d9f8399c07d0ad950532364b8b",
+      "concept": "Zero-radius reachability on a finite simple graph",
+      "claim": "Both graphs use symmetric loopless Boolean adjacency. The maps preserve Within at all natural radii by induction. Radius zero has the single condition that the vertex equals the selected center.",
+      "proof": "BinderStructureProbe.Graphs.within_agrees",
+      "bindings": {
+        "id": "DER-332",
+        "dag": {
+          "repo": "omega_codex",
+          "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+          "path": "dag/derivation_dag.json",
+          "line": 35357
+        },
+        "derivations": [
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "dag/derivations/integration/lean_receipts/wdp_leibnizian_graph_verification.json",
+            "sha256": "8054820861e4ddf1515a861fea346134e03878cf22cae9c6c9ecee9fac612b20"
+          }
+        ],
+        "lean": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+        "rust_checks": [
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs",
+            "sha256": "dfa5774d4eb6f24cdc1e210df0dd9d8d3df55a0adfa30bd40edac9a071959343"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g07/tests/test_check_leibnizian_graph.rs",
+            "sha256": "e4be78b4e2ef4405f80612328d23c98b3c9206c86501fa561f6616deef2d02b9"
+          },
+          {
+            "repo": "omega_codex",
+            "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+            "path": "code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs",
+            "sha256": "fa50e4e4386dbdbd24b2fa9f447b6ed314ef4cf61679f9cb39d5aaf1d7bf356b"
+          }
+        ]
+      },
+      "relation_checked": "Lean checked the recorded correspondence on the stated representation, within the explicit source prefix where applicable.",
+      "coordinates": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+          "aliases": 1,
+          "blob": "6cb86f79c7c55cda39b317584afb8c4e0d91f9e1",
+          "name": "within_zero",
+          "line": 64,
+          "end_line": 64,
+          "rawKey": "89790e0e6daf208b83e593a58cfac1dbbd4dbe2d8809e32125f5e879704cd8f7",
+          "header": "( G : Graph n ) ( i v : Fin n ) : Within G 0 i v ↔ v = i",
+          "source_sha256": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
+          "statement_text": "theorem within_zero (G : Graph n) (i v : Fin n) : Within G 0 i v ↔ v = i",
+          "replay": "native Lean statement and axiom replay"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/control.lean",
+          "aliases": 1,
+          "blob": "4185b2c5e7be3ca5170a8f6b5cf755b37edb80ae",
+          "name": "within_zero",
+          "line": 91,
+          "end_line": 91,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "7ba4f3cfdc013d752fd40b45634409b271734f9cc6265c2e4e13189f4e67a25f",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m1.lean",
+          "aliases": 1,
+          "blob": "267783c0efbcd7e5a40dfb60739dc2a49c640ddf",
+          "name": "within_zero",
+          "line": 91,
+          "end_line": 91,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "a2856870599326f44cfce2bbe24af98303702dc35fa272371f0f3f296cb7e3e4",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m2.lean",
+          "aliases": 1,
+          "blob": "0298a862b74696c7c49b86741f899daef06369be",
+          "name": "within_zero",
+          "line": 91,
+          "end_line": 91,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "883659ddc480d0b7b25f90e98bf71e053b22a76c9acbc1ae44d3f0596497ad97",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m2_equivalent.lean",
+          "aliases": 1,
+          "blob": "7cf2346ae9f58aa0ab8ccb9c5dc1b0a10e358415",
+          "name": "within_zero",
+          "line": 85,
+          "end_line": 85,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "eec71a3107096fe97c6e05b0da06e27dfd9b3a548566226362e664be85f69da8",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m3.lean",
+          "aliases": 1,
+          "blob": "6f9306ebf8f22a2647128f176079b0bd2d584647",
+          "name": "within_zero",
+          "line": 91,
+          "end_line": 91,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "052f9cce9481ed2563d02f310727331288f2407225a847092c8a5334e71befcb",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m4.lean",
+          "aliases": 1,
+          "blob": "a46a46f270ed2bca5ba86b2605e7abf95b924074",
+          "name": "within_zero",
+          "line": 91,
+          "end_line": 91,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "d927ab6e9d30a8ffc2aba5c0176428e1b164684edbc3a78c440b5e44e66461fd",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m5.lean",
+          "aliases": 1,
+          "blob": "dfa1c21f65f1ccc33999660bcd2d3b300f7ef5af",
+          "name": "within_zero",
+          "line": 91,
+          "end_line": 91,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "090634adfd32d7ae258c0542a2ee565b274dfcebb31e2920db2ef901bb6f4905",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m6.lean",
+          "aliases": 1,
+          "blob": "1c389fcee071f4d0167811ec4a0f4e67f1f99c91",
+          "name": "within_zero",
+          "line": 91,
+          "end_line": 91,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "d325d7e88f07251a4577e19c50049924b3ff6d59c3caa7ab3dbbd58065c060d6",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "source blocks match the checked primary declaration, with whole-file status recorded from pinned evidence"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/VarietyGraph.lean",
+          "aliases": 1,
+          "blob": "cdd989f3c397e5606d7279f62f49ec2b9b44d662",
+          "name": "within_zero",
+          "line": 91,
+          "end_line": 91,
+          "rawKey": "09cd5e4099a054dc5ebbf2e7dac33c2ecde99f48fef099a76de575d4c8026670",
+          "header": "( g : Graph n ) ( i v : Fin n ) : Within g 0 i v ↔ v = i",
+          "source_sha256": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
+          "statement_text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i",
+          "replay": "native Lean statement and axiom replay"
+        }
+      ],
+      "rust": {
+        "executed": {
+          "repo": "omega_codex",
+          "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+          "path": "code/rust/checks/checks_g07/tests/test_check_leibnizian_graph.rs",
+          "sha256": "e4be78b4e2ef4405f80612328d23c98b3c9206c86501fa561f6616deef2d02b9"
+        },
+        "tests_passed": 9,
+        "limit": "The finite graph suite covers the registered graph fixtures and does not independently prove predicate transport."
+      }
+    }
+  ],
+  "replay": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "exact_sources": [
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+        "module": "PinnedCodexGraph",
+        "sha256": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
+        "compiled_sha256": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
+        "source_prefix_bytes": null,
+        "inserted_tail": null,
+        "exit": 0
+      },
+      {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/VarietyGraph.lean",
+        "module": "PinnedTfqGraph",
+        "sha256": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
+        "compiled_sha256": "1ce1ff9913813ba3c87014c4f3d98dd4f3e467a687d8d7386445f944fd2a31f0",
+        "source_prefix_bytes": 7325,
+        "inserted_tail": "end VarietyGraph\n",
+        "exit": 0
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+        "module": "PinnedCodexFace",
+        "sha256": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10",
+        "compiled_sha256": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10",
+        "source_prefix_bytes": null,
+        "inserted_tail": null,
+        "exit": 0
+      },
+      {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/FiniteCochain.lean",
+        "module": "PinnedTfqFace",
+        "sha256": "344749ef8c272d08ff04702031ce24e3cc5b41709f6c47d5f95afb2c3bf6d9f8",
+        "compiled_sha256": "344749ef8c272d08ff04702031ce24e3cc5b41709f6c47d5f95afb2c3bf6d9f8",
+        "source_prefix_bytes": null,
+        "inserted_tail": null,
+        "exit": 0
+      }
+    ],
+    "probe_text": "import PinnedCodexGraph\nimport PinnedTfqGraph\nimport PinnedCodexFace\nimport PinnedTfqFace\n\nnamespace BinderStructureProbe\n\nnamespace Graphs\nopen WitnessedDifference.LeibnizianGraph\n\ndef fromTFQ {n : Nat} (G : VarietyGraph.Graph n) : Graph n :=\n  ⟨G.adj, G.symm, G.irrefl⟩\n\ndef toTFQ {n : Nat} (G : Graph n) : VarietyGraph.Graph n :=\n  ⟨G.adj, G.symm, G.irrefl⟩\n\ntheorem from_to {n : Nat} (G : Graph n) : fromTFQ (toTFQ G) = G := by cases G <;> rfl\ntheorem to_from {n : Nat} (G : VarietyGraph.Graph n) : toTFQ (fromTFQ G) = G := by cases G <;> rfl\n\ntheorem within_agrees {n : Nat} (G : VarietyGraph.Graph n) (k : Nat) (i v : Fin n) :\n    Within (fromTFQ G) k i v ↔ VarietyGraph.Within G k i v := by\n  induction k generalizing v with\n  | zero => rfl\n  | succ k ih =>\n    constructor\n    · intro h\n      rcases h with h | ⟨u, hu, huv⟩\n      · exact Or.inl ((ih v).mp h)\n      · exact Or.inr ⟨u, (ih u).mp hu, huv⟩\n    · intro h\n      rcases h with h | ⟨u, hu, huv⟩\n      · exact Or.inl ((ih v).mpr h)\n      · exact Or.inr ⟨u, (ih u).mpr hu, huv⟩\n\ntheorem bool_eq_iff_truth (a b : Bool) : a = b ↔ (a = true ↔ b = true) := by\n  cases a <;> cases b <;> simp\n\ntheorem automorphism_agrees {n : Nat} (G : VarietyGraph.Graph n) (s t : Fin n → Fin n) :\n    IsAut (fromTFQ G) s t ↔ VarietyGraph.IsAut G s t := by\n  constructor\n  · intro h\n    exact ⟨h.left, h.right, fun a b => (bool_eq_iff_truth _ _).mp (h.adj a b)⟩\n  · intro h\n    exact ⟨h.1, h.2.1, fun a b => (bool_eq_iff_truth _ _).mpr (h.2.2 a b)⟩\nend Graphs\n\nnamespace Faces\nopen WitnessedDifference.DiscreteGaussBonnet\n\ndef vertex (p : Cochain0) : FiniteCochain.Cochain0 := ⟨p.p0, p.p1, p.p2⟩\ndef edge (e : Cochain1) : FiniteCochain.Cochain1 := ⟨e.e01, e.e12, -e.e02⟩\ndef face (f : Cochain2) : FiniteCochain.Cochain2 := ⟨f.f012⟩\n\ntheorem d0_agrees (p : Cochain0) :\n    edge (d0 p) = FiniteCochain.d0 (vertex p) := by\n  have h : -(p.p2 - p.p0) = p.p0 - p.p2 := by omega\n  change FiniteCochain.Cochain1.mk (p.p1 - p.p0) (p.p2 - p.p1) (-(p.p2 - p.p0)) =\n    ⟨p.p1 - p.p0, p.p2 - p.p1, p.p0 - p.p2⟩\n  rw [h]\n\ntheorem edge_add_agrees (a b : Cochain1) :\n    edge (add1 a b) = FiniteCochain.add1 (edge a) (edge b) := by\n  have h : -(a.e02 + b.e02) = -a.e02 + -b.e02 := by omega\n  change FiniteCochain.Cochain1.mk (a.e01 + b.e01) (a.e12 + b.e12) (-(a.e02 + b.e02)) =\n    ⟨a.e01 + b.e01, a.e12 + b.e12, -a.e02 + -b.e02⟩\n  rw [h]\n\ntheorem d1_agrees (e : Cochain1) :\n    face (d1 e) = FiniteCochain.d1 (edge e) := by\n  change FiniteCochain.Cochain2.mk (e.e01 + e.e12 - e.e02) =\n    ⟨e.e01 + e.e12 + -e.e02⟩\n  congr 1 <;> omega\n\ntheorem face_gauge_identity (e : Cochain1) (p : Cochain0) :\n    FiniteCochain.d1 (FiniteCochain.add1 (edge e) (FiniteCochain.d0 (vertex p))) =\n      FiniteCochain.d1 (edge e) := by\n  rw [← d0_agrees, ← edge_add_agrees, ← d1_agrees, ← d1_agrees]\n  exact congrArg face (cochain_curvature_gauge_invariant e p)\nend Faces\n\n#print axioms Graphs.from_to\n#print axioms Graphs.to_from\n#print axioms Graphs.within_agrees\n#print axioms Graphs.automorphism_agrees\n#print axioms Faces.d0_agrees\n#print axioms Faces.edge_add_agrees\n#print axioms Faces.d1_agrees\n#print axioms Faces.face_gauge_identity\n\nend BinderStructureProbe\n",
+    "probe_output": "'BinderStructureProbe.Graphs.from_to' does not depend on any axioms\n'BinderStructureProbe.Graphs.to_from' does not depend on any axioms\n'BinderStructureProbe.Graphs.within_agrees' does not depend on any axioms\n'BinderStructureProbe.Graphs.automorphism_agrees' depends on axioms: [propext]\n'BinderStructureProbe.Faces.d0_agrees' depends on axioms: [propext, Quot.sound]\n'BinderStructureProbe.Faces.edge_add_agrees' depends on axioms: [propext, Quot.sound]\n'BinderStructureProbe.Faces.d1_agrees' does not depend on any axioms\n'BinderStructureProbe.Faces.face_gauge_identity' depends on axioms: [propext, Quot.sound]\n",
+    "probe_axioms": {
+      "BinderStructureProbe.Graphs.from_to": [],
+      "BinderStructureProbe.Graphs.to_from": [],
+      "BinderStructureProbe.Graphs.within_agrees": [],
+      "BinderStructureProbe.Graphs.automorphism_agrees": [
+        "propext"
+      ],
+      "BinderStructureProbe.Faces.d0_agrees": [
+        "propext",
+        "Quot.sound"
+      ],
+      "BinderStructureProbe.Faces.edge_add_agrees": [
+        "propext",
+        "Quot.sound"
+      ],
+      "BinderStructureProbe.Faces.d1_agrees": [],
+      "BinderStructureProbe.Faces.face_gauge_identity": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "statements_query": "import PinnedCodexGraph\nimport PinnedTfqGraph\nimport PinnedCodexFace\nimport PinnedTfqFace\n#check WitnessedDifference.LeibnizianGraph.IsAut.inv\n#print axioms WitnessedDifference.LeibnizianGraph.IsAut.inv\n#check WitnessedDifference.LeibnizianGraph.within_zero\n#print axioms WitnessedDifference.LeibnizianGraph.within_zero\n#check VarietyGraph.isAut_symm\n#print axioms VarietyGraph.isAut_symm\n#check VarietyGraph.within_zero\n#print axioms VarietyGraph.within_zero\n#check FiniteCochain.d1_add_coboundary\n#print axioms FiniteCochain.d1_add_coboundary\n#check WitnessedDifference.DiscreteGaussBonnet.cochain_curvature_gauge_invariant\n#print axioms WitnessedDifference.DiscreteGaussBonnet.cochain_curvature_gauge_invariant\n",
+    "statements_output": "WitnessedDifference.LeibnizianGraph.IsAut.inv {n : Nat} {G : WitnessedDifference.LeibnizianGraph.Graph n}\n  {σ τ : Fin n → Fin n} (h : WitnessedDifference.LeibnizianGraph.IsAut G σ τ) :\n  WitnessedDifference.LeibnizianGraph.IsAut G τ σ\n'WitnessedDifference.LeibnizianGraph.IsAut.inv' does not depend on any axioms\nWitnessedDifference.LeibnizianGraph.within_zero {n : Nat} (G : WitnessedDifference.LeibnizianGraph.Graph n)\n  (i v : Fin n) : WitnessedDifference.LeibnizianGraph.Within G 0 i v ↔ v = i\n'WitnessedDifference.LeibnizianGraph.within_zero' does not depend on any axioms\nVarietyGraph.isAut_symm {n : Nat} {g : VarietyGraph.Graph n} {σ τ : Fin n → Fin n} (h : VarietyGraph.IsAut g σ τ) :\n  VarietyGraph.IsAut g τ σ\n'VarietyGraph.isAut_symm' does not depend on any axioms\nVarietyGraph.within_zero {n : Nat} (g : VarietyGraph.Graph n) (i v : Fin n) : VarietyGraph.Within g 0 i v ↔ v = i\n'VarietyGraph.within_zero' does not depend on any axioms\nFiniteCochain.d1_add_coboundary (b : FiniteCochain.Cochain1) (a : FiniteCochain.Cochain0) :\n  FiniteCochain.d1 (FiniteCochain.add1 b (FiniteCochain.d0 a)) = FiniteCochain.d1 b\n'FiniteCochain.d1_add_coboundary' depends on axioms: [propext, Quot.sound]\nWitnessedDifference.DiscreteGaussBonnet.cochain_curvature_gauge_invariant\n  (ω : WitnessedDifference.DiscreteGaussBonnet.Cochain1) (φ : WitnessedDifference.DiscreteGaussBonnet.Cochain0) :\n  WitnessedDifference.DiscreteGaussBonnet.d1\n      (WitnessedDifference.DiscreteGaussBonnet.add1 ω (WitnessedDifference.DiscreteGaussBonnet.d0 φ)) =\n    WitnessedDifference.DiscreteGaussBonnet.d1 ω\n'WitnessedDifference.DiscreteGaussBonnet.cochain_curvature_gauge_invariant' depends on axioms: [propext, Quot.sound]\n",
+    "statement_axioms": {
+      "WitnessedDifference.LeibnizianGraph.IsAut.inv": [],
+      "WitnessedDifference.LeibnizianGraph.within_zero": [],
+      "VarietyGraph.isAut_symm": [],
+      "VarietyGraph.within_zero": [],
+      "FiniteCochain.d1_add_coboundary": [
+        "propext",
+        "Quot.sound"
+      ],
+      "WitnessedDifference.DiscreteGaussBonnet.cochain_curvature_gauge_invariant": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "scope": "Compile exact source modules in the listed alias order. For the TFQ graph, compile the exact Tier A prefix and append only the closing namespace delimiter. Run the stored probe and statement queries in that scratch import root."
+  },
+  "variant_custody": {
+    "repo": "theory_of_finite_quantum_mechanics",
+    "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+    "path": "evidence/least_action/variety_graph_lean/mutations/status.txt",
+    "sha256": "2dc3ad5341a054107343e0e5c37538b7c2ac9e4ebbb8a193d78c9cc4e9d48fc0",
+    "blob": "f6fcbc478ca5f4e7e6563373ae3db49150e93ec7",
+    "text": "control exit 0\nm1 exit 1\nm2 exit 1\nm2_equivalent exit 1\nm3 exit 1\nm4 exit 1\nm5 exit 1\nm6 exit 1\nm7 exit 1\nfinished\n",
+    "variants": [
+      {
+        "label": "control",
+        "path": "evidence/least_action/variety_graph_lean/mutations/control.lean",
+        "sha256": "7ba4f3cfdc013d752fd40b45634409b271734f9cc6265c2e4e13189f4e67a25f",
+        "recorded_exit": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output_path": "evidence/least_action/variety_graph_lean/mutations/control.out",
+        "tier_a_prefix_equal_to_control": true,
+        "tier_a_prefix_differences": [],
+        "tier_a_prefix_difference_count": 0
+      },
+      {
+        "label": "m1",
+        "path": "evidence/least_action/variety_graph_lean/mutations/m1.lean",
+        "sha256": "a2856870599326f44cfce2bbe24af98303702dc35fa272371f0f3f296cb7e3e4",
+        "recorded_exit": 1,
+        "output_sha256": "9c8135a911f4fd4f0e21da792651466acace9f22a7ab022ce87090c08f9ff0f7",
+        "output_path": "evidence/least_action/variety_graph_lean/mutations/m1.out",
+        "tier_a_prefix_equal_to_control": true,
+        "tier_a_prefix_differences": [],
+        "tier_a_prefix_difference_count": 0
+      },
+      {
+        "label": "m2",
+        "path": "evidence/least_action/variety_graph_lean/mutations/m2.lean",
+        "sha256": "883659ddc480d0b7b25f90e98bf71e053b22a76c9acbc1ae44d3f0596497ad97",
+        "recorded_exit": 1,
+        "output_sha256": "6df2c013233e6dbd33ad8a07d529e410ddc60a69cedd79d986ce7293ac123d61",
+        "output_path": "evidence/least_action/variety_graph_lean/mutations/m2.out",
+        "tier_a_prefix_equal_to_control": false,
+        "tier_a_prefix_differences": [
+          {
+            "line": 69,
+            "control": "  ¬ Indiff g k i j ∧ ∀ m, m < k → Indiff g m i j",
+            "variant": "  ¬ Indiff g k i j ∧ ∀ m, m ≤ k → Indiff g m i j"
+          }
+        ],
+        "tier_a_prefix_difference_count": 1
+      },
+      {
+        "label": "m2_equivalent",
+        "path": "evidence/least_action/variety_graph_lean/mutations/m2_equivalent.lean",
+        "sha256": "eec71a3107096fe97c6e05b0da06e27dfd9b3a548566226362e664be85f69da8",
+        "recorded_exit": 1,
+        "output_sha256": "e5c7d7ae7da226aad2d61f1b94c828cdd95ffe0d3257afee6fd52990e904f781",
+        "output_path": "evidence/least_action/variety_graph_lean/mutations/m2_equivalent.out",
+        "tier_a_prefix_equal_to_control": false,
+        "tier_a_prefix_differences": [
+          {
+            "line": 7,
+            "control": "theory\", arXiv:hep-th/9203041v1 (1992), Sec. 4 (graph model, variety V' = sum_i 1/R_i, eq. 5), as",
+            "variant": "theory\", arXiv:hep-th/9203041 (1992), Sec. 4 (graph model, variety V' = sum_i 1/R_i, eq. 5), as"
+          },
+          {
+            "line": 22,
+            "control": "* Witnesses: K_01 = 1 on a path; on one asymmetric six-point graph (mask 694), Leibnizian from the",
+            "variant": "Not proved here: the variety V' = sum 1/R_i as a rational sum (only R_i >= 1 is proved), the"
+          },
+          {
+            "line": 23,
+            "control": "  definitions (a complete Boolean search over marked maps), K_02 = 2, K_13 = 1, R_0 = 2, R_0 != 1.",
+            "variant": "bound K_ij <= n - 1, the case n = 5, n = 6 counts, and the maximum V' = 6."
+          },
+          {
+            "line": 24,
+            "control": "",
+            "variant": "-/"
+          },
+          {
+            "line": 25,
+            "control": "Not proved here: the variety V' = sum 1/R_i as a rational sum (only R_i >= 1 is proved), the",
+            "variant": ""
+          },
+          {
+            "line": 26,
+            "control": "bound K_ij <= n - 1, the case n = 5, n = 6 counts, and the maximum V' = 6.",
+            "variant": "namespace VarietyGraph"
+          },
+          {
+            "line": 27,
+            "control": "-/",
+            "variant": ""
+          },
+          {
+            "line": 28,
+            "control": "",
+            "variant": "/-- A graph on `Fin n`: symmetric, irreflexive, Bool-valued adjacency"
+          },
+          {
+            "line": 29,
+            "control": "namespace VarietyGraph",
+            "variant": "(Barbour and Smolin 1992, Sec. 4, graph model). -/"
+          },
+          {
+            "line": 30,
+            "control": "",
+            "variant": "structure Graph (n : Nat) where"
+          },
+          {
+            "line": 31,
+            "control": "/-- A graph on `Fin n`: symmetric, irreflexive, Bool-valued adjacency",
+            "variant": "  adj : Fin n → Fin n → Bool"
+          },
+          {
+            "line": 32,
+            "control": "(Barbour and Smolin 1992, Sec. 4, graph model). -/",
+            "variant": "  symm : ∀ i j, adj i j = adj j i"
+          },
+          {
+            "line": 33,
+            "control": "structure Graph (n : Nat) where",
+            "variant": "  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "line": 34,
+            "control": "  adj : Fin n → Fin n → Bool",
+            "variant": ""
+          },
+          {
+            "line": 35,
+            "control": "  symm : ∀ i j, adj i j = adj j i",
+            "variant": "variable {n : Nat}"
+          },
+          {
+            "line": 36,
+            "control": "  irrefl : ∀ i, adj i i = false",
+            "variant": ""
+          },
+          {
+            "line": 37,
+            "control": "",
+            "variant": "/-- Adjacency as a proposition. -/"
+          },
+          {
+            "line": 38,
+            "control": "variable {n : Nat}",
+            "variant": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "line": 40,
+            "control": "/-- Adjacency as a proposition. -/",
+            "variant": "instance (g : Graph n) (u v : Fin n) : Decidable (Adj g u v) :="
+          },
+          {
+            "line": 41,
+            "control": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true",
+            "variant": "  inferInstanceAs (Decidable (g.adj u v = true))"
+          },
+          {
+            "line": 43,
+            "control": "instance (g : Graph n) (u v : Fin n) : Decidable (Adj g u v) :=",
+            "variant": "/-- `Within g m i v`: `v` is reachable from `i` in at most `m` steps"
+          },
+          {
+            "line": 44,
+            "control": "  inferInstanceAs (Decidable (g.adj u v = true))",
+            "variant": "(Barbour and Smolin 1992, Sec. 4; the points of the m-th neighbourhood of `i`). -/"
+          },
+          {
+            "line": 45,
+            "control": "",
+            "variant": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop"
+          },
+          {
+            "line": 46,
+            "control": "/-- `Within g m i v`: `v` is reachable from `i` in at most `m` steps",
+            "variant": "  | 0, i, v => v = i"
+          },
+          {
+            "line": 47,
+            "control": "(Barbour and Smolin 1992, Sec. 4; the points of the m-th neighbourhood of `i`). -/",
+            "variant": "  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          }
+        ],
+        "tier_a_prefix_difference_count": 129
+      },
+      {
+        "label": "m3",
+        "path": "evidence/least_action/variety_graph_lean/mutations/m3.lean",
+        "sha256": "052f9cce9481ed2563d02f310727331288f2407225a847092c8a5334e71befcb",
+        "recorded_exit": 1,
+        "output_sha256": "e854fc61bceceef5dd2b77321725189af67851f84adf458d44369a24fdb957d7",
+        "output_path": "evidence/least_action/variety_graph_lean/mutations/m3.out",
+        "tier_a_prefix_equal_to_control": true,
+        "tier_a_prefix_differences": [],
+        "tier_a_prefix_difference_count": 0
+      },
+      {
+        "label": "m4",
+        "path": "evidence/least_action/variety_graph_lean/mutations/m4.lean",
+        "sha256": "d927ab6e9d30a8ffc2aba5c0176428e1b164684edbc3a78c440b5e44e66461fd",
+        "recorded_exit": 1,
+        "output_sha256": "5e67481dac2edb7077873da61bf3673b0d100282c9472c2a6f16cad7c3f45764",
+        "output_path": "evidence/least_action/variety_graph_lean/mutations/m4.out",
+        "tier_a_prefix_equal_to_control": false,
+        "tier_a_prefix_differences": [
+          {
+            "line": 113,
+            "control": "theorem k_ge_one {g : Graph n} {i j : Fin n} {k : Nat} (h : KLeast g i j k) : 1 ≤ k := by",
+            "variant": "theorem k_ge_one {g : Graph n} {i j : Fin n} {k : Nat} (h : KLeast g i j k) : 2 ≤ k := by"
+          }
+        ],
+        "tier_a_prefix_difference_count": 1
+      },
+      {
+        "label": "m5",
+        "path": "evidence/least_action/variety_graph_lean/mutations/m5.lean",
+        "sha256": "090634adfd32d7ae258c0542a2ee565b274dfcebb31e2920db2ef901bb6f4905",
+        "recorded_exit": 1,
+        "output_sha256": "8c60ba06cd23fb8f7b79d06eb3e6eb7ab10ac721eabdbfbc3921242f29c320f1",
+        "output_path": "evidence/least_action/variety_graph_lean/mutations/m5.out",
+        "tier_a_prefix_equal_to_control": true,
+        "tier_a_prefix_differences": [],
+        "tier_a_prefix_difference_count": 0
+      },
+      {
+        "label": "m6",
+        "path": "evidence/least_action/variety_graph_lean/mutations/m6.lean",
+        "sha256": "d325d7e88f07251a4577e19c50049924b3ff6d59c3caa7ab3dbbd58065c060d6",
+        "recorded_exit": 1,
+        "output_sha256": "648e73a6b061db60a7f48179cb94ddd734c18fe0237c3ecfa1df9b4d0dc75a8e",
+        "output_path": "evidence/least_action/variety_graph_lean/mutations/m6.out",
+        "tier_a_prefix_equal_to_control": false,
+        "tier_a_prefix_differences": [
+          {
+            "line": 76,
+            "control": "  (∃ j, j ≠ i ∧ KLeast g i j r) ∧ ∀ j k, j ≠ i → KLeast g i j k → k ≤ r",
+            "variant": "  (∃ j, j ≠ i ∧ KLeast g i j r) ∧ ∀ j k, j ≠ i → KLeast g i j k → True"
+          }
+        ],
+        "tier_a_prefix_difference_count": 1
+      }
+    ],
+    "matched_blocks": [
+      {
+        "source": {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/control.lean",
+          "sha256": "7ba4f3cfdc013d752fd40b45634409b271734f9cc6265c2e4e13189f4e67a25f",
+          "blob": "4185b2c5e7be3ca5170a8f6b5cf755b37edb80ae"
+        },
+        "blocks": [
+          {
+            "label": "structure Graph",
+            "line": 33,
+            "last": 36,
+            "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+            "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "label": "def Adj",
+            "line": 41,
+            "last": 41,
+            "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+            "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "label": "def Within",
+            "line": 48,
+            "last": 50,
+            "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+            "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          },
+          {
+            "label": "def IsAut",
+            "line": 86,
+            "last": 87,
+            "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+            "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+          },
+          {
+            "label": "theorem within_zero",
+            "line": 91,
+            "last": 91,
+            "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+            "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+          },
+          {
+            "label": "theorem isAut_symm",
+            "line": 124,
+            "last": 129,
+            "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+            "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+          }
+        ],
+        "verdict": [
+          {
+            "name": "structure Graph",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Adj",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Within",
+            "same_as_primary": true
+          },
+          {
+            "name": "def IsAut",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem within_zero",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem isAut_symm",
+            "same_as_primary": true
+          }
+        ]
+      },
+      {
+        "source": {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m1.lean",
+          "sha256": "a2856870599326f44cfce2bbe24af98303702dc35fa272371f0f3f296cb7e3e4",
+          "blob": "267783c0efbcd7e5a40dfb60739dc2a49c640ddf"
+        },
+        "blocks": [
+          {
+            "label": "structure Graph",
+            "line": 33,
+            "last": 36,
+            "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+            "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "label": "def Adj",
+            "line": 41,
+            "last": 41,
+            "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+            "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "label": "def Within",
+            "line": 48,
+            "last": 50,
+            "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+            "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          },
+          {
+            "label": "def IsAut",
+            "line": 86,
+            "last": 87,
+            "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+            "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+          },
+          {
+            "label": "theorem within_zero",
+            "line": 91,
+            "last": 91,
+            "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+            "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+          },
+          {
+            "label": "theorem isAut_symm",
+            "line": 124,
+            "last": 129,
+            "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+            "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+          }
+        ],
+        "verdict": [
+          {
+            "name": "structure Graph",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Adj",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Within",
+            "same_as_primary": true
+          },
+          {
+            "name": "def IsAut",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem within_zero",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem isAut_symm",
+            "same_as_primary": true
+          }
+        ]
+      },
+      {
+        "source": {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m2.lean",
+          "sha256": "883659ddc480d0b7b25f90e98bf71e053b22a76c9acbc1ae44d3f0596497ad97",
+          "blob": "0298a862b74696c7c49b86741f899daef06369be"
+        },
+        "blocks": [
+          {
+            "label": "structure Graph",
+            "line": 33,
+            "last": 36,
+            "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+            "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "label": "def Adj",
+            "line": 41,
+            "last": 41,
+            "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+            "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "label": "def Within",
+            "line": 48,
+            "last": 50,
+            "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+            "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          },
+          {
+            "label": "def IsAut",
+            "line": 86,
+            "last": 87,
+            "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+            "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+          },
+          {
+            "label": "theorem within_zero",
+            "line": 91,
+            "last": 91,
+            "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+            "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+          },
+          {
+            "label": "theorem isAut_symm",
+            "line": 124,
+            "last": 129,
+            "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+            "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+          }
+        ],
+        "verdict": [
+          {
+            "name": "structure Graph",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Adj",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Within",
+            "same_as_primary": true
+          },
+          {
+            "name": "def IsAut",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem within_zero",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem isAut_symm",
+            "same_as_primary": true
+          }
+        ]
+      },
+      {
+        "source": {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m2_equivalent.lean",
+          "sha256": "eec71a3107096fe97c6e05b0da06e27dfd9b3a548566226362e664be85f69da8",
+          "blob": "7cf2346ae9f58aa0ab8ccb9c5dc1b0a10e358415"
+        },
+        "blocks": [
+          {
+            "label": "structure Graph",
+            "line": 30,
+            "last": 33,
+            "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+            "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "label": "def Adj",
+            "line": 38,
+            "last": 38,
+            "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+            "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "label": "def Within",
+            "line": 45,
+            "last": 47,
+            "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+            "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          },
+          {
+            "label": "def IsAut",
+            "line": 80,
+            "last": 81,
+            "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+            "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+          },
+          {
+            "label": "theorem within_zero",
+            "line": 85,
+            "last": 85,
+            "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+            "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+          },
+          {
+            "label": "theorem isAut_symm",
+            "line": 118,
+            "last": 123,
+            "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+            "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+          }
+        ],
+        "verdict": [
+          {
+            "name": "structure Graph",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Adj",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Within",
+            "same_as_primary": true
+          },
+          {
+            "name": "def IsAut",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem within_zero",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem isAut_symm",
+            "same_as_primary": true
+          }
+        ]
+      },
+      {
+        "source": {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m3.lean",
+          "sha256": "052f9cce9481ed2563d02f310727331288f2407225a847092c8a5334e71befcb",
+          "blob": "6f9306ebf8f22a2647128f176079b0bd2d584647"
+        },
+        "blocks": [
+          {
+            "label": "structure Graph",
+            "line": 33,
+            "last": 36,
+            "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+            "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "label": "def Adj",
+            "line": 41,
+            "last": 41,
+            "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+            "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "label": "def Within",
+            "line": 48,
+            "last": 50,
+            "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+            "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          },
+          {
+            "label": "def IsAut",
+            "line": 86,
+            "last": 87,
+            "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+            "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+          },
+          {
+            "label": "theorem within_zero",
+            "line": 91,
+            "last": 91,
+            "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+            "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+          },
+          {
+            "label": "theorem isAut_symm",
+            "line": 124,
+            "last": 129,
+            "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+            "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+          }
+        ],
+        "verdict": [
+          {
+            "name": "structure Graph",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Adj",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Within",
+            "same_as_primary": true
+          },
+          {
+            "name": "def IsAut",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem within_zero",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem isAut_symm",
+            "same_as_primary": true
+          }
+        ]
+      },
+      {
+        "source": {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m4.lean",
+          "sha256": "d927ab6e9d30a8ffc2aba5c0176428e1b164684edbc3a78c440b5e44e66461fd",
+          "blob": "a46a46f270ed2bca5ba86b2605e7abf95b924074"
+        },
+        "blocks": [
+          {
+            "label": "structure Graph",
+            "line": 33,
+            "last": 36,
+            "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+            "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "label": "def Adj",
+            "line": 41,
+            "last": 41,
+            "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+            "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "label": "def Within",
+            "line": 48,
+            "last": 50,
+            "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+            "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          },
+          {
+            "label": "def IsAut",
+            "line": 86,
+            "last": 87,
+            "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+            "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+          },
+          {
+            "label": "theorem within_zero",
+            "line": 91,
+            "last": 91,
+            "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+            "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+          },
+          {
+            "label": "theorem isAut_symm",
+            "line": 124,
+            "last": 129,
+            "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+            "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+          }
+        ],
+        "verdict": [
+          {
+            "name": "structure Graph",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Adj",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Within",
+            "same_as_primary": true
+          },
+          {
+            "name": "def IsAut",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem within_zero",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem isAut_symm",
+            "same_as_primary": true
+          }
+        ]
+      },
+      {
+        "source": {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m5.lean",
+          "sha256": "090634adfd32d7ae258c0542a2ee565b274dfcebb31e2920db2ef901bb6f4905",
+          "blob": "dfa1c21f65f1ccc33999660bcd2d3b300f7ef5af"
+        },
+        "blocks": [
+          {
+            "label": "structure Graph",
+            "line": 33,
+            "last": 36,
+            "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+            "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "label": "def Adj",
+            "line": 41,
+            "last": 41,
+            "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+            "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "label": "def Within",
+            "line": 48,
+            "last": 50,
+            "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+            "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          },
+          {
+            "label": "def IsAut",
+            "line": 86,
+            "last": 87,
+            "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+            "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+          },
+          {
+            "label": "theorem within_zero",
+            "line": 91,
+            "last": 91,
+            "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+            "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+          },
+          {
+            "label": "theorem isAut_symm",
+            "line": 124,
+            "last": 129,
+            "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+            "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+          }
+        ],
+        "verdict": [
+          {
+            "name": "structure Graph",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Adj",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Within",
+            "same_as_primary": true
+          },
+          {
+            "name": "def IsAut",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem within_zero",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem isAut_symm",
+            "same_as_primary": true
+          }
+        ]
+      },
+      {
+        "source": {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "evidence/least_action/variety_graph_lean/mutations/m6.lean",
+          "sha256": "d325d7e88f07251a4577e19c50049924b3ff6d59c3caa7ab3dbbd58065c060d6",
+          "blob": "1c389fcee071f4d0167811ec4a0f4e67f1f99c91"
+        },
+        "blocks": [
+          {
+            "label": "structure Graph",
+            "line": 33,
+            "last": 36,
+            "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+            "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+          },
+          {
+            "label": "def Adj",
+            "line": 41,
+            "last": 41,
+            "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+            "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+          },
+          {
+            "label": "def Within",
+            "line": 48,
+            "last": 50,
+            "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+            "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+          },
+          {
+            "label": "def IsAut",
+            "line": 86,
+            "last": 87,
+            "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+            "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+          },
+          {
+            "label": "theorem within_zero",
+            "line": 91,
+            "last": 91,
+            "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+            "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+          },
+          {
+            "label": "theorem isAut_symm",
+            "line": 124,
+            "last": 129,
+            "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+            "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+          }
+        ],
+        "verdict": [
+          {
+            "name": "structure Graph",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Adj",
+            "same_as_primary": true
+          },
+          {
+            "name": "def Within",
+            "same_as_primary": true
+          },
+          {
+            "name": "def IsAut",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem within_zero",
+            "same_as_primary": true
+          },
+          {
+            "name": "theorem isAut_symm",
+            "same_as_primary": true
+          }
+        ]
+      }
+    ],
+    "primary_blocks": [
+      {
+        "label": "structure Graph",
+        "line": 33,
+        "last": 36,
+        "sha256": "c78a249b489310a5c86bed213e277d399b003241295e41621d75bab4a0d1d833",
+        "text": "structure Graph (n : Nat) where\n  adj : Fin n → Fin n → Bool\n  symm : ∀ i j, adj i j = adj j i\n  irrefl : ∀ i, adj i i = false"
+      },
+      {
+        "label": "def Adj",
+        "line": 41,
+        "last": 41,
+        "sha256": "6235f1b510a2c411824943d9d9aa8f23404cd124990a3853af0f124049811b5b",
+        "text": "def Adj (g : Graph n) (u v : Fin n) : Prop := g.adj u v = true"
+      },
+      {
+        "label": "def Within",
+        "line": 48,
+        "last": 50,
+        "sha256": "dadabb1dabbefcdc14068a7fbfa7a5ce78aea8e30b1dc3a3cf42ab28c722237d",
+        "text": "def Within (g : Graph n) : Nat → Fin n → Fin n → Prop\n  | 0, i, v => v = i\n  | m + 1, i, v => Within g m i v ∨ ∃ u, Within g m i u ∧ Adj g u v"
+      },
+      {
+        "label": "def IsAut",
+        "line": 86,
+        "last": 87,
+        "sha256": "358ae39b8bf8ee5b8e9953f725584b771713e4fb2d0dec6b76b3412cf1552067",
+        "text": "def IsAut (g : Graph n) (σ τ : Fin n → Fin n) : Prop :=\n  (∀ v, τ (σ v) = v) ∧ (∀ v, σ (τ v) = v) ∧ ∀ u v, Adj g (σ u) (σ v) ↔ Adj g u v"
+      },
+      {
+        "label": "theorem within_zero",
+        "line": 91,
+        "last": 91,
+        "sha256": "1c0132d114a4cdb57e1270615a6c33439fe69cde513b6666892b6679f2bebf6f",
+        "text": "theorem within_zero (g : Graph n) (i v : Fin n) : Within g 0 i v ↔ v = i := Iff.rfl"
+      },
+      {
+        "label": "theorem isAut_symm",
+        "line": 124,
+        "last": 129,
+        "sha256": "47a933625daac5fcb0ab0bd9149eb022e6131838118c8a03ede17c7cf79071ab",
+        "text": "theorem isAut_symm {g : Graph n} {σ τ : Fin n → Fin n} (h : IsAut g σ τ) : IsAut g τ σ := by\n  obtain ⟨h1, h2, h3⟩ := h\n  refine ⟨h2, h1, fun u v => ?_⟩\n  have := h3 (τ u) (τ v)\n  rw [h2, h2] at this\n  exact this.symm"
+      }
+    ],
+    "scope": "Historical whole-file exit status and output hashes with a fresh comparison of the six relevant declaration and definition blocks in the supplied control and seven indexed mutation variants."
+  },
+  "rust_run": {
+    "tool": "Cargo 1.99.0 and rustc 1.99.0",
+    "test_command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --test test_check_leibnizian_graph --test test_check_probe_acquisition_census -- --test-threads=1",
+    "scope": "This receipt summarizes the graph suite. The separate acquisition suite concerns a group outside this checkpoint.",
+    "source": {
+      "repo": "omega_codex",
+      "pin": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+      "path": "code/rust/checks/checks_g07/tests/test_check_leibnizian_graph.rs",
+      "sha256": "e4be78b4e2ef4405f80612328d23c98b3c9206c86501fa561f6616deef2d02b9"
+    },
+    "run_base": "817f33dcb441583f5290f1668f735afcf1ec2a37",
+    "exit": 0,
+    "tests_passed": 9,
+    "result_lines": [
+      "running 9 tests",
+      "test asymmetric_against_all_permutations ... ok",
+      "test broken_inputs_are_noticed ... ok",
+      "test class_counts ... ok",
+      "test no_disagreement ... ok",
+      "test path3_ends_have_no_absolute_indifference ... ok",
+      "test told_apart_against_all_bijections_on_five_vertices ... ok",
+      "test twelve_vertex_graph ... ok",
+      "test variety_bound_is_reached_only_at_six ... ok",
+      "test verdict ... ok",
+      "test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s"
+    ]
+  },
+  "limits": "The graph proof covers adjacency, Within and IsAut. The cochain proof covers the stated restriction to face 012. Larger graph fixtures, other cochain maps and stronger application claims have separate evidence."
+}
