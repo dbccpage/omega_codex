@@ -961,23 +961,23 @@ fn tier1_f09_transport_norm_contraction_bound() {
 #[test]
 fn tier1_f10_canonical_dag_is_acyclic() {
     let order = dag_order();
-    assert_eq!(order.len(), 601);
-    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 601);
+    assert_eq!(order.len(), 603);
+    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 603);
 }
 
 #[test]
 fn tier1_f10_bucket_counts_exact_partition() {
-    assert_eq!(bucket_counts(), (508, 83, 10));
+    assert_eq!(bucket_counts(), (510, 83, 10));
 }
 
 #[test]
 fn tier1_f10_admission_edges_exact_count() {
-    assert_eq!(admission_edges(), 737);
+    assert_eq!(admission_edges(), 741);
 }
 
 #[test]
 fn tier1_f10_total_edges_exact_count() {
-    assert_eq!(dag().g("edges").items().len(), 1918);
+    assert_eq!(dag().g("edges").items().len(), 1931);
 }
 
 // F11: Lean sources and receipts
@@ -1006,7 +1006,7 @@ fn tier1_f11_allowed_axioms_within_propext_and_quot_sound() {
 
 #[test]
 fn tier1_f11_theorem_census_exact_enumeration() {
-    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 10185);
+    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 10204);
 }
 
 #[test]
@@ -1020,12 +1020,12 @@ fn tier1_f11_every_inventory_receipt_is_marked_verified() {
 #[test]
 fn tier1_f12_dag_and_audit_hold_the_same_nodes() {
     assert_eq!(id_set(dag().g("nodes")), id_set(audit().g("nodes")));
-    assert_eq!(id_set(dag().g("nodes")).len(), 601);
+    assert_eq!(id_set(dag().g("nodes")).len(), 603);
 }
 
 #[test]
 fn tier1_f12_perfected_nodes_exact_count() {
-    assert_eq!(summary("perfected_count"), Some(473));
+    assert_eq!(summary("perfected_count"), Some(477));
 }
 
 #[test]
@@ -1036,7 +1036,7 @@ fn tier1_f12_conditional_nodes_exact_enumeration() {
 
 #[test]
 fn tier1_f12_non_perfected_nodes_exact_count() {
-    assert_eq!(summary("non_perfected_count"), Some(120));
+    assert_eq!(summary("non_perfected_count"), Some(118));
 }
 
 #[test]
@@ -1059,12 +1059,12 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
 // F13: receipts and axiom dependencies
 #[test]
 fn tier1_f13_module_receipt_census() {
-    assert_eq!(inventory().len(), 380);
+    assert_eq!(inventory().len(), 382);
 }
 
 #[test]
 fn tier1_f13_audit_theorem_total() {
-    assert_eq!(summary("lean_formalized_total_theorems"), Some(10185));
+    assert_eq!(summary("lean_formalized_total_theorems"), Some(10204));
 }
 
 #[test]
@@ -1081,9 +1081,19 @@ fn tier1_f13_no_classical_choice_in_any_receipt() {
 fn tier1_f13_all_receipt_files_marked_verified() {
     let registry = load("docs/lean_receipt_modules.json");
     let modules = registry.g("modules").items();
-    // The registry serves the default Lean verifier. The U0 modules have a scoped replay.
-    let default_modules = inventory().iter().filter(|entry| text(entry.g("source")).starts_with("lean4/")).count();
-    assert_eq!(modules.len(), default_modules + 1);
+    // The default verifier uses the lean4 inventory except for the two scoped experiments.
+    // IncidenceIdentity is also checked by the default verifier.
+    let mut expected: BTreeSet<&str> = inventory().iter()
+        .filter(|entry| text(entry.g("source")).starts_with("lean4/"))
+        .map(|entry| text(entry.g("module")))
+        .collect();
+    for scoped in ["WitnessedDifference.ActorReport", "WitnessedDifference.CommonActionBellman"] {
+        assert!(expected.remove(scoped), "{scoped} missing from the DAG inventory");
+    }
+    assert!(expected.insert("IncidenceIdentity"));
+    let registered: BTreeSet<_> = modules.iter().map(|entry| text(entry.g("module"))).collect();
+    assert_eq!(registered.len(), modules.len());
+    assert_eq!(registered, expected);
     for module in modules {
         let path = module.g("receipt").as_str().expect("registered receipt path");
         assert!(load(path).g("verified").truthy(), "{path}");
@@ -1369,7 +1379,7 @@ fn tier2_f12_boundary_admissions_catalog_providers_are_owe_or_img() {
 
 #[test]
 fn tier2_f12_boundary_audit_summary_total() {
-    assert_eq!(summary("total_nodes"), Some(601));
+    assert_eq!(summary("total_nodes"), Some(603));
 }
 
 #[test]
@@ -1503,13 +1513,13 @@ fn tier3_cross10_scope_says_constructive_and_refuses_the_continuum() {
 
 #[test]
 fn tier4_scenario01_dag_and_tripartite_audit_census() {
-    assert_eq!(dag_order().len(), 601);
-    assert_eq!(bucket_counts(), (508, 83, 10));
-    assert_eq!(admission_edges(), 737);
-    assert_eq!(dag().g("edges").items().len(), 1918);
-    assert_eq!(summary("perfected_count"), Some(473));
+    assert_eq!(dag_order().len(), 603);
+    assert_eq!(bucket_counts(), (510, 83, 10));
+    assert_eq!(admission_edges(), 741);
+    assert_eq!(dag().g("edges").items().len(), 1931);
+    assert_eq!(summary("perfected_count"), Some(477));
     assert_eq!(summary("conditionally_perfected_count"), Some(8));
-    assert_eq!(summary("non_perfected_count"), Some(120));
+    assert_eq!(summary("non_perfected_count"), Some(118));
 }
 
 #[test]
@@ -1570,7 +1580,7 @@ fn tier4_scenario05_claim_hygiene_and_receipt_gate() {
             assert!(!axioms.items().iter().any(|a| matches!(a.as_str(), Some("sorryAx") | Some("Classical.choice"))));
         }
     }
-    assert_eq!((inventory().len(), total), (380, 10185));
+    assert_eq!((inventory().len(), total), (382, 10204));
     // 3. open bridge obligations are not perfected
     for id in ["OWE-05", "OWE-06", "OWE-07", "OWE-08", "OWE-09", "OWE-10", "OWE-12", "OWE-13", "OWE-14", "OWE-15", "OWE-16", "OWE-17"] {
         assert_ne!(classification(id), "PERFECTED", "{id}");
@@ -1583,7 +1593,7 @@ fn tier4_scenario06_wdp_lean_files_and_education_levels() {
     // 1. every registered lean4/WitnessedDifference file exists and is bound to a DAG node
     let wdp_files: BTreeSet<&str> =
         inventory().iter().map(|e| text(e.g("source"))).filter(|f| f.starts_with("lean4/WitnessedDifference/")).collect();
-    assert_eq!(wdp_files.len(), 287);
+    assert_eq!(wdp_files.len(), 289);
     let mut bound: BTreeSet<&str> = BTreeSet::new();
     for n in dag().g("nodes").items() {
         let artifacts = n.g("artifacts");

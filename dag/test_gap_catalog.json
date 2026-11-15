@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 603 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T13:42:58.453934+00:00",
+  "generated_at": "2026-11-15T14:23:49.216206+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 603,
-    "perfected_nodes": 476,
+    "perfected_nodes": 477,
     "conditionally_perfected_nodes": 8,
-    "non_perfected_nodes": 119,
+    "non_perfected_nodes": 118,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2394,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 148,
-    "existing_tests_with_insufficient_execution_evidence": 156
+    "existing_tests_with_sufficient_execution_evidence": 150,
+    "existing_tests_with_insufficient_execution_evidence": 154
   },
   "nodes": {
     "DER-52": {
@@ -37435,7 +37435,7 @@
       "code": "LGGR-F2-INTERVAL-DOMAIN",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: interval curves and extension-independent interior derivatives",
       "current_coverage": {
@@ -37486,14 +37486,14 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/checks/checks_g09/tests/test_f2_registration.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },

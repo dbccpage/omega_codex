@@ -20,7 +20,7 @@ const PINS:&[(&str,&str)]=&[("dag/derivations/09_information/lggr_collision_reco
 ("dag/derivations/09_information/lggr_collision_recovery/CollisionRecovery.lean","8fa87b8fc58ccad2ead47839bda2867ba41bbdb648181f5c7926c976f95c3d98"),
 ("dag/derivations/09_information/lggr_collision_recovery/Oracle.lean","aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed"),
 ("code/rust/checks/checks_g07/src/lggr_collision.rs","54dd04969ae61904bea080dc992edb96b49072cf876fa2b5d72183952a79dc6f"),
-("code/rust/checks/checks_g07/Cargo.toml","12af0c0bf47705f5dbe633150b1152eb20dbd0ed30a0655e8423387c8cc91b89"),
+("code/rust/checks/checks_g07/Cargo.toml","12a50f8bcb286352833a5081bc9d6645e158be55155995a72a461a59deb5064e"),
 ("lean4/WitnessedDifference/FiberMinimaxAcceptor.lean","6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"),
 ("lean4/WitnessedDifference/ComponentReports.lean","e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"),
 ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
