@@ -122,7 +122,15 @@
     "runtime_missing_hypothesis_counterexamples": 2,
     "input_manifest": "dag/derivations/09_information/lggr_rational_duality/inputs.json",
     "execution": "dag/derivations/09_information/lggr_rational_duality/execution/replay.txt",
-    "execution_sha256": "5917f99ab4a5d2591c40774fd00bb7628ca411525089f0fb46cc5261260c1704"
+    "execution_sha256": "5917f99ab4a5d2591c40774fd00bb7628ca411525089f0fb46cc5261260c1704",
+    "standard_receipt": {
+      "path": "docs/gated_execution_receipts/test_lggr_rational_duality.json",
+      "sha256": "de68c7e00cae6be08dcb7e48c8825bb5a55fbfb43fa9e040ffd54fc8aea944c3",
+      "commit": "cee2c54096f3e5ac504a56e74f848a683efee53d",
+      "result": "PASS",
+      "tests_run": 2,
+      "skipped": 0
+    }
   },
   "remaining": [
     "LGGR-O02/C22 minimax",
