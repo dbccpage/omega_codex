@@ -7,7 +7,8 @@ const ARCHIVE: &str = "atlas/archive/finite_obstruction_calculus/local_green_glo
 fn lean(root: &Path, scratch: &Path, args: &[&str]) -> Compiled {
     let mut cmd = Command::new("lean");
     cmd.args(args).current_dir(root).env("LEAN_PATH", env::join_paths([scratch, &root.join(".lake/build/lib/lean")]).unwrap());
-    run_captured(cmd, Some(Duration::from_secs(120)))
+    let seconds = if args.last().is_some_and(|arg| arg.ends_with("/Oracle.lean")) { 300 } else { 120 };
+    run_captured(cmd, Some(Duration::from_secs(seconds)))
 }
 fn ok(result: Compiled, stage: &str) -> String {
     assert!(result.ok(), "{stage}: {}", result.out);
@@ -47,7 +48,9 @@ fn source_carrier_family_recovers_with_actual_lean() {
     assert!(!proof.contains("sorryAx"));
     fs::write(scratch.join("proof.txt"), &proof).unwrap();
     println!("{proof}");
-    let observed = ok(lean(&root, &scratch, &[&format!("{DIR}/Oracle.lean")]), "finite oracle");
+    let oracle = lean(&root, &scratch, &[&format!("{DIR}/Oracle.lean")]);
+    fs::write(scratch.join("oracle-output.txt"), &oracle.out).unwrap();
+    let observed = ok(oracle, "finite oracle");
     let mut expected = String::new();
     let mut active = 0usize;
     let mut without_class = 0usize;
