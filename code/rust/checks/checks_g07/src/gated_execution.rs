@@ -41,6 +41,7 @@
 //!
 //! Usage (needs `lean` on PATH and `lake build` done for the record and replay commands):
 //!   gated_execution record <check.rs>
+//!   gated_execution record-current <check.rs>  # retain the original receipt
 //!   gated_execution record-all [--jobs 4] [--only-missing]
 //!   gated_execution status [--node DER-n]
 //!   gated_execution check      # exit 1 unless every receipt is current
@@ -190,7 +191,16 @@ fn stem(check: &str) -> String {
 }
 
 pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
-    root.join(RECEIPT_DIR).join(format!("{}.json", stem(check)))
+    let current = current_receipt_path(check, root);
+    if current.exists() {
+        current
+    } else {
+        root.join(RECEIPT_DIR).join(format!("{}.json", stem(check)))
+    }
+}
+
+fn current_receipt_path(check: &str, root: &Path) -> PathBuf {
+    root.join(RECEIPT_DIR).join("current").join(format!("{}.json", stem(check)))
 }
 
 fn node_checks(node: &Value) -> Vec<&str> {
@@ -292,16 +302,25 @@ pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Vec<Strin
 }
 
 /// `cargo test` of the one integration-test target `check` (`<crate>/tests/<stem>.rs`), with
-/// test output shown so that printed `SKIP` lines are counted.
+/// test output shown so that printed `SKIP` lines are counted. The two scoped F2 suites
+/// use libtest's ignore attribute to opt into their live Lean checks.
 pub fn expected_command(check: &str) -> Vec<String> {
     let p = Path::new(check);
     let crate_dir = p.parent().and_then(Path::parent).map(posix).unwrap_or_default();
     let manifest =
         if crate_dir.is_empty() { "Cargo.toml".to_string() } else { format!("{crate_dir}/Cargo.toml") };
-    ["cargo", "test", "--offline", "--manifest-path", &manifest, "--test", &stem(check), "--", "--nocapture"]
+    let mut command: Vec<String> = ["cargo", "test", "--offline", "--manifest-path", &manifest, "--test", &stem(check), "--", "--nocapture"]
         .iter()
         .map(|s| s.to_string())
-        .collect()
+        .collect();
+    if matches!(
+        check,
+        "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs"
+            | "code/rust/checks/checks_g09/tests/test_f2_registration.rs"
+    ) {
+        command.push("--include-ignored".into());
+    }
+    command
 }
 
 fn version_at(s: &str) -> bool {
@@ -954,7 +973,7 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
     if !path.is_file() {
         return done(rec, NO_RECEIPT, None);
     }
-    rec.insert("receipt".into(), json!(format!("{RECEIPT_DIR}/{}.json", stem(check))));
+    rec.insert("receipt".into(), json!(posix(path.strip_prefix(root).unwrap_or(&path))));
     let parsed = std::fs::read(&path).ok().and_then(|b| String::from_utf8(b).ok()).and_then(|t| serde_json::from_str::<Value>(&t).ok());
     let Some(data) = parsed else {
         return done(rec, MALFORMED, Some(vec!["not valid JSON".into()]));
@@ -1056,18 +1075,21 @@ fn ordered(v: &Value, keys: &[&str]) -> J {
 
 /// Run the gated check and write its receipt (fields in the order of [`RECEIPT_FIELDS`]).
 pub fn record(check: &str, root: &Path) -> Result<Value, String> {
+    record_at(check, root, &receipt_path(check, root))
+}
+
+fn record_at(check: &str, root: &Path, path: &Path) -> Result<Value, String> {
     let receipt = build_receipt(check, &owners(check, &load_nodes(root)?), root)?;
-    let path = receipt_path(check, root);
     if let Some(dir) = path.parent() {
         std::fs::create_dir_all(dir).map_err(|e| format!("{}: {e}", dir.display()))?;
     }
     let keys: Vec<&str> = RECEIPT_FIELDS.iter().map(|(k, _)| *k).collect();
     let style = Style { sort_keys: false, indent: Some(2), ensure_ascii: false };
-    std::fs::write(&path, ordered(&receipt, &keys).dumps(style) + "\n").map_err(|e| format!("{}: {e}", path.display()))?;
+    std::fs::write(path, ordered(&receipt, &keys).dumps(style) + "\n").map_err(|e| format!("{}: {e}", path.display()))?;
     Ok(receipt)
 }
 
-const USAGE: &str = "usage: gated_execution {record <check> | record-all [--jobs N] [--only-missing] | status [--node ID] | check | replay <check>}";
+const USAGE: &str = "usage: gated_execution {record <check> | record-current <check> | record-all [--jobs N] [--only-missing] | status [--node ID] | check | replay <check>}";
 
 fn usage_error(msg: &str) -> i32 {
     eprintln!("{USAGE}\ngated_execution: error: {msg}");
@@ -1090,10 +1112,15 @@ pub fn main(args: &[String]) -> i32 {
         1
     };
     match cmd.as_str() {
-        "record" | "replay" => {
+        "record" | "record-current" | "replay" => {
             let [check] = rest else { return usage_error("exactly one check is required") };
-            if cmd == "record" {
-                match record(check, &root) {
+            if cmd != "replay" {
+                let path = if cmd == "record-current" {
+                    current_receipt_path(check, &root)
+                } else {
+                    receipt_path(check, &root)
+                };
+                match record_at(check, &root, &path) {
                     Ok(r) => {
                         println!("{}", ordered(&r, &["check", "result", "tests_run", "skipped", "failures", "errors"]).dumps(Style::PLAIN));
                         i32::from(r["result"] != json!("PASS"))
@@ -1253,6 +1280,14 @@ mod tests {
             expected_command("code/rust/checks/checks_g07/tests/test_x_mutations.rs"),
             ["cargo", "test", "--offline", "--manifest-path", "code/rust/checks/checks_g07/Cargo.toml", "--test", "test_x_mutations", "--", "--nocapture"]
         );
+        for target in ["test_f2_interval_domain", "test_f2_registration"] {
+            let check = format!("code/rust/checks/checks_g09/tests/{target}.rs");
+            assert_eq!(
+                expected_command(&check),
+                ["cargo", "test", "--offline", "--manifest-path", "code/rust/checks/checks_g09/Cargo.toml",
+                    "--test", target, "--", "--nocapture", "--include-ignored"]
+            );
+        }
     }
 
     #[test]

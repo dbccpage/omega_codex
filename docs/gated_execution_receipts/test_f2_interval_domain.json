@@ -1,0 +1,40 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
+  "nodes": [
+    "DER-9127"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_f2_interval_domain",
+    "--",
+    "--nocapture",
+    "--include-ignored"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "e0783debb165836e5783b1e567ae046e5075ca70",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-15T14:02:16+00:00",
+  "exit_code": 0,
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs": "6a4ef32c679d56ec6b699493d0959e8b022db2124dc693a6f70fb5e4961bca70",
+    "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+    "dag/derivations/09_information/f2_interval_registration/lean.json": "ad5a6e97135c50507e555210632d2065eb892d321e91a16dac75d0c685c7596b"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
