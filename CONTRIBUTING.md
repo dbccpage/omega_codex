@@ -222,3 +222,21 @@ They are not default Lake roots or new registered DER nodes. Keep the F2 checks
 above enabled. No compatible constructed real host was identified under the
 current policy; `complete_f2_import` remains false. Review this audit before
 choosing a host construction or changing the dependency/axiom policy.
+
+## F2 interval-domain slice
+
+[The interval-domain report](dag/derivations/09_information/f2_interval_domain/README.md)
+states the subtype derivative, extension-independence theorem, interior F2 result
+and boundary counterexamples. Run this required slice check explicitly:
+
+```powershell
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_interval_domain -- --include-ignored --test-threads=1
+```
+
+The check builds the existing ActivationScore dependency and explicitly compiles
+the scoped module, checks all 24 theorem axiom reports and source bindings,
+rejects eight mutants, and runs the exact Rust/Lean extension comparison.
+The three ignored Lean tests must be enabled; `lake build` alone does not cover
+this scoped module. This command is not automatically selected by the shared
+`ci/gates.toml` catalog, whose bytes are bound into historical product receipts.
+Real-host specialization and DER registration remain open.
