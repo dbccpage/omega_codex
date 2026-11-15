@@ -20,3 +20,7 @@ The comparison covers 4,374 row cases (six shapes, including empty and repeated 
 ## Remaining boundary
 
 The real exponential specialization, analytic identities, physical interpretation, operational completeness of supplied corpora and empirical adequacy remain separate obligations. Existing P3 floating-point comparisons establish runtime compatibility only. This package certifies no LGGR deletion or retirement.
+
+The standard replay at d06b8f300cb4f5ecb3d77452599630a880ee8ab5 passed with one test and no skips: [execution receipt](../../../../docs/gated_execution_receipts/test_lggr_proposal_recovery.json). The existing full P3 test target also passed all twelve tests, including its weight modes and 48 two-boundary composition cases. Required workspace build and Fisher test compilation passed.
+
+[Final validation](execution/validation.json) records the generated audit/catalog, all 42 focused regressions, DAG validation and Atlas validation. The DAG has the same node IDs and edges as main; only DER-344/DER-9101 artifact references change. The full Rust workspace test suite and unrelated product gates were not run.

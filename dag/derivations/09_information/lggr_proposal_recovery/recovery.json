@@ -151,6 +151,12 @@
       "execution": "dag/derivations/09_information/lggr_proposal_recovery/execution/p3-existing.txt",
       "sha256": "9d4c9162f0ea53f992b5bc5418168fc45c38f07b3bc3365ea43facf189a75ebd",
       "scope": "Existing P3 runtime regression, including action/proposal/hybrid weights and 48 two-boundary composition cases; not real-exponential formalization."
-    }
+    },
+    "receipt": {
+      "path": "docs/gated_execution_receipts/test_lggr_proposal_recovery.json",
+      "sha256": "ecd3233b8eae011bddfd83a628f4a8c5f31faa519545b757ce2ce45dd5b125e8",
+      "commit": "d06b8f300cb4f5ecb3d77452599630a880ee8ab5"
+    },
+    "receipt_binding": "The standard receipt binds the Rust test; its literal hashes bind recovery, oracle, source closure, canonical modules and reused P3 files."
   }
 }
