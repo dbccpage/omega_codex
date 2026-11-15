@@ -52,6 +52,8 @@ The [Anomalon component census](../dag/derivations/architecture_review/2026-11-1
 
 The [Woland accounting replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting) traces the configured allowance, spending milestone and unresolved charges to eight synthetic ledgers at the source pin. Its receipt binds the imported sources and the exact usage arithmetic.
 
+The [short architecture review](../dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md) gives the seven-repository findings and obligations. The [handoff check](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#review-handoff-check) records the inventory ownership and export dispositions and the bounds of the search.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

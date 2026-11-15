@@ -12,7 +12,7 @@ The report summarizes findings at the seven source pins. Since that review, [PR 
 - [inferred] Put mathematical ownership in Omega Codex, protocol semantics in PFP and deployment in Anomalon. Keep LGGR independent until approved imports have exact correspondence.
 - [inferred] Test three endpoints against both a single-session and a budget-matched vendor baseline. Score hidden task success separately from workflow completion and public checker status.
 
-The [spine records](spine_nodes.json) give every node's hypotheses, source, theorem, axioms, implementation, owners and missing edge. The [compressed duplicate inventory](dual_homes.json.gz) gives pinned paths and drift measurements. The detailed evidence and execution log follow the main review.
+The [short report](report/architecture_foundations_review_2026-11-13.md) presents the main findings. The [spine records](spine_nodes.json) give every node's hypotheses, source, theorem, axioms, implementation, owners and missing edge. The [compressed duplicate inventory](dual_homes.json.gz) gives pinned paths and drift measurements. The detailed evidence and execution log follow the main review.
 
 ## T1. Pinned inventory and dual homes
 
@@ -6838,6 +6838,14 @@ fn main() {
 [read] The standalone handoff carries this report, the spine JSON, the uncompressed duplicate inventory and the registered review evidence. Citations to checkout-only Atlas, Lean and Rust files link to an immutable Codex revision. The report links to the compressed copy of the duplicate inventory, whose unpacked bytes equal the standalone JSON.
 
 [ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records source dispositions for all 2,751 indexed Markdown path pairs.
+
+### Review handoff check
+
+[ran] The [short report](report/architecture_foundations_review_2026-11-13.md) contains T1 through T5 and the ranked obligations. This longer file retains the detailed evidence, links and execution record. The 33 spine records have 47 resolved dependency links and form an acyclic graph. The two open endpoints of the spine leave theorem or implementation fields empty where those artifacts are absent. [Spine records](spine_nodes.json)
+
+[ran] The duplicate inventory has 1,478 records including the Markdown candidate index. All comparison records now carry proposed ownership, export disposition and evidence tags. The index locates its paths through the 2,751 stored pair endpoints. Eight ownership proposals, 44 export dispositions and six evidence tags were added to the existing source comparisons. The drift fields are unchanged. Canonical ownership is proposed and needs the author’s decision. [Duplicate inventory](dual_homes.json.gz) [Source comparisons](#next-source-comparison-batch)
+
+[inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
 

@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "4130898f048b149349feca626077aeb2117fc5c5378038a37b0b95d9523522cc"
+          "sha256": "119bf47f31ca3c834f5aa176cf20a53e6632f5b3dc16871d04535e2ba134b527"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,7 +29,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "e8cc78915a2d4b47c01ed6e9d3fdad26e7205c3ee197606d8213a11c1ef1fae9",
+          "sha256": "b3fcbf8abb5d2f65d3ed695944f62da1b3607c1d3655dfb5fdc031c7c2ff76f1",
           "uncompressed_name": "dual_homes.json",
           "uncompressed_sha256": "31df7ff403f311e5bb2172ea0637596e5f81a12fc1b152ec44adb1919e3fa26c"
         },
@@ -85,12 +85,16 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_cost_accounting/receipt.json",
           "sha256": "4fa59d35df68a0dec176168fad9e8ebe13bfbbdf6953e937299068b62745fad7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
+          "sha256": "fa0d1c0a9d80b0b6f308bf69d4c607683ae5f1dbd0d7bff4e1d71cc9570670e6"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1475,
+        "inventory_records": 1478,
         "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
