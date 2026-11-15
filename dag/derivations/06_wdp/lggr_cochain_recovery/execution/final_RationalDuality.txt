@@ -1,0 +1,8 @@
+'LggrRationalDuality.sum_mono' depends on axioms: [propext]
+'LggrRationalDuality.term_bound' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.transpose_pairing' does not depend on any axioms
+'LggrRationalDuality.matrix_annihilation' does not depend on any axioms
+'LggrRationalDuality.weak_duality' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.zero_gap_optimal' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.positive_dual_obstructs_repair' depends on axioms: [propext]
+'LggrRationalDuality.rational_weak_duality' depends on axioms: [propext, Quot.sound]

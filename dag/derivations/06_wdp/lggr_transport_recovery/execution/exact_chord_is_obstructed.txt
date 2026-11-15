@@ -1,0 +1,13 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_transport_recovery\4608-1794751671208339300\exact_chord_is_obstructed.lean:64:24: error: Application type mismatch: The argument
+  h2
+has type
+  (LggrVII.triangleD0 x0 x1 x2).snd.snd = (1, 1, 2).snd.snd
+but is expected to have type
+  x2 - x0 = (1, 1, 1).snd.snd
+in the application
+  ⟨h1, h2⟩
+'LggrTransportRecovery.recover_retraction' does not depend on any axioms
+'LggrTransportRecovery.recover_noninjective' depends on axioms: [propext]
+'LggrTransportRecovery.recover_streaming' does not depend on any axioms
+'LggrTransportRecovery.recover_exactness_collision' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrTransportRecovery.noninjective_can_reflect' depends on axioms: [propext]

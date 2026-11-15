@@ -53,14 +53,32 @@ fn refused(mutate: impl FnOnce(&mut J), expect: &str) {
 fn canonical_dag_validates() {
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 603);
-    // Rational minimax transport adds constructed-Q and scalar-calculus dependencies.
-    assert_eq!(summary.total_edges, 1931);
-    assert_eq!(summary.requires_admission_edges, 741);
+    assert_eq!(summary.total_nodes, 607);
+    assert_eq!(summary.total_edges, 1949);
+    assert_eq!(summary.requires_admission_edges, 746);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 510), ("IMAGINED", 10), ("OWED", 83)]);
-    assert_eq!(summary.lean_modules_verified, 382);
-    assert_eq!(summary.total_lean_theorems, 10204);
+    assert_eq!(counts, vec![("DERIVED", 514), ("IMAGINED", 10), ("OWED", 83)]);
+    assert_eq!(summary.lean_modules_verified, 386);
+    assert_eq!(summary.total_lean_theorems, 10242);
+}
+
+#[test]
+fn conditional_inscription_result_leaves_the_bridge_owed() {
+    let mut dag = canonical();
+    let obligation = node(&mut dag, "OWE-05");
+    assert_eq!(obligation.g("bucket").as_str(), Some("OWED"));
+    assert_eq!(obligation.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"));
+    assert!(obligation.g("artifacts").g("lean_file").as_str().is_none());
+
+    let conditional = node(&mut dag, "DER-9143");
+    assert_eq!(conditional.g("bucket").as_str(), Some("DERIVED"));
+    assert!(!conditional.g("unpriced_inputs_or_admissions").items().iter().any(|admission| {
+        admission.as_str() == Some("pg_r_gap_diamond_to_root_admission")
+    }));
+    let edges = dag.g("edges").items();
+    assert!(edges.iter().any(|edge| {
+        is_edge(edge, "DER-9143", "OWE-05") && edge.g("kind").as_str() == Some("motivates_bridge")
+    }));
 }
 
 #[test]

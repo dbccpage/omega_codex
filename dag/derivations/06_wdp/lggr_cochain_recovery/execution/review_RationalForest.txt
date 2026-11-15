@@ -1,0 +1,2 @@
+'LggrRationalForest.rational_forest_exact' depends on axioms: [propext, Quot.sound]
+'LggrRationalForest.peelB_iff' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,18 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\12868-1794754402333543300\ignore_orientation.lean:162:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  -c e - cobd k u e
+in the target expression
+  w e * mag (c e - -cobd k u e) = w e * mag (c e - cobd k u e)
+
+case false
+k : Nat
+forward : Nat → Bool
+w c u : Nat → Rat
+e : Nat
+a✝ : e ∈ List.range k
+h : -c e - cobd k u e = -(c e - -cobd k u e)
+⊢ w e * mag (c e - -cobd k u e) = w e * mag (c e - cobd k u e)
+'LggrRationalCycle.rational_lower_bound' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.rational_attained' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.rational_cycle_minimum' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.oriented_cycle_minimum' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.nonzero_circulation_obstructs' depends on axioms: [propext, Quot.sound]

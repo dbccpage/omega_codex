@@ -1,0 +1,74 @@
+{
+  "schema": "omega.lggr_stopping_integration/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "prior_transport_head": "15d73adde3d632c0b9665e2a80ef6f482cf25a95",
+  "integrated_main": "4be88e5f7f4beb38c2b5242d09039f7bbedc7c9f",
+  "scope": "Reviewed integration of PR220 with merged PR222 and main verification fixes. Historical receipts/manifests remain unchanged; these are fresh joint native replays.",
+  "input_hash_checks": [
+    {
+      "package": "dag/derivations/06_wdp/lggr_transport_recovery",
+      "files": 24,
+      "mismatches": 0
+    },
+    {
+      "package": "dag/derivations/06_wdp/lggr_cochain_recovery",
+      "files": 51,
+      "mismatches": 0
+    }
+  ],
+  "rust_workspace_build": "PASS",
+  "native_replay": {
+    "tests": 4,
+    "failures": 0,
+    "skipped": 0,
+    "cochain_rows": 1719,
+    "transport_rows": 1583,
+    "log": "native_replays.txt"
+  },
+  "metadata_checks": {
+    "dag": "PASS: 603 nodes, 1935 edges",
+    "atlas": "PASS",
+    "audit": "PASS",
+    "catalog": "PASS",
+    "regressions": {
+      "passed": 51,
+      "suites": [
+        {
+          "passed": 9,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "passed": 23,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "passed": 13,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "passed": 6,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    "fisher_compilation": "PASS --no-run",
+    "hosted_ci": "Not used by repository; required local gates were executed"
+  },
+  "lggr_deletion_enabled": false,
+  "unfinished_forest_draft": "Preserved outside active discovery; receives no new DAG credit.",
+  "review": {
+    "changed_canonical_nodes": [
+      "DER-38",
+      "DER-208"
+    ],
+    "new_nodes": 0,
+    "new_edges": 0,
+    "source_and_proof_inputs_unchanged": true,
+    "old_receipts_preserved": true,
+    "unfinished_work_quarantined_as_documented_draft": true
+  }
+}

@@ -1,0 +1,43 @@
+LggrCochainRecovery.recover_triangle_optimality :
+  (∀ (x0 x1 x2 : Int), 1 * (x1 - x0) + 1 * (x2 - x1) + -1 * (x2 - x0) = 0) ∧
+    (∀ (x0 x1 x2 : Int), LggrVII.triangleL1Residual 1 1 1 x0 x1 x2 ≥ 1) ∧ LggrVII.triangleL1Residual 1 1 1 0 1 2 = 1
+LggrCochainRecovery.recover_filled_triangle :
+  (∀ (x0 x1 x2 : Int), LggrVII.filledTriangleD1 (LggrVII.triangleD0 x0 x1 x2) = 0) ∧
+    LggrVII.filledTriangleD1 (1, 1, 1) = 1 ∧
+      LggrVII.triangleD0 0 1 2 = (1, 1, 2) ∧ LggrVII.triangleL1Residual 1 1 2 0 1 2 = 0
+LggrCochainRecovery.recover_cycle_obstruction (h1 h2 h3 : Int) (h : h1 + h2 + h3 ≠ 0) :
+  LggrVIII.forwardCycleD1 h1 h2 h3 ≠ 0 ∧
+    (∀ (x0 x1 x2 : Int), x1 - x0 + (x2 - x1) + (x0 - x2) = 0) ∧
+      ∀ (x0 x1 x2 : Int), LggrVIII.cycleL1Residual h1 h2 h3 x0 x1 x2 ≥ 1
+LggrCochainRecovery.recover_closed_nonexact :
+  (∀ (x0 x1 x2 : Int), LggrVIII.cycleD1 (x1 - x0) (x2 - x1) (x2 - x0) = 0) ∧
+    LggrVIII.cycleD1 0 0 0 = 0 ∧ ¬∃ x0 x1 x2 x3, x1 - x0 = 0 ∧ x2 - x1 = 0 ∧ x2 - x0 = 0 ∧ x3 - x2 = 1 ∧ x3 - x0 = 0
+LggrCochainRecovery.recover_unfilled_triangle : ¬∃ x0 x1 x2, LggrVII.triangleD0 x0 x1 x2 = (1, 1, 1)
+LggrCochainRecovery.recover_open_chain (h1 h2 : Int) :
+  LggrVIII.openChainD1 (h1, h2) = 0 ∧
+    LggrVIII.openChainD0 0 h1 (h1 + h2) = (h1, h2) ∧ LggrVIII.openChainResidual h1 h2 0 h1 (h1 + h2) = 0
+LggrRationalCycle.rational_lower_bound (k : Nat) (w c : Nat → Rat) (j : Nat) (hj : j < k) (h0 : 0 ≤ w j)
+  (hmin : ∀ (e : Nat), e < k → w j ≤ w e) (u : Nat → Rat) :
+  w j * WitnessedDifference.LocalCalculus.mag (LggrRationalCycle.hol k c) ≤ LggrRationalCycle.cost k w c u
+LggrRationalCycle.rational_attained (k : Nat) (w c : Nat → Rat) (j : Nat) (hj : j < k) :
+  ∃ u, LggrRationalCycle.cost k w c u = w j * WitnessedDifference.LocalCalculus.mag (LggrRationalCycle.hol k c)
+LggrRationalCycle.rational_cycle_minimum (k : Nat) (w c : Nat → Rat) (j : Nat) (hj : j < k) (h0 : 0 ≤ w j)
+  (hmin : ∀ (e : Nat), e < k → w j ≤ w e) :
+  (∀ (u : Nat → Rat),
+      w j * WitnessedDifference.LocalCalculus.mag (LggrRationalCycle.hol k c) ≤ LggrRationalCycle.cost k w c u) ∧
+    ∃ u, LggrRationalCycle.cost k w c u = w j * WitnessedDifference.LocalCalculus.mag (LggrRationalCycle.hol k c)
+LggrRationalCycle.oriented_cycle_minimum (k : Nat) (forward : Nat → Bool) (w c : Nat → Rat) (j : Nat) (hj : j < k)
+  (h0 : 0 ≤ w j) (hmin : ∀ (e : Nat), e < k → w j ≤ w e) :
+  (∀ (u : Nat → Rat),
+      w j * WitnessedDifference.LocalCalculus.mag (LggrRationalCycle.hol k (LggrRationalCycle.along forward c)) ≤
+        LggrRationalCycle.orientedCost k forward w c u) ∧
+    ∃ u,
+      LggrRationalCycle.orientedCost k forward w c u =
+        w j * WitnessedDifference.LocalCalculus.mag (LggrRationalCycle.hol k (LggrRationalCycle.along forward c))
+LggrRationalCycle.nonzero_circulation_obstructs (k : Nat) (hk : 0 < k) (c : Nat → Rat)
+  (h : LggrRationalCycle.hol k c ≠ 0) : ¬∃ u, ∀ (e : Nat), e < k → c e = LggrRationalCycle.cobd k u e
+LggrRationalForest.rational_forest_exact (es : List LggrRationalForest.Edge)
+  (h : WitnessedDifference.DetectorCarrierCollapse.Peel (LggrRationalForest.shape es)) :
+  ∃ p, ∀ (e : LggrRationalForest.Edge), e ∈ es → e.value = p e.tgt - p e.src
+LggrRationalForest.peelB_iff (es : List (Nat × Nat)) :
+  LggrRationalForest.peelB es = true ↔ WitnessedDifference.DetectorCarrierCollapse.Peel es

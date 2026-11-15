@@ -1,0 +1,5 @@
+'LggrRationalCycle.rational_lower_bound' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.rational_attained' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.rational_cycle_minimum' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.oriented_cycle_minimum' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.nonzero_circulation_obstructs' depends on axioms: [propext, Quot.sound]

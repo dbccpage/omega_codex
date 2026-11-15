@@ -1,0 +1,56 @@
+{
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "claims": [
+    {
+      "id": "LGGR-C19",
+      "layer": "4_transport",
+      "title": "A chain retraction reflects repair and obstruction",
+      "statement": "If F commutes with the coboundaries and G is a left-inverse chain map (G_1 D_T = D_S G_0, G F = I), target repairs pull back and source nonrepairability is reflected.",
+      "status": "PROVED_LEAN",
+      "scope": "general",
+      "sources": [
+        "lggr/transport.py",
+        "examples/faithful_transport.json"
+      ],
+      "lean_theorems": [
+        "LggrVII.retraction_reflects_repair_and_obstruction"
+      ],
+      "rust_tests": [
+        "c19_transport_examples"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C16"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C20",
+      "layer": "4_transport",
+      "title": "A lossy projection cannot reflect nonrepairability",
+      "statement": "A non-injective projection admits no left inverse; dropping the chord sends the exact (1,1,2) and the frustrated (1,1,1) to the same repairable image (1,1).",
+      "status": "PROVED_LEAN",
+      "scope": "general (non-injectivity) plus the chord-drop instance",
+      "sources": [
+        "lggr/transport.py",
+        "examples/lossy_transport.json"
+      ],
+      "lean_theorems": [
+        "LggrVIII.non_injective_projection_blocks_retraction",
+        "LggrVIII.streaming_transport_projection_vs_retraction"
+      ],
+      "rust_tests": [
+        "c20_non_injective_projection_blocks_retraction",
+        "c19_transport_examples"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C19",
+        "LGGR-C16"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    }
+  ]
+}

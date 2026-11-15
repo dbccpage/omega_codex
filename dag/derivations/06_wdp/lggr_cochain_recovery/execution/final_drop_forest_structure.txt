@@ -1,0 +1,8 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\12868-1794754402333543300\drop_forest_structure.lean:49:31: error: Type mismatch
+  h
+has type
+  True
+but is expected to have type
+  DetectorCarrierCollapse.Peel (shape es)
+'LggrRationalForest.rational_forest_exact' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalForest.peelB_iff' depends on axioms: [propext, Quot.sound]
