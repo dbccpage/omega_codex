@@ -14,19 +14,23 @@ fn workspace_root() -> PathBuf {
         .to_path_buf()
 }
 
+#[allow(clippy::too_many_arguments)]
 fn assert_dynamic_and_controls(
     parsed: &Value,
     expected_rows: usize,
     expected_updates: u64,
     expected_batched_rows: usize,
     expected_batches: u64,
+    expected_cfg_rows: usize,
+    expected_cfg_steps: u64,
     require_5x_tail: bool,
 ) {
     let controls = parsed["controls"].as_array().expect("controls array");
-    assert_eq!(controls.len(), 11, "expected 11 adversarial controls");
+    assert_eq!(controls.len(), 12, "expected 12 adversarial controls");
     for required_ctrl in [
         "falsification:dynamic_global_cone_saturation",
         "repair:adaptive_tier2_direct_hopcroft_switch",
+        "falsification:hub_fanin_outgoing_edit_triggers_direct_hopcroft",
     ] {
         let ctrl = controls
             .iter()
@@ -49,6 +53,8 @@ fn assert_dynamic_and_controls(
         parsed["summary"]["batched_dynamic_oracle_matched"].as_bool(),
         Some(true)
     );
+    assert_eq!(parsed["summary"]["cfg_zero_alloc"].as_bool(), Some(true));
+    assert_eq!(parsed["summary"]["cfg_oracle_matched"].as_bool(), Some(true));
 
     let dyn_rows = parsed["dynamic_transition_updates"]
         .as_array()
@@ -127,6 +133,39 @@ fn assert_dynamic_and_controls(
             );
         }
     }
+
+    let cfg_rows = parsed["cfg_heterogeneous_updates"]
+        .as_array()
+        .expect("cfg_heterogeneous_updates array");
+    assert_eq!(cfg_rows.len(), expected_cfg_rows);
+    for row in cfg_rows {
+        let n_init = row["n_init"].as_u64().unwrap();
+        let n_final = row["n_final"].as_u64().unwrap();
+        let added = row["added_states"].as_u64().unwrap();
+        let dyn_ops = row["dyn_ops_total"].as_u64().unwrap();
+        let hop_ops = row["scratch_hopcroft_ops_total"].as_u64().unwrap();
+        assert_eq!(row["dyn_max_allocs"].as_u64(), Some(0));
+        assert_eq!(row["all_oracle_matched"].as_bool(), Some(true));
+        assert_eq!(row["steps"].as_u64(), Some(expected_cfg_steps));
+        assert!(n_final > n_init);
+        assert_eq!(added, n_final - n_init);
+        assert!(row["tier0_count"].as_u64().unwrap() > 0);
+        assert!(row["tier1_count"].as_u64().unwrap() > 0);
+        assert!(row["tier2_count"].as_u64().unwrap() > 0);
+        if n_final >= 1024 {
+            assert!(
+                dyn_ops * 5 < hop_ops,
+                "CFG N_final={n_final}: expected dyn_ops*5 ({}) < scratch_hopcroft_ops ({hop_ops})",
+                dyn_ops * 5
+            );
+        } else if n_final >= 512 {
+            assert!(
+                dyn_ops * 2 < hop_ops,
+                "CFG N_final={n_final}: expected dyn_ops*2 ({}) < scratch_hopcroft_ops ({hop_ops})",
+                dyn_ops * 2
+            );
+        }
+    }
 }
 
 #[test]
@@ -190,11 +229,11 @@ fn bench_behavioral_quotient_quick_json_passes() {
         fb_128["hopcroft_ops"].as_u64().unwrap() * 5 < fb_128["radix_ops"].as_u64().unwrap(),
         "Family B N=128 expected hopcroft_ops*5 < radix_ops"
     );
-    assert_dynamic_and_controls(&parsed, 3, 16, 3, 8, false);
+    assert_dynamic_and_controls(&parsed, 3, 16, 3, 8, 3, 16, false);
 }
 
 #[test]
-#[ignore = "runs full scaling grid up to N=1024 and batched grid up to N=4096; invoke with --include-ignored"]
+#[ignore = "runs full scaling grid up to N=1024, batched grid up to N=4096, and heterogeneous CFG growth up to N_final=8192; invoke with --include-ignored"]
 fn bench_behavioral_quotient_full_grid_json_passes() {
     let bin = env!("CARGO_BIN_EXE_bench_behavioral_quotient");
     let out = Command::new(bin)
@@ -239,7 +278,7 @@ fn bench_behavioral_quotient_full_grid_json_passes() {
             hop * 5
         );
     }
-    assert_dynamic_and_controls(&parsed, 5, 64, 5, 32, true);
+    assert_dynamic_and_controls(&parsed, 5, 64, 5, 32, 5, 32, true);
 }
 
 #[test]
@@ -262,7 +301,7 @@ fn committed_hyp_b1_report_json_satisfies_hopcroft_invariants() {
             .expect("target N row in committed report.json");
         assert!(row["hopcroft_ops"].as_u64().unwrap() * 5 < row["radix_ops"].as_u64().unwrap());
     }
-    assert_dynamic_and_controls(&parsed, 5, 64, 5, 32, true);
+    assert_dynamic_and_controls(&parsed, 5, 64, 5, 32, 5, 32, true);
 }
 
 #[test]
@@ -459,6 +498,21 @@ fn watched_hyp_b1_report_and_witnessed_package_composition_lean_anchors() {
         "theorem batchedWithinClass_behavioralEq_iff",
         "def ReachesEdited",
         "theorem batchedOutsideCone_behavioralEq_iff",
+        "structure MultiTapeTM0",
+        "def multiTapeTm0CostModel",
+        "theorem multiTape_no_const_budget_decides_allTrue",
+        "theorem no_stepOnlySimulation_fnModel_to_multiTape",
+        "def blankCleanToMultiTapePolySimulation",
+        "def fstMultiTapeTM0",
+        "theorem fstMultiTapeTM0_out",
+        "theorem fstMultiTapeTM0_steps_le",
+        "def multiTapeProjection",
+        "theorem multiTape_p_sub_np",
+        "theorem multiTape_verifier_poly_in_x",
+        "def ClosedCarrier",
+        "theorem closedCarrier_behavioralEq_iff",
+        "theorem sumLeftClosed_behavioralEq_iff",
+        "theorem freshState_merges_into_existing_class",
     ] {
         assert!(
             contains_lean_anchor(&lean_code, required),

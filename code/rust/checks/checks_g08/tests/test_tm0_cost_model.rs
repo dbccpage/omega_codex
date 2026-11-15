@@ -525,6 +525,51 @@ fn tm0_cost_model_lean_anchors_present_and_clean() {
             "WitnessedPackageComposition.lean missing Part 10/11 anchor `{anchor}`"
         );
     }
+
+    for anchor in [
+        "abbrev WorkTape",
+        "structure MultiCfg",
+        "def initMultiCfg",
+        "def MultiMachine",
+        "def stepMulti",
+        "def runMultiClocked",
+        "def MultiCfgEq",
+        "theorem runMultiClocked_congr",
+        "theorem runMultiClocked_steps_le",
+        "theorem runMultiClocked_size_law",
+        "structure MultiTapeTM0",
+        "def multiTapeRun",
+        "def seqMultiMach",
+        "def seqMultiTapeTM0",
+        "theorem seqMultiTapeTM0_out",
+        "theorem seqMultiTapeTM0_steps",
+        "def multiTapeTm0CostModel",
+        "theorem multiTape_no_const_budget_decides_allTrue",
+        "theorem no_stepOnlySimulation_fnModel_to_multiTape",
+        "def BlankCleanTM0.toMultiTape",
+        "def blankCleanToMultiTapePolySimulation",
+        "theorem allTrue_inP_multiTape",
+        "def fstMultiMach",
+        "def fstMultiTapeTM0",
+        "theorem fstMultiTapeTM0_out",
+        "theorem fstMultiTapeTM0_steps_le",
+        "theorem fstMultiTapeTM0_poly",
+        "def multiTapeProjection",
+        "theorem multiTape_p_sub_np",
+        "theorem multiTape_verifier_poly_in_x",
+        "def ClosedCarrier",
+        "theorem closedCarrier_run_active",
+        "theorem closedCarrier_run_eq",
+        "theorem closedCarrier_behavioralEq_iff",
+        "def liftSumAction",
+        "theorem sumLeftClosed_behavioralEq_iff",
+        "theorem freshState_merges_into_existing_class",
+    ] {
+        assert!(
+            contains_lean_anchor(&lean_code, anchor),
+            "WitnessedPackageComposition.lean missing Part 12/13 anchor `{anchor}`"
+        );
+    }
 }
 
 #[test]
@@ -884,5 +929,366 @@ fn poly_simulation_embed_and_step_only_separation() {
         assert_eq!(steps2, 4 * (n + 1));
         assert!(steps1 > budget_c && steps2 > budget_c);
         assert!(steps1 > 2usize.saturating_pow(1).max(budget_c));
+    }
+}
+
+type WorkTape = Cfg;
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+struct MultiCfg {
+    q: usize,
+    io: WorkTape,
+    work: Vec<WorkTape>,
+}
+
+type MultiMachine = Rc<dyn Fn(usize, TmCell, &[TmCell]) -> Option<(usize, Option<Stmt>, Vec<Option<Stmt>>)>>;
+
+#[derive(Clone)]
+struct MultiTapeTm0 {
+    num_work: usize,
+    start: usize,
+    mach: MultiMachine,
+    fuel: FuelFn,
+}
+
+fn empty_work_tape() -> WorkTape {
+    Cfg {
+        q: 0,
+        head: None,
+        left: Vec::new(),
+        right: Vec::new(),
+    }
+}
+
+fn init_multi_cfg(num_work: usize, q0: usize, x: &[bool]) -> MultiCfg {
+    MultiCfg {
+        q: q0,
+        io: init_cfg(0, x),
+        work: vec![empty_work_tape(); num_work],
+    }
+}
+
+fn apply_tape_op(op: Option<Stmt>, tape: &WorkTape) -> WorkTape {
+    match op {
+        None => tape.clone(),
+        Some(stmt) => {
+            let single: Machine = Rc::new(move |_, _| Some((0, stmt)));
+            step(&single, tape).unwrap_or_else(|| tape.clone())
+        }
+    }
+}
+
+fn step_multi(mach: &MultiMachine, cfg: &MultiCfg) -> Option<MultiCfg> {
+    let wh: Vec<TmCell> = cfg.work.iter().map(|w| w.head).collect();
+    let (q_next, io_op, work_ops) = mach(cfg.q, cfg.io.head, &wh)?;
+    assert_eq!(work_ops.len(), cfg.work.len());
+    let next_io = apply_tape_op(io_op, &cfg.io);
+    let next_work = cfg
+        .work
+        .iter()
+        .zip(work_ops.iter())
+        .map(|(w, op)| apply_tape_op(*op, w))
+        .collect();
+    Some(MultiCfg {
+        q: q_next,
+        io: next_io,
+        work: next_work,
+    })
+}
+
+fn run_multi_clocked(mach: &MultiMachine, fuel: usize, init: &MultiCfg) -> (MultiCfg, usize) {
+    let mut cur = init.clone();
+    let mut steps = 0usize;
+    for _ in 0..fuel {
+        match step_multi(mach, &cur) {
+            None => break,
+            Some(next) => {
+                cur = next;
+                steps += 1;
+            }
+        }
+    }
+    (cur, steps)
+}
+
+fn multi_cfg_eq(a: &MultiCfg, b: &MultiCfg) -> bool {
+    a.q == b.q
+        && a.work.len() == b.work.len()
+        && cfg_blank_eq(&a.io, &b.io)
+        && a.work
+            .iter()
+            .zip(b.work.iter())
+            .all(|(wa, wb)| cfg_blank_eq(wa, wb))
+}
+
+fn multi_cfg_prefix_agree(n: usize, a: &MultiCfg, b: &MultiCfg) -> bool {
+    a.q == b.q && a.work.len() == b.work.len() && cfg_prefix_agree(n, &a.io, &b.io) && a.work == b.work
+}
+
+fn multi_tape_run(p: &MultiTapeTm0, x: &[bool]) -> (Vec<bool>, usize) {
+    let (fin, steps) = run_multi_clocked(&p.mach, (p.fuel)(x), &init_multi_cfg(p.num_work, p.start, x));
+    assert!(
+        step_multi(&p.mach, &fin).is_none(),
+        "MultiTapeTm0 failed to halt within declared fuel"
+    );
+    let out = decode_cfg(&fin.io);
+    assert!(
+        cfg_blank_eq(&fin.io, &init_cfg(fin.io.q, &out)),
+        "MultiTapeTm0 blank-equivalent io tape cleanliness violated"
+    );
+    (out, steps)
+}
+
+fn seq_multi_mach(m1: MultiMachine, w1: usize, m2: MultiMachine, w2: usize, m2_start: usize) -> MultiMachine {
+    Rc::new(move |q, io_hd, wh| {
+        assert_eq!(wh.len(), w1 + w2);
+        if q.is_multiple_of(2) {
+            match m1(q / 2, io_hd, &wh[..w1]) {
+                Some((q_next, io_op, w_ops)) => {
+                    let mut full_ops = vec![None; w1 + w2];
+                    full_ops[..w1].copy_from_slice(&w_ops);
+                    Some((2 * q_next, io_op, full_ops))
+                }
+                None => Some((2 * m2_start + 1, None, vec![None; w1 + w2])),
+            }
+        } else {
+            m2(q / 2, io_hd, &wh[w1..]).map(|(q_next, io_op, w_ops)| {
+                let mut full_ops = vec![None; w1 + w2];
+                full_ops[w1..].copy_from_slice(&w_ops);
+                (2 * q_next + 1, io_op, full_ops)
+            })
+        }
+    })
+}
+
+fn seq_multi_tape_tm0(q: &MultiTapeTm0, p: &MultiTapeTm0) -> MultiTapeTm0 {
+    let p_clone = p.clone();
+    let q_clone = q.clone();
+    MultiTapeTm0 {
+        num_work: p.num_work + q.num_work,
+        start: 2 * p.start,
+        mach: seq_multi_mach(
+            Rc::clone(&p.mach),
+            p.num_work,
+            Rc::clone(&q.mach),
+            q.num_work,
+            q.start,
+        ),
+        fuel: Rc::new(move |x| {
+            let (mid_out, _) = multi_tape_run(&p_clone, x);
+            (p_clone.fuel)(x) + 1 + (q_clone.fuel)(&mid_out)
+        }),
+    }
+}
+
+fn blank_clean_to_multi(p: &BlankCleanTm0) -> MultiTapeTm0 {
+    let mach = Rc::clone(&p.mach);
+    MultiTapeTm0 {
+        num_work: 0,
+        start: p.start,
+        mach: Rc::new(move |q, io_hd, wh| {
+            assert!(wh.is_empty());
+            mach(q, io_hd).map(|(q_next, stmt)| (q_next, Some(stmt), Vec::new()))
+        }),
+        fuel: Rc::clone(&p.fuel),
+    }
+}
+
+fn dbl(x: &[bool]) -> Vec<bool> {
+    let mut out = Vec::with_capacity(2 * x.len());
+    for &b in x {
+        out.push(b);
+        out.push(b);
+    }
+    out
+}
+
+fn tpair(x: &[bool], y: &[bool]) -> Vec<bool> {
+    let mut out = dbl(x);
+    out.push(true);
+    out.push(false);
+    out.extend_from_slice(y);
+    out
+}
+
+fn dec_tpair_word(w: &[bool]) -> (Vec<bool>, Vec<bool>) {
+    if w.len() >= 2 && w[0] == w[1] {
+        let (fst, snd) = dec_tpair_word(&w[2..]);
+        let mut out = Vec::with_capacity(fst.len() + 1);
+        out.push(w[0]);
+        out.extend(fst);
+        (out, snd)
+    } else if w.len() >= 2 {
+        (Vec::new(), w[2..].to_vec())
+    } else {
+        (Vec::new(), Vec::new())
+    }
+}
+
+fn fst_multi_mach() -> MultiMachine {
+    Rc::new(|q, io_hd, wh| {
+        let w0_hd = wh[0];
+        match q {
+            0 => match io_hd {
+                Some(false) => Some((1, Some(Stmt::Write(None)), vec![None])),
+                Some(true) => Some((2, Some(Stmt::Write(None)), vec![None])),
+                None => Some((6, None, vec![Some(Stmt::MoveLeft)])),
+            },
+            1 => Some((3, Some(Stmt::MoveRight), vec![None])),
+            2 => Some((4, Some(Stmt::MoveRight), vec![None])),
+            3 => match io_hd {
+                Some(false) => Some((
+                    5,
+                    Some(Stmt::Write(None)),
+                    vec![Some(Stmt::Write(Some(false)))],
+                )),
+                Some(true) => Some((7, Some(Stmt::Write(None)), vec![None])),
+                None => Some((6, None, vec![Some(Stmt::MoveLeft)])),
+            },
+            4 => match io_hd {
+                Some(true) => Some((
+                    5,
+                    Some(Stmt::Write(None)),
+                    vec![Some(Stmt::Write(Some(true)))],
+                )),
+                Some(false) => Some((7, Some(Stmt::Write(None)), vec![None])),
+                None => Some((6, None, vec![Some(Stmt::MoveLeft)])),
+            },
+            5 => Some((0, Some(Stmt::MoveRight), vec![Some(Stmt::MoveRight)])),
+            6 => w0_hd.map(|b| (9, Some(Stmt::Write(Some(b))), vec![Some(Stmt::MoveLeft)])),
+            7 => Some((8, Some(Stmt::MoveRight), vec![None])),
+            8 => match io_hd {
+                Some(_) => Some((7, Some(Stmt::Write(None)), vec![None])),
+                None => Some((6, None, vec![Some(Stmt::MoveLeft)])),
+            },
+            9 => w0_hd.map(|_| (6, Some(Stmt::MoveLeft), vec![None])),
+            _ => None,
+        }
+    })
+}
+
+fn fst_multi_tape_tm0() -> MultiTapeTm0 {
+    MultiTapeTm0 {
+        num_work: 1,
+        start: 0,
+        mach: fst_multi_mach(),
+        fuel: Rc::new(|w| 3 * w.len() + 2),
+    }
+}
+
+#[test]
+fn multi_tape_tm0_cost_model_and_linear_tpair_projection() {
+    // 1. Check `fst_multi_tape_tm0` on all 255 binary words of length `<= 7`:
+    // matches `(dec_tpair_word w).0` and respects `steps <= 3 * |w| + 2`.
+    let words_le7 = all_bool_inputs(7);
+    assert_eq!(words_le7.len(), 255);
+    let fst_prog = fst_multi_tape_tm0();
+
+    for w in &words_le7 {
+        let (out, steps) = multi_tape_run(&fst_prog, w);
+        let expected_fst = dec_tpair_word(w).0;
+        assert_eq!(
+            out, expected_fst,
+            "fst_multi_tape_tm0 output mismatch on w={w:?}"
+        );
+        assert!(
+            steps <= 3 * w.len() + 2,
+            "fst_multi_tape_tm0 linear bound violated on w={w:?}: steps={steps}"
+        );
+
+        // Verify blank-padding congruence (`MultiCfgEq`) & size law for a 1-work-tape run.
+        let mut padded_cfg = init_multi_cfg(1, fst_prog.start, w);
+        padded_cfg.io.left.push(None);
+        padded_cfg.io.right.push(None);
+        padded_cfg.work[0].left.push(None);
+        let base_cfg = init_multi_cfg(1, fst_prog.start, w);
+        let fuel = (fst_prog.fuel)(w);
+        let (fin_base, s_base) = run_multi_clocked(&fst_prog.mach, fuel, &base_cfg);
+        let (fin_pad, s_pad) = run_multi_clocked(&fst_prog.mach, fuel, &padded_cfg);
+        assert_eq!(s_base, s_pad);
+        assert!(s_base <= fuel);
+        assert!(multi_cfg_eq(&fin_base, &fin_pad));
+        assert!(out.len() <= w.len() + s_base);
+    }
+
+    // 2. Check `tpair`, `Projection` (`fst(tpair x y) = x`), and `P <= NP` polynomial verifier
+    // composition `seq_multi_tape_tm0(&all_true_multi, &fst_prog)` on all 961 pairs `|x|, |y| <= 4`.
+    let words_le4 = all_bool_inputs(4);
+    assert_eq!(words_le4.len(), 31);
+    let all_true_multi = blank_clean_to_multi(&all_true_blank_clean_tm0());
+    let composed_verifier = seq_multi_tape_tm0(&all_true_multi, &fst_prog);
+    let mut pair_count = 0usize;
+
+    for x in &words_le4 {
+        for y in &words_le4 {
+            pair_count += 1;
+            let w = tpair(x, y);
+            let (proj_out, proj_steps) = multi_tape_run(&fst_prog, &w);
+            assert_eq!(proj_out, *x, "Projection property failed for x={x:?}, y={y:?}");
+            assert!(proj_steps <= 3 * w.len() + 2);
+
+            let (ver_out, ver_steps) = multi_tape_run(&composed_verifier, &w);
+            let (at_out, at_steps) = multi_tape_run(&all_true_multi, x);
+            assert_eq!(ver_out, at_out);
+            assert_eq!(ver_out, vec![x.iter().all(|&b| b)]);
+            assert_eq!(ver_steps, proj_steps + 1 + at_steps);
+            assert!(ver_steps <= 7 * w.len() + 4);
+        }
+    }
+    assert_eq!(pair_count, 961);
+
+    // 3. Check `blank_clean_to_multi` PolySimulation (`overhead c=1, k=1`, 0 extra steps) and
+    // arbitrary `k in 1..=3` prefix-locality separation against `fnModel` on `allTrue`.
+    for (name, p) in [
+        ("id", id_clean_tm0().to_blank_clean()),
+        ("flip_head", flip_head_clean_tm0().to_blank_clean()),
+        ("set_head_true", set_head_true_clean_tm0().to_blank_clean()),
+    ] {
+        let mp = blank_clean_to_multi(&p);
+        for x in &words_le4 {
+            let (out_b, steps_b) = blank_clean_run(&p, x);
+            let (out_m, steps_m) = multi_tape_run(&mp, x);
+            assert_eq!(out_m, out_b, "blank_clean_to_multi mismatch on {name}");
+            assert_eq!(steps_m, steps_b, "blank_clean_to_multi step mismatch on {name}");
+        }
+    }
+
+    for k in 1usize..=3 {
+        let local_mach: MultiMachine = Rc::new(move |q, io_hd, wh| {
+            assert_eq!(wh.len(), k);
+            if q == 0 {
+                let mut ops = vec![None; k];
+                ops[0] = Some(Stmt::Write(Some(true)));
+                Some((1, Some(Stmt::MoveRight), ops))
+            } else if q <= 4 {
+                let mut ops = vec![None; k];
+                ops[k - 1] = Some(Stmt::MoveRight);
+                Some((q + 1, io_hd.map(|_| Stmt::MoveRight), ops))
+            } else {
+                None
+            }
+        });
+
+        for c in 0usize..=6 {
+            let n = c + 2;
+            let x1 = vec![true; n];
+            let mut x2 = vec![true; n];
+            x2.push(false);
+            let init1 = init_multi_cfg(k, 0, &x1);
+            let init2 = init_multi_cfg(k, 0, &x2);
+            assert!(multi_cfg_prefix_agree(c + 1, &init1, &init2));
+
+            let (fin1, _) = run_multi_clocked(&local_mach, c, &init1);
+            let (fin2, _) = run_multi_clocked(&local_mach, c, &init2);
+            assert!(multi_cfg_prefix_agree(1, &fin1, &fin2));
+            assert_eq!(fin1.io.head, fin2.io.head);
+
+            // Any genuine decider (such as `all_true_multi`) must run `> c` steps on `x1, x2`.
+            let (out1, s1) = multi_tape_run(&all_true_multi, &x1);
+            let (out2, s2) = multi_tape_run(&all_true_multi, &x2);
+            assert_eq!(out1, vec![true]);
+            assert_eq!(out2, vec![false]);
+            assert!(s1 > c && s2 > c);
+        }
     }
 }
