@@ -40,12 +40,12 @@ lean_theorems:
   - "comparison_surjective"
   - "comparison_unique"
   - "quotient_is_observable"
-rust_oracle: "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs"
+rust_oracle: "code/rust/src/presentation/observers/behavioral.rs"
 test_tiers:
-  unit: "code/rust/tests/port/wdp/chapters.rs"
-  integration: "code/rust/tests/port/wdp.rs"
-  e2e: "code/rust/tests/port/wdp.rs"
-  mutation: "code/rust/tests/port/wdp/mutations.rs"
+  unit: "code/rust/tests/presentation/observers.rs"
+  integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+  e2e: "code/rust/tests/presentation/observers.rs"
+  mutation: "code/rust/tests/presentation/observers.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -54,23 +54,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-39` (`WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS`) within stage `06_wdp`.
+This node traces the greatest behavioral congruence and minimal quotient of the exact-readout case of WDP-CH03-O01. [Archived Appendix I.1](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/BehavioralQuotient.lean, establishes finite-word behavioral equivalence BehavioralEq as the greatest context-invariant relation inside readout equality (behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation), bounded-depth behavioral refinement and stabilization (bounded_zero_iff_observation, bounded_succ_iff, behavioral_eq_implies_bounded, stabilized_bounded_relation_iff_behavioral), quotient transition and observation descent (quotient_run, quotient_word_observation, quotient_eq_iff_behavioral_eq, unequal_classes_have_distinguishing_word), and unique comparison factorization from any readout-respecting transition congruence onto the observable behavioral quotient (comparison_preserves_readout, comparison_intertwines_action, comparison_commutes, comparison_surjective, comparison_unique, quotient_is_observable).
+For total labelled actions and exact readout equality, BehavioralEq is the greatest readout-respecting action-invariant relation. Bounded word agreement equals BehavioralEq at any supplied stable depth. The behavioral quotient preserves word readouts, is observable, and receives a unique surjective comparison preserving readouts and actions from every compatible quotient of the same machine. This covers the greatest-relation and minimal-quotient clauses of WDP-CH03-O01. The finite termination bound and the two-machine classification by quotient isomorphism are separate Lean obligations.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.BehavioralQuotient`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.BehavioralQuotient` (`lean4/WitnessedDifference/BehavioralQuotient.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch03_symmetry_retention.py`.
+The Lean stabilization equivalence assumes a stable depth. The finite termination bound, the comparison between two machines by quotient isomorphism, and an adapter for declared report equivalences are outside this module’s checked correspondence.
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `WitnessedDifference.BehavioralQuotient` (`17` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch03_symmetry_retention.py` within the declared finite discrete model.
-- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
-- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_boundary_mutations.py`.
+All finite words are composed from the supplied labelled actions. The comparison theorem is between quotients of the same machine.
 
 ---
 
@@ -101,37 +98,33 @@ Establish and check the invariant declarations in `WitnessedDifference.Behaviora
 - `quotient_is_observable`
 
 ### 2.3 Axiom Audit & Proof Tactics
-All declarations in `WitnessedDifference.BehavioralQuotient` are compiled under Lean 4.33.0 core without Mathlib and audited via `#print axioms`. The allowed axiom footprint is restricted to `propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`.
+The [Lean verification receipt](lean_receipts/wdp_behavioral_quotient_verification.json) records the elaborated module in Lean 4.33.0 and its axiom dependencies. Both the greatest-relation theorem and the conditional stabilization theorem are axiom-free. The comparison-map uniqueness and surjectivity theorems use `Quot.sound`.
 
 ---
 
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch03_symmetry_retention.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+[The Rust Moore machine](../../../code/rust/src/presentation/observers/behavioral.rs) uses exact readouts and dense deterministic transition tables. It constructs the stable partition, quotient and comparison map.
 
 ### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
+Each implemented round groups states by their exact readout and the blocks of their successors under the supplied contexts. Strict refinements in the finite Rust table can only increase the block count. The Lean stabilization-correctness theorem takes one-step stability as a premise.
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
-Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
+The Rust constructor validates dimensions and target indices. The quotient operation requires a readout-respecting, action-invariant partition.
 
 ---
 
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.BehavioralQuotient` for which the target invariant fails in `code/python/src/wdp/chapters/ch03_symmetry_retention.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_behavioral_quotient_verification.json`.
+A commuting comparison that changes the readout or an update, or two different maps commuting with the same quotient projections, would refute the corresponding quotient claim.
 
 ### 4.2 Concrete Negative Controls & Countermodels
-Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
+`der_39_mutation_non_congruence_refused` supplies a partition that merges different readouts and one without action stability. Both are refused.
 
 ### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_canonical_chapters_01_to_05_unit.py`
-- **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
-- **End-to-End Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
-- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`
+The direct fixture `der_39_comparison_map_laws` checks projection commutation, readouts, actions and surjectivity, then enumerates all 5⁶ candidate maps to check uniqueness. The registered earlier-layers suite, `test_behavioral_quotient_stabilization_and_comparison_universality`, checks when the partition of a six-state machine stabilizes. Run `cargo test --offline --manifest-path code/rust/Cargo.toml --test presentation_observers der_39_`. [Direct suite](../../../code/rust/tests/presentation/observers.rs) · [Earlier-layers suite](../../../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs)
 
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `OWE-03`, `OWE-04`, `DER-05`, `DER-34`, `DER-35`
