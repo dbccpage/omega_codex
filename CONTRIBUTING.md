@@ -84,7 +84,7 @@ The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
 Normal checks leave committed receipts unchanged. The S4 capability extension
 changes the verified Rust source closure. The current S3 gate explicitly checks
-`s4/review/f2_local_calculus/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
+`s4/review/f3_single_crossing/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
 historical evidence. `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
 the separate PR stack integration regression/circuit receipts after a source review. Do not use it
 to refresh historical receipts or to conceal a failing comparison.
@@ -210,3 +210,50 @@ Report monotonicity, the LP bound and approximate decoding are outside both clos
 ## F2 local-calculus slice
 
 [The source comparison and claim boundary](dag/derivations/09_information/f2_local_calculus.md) cover DER-9125 and DER-9126. Run `lake build`, both registered receipt verifications for `WitnessedDifference.LocalCalculus` and `WitnessedDifference.ActivationScore`, and `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_calculus -- --test-threads=1` with `OMEGA_TEST_LEAN_MUTATIONS=1`. This exercises the actual Lean proofs and exact rational executable comparison. The literal real-valued specialization remains open; review this result before choosing that next slice.
+
+## F2 real-host audit
+
+[The compatibility audit](dag/derivations/09_information/f2_real_host_audit/README.md)
+records the inspected hosts, exact adapter obligations, checks and remaining gaps.
+Run its two scoped fixtures explicitly with `lake env lean`:
+`dag/derivations/09_information/f2_real_host_audit/CompatibilityProbe.lean` and
+`dag/derivations/09_information/f2_real_host_audit/RejectedHosts.lean`.
+They are not default Lake roots or new registered DER nodes. Keep the F2 checks
+above enabled. No compatible constructed real host was identified under the
+current policy; `complete_f2_import` remains false. Review this audit before
+choosing a host construction or changing the dependency/axiom policy.
+
+## F2 interval-domain slice
+
+[The interval-domain report](dag/derivations/09_information/f2_interval_domain/README.md)
+states the subtype derivative, extension-independence theorem, interior F2 result
+and boundary counterexamples. Run this required slice check explicitly:
+
+```powershell
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_interval_domain -- --include-ignored --test-threads=1
+```
+
+The check builds the existing ActivationScore dependency and explicitly compiles
+the scoped module, checks all 24 theorem axiom reports and source bindings,
+rejects eight mutants, and runs the exact Rust/Lean extension comparison.
+The three ignored Lean tests must be enabled; `lake build` alone does not cover
+this scoped module. This command is not automatically selected by the shared
+`ci/gates.toml` catalog, whose bytes are bound into historical product receipts.
+Real-host specialization remains open. The subsequent DER-9127 registration
+uses a separate receipt; the original slice evidence remains unchanged.
+
+## F2 interval registration
+
+[DER-9127](dag/derivations/09_information/f2_interval_registration/README.md)
+registers the 24 existing scoped theorems, with explicit source/import hashes,
+theorem types and axiom dependencies. Run all three suites with Lean enabled:
+
+```powershell
+$env:OMEGA_TEST_LEAN_MUTATIONS='1'
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_registration --test test_f2_interval_domain --test test_f2_calculus -- --include-ignored --test-threads=1
+```
+
+Also run the F2 receipt verifications, Rust workspace and Lean builds, DAG/Atlas
+checks and graph regressions above. The source remains outside the default Lake
+roots, so `lake build` alone does not check it. Historical receipts and the shared
+product-gate catalog remain unchanged. Real-host specialization is still open.

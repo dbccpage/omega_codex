@@ -81,3 +81,7 @@ helper-fixture/check gap for scalar binary64 inputs. It does not provide a
 real host, identify empirical C and D, or turn approximate balance into an
 optimum certificate. Complete F2 import and LGGR deletion eligibility remain
 false. The published paper, old receipts and comparison fixtures are unchanged.
+
+The [integration custody record](der_9126/helper_port/integration_source_custody.json)
+binds the active test and its shared module exports alongside the original inputs.
+The earlier custody record binds the original helper run.

@@ -1,0 +1,226 @@
+{
+  "schema": "omega_codex.f3_numerical_validation/1",
+  "status": "LOCAL_VERIFIED_NUMERICAL_PORT_ANALYTICAL_IMPORT_INCOMPLETE",
+  "reviewed_at": "2026-11-15T00:55:32.293Z",
+  "stack_base_commit": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
+  "remote_main_checked": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "toolchain": {
+    "lean": "4.33.0 d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "rust": "1.99.0 b940084d7",
+    "cargo": "1.99.0 5f94df478",
+    "python_reference_capture": "3.12.10",
+    "numpy_reference_capture": "2.4.2",
+    "platform": "Windows x86_64"
+  },
+  "original_reference": {
+    "models": 16,
+    "rows": 16336,
+    "grid_optima_matched": 16,
+    "finite_bit_differences": 0,
+    "nan_representation_differences": 4,
+    "maximum_normalized_finite_error_epsilon_units": 0,
+    "declared_finite_test_budget_epsilon_units": 32,
+    "all_input_equivalence": false
+  },
+  "lean": {
+    "unchanged_module": "WitnessedDifference.SingleCrossing",
+    "existing_theorems": 20,
+    "new_theorems": 0,
+    "software_model_grid_rows": 3003,
+    "corrupted_tables_rejected": 13,
+    "original_integer_sign_axioms": [],
+    "analytic_allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "executions": {
+    "scoped": {
+      "passed": 6,
+      "failed": 0,
+      "ignored": 0,
+      "exit_code": 0,
+      "unconditional": true
+    },
+    "reference_binary_corruptions": 8,
+    "rust_workspace_build": {
+      "exit_code": 0,
+      "offline": true,
+      "locked": true,
+      "jobs": 1
+    },
+    "fisher_test_compilation": {
+      "exit_code": 0,
+      "targets": 2,
+      "execution": false
+    },
+    "dag_validation": {
+      "exit_code": 0,
+      "nodes": 582
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 582
+    },
+    "audit_generation": {
+      "exit_code": 0
+    },
+    "catalog_generation": {
+      "exit_code": 0
+    },
+    "regressions": {
+      "passed": 53,
+      "target_counts": [
+        22,
+        13,
+        7,
+        5,
+        6
+      ],
+      "targets": [
+        "test_derivation_dag",
+        "test_test_gap_catalog",
+        "test_codex_spine",
+        "test_dag_scope_counts",
+        "test_tripartite_correspondence_audit"
+      ],
+      "exit_code": 0
+    }
+  },
+  "scope": {
+    "full_lean_build": "not triggered; no Lean module/toolchain/Lake source change relative to stack base; scoped imported target built by test",
+    "autop_and_s4": "not triggered by this diff; no physical execution",
+    "full_rust_workspace_tests": false,
+    "hosted_ci": "repository uses local-gate; explicit required commands run",
+    "numpy_execution": "one-time source reference capture only; Rust/Lean normal checks"
+  },
+  "failed_attempts": [
+    {
+      "log": "f3-numeric-first.txt",
+      "reason": "generic powf differed from NumPy sqrt dispatch at negative infinity; corrected source behavior"
+    },
+    {
+      "log": "f3-numeric-lean-first.txt",
+      "reason": "abbreviated Lean namespace did not resolve ofNat/ofBits; qualified the core names"
+    }
+  ],
+  "logs": [
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numpy-capture.txt",
+      "sha256": "1e94da20bc1e0f51d58d5953f6784421e963124b0e68f38762074608e92ad2fd",
+      "bytes": 2412
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-first.txt",
+      "sha256": "6594e9f36c2e199402aa628284c8e15e2cb9756e54b6da585f4d07557e6fddf1",
+      "bytes": 1379
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-repaired.txt",
+      "sha256": "e21cb3e18eb3c4df3fafbb6f484c857489d3133f153e51bc2ad35be914392f64",
+      "bytes": 805
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-lean-first.txt",
+      "sha256": "d03ab5d30a6c245f5a1d99c2144d96d0420cfdaecf4f34f8d6dc60baf6ddf219",
+      "bytes": 2324
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-lean-repaired.txt",
+      "sha256": "e4d5f13e26cc2f002e68351e17ad1964b737b945c69f475331844f96f380cbf5",
+      "bytes": 833
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-scoped.txt",
+      "sha256": "0ecba369f550d21ded61dd733332847a3de0174b76901b1056d6b49d539cf839",
+      "bytes": 1265
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-workspace-build.txt",
+      "sha256": "6235b88dfd60bc9bbcd62f23cd564bee5b8a2255ccbf3630d31c02e1560ec823",
+      "bytes": 1300
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-fisher-build.txt",
+      "sha256": "244b6eca1a255306971b1c6e218b3f85846ad7294a7f0e706af9d1ece429b602",
+      "bytes": 863
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-dag.txt",
+      "sha256": "fc8cf5d3cc6fc6cc7186b9a3375fa74505db977a93220f0a64a89f07f3dfd5bd",
+      "bytes": 950
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-atlas.txt",
+      "sha256": "a0b3e6ff4bc8dd1095fe7cd41ee35abe9188b2de2eaa2286c83683b73b4752c4",
+      "bytes": 235
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-audit.txt",
+      "sha256": "005b48c4480f2df97c946feba2e3d740362855d52dcf0358123d96fc08c115d9",
+      "bytes": 877
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-catalog.txt",
+      "sha256": "f9beaa0d2770431d0a94a124fb4dcbb6f27c201e3d010f5bc607faa55fba0ffb",
+      "bytes": 1130
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-regressions.txt",
+      "sha256": "1ca530365120052bdb2a17a5ddced33de924212d9ad8f0ac219b92c0e96622e2",
+      "bytes": 4697
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-bit-review.txt",
+      "sha256": "5d565f2089d68929a62f05b2b12c533d33b9967a7881c21ab4dda26bc9b3e240",
+      "bytes": 510
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_scoped_execution.txt",
+      "sha256": "9a0d177c24e2e8de00b3edcbadbc70bce5a8d1178ae3988344fdef6adfaf0a50",
+      "bytes": 1382
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_dag_execution.txt",
+      "sha256": "102a87ec75da01b6c176097e9424a7c19db29b7718421307e87ad70f60cbf49a",
+      "bytes": 833
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_atlas_execution.txt",
+      "sha256": "a0b3e6ff4bc8dd1095fe7cd41ee35abe9188b2de2eaa2286c83683b73b4752c4",
+      "bytes": 235
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_regressions_execution.txt",
+      "sha256": "e30d4894f98c12094f2eb8d01d4b36438fcd08f4e4c726d6dbcb7304b3db18b4",
+      "bytes": 4464
+    }
+  ],
+  "bit_review_driver_sha256": "6b65b804240a54ef013d356fdd7b8e7e982e0bb62b8fa84595c0cb1d25d8497e",
+  "proof_receipt_unchanged": true,
+  "published_files_unchanged": true,
+  "complete_f3_import": false,
+  "lggr_deletion_eligible": false,
+  "derivation_status": "DERIVED_CONDITIONALLY",
+  "open_obligations": [
+    "OWE-204"
+  ],
+  "independent_review": false,
+  "review": "dag/derivations/09_information/der_9127/numerical_port/author_review.md",
+  "initial_tested_base_commit": "ebac995de81a772340efd08600f2eb8695b2fae6",
+  "main_integration": {
+    "main": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+    "parent": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
+    "conflict": ".gitattributes append-only raw evidence rules; all three blocks retained",
+    "code_and_proof_inputs_unchanged": true
+  },
+  "source_binding_commit": "8cc4ba9c41510a8b99cac818eb166c6c4f645868",
+  "final_integration_checks": {
+    "scoped_passed": 6,
+    "regressions_passed": 53,
+    "dag_exit": 0,
+    "atlas_exit": 0,
+    "all_input_hashes_unchanged": true
+  }
+}

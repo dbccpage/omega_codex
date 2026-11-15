@@ -12,9 +12,11 @@ The report summarizes findings at the seven source pins. Since that review, [PR 
 - [inferred] Put mathematical ownership in Omega Codex, protocol semantics in PFP and deployment in Anomalon. Keep LGGR independent until approved imports have exact correspondence.
 - [inferred] Test three endpoints against both a single-session and a budget-matched vendor baseline. Score hidden task success separately from workflow completion and public checker status.
 
-The [spine records](spine_nodes.json) give every node's hypotheses, source, theorem, axioms, implementation, owners and missing edge. The [compressed duplicate inventory](dual_homes.json.gz) gives pinned paths and drift measurements. The detailed evidence and execution log follow the main review.
+The [short report](report/architecture_foundations_review_2026-11-13.md) presents the main findings. The [spine records](spine_nodes.json) give every node's hypotheses, source, theorem, axioms, implementation, owners and missing edge. The [compressed duplicate inventory](dual_homes.json.gz) gives pinned paths and drift measurements. The detailed evidence and execution log follow the main review.
 
 ## T1. Pinned inventory and dual homes
+
+[ran] The [Python source census](#python-definition-matches-and-ownership) found 30 matching definition groups with renamed functions. Eight reviewed pairs now carry proposed owners in the duplicate inventory.
 
 [ran] The seven pinned trees are [Anomalon `063b897e`](https://github.com/dbccpage/anomalon/tree/063b897e8bd41368c808b0ea7af3033c87079144), [PFP `0e47e7fe`](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/tree/0e47e7fe9bdfa39815ee2a73e553f50a224f763f), [LGGR `0b026fac`](https://github.com/dbccpage/local_green_global_red_lggr/tree/0b026fac77076df047bcc77f2dfd6533d9e91f11), [Codex `368ce91b`](https://github.com/dbccpage/omega_codex/tree/368ce91b501b69ef8a09bab567e964514fc33a51), [Institutions `16e81caa`](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/tree/16e81caa5226b4b97bd4c92bcb55b2b85719d64d), [Genesis `217130a6`](https://github.com/dbccpage/19L57G1/tree/217130a61a1c591d42f746f7508ffa27b6f7b03b), [TFQ `99eeda8e`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/99eeda8e8f2bcacac60bac36c96c76513c066cae). `dual_homes.json` stores full pins, paths, blob hashes and comparison methods. LOC count nonblank lines. Test counts are declarations or attributes in the named scope.
 
@@ -22,7 +24,7 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 | Repository | Components and measured scope | Checked result |
 | --- | --- | --- |
-| Anomalon | [ran] 58 Rust member entries, 914,805 LOC, 15,926 test markers. Active Symbol Game, Woland, protocol and mathematical runtimes. Python coordinates teamwork and governance. Cognitive operations is experimental. | [read] The historical audit records failures. Current full workspace health is OPEN. |
+| Anomalon | [ran] 58 Rust member entries, 920,638 nonblank Rust src/ lines, 15,926 test markers across all member paths. Active Symbol Game, Woland, protocol and mathematical runtimes. Python coordinates teamwork and governance. Cognitive operations is experimental. | [read] The historical audit records failures. Current full workspace health is OPEN. |
 | PFP | [ran] 39 Rust workspace entries, 669,636 LOC, 11,993 test markers. Active PFP, PCIV, EIS, operads, governance and an offline benchmark. | [ran] `FidelityAdequacy` elaborated. [read] The offline ablation is finite evidence. |
 | LGGR | [ran] 56,004 reference LOC, 1,243 guard LOC and 168 guard test markers. Experiments contain 34,819 LOC. | [ran] 49 descent and witness tests passed. Lean VII and VIII elaborated. |
 | Omega Codex | [ran] 350 active Lean files, 9,501 declarations, 98,554 Rust LOC and 3,063 Rust test markers. Atlas includes historical copies. | [ran] Scoped declarations elaborated. [read] DER-339 records 10,584 direct comparisons. |
@@ -31,12 +33,32 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 | TFQ | [ran] 1,759 Lean paths including imports. Active Rust scope includes 277,736 nonblank source lines and 4,530 test attributes. The vendored engine is separate. | [read] TFQ-2621 records a theorem and finite replay. Fresh full build is OPEN. |
 
 - [ran] Anomalon and PFP have 31 matched Rust crate pairs plus four candidate overlaps. EIS has 18 changed shared paths with 907 added and 118 removed lines, plus five Anomalon-only paths. WDP has 160 changed paths with 692 added and 474 removed lines. Receipt admission, exact arithmetic boundaries and identifiers also diverge. [inferred] Generate pinned Anomalon consumers from a versioned PFP contract for PCIV, EIS and operads. Keep runtime host policies and deployed integrations in Anomalon. [Appendix A](#appendix-a-pinned-inventory-and-dual-homes)
-- [ran] The seven-tree census found 10,665 shared cross-repository Git blobs. Source review classifies all **3,360** indexed Python–Rust candidate blob pairs. The inventory also tracks same-language Rust bodies, contract IDs and Lean headers. The paragraph crosswalk found 2,751 nonidentical Markdown path pairs across the seven trees. Source dispositions cover 2,629. [Institutions paper and WDP custody](#institutions-paper-wording-and-wdp-source-custody) [Density-lift release custody](#density-lift-release-custody-and-lean-censuses) [PFP education custody](#pfp-educational-encyclopedia-and-lean-custody) [PFP document and challenge custody](#pfp-document-imports-and-tower-challenge-identity) [PCIV documentation editions](#pciv-documentation-and-educational-editions) [LGGR cross-paper wording](#shared-paper-wording-across-distinct-lggr-packages) [Operad catalog bindings](#operad-catalog-bindings-and-skill-identity) [Operad receipt custody](#operad-receipt-custody-and-predecessor-manifests) [Operad patterns and rules](#operad-pattern-and-rule-ancestry) [Operad import tree](#operad-divergence-from-the-shared-import-tree) [Later Operad edits](#operad-edits-after-the-pfp-rename) [Operad rename lineage](#operad-skill-lineage-through-the-pfp-rename) [Challenge package custody](#challenge-package-identity-and-checker-custody) [Contract Markdown custody](#contract-markdown-custody-and-packet-routing) [Operad skill audit](#operad-skill-corpus-and-host-projections) [LGGR paper custody](#lggr-paper-and-release-custody) Independently worded claims still require a semantic comparison. [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) [Appendix A](#appendix-a-pinned-inventory-and-dual-homes)
+- [ran] The seven-tree census found 10,665 shared cross-repository Git blobs. Source review classifies all **3,360** indexed Python–Rust candidate blob pairs. The inventory also tracks same-language Rust bodies, contract IDs and Lean headers. The paragraph crosswalk found 2,751 nonidentical Markdown path pairs across the seven trees. Source dispositions cover all 2,751 indexed pairs. [Final Markdown dispositions](#final-markdown-source-dispositions) [Host documents and curriculum templates](#operads-and-eis-host-documents-and-curriculum-templates) [Institutions paper and WDP custody](#institutions-paper-wording-and-wdp-source-custody) [Density-lift release custody](#density-lift-release-custody-and-lean-censuses) [PFP education custody](#pfp-educational-encyclopedia-and-lean-custody) [PFP document and challenge custody](#pfp-document-imports-and-tower-challenge-identity) [PCIV documentation editions](#pciv-documentation-and-educational-editions) [LGGR cross-paper wording](#shared-paper-wording-across-distinct-lggr-packages) [Operad catalog bindings](#operad-catalog-bindings-and-skill-identity) [Operad receipt custody](#operad-receipt-custody-and-predecessor-manifests) [Operad patterns and rules](#operad-pattern-and-rule-ancestry) [Operad import tree](#operad-divergence-from-the-shared-import-tree) [Later Operad edits](#operad-edits-after-the-pfp-rename) [Operad rename lineage](#operad-skill-lineage-through-the-pfp-rename) [Challenge package custody](#challenge-package-identity-and-checker-custody) [Contract Markdown custody](#contract-markdown-custody-and-packet-routing) [Operad skill audit](#operad-skill-corpus-and-host-projections) [LGGR paper custody](#lggr-paper-and-release-custody) Independently worded claims still require a semantic comparison. [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) [Appendix A](#appendix-a-pinned-inventory-and-dual-homes)
 - [inferred] Keep Genesis sealed. Move approved mathematical statements and their evidence into Codex, including CODA foundations and later LGGR slices. Preserve archived sources and independent LGGR and institutional reference evidence. Treat TFQ and Anomalon vendored copies as version-pinned consumers. [Appendix A](#appendix-a-pinned-inventory-and-dual-homes)
+
+- [ran] The [scholarly metadata audit](#scholarly-metadata-and-package-identity) found 20 shared title groups across 49 metadata paths, compared 22 source-package pairs, and checked the three cross-repository citation DOI matches against pinned bytes.
+
+- [ran] The [pair-equality acquisition crosswalk](#pair-equality-acquisition-as-priced-observation) identifies the Genesis actor kernel as a specialization of the Codex pricing model. It gives a strict fixed-versus-adaptive case and the Anomalon runtime cap that prevents the full four-point replay.
+
+[ran] The [declared-source census](#declared-source-links-and-the-horizon-claim) found 313 cross-repository Markdown pointer pairs outside the paragraph index. It traced ten archived or relocated source paths and isolated a TFQ-0575 prose mismatch. Both Lean copies support the bounded count-vector claim, and Rust matched 508,077 direct comparisons.
+
+[ran] The [component census](#component-counts-across-the-seven-pins) gives exact source counts and implementation roles in all seven repositories. Fresh scoped checks passed for the PFP vocabulary generator, the LGGR guard and the Institutions inquiry package.
+
+[ran] The [PFP outer Rust tree review](#pfp-outer-rust-tree-and-active-consumers) accounts for all 42 retained files and resolves the active Rust includes for their JSON counterparts. Cargo metadata on the pinned outer tree fails at the missing first member manifest.
+
+[ran] The [PFP migration map audit](#pfp-migration-map-baseline-and-remaining-targets) traced all eight unresolved workspace references to six paths at the map’s Anomalon baseline. Two paths were later deleted. Four have registered Anomalon and TFQ source copies with measured drift.
+
+[ran] The [renamed Rust body audit](#renamed-rust-body-index) covers all 131 groups in the retained multi-name index. A matrix helper keeps its body text but reorders four arguments of the same type. The old call order compiled and selected a different entry in a finite control.
+
+[ran] The [PCIV, operads and EIS source comparison](#changed-rust-bodies-in-pciv-operads-and-eis) covers 65 changed bodies in the retained index. Isolated Rust tests found two compatibility gaps involving undeclared EIS request fields and the evidence requirement for a repaired prompt family.
+
+[ran] The [governance contract comparison](#governance-contract-bodies-and-finding-custody) measures 478 changed bodies in the retained index. Three Anomalon finding variants fail decoding in PFP and TFQ’s vendor copy. A separate probe traces a conflated seat and citation into the Anomalon finding.
+
+[ran] The three changed-body passes now account for all 1,349 retained comparisons. The [LGGR identity replay](#remaining-rust-body-drift-and-lggr-identity-profiles) shows that TFQ’s vendor copy shares Anomalon’s class IDs on the tested inputs while carrying its own shape identity.
 
 ## T2. Mathematical spine
 
-[read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Lean connects priced observation to the hidden-chord policy directly. The other arrows identify the assumptions or bridges each step needs, including the projection, CODA, observer, institutional and Woland correspondences.
+[read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](#what-each-spine-arrow-asserts)
 
 | Step and present → proposed mathematical home | Exact scope, theorem and code | Missing link |
 | --- | --- | --- |
@@ -50,7 +72,15 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [ran] TFQ is a side branch. The CHSH comparison assumes real norm geometry and the parallelogram law, with `propext`, `Classical.choice` and `Quot.sound`. The finite counterexamples and the gauge, graph-minimax and normalization gaps are in the spine records. [chsh_le_two_sqrt_two](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/CHSHNormAdmission.lean#L84) [Appendix B](#appendix-b-mathematical-spine)
 
+[ran] The [theorem and handoff check](#spine-theorem-replay-and-deliverable-check) supplies fresh Lean types and verbatim axiom output for the 58 entries that previously carried only an axiom list. All 75 theorem references now carry output in the spine ledger.
+
 ## T3. Woland mechanisms and their mathematical scope
+
+[ran] The [paper-run authorization replay](#paper-run-authorization-and-the-institutional-mandate) matched 384 well-shaped native wires and four decoder refusals. The pinned Lean model requires both evaluation and mandate. [inferred] The source-bound mapping from the teamwork verdict to a consuming action remains open.
+
+[ran] A [post-repair fixture](#woland-v4-re-review-after-a-dependency-change) found that `quorum3` can skip a previously clean reviewer after the dependency she checks changes. The full schedule requested another repair on those same artifact bytes.
+
+[ran] The [v4 post-check replay](#woland-v4-workflow-status-and-checker-verdict) observed `CHECK_PASSED` alongside `blocked` when a newly required native predicate returned `HOLD`. The one-shot replay covers two declared scopes through `native_post`.
 
 | Mechanism | Pinned behavior and remaining obligation |
 | --- | --- |
@@ -64,9 +94,19 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [inferred] **Testable prediction.** A single report that merges two states with different targets has a deterministic verdict ceiling. A pooled report or admitted check that separates all mixed fibers makes a correct readout possible with a supplied section. Compatible local sections glue on the declared cover. Global target correctness further requires that the local checks represent that target and cover its domain. Woland's measurable advantage is therefore an empirical hypothesis about access, cost and use of the separating evidence. [verdict_ceiling_on_collision](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lean4/LggrVII.lean#L56) [decoder_exists_iff_fiber_constant](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37) [glue_exists_unique](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L188) [Mechanism evidence](#appendix-c-woland-mechanisms)
 
+[ran] For one frozen allocation task, the [bound verdict check](#a-bound-verdict-for-one-lggr-allocation-task) proves target equivalence under an honest four-unit observation. Its flipped-answer control shows exactly where binding ends and observation adequacy is needed.
+
+[ran] On the frozen allocation task, the [Woland host-verdict replay](#woland-verdicts-for-the-two-allocation-checker-conventions) matched all 27 task targets when the bound checker encoded its decision in exit status. The same 27 outputs yielded 15 false passes when exit zero indicated completed measurement.
+
+[ran] The [Woland–PFP gate rename audit](#woland-and-pfp-gate-renames) traced 21 Rust body groups and replayed 117 paired gate inputs. The shared bodies preserve selected finite predicates. The gate IDs, specification bytes and receipt schemas still bind each host separately.
+
 ## T4. Falsifiable endpoints
 
-[inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units. [ran] The tested pinned Woland budget path admits at most 4,000,000 micro-USD of host-rated allowance for one run. [Budget and process evidence](#benchmark-adapter-cost-and-checker-boundaries)
+[ran] A [four-unit H2 policy replay](#lggr-h2-adaptive-policy-preflight) certified 43 of 160 development cases, including eight accepts. All 425 gateway replies matched. The new finite baseline leaves the empirical comparison open.
+
+[ran] The [PFP evaluator replay](#pfp-delivery-freeze-and-evaluator-inputs) verified assignment-to-delivery custody on all 24 fixture runs and found two import-time source reads that the manifest omits. The proposed Woland and Claude Code arms still need their own containment and success-claim checks.
+
+[inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units. [ran] The pinned Woland path accepts a configured allowance of at most 4,000,000 micro-USD, applies a lower predispatch milestone, and leaves cached usage unrated. [inferred] The 8,000,000 endpoint ceiling requires a shared task meter with the cost basis fixed before scoring. [Accounting replay](#woland-cost-admission-and-accounting) [Budget and process evidence](#benchmark-adapter-cost-and-checker-boundaries)
 
 | Endpoint and paired unit | Prediction and existing evaluation | Falsifier |
 | --- | --- | --- |
@@ -76,23 +116,29 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 [ran] The one-sided exact sign test at 0.05 can first reject with five of five favorable discordant pairs. Six of seven gives 1/16, and seven of eight gives 9/256. The review's conservative 1/80 threshold first permits seven of seven. The assumed single-comparison 80% planning counts are 98, 135 and 196 for H1, H2 and H3 respectively. At the proposed sample sizes, including the observed practical margin lowers the estimated success probability to about 53%, 47% and 49% under the original planning rates. [inferred] Freeze the unit and multiplicity rule before any calls. Repeated seeds in the same task do not increase the distinct-task count. An interval wholly below the claimed margin refutes it. Insufficient precision is inconclusive. [Exact planning and cohorts](#appendix-d-falsifiable-endpoints) [Paired margin analysis](#paired-effect-margins-and-unresolved-grades)
 
+[ran] The independent-strata mean test has one-comparator support probabilities of 1.86%, 4.99% and 2.39% at the assigned sizes under the stronger planning rates. [inferred] Treat the directional test and fixed-cohort effect as the planned readout. Use a separately specified independent sampling design for population margin certification. [Mean margin and sizing](#testing-a-mean-margin-across-independent-strata)
+
 [ran] Historical LGGR replay found 432 eligible clean snapshots from 188 worlds. A no-model separator baseline matched all 432 targets. On the expanded domain with one-step-outside states, no historical snapshot admitted a uniformly correct four-unit tree. [inferred] H1 tests policy recovery against the vendor arms and uses the exact solver as a ceiling control. H2 is a partial-classification experiment with solve and recall guards. A uniformly decisive variant needs a different menu or cap. [H1 control and historical headroom](#h1-solve-ceiling-and-historical-headroom)
 
 [read] The Woland CLI can exit zero with an IDE action pending. A bound successful checker can also record a typed clarification with `NOT_SOLVED`. [inferred] Use the same frozen outcome adapter for every arm. Count a submitted candidate with a hidden pass as solved, including silent correct submissions. Count an explicit success claim with a hidden failure as false success. Score missing output and checked clarification as unsolved. An unavailable hidden grade leaves the pair unresolved. [ran] A temporary scoring probe passed 60 combinations. [IDE output](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/entrypoints/teamwork_cli.py#L720) [Checked clarification](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L195) [Scoring evidence](#appendix-d-falsifiable-endpoints)
 
+[ran] The [cohort decision replay](#exact-cohort-decisions-with-partial-evidence) tests both comparators, exact grade bounds, the solve and recall guards, and the treatment of unsettled costs. It distinguishes a known cohort failure from an unresolved outcome or an inconclusive directional test.
+
 ## T5. Audit of the earlier review
+
+[ran] The [claim ledger](#claim-by-claim-ledger-for-the-attached-review) covers all 65 substantive lines of the attached review. The [pilot source audit](#pilot-source-custody-and-conditional-costs) distinguishes the reported aggregates from their unavailable paired observations.
 
 - [read] **Confirmed.** Woland has real host checking and Python teamwork orchestration. The protocol migration remains incomplete. The reviewed operad registry has one three-entry transport-failure family. EIS has authenticated observation and capability interfaces. The separately configured swarm also admits a native anti-skill adapter. [Native anti-skill evidence](#native-anti-skill-wire-and-receipt-binding) [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
 - [read] **Refuted or narrowed.** Rust exposes council voting and defense actions. Anomalon uses a pinned Codex Lean snapshot in an evidence gate. The runtime route includes opt-in operad, reuse and observer bindings. The three-clean-seat quorum is optional. The newer pin adds Rust typed findings. [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
-- [read] **Unverifiable.** The original paired pilot logs were unavailable, so the 8/8 tie and its token and time ratios remain historical claims. Current full-workspace health, exact billing, private-task contamination, and end-to-end checked learning transfer remain unestablished. [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
-- [ran] The earlier sign-test examples check out. Its reported B token profile implies $7.26 before cache writes and tools at the quoted rates. [inferred] The proposed $6–7 cap needs an explicit changed profile or measured billed cost. [Cost and experiment audit](#appendix-e-audit-of-the-earlier-review)
+- [read] **Unverifiable.** Two pinned reports attribute the 8/8 tie and pilot costs to the Gemma thread. The paired logs, exact billing and primary outcomes remain unverified. Current full-workspace health, exact billing, private-task contamination, and end-to-end checked learning transfer remain unestablished. [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
+- [ran] The earlier sign-test examples check out. Its reported B token profile implies $7.26 before cache writes and tools at the quoted rates. [inferred] The proposed $6–7 cap needs an explicit changed profile or measured billed cost. [ran] The stock Anomalon rater also refuses the nonzero cache-read class in that profile. [Accounting replay](#woland-cost-admission-and-accounting) [Cost and experiment audit](#appendix-e-audit-of-the-earlier-review)
 
 ## Ranked next obligations
 
-1. [inferred] **Prove one task-specific Woland refinement.** Bind carrier, report, target, grant and checker. Require a mixed-fiber refusal and an exact post-separation verdict in Lean and Rust. Two to four days. [verdict_ceiling_on_collision](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lean4/LggrVII.lean#L56) [decoder_exists_iff_fiber_constant](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37)
+1. [inferred] **Connect the task-specific refinement to production v4.** The frozen allocation task has a Lean/Rust decoder, a signed observation replay and a stock v3 verdict replay. Bind these stages on the v4 route and preserve an execution-error outcome outside the task verdict. Accept only if the exact checker, candidate, grant and read remain bound across the trace, with false-pass and process-error controls. Estimate after confirming the pinned v4 host is available. [Finite proof and checks](#a-bound-verdict-for-one-lggr-allocation-task) [Stock host replay](#woland-verdicts-for-the-two-allocation-checker-conventions)
 2. [inferred] **Check selective re-review against full review.** Bind the candidate, checker and transitive dependencies. Require parity on stale, shared-dependency and disjoint fixtures, and count saved checks. Two to four days. [Invalidation](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs#L120)
-3. [inferred] **Pin one PFP export.** Pick an EIS or operad contract and generate one Anomalon consumer. Require exact fixture parity and refusal of deliberately drifted exports. One to three days. [Ownership evidence](#appendix-a-pinned-inventory-and-dual-homes)
-4. [inferred] **Freeze an offline benchmark package.** Generate sealed cohorts, bind the observation gateway and scoring, and demonstrate hidden-grader isolation for every arm before any model call. Two to three days. [Experiment evidence](#appendix-d-falsifiable-endpoints)
+3. [inferred] **Pin the closed PFP colour export.** A scratch projection reproduced Anomalon’s workflow colour array byte for byte and passed all 361 membership combinations. The next artifact is a source-pinned consumer with a drift gate on generated bytes and the same ingress checks. Estimate one to two days. [Projection evidence](#pfp-colour-export-into-anomalon-workflow-ingress)
+4. [inferred] **Freeze an offline benchmark package.** The three-arm development replay checks public projections, final deliveries and host grading. Freeze new cohorts, then test the actual arm environments for hidden-grader and private-truth isolation using an injected sentinel and a positive leakage control. Require identical public inputs and observation budgets. Require the shared meter to account for fresh, cached, rejected and recovered attempts on declared test wires and leave a timeout unresolved. Estimate two to three days for the offline integration once the adapters are available. [Accounting replay](#woland-cost-admission-and-accounting) [Development replay](#lggr-three-arm-delivery-and-grading-replay) [Isolation requirements](#benchmark-grader-visibility-and-execution-boundaries)
 5. [inferred] **Search beyond the lexical index.** Compare ownership and derivation identifiers, normalized statements, contract shapes and explicit source references. Use the pinned inventory as the baseline. Publish the new search scope, reviewed candidates and ownership decisions. Two to four days for the first bounded pass. [Coverage check](#checkpoint-coverage-and-pin-check)
 
 ## Review limits
@@ -117,13 +163,226 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 | Repository | Principal components and measured scope | Checked at the pin |
 | --- | --- | --- |
-| Anomalon | [ran] 58 Rust member entries, 914,805 LOC and 15,926 test markers. Active Symbol Game, Woland, WDP, LGGR, operads, EIS, PCIV, contracts, policy, replay and exact kernels. Python coordinates teamwork and retains protocol and governance code. Cognitive operations is experimental. [Anomalon@063b897e:omega_engine/crates_rs/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/Cargo.toml#L1) [Anomalon@063b897e:omega_engine_woland/use_cases/teamwork/run.py:98](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/run.py#L98) | [read] Prior audit recorded build and test failures. Current workspace health is OPEN. [Anomalon@063b897e:omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md:28](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md#L28) |
+| Anomalon | [ran] 58 Rust member entries, 920,638 nonblank Rust src/ lines and 15,926 test markers across all member paths. Active Symbol Game, Woland, WDP, LGGR, operads, EIS, PCIV, contracts, policy, replay and exact kernels. Python coordinates teamwork and retains protocol and governance code. Cognitive operations is experimental. [Anomalon@063b897e:omega_engine/crates_rs/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/Cargo.toml#L1) [Anomalon@063b897e:omega_engine_woland/use_cases/teamwork/run.py:98](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/run.py#L98) | [read] Prior audit recorded build and test failures. Current workspace health is OPEN. [Anomalon@063b897e:omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md:28](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md#L28) |
 | PFP | [ran] 39 Rust workspace entries, 669,636 LOC and 11,993 test markers. Active Python PFP and workflows, PCIV, EIS, operads, governance and the offline industry benchmark. [PFP@0e47e7fe:README.md:27](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/README.md#L27) [PFP@0e47e7fe:code/rust/Cargo.toml:1](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml#L1) | [ran] FidelityAdequacy elaborated. [read] The ablation records scoped finite results. [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:91](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L91) |
 | LGGR | [ran] Reference 56,004 LOC, guard 1,243 LOC and 168 test markers, experiments 34,819 LOC and 74 test markers, Lean 235 declarations outside the paper packages. [LGGR@0b026fac:README.md:35](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/README.md#L35) | [ran] 49 descent and witness tests passed. Lean VII and VIII elaborated. |
 | Omega Codex | [ran] 350 active Lean files, 122,782 LOC and 9,501 declarations. Rust mirrors and checks 98,554 LOC and 3,063 test markers. Atlas includes preserved source archives. [Codex@368ce91b:lakefile.toml:1](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lakefile.toml#L1) | [ran] Scoped Lean elaboration in T2. [read] DER-339 records 10,584 comparisons. [Codex@368ce91b:dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md:84](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md#L84) |
 | Cognitive warfare | [ran] Institutional reference 3,953 LOC and 89 test markers. Core Lean 165 LOC and 18 declarations. Paper packages include executable research and a separate research agenda. [Institutions@16e81caa:documentation/programme/claims.md:46](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/documentation/programme/claims.md#L46) [Institutions@16e81caa:lean4/Institution.lean:1](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/Institution.lean#L1) | [ran] 38 institution and longitudinal tests passed. Institution and InquiryBoundary elaborated. |
 | 19L57G1 | [ran] Sealed Genesis and later research. Lean 29,087 LOC and 1,676 declarations in the derivation scope. Derivation code and tests 14,523 LOC and 794 test markers. [Genesis@217130a6:CLAUDE.md:1](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L1) [Genesis@217130a6:research/actor_institution/README.md:23](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/actor_institution/README.md#L23) | [ran] PrimDiff and Inertia elaborated. Later actor results use separate receipts. |
 | TFQ | [ran] 1,759 Lean files including imports and contract files. Its 1,017 active Rust paths include 277,736 nonblank `src/` lines and 4,530 test attributes across the workspace. It also vendors a separate engine. [TFQ@99eeda8e:dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md:36](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md#L36) [TFQ@99eeda8e:vendor/engine/Cargo.toml:1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/Cargo.toml#L1) | [read] TFQ-2621 records a theorem and finite replay. Fresh full build OPEN. |
+
+### Component counts across the seven pins
+
+[ran] The table adds 37 component and declared sub-scope counts for the six repositories beyond Anomalon. The earlier Anomalon census covers its named components and 58 Rust manifest entries. Scope paths, tracked file counts and source revisions are in the receipt. The table includes test and archived source lines when they lie under a named path. It reports nonblank Rust and Python lines with test markers, Lean lines with theorem or lemma heads, and Markdown lines. Counts in parentheses are source markers. The two PFP receipt and fixture rows are subsets of their wider rows. [Component receipts](evidence/component_scope_census/receipt.json) [Anomalon counts](#anomalon-component-counts-at-both-pins)
+
+| Component | Role at the pin | Rust | Python | Lean | Markdown | Source |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| PFP · PFP envelope and workflow implementation | [read] Executable protocol, registry and adapters | — | 475,128 (7,003) | 14,198 (2,144) | 46,762 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/README.md#L1) |
+| PFP · Native PFP packet and runtime crates | [read] Executable Rust workspace members | 64,164 (664) | — | — | — | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml#L1) |
+| PFP · PCIV reference and native crate | [read] Executable prompt-evolution and lineage code | 13,453 (154) | 13,238 (207) | — | 1,663 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pciv/documentation/README.md#L1) |
+| PFP · EIS reference and native crate | [read] Executable screening and admission code | 5,508 (24) | 16,721 (413) | — | 489 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/eis/antiskills/README.md#L1) |
+| PFP · Operads, theory and vocabulary generator | [read] Executable code and generated consumers | 13,541 (97) | 93,946 (1,403) | — | 42,064 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/Cargo.toml#L1) |
+| PFP · Governance and contract declarations | [read] Executable and generated contract material | 36,333 (450) | 12,462 (65) | — | 63 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/governance/README.md#L1) |
+| PFP · Industry-replacement benchmark and graders | [read] Executable benchmark package | — | 3,241 (60) | — | 627 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L1) |
+| PFP · Outer ops engine Rust paths | [read] Separate Rust tree and duplicate custody | 19,396 (207) | — | — | — | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml#L1) |
+| PFP · Lean proof and supporting components | [read] Lean proof code | — | — | 3,121 (212) | 36 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/lean4/FidelityAdequacy.lean#L1) |
+| PFP · PFP fixture and receipt subtree | [read] Retained fixtures and source snapshots | — | 664 (0) | — | 37 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/README.md#L1) |
+| PFP · Operads retained receipts | [read] Retained receipts and source snapshots | 51 (2) | 8,705 (100) | — | 3,194 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/canon/operad_canon.json#L1) |
+| LGGR · LGGR reference implementation | [read] Executable reference code and selected tests | — | 56,745 (94) | — | — | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/README.md#L1) |
+| LGGR · Composition guard, replay and ledger | [read] Executable pre-merge guard | — | 1,537 (28) | — | 198 | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lggr_guard/README.md#L1) |
+| LGGR · Standalone Lean modules | [read] Lean proof code | — | — | 7,867 (235) | 34 | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lean4/LggrVII.lean#L1) |
+| LGGR · Swarm experiments and exact grader | [read] Executable research and retained results | — | 37,124 (96) | — | 1,535 | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L1) |
+| LGGR · Paper packages and bundled implementations | [read] Paper packages with executable evidence | — | 46,801 (777) | 12,494 (874) | 16,380 | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/README.md#L1) |
+| Omega Codex · Active Lean library | [read] Lean proof code | — | — | 122,782 (9,501) | — | [Pinned source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lakefile.toml#L1) |
+| Omega Codex · Rust kernels and their workspace tests | [read] Executable Rust mirrors | 55,893 (1,204) | — | — | — | [Pinned source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/Cargo.toml#L1) |
+| Omega Codex · Repository and finite-model Rust check crates | [read] Executable checks and finite fixtures | 104,705 (1,859) | — | — | — | [Pinned source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/CONTRIBUTING.md#L1) |
+| Omega Codex · Atlas, retained source and derivation prose | [read] Claim ledger and archived evidence | 17,061 (227) | 277,851 (5,441) | 118,523 (8,024) | 163,183 | [Pinned source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/claims/README.md#L1) |
+| Institutions · Witnessed decision reference | [read] Executable reference | — | 4,676 (49) | — | — | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/documentation/programme/institution.md#L1) |
+| Institutions · Independent inquiry implementation | [read] Executable boundary fixture | — | 211 (13) | — | — | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/InquiryBoundary.lean#L1) |
+| Institutions · Institution and inquiry Lean source | [read] Lean proof code | — | — | 165 (18) | 8 | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/Institution.lean#L1) |
+| Institutions · Standalone Rust directory | [read] Scaffold | — | — | — | — | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/code/rust/tests/.gitkeep) |
+| Institutions · Paper packages, including 004 and 005 | [read] Paper packages with executable evidence | 4,285 (47) | 24,649 (361) | 14,709 (1,165) | 21,811 | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/documentation/programme/research_core.md#L1) |
+| Genesis · Sealed derivation engine and Lean core | [read] Executable seed derivation and formalization | — | 14,523 (0) | 28,817 (1,674) | — | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L1) |
+| Genesis · Top-level sealed derivation tests | [read] Executable tests and custody fixtures | — | 13,295 (794) | — | — | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L1) |
+| Genesis · Actor, institutional and observer follow-up | [read] Executable follow-up research and Lean | — | 7,547 (214) | 2,767 (176) | 2,890 | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/actor_institution/README.md#L1) |
+| Genesis · Research package scaffold | [read] Scaffold and verification templates | — | 506 (0) | — | 193 | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/README.md#L1) |
+| Genesis · Sealed paper and claim ledger | [read] Paper and claim ledger | — | — | — | 12,598 | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/paper/paper_claim_ledger.md#L1) |
+| TFQ · Imported WitnessedDifference Lean package | [read] Imported Lean proof code | — | — | 11,698 (729) | — | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/lean-toolchain#L1) |
+| TFQ · CHSH Lean and Rust check | [read] Lean statement and finite Rust checks | 579 (10) | — | 2,035 (114) | — | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/CHSHNormAdmission.lean#L1) |
+| TFQ · Lean challenge stubs | [read] Scaffold for submitted proofs | — | — | 13,619 (1,492) | — | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/lean-toolchain#L1) |
+| TFQ · Lean solution and group surfaces | [read] Executable proof wrappers | — | — | 14,249 (1,492) | — | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/lean-toolchain#L1) |
+| TFQ · Active Rust paths | [read] Executable Rust verification | 310,266 (4,527) | 186 (0) | 5,697 (833) | 1,452 | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/code/rust/Cargo.toml#L1) |
+| TFQ · Vendored engine | [read] Vendored runtime and evidence | 812,806 (11,013) | 701 (0) | — | 4,394 | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/Cargo.toml#L1) |
+| TFQ · Derivation ledger and documented proof targets | [read] Derivative claim prose and scoped evidence | — | — | — | 16,724 | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/README.md#L1) |
+
+[ran] The independent Git count agreed on all 37 scopes when it included binary-marked text. At the PFP pin, Git grep -I omits 58 matching Python or Markdown paths under the operads receipt tree that Git grep -a counts. The Rust census read the regular blobs and decoded them as UTF-8. The retained receipt subtree has 8,705 Python lines and 100 test definitions. Those counts describe received evidence and source snapshots. [Pinned scope and commands](evidence/component_scope_census/receipt.json)
+
+[ran] The Institutions top-level Rust path has one tracked placeholder and zero Rust source files. Its paper tree has ten Rust files and 47 standalone test markers. The independent inquiry package passed all 13 finite tests in scratch. LGGR’s declared guard scope has 28 test definitions, and all 28 selected tests passed, including the temporary local Git fixtures. The isolated PFP vocabulary generator passed its four integration tests. The generated Python and JSON checks normalize CRLF before comparing text. [Pinned test inputs and scopes](evidence/component_scope_census/receipt.json)
+
+[ran] At the TFQ pin, all 301 challenge files contain standalone sorry lines, 1,492 in total. The solution directory has zero standalone sorry lines under the same marker filter. These lexical counts distinguish the challenge scaffold from the solutions. [read] The imported WDP package remains a distinct executable proof source with its own correspondence evidence. [Horizon audit](#declared-source-links-and-the-horizon-claim) [Source census](evidence/component_scope_census/receipt.json)
+
+<details>
+<summary>Component counting replay</summary>
+
+[ran] Rust 1.99.0 compiled the listing with rustc --edition=2021 -O -C debuginfo=0 census.rs -o census.exe. Pass the pinned repository path, its commit, and a TSV with one component ID and its pipe-delimited scope paths per row. Git 2.54.0.windows.1 provided regular tracked blobs. The independent Node v25.3.0 check aggregated counts from git grep -a and rehashed the 36 fixture source blobs. The three existing test suites used scoped scratch exports. [Command records](evidence/component_scope_census/receipt.json)
+
+```rust
+use std::collections::BTreeMap;
+use std::env;
+use std::fs;
+use std::io::{BufRead, BufReader, Read, Write};
+use std::process::{Command, Stdio};
+use std::thread;
+
+#[derive(Clone, Copy)]
+enum Language {
+    Rust,
+    Python,
+    Lean,
+    Markdown,
+}
+
+impl Language {
+    fn from_path(path: &str) -> Option<Self> {
+        match path.rsplit('.').next()? {
+            "rs" => Some(Self::Rust),
+            "py" => Some(Self::Python),
+            "lean" => Some(Self::Lean),
+            "md" => Some(Self::Markdown),
+            _ => None,
+        }
+    }
+}
+
+#[derive(Default)]
+struct Row {
+    tracked_files: usize,
+    rust: [usize; 3],
+    python: [usize; 3],
+    lean: [usize; 3],
+    markdown: [usize; 2],
+    non_utf8: usize,
+}
+
+fn run_git(repo: &str, args: &[&str]) -> Vec<u8> {
+    let result = Command::new("git").arg("-C").arg(repo).args(args).output().unwrap();
+    assert!(result.status.success(), "{:?}", String::from_utf8_lossy(&result.stderr));
+    result.stdout
+}
+
+fn count_lines(lang: Language, contents: &[u8]) -> [usize; 3] {
+    let mut selected = 0;
+    let mut nonblank = 0;
+    let contents = String::from_utf8_lossy(contents);
+    for line in contents.lines().map(str::trim).filter(|s| !s.is_empty()) {
+        nonblank += 1;
+        let marked = match lang {
+            Language::Rust => line == "#[test]",
+            Language::Python => line.starts_with("def test_") || line.starts_with("async def test_"),
+            Language::Lean => {
+                let mut words = line.split_whitespace();
+                let head = words.find(|w| !matches!(*w, "private" | "protected" | "local" | "noncomputable"));
+                matches!(head, Some("theorem" | "lemma"))
+            }
+            Language::Markdown => false,
+        };
+        selected += usize::from(marked);
+    }
+    [1, nonblank, selected]
+}
+
+impl Row {
+    fn add(&mut self, lang: Language, contents: &[u8]) {
+        let by_file = count_lines(lang, contents);
+        self.non_utf8 += usize::from(str::from_utf8(contents).is_err());
+        let counter = match lang {
+            Language::Rust => self.rust.as_mut_slice(),
+            Language::Python => self.python.as_mut_slice(),
+            Language::Lean => self.lean.as_mut_slice(),
+            Language::Markdown => self.markdown.as_mut_slice(),
+        };
+        for (target, increment) in counter.iter_mut().zip(by_file) {
+            *target += increment;
+        }
+    }
+}
+
+fn in_scope(path: &str, root: &str) -> bool {
+    path == root || path.strip_prefix(root).is_some_and(|rest| rest.starts_with('/'))
+}
+
+fn main() {
+    let args: Vec<_> = env::args().collect();
+    let [_, repo, pin, config] = args.as_slice() else { panic!("usage: census REPO PIN SCOPE_TSV") };
+    let text = fs::read_to_string(config).unwrap();
+    let scope: Vec<_> = text.lines().map(|l| {
+        let (name, path) = l.split_once('\t').unwrap();
+        (name, path.split('|').collect::<Vec<_>>())
+    }).collect();
+    let mut rows: BTreeMap<_, Row> = scope.iter().map(|(name, _)| (*name, Row::default())).collect();
+    assert_eq!(scope.len(), rows.len());
+    assert_eq!(run_git(repo, &["rev-parse", "--verify", &format!("{pin}^{{commit}}")]), format!("{pin}\n").as_bytes());
+    let tree = run_git(repo, &["ls-tree", "-r", "-z", pin]);
+    let mut jobs = Vec::new();
+    for entry in String::from_utf8(tree).unwrap().split_terminator('\0') {
+        let (record, path) = entry.split_once('\t').unwrap();
+        let fields: Vec<_> = record.split_ascii_whitespace().collect();
+        if !matches!(fields[0], "100644" | "100755") {
+            continue;
+        }
+        assert_eq!(fields[1], "blob");
+        let names: Vec<_> = scope.iter()
+            .filter(|(_, roots)| roots.iter().any(|r| in_scope(path, r)))
+            .map(|(name, _)| *name).collect();
+        for name in &names {
+            rows.get_mut(name).unwrap().tracked_files += 1;
+        }
+        if let Some(language) = Language::from_path(path).filter(|_| !names.is_empty()) {
+            jobs.push((fields[2].to_owned(), language, names));
+        }
+    }
+
+    let requests = jobs.iter().map(|(id, _, _)| id.as_str()).collect::<Vec<_>>().join("\n") + "\n";
+    let mut child = Command::new("git").arg("-C").arg(repo).args(["cat-file", "--batch"])
+        .stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
+    let mut sink = child.stdin.take().unwrap();
+    let writer = thread::spawn(move || sink.write_all(requests.as_bytes()).unwrap());
+    let mut result = BufReader::new(child.stdout.take().unwrap());
+    let mut header = String::new();
+    let mut bytes = Vec::new();
+    for (id, lang, names) in jobs {
+        header.clear();
+        result.read_line(&mut header).unwrap();
+        let fields: Vec<_> = header.split_ascii_whitespace().collect();
+        assert_eq!(fields[0], id);
+        assert_eq!(fields[1], "blob");
+        bytes.resize(fields[2].parse().unwrap(), 0);
+        result.read_exact(&mut bytes).unwrap();
+        let mut delimiter = [0];
+        result.read_exact(&mut delimiter).unwrap();
+        assert_eq!(delimiter, [b'\n']);
+        for name in names {
+            rows.get_mut(name).unwrap().add(lang, &bytes);
+        }
+    }
+    writer.join().unwrap();
+    assert_eq!(result.read(&mut [0]).unwrap(), 0);
+    assert!(child.wait().unwrap().success());
+
+    for (name, row) in rows {
+        assert!(row.tracked_files > 0, "{name}");
+        let metrics = [row.tracked_files].into_iter().chain(row.rust).chain(row.python)
+            .chain(row.lean).chain(row.markdown).chain([row.non_utf8]);
+        print!("{name}");
+        for value in metrics {
+            print!("\t{value}");
+        }
+        println!();
+    }
+}
+```
+
+</details>
 
 **Source and ownership findings**
 
@@ -260,6 +519,75 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 [read] The attenuation receipt payloads have the same sorted fields. Python's compact JSON uses default ASCII escaping, while Rust recursively sorts keys and serializes UTF-8. [ran] With `review-α` as the receipt's antibody ID, both forms parsed to the same values. The Rust digest began `34bfa417`, and the ASCII-escaped digest began `ed7c2b19`. [inferred] An interoperable receipt must identify its exact encoding or migrate the historical bytes with an explicit custody record. [Anomalon Python serialization](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_prompt_civilization/domain/lamarckian.py#L168) [PFP Python serialization](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pciv/domain/lamarckian.py#L149) [Rust receipt encoding](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/lamarckian.rs#L135) [Native validation](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/lamarckian.rs#L183)
 
 [read] The three Rust fitness reducer bodies are identical. PFP Python implements the table locally, and Anomalon Python delegates to Rust. [ran] The shared Rust body matched an independent precedence table on all 44,816 inputs made from zero to four named mandatory outcomes, two expected behaviors and absent or named root outcome. [read] The Anomalon native dispatcher filters nonstring array entries, so that replay covers the reducer's typed list domain. [Anomalon wrapper](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_prompt_civilization/use_cases/fitness.py#L45) [PFP table](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pciv/use_cases/fitness.py#L63) [Shared Rust reducer](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/fitness.rs#L114) [Native dispatch](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/civilization.rs#L438)
+
+### PFP outer Rust tree and active consumers
+
+[ran] The PFP pin contains 42 files under `ops/engine/crates_rs/`. There are 25 Rust sources, 16 JSON files, and one Cargo manifest. The outer manifest names 53 workspace members. All 53 member manifests are absent from the pinned tree. Cargo 1.99.0 metadata on the exported tree exits 101 at `constants/Cargo.toml`. The active `code/rust` workspace declares 39 members, 35 sharing a literal member name with the outer manifest. These counts distinguish retained files from the active workspace census. [Outer manifest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/ops/engine/crates_rs/Cargo.toml) [Active manifest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml) [Inventory and diagnostic](evidence/pfp_outer_rust/receipt.json)
+
+[ran] At least one other path in the seven pinned trees shares the blob of 33 of the 42 outer files. 33 outer files have an exact copy under PFP `code/rust`. The explicit PFP path comparisons have 30 exact matches and four differences, including the two workspace manifests. The active packet module is an exact blob copy. The critical-peak module changes two provenance comment lines, and the authority module changes one citation comment. Byte comparisons for the remaining candidates are in the receipt. [Active packet module](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/pfp_runtime/src/packets.rs) [Active critical-peak module](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/pfp_runtime/src/rewriting/peak.rs) [Path comparisons](evidence/pfp_outer_rust/receipt.json)
+
+[ran] Seventeen literal Rust includes resolve to local paths for all 16 outer JSON names. Fifteen of those 16 local fixtures share the outer blob. The council layout is included by the library, and the other 15 fixtures are read by Cargo-registered test sources. The local task-turn fixture changes both expected `input_sha256` values while retaining the other parsed fields. The test manifest binds the local fixture through its test source. [Council include](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_adversary/src/council.rs#L445) [Task-turn include](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/tests/pfp_runtime/pfp_task_turn.rs#L28) [Outer fixture](evidence/pfp_outer_rust/pfp_task_turn_outer_v1.json) [Active fixture](evidence/pfp_outer_rust/pfp_task_turn_active_v1.json)
+
+[ran] A scan of 2,653 lines mentioning the outer path spelling under `code/rust` found zero matching include or path macro lines and zero literal resolutions to an outer file. The scan addresses literal references in this source scope. Computed paths and other consumers remain outside it. The 42-file receipt records a custody disposition for each path. [Reference scan and custody](evidence/pfp_outer_rust/receipt.json)
+
+### PFP migration map baseline and remaining targets
+
+[ran] The reviewed path rewrites resolve 3,531 of 3,539 Rust-target occurrences in 1,344 PFP Python rows. There are zero ambiguous resolutions. The other eight references name six targets absent from the pinned PFP workspace and outer Rust tree. The declared baseline `e8ade84fdf7d` resolves all six under the Anomalon workspace paths. This qualifies where the historical map points and leaves migration parity open. [PFP map](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L4) [Resolution receipt](evidence/pfp_migration_map/receipt.json)
+
+| Target | Anomalon and TFQ source custody | PFP interface |
+| --- | --- | --- |
+| Atlas reconciliation row | [ran] Deleted in [fd8747127](https://github.com/dbccpage/anomalon/commit/fd8747127c4e3708c21695d7b8872ab0569209ce). [Baseline source](https://github.com/dbccpage/anomalon/blob/e8ade84fdf7de6f10072a80e058f3e02f6730b19/omega_engine/crates_rs/omega_atlas_reconciliation/src/row.rs#L228) [Map 1463](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L1463) | [read] The Python calculus receipt aggregates row outcomes from host rederivation. The historical reconciliation row carries authority-ceiling, proof-status and route fields. The map supplies a reference, but no direct replacement relation. [PFP source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/domain/calculus_receipt.py#L300) |
+| Lift facade | [ran] TFQ diff +1/−2 against Anomalon. [Anomalon](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_lifts/src/lib.rs#L15) [TFQ registration](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/engine_lifts/Cargo.toml#L3) [Map 6121](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L6121) [Map 6135](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L6135) | [read] The TFQ facade drops the level_engine export and rewrites the Origin comment. PFP’s LiftExhaustionReceipt compares its digest field against a pinned table. Mapping to the Rust crate root alone does not identify a decoder or replacement. [PFP source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/domain/tower_lift/models.py#L93) |
+| Finite cover tree | [ran] TFQ diff +6/−132 against Anomalon. [Anomalon](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_mub/src/omega_native/mub6_cover_tree.rs#L110) [TFQ registration](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/code/rust/src/mub/native/exact/mod.rs#L67) [Map 5631](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L5631) | [read] The PFP file defines finite relational carrier parsing and validation. The Anomalon and TFQ modules carry rational-box and bisection-tree structures. The diff changes imports, comments, a minimum-margin invariant helper and test blocks. [PFP source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/domain/solvers/structure.py#L69) |
+| Deltoid-cusp module | [ran] TFQ diff +85/−157 against Anomalon. [Anomalon](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_mub/src/omega_native/mub6_deltoid_cusp.rs#L48) [TFQ registration](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/code/rust/src/mub/native/exact/mod.rs#L79) [Map 208268](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L208268) | [read] The PFP task builder creates a six-cycle and converts the margin at the interface. The TFQ source adds a named build_blownup_cusp_cell helper and changes imports and other code. Source custody does not transfer the task builder or establish a shared checker. [PFP source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/use_cases/problem_builders/mub6_problem.py#L75) |
+| Canonical carrier | [ran] Deleted in [f89bca735](https://github.com/dbccpage/anomalon/commit/f89bca735e1da59f483e0a01921aff1064705a50). [Baseline source](https://github.com/dbccpage/anomalon/blob/e8ade84fdf7de6f10072a80e058f3e02f6730b19/omega_engine/crates_rs/omega_replay/src/canonical_carrier.rs#L164) [Map 2779](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L2779) [Map 3579](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L3579) | [read] The historical Rust integer branch writes an ordinary JSON integer. PFP writes the marked int wire with decimal text before hashing. This gives different preimages even for an integer. Preserve the PFP wire contract. [PFP source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/domain/shared_kernel/canonical.py#L267) |
+| Research claim binding | [ran] TFQ diff +2/−2 against Anomalon. [Anomalon](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_state/src/research_claim_binding.rs#L260) [TFQ registration](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/engine_state/src/lib.rs#L17) [Map 208367](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L208367) | [read] The current Rust file diff is one AuthorityEffect import change and one Origin comment rewrite. The PFP use case raises ResearchClaimVerifierUnavailable. Source-bound custody and claim verification remain distinct. [PFP source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/use_cases/research.py#L83) |
+
+[inferred] Bind migration provenance to the Anomalon baseline and give current consumers their own versioned links. Preserve both finite checker variants and the PFP packet and receipt contracts pending explicit adapter checks. The registered module paths establish custody and source reachability. Runtime use and behavioral parity remain OPEN. [Resolution receipt](evidence/pfp_migration_map/receipt.json)
+
+### Renamed Rust body index
+
+[ran] The prior Woland audit covered 21 multi-name body groups. This pass re-read 522 sites in 420 pinned Rust files for the other 110 groups, bringing dispositions to all 131 indexed groups. Of the 110, 93 have identical body text after normalizing line endings and 17 retain differences in that text despite matching normalized tokens. 26 have multiple normalized scanner signatures. The receipt preserves per-site Git blobs, declaration spans, complete signatures and per-site line drift. [Index dispositions](evidence/renamed_rust_body_index/receipt.json) [Prior groups](evidence/woland_gate_rename/receipt.json)
+
+[read] The four copies of the augmented refusal-grid helper use the same body. Anomalon, PFP and the TFQ vendor copy take rows, cols, i, r after the matrix and right-hand side. TFQ’s native version takes i, r, rows, cols. The pinned native call site uses that order. All four arguments have type usize. [Anomalon declaration](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_linear_algebra/src/exact_field/elimination.rs#L460) [Anomalon caller](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_linear_algebra/src/exact_field/elimination.rs#L442) [TFQ native declaration](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/code/rust/src/linear_algebra/elimination.rs#L356) [TFQ native caller](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/code/rust/src/linear_algebra/elimination.rs#L382)
+
+[ran] Compiled the four exact declaration spans in a scratch Rust harness using local matrix lookup, cloning, zero and one. All four matched a directly constructed augmented grid for 784 comparisons across row and column sizes one through four. A second test passed the old argument order to the TFQ native function. The call compiled and returned 32 where both version-correct calls returned 2. The receipt retains the negative fixture, commands and hashes. [Finite replay](evidence/renamed_rust_body_index/receipt.json)
+
+[inferred] Preserve each host’s typed call boundary on export. For this helper, a versioned adapter or explicit argument structure can make the required parameter correspondence checkable. Shared fixture assertions retain the owner and scope of the test they serve. The source review covers this index. Differently written implementations, indirect caller equivalence, and discovery outside the index remain open. [Source and export decisions](evidence/renamed_rust_body_index/receipt.json)
+
+### Changed Rust bodies in PCIV, operads and EIS
+
+[ran] Re-read 57 pinned files across 34 matched file pairs and assigned source dispositions to all 65 changed-body comparisons in this scope. The receipt records digest domains, bindings, fixtures, numeric and shape admission, and dispatch differences at the exact declarations. Re-measured each body’s line changes. For clonal-selection stimulate, both direct Git counts give +27/−13 rather than the indexed +26/−12. The other 64 agree. [Pinned source spans and measurements](evidence/pfp_native_body_drift/receipt.json)
+
+[ran] In three synthetic EIS request mutations, Anomalon refused the undeclared audit_note field with BAD_PAYLOAD, while PFP decoded exactly the same typed request as its own clean control. Both admitted the clean fixture with authority effect None and rejected the missing required binding. This compares request decoding. [Anomalon request](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs#L99) [PFP request](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_epistemic_immune_system/src/admission.rs#L96) [Finite controls](evidence/pfp_native_body_drift/receipt.json)
+
+[ran] The two PCIV families decoded the same legacy Repaired record and produced the same digest. Anomalon refused it with FAMILY_REPAIRED_UNEVIDENCED. PFP accepted the record. Adding one digest-shaped evidence link made Anomalon’s validator accept it and caused PFP’s decoder to refuse the changed shape. Both accepted the BudgetExhausted control. The validators receive a supplied checker verdict and evidence reference. [Anomalon terminal](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/prompt_family.rs#L498) [PFP terminal](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_prompt_civilization/src/prompt_family.rs#L433) [Finite controls](evidence/pfp_native_body_drift/receipt.json)
+
+[read] The pinned PFP dispatcher omits ten Anomalon match arms with 20 literal selector spellings. That absence is scoped to the compared execute function. The two graph checks admit the same ten colour names, one from the fixed list and one from PFP’s canon crate. Operad canonical IDs also carry different literal provenance domains in the compared methods. [Anomalon dispatcher](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/civilization.rs#L261) [PFP dispatcher](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_prompt_civilization/src/civilization.rs#L154) [PFP colour canon](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/lib.rs#L171) [PFP domain](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_theory/src/kernel/capability.rs#L96) [Selector and domain inventory](evidence/pfp_native_body_drift/receipt.json)
+
+[inferred] Keep PFP’s protocol estate as the proposed home for PCIV, operad and EIS semantics. Export only explicitly versioned validators and bindings. Keep the deployed Anomalon and TFQ receipt domains source-bound. Before replacing a deployed copy, require negative controls for unknown fields, unchanged legacy record identity, and evidence-policy differences. [Source dispositions](evidence/pfp_native_body_drift/receipt.json)
+
+### Governance contract bodies and finding custody
+
+[ran] Re-read 156 pinned files across 135 matched file pairs. The receipt covers all 478 changed-body comparisons in the retained contracts and policy scope. Under the declared textual profile substitution, 193 pairs agree and 285 still differ. Thirty-six declaration headers differ under the header token comparison. The receipt keeps both the retained and direct source line counts where the measures differ. These are lexical findings. [Body inventory and methods](evidence/governance_rust_body_drift/receipt.json)
+
+[read] The Anomalon finding mapper adds DecisionStale, UncitedSupport, and RedundancyBelowFloor. Its adapter functions consume a staleness verdict, a typed defense refusal, or a defended record. The PFP and TFQ vendored enums lack those three variants. The policy comparison also retains the estate-specific action-license digest prefix. [Anomalon finding mapper](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs#L227) [PFP mapper](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_contracts/src/enforcement_governance_blackrod.rs#L208) [TFQ vendored mapper](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/engine_contracts/src/enforcement_governance_blackrod.rs#L208) [PFP action-license binding](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_policy/src/lib.rs#L492)
+
+[ran] Seven exact pinned modules compiled in a standalone Rust test crate. All 73 tests passed, including two new differential tests. Anomalon mapped all three added findings. Both other types refused all three wire inputs. The shared EvidenceViolation control produced the same serialized Block action in each. These tests build typed actions with no application of those actions. [Finite checks](evidence/governance_rust_body_drift/receipt.json)
+
+[ran] A three-voter fixture supplied an undeclared citation for s1. The defender produced UNKNOWN_EVIDENCE_ITEM with detail s1:missing-item. The adapter then emitted that entire detail as the finding’s seat_id. A separate no-citation control kept seat_id equal to s1. This establishes a loss of structured identity at this adapter. The scoped literal call scan found the three helper declarations and two calls in tests. [Decision defense](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs#L695) [Finding adapter](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs#L994) [Fixture and call scan](evidence/governance_rust_body_drift/receipt.json)
+
+[inferred] Keep the Anomalon defensive mapping with its typed host and keep PFP and TFQ bindings versioned. A common export needs to carry the seat and item identities separately through the refusal, then reproduce the three variant and six cross-profile refusal cases. The larger residual source set still needs behavior or lineage evidence before an export decision. [Source dispositions](evidence/governance_rust_body_drift/receipt.json)
+
+### Remaining Rust body drift and LGGR identity profiles
+
+[ran] The complementary pass measured 806 changed-body comparisons across 347 matched file pairs and 458 pinned files. Together with the PCIV, operad, EIS, and governance passes, this accounts for every row in the retained index of 1,349 comparisons across 516 matched file pairs. In this pass, 299 agree after the declared profile substitution and 507 retain other textual differences. The receipt preserves the original index and independently measured full-body line counts. [Remaining comparisons](evidence/remaining_rust_body_drift/receipt.json) [PFP domain pass](evidence/pfp_native_body_drift/receipt.json) [Governance pass](evidence/governance_rust_body_drift/receipt.json)
+
+[read] The LGGR subset has 25 indexed comparisons across 17 matched file pairs. Its profile drift includes the raw cochain fingerprint, quotient and shape identifiers, class identifiers, and fixture and receipt spellings. TFQ’s vendor copy uses the engine homology prefix in the fingerprint and retains the omega prefix in shape and class digest domains. PFP uses core in both. [Anomalon fingerprint](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs#L109) [TFQ vendor fingerprint](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/engine_local_green_global_red_lggr/src/residual_families/signature.rs#L109) [TFQ vendor shape](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/engine_local_green_global_red_lggr/src/residual_families/signature.rs#L124) [PFP class ID](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_local_green_global_red_lggr/src/residual_families/wire.rs#L78)
+
+[ran] Two offline Rust tests replayed 192 fingerprints, 384 shape digests and 336 class IDs against explicitly constructed byte preimages. Across 128 named shape inputs, all three profiles produced different signature values. Anomalon and the TFQ vendor agreed for all 112 class kind/input pairs. PFP differed on every one of those pairs. The three blank-namespace controls refused. The harness supplied synthetic dimension and certificate accessors. The replay establishes the fixture-level identity differences independently of certificate admission or a hash collision claim. [Exact fixtures and outputs](evidence/remaining_rust_body_drift/receipt.json)
+
+[inferred] A registry export needs to bind the shape and class profiles together and recompute its destination keys before lookup. A matching class ID alone supplies no shape correspondence. Keep the standalone LGGR reference and Codex theorem claims separate from the deployed registry formats. The residual textual differences and semantic duplicate discovery outside the retained index remain open. [Scope and source custody](evidence/remaining_rust_body_drift/receipt.json)
 
 ### Next source comparison batch
 
@@ -561,6 +889,190 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 - [read] **joint marked result normalization** (4 pairs). Both sources jointly rename the multiplicity tables and marked triples. Plain stripping preserves the triples. The marked result uses root-normalized excess and the same decoration permutation, with an explicit native permutation bound. [Pinned source 221](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/genesis_ongoing/code/twentyfifth/state.py#L221) [Source 247](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/genesis_ongoing/code/twentyfifth/state.py#L247) [Source 272](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/genesis_ongoing/code/twentyfifth/state.py#L272) [Source 62](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/genesis_marked_result.rs#L62) [Source 85](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/genesis_marked_result.rs#L85) [Source 125](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/genesis_marked_result.rs#L125)
 
 [ran] The probe theorem elaborated with `propext` and `Quot.sound`. Its task is exact acquisition of any actor on `n` points. It compares adaptive pair-equality protocols with a readout, charging one unit per probe in the worst case. The full-family minimum is the number of unordered pairs. In Rust, the independent four-point calculation enumerated partitions from raw vertex labels and used increasing depth feasibility for all 32,768 families, including the empty family. The full family required six probes. [inferred] A Woland acquisition claim still needs a correspondence of task, family, observable and cost. [Lean acquisition theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ProbeAcquisition.lean#L491) [Rust recurrence](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/probe_acquisition.rs#L139)
+
+### Pair-equality acquisition as priced observation
+
+[read] Genesis and the Codex actor kernel ask for the entire equality relation on a supplied finite carrier. A transcript is sharp exactly when the readout agrees on every pair. The generic Codex solver instead takes a finite question value, a free report and a shelf of priced reads. Encode each distinct partition as one state, use its equality pattern as the target, supply the same empty report in every state, and charge one unit for each unordered-pair read. Equality patterns determine partitions, and a constant target on a nonempty leaf supplies its sharp readout. Conversely, a sharp readout determines the equality pattern. The cost measures coincide because reading a pair leaves the state unchanged and costs one. [Genesis acquisition](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean#L573) [Codex sharpness](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ProbeAcquisition.lean#L96) [Generic instance](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L262) [Fixed optimum](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L625) [Adaptive optimum](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L1116)
+
+[ran] The Rust driver enumerated 256 raw labelings on four points and recovered exactly the 15 partitions of the pinned Codex kernel. It tried all 64 fixed suites on every one of the 32,768 partition families and compared their minima with the kernel's adaptive minimax. Adaptivity strictly reduced cost on 13,954 families. The full family costs six either way. Restricting the carrier to exactly one, two, three or four classes gives respective costs 0, 3, 5 and 0 for both policies. The four-class promise determines the discrete partition from the start. [Pinned Rust minimax](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/probe_acquisition.rs#L139) [Pinned promise counterexample](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ProbeAcquisition.lean#L551)
+
+[ran] Lean 4.33.0 proved both optima for the four-world family with labels 0000, 0011, 0012 and 0100: fixed cost three and adaptive cost two. Ask 02 first. On equality, ask 01 to distinguish 0000 from 0100. On inequality, ask 23 to distinguish 0011 from 0012. The Lean fixed-suite enumeration rules out every two-read suite. Lean also proved zero cost for the four-class singleton. Both scratch declarations use **propext**. The imported **adaptiveOpt_spec** and **feasibility_iff** each use **propext** and **Quot.sound**. The larger Lean probes were stopped without a complete run. The Rust census supplies the full-family comparison.
+
+[ran] The pinned Anomalon Lean file is byte-identical to the Codex generic solver. The pinned Anomalon Rust solver and its separate certificate verifier reproduced the strict and the four exact-class cases, with five accepted certificates and five refused adaptive-value mutations. Its constructor refused the full 15-state family because the reference cap is ten states. [Anomalon proof export](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/evidence/priced_observation_lean/PricedObservation.lean#L262) [Cap and constructor](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L126) [Solver](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L301) [Verifier](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L410)
+
+[inferred] Codex owns the generic mathematics and the active actor specialization. Genesis retains the historical derivation. Anomalon consumes a pinned generic proof export and retains responsibility for its executable input caps and certificate replay. A machine-checked bridge for arbitrary finite actor families would identify the pair transcript and the generic decision tree, preserve sharpness in both directions, and show the same worst-case cost. The two checked Lean instances and five native certificates establish their stated cases.
+
+<details>
+<summary>Scratch sources and execution results</summary>
+
+[ran] Export the listed source blobs by the review pins. In scratch, compile the unmodified generic Lean source with lean +leanprover/lean4:v4.33.0 -o PricedObservation.olean PricedObservation.lean. Put the output directory on LEAN_PATH and run PairKernelStrict.lean with the same toolchain. Save the pinned Codex probe source as acquisition.rs and compile compare.rs with rustc --edition=2021 -O -A dead_code compare.rs -o compare.exe. Run compare.exe. For the native check, save the pinned Anomalon source as src/observation_cost.rs, use the manifest and src/main.rs below and run cargo run --offline. All final commands exited zero. The first smaller Lean probe hit the reduction-depth limit and the first native build lacked the hex dependency in its scratch manifest. The final runs use the shown depth setting and the exact pinned dependency.
+
+```rust
+mod acquisition;
+use std::collections::BTreeMap;
+
+const N: usize = 4;
+const PAIRS: [(usize, usize); 6] = [(0,1),(0,2),(0,3),(1,2),(1,3),(2,3)];
+
+fn response(labels: &[usize]) -> u8 {
+    PAIRS.iter().enumerate().fold(0, |bits, (index, &(a,b))| {
+        bits | (u8::from(labels[a] == labels[b]) << index)
+    })
+}
+
+fn separates(suite: u8, candidates: &[u8]) -> bool {
+    let mut seen = 0u64;
+    for candidate in candidates {
+        let bit = 1u64 << (candidate & suite);
+        if seen & bit != 0 {
+            return false;
+        }
+        seen |= bit;
+    }
+    true
+}
+
+fn fixed(candidates: &[u8]) -> u32 {
+    (0..=63).filter(|&suite| separates(suite, candidates))
+        .map(u8::count_ones).min().unwrap()
+}
+
+fn main() {
+    let mut raw_histogram = BTreeMap::new();
+    for assignment in 0..N.pow(N as u32) {
+        let labels: Vec<_> = (0..N).map(|i| (assignment / N.pow(i as u32)) % N).collect();
+        *raw_histogram.entry(response(&labels)).or_insert(0) += 1;
+    }
+
+    let partitions = acquisition::partitions(N);
+    let responses: Vec<_> = partitions.iter().map(|labels| response(labels)).collect();
+    assert_eq!(responses.len(), 15);
+    let mut ordered = responses.clone();
+    ordered.sort_unstable();
+    assert_eq!(ordered, raw_histogram.keys().copied().collect::<Vec<_>>());
+
+    let mut counts = BTreeMap::new();
+    let mut first_strict = None;
+    for family in 0..(1u64 << partitions.len()) {
+        let candidates: Vec<_> = responses.iter().enumerate()
+            .filter_map(|(i, &bits)| (family & (1 << i) != 0).then_some(bits)).collect();
+        let fixed = fixed(&candidates);
+        let adaptive = acquisition::game_value(N, family);
+        assert!(adaptive <= fixed, "family {family}");
+        *counts.entry((fixed, adaptive)).or_insert(0) += 1;
+        if adaptive < fixed && first_strict.is_none() {
+            first_strict = Some((family, candidates));
+        }
+    }
+    let (family, candidates) = first_strict.unwrap();
+    let selected = partitions.iter().enumerate()
+        .filter_map(|(i, p)| (family & (1 << i) != 0).then_some(p)).collect::<Vec<_>>();
+    let full = (1 << partitions.len()) - 1;
+    println!("full fixed={} adaptive={}", fixed(&responses), acquisition::game_value(N, full));
+    println!("first strict family {family}; responses={candidates:?}; labels={selected:?}; fixed={} adaptive={}", fixed(&candidates), acquisition::game_value(N, family));
+    println!("counts {counts:?}");
+    for classes in 1..=N {
+        let family = acquisition::family(N, &|k| k == classes);
+        let candidates = responses.iter().enumerate()
+            .filter_map(|(i, &p)| (family & (1 << i) != 0).then_some(p)).collect::<Vec<_>>();
+        println!("exact class count {classes}: families={} fixed={} adaptive={}", candidates.len(),
+            fixed(&candidates), acquisition::game_value(N, family));
+    }
+}
+```
+
+```lean
+import PricedObservation
+
+open OmegaCodex.PricedObservation
+
+def pairKernel (responses : List Nat) : Instance responses.length 6 Unit Nat Bool where
+  report _ := ()
+  question state := responses.get state
+  meas pair state := (responses.get state / (2 ^ pair.val)) % 2 == 1
+  price _ := 1
+  den := 1
+
+def strict := pairKernel [63,33,1,38]
+def fourClasses := pairKernel [0]
+
+
+def observed {n : Nat} (inst : Instance n 6 Unit Nat Bool) : Cost × Cost :=
+  (fixedOpt inst, adaptiveOpt inst)
+
+set_option maxRecDepth 4096
+
+theorem strict_gap : fixedOpt strict = .fin 3 ∧ adaptiveOpt strict = .fin 2 := by decide
+theorem four_class_free :
+    fixedOpt fourClasses = .fin 0 ∧ adaptiveOpt fourClasses = .fin 0 := by decide
+#print axioms strict_gap
+#print axioms four_class_free
+#eval [observed strict, observed fourClasses]
+#print axioms adaptiveOpt_spec
+#print axioms feasibility_iff
+```
+
+```toml
+[package]
+name = "priced-pair-kernel-audit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+num-bigint = { version = "=0.4.8", features = ["serde"] }
+num-rational = { version = "=0.4.2", features = ["serde"] }
+num-traits = "=0.2.19"
+serde_json = "=1.0.151"
+sha2 = "=0.10.9"
+thiserror = "=2.0.20"
+hex = "=0.4.3"
+```
+
+```rust
+mod observation_cost;
+use num_rational::BigRational;
+use observation_cost::{
+    certificate_json, solve, verify_certificate_json, Instrument, ObservationCostError,
+    ObservationInstance,
+};
+
+const FULL: &[u8] = &[0,1,2,4,8,11,12,16,18,21,32,33,38,56,63];
+
+fn instance(responses: &[u8]) -> Result<ObservationInstance, ObservationCostError> {
+    let labels: Vec<_> = responses.iter().map(u8::to_string).collect();
+    let instruments = ["01", "02", "03", "12", "13", "23"].iter().enumerate()
+        .map(|(index, name)| Instrument {
+            name: (*name).to_owned(),
+            outcomes: responses.iter().map(|bits| ((bits >> index) & 1).to_string()).collect(),
+            cost: BigRational::from_integer(1.into()),
+        }).collect();
+    ObservationInstance::new(labels.clone(), vec![String::new(); responses.len()], labels, instruments)
+}
+
+fn main() {
+    for (label, responses, fixed, adaptive) in [
+        ("strict", &[63,33,1,38][..], 3, 2),
+        ("one-class", &[63][..], 0, 0),
+        ("two-class", &[11,12,18,21,33,38,56][..], 3, 3),
+        ("three-class", &[1,2,4,8,16,32][..], 5, 5),
+        ("four-class", &[0][..], 0, 0),
+    ] {
+        let instance = instance(responses).unwrap();
+        let certificate = solve(&instance);
+        assert_eq!(certificate.fixed_value, Some(BigRational::from_integer(fixed.into())));
+        assert_eq!(certificate.adaptive_value, Some(BigRational::from_integer(adaptive.into())));
+        let mut json = certificate_json(&certificate);
+        assert!(verify_certificate_json(&instance, &json).accepted);
+        json["adaptive"]["value"] = serde_json::json!((adaptive + 1).to_string());
+        assert!(!verify_certificate_json(&instance, &json).accepted);
+        println!("{label}: fixed {fixed}, adaptive {adaptive}, certificate replay and value mutation checked");
+    }
+    assert!(matches!(instance(FULL), Err(ObservationCostError::CapExceeded)));
+    println!("full (15 partitions): CapExceeded");
+}
+```
+
+</details>
 
 ### Gauge results, calibrated observations and bounded controls
 
@@ -937,13 +1449,41 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 ### Operad generation and PCIV and EIS runtime boundaries
 
-[ran] The PFP operad canon rebuilt offline from pinned Git blobs in a temporary directory. The workspace package fields were resolved into a standalone manifest and serde was pinned to the source lockfile version. On Rust and Cargo 1.99.0, `cargo run --offline --bin operad_canon -- check` exited 0 and reproduced the generated Python and JSON files. `cargo test --offline` exited 0 with seven passing tests. Appending one line feed to the isolated JSON consumer caused the same check to exit 1 with a stale-file diagnostic. This is a checked generator within PFP, with cross-estate export parity still open. [Canonical vocabulary](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/lib.rs#L3) [Generated output check](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/bin/operad_canon.rs#L30) [Canon tests](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/tests/canon.rs#L1)
+[ran] The PFP operad canon rebuilt offline from pinned Git blobs in a temporary directory. The workspace package fields were resolved into a standalone manifest and serde was pinned to the source lockfile version. On Rust and Cargo 1.99.0, `cargo run --offline --bin operad_canon -- check` exited 0 and reproduced the generated Python and JSON files. `cargo test --offline` exited 0 with seven passing tests. Appending one line feed to the isolated JSON consumer caused the same check to exit 1 with a stale-file diagnostic. This is a checked generator within PFP, with a later [closed-colour projection](#pfp-colour-export-into-anomalon-workflow-ingress) and whole-registry parity still open. [Canonical vocabulary](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/lib.rs#L3) [Generated output check](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/bin/operad_canon.rs#L30) [Canon tests](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/tests/canon.rs#L1)
 
 [ran] Anomalon’s native PCIV `civilization::execute` declares 28 operation spellings including aliases. The PFP counterpart declares eight, all present in Anomalon. The additional 20 are dispatcher operations, including selected-attempt outcome reduction. [read] The common prompt-family validation covers the repair relation, and Anomalon additionally exposes `family_links` to report missing evidence fields. The dispatcher census leaves standalone library functionality and end-to-end runtime access outside its scope. [Anomalon PCIV dispatcher](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/civilization.rs#L261) [PFP PCIV dispatcher](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_prompt_civilization/src/civilization.rs#L154) [Reduction arm](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/civilization.rs#L438) [Family link projection](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/prompt_family.rs#L580)
 
 [read] The shared EIS review-eligibility functions retain candidate status and authority effect None while counting distinct observations. Anomalon has a native turn coordinator for the declared Hill, complement and danger inputs. The pinned PFP isolated Python probe exercises a different composition. The native Rust source establishes a callable component, while its use by the stock v4 teamwork path remains an independent wiring question. [Anomalon eligibility](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs#L243) [PFP eligibility](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_epistemic_immune_system/src/admission.rs#L202) [Native turn coordinator](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_epistemic_immune_system/src/pfp_turn_loop.rs#L328) [PFP isolated control](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/dag/reviews/additional_pfp_domain_remaining_immune_probes.py#L16)
 
 [read] This batch classifies 61 candidate blob pairs across 68 path pairs. It also traces typed operad boundaries, composition and wiring checks, skill-garden nominations, and how EIS failure vocabulary is shared across Python and Rust. [inferred] The checked PFP vocabulary generator is a concrete owner for those vocabulary exports. Moving the execution surfaces also requires pinned dispatcher, evidence and promotion fixtures. [Typed operation serialization](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operad_theory/src/kernel/model.rs#L356) [Native composition search](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operads/src/compose.rs#L313) [Cull nomination](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operads/src/skill_garden.rs#L126) [Pharmacy vocabulary](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_epistemic_immune_system/infrastructure/mssn_pharmacy.py#L43)
+
+### PFP colour export into Anomalon workflow ingress
+
+[ran] The pinned PFP Rust generator reproduced its checked-in JSON and Python consumers byte for byte. Across all six registry families, each repository declares 56 type IDs. Of 54 same-ID pairs, 52 agree on the value set, open or closed status, and review status. Anomalon’s prompt-span vocabulary permits a Custom case. Two registered operand IDs use the Adversary prefix in PFP and the Woland prefix in Anomalon. The two pairs with different type IDs cover the same wire types and ports except for the respective AdversaryRuntime and WolandRuntime entries. [PFP table](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/types.rs#L22) [Anomalon colour registry](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/skill_operad/yaml/operad_types/02_colours_and_wires.yaml#L7) [PFP colour registry](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/skill_operad/yaml/operad_types/02_colours_and_wires.yaml#L2)
+
+[ran] The ten closed operad colours and their descriptions match in both signature files and the generated PFP catalog. The eight qualified subcolour names match the two op inventories and the eight PFP schema keys. That comparison covers names and descriptions. Host payload-schema enforcement remains a separate check. [PFP generated JSON](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/canon/operad_canon.json#L6) [Anomalon signature](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/skill_operad/json/operad_signature.json#L2) [PFP signature](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/skill_operad/json/operad_signature.json#L2) [Anomalon inventory](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/skill_operad/yaml/op_inventory.yaml#L3) [PFP schema source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/subcolour.rs#L9)
+
+[ran] I compiled the existing Anomalon workflow constructor in scratch with its original validation body and a minimal refusal record. Its admission and refusal codes agree with exact PFP canonical membership over all 361 ordered input/output pairs drawn from the ten names and nine controls. The nullary case accepted an empty input tuple with a canonical output. A mixed input tuple refused Witness. Rendering the ten-name array from the PFP JSON produced byte-identical Rust source for this constant and the same replay results. Replacing Audit with Witness in the generated array caused the parity test to fail on Audit → Audit. [Anomalon table](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operads/src/planar.rs#L12) [Anomalon constructor](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operads/src/planar.rs#L52) [PFP closed admission](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/lib.rs#L130)
+
+[ran] The generic Rust colour structs at both pins use a different input contract. Their constructors trim and accept any nonempty result. Anomalon's derived deserializer also preserves an empty name when decoded directly into that struct. The Anomalon workflow constructor checks the closed names before building the generic type on the source route examined. The scratch replay covered the constructors and direct deserialization. Full dispatch and deployment are outside this replay. [PFP generic colour](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_theory/src/foundation/colour.rs#L16) [Anomalon generic colour](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operad_theory/src/foundation/colour.rs#L16) [Workflow-to-kernel conversion](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operads/src/planar.rs#L161)
+
+[inferred] Use the closed array as the first one-way export. PFP owns the source enum and deterministic renderer. Anomalon owns workflow ingress, the distinct prompt-span and operand contracts, and its generic algebra. The proposed acceptance check pins the PFP generator and output digest, checks exact generated bytes at the Anomalon boundary, and runs the old and projected constructors and the [typed substitution suite](#operad-export-through-decoding-and-planar-substitution) with an unknown-name fixture and a changed-token control. The current result qualifies that specific table on the tested scope. Whole-registry parity and a deployed sync gate remain OPEN.
+
+[ran] Git 2.54.0.windows.1 exported the pinned Rust, YAML and generated files listed in the inventory. Cargo and rustc 1.99.0 ran the isolated probe offline using serde 1.0.229 with derive and serde_yaml 0.9.34. The first direct rustc probe used a cached serde without derive and failed before execution. The final cargo run --offline --quiet --bin probe and the projected replay exited zero. The deliberately changed table's replay exited 101 at the parity assertion. Node v25.3.0 rendered the projected array from the parsed PFP JSON.
+
+### Operad export through decoding and planar substitution
+
+[ran] The pinned PFP and Anomalon Rust modules each passed the same byte-identical 251-vector archive. It contains one palette row, 26 operation-construction rows, 217 substitution rows, six associativity rows, and one enumeration of admissible substitutions. The two pinned test suites also refuse caller-authored arity and authority fields. The replay used the complete planar modules and their colour, operation, and coloured-operad dependencies with the original refusal implementations. [PFP archive test](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/tests/core_operads/planar_parity.rs#L104) [Anomalon archive test](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/tests/omega_operads/planar_parity.rs#L104)
+
+[ran] An independent matrix generated 3,000 typed cases for each build. It varied the outer output, the middle input colour, the inner output, and inner arity zero through two. The 300 colour matches each spliced the inner inputs into the middle slot and preserved the outer output. The 2,700 mismatches each returned COLOUR_MISMATCH. Both original builds and the Anomalon build including the generated PFP array passed. The projected Anomalon archive and all independent tests passed. Replacing Audit with Witness in the generated array failed archived vector zero, the vocabulary check. [PFP consumer](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operads/src/planar.rs#L12) [Anomalon decoding](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operads/src/planar.rs#L119) [Composition kernel](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operad_theory/src/foundation/colored_operad.rs#L106)
+
+[read] The Symbol Game invoke table registers workflow_substitute. Its workflow adapter decodes both operations before it calls substitute and serializes the result. The Anomalon Python adapter calls that named port for its first composition step. [ran] Both Anomalon builds also passed four calls through the pinned Rust workflow adapter body: one exact composition, a noninteger slot, a colour mismatch, and a colour outside the workflow palette. The last case assigns Equation as the inner output, which belongs to the wider prompt catalog and receives UNKNOWN_COLOUR at workflow ingress. The scoped adapter replay leaves full Symbol Game binary invocation and Python FFI unexecuted. [Invoke registration](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/invoke.rs#L332) [Workflow adapter](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/port_host.rs#L27) [Python call](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/infrastructure/operad/native_derivation_map_adapter.py#L133)
+
+[ran] The native Anomalon catalogue admits 48 distinct names across five families and 15 declared extensions. Its span-sort family contains exactly the ten workflow colours. Its other 38 names all receive UNKNOWN_COLOUR at that workflow constructor. The native catalogue also refuses the literal name Custom, an undeclared typo, and the empty name. [read] Symbol Game’s prompt-span Custom variant wraps a name admitted by that native catalogue. This gives the closed PFP export a precise boundary. The full workflow palette remains compatible with the catalogue while named extensions stay with their own admission path. [Native catalogue](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operad_theory/src/catalog/operad_colours.v1.json#L1) [Catalogue admission](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operad_theory/src/foundation/colour_catalog.rs#L199) [Prompt-colour admission](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game_runtime/src/operad.rs#L78)
+
+[inferred] Keep the generated array limited to workflow ingress and retain native catalogue ownership in Anomalon. The next acceptance check runs the exact projected consumer through the built Symbol Game host with a bound request digest. The current replay establishes typed slot admission and result order on its fixtures. Evidence that the composed operations preserve the intended task contract or confer permission remains a separate obligation.
+
+[ran] Git 2.54.0.windows.1 supplied the pinned modules and fixtures. Cargo and rustc 1.99.0 ran the tests offline in separate minimal workspaces. Anomalon used serde_json 1.0.151 and PFP used 1.0.154, their pinned direct versions. The isolated manifests and narrowed module roots are part of the recorded test scope. The inventory gives each command, exit code, source digest, and result. No full workspace build was required.
 
 ### Symbol Game receipt domains and task harness
 
@@ -1861,9 +2401,9 @@ fn check_all_boolean_readings() {
 
 | Codex claim | Pinned legacy statement | Current Lean statement and recorded axioms | Rust check |
 | --- | --- | --- | --- |
-| [DER-162](../../../../atlas/atlas_claim_ledger.md#L5988) · Evaluator defect trichotomy on the supplied Boolean evaluator triple | [Pinned LGGR declaration](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean#L128) | [delta_trichotomy](../../../../lean4/WitnessedDifference/EvaluatorGluingDefect.lean#L195) · no axioms · [receipt](../../../../dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json) | [Mutation suite](../../../../code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs) |
-| [DER-212](../../../../atlas/atlas_claim_ledger.md#L7492) · Diagonal repair bound on integer coordinates with cleared denominators | [Pinned LGGR declaration](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/lggr_v_local_green_global_red/lean4/observer_visibility.lean#L443) | [diag_l1_ge](../../../../lean4/WitnessedDifference/MinkowskiRepair.lean#L186) · propext, Quot.sound · [receipt](../../../../dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json) | [Mutation suite](../../../../code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs) |
-| [DER-216](../../../../atlas/atlas_claim_ledger.md#L7557) · Termwise forced sign for nonzero residual entries under the declared bound and zero total slack | [Pinned LGGR declaration](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean#L296) | [forced_sign](../../../../lean4/WitnessedDifference/ForcedSignSlackness.lean#L282) · propext, Quot.sound · [receipt](../../../../dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json) | [Mutation suite](../../../../code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs) |
+| [DER-162](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/atlas/atlas_claim_ledger.md#der-162) · Evaluator defect trichotomy on the supplied Boolean evaluator triple | [Pinned LGGR declaration](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean#L128) | [delta_trichotomy](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/lean4/WitnessedDifference/EvaluatorGluingDefect.lean#L195) · no axioms · [receipt](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json) | [Mutation suite](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs) |
+| [DER-212](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/atlas/atlas_claim_ledger.md#der-212) · Diagonal repair bound on integer coordinates with cleared denominators | [Pinned LGGR declaration](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/lggr_v_local_green_global_red/lean4/observer_visibility.lean#L443) | [diag_l1_ge](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/lean4/WitnessedDifference/MinkowskiRepair.lean#L186) · propext, Quot.sound · [receipt](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json) | [Mutation suite](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs) |
+| [DER-216](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/atlas/atlas_claim_ledger.md#der-216) · Termwise forced sign for nonzero residual entries under the declared bound and zero total slack | [Pinned LGGR declaration](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean#L296) | [forced_sign](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/lean4/WitnessedDifference/ForcedSignSlackness.lean#L282) · propext, Quot.sound · [receipt](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json) | [Mutation suite](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs) |
 
 [inferred] Keep the LGGR publications and their preserved editions with the repositories that cite or replay them. Omega Codex should maintain the approved mathematical claims and the evidence needed to support those derivations. The package audit gives no basis for removing historical sources or requiring a second loose copy of a member already recovered from a digest-bound release.
 
@@ -1883,7 +2423,7 @@ fn check_all_boolean_readings() {
 
 [ran] The other 32 matches pair different tower challenges. Two shared paragraphs account for all 32 matches. For each of the five IDs involved, the restatement and expected-result JSON match byte for byte at two pinned Anomalon paths and two pinned PFP paths. [read] The chord-rim challenge asks for incidence rows and rim cancellation. The face-walk challenge asks for ordered transport products on closed walks. The shared wording describes evidence sourcing and response form. [Chord-rim restatement](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/v1/payload/chord_square_rim/RESTATEMENT.md#L11) [Face-walk restatement](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/v1/payload/face_walk_products/RESTATEMENT.md#L11)
 
-[inferred] Use the same-ID files for challenge custody and keep the expected results separate from performed checker receipts. The Codex [hidden-chord](../../03_finite_obstruction/der_338_hidden_chord_square.md) and [priced repair](../../03_finite_obstruction/der_339_priced_hidden_chord_square.md) derivations establish different claims about minimum repairs and observations. This review adds source correspondence for five legacy challenge IDs and leaves checker execution open.
+[inferred] Use the same-ID files for challenge custody and keep the expected results separate from performed checker receipts. The Codex [hidden-chord](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md) and [priced repair](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md) derivations establish different claims about minimum repairs and observations. This review adds source correspondence for five legacy challenge IDs and leaves checker execution open.
 
 #### PFP educational encyclopedia and Lean custody
 
@@ -1912,6 +2452,22 @@ fn check_all_boolean_readings() {
 [ran] Checked all three files listed in the Institutions Bell package’s WDP source manifest against the named historical Anomalon paths. Each matches the Anomalon Git blob and SHA-256, and all six digest rows in the two release manifests match. Two archived inputs, coda_cs.md and coda_cs_q_bridge.md, also match the pinned Codex copies byte for byte. The third, cs_q_presentation_completion.md, differs from the Codex copy only at line 269, where the Institutions edition uses a linked form of the same upstream commit citation. The manifest binds that edition to the exact Anomalon source. [WDP source manifest](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/003_bell_positive_extensions_and_projection_residuals/docs/wdp_continuum_sources.json#L3) [Original Anomalon input](https://github.com/dbccpage/anomalon/blob/762671d8cd1d61fbd30212d2bebb869aadc95850/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/cs_q_presentation_completion.md#L269) [Codex presentation completion](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md#L269) [Institutions presentation completion](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/wdp_continuum/cs_q_presentation_completion.md#L269)
 
 [inferred] Preserve the Bell package’s exact input bindings with its derivation evidence. Cite each math spine under its own paper and edition. The byte comparisons establish historical custody. A mathematical bridge from WDP to the Bell claims would need its own statement and proof.
+
+#### Operads and EIS host documents and curriculum templates
+
+[ran] The 43 Operads and EIS path pairs reduce to 20 distinct blob pairs. Twenty-nine pairs have an exact pinned Anomalon blob in the PFP import. Three further Operads documents have a byte-identical historical Anomalon and PFP import and later changed on both sides. Nine of the 43 pairs match after the recorded namespace substitutions and newline normalization. The inventory preserves the source paths, distinct text, and per-pair line counts. The EIS closeout document entered each first-parent history after the import. [Anomalon workflow guide](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/documentation/typed_workflow_v1.md#L7) [PFP workflow guide](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/documentation/typed_workflow_v1.md#L7) [PFP EIS closeout](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/eis/receipts/oeeis_epic_closeout_20261027/README.md#L1)
+
+[ran] The Anomalon host discovery guides, workflow files, and AGENTS.md presentations match their respective editable Operads sources at all three tracked host roots. GEMINI.md also matches the editable instruction guide. The 12 anti-skill presentations for three documents match the corresponding local EIS source blobs. The two pinned PFP host instruction files have different blobs. The PFP typed-workflow guide links to an absent Rust path at its pin. The tracked module is under code/rust. [Anomalon host-source guide](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/documentation/host_sources.md#L11) [PFP host-source guide](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/documentation/host_sources.md#L11) [PFP editable guide](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/documentation/host_instructions.md#L7) [PFP operations guide](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/ops/GEMINI.md#L7) [Tracked PFP graph module](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operads/src/graph.rs#L1)
+
+[ran] The 19 curriculum pairs have different headings and share one of two introductory paragraphs on course structure. The index retains their titles and exact matched spans. [inferred] Keep each curriculum identified by subject and reuse the common teaching structure as documentation guidance. The text comparisons leave execution and admission open. [LGGR curriculum](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/education/007_oelggr/curriculum/README.md#L33) [Codex reading route](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/education/8_witnessed_difference_programme/curriculum/coda_reading_route.md#L33)
+
+#### Final Markdown source dispositions
+
+[ran] Rechecked all 60 remaining path pairs across 97 pinned documents. The inventory assigns a source disposition to every pair and records its pinned blobs, paragraph spans and line changes. The union of source dispositions now covers all 2,751 candidate IDs in the bounded paragraph index. The scan uses exact normalized paragraphs and leaves paraphrases, excluded files and other formats outside its coverage.
+
+[read] The closing comparisons include same-ID challenge reports and educational editions, paired PO-001 reading and revision records, wiki excerpts, and short encyclopedia entries that overlap broader derivations. The shared passages retain their respective document roles. The LGGR and TFQ root READMEs provide a negative control. Their indexed overlap is license boilerplate. [Challenge C056 report](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/demo_004/f_program_synthesis/c056_dfa_minimization_equivalence/c056_space_bunny_and_dfa_findings.md#L1) [C056 educational edition](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pilots/education/challenge_findings/level_c056_space_bunny_and_dfa_findings.md#L1) [Codex PO-001 guide](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/README.md#L1) [LGGR license passage](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/README.md#L444) [TFQ license passage](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/README.md#L253)
+
+[ran] The WDP source-execution inputs.json, receipt.json and verifier.py.txt match byte for byte across the pinned Anomalon, PFP and TFQ fixture roots. The corresponding readmes differ at one line in the Anomalon–PFP and PFP–TFQ comparisons. [read] The TFQ authorization-incompleteness README, DTM2 update packet and claim ledger carry recovery prefaces that describe the inherited statuses as unaudited. [inferred] Keep the fixture identity and archival status visible when citing these materials. A matched receipt preserves bytes from the recorded evidence. A fresh execution needs its own result. [Anomalon fixture guide](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/tests/omega_wdp/fixtures/source_execution/README.md#L5) [PFP fixture guide](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/tests/core_wdp/fixtures/source_execution/README.md#L5) [TFQ fixture guide](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/tests/engine_wdp/fixtures/source_execution/README.md#L5) [TFQ recovery preface](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/README.md#L1)
 
 #### Shared paper wording across distinct LGGR packages
 
@@ -1987,11 +2543,208 @@ import Core
 
 [inferred] Codex owns its registered reconstruction, and TFQ owns its native claim and imports. Keep the archive source pins alongside the live links. Publish generated bindings only for checked theorem or contract correspondences.
 
+### Pointed initiality and TFQ claim aliases
+
+[read] The sealed Genesis theorem gives an edge-preserving map from Bool into any supplied relation with a witnessed pair (a, b), and every function taking the same endpoint values agrees with it pointwise. The bundled theorem uses a pointed relation morphism and proves uniqueness in that category. Codex DER-102 reconstructs the bundled theorem, including a one-point reflexive target where the unique map identifies both endpoints. Irreflexivity suffices for injectivity. For this map the exact condition is a ≠ b, so a target can have loops at other points and still receive an injective map. [Genesis pointwise theorem](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/lean4/Derivation/PrimDiff.lean#L123) [Genesis bundled theorem](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/lean4/Derivation/PrimitiveCats.lean#L156) [DER-102](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivations/01_pregenesis/der_102_pointed_initiality.md#L73) [Codex injectivity proof](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PointedInitiality.lean#L196)
+
+[ran] The Codex Genesis archive and PFP Paper 011 contain both exact Genesis blobs. TFQ adds a nine-line header to each file and rewrites PrimitiveCats' import to its local namespace. After removing that header, undoing the import rewrite and normalizing line endings, both ordered sources match Genesis. At each owning pin, Lean gave no axioms for irrefl_witness_ne and Quot.sound for bundled d2_initial and d2_initial_irrefl. PrimDiff.D2_initial_pointed uses no axioms under Lean 4.33.0 and uses propext under Lean 4.35.0. Running each source under the other toolchain reproduced the toolchain-specific result. [PFP bundled export](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PrimitiveCats.lean#L156) [Codex archive](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimDiff.lean#L123) [TFQ import](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean#L132)
+
+[ran] Lean 4.33.0 replayed DER-102's d2_initial and its one-point collapse fixture with Quot.sound, and d2_map_injective with no axioms. The same-capitalization declaration in Codex TorsorAndOperations carries propext. It assumes a Boolean irreflexive relation and gives an injective edge-preserving map. Its conclusion omits endpoint equalities and uniqueness. The corresponding DER-02 Rust check searches for an injective preserving map without filtering on the witnessed endpoint values. [Codex bundled theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PointedInitiality.lean#L160) [Collapse fixture](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PointedInitiality.lean#L190) [DER-02 theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/TorsorAndOperations.lean#L66) [DER-02 check](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/distinction.rs#L267)
+
+[ran] The DER-102 Rust driver enumerated every relation bitmask and designated asserted pair on carriers of one to three points. It checked the actual Codex morphism census against direct enumeration of both endpoint values for all 2,337 pointed targets. Every target received the unique map. It was injective in 1,552 cases, including 1,356 targets with a loop. The other 785 targets had coincident endpoints. The spine now links the code that enumerates the morphisms and the registered DER-102 test. [Rust enumeration](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/floor.rs#L270) [Registered Rust test](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/tests/spine/floor.rs#L1321)
+
+[read] TFQ-0455 and PGW-D2-INITIAL-POINTED cite the pointwise import and the endpoint-inequality lemma. The latter supplies the injectivity corollary once the Boolean cases are taken. TFQ's local evidence record counts no Rust test for this node. Its three incoming alias rows use the trunk claim respectively as an anchor for a directed cut, a symmetric link, and a two-element carrier. Those rows add topics beyond the imported theorem: the boundary sign identity, symmetry of the local S2 fixture, and a delta-support partition claim. The source notes distinguish those topics from what PGW-D2-INITIAL-POINTED establishes. The Institutions paper uses bundled initiality as a comparison for its proposed rigid-bridge statement. The matching Anomalon and PFP guidance describes the pointed theorem and a separate tagging procedure. [TFQ node and local evidence](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/docs/evidence/nodes/PGW-D2-INITIAL-POINTED.md#L16) [TFQ alias rows](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L338) [Third alias](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L470) [Institutions comparison](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/007_mathematics_without_a_human_container/README.md#L201) [Anomalon guidance](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/skills/techne-documentation-manager/references/rule_details/genesis/rl_genesis_and_sn_architecture_discipline_01.md#L36) [PFP guidance](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/skills/techne-documentation-manager/references/rule_details/genesis/rl_genesis_and_sn_architecture_discipline_01.md#L36)
+
+[ran] In the pinned TFQ registry, all 90 declared alias edges resolve to 71 targets. The 70 JSONL source IDs each resolve to one exact row. Of 20 Markdown entries, eight have an exact identifier token under the recorded scan. The other twelve were checked against their [source sections and declarations](#section-level-review-of-tfq-markdown-aliases). Resolving an alias establishes ledger custody. The pointed family shows why checking shared mathematical statements also needs the source hypotheses and conclusion. [TFQ alias registry](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L274)
+
+[inferred] Keep the Genesis proof with its sealed source. Codex owns DER-102 and its finite executable mirror. PFP's historical proof export remains a citation source, while TFQ owns its checked import and its paper alias assignments. Pin any regenerated proof export to the source revision and Lean version so an axiom delta is explicit.
+
+<details>
+<summary>Scoped replay</summary>
+
+[ran] Node v25.3.0 used git show at the pins. Within separate scratch module roots, build the Genesis and TFQ PrimDiff and PrimitiveCats modules in that order with lean -o, then query the two theorem names and the two corollaries listed above with #print axioms. Use Lean 4.33.0 for Genesis and Codex and Lean 4.35.0 for TFQ. The two unbundled cross-toolchain probes append the axiom queries to each unchanged PrimDiff source. Codex compiled PrimitiveDifference, MirrorNonIdentification, TorsorAndOperations and PointedInitiality. All scoped Lean calls exited zero.
+
+[ran] Save the pinned Codex floor module as floor.rs and the listing as pointed.rs. Rust 1.99.0 built it with rustc --edition=2021 -O -A dead_code pointed.rs -o pointed.exe. The independent census corrected a hand-entered expected count after the first scratch execution. The final compile and execution exited zero.
+
+```rust
+mod floor;
+
+use floor::{der_102, homs, Ptd, Rel};
+
+fn main() {
+    let source = der_102::d2();
+    let mut total = 0;
+    let mut coalescing = 0;
+    let mut with_other_edges = 0;
+    for size in 1..=3 {
+        for mask in 0usize..(1 << (size * size)) {
+            let edges: Vec<_> = (0..size).flat_map(|a| (0..size).map(move |b| (a, b)))
+                .filter(|&(a, b)| mask & (1 << (a * size + b)) != 0).collect();
+            for &(a, b) in &edges {
+                let target = Ptd::new(Rel::from_pairs(size, &edges), a, b).unwrap();
+                let all_maps: Vec<_> = (0..size)
+                    .flat_map(|u| (0..size).map(move |v| (u, v)))
+                    .filter(|&(u, v)| u == a && v == b && edges.contains(&(u, v)))
+                    .map(|(u, v)| vec![u, v]).collect();
+                assert_eq!(homs(&source, &target), all_maps);
+                assert_eq!(der_102::d2_canonical_map(&target), all_maps[0]);
+                assert_eq!(all_maps.len(), 1);
+                total += 1;
+                coalescing += usize::from(a == b);
+                with_other_edges += usize::from(a != b && edges.iter().any(|&(x, y)| x == y));
+            }
+        }
+    }
+    assert_eq!((total, coalescing, with_other_edges), (2337, 785, 1552 - (2 * 2 + 6 * 32)));
+    println!("pointings={total} collapsed={coalescing} injective={} injective_with_target_loops={with_other_edges}", total-coalescing);
+}
+```
+
+</details>
+
+### Section-level review of TFQ Markdown aliases
+
+[read] All twelve entries missing an exact identifier token now have a pinned source section or declaration. The table gives the part that transfers to the target claim and the additional assumptions or obligations that stay with the source. The other eight Markdown entries retain their literal-token anchors. The 70 JSONL matches establish record identity.
+
+| Source ID | TFQ target | Source and scope |
+| --- | --- | --- |
+| MAJ-FENCE-DIAGNOSTIC-LABELS | [DS-QM212-MAJORANA-PROBLEM](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L10043) | [read] The paper assigns the labels to diagnostics. The alias target proves algebraic identities. TFQ-0181 states the diagnostic boundary. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/core/majorana/the_majorana_problem.md#L65) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/core/majorana/the_majorana_problem.md#L105) [Source 3](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/22_implementation_sibling/tfq_0181_keep_tfqm_majorana_a_gf_2_diagnostic_and_do_not_treat_it_as_an.md#L11) |
+| COMP-A1 | [PG-INERT-DIAMOND](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L866) | [read] The source cites the inert inscription and separately names it mark0 in a chosen representation. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L20) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L62) |
+| COMP-A2 | [PG-FREE-MONOID-NONISO](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L1445) | [read] The non-isomorphism result is cited. The binary word encoding is an injective homomorphism with a decoder on its image. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L70) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L138) |
+| COMP-A3 | [PGW-NO-ENDOGENOUS-DEMAND-GENERATOR](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L16988) | [read] The closed, fixed-carrier Genesis run saturates. The later construction supplies unbounded admission as a host input. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L30) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L95) [Source 3](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L99) |
+| COMP-A4 | [PG-DEMAND-ACCOUNTING](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L1218) | [read] The source cites the one-round identity and separately assumes births exceed discharges each round to infer growth. The finite-set cardinality identity retains its subset and disjointness conditions. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L32) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/29_computation/genesis_to_universal_computation.md#L96) |
+| AIT-P0 | [PG-HISTORY-REPORT-CRITERION](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L1106) | [read] The Codex Boolean split-fiber obstruction gives the negative direction. The TFQ history criterion also gives existence and uniqueness on the realized image, with a supplied or classically selected representative. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md#L150) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md#L119) [Source 3](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/HistoryReport.lean#L65) [Source 4](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean#L18) |
+| SEAL-TC-00 | [PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L16193) | [read] The source shares the presentation boundary and declares separate roles for a tape symbol, an unread result, and an absent cell. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md#L414) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md#L102) [Source 3](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md#L116) |
+| SEAL-TC-04 | [TFQ-0217](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L14679) | [read] The source limits replay to a fixed checker on frozen inputs. It adds binding and substitution requirements for a named packet. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md#L505) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md#L602) [Source 3](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md#L258) [Source 4](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md#L268) |
+| total_authorization_requires_adequacy | [PG-HISTORY-REPORT-CRITERION](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L1106) | [read] The source theorem takes a correct total Boolean decider and proves fiber constancy. The target also supplies the converse and image-level uniqueness. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md#L50) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal/authorization_incompleteness_core.lean#L33) [Source 3](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/HistoryReport.lean#L72) |
+| split_fiber_blocks_total_authorization | [PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L19997) | [read] The source proves the Boolean obstruction. The target also treats the positive direction and the hand-off of the actual cases, report, and decision. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md#L77) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal/authorization_incompleteness_core.lean#L46) [Source 3](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/ReportFiberDescent.lean#L29) |
+| can_authorize_requires_adequacy | [PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L19997) | [read] The source unpacks a Boolean decider from CanAuthorize and proves adequacy. The two site labels grant no inference about independence, custody, or permission. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md#L54) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal/logical_externality_models.lean#L40) |
+| AuthorizationTerminal | [TFQ-0330](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivation_dag.json#L15762) | [read] The imported type has authorized, rejected, and unresolved. The target policy also names refused and not admitted. Mapping them into three constructors would require a policy and effect-preservation criterion. [Source 1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md#L60) [Source 2](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean#L36) [Source 3](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/AuthIncompleteness/Terminal.lean#L43) |
+
+[ran] Lean 4.35.0 built six archived and six active source modules in separate scratch roots. On both sides the adequacy implication, split-fiber obstruction, presentation wrapper, two tape-control statements, and bound-submission replay theorem have empty axiom lists. The terminal type and its three constructors also agree. Lean 4.33.0 reports empty axiom lists for Codex’s no_report_decision and report_decision_if_fiber_constant, with a supplied section in the latter. The linked claims hold for the declared report or packet types. The replay does not supply an independent evaluator, a general trace decoder, or authority.
+
+[inferred] Keep the imported proof and its current packaging traceable to TFQ. Codex owns its scoped factorization theorem. The section crosswalk supplies a stable reference for the shared premise or proof fragment and leaves each policy, encoding, and replay obligation with its owner.
+
+[ran] Node v25.3.0 and Git 2.54.0.windows.1 read the declared alias graph and checked the source targets at the pinned revisions. The corpus listing and source SHA-256 values are in the ownership inventory. Export the six files per side by their paths, compile their modules with lean -o under the owning toolchain, and run a scratch import file with #print axioms on the named declarations and #print on AuthorizationTerminal. The inventory records the exact commands and outputs. The separate Codex check appends its two axiom queries to the pinned module and runs Lean 4.33.0. All commands in this replay exited zero.
+
+### Scholarly metadata and package identity
+
+[ran] At the seven review pins, a filename census found 21 tracked `CITATION.cff` files and 109 tracked `.zenodo.json` or `zenodo_metadata.json` files. Twelve CFF files supplied eight distinct top-level DOI strings. Three DOI strings crossed repository boundaries. All corresponding CFF bytes matched within each group. The finite graph proposal and observer-relative control papers occur in PFP and LGGR. The conditional density-lift paper occurs in LGGR, Codex and TFQ. [Proposal citation](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/CITATION.cff#L10) [Observer citation](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/019_observer_robust_control_of_obstruction_diagnostics/CITATION.cff#L10) [Density lift citation](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/papers/009_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff#L10)
+
+[ran] Exact title matching after Unicode normalization, case folding and space normalization found 20 cross-repository title groups across 49 metadata paths. The audit compared 22 package pairs by regular tracked relative path, Git blob and mode. It recorded changed and one-sided paths and checked exact renamed-path candidates. The covering-edge descent packages in PFP and Codex have 91 identical shared paths and 14 changed shared paths, including a metadata change from an explicit repository URL to `private-upstream`. The LGGR IV packages have 38 identical shared paths and two changed shared paths, including a move from an upstream URL to an Atlas-relative source locator. Each of those two metadata substitutions is one removed line and one added line. [Covering-edge PFP metadata](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/zenodo_metadata.json#L43) [LGGR IV metadata](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json#L33) [Package crosswalk receipt](evidence/scholarly_metadata/receipt.json)
+
+[read] Both copies of *The Authority Firewall and Verification Limits* use the literal `10.5281/zenodo.pending`. [inferred] Treat that field as a placeholder and retain each package's pinned source identity. Shared local release metadata supports custody links. Publication status, DOI resolution, proof equivalence and runtime equivalence require their own evidence. [Authority Firewall metadata](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/030_authority_firewall_and_verification_limits/zenodo_metadata.json#L10)
+
+[ran] Git enumerated each pinned tree and returned original blob bytes. Node checked Git blob identity, computed SHA-256 and parsed the release metadata. The receipt records the scopes, commands, revisions, integer counts and source locators. The citation scan enumerated top-level CFF DOI fields and the package scan counted regular files, including tracked support files, within each selected package root.
+
+### Declared source links and the horizon claim
+
+[ran] A full-commit Markdown URL census at the seven review pins found 314 foreign Markdown links in 34 citing files. They resolve to 313 citing-file and target-location pairs across 180 cited locations. All are outside the paragraph index. Checking the link lines and the three numeric fragments found no missing target at its cited commit. The same path at the target review pin kept the cited blob in 282 cases, changed it in 20, and was absent in 11. The 20 changed pairs cover 18 distinct file diffs. [Pinned links and diffs](evidence/declared_markdown_provenance/receipt.json)
+
+[ran] Ten of the eleven absent paths have byte-identical counterparts at the review pins. Seven are now represented by Codex archived copies, one by the Institutions paper package, and two by relocated TFQ paths. A separate byte-equality check found the PFP detector demo and its author-review snapshot use the same blob and cite the same three Genesis locations. These are path and custody statements. The source links also serve as references for advance evidence and scope without asserting sameness of the citing texts. [PFP detector demo](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/pfp/003_pfp_host_admitted_failure_detectors/demos/demo_3/3_demo.md) [Institutions source register](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/documentation/programme/sources.md) [Path-by-path evidence](evidence/declared_markdown_provenance/receipt.json)
+
+[ran] The eleventh absent path is the WDP outstanding-derivations document. Relative to its cited TFQ version, the Codex archive has two added and six removed lines, replacing the note about a written argument with the three general-horizon Lean references. Both pinned copies elaborate. Codex Lean 4.33.0 reports propext and Quot.sound on all four checked declarations. TFQ Lean 4.35.0 reports the same two axioms on the three other declarations and adds Classical.choice to general_horizon_clipped_signed_counts_unique. Those are axiom reports for the exact source and toolchain pairs. [Cited TFQ document](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/88e8c24b88ef07d561855437ef363d36f616a78f/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md#L169) [Codex archive](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md#L169) [Codex theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/WdpBatch3.lean#L400) [TFQ theorem](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch3.lean#L371)
+
+[read] The reconstruction theorem concerns nonnegative count vectors with matching lengths and fixed coordinate signs. Each vector has sum at most 2h. Equality of the caps and equality of the signed totals together imply equal vectors. The sharp example uses two positive signs and the distinct vectors (h,h+1) and (h+1,h). The vectors have the same caps and both their signed and unsigned totals are 2h+1. The third theorem bounds the combined lengths of two supplied composable layer paths. It has separate premises from the count result. [Sharp collision](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/WdpBatch3.lean#L446) [Composition bound](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/WdpBatch3.lean#L493)
+
+[ran] Three small Lean controls on both pins checked that the sharp pair has equal unsigned totals, that caps alone collide on [1] and [2] at h=1, and that different event orders can have identical counts. The existing derivation and a copied generated data field say the sharp pair has different sums. The Atlas ledger calls the theorem an injectivity result on event traces. Those phrases overstate or contradict the checked count-vector result. [read] The derivation’s named reconstruction function computes running clamped sums. The report decoder is decode_clipped in the presentation observer module. [Atlas wording](https://github.com/dbccpage/omega_codex/blob/bd2df25c325066dbff74b58d859a0a51c8c01cac/atlas/atlas_claim_ledger.md#L2464) [Derivation wording](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivations/06_wdp/tfq_0575_wdp_out_5_future_faithful_compression.md#L44) [Generated projection](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/checks/checks_g04/data/wdp_wave1_papers.json#L282) [Exact decoder](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/presentation/observers/histories.rs#L252)
+
+[ran] Rust 1.99.0 passed both existing TFQ-0575 tests in an isolated harness and two additional controls. A direct independent enumeration compared 508,077 report cells at h=0 through 8, arities 0 through 3, every sign assignment and all capped vectors and declared signed totals. All 23,751 realized cells decoded to the direct vector and all 484,326 remaining cells refused. The first compile exposed a missing harness dependency. The final compile extracted the original crate’s two gcd functions. [Existing scoped test](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/tests/presentation/observers.rs#L2129) [Exact checks and versions](evidence/declared_markdown_provenance/receipt.json)
+
+[inferred] The smallest claim repair is to register the exact report-uniqueness and same-total collision statements and link the actual Rust decoder and tests. Keep the composition bound as an explicitly scoped statement. The archived source retains its provenance, and the generated prose can then be rebuilt from the corrected claim. This review records the mismatch and owner proposals.
+
+<details>
+<summary>Direct enumeration replay</summary>
+
+[ran] Export the pinned finite.rs and histories.rs modules, the two original tests and their three helpers, and the two original gcd functions from the source bindings in the receipt. Compile the following listing with Rust 1.99.0 using rustc --edition=2021 --test -O -C debuginfo=0 direct.rs -o direct.exe. Run direct.exe --nocapture. The fixture totals range from −(2h+1) to 2h+1 so the enumeration includes boundary refusals.
+
+```rust
+#![allow(dead_code)]
+mod finite;
+mod histories;
+mod original_test;
+include!("gcd.rs");
+
+use std::collections::BTreeMap;
+
+fn count_vectors(len: usize, total_bound: u64) -> Vec<Vec<u64>> {
+    if len == 0 {
+        return vec![Vec::new()];
+    }
+    let mut vectors = Vec::new();
+    for count in 0..=total_bound {
+        for mut tail in count_vectors(len - 1, total_bound - count) {
+            tail.insert(0, count);
+            vectors.push(tail);
+        }
+    }
+    vectors
+}
+
+#[test]
+fn report_decoder_matches_direct_enumeration() {
+    let mut queries = 0;
+    let mut realized = 0;
+    let mut missing = 0;
+    for h in 0..=8_u64 {
+        for len in 0..=3 {
+            let values = count_vectors(len, 2 * h);
+            for sign_map in 0..(1 << len) {
+                let signs: Vec<bool> = (0..len).map(|i| sign_map & (1 << i) != 0).collect();
+                let mut expected = BTreeMap::new();
+                for xs in &values {
+                    let caps = xs.iter().map(|x| (*x).min(h)).collect::<Vec<_>>();
+                    let signed: i128 = xs.iter().zip(&signs).map(|(&x, &sign)| {
+                        if sign { i128::from(x) } else { -i128::from(x) }
+                    }).sum();
+                    assert!(expected.insert((caps, signed), xs).is_none());
+                    realized += 1;
+                }
+                let length = (h as usize + 1).pow(len as u32);
+                for cap_index in 0..length {
+                    let mut encoded = cap_index;
+                    let caps: Vec<_> = (0..len).map(|_| {
+                        let cap = encoded % (h as usize + 1);
+                        encoded /= h as usize + 1;
+                        cap as u64
+                    }).collect();
+                    for total in -(2 * i128::from(h) + 1)..=(2 * i128::from(h) + 1) {
+                        let actual = histories::decode_clipped(h, &signs, &caps, total);
+                        let oracle = expected.get(&(caps.clone(), total));
+                        match oracle {
+                            Some(&xs) => assert_eq!(actual.as_deref(), Ok(xs.as_slice())),
+                            None => {
+                                missing += 1;
+                                assert!(actual.is_err());
+                            }
+                        }
+                        queries += 1;
+                    }
+                }
+            }
+        }
+    }
+    assert_eq!(queries, realized + missing);
+    println!("query_cells={queries} realized={realized} refused={missing}");
+}
+
+#[test]
+fn signed_total_is_essential_even_inside_the_bound() {
+    let xs = [1];
+    let ys = [2];
+    assert_eq!(histories::clipped_at(1, &xs), histories::clipped_at(1, &ys));
+    assert_eq!(histories::decode_clipped(1, &[true], &[1], 1), Ok(xs.to_vec()));
+    assert_eq!(histories::decode_clipped(1, &[true], &[1], 2), Ok(ys.to_vec()));
+}
+```
+
+</details>
+
 ## Appendix B. Mathematical spine
 
 [read] The sealed Genesis experiment fixes its authorized source order. Codex distinguishes the opaque `<>` inscription, the admitted relation witness, a structural obstruction and a performed witness. S0 supplies host logic, equality and representation. S1 supplies an off-diagonal pair, S2 symmetry, S3 composition, S4 retention and S5 additive cost where used. Enlarging the carrier, indexing presentations or supplying transition steps are named admissions. Indexed stages, geometry or metric, probability, Hilbert space and an external checker enter only with their stated assumptions. [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) [Codex@368ce91b:docs/research_map.md:7](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/docs/research_map.md#L7) [Codex@368ce91b:lean4/MinimalSeparation.lean:29](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/MinimalSeparation.lean#L29)
 
-[inferred] The arrows are prerequisite and proposed interpretation links. A solid arrow marks an explicit formal specialization in this review. Dashed arrows require additional admissions, refinements or evidence. The companion spine has each node's source, exact theorem and axioms, executable reference, owners and missing edge.
+[inferred] The arrows are prerequisite and proposed interpretation links. A solid arrow marks a direct use of the source theorem in the indicated target declaration. Dashed arrows require additional admissions, refinements or evidence. The companion spine has each node's source, exact theorem and axioms, executable reference, owners and missing edge.
 
 ```mermaid
 flowchart LR
@@ -2048,7 +2801,7 @@ flowchart LR
   CODA -.-> CODA_GTLA
   WDP_REPORT -.-> OBSERVERS
   CODA_OR -.-> OBSERVERS
-  POINTED_FLOOR -.-> WITNESS_LICENCE
+  POINTED_FLOOR --> WITNESS_LICENCE
   WDP_REPORT -.-> WITNESS_GATE
   WDP_REPORT -.-> PRICED_OBSERVATION
   OBSERVERS -.-> PRICED_OBSERVATION
@@ -2090,6 +2843,36 @@ flowchart LR
 [ran] **Three proof-to-prose gaps.** Each cited Lean module elaborated. TFQ-0603's two theorems give finite counterexamples to uniform weighting and edge separability over naturals. The common-weight identities assume the weight is already uniform. The prose asserts a uniform-weight classification under maximal symmetry. TFQ-0604's declarations prove telescoping and circulation invariance for periodic integer potentials. Its prose also asserts local SO(k) norm selection and an outer ℓ₁ law. TFQ-0611 proves CHSH = 4 for the given PR-box correlator and `¬ 4 ≤ 2`. Its prose asserts a graph-state minimax bound. The proof-to-prose edges are OPEN. See the claim records for exact missing hypotheses and suggested corrections. [Codex@368ce91b:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:36](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean#L36) [Codex@368ce91b:lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:33](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean#L33) [Codex@368ce91b:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:51](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean#L51)
 
 [ran] **Integer normalization.** Codex's `sumUniv_div` and `sum_normalizedMultiplicity` elaborate with no axioms and a local `Fintype` assumption. Lean 4.33.0 proved `Fintype Bool → False` because the required integer division law fails on two counts of one. The pinned TFQ import normalizes rational multiplicities. In an isolated Lean 4.35.0 probe, a concrete Bool instance supplies the required rational laws, and the theorem gives a sum of one for all two-outcome natural counts with nonzero total. Both TFQ declarations and the Bool proof use `propext`, `Classical.choice` and `Quot.sound`. Correspondence to the active Codex Rust reduced fractions remains OPEN for valid indices and a positive total representable in `u64`. [TFQ rational theorem](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/Imported/WitnessedDifference/WitnessedDifference/Probability.lean#L38) [Codex Rust fraction](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/local_observation.rs#L81) [Codex@368ce91b:lean4/WitnessedDifference/Core.lean:117](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/Core.lean#L117) [Codex@368ce91b:dag/derivation_dag.json:9842](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L9842) [Codex@368ce91b:code/rust/src/spine/information/local_observation.rs:226](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/local_observation.rs#L226)
+
+### Spine theorem replay and deliverable check
+
+[ran] Recompiled 45 pinned project modules in eight scratch import environments. Lean printed the type and axiom report for all 58 entries missing their output. Each recorded axiom set matched after removing printed universe annotations. The 58 declarations have no sorryAx dependency. The spine ledger now carries axiom output for all 75 references, including 17 retained reports. [Spine ledger](spine_nodes.json) [Exact source and transcripts](evidence/spine_axiom_completion/receipt.json)
+
+[ran] InquiryBoundary imports Core from the pinned Paper 002 package, which the scratch build supplied by its exact tracked path. The archived OR and FDA packages declare Lean 4.34.0-rc1 and compiled in this replay with Lean 4.33.0. The source groups and outputs record both versions. These checks preserve the scope of the conditional results and open theorem-to-runtime links. [Import and toolchain bindings](evidence/spine_axiom_completion/receipt.json)
+
+| Task | Checked scope | Remaining condition |
+| --- | --- | --- |
+| T1 | [ran] Seven original pins and 1,625 inventory records, with exact archived source and scoped drift measurements. | [read] Semantic duplicate discovery and residual implementation equivalence remain open. |
+| T2 | [ran] All 33 nodes, 47 acyclic edges and 75 axiom reports are accounted for. | [read] The spine retains 36 OPEN edges and nine CONDITIONAL edges. |
+| T3 | [read] The seven mechanism rows cover seats, schedule, verdict, gates, re-review, findings and learning hooks. | [read] The production route still needs the observation, candidate and authority correspondence. |
+| T4 | [ran] Three proposals bind 120, 160 and 244 paired units to the exact thresholds and both vendor comparators. | [read] Frozen cohorts, evaluator isolation and real cost-meter admission remain open. |
+| T5 | [ran] Checked the attachment digest and all 137 claim classifications across 65 source lines. | [read] Raw pilot observations and full-workspace replay remain unavailable at the audited scope. |
+
+
+
+[ran] Before registering this checkpoint, the standalone bundle matched 31 registered artifact digests and resolved 451 local links across the two reports. The reader report retains five summary bullets, T1 through T5, ranked obligations and the remaining conditions. [Requirement check](evidence/spine_axiom_completion/receipt.json)
+
+### What each spine arrow asserts
+
+[ran] Every incoming arrow now has its own machine-readable scope, source anchors and next check. The 47 edges include two checked proof applications, nine conditional CODA layer correspondences and 36 open connections. The statuses classify the drawn links. A proved endpoint can still have an open connection to another node. [Spine edge records](spine_nodes.json) [Source audit](evidence/spine_edge_audit/receipt.json)
+
+[ran] The pricing edge lands on adaptiveOpt_eq_cheapest, which directly uses adaptiveOpt_spec. The specialized theorem returns the cheapest of the three prices on the admitted two-state instance. The adjacent cheapest_adaptive_policy theorem establishes the concrete policy result independently. Lean 4.33.0 reports propext and Quot.sound for both. [Exact application](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PricedHiddenChordSquare.lean#L212)
+
+[ran] The pointing-to-licence edge lands on exclusion_not_loss. The proof supplies d2_initial as the first conjunct and uses the two-point obstruction for the second. Lean reports Quot.sound. The licence distinctness theorem uses no axioms, and triad_initial uses Quot.sound. The comparison gives no grant or performed witness. [Exact comparison](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ExternalWitness.lean#L344)
+
+[read] Two further same-name references resolve to local declarations. The CS finite-shadow collision calls its own collision_obstructs_factor in Algebra.lean. The FDA authority-observation obstruction imports the FDA package’s own Foundations.lean. Both express a collision obstruction within their stated carriers. Those source links leave the runtime transports conditional. [CS declaration](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean#L39) [FDA declaration](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Foundations.lean#L27)
+
+[inferred] The six incoming Woland edges require different evidence. PFP needs a bound packet and verdict. LGGR needs a mixed report fiber and an admissible separator. Actor pooling needs a transcript-to-ballot comparison. The nominal gate requires a typed payload. Priced observation needs a meter and an authentic read. Witness licensing needs a current grant and evidence of performance. Treating one of those checks as completion of the others would leave their missing premises untested. [Woland edges](spine_nodes.json)
 
 ### CODA layer correspondence
 
@@ -2637,6 +3420,14 @@ fn main() {
 
 [read] The bout publishes a proposal for external admission. The base swarm can carry a requested ACTION_LICENSE effect to its pre-seal anti-skill screen, which can refuse the terminal result. The inspected proposal and screen path does not connect to the Genesis report commit operation. [inferred] A Woland-to-institution bridge still needs a consuming action that binds the candidate, evaluator, action and scope to an independently issued mandate. Identify the evaluation and mandate as separately verifiable inputs, and reject stale candidates, transferred testimony and mismatched action scopes. The report operation establishes a useful bound transition path on its own task. [Terminal proposal](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/complete_bout.rs#L410) [Requested effect](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/base_swarm/woland_swarm.py#L138) [Pre-seal screening](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/base_swarm/woland_swarm.py#L323) [Separate report action](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/report_operation.rs#L193)
 
+### Paper-run authorization and the institutional mandate
+
+[read] The pinned teamwork verdict reports `authority_effect: "None"`. A separate research path projects an `AuthorizationReceipt` through `woland_domain` to the native paper-run check. That check fences `ACCEPT`. The live-residual caller permits a compatibility decision only after a completed panel, rejects `ACCEPT` before dispatch, and records HOLD or REJECT with `human_accept_proven`, `apply_allowed` and `applied` all false. Its separate compatibility apply function always refuses. [Teamwork verdict](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L126-L162) [Receipt adapter](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/domain/research/authorization.py#L45-L62) [Host transport](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/domain/domain_laws.py#L45-L54) [Native action](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/invoke/woland_domain.rs#L14-L40) [Live-residual decision and apply](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/research/live_residual.py#L333-L405)
+
+[ran] **VERIFIED_FINITE.** The exact pinned Rust dispatch matched a decision table on all 384 well-shaped synthetic receipts. All 24 cases reaching the `ACCEPT` check returned its fenced refusal. The four successful wires were two default HOLD and REJECT results and two echoes of the supplied fixture note. Four malformed wires failed at the decoder. All five existing research-policy unit tests passed in the same scoped build. Operator and digest fields in the native check are input guards. The check has no issuer, external signature verifier or state against which to compare a candidate and pre-tree digest. [Native receipt validation](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/research_policy.rs#L348-L419) [Native dispatch](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/research_policy.rs#L460-L467) [Source-bound receipt](evidence/paper_run_authorization/receipt.json)
+
+[ran] **PROVED.** For the pinned two-bit Lean model, `Institution.authorization_requires_both` derives `evaluated = true` and `mandate = true` from `authorized = true`, using `propext`. Transmission and revision each yield `authorized = false` with empty axiom sets. [inferred] The teamwork-to-action edge remains OPEN. It requires a consuming action with a verified mapping from a current checker result to the evaluated bit and an independently verifiable issuer and scope binding for the mandate bit. The two-bit theorems leave those interpretations as obligations. [Exact Lean statements](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/Institution.lean#L23-L45) [Axiom output](evidence/paper_run_authorization/receipt.json)
+
 ### Resource limits, retained observations and run cost
 
 [read] The two native resource profiles accept completed, matching, measured captures with elapsed milliseconds at most the timeout and peak committed bytes strictly below the memory limit. An unavailable measurement holds. A reported resource breach refuses. Python binds the saved native request and response bytes and computes the digest that it passes to Rust. Rust checks the projected fields and the presence of a 64-character digest. The receipt labels the evidence unsigned and has no authority. [Woland resource gate](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L1481) [Resource limits and digest check](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L1587) [PFP resource limits](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_adversary/src/primary_gates.rs#L1565) [Exact capture replay](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_resource_observation.py#L90) [Projected fields](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_resource_observation.py#L128) [Unsigned receipt label](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L1882)
@@ -2758,9 +3549,9 @@ mod tests {
 
 ## Appendix D. Falsifiable endpoints
 
-[read] The earlier review records 8/8 for both arms, about 14× output tokens and 40× wall time. The original paired run data were unavailable in this review. The PFP offline ablation uses a fixed repair map and shows a delivered-outcome benefit from public checks plus one repair. EIS and PCIV leave delivered correctness counts unchanged on those cases. Some token counts differ. The earlier RSI report finds all false accepts in its out-of-model stratum and no gain from letting an agent decide on the same evidence in its L-B comparison. These are baseline controls. H2's proposed improvement depends on a check that can detect an out-of-model or stale witness within the shared budget. Whether one exists in each chosen task is OPEN. Prior review, line 13. [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:63](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:91](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L91) [LGGR@0b026fac:experiments/lggr_rsi_swarm/REPORT.md:10](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L10)
+[read] The earlier review records 8/8 for both arms, about 14× output tokens and 40× wall time. Two pinned Anomalon reports corroborate those historical reports. The original paired run data were unavailable. [Pilot sources](#pilot-source-custody-and-conditional-costs) The PFP offline ablation uses a fixed repair map and shows a delivered-outcome benefit from public checks plus one repair. EIS and PCIV leave delivered correctness counts unchanged on those cases. Some token counts differ. The earlier RSI report finds all false accepts in its out-of-model stratum and no gain from letting an agent decide on the same evidence in its L-B comparison. These are baseline controls. H2's proposed improvement depends on a check that can detect an out-of-model or stale witness within the shared budget. Whether one exists in each chosen task is OPEN. Prior review, line 13. [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:63](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:91](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L91) [LGGR@0b026fac:experiments/lggr_rsi_swarm/REPORT.md:10](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L10)
 
-[inferred] **Common protocol.** Same pinned Opus 5.5 and `high` effort. A is one Claude Code session. C is Claude Code with retries under the same ex ante total cap as B, selected only by public evidence. B is Woland with a pinned host and the named mechanism. Each gets identical visible inputs, public check menu, observation allotment, wall cap and isolated environment. Freeze the vendor harness version, model ID, tool paths, integer price schedule, token and wall limits, outcome parser, task order, sealed truth and exclusions before any calls. A and C get the same separator and candidate-bound check information as B. Assign each arm one final submission. Attribute gains to a particular mechanism only after a same-budget Woland ablation. B versus A and C measures the full architecture effect. Run each arm on every task, counterbalance order and report the full paired outcomes. Any mechanism-off arm shares the same budget and is evaluated separately. [Opus 5.5 model documentation](https://platform.claude.com/docs/en/models/opus-5-5/overview) [Effort controls](https://platform.claude.com/docs/en/build-with-claude/effort)
+[inferred] **Common protocol.** Same pinned Opus 5.5 and `high` effort. A is one Claude Code session. C is Claude Code with retries under the same ex ante total cap as B, selected only by public evidence. B is Woland with a pinned host and the named mechanism. Each gets identical visible inputs, public check menu, observation allotment, wall cap and isolated environment. Freeze the vendor harness version, model ID, tool paths, integer price schedule, token and wall limits, outcome parser, task order, sealed truth and exclusions before any calls. A and C get the same separator and candidate-bound check information as B. Assign each arm one final submission. Attribute gains to a particular mechanism only after a same-budget Woland ablation. B versus A and C measures the full architecture effect. Run each arm on every task, counterbalance order and report the full paired outcomes. Any mechanism-off arm shares the same budget and is evaluated separately. [inferred] Freeze the operational allowance inside the adapters’ supported range and the basis for the 8,000,000 outcome guard. Clock time, tariff rating and charged cost have separate observations. [Cost admission and accounting](#woland-cost-admission-and-accounting) [Opus 5.5 model documentation](https://platform.claude.com/docs/en/models/opus-5-5/overview) [Effort controls](https://platform.claude.com/docs/en/build-with-claude/effort)
 
 | Endpoint, both A and C as comparators | Existing task and hidden evaluation | Falsifier and exact planning |
 | --- | --- | --- |
@@ -2787,6 +3578,1113 @@ mod tests {
 
 [ran] **H2 worst-case budget.** I searched all deterministic adaptive trees over the admitted menu, separately for each of the 1,200 historical snapshots. A tree had to classify every admitted world. With exact reads and the advertised domain alone, 1,053 snapshots were solvable within four units. After adding the generator’s one-step-outside states, none were solvable within four. At six units, 600 were solvable with exact reads and 35 when up to two informative reads could be malformed. A separate unpruned tree search agreed on 384 budget decisions. The result bounds uniformly correct verdicts on the declared finite domains. The proposed empirical endpoint may still show gains with abstention and errors.
 [inferred] Freeze a full-domain budget preflight for the H2 cohort. If the task contract requires a decisive verdict for every admitted state, four units fails on the historical replay. Keep the four-unit endpoint as a partial-classification test with the existing solve and accept-recall guards. Any decisive variant needs a separately priced menu or larger budget. [local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:experiments/lggr_rsi_swarm/generate.py:204](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L204) [local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:code/operations/swarm/evidence_access.py:24](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L24) [Codex Bellman recurrence](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L697)
+
+### A bound verdict for one LGGR allocation task
+
+[read] The public development corpus contains the clean allocation fixture `allocation/H1/clean/49`. Its three frozen modules have two replicas each and reserve four, two and two units per replica. The admitted capacities are 16, 19 and 22, the overheads 0, 1 and 2, and the node limits 7, 9 and 11. `K03` is the four-unit integration read for the pool constraint. Its target is the conjunction of passing local checks, pool fit and per-replica fit. [Pinned LGGR verdict](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L133) [Pinned read semantics](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/domain.py#L146) [Replay receipt](evidence/woland_allocation_refinement/receipt.json)
+
+[ran] Lean proved that the pool read equals the full target for every admitted world. Per-replica use is at most six and the node limit is at least seven. The worlds with capacity 16, node limit 7 and overheads zero and one have the same local-green report and different targets. No total decoder from the local-green Boolean classifies both. The proof models the admission of a receipt for the same task and manifest, issued under the declared grant, charged four units and within the budget. With the additional premise that the observed answer equals the actual `K03` value, admission returns the target and the current matching Woland recheck verdict agrees. A flipped Boolean with matching fields is also admitted by this finite adapter and reverses the result. [Woland verdict](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L126) [DAG receipt](evidence/woland_allocation_refinement/receipt.json)
+
+[ran] Rust checked all 27 worlds against the direct constraint evaluator. Twelve accept and fifteen reject. The pinned LGGR reference agreed on the targets and on all 432 values across the sixteen single-read offers. `K03` alone had zero mixed target pairs sharing an answer, so four units is the minimum for an always-correct single-read policy over this menu. Admission rejected seven controls per world, for 189 refusals, and admitted all 27 flipped but otherwise matching Boolean replies. The Rust receipt model also checks the binary encoding of the value. The Lean receipt takes a Boolean after that parsing boundary.
+
+[ran] Lean 4.35.0 checked the local scratch proof and printed seven axiom reports. The report records the exact lists in the receipt, with no `sorryAx`. Rust 1.99.0 built and ran the checker. Python 3.13.11 ran the exported LGGR code for the reference comparison. Initial scratch checks exposed proof elaboration and reply-encoding mismatches, which were corrected before the final runs. The repository-pinned Lean 4.33.0 remains unverified for this scratch proof. [Replay receipt](evidence/woland_allocation_refinement/receipt.json)
+
+[inferred] This is a conditional refinement for one frozen task. The remaining runtime link is to supply an authenticated observation for the bound task under the real grant and establish that it reports the actual `K03` value. The single-read optimum concerns the declared sixteen offers and this carrier. The result supports testing policy recovery on H1 and makes no claim about comparative performance.
+
+To reproduce, decompress the registered [development corpus](evidence/lggr_arm_freeze/development_snapshots.jsonl.gz), build the five shipped Lean dependencies in the receipt order and run the listing with those modules on `LEAN_PATH`. Build the Rust listing offline and pass the JSONL corpus. The reference cross-check takes the pinned LGGR scratch export, corpus and Rust JSON result.
+
+<details>
+<summary>Lean proof, Rust checker and pinned reference cross-check</summary>
+
+```lean
+import WitnessedDifference.WolandSuccessorRecheck
+import WitnessedDifference.ComponentReports
+
+namespace AllocationFixture
+
+open WitnessedDifference.ComponentReports
+open WitnessedDifference.WolandFinalCandidate (Manifest)
+open WitnessedDifference.WolandSuccessorRecheck (Exit Verdict verdict current_final_exit_decides)
+
+structure World where
+  capacity : Fin 3
+  overhead : Fin 3
+  nodeLimit : Fin 3
+
+def cap (w : World) : Nat := ([16, 19, 22] : List Nat)[w.capacity.val]!
+def node (w : World) : Nat := ([7, 9, 11] : List Nat)[w.nodeLimit.val]!
+def pool (w : World) : Nat :=
+  2 * (4 + w.overhead.val) + 2 * (2 + w.overhead.val) + 2 * (2 + w.overhead.val)
+def localGreen (_ : World) : Bool := true
+def k03 (w : World) : Bool := decide (pool w ≤ cap w)
+def target (w : World) : Bool :=
+  localGreen w && (decide (pool w ≤ cap w) && decide (4 + w.overhead.val ≤ node w))
+
+theorem check_decodes (w : World) : k03 w = target w := by
+  have h : 4 + w.overhead.val ≤ node w := by
+    have h₁ : w.overhead.val < 3 := w.overhead.isLt
+    have h₂ : 7 ≤ node w := by
+      rcases w with ⟨c, o, ⟨i, hi⟩⟩
+      have alternatives : i = 0 ∨ i = 1 ∨ i = 2 := by omega
+      rcases alternatives with hi0 | hi1 | hi2 <;> subst i <;> decide +revert
+    omega
+  simp [target, localGreen, k03, h]
+
+theorem local_collision : Collision localGreen target :=
+  ⟨⟨0, 0, 0⟩, ⟨0, 1, 0⟩, rfl, by decide⟩
+
+theorem no_local_total_decoder (decode : Bool → Bool) :
+    ¬ ∀ w, decode (localGreen w) = target w := by
+  intro correct
+  obtain ⟨x, y, same, different⟩ := local_collision
+  apply different
+  rw [← correct x, ← correct y, same]
+
+structure ReadReceipt where
+  snapshot : Nat
+  manifest : Manifest
+  grant : Nat
+  charged : Nat
+  answer : Bool
+
+def admit (snapshot : Nat) (m : Manifest) (budget : Nat) (r : Option ReadReceipt) : Option Bool :=
+  match r with
+  | none => none
+  | some row =>
+    if row.snapshot = snapshot ∧ row.manifest = m ∧ row.grant = 3 ∧ row.charged = 4 ∧ row.charged ≤ budget then
+      some row.answer
+    else none
+
+theorem no_read_refuses (snapshot : Nat) (m : Manifest) (budget : Nat) :
+    admit snapshot m budget none = none := rfl
+
+theorem mismatched_manifest_refuses (snapshot : Nat) (m : Manifest) (budget : Nat) (row : ReadReceipt)
+    (mismatch : row.manifest ≠ m) : admit snapshot m budget (some row) = none := by
+  simp [admit, mismatch]
+
+theorem legal_read_correct (w : World) (snapshot : Nat) (m : Manifest) (budget : Nat) (row : ReadReceipt)
+    (taskBound : row.snapshot = snapshot) (bound : row.manifest = m) (grant : row.grant = 3)
+    (charged : row.charged = 4) (affordable : 4 ≤ budget)
+    (honest : row.answer = k03 w) : admit snapshot m budget (some row) = some (target w) := by
+  simp [admit, taskBound, bound, grant, charged, affordable, honest, check_decodes]
+
+theorem flipped_value_admitted (w : World) (snapshot : Nat) (m : Manifest) :
+    admit snapshot m 4 (some ⟨snapshot, m, 3, 4, !k03 w⟩) = some (!target w) := by
+  simp [admit, check_decodes]
+
+def exitOf (b : Bool) : Exit := if b then .zero else .nonzero
+def resultOf (b : Bool) : Verdict := if b then .checkPassed else .checkFailed
+
+theorem current_bound_check_matches_target (w : World) (old : Exit) (m : Manifest)
+    (observed : Bool) (honest : observed = k03 w) :
+    verdict old (some (.completed true m (exitOf observed))) m = resultOf (target w) := by
+  rw [current_final_exit_decides, honest, check_decodes]
+  cases target w <;> rfl
+
+#print axioms check_decodes
+#print axioms no_local_total_decoder
+#print axioms no_read_refuses
+#print axioms mismatched_manifest_refuses
+#print axioms legal_read_correct
+#print axioms current_bound_check_matches_target
+#print axioms flipped_value_admitted
+
+end AllocationFixture
+```
+
+```toml
+[package]
+name = "allocation_fixture"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde_json = "1"
+sha2 = "0.10"
+```
+
+```rust
+use serde_json::{json, Value as J};
+use std::collections::BTreeMap;
+use std::{env, fs};
+
+type Values = BTreeMap<String, i64>;
+
+fn num(v: &J) -> i64 {
+    v.as_i64().unwrap()
+}
+fn str_(v: &J) -> &str {
+    v.as_str().unwrap()
+}
+fn rows(v: &J) -> &[J] {
+    v.as_array().unwrap()
+}
+
+fn evaluate(e: &J, x: &Values, t: &Values) -> Option<i64> {
+    if let Some(n) = e.as_i64() {
+        return Some(n);
+    }
+    let (op, arg) = e.as_object().unwrap().iter().next().unwrap();
+    assert_eq!(e.as_object().unwrap().len(), 1);
+    if op == "x" {
+        return x.get(str_(arg)).copied();
+    }
+    if op == "t" {
+        return Some(t[str_(arg)]);
+    }
+    let values: Vec<i64> = rows(arg)
+        .iter()
+        .map(|a| evaluate(a, x, t))
+        .collect::<Option<_>>()?;
+    Some(match op.as_str() {
+        "+" => values.iter().sum(),
+        "*" => values.iter().product(),
+        "-" => {
+            assert_eq!(values.len(), 2);
+            values[0] - values[1]
+        }
+        "max" => *values.iter().max().unwrap(),
+        _ => panic!("unexpected expression operation {op}"),
+    })
+}
+
+fn holds(c: &J, x: &Values, t: &Values) -> bool {
+    let (Some(lhs), Some(rhs)) = (evaluate(&c["lhs"], x, t), evaluate(&c["rhs"], x, t)) else {
+        return false;
+    };
+    match str_(&c["op"]) {
+        "<=" => lhs <= rhs,
+        ">=" => lhs >= rhs,
+        v => panic!("{v}"),
+    }
+}
+
+fn snapshot(i: &J, files: &J) -> (Values, BTreeMap<String, bool>) {
+    let mut x = Values::new();
+    let mut local = BTreeMap::new();
+    for m in rows(&i["modules"]) {
+        let name = str_(&m["name"]);
+        let params = m["params"].as_object().unwrap();
+        let mut mx = Values::new();
+        let mut valid = true;
+        for line in files[str_(&m["file"])].as_str().unwrap_or("").lines() {
+            let actual = line.split('#').next().unwrap().trim();
+            if actual.is_empty() {
+                continue;
+            }
+            let Some((key, value)) = actual.split_once('=') else {
+                valid = false;
+                continue;
+            };
+            let key = key.trim();
+            let value = value.trim();
+            let digits = value.strip_prefix('-').unwrap_or(value);
+            if !params.contains_key(key)
+                || digits.is_empty()
+                || !digits.bytes().all(|b| b.is_ascii_digit())
+            {
+                valid = false;
+            } else if let Ok(n) = value.parse::<i64>() {
+                let k = format!("{name}.{key}");
+                if mx.contains_key(&k) {
+                    valid = false;
+                } else {
+                    mx.insert(k, n);
+                }
+            } else {
+                valid = false;
+            }
+        }
+        let ranges = params.iter().all(|(key, spec)| {
+            mx.get(&format!("{name}.{key}"))
+                .is_some_and(|v| num(&spec["lo"]) <= *v && *v <= num(&spec["hi"]))
+        });
+        let tests = rows(&m["local"])
+            .iter()
+            .all(|c| holds(c, &mx, &Values::new()));
+        local.insert(name.to_owned(), valid && ranges && tests);
+        x.extend(mx);
+    }
+    (x, local)
+}
+
+fn worlds(i: &J) -> Vec<Values> {
+    let mut result = vec![Values::new()];
+    for h in rows(&i["hidden"]) {
+        let mut next = Vec::new();
+        for partial in result {
+            for v in rows(&h["domain"]) {
+                let mut world = partial.clone();
+                assert!(world.insert(str_(&h["name"]).into(), num(v)).is_none());
+                next.push(world);
+            }
+        }
+        result = next;
+    }
+    result
+}
+
+fn target(i: &J, x: &Values, lg: bool, t: &Values) -> bool {
+    lg && rows(&i["global"]).iter().all(|c| holds(c, x, t))
+}
+
+fn read(i: &J, check: &J, x: &Values, l: &BTreeMap<String, bool>, t: &Values) -> i64 {
+    match str_(&check["kind"]) {
+        "probe" => (t[str_(&check["param"])] >= num(&check["threshold"])).into(),
+        "sum_probe" => (rows(&check["params"])
+            .iter()
+            .map(|p| t[str_(p)])
+            .sum::<i64>()
+            >= num(&check["threshold"]))
+        .into(),
+        "measure" => t[str_(&check["param"])],
+        "integration" => holds(
+            rows(&i["global"])
+                .iter()
+                .find(|c| c["id"] == check["constraint"])
+                .unwrap(),
+            x,
+            t,
+        )
+        .into(),
+        "local" => l[str_(&check["module"])].into(),
+        v => panic!("{v}"),
+    }
+}
+
+fn main() {
+    let contents = fs::read_to_string(env::args().nth(1).unwrap()).unwrap();
+    let item: J = contents
+        .lines()
+        .map(|line| serde_json::from_str::<J>(line).unwrap())
+        .find(|row| row["label"] == "allocation/H1/clean/49")
+        .unwrap();
+    let case = &item["case"];
+    let files = &item["files"];
+    let (params, local) = snapshot(case, files);
+    assert!(local.values().all(|pass| *pass));
+    let states = worlds(case);
+    let checks = rows(&case["checks"]);
+    let chosen = checks.iter().find(|check| check["id"] == "K03").unwrap();
+    assert_eq!(num(&chosen["cost"]), 4);
+    let responses: Vec<_> = states
+        .iter()
+        .map(|state| {
+            let direct = target(case, &params, true, state);
+            let reply = read(case, chosen, &params, &local, state);
+            let cap = state["cap"];
+            let ovh = state["ovh"];
+            let node = state["node"];
+            let lean_k03 = 2 * (4 + ovh) + 2 * (2 + ovh) + 2 * (2 + ovh) <= cap;
+            let lean_target = lean_k03 && 4 + ovh <= node;
+            assert_eq!(direct, lean_target);
+            assert_eq!(reply != 0, lean_k03);
+            (state, direct, reply)
+        })
+        .collect();
+    assert_eq!(responses.len(), 27);
+    assert!(responses.iter().any(|row| row.1) && responses.iter().any(|row| !row.1));
+
+    let manifest = digest(files);
+    let snapshot_id =
+        digest(&json!({"task":"allocation/H1/clean/49","manifest":&manifest,"check":"K03"}));
+    let binding = Grant {
+        snapshot: &snapshot_id,
+        manifest: &manifest,
+        menu_id: "K03",
+        cost: 4,
+    };
+    let mut exercised = BTreeMap::new();
+    for &(_, target, answer) in &responses {
+        let good = Receipt {
+            snapshot: &snapshot_id,
+            manifest: &manifest,
+            menu_id: "K03",
+            charged: 4,
+            value: answer,
+        };
+        assert_eq!(admit(&binding, 4, Some(good)), Some(target));
+        let controls = [
+            (
+                "stale_manifest",
+                Some(Receipt {
+                    manifest: "previous",
+                    ..good
+                }),
+                4,
+            ),
+            (
+                "wrong_snapshot",
+                Some(Receipt {
+                    snapshot: "other-task",
+                    ..good
+                }),
+                4,
+            ),
+            (
+                "wrong_check",
+                Some(Receipt {
+                    menu_id: "K02",
+                    ..good
+                }),
+                4,
+            ),
+            ("unaffordable", Some(good), 3),
+            ("wrong_charge", Some(Receipt { charged: 3, ..good }), 4),
+            ("malformed_value", Some(Receipt { value: 2, ..good }), 4),
+            ("missing_read", None, 4),
+        ];
+        for (name, receipt, budget) in controls {
+            assert!(admit(&binding, budget, receipt).is_none());
+            *exercised.entry(name).or_insert(0) += 1;
+        }
+        assert_eq!(
+            admit(
+                &binding,
+                4,
+                Some(Receipt {
+                    value: 1 - answer,
+                    ..good
+                })
+            ),
+            Some(!target)
+        );
+    }
+    let menu: Vec<_> = checks
+        .iter()
+        .map(|check| {
+            let collisions = responses
+                .iter()
+                .flat_map(|first| responses.iter().map(move |second| (first, second)))
+                .filter(|(first, second)| {
+                    !first.1
+                        && second.1
+                        && read(case, check, &params, &local, first.0)
+                            == read(case, check, &params, &local, second.0)
+                })
+                .count();
+            json!({"check":check["id"],"cost":check["cost"],"mixed_pairs":collisions})
+        })
+        .collect();
+    let separators: Vec<_> = menu.iter().filter(|row| row["mixed_pairs"] == 0).collect();
+    assert_eq!(separators.len(), 1);
+    assert_eq!(separators[0]["check"], "K03");
+    println!(
+        "{}",
+        json!({
+            "fixture":"allocation/H1/clean/49",
+            "worlds":responses.len(),
+            "targets_accept": responses.iter().filter(|row| row.1).count(),
+            "candidate_manifest_sha256":manifest,
+            "bound_fixture_snapshot_sha256":snapshot_id,
+            "menu":menu,
+            "negative_controls":exercised,
+            "forged_valid_value_counterexamples":responses.len(),
+            "truth_table":responses.iter().map(|(state,target,reply)|
+                json!({"state":state,"target":target,"k03":reply,"responses": checks.iter().map(|check| (str_(&check["id"]),read(case,check,&params,&local,state))).collect::<BTreeMap<_,_>>()})).collect::<Vec<_>>()
+        })
+    );
+}
+
+fn digest(value: &J) -> String {
+    use sha2::{Digest, Sha256};
+    format!("{:x}", Sha256::digest(serde_json::to_vec(value).unwrap()))
+}
+
+struct Grant<'a> {
+    snapshot: &'a str,
+    manifest: &'a str,
+    menu_id: &'a str,
+    cost: u64,
+}
+
+#[derive(Clone, Copy)]
+struct Receipt<'a> {
+    snapshot: &'a str,
+    manifest: &'a str,
+    menu_id: &'a str,
+    charged: u64,
+    value: i64,
+}
+
+fn admit(grant: &Grant, budget: u64, receipt: Option<Receipt>) -> Option<bool> {
+    let receipt = receipt?;
+    if receipt.snapshot != grant.snapshot
+        || receipt.manifest != grant.manifest
+        || receipt.menu_id != grant.menu_id
+        || receipt.charged != grant.cost
+        || receipt.charged > budget
+    {
+        return None;
+    }
+    match receipt.value {
+        0 => Some(false),
+        1 => Some(true),
+        _ => None,
+    }
+}
+```
+
+```python
+import json
+import sys
+from pathlib import Path
+
+base, corpus, rust = map(Path, sys.argv[1:4])
+sys.path.insert(0, str(base / "code" / "operations"))
+from swarm import domain
+
+case = next(row for line in corpus.read_text(encoding="utf-8").splitlines()
+            if (row := json.loads(line))["label"] == "allocation/H1/clean/49")
+instance, files = case["case"], case["files"]
+menu = {check["id"]: check for check in instance["checks"]}
+assert domain.local_green(instance, files)
+result = json.loads(rust.read_text(encoding="utf-8-sig"))
+truth_table = {tuple(sorted(row["state"].items())): row for row in result["truth_table"]}
+rows = []
+for state in domain.hypotheses(instance):
+    known = truth_table[tuple(sorted(state.items()))]
+    target = domain.verdict(instance, files, state)
+    responses = {name: domain.outcome(instance, check, files, state) for name, check in menu.items()}
+    assert target == known["target"] and (responses["K03"] == "pass") == bool(known["k03"])
+    for name, value in responses.items():
+        if menu[name]["kind"] == "measure":
+            normalized = int(value)
+        else:
+            assert value in ("yes", "no", "pass", "fail")
+            normalized = int(value in ("yes", "pass"))
+        assert normalized == known["responses"][name]
+    rows.append((target, responses))
+assert len(rows) == len(truth_table) == 27
+for check in result["menu"]:
+    name = check["check"]
+    collisions = sum(first[name] == second[name] for p, first in rows for q, second in rows if not p and q)
+    assert collisions == check["mixed_pairs"] and check["cost"] == menu[name]["cost"]
+print(json.dumps({"pinned_world_rows":len(rows),"pinned_menu_rows":len(menu),"observation_comparisons": len(menu)*len(rows)}))
+```
+
+</details>
+
+### Authenticated process observations for the allocation task
+
+[read] The pinned Woland process gate checks an expected task, run, action, candidate, checker, source, command and executable. It binds signed evidence to the process record and checks the recorded output bytes against their digests. The pinned EIS verifier admits the signature against the supplied key policy and time window. The gate treats direct child exit zero as successful process completion and records a separate diagnostic witness with no authority effect. [Expected process bindings](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/process_observation.rs#L139) [Attestation verification](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_epistemic_immune_system/src/authenticated.rs#L353) [Process witness](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/process_observation.rs#L249)
+
+[ran] For the same frozen allocation task, a scratch observer launched the pinned LGGR gateway in a fresh direct child for each admitted world. Each run read `K03` for four units and confirmed that the gateway refused a repeated read without further charge. The observer hashed the actual frozen file map, checker sources and executable, captured the streams and signed the record under a public fixture key. The pinned Rust `PFP-15-JEREMY` gate claimed process completion on all 27 exact runs. A separate adapter decoded the hash-bound stdout and matched all 27 target verdicts. In particular, 15 child processes exited zero while emitting a correctly decoded task-level rejection. [Pinned gateway](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L24) [Prior mathematical correspondence](#a-bound-verdict-for-one-lggr-allocation-task) [Receipt](evidence/woland_signed_allocation/receipt.json)
+
+[ran] The gate refused modified output with the original signature, a different candidate, a different action, a signature from a different key and an expired statement, for 135 refusals. Another 27 actual checker processes deliberately inverted their output. The exact-command binding refused those 27 records. When the host instead expected the explicitly faulty command, its signed process observations passed all 27 checks and the same decoder returned all 27 wrong target verdicts. The check evaluated the exact captured bytes through the pinned Woland and EIS modules. The fixture provided the observer, policy, clock input and process environment. No production policy or isolation was exercised. [Receipt](evidence/woland_signed_allocation/receipt.json)
+
+[inferred] Use authenticated captured stdout as the observed value only after its semantic checker and decoder have been checked for the task. For this example, the current bound `K03` observation and the earlier adequacy proof supply different premises of the verdict correspondence. Production still needs the configured observer, scoped key policy, real grant and a host route that consumes the decoded result. [Pinned process scope](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/process_observation.rs#L249)
+
+The receipt identifies the prior native scratch package and its source manifest. Place the Rust listing at `src/bin/signed_allocation.rs` there, export the three pinned LGGR source files under their original paths, and decompress the registered development corpus. Build the native binary offline and pass the Python interpreter, child listing, LGGR export directory, corpus and prior Rust result JSON as five positional arguments. The prior Rust result is the `results` object in the allocation receipt.
+
+<details>
+<summary>Scratch observation replay source</summary>
+
+```rust
+#![allow(dead_code)]
+extern crate self as omega_epistemic_immune_system;
+extern crate self as omega_symbol_game_runtime;
+extern crate self as omega_types;
+#[path = "../../pinned/omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs"]
+mod admission;
+#[path = "../../pinned/omega_engine/crates_rs/omega_epistemic_immune_system/src/authenticated.rs"]
+mod authenticated;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/evidence.rs"]
+mod evidence;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/evidence_parse.rs"]
+mod evidence_parse;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/exact.rs"]
+mod exact;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/intergates.rs"]
+mod intergates;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/jcs.rs"]
+mod jcs;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/labeled.rs"]
+mod labeled;
+#[path = "../../pinned/omega_engine/crates_rs/omega_symbol_game_runtime/src/lean_verify.rs"]
+mod lean_verify;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/model_json.rs"]
+mod model_json;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs"]
+mod native_gate_summary;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/primary_gates.rs"]
+mod primary_gates;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/python_alnum_v1.rs"]
+mod python_alnum_v1;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/python_case_v1.rs"]
+mod python_case_v1;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/python_unicode.rs"]
+mod python_unicode;
+#[path = "../../pinned/omega_engine/crates_rs/omega_types/src/python_unicode_v1.rs"]
+mod python_unicode_v1;
+#[path = "../../pinned/omega_engine/crates_rs/omega_symbol_game_runtime/src/refusal.rs"]
+mod refusal;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/stage/exact.rs"]
+mod stage_exact;
+#[path = "../../pinned/omega_engine/crates_rs/omega_woland/src/wire_json.rs"]
+mod wire_json;
+include!("../eis_refusal.rs");
+mod stage {
+    pub mod exact {
+        pub use crate::stage_exact::*;
+    }
+    pub mod ports {
+        pub use crate::refusal::Refusal;
+    }
+    pub mod packets {
+        include!("../challenge_kinds.rs");
+    }
+}
+
+use authenticated::{
+    bytes_digest, Attestation, Binding, Purpose, SignedEvidence, TrustPolicy, TrustedKey,
+};
+use ed25519_dalek::{Signer, SigningKey};
+use serde::Deserialize;
+use serde_json::{json, Value};
+use std::{
+    collections::BTreeMap,
+    env, fs,
+    path::Path,
+    process::Command,
+    time::{SystemTime, UNIX_EPOCH},
+};
+
+const GATE_ID: &str = "PFP-15-JEREMY";
+const ISSUER: &str = "allocation-fixture-observer";
+const TRUST_DOMAIN: &str = "allocation-fixture-only";
+
+fn wall_ms() -> u64 {
+    SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .unwrap()
+        .as_millis()
+        .try_into()
+        .unwrap()
+}
+
+fn blob(value: &Value) -> Vec<u8> {
+    serde_json::to_vec(value).unwrap()
+}
+
+fn trust(key: &SigningKey, observer: &str, now: u64) -> TrustPolicy {
+    TrustPolicy {
+        schema_version: authenticated::POLICY_SCHEMA.into(),
+        trust_domain: TRUST_DOMAIN.into(),
+        keys: vec![TrustedKey {
+            issuer: ISSUER.into(),
+            key_id: "fixture-ed25519".into(),
+            public_key_hex: hex::encode(key.verifying_key().to_bytes()),
+            purposes: vec![Purpose::Observation],
+            scopes: vec![authenticated::HOST_PROCESS_SCOPE.into()],
+            not_before: now - 10,
+            not_after: now + 30,
+            max_lifetime_seconds: 20,
+            revoked: false,
+            observer_source_digest: Some(observer.into()),
+        }],
+    }
+}
+
+fn sign(
+    record: &Value,
+    policy: &TrustPolicy,
+    rule: &str,
+    key: &SigningKey,
+    now: u64,
+) -> SignedEvidence {
+    let raw = blob(record);
+    let subject = bytes_digest(&raw);
+    let context = blob(&json!([
+        record["run_id"],
+        record["task_id"],
+        record["action_id"],
+        record["source_digest"],
+        record["candidate_sha256"],
+        record["checker_id"],
+        record["requested_argv"],
+        record["checker_source_paths"],
+        record["artifacts"]
+    ]));
+    let observed = blob(&json!({
+        "schema_version":"omega.eis.observed-evidence.v1", "observer_id":ISSUER, "run_id":record["run_id"],
+        "subject_digest":subject, "source_digest":record["observer_source_digest"],
+        "outcome":authenticated::PROCESS_OBSERVED
+    }));
+    let mut attestation = Attestation {
+        schema_version: authenticated::SCHEMA.into(),
+        trust_domain: policy.trust_domain.clone(),
+        purpose: Purpose::Observation,
+        issuer: ISSUER.into(),
+        key_id: "fixture-ed25519".into(),
+        event_id: record["action_id"].as_str().unwrap().into(),
+        binding: Binding {
+            spec_id: GATE_ID.into(),
+            scope: authenticated::HOST_PROCESS_SCOPE.into(),
+            rule_digest: rule.into(),
+            source_digest: record["source_digest"].as_str().unwrap().into(),
+            subject_digest: subject,
+            context_digest: bytes_digest(&context),
+        },
+        issued_at: now,
+        expires_at: now + 10,
+        outcome: authenticated::PROCESS_OBSERVED.into(),
+        previous_event: None,
+        evidence_digest: bytes_digest(&observed),
+        signature_hex: String::new(),
+    };
+    attestation.signature_hex =
+        hex::encode(key.sign(&attestation.signing_bytes().unwrap()).to_bytes());
+    SignedEvidence {
+        attestation,
+        evidence_hex: hex::encode(observed),
+    }
+}
+
+fn evaluate(
+    record: &Value,
+    expected: &Value,
+    policy: &TrustPolicy,
+    signed: &SignedEvidence,
+    now: u64,
+) -> Value {
+    primary_gates::evaluate(
+        GATE_ID,
+        &json!({
+            "process_profile": authenticated::HOST_PROCESS_SCOPE,
+            "process_observation": {"record_hex":hex::encode(blob(record)),"signed":signed},
+            "process_expected":expected, "process_trust_policy":policy, "now":now
+        }),
+        &[],
+    )
+    .unwrap()
+}
+
+struct ChildCommand {
+    executable: String,
+    executable_sha: String,
+    script: String,
+    path_bindings: Vec<(String, String)>,
+    observer: String,
+    candidate: String,
+    export: String,
+    corpus: String,
+}
+
+impl ChildCommand {
+    fn run(&self, ordinal: usize, mode: &str) -> (Value, Value) {
+        let render = |kind: &str| format!("allocation-local-{ordinal}-{kind}-{mode}");
+        let argv = vec![
+            self.executable.clone(),
+            "-I".into(),
+            "-B".into(),
+            self.script.clone(),
+            self.export.clone(),
+            self.corpus.clone(),
+            ordinal.to_string(),
+            mode.into(),
+        ];
+        let expected = json!({
+            "run_id":render("run"),"task_id":"allocation/H1/clean/49","action_id":render("read"),
+            "source_digest":bytes_digest(&blob(&json!(self.path_bindings))),
+            "candidate_sha256":self.candidate,"checker_id":"K03",
+            "requested_argv":argv,"argv":argv,
+            "executable_path":self.executable,"executable_sha256":self.executable_sha,
+            "checker_source_paths":self.path_bindings,"artifacts":[],
+            "observer_source_digest":self.observer
+        });
+        let mut child = Command::new(&self.executable);
+        child.env_clear().args(&argv[1..]);
+        for name in ["SystemRoot", "WINDIR"] {
+            if let Some(value) = env::var_os(name) {
+                child.env(name, value);
+            }
+        }
+        let started = wall_ms();
+        let output = child.output().unwrap();
+        let completed = wall_ms();
+        assert!(
+            output.status.success(),
+            "{}",
+            String::from_utf8_lossy(&output.stderr)
+        );
+        assert!(output.stderr.is_empty());
+        let mut record = expected.clone();
+        record.as_object_mut().unwrap().extend(json!({
+            "schema_version":authenticated::HOST_PROCESS_SCOPE, "authority_effect":"None",
+            "stdout_hex":hex::encode(&output.stdout),"stdout_sha256":bytes_digest(&output.stdout),
+            "stderr_hex":hex::encode(&output.stderr),"stderr_sha256":bytes_digest(&output.stderr),
+            "exit_code":0,"direct_child_completed":true,"shell":false,
+            "started_at_ms":started,"completed_at_ms":completed
+        }).as_object().unwrap().clone());
+        (record, expected)
+    }
+}
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct Reply {
+    check: String,
+    charged: u64,
+    answer: String,
+}
+
+fn decode(record: &Value, process_gate: &Value) -> Option<bool> {
+    let raw = hex::decode(record["stdout_hex"].as_str()?).ok()?;
+    if process_gate["status"] != "PASS"
+        || process_gate["witness"]["stdout_sha256"] != bytes_digest(&raw)
+    {
+        return None;
+    }
+    let reply: Reply = serde_json::from_slice(&raw).ok()?;
+    if reply.check != "K03" || reply.charged != 4 {
+        return None;
+    }
+    match reply.answer.as_str() {
+        "pass" => Some(true),
+        "fail" => Some(false),
+        _ => None,
+    }
+}
+
+fn main() {
+    let args: Vec<_> = env::args().skip(1).collect();
+    let [exe, script, export, corpus, baseline] = args.as_slice() else {
+        panic!("expected five inputs");
+    };
+    let prior: Value = serde_json::from_slice(&fs::read(baseline).unwrap()).unwrap();
+    let corpus_bytes = fs::read(corpus).unwrap();
+    let fixture = std::str::from_utf8(&corpus_bytes)
+        .unwrap()
+        .lines()
+        .map(|line| serde_json::from_str::<Value>(line).unwrap())
+        .find(|row| row["label"] == "allocation/H1/clean/49")
+        .unwrap();
+    assert_eq!(
+        bytes_digest(&blob(&fixture["files"])),
+        format!(
+            "sha256:{}",
+            prior["candidate_manifest_sha256"].as_str().unwrap()
+        )
+    );
+
+    let mut paths: Vec<_> = [
+        script.clone(),
+        Path::new(export)
+            .join("code/operations/swarm/domain.py")
+            .to_string_lossy()
+            .into_owned(),
+        Path::new(export)
+            .join("code/operations/swarm/evidence_access.py")
+            .to_string_lossy()
+            .into_owned(),
+        Path::new(export)
+            .join("code/operations/swarm/__init__.py")
+            .to_string_lossy()
+            .into_owned(),
+        corpus.clone(),
+    ]
+    .into_iter()
+    .map(|p| {
+        let hash = bytes_digest(&fs::read(&p).unwrap());
+        (p, hash)
+    })
+    .collect();
+    paths.sort();
+    let binding = ChildCommand {
+        executable: exe.clone(),
+        executable_sha: bytes_digest(&fs::read(exe).unwrap()),
+        script: script.clone(),
+        path_bindings: paths,
+        observer: bytes_digest(include_bytes!("signed_allocation.rs")),
+        candidate: format!(
+            "sha256:{}",
+            prior["candidate_manifest_sha256"].as_str().unwrap()
+        ),
+        export: export.clone(),
+        corpus: corpus.clone(),
+    };
+    let desc = primary_gates::describe();
+    let rule = desc["gates"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|g| g["gate_id"] == GATE_ID)
+        .unwrap()["specification_sha256"]
+        .as_str()
+        .unwrap();
+    let fixture_key = SigningKey::from_bytes(&[19; 32]);
+    let other_key = SigningKey::from_bytes(&[23; 32]);
+    let truth = prior["truth_table"].as_array().unwrap();
+    let mut controls = BTreeMap::new();
+    let mut results = Vec::new();
+    for (ordinal, row) in truth.iter().enumerate() {
+        let target = row["target"].as_bool().unwrap();
+        let (record, expected) = binding.run(ordinal, "exact");
+        let now = wall_ms() / 1000;
+        let policy = trust(&fixture_key, &binding.observer, now);
+        let signed = sign(&record, &policy, rule, &fixture_key, now);
+        let good = evaluate(&record, &expected, &policy, &signed, now);
+        assert_eq!(good["status"], "PASS", "{good}");
+        assert_eq!(decode(&record, &good), Some(target));
+        assert_eq!(good["authority_effect"], "None");
+        assert_eq!(good["witness"]["sandbox_verified"], false);
+
+        let mut changed = record.clone();
+        let altered =
+            blob(&json!({"check":"K03","charged":4,"answer":if target {"fail"} else {"pass"}}));
+        changed["stdout_hex"] = json!(hex::encode(&altered));
+        changed["stdout_sha256"] = json!(bytes_digest(&altered));
+        let mut stale = expected.clone();
+        stale["candidate_sha256"] = json!(bytes_digest(b"other candidate"));
+        let mut next_action = expected.clone();
+        next_action["action_id"] = json!(format!("other action {ordinal}"));
+        let untrusted = sign(&record, &policy, rule, &other_key, now);
+        for (name, verdict, refusal) in [
+            (
+                "changed_output",
+                evaluate(&changed, &expected, &policy, &signed, now),
+                "PROCESS_OBSERVATION_BINDING_MISMATCH",
+            ),
+            (
+                "stale_candidate",
+                evaluate(&record, &stale, &policy, &signed, now),
+                "PROCESS_OBSERVATION_BINDING_MISMATCH",
+            ),
+            (
+                "other_action",
+                evaluate(&record, &next_action, &policy, &signed, now),
+                "PROCESS_OBSERVATION_BINDING_MISMATCH",
+            ),
+            (
+                "wrong_signer",
+                evaluate(&record, &expected, &policy, &untrusted, now),
+                "EIS_AUTH_BAD_SIGNATURE",
+            ),
+            (
+                "expired_statement",
+                evaluate(&record, &expected, &policy, &signed, now + 10),
+                "EIS_AUTH_EXPIRED_OR_FUTURE",
+            ),
+        ] {
+            assert_eq!(verdict["status"], "REFUSE", "{name}: {verdict}");
+            assert_eq!(verdict["refusal_code"], refusal, "{name}: {verdict}");
+            *controls.entry(name).or_insert(0) += 1;
+        }
+
+        let (faulty_record, faulty_expected) = binding.run(ordinal, "flipped-control");
+        let now = wall_ms() / 1000;
+        let policy = trust(&fixture_key, &binding.observer, now);
+        let signed = sign(&faulty_record, &policy, rule, &fixture_key, now);
+        assert_eq!(
+            evaluate(&faulty_record, &expected, &policy, &signed, now)["status"],
+            "REFUSE"
+        );
+        let allowed = evaluate(&faulty_record, &faulty_expected, &policy, &signed, now);
+        assert_eq!(allowed["status"], "PASS", "{allowed}");
+        assert_eq!(decode(&faulty_record, &allowed), Some(!target));
+        results.push(json!({"world":row["state"],"expected":target,
+                            "signed_exact":decode(&record,&good),"signed_faulty":decode(&faulty_record,&allowed)}));
+    }
+    assert_eq!(results.len(), 27);
+    println!(
+        "{}",
+        json!({
+            "cases":results, "controls":controls, "faulty_command_refused_under_exact_binding":true,
+            "executable_sha256":binding.executable_sha, "observer_source_sha256":binding.observer,
+            "native_gate_specification_sha256":rule
+        })
+    );
+}
+```
+
+```python
+from copy import deepcopy
+import json
+from pathlib import Path
+import sys
+
+export, corpus, index, mode = sys.argv[1:]
+sys.path.insert(0, str(Path(export) / "code" / "operations"))
+from swarm.domain import hypotheses
+from swarm.evidence_access import Denied, Gateway
+
+row = next(row for line in Path(corpus).read_text(encoding="utf-8").splitlines()
+           if (row := json.loads(line))["label"] == "allocation/H1/clean/49")
+case = deepcopy(row["case"])
+case["truth"] = hypotheses(case)[int(index)]
+gateway = Gateway(case, row["files"], 4)
+answer = gateway.run("K03")
+assert answer in ("pass", "fail")
+try:
+    gateway.run("K03")
+except Denied:
+    pass
+else:
+    raise AssertionError("duplicate read charged")
+assert gateway.spent == 4 and len(gateway.log) == 1
+if mode == "flipped-control":
+    answer = "fail" if answer == "pass" else "pass"
+else:
+    assert mode == "exact"
+print(json.dumps({"check": "K03", "charged": gateway.spent, "answer": answer}, separators=(",", ":")))
+```
+
+</details>
+
+### Woland verdicts for the two allocation checker conventions
+
+[read] The pinned Woland host stores the acceptance command’s exit status in the task check and separately stores digests and captured streams. The verdict selects the newest eligible replayed recheck, compares acceptance and final candidate bindings, then maps exit zero to `CHECK_PASSED` and any nonzero exit to `CHECK_FAILED`. [Host task-check construction](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_intelligence_host.py#L370) [Verdict rule](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L160)
+
+[ran] The pinned v3 coordinator reached a current recheck using scripted role replies and the three actual frozen candidate files. For each of the 27 admitted allocation worlds, the actual host ran the pinned LGGR `K03` gateway under two bound commands. Both emitted identical four-unit read JSON. The process-status command returned exit zero after producing any valid answer. It produced 27 host passes, including 15 false passes relative to the task target. The decision-status command encoded the same answer as the exit status and produced 12 passes and 15 failures, with exact target agreement in all 27 worlds. A separate command failure with exit two and no stdout also produced `CHECK_FAILED`. [Finite task correspondence](#a-bound-verdict-for-one-lggr-allocation-task) [Host-verdict receipt](evidence/woland_allocation_host_verdict/receipt.json)
+
+[ran] Before each check, the run reported an open residual. The host bound the checker implementation and command, verified the candidate bytes, captured the process, and recorded one episode. Repeating the same pending action returned the retained observation in all 55 cases without another checker launch. This used the stock Python v3 host route and its unsigned capture. The prior [signed process replay](#authenticated-process-observations-for-the-allocation-task) exercised the pinned Rust process gate separately. [Durable episode claim](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_intelligence_host.py#L1269)
+
+[inferred] A benchmark scorer needs the checker’s semantic contract and a distinct execution-error channel. The stock verdict accepts a bound exit code. That rule alone can record a false task pass for a checker that uses zero to mean successful measurement, or report task failure after an execution error. The task-specific result supports an explicit decoder or a checker with an audited decision-status contract. Production v4 integration and benchmark isolation remain open.
+
+[ran] Python 3.13.11 ran the pinned module loader and the scratch commands with no provider calls. Execute the driver from the earlier pinned Woland loader directory with the gateway listing saved as `gateway_child.py` in scratch. It takes scratch, the pinned LGGR export, the decompressed development corpus and the previous Rust result JSON as arguments. The first run reached the final assertions but failed at Windows scratch cleanup because a ledger read connection stayed open. Closing the connection before cleanup resolved the retry. The receipt retains source blobs, script hashes and the checked per-world outcomes.
+
+<details>
+<summary>Scratch command and coordinator with pinned module loader</summary>
+
+```python
+from copy import deepcopy
+import json
+from pathlib import Path
+import sys
+
+export, corpus, snapshot, index, mode = sys.argv[1:]
+sys.path.insert(0, str(Path(export) / "code" / "operations"))
+from swarm.domain import hypotheses
+from swarm.evidence_access import Denied, Gateway
+
+if mode == "execution-error":
+    sys.exit(2)
+row = next(row for line in Path(corpus).read_text(encoding="utf-8").splitlines()
+           if (row := json.loads(line))["label"] == "allocation/H1/clean/49")
+case = deepcopy(row["case"])
+case["truth"] = hypotheses(case)[int(index)]
+files = {name: (Path(snapshot) / name).read_bytes().decode("utf-8") for name in row["files"]}
+assert files == row["files"]
+gateway = Gateway(case, files, 4)
+answer = gateway.run("K03")
+assert answer in ("pass", "fail")
+try:
+    gateway.run("K03")
+except Denied:
+    pass
+else:
+    raise AssertionError("duplicate read charged")
+assert gateway.spent == 4 and len(gateway.log) == 1
+assert mode in ("process-status", "decision-status")
+print(json.dumps({"check": "K03", "charged": gateway.spent, "answer": answer},
+                 separators=(",", ":")))
+if mode == "decision-status":
+    sys.exit(0 if answer == "pass" else 1)
+```
+
+```python
+from contextlib import closing
+import hashlib
+import json
+from pathlib import Path
+import sqlite3
+import sys
+from tempfile import TemporaryDirectory
+
+scratch, export, corpus, baseline = (Path(arg).resolve() for arg in sys.argv[1:])
+sys.path.insert(0, str(Path.cwd()))
+import replay as pinned
+from omega_engine_woland.infrastructure.teamwork_intelligence_host import (
+    bind_acceptance, bind_episode_admission, execute_host_action,
+)
+from omega_engine_woland.infrastructure.teamwork_retinue import create_teamwork_run
+from omega_engine_woland.tests.teamwork_support import advance_until
+from omega_engine_woland.use_cases.teamwork import next_action, observe
+
+fixture = next(item for line in corpus.read_text(encoding="utf-8").splitlines()
+               if (item := json.loads(line))["label"] == "allocation/H1/clean/49")
+prior = json.loads(baseline.read_text(encoding="utf-8-sig"))
+script = scratch / "gateway_child.py"
+sources = (
+    script, corpus,
+    *(export / "code" / "operations" / "swarm" / path for path in
+      ("__init__.py", "domain.py", "evidence_access.py")),
+)
+spawned = []
+def observe_child(event, args):
+    if event == "subprocess.Popen" and str(script) in args[1]:
+        spawned.append("local-gateway")
+sys.addaudithook(observe_child)
+
+def attempt(directory, manifest, index, mode):
+    command = (sys.executable, "-I", "-B", str(script), str(export), str(corpus),
+               str(directory), str(index), mode)
+    acceptance = bind_acceptance("lggr-allocation.k03", command, source_paths=sources)
+    run = create_teamwork_run("Check the frozen allocation fixture", historical_v3=True,
+        acceptance_check=acceptance, run_id=f"allocation-{index}-{mode}",
+        max_actions=100, max_repairs=0)
+    ledger = directory / f"episodes-{index}-{mode}.sqlite"
+    run = run.model_copy(update={"episode_binding":bind_episode_admission(run, ledger)})
+    run = advance_until(run, kind="recheck", artifacts=manifest)
+    action = next_action(run)
+    assert action.kind == "recheck" and action.artifacts == manifest
+    initial = run.verdict_record
+    assert initial["verdict"] == "OPEN_RESIDUAL" and initial["reason"] == "NO_HOST_CHECK_ON_RECORD"
+    before = len(spawned)
+    actual = execute_host_action(run, action)
+    assert actual.check is not None and not actual.blocked, (actual.summary,actual.metadata)
+    assert len(spawned) == before + 1
+    cached = execute_host_action(run, action)
+    assert len(spawned) == before + 1 and actual == cached
+    with closing(sqlite3.connect(ledger)) as database:
+        assert database.execute("SELECT COUNT(*) FROM episodes").fetchone()[0] == 1
+    finished = observe(run, actual)
+    verdict = finished.verdict_record
+    assert verdict["decided_by"] == "host_check" and verdict["authority_effect"] == "None"
+    assert verdict["check_action_id"] == action.action_id
+    assert verdict["artifacts_sha256"] == verdict["final_artifacts_sha256"]
+    capture = actual.metadata["checker_capture"]
+    assert capture["authenticated"] is False
+    stdout, stderr = bytes.fromhex(capture["stdout_hex"]), bytes.fromhex(capture["stderr_hex"])
+    assert hashlib.sha256(stdout + b"\n--- stderr ---\n" + stderr).hexdigest() == verdict["output_sha256"]
+    assert verdict["exit_status"] == capture["exit_code"] == actual.check.exit_status
+    return {"exit":verdict["exit_status"],"verdict":verdict["verdict"],
+           "output":json.loads(stdout) if stdout else None,
+           "output_sha256":verdict["output_sha256"],"ledger_reused_without_dispatch":True}
+
+with TemporaryDirectory(dir=scratch) as td:
+    directory = Path(td)
+    manifest = {}
+    for relative, contents in fixture["files"].items():
+        file = directory / relative
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_bytes(contents.encode())
+        manifest[str(file)] = hashlib.sha256(file.read_bytes()).hexdigest()
+    rows = []
+    for index, case in enumerate(prior["truth_table"]):
+        process = attempt(directory, manifest, index, "process-status")
+        decision = attempt(directory, manifest, index, "decision-status")
+        target = case["target"]
+        assert process["verdict"] == "CHECK_PASSED" and process["exit"] == 0
+        assert decision["verdict"] == ("CHECK_PASSED" if target else "CHECK_FAILED")
+        assert process["output"] == decision["output"] == {
+            "check":"K03","charged":4,"answer":"pass" if target else "fail"
+        }
+        assert process["output_sha256"] == decision["output_sha256"]
+        rows.append({"state":case["state"],"target":target,"process_status":process,"decision_status":decision})
+    error = attempt(directory, manifest, 0, "execution-error")
+    assert error["exit"] == 2 and error["output"] is None and error["verdict"] == "CHECK_FAILED"
+assert len(spawned) == 55
+out = {"worlds":len(rows),"runs":len(spawned),"cached_reads":len(spawned),
+       "process_status_false_passes":sum(not row["target"] for row in rows),
+       "decision_status_disagreements":0,"execution_error_control":error,
+       "cases":rows,"source_blobs":pinned.read_files}
+(scratch / "result.json").write_text(json.dumps(out, indent=2)+"\n", encoding="utf-8")
+print(json.dumps({k:v for k,v in out.items() if k not in ("cases","source_blobs")},indent=2))
+```
+
+</details>
 
 ### H1 solve ceiling and historical headroom
 
@@ -3927,6 +5825,26 @@ fn main() {
 
 </details>
 
+### LGGR three-arm delivery and grading replay
+
+[ran] Three Rust fixture subprocesses each received the same public projection for 120 H1 and 160 H2 development worlds. Each of the 840 assigned slots bound its arm, run ID and public packet digest. Deliveries contained a proposed verdict or explicit no-delivery, plus a separate accept claim. The parent closed all three processes, froze the ordered deliveries, then recomputed each target host-side. The Rust checker matched the stored and freshly replayed pinned LGGR target in all 280 worlds. It also checked the hidden-domain criterion for every mismatch. [Rust replay](https://github.com/dbccpage/omega_codex/blob/22857b8cd950b7a588b7d60a017150d001a20cfe/code/rust/checks/checks_g09/src/bin/replay_lggr_arm_freeze.rs) · [Development corpus](evidence/lggr_arm_freeze/development_snapshots.jsonl.gz) · [Run receipt](evidence/lggr_arm_freeze/receipt.json) · [Pinned LGGR grader](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L12)
+
+[ran] All 840 packets omitted the private sentinel, all 280 projections were invariant under replacing four private fields with the sentinel, and an intentionally exposed sentinel was detected. The parent supplied a sentinel environment variable that was absent from each cleared child environment. The scorer required one trusted grade per assigned run and verified the freeze and delivery digests on every grade. Fourteen mutations were refused, including candidate or claim substitutions, grade reuse and altered public-packet bindings. Each arm had 224 submitted verdicts and 56 explicit no-deliveries. Correct unclaimed verdicts counted as correct, and a claimed accept with a non-accept target counted as false accept.
+
+[read] The archived gzip expands to the exact selected JSONL previously generated in the [development cohort preflight](#lggr-development-cohort-preflight). [ran] This replay rechecked all eight exported API and generator files against the pinned Git blobs before using the reference. Rust ran with no model or provider calls. [inferred] The three scripted arms exercise the host scorer with fixed verdict patterns. The four-unit budget and menu are transmitted as public data, and this replay issues no reads. The child working directory and cleared environment exercise only the stated transport conditions. Production adapters, gateway integration, OS filesystem and network isolation, private evaluation cohorts and H3 grading remain open.
+
+To replay from the repository root, expand the registered gzip into a scratch file and use an empty scratch directory. The Rust checker verifies the uncompressed SHA-256 before reading any rows. Compare its JSON output with the [run receipt](evidence/lggr_arm_freeze/receipt.json).
+
+```powershell
+$evidence = 'dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze'
+$scratch = Join-Path ([System.IO.Path]::GetTempPath()) ('lggr-arm-freeze-' + [Guid]::NewGuid())
+$empty = New-Item -ItemType Directory -Path (Join-Path $scratch 'empty') -Force
+$corpus = Join-Path $scratch 'development.jsonl'
+node -e "const fs=require('node:fs'),z=require('node:zlib');fs.writeFileSync(process.argv[2],z.gunzipSync(fs.readFileSync(process.argv[1])))" "$evidence/development_snapshots.jsonl.gz" $corpus
+$env:OMEGA_ARCH_PRIVATE_SENTINEL = 'development-host-private-6aeb09bc'
+cargo run --offline --locked --manifest-path tools/lggr_arm_freeze/Cargo.toml -- $corpus $empty.FullName
+```
+
 ### Benchmark grader visibility and execution boundaries
 
 [read] The historical LGGR controller can request checks through workspace tooling. Its gateway prices each permitted check and refuses unknown, repeated or unaffordable requests without charging. The host verifies the frozen files separately. The RSI learn phase has a different disclosure rule. Its second-wave prompt sends local and global grading results and every v1 hidden value. The protocol specifies this disclosure. The host then starts fresh sessions with retained team memory. The generator reuses the seed and applies family-specific changes to build v2. The v2 grade comes after the final use wave. [Workspace permissions](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/tool_host.py#L43) [Check gateway](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L25) [Controller verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L366) [RSI learning protocol](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L155) [V1 disclosure](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L479) [V2 generator](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L234) [V2 verification](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/runner.py#L507)
@@ -4152,13 +6070,89 @@ print(json.dumps(report,indent=2))
 
 </details>
 
+### Woland cost admission and accounting
+
+[read] The 4,000,000 micro-USD stock Anthropic allowance limits the configured run. The gateway compares recorded spend plus the next reservation to the configured limit and then to its 80-percent milestone. At the maximum allowance the second check uses 3,200,000. Both comparisons occur before dispatch. The reservation uses payload bytes plus framing and an output bound. [ran] At recorded spend 3,190,000, a 10,000 reserve reaches the milestone exactly and a 10,002 reserve fails the milestone. Equal tariff spend and equal nominal ceilings can therefore accompany different permission to make the next call. [Factory ceiling](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L244) [Reservation](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L685) [Predispatch checks](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L710) [Arithmetic receipt](evidence/woland_cost_accounting/receipt.json)
+
+[read] The pinned Anthropic rater requires valid standard input and output usage and refuses any nonzero cache read, cache creation or listed server tool count. Its settled record carries rated micro-USD and leaves actual cost empty. [ran] The morning review’s aggregate token profile gives 3,660,000 micro-USD for uncached input and output and 3,600,000 for cache reads, for 7,260,000 before other classes. Any reply contributing positive cache-read tokens lies outside the pinned stock rater’s domain. The pilot profile cannot validate the pinned path’s rated accounting. [Standard usage rating](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L201) [Rated and actual fields](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L864) [Quoted profile arithmetic](evidence/woland_cost_accounting/receipt.json)
+
+[ran] Eleven existing tests passed with canned replies and source verified at the review pin. An independent read of eight scratch SQLite ledgers reproduced the rating and matched the retained wire digests wherever a wire existed. A standard reply, recovered reply, and malformed or misbound PFP reply each recorded a 52 micro-USD rating with actual charge absent. The one-cache-token and missing-input cases each held the 5,186 micro-USD reservation, recorded no rating, and blocked a later attempt. The timeout retained the same reservation without a wire. Its action claim was outcome_unknown while the attempt row was reserved. Retrying recovery of a settled action did not send a second provider request or create an additional attempt row. [Standard and recovered cases](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L83) [Held and blocked cases](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L117) [Rejected but rated answers](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L129) [Ledger observations](evidence/woland_cost_accounting/receipt.json)
+
+[inferred] Keep 8,000,000 as the proposed per-task outcome ceiling. A stock-arm design needs a common operational allowance within the stock configuration range and must record the per-arm dispatch rules, including the 80-percent milestone. Freeze the tariff, usage classes and rounding step used for the shared cost metric. Count attempts linked to the assigned task, including rejected replies and retries across any session continuation. Record ratings, held estimates and billed charges separately. A cached or otherwise unrated attempt leaves the shared cost guard unresolved unless a declared common meter supplies the missing observation. A billed guard requires billing evidence linked to the same attempts. Report which costs are included before making a comparison with the pilot. [Cost and checker boundaries](#benchmark-adapter-cost-and-checker-boundaries)
+
+<details>
+<summary>Offline replay commands and arithmetic</summary>
+
+[ran] Python 3.13.11 with pytest 9.1.1 ran the pinned test module with only the selected synthetic cases. Build the source closure from the 183 Git blobs in the receipt, use a scratch-only basetemp, and give the interpreter access to the isolated source and third-party dependencies. Run with -B, -S, disabled plugin autoload, no conftest and no cacheprovider. The first checkout run imported one changed FFI file. The recorded run used the Git-pinned version. Windows sandbox permissions blocked the interpreter launch and scratch-ledger access in the default context. These commands completed with the local execution approval. The read-only Node v25.3.0 SQLite check matched the closed ledger keys, retained wire length and hash and project module hashes. Neither the tests nor that read used a provider. [Commands and source bindings](evidence/woland_cost_accounting/receipt.json)
+
+[ran] Compile this listing with `rustc --edition=2021 --test -C debuginfo=0 arithmetic.rs -o arithmetic.exe` and run the test binary. Rust 1.99.0 exited zero with three tests. The threshold fixture transcribes the two arithmetic guards. The runtime state and refusal fixtures come from the original tests above.
+
+```rust
+#[derive(Debug, PartialEq)]
+enum BudgetGate {
+    Allow,
+    EstimatedBudgetExceeded,
+    FuzzyBudgetMilestoneReached,
+}
+
+fn estimated_gate(limit: u128, spent: u128, reserve: u128) -> BudgetGate {
+    let proposed = spent + reserve;
+    if proposed > limit {
+        return BudgetGate::EstimatedBudgetExceeded;
+    }
+    if proposed > limit * 80 / 100 {
+        return BudgetGate::FuzzyBudgetMilestoneReached;
+    }
+    BudgetGate::Allow
+}
+
+// The quoted USD per million input and output tokens equal integer
+// micro-USD per token. Cache reads use one fifth of a micro-USD per token.
+fn prior_profile_tenths(input: u128, output: u128, cache_reads: u128) -> u128 {
+    40 * input + 200 * output + 2 * cache_reads
+}
+
+#[test]
+fn prior_profile_uses_a_token_class_the_pinned_rater_refuses() {
+    let uncached = prior_profile_tenths(500_000, 83_000, 0);
+    let cached = prior_profile_tenths(500_000, 83_000, 18_000_000);
+    assert_eq!(uncached, 36_600_000);
+    assert_eq!(cached - uncached, 36_000_000);
+    assert_eq!(cached / 10, 7_260_000);
+}
+
+#[test]
+fn common_spend_does_not_determine_the_gate_result() {
+    let limit = 4_000_000;
+    let spent = 3_190_000;
+    assert_eq!(estimated_gate(limit, spent, 10_000), BudgetGate::Allow);
+    assert_eq!(estimated_gate(limit, spent, 10_002), BudgetGate::FuzzyBudgetMilestoneReached);
+    assert_eq!(estimated_gate(limit, spent, 810_000), BudgetGate::FuzzyBudgetMilestoneReached);
+    assert_eq!(estimated_gate(limit, spent, 810_002), BudgetGate::EstimatedBudgetExceeded);
+}
+
+#[test]
+fn rated_amounts_require_a_shared_rounding_convention() {
+    // Exact fixture tariff for claude-haiku-4-5-20251001 in the pinned test.
+    let rated = 12 + 5 * 8;
+    let reservation = 5_186;
+    assert_eq!(rated, 52);
+    assert_eq!(reservation - rated, 5_134);
+    let per_attempt_micro = [2_u128, 2_u128].iter().map(|x| x.div_ceil(10)).sum::<u128>();
+    let task_micro = [2_u128, 2_u128].iter().sum::<u128>().div_ceil(10);
+    assert_eq!((per_attempt_micro, task_micro), (2, 1));
+}
+```
+
+</details>
+
 ### Woland offline transport replay
 
 [ran] The pinned Woland v3 public executor processed canned Anthropic Messages bytes through the real PFP request preparation, reply admission and durable accounting gateway. The objective used the public projection of development case combined/H2/clean/17. One response passed immediately. A misbound first envelope required one retry and the corrected envelope passed. A different run ID on the ledger was refused before the injected sender saw a request. The synthetic tariff rated the immediate case at six micro-USD and the two-attempt case at twelve. The fixture used claude-haiku-5-5 and high effort, with no provider calls. [Public executor](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_remote.py#L137) [Reply admission](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork_pfp.py#L467) [Transport injection seam](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L42)
 
 [ran] The dummy private marker was absent from all three requests in the normal and repair fixtures. Deliberately putting it in the public objective made it appear in the positive control. [inferred] This covers the captured request text for these v3 actions. Actual process containment, tool outputs, inter-arm parity and final scoring require separate checks.
 
-[ran] The v4 plan reached operation-binding validation before its build action and returned HOST_BINARY_NOT_FOUND. The v3 replay reached the build action without that binding. [inferred] The v4 preflight must supply the matching native Symbol Game host and record its digest. Preserve its intake and gate decisions when substituting canned provider replies. The Claude Code comparison arms still require their own transport replay. [Native validation call](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/operad_binding.py#L100) [Deterministic intake](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_retinue.py#L168)
+[ran] The operation-bound plan reached validation before its build action and returned HOST_BINARY_NOT_FOUND. The unbound v3 replay reached the build action. The operation-bound fixture also constructed a v3 run because it did not supply a native gate binding. [inferred] The v4 preflight must supply the matching native Symbol Game host and record its digest. Preserve its intake and gate decisions when substituting canned provider replies. The Claude Code comparison arms still require their own transport replay. [Native validation call](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/operad_binding.py#L100) [Deterministic intake](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_retinue.py#L168)
 
 <details>
 <summary>Source-bound replay</summary>
@@ -4349,6 +6343,232 @@ if __name__=="__main__":
 [ran] Recomputed the exact multinomial acceptance probabilities for the primary sign test plus observed margin. With equal marginal planning rates against A and C, write p for either one-comparator pass probability. Without assuming dependence between comparisons, the joint primary pass probability lies between max(0, 2p − 1) and p. At the original alternatives, outward-rounded bounds are 6.19–53.10% for H1, 0–47.46% for H2 and 0–49.20% for H3. At the stronger alternatives above, they are 89.60–94.81%, 94.88–97.45% and 89.74–94.88%, respectively. These bounds cover the primary criterion alone. Adding guards or caps can lower the full endpoint probability.
 
 [inferred] Treat the zero-deterioration guards as observed finite-cohort gates under the current protocol. A population claim of noninferiority would need a specified margin, analysis unit and simultaneous decision rule for the relevant paired outcomes. To plan power for the full endpoint, use held-out data to estimate the joint A/B/C outcome distribution, including the guard metrics, and account for any family clustering. The direction test plus an observed effect margin tests the specified decision rule. Evidence for the population margin requires a confidence bound at that margin.
+
+### Woland operation validation and the v4 intake gate
+
+[read] Run schema is selected by the native gate binding. A bound retinue plan alone leaves a run on v3. The production v4 constructor binds the plan and native gates separately and schedules the native intake batch after Hella. [Run schema](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/run.py#L170) [v4 constructor](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_retinue.py#L111) [Intake transition](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L688)
+
+[ran] The actual v4 constructor with forge organization explicitly disabled admitted Hella's operation through the pinned Python operation validator and one-shot native FFI. The fixture executable called the pinned Rust `operad_runtime::execute` and `omega_operad_theory`, supplying the single-action runtime envelope and framed input digest. The next action was `host_native_gates`, kind `native_gates`, phase `native_intake`. The executable implemented only `workflow_graph` with command `operad`. The v4 gate batch remained pending. [Runtime action](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/port_host.rs#L142) [Rust validator](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_operads/src/operad_runtime.rs#L369) [Receipt](evidence/woland_native_intake/receipt.json)
+
+[ran] The operation-bound v3 fixture reached transport and replayed the normal, repair, wrong-scope and intentional exposure controls. The six observed valid native subprocess calls across both exercises carried no sentinel. The wrong input colour returned `BOUNDARY_MISMATCH`. A mutated input digest was refused by the pinned FFI with `HOST_INPUT_BINDING_MISMATCH`. The normal and one-repair scripted replies still rated six and twelve synthetic micro-USD. [FFI digest admission](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operating_system/adapters/rust_host/ffi.py#L716)
+
+[ran] Rust 1.99.0 built the scoped fixture offline and Python 3.13.11 ran the pinned adapters with canned transport bytes. Initial probe assumptions about the run schema, the refusal label and the next action were corrected before the passing run. The receipt binds 43 native source or routing files, 288 Python/resource files and the observed process transcripts. [inferred] The remaining boundary is the full native gate batch, which needs the pinned Symbol Game executable or an explicitly narrowed replay of its admitted gate predicates. Comparing production arms still requires the full host, the vendor request path, isolation checks and host scoring.
+
+For reproduction, run from the previous Woland scratch replay directory with its pinned module loader, prior `replay.py`, and the same public fixture. Export the native source manifest by Git blob into `native-operad-fixture/pinned`, stripping the `omega_engine/crates_rs/` prefix. Build the scratch package with `cargo build --offline --manifest-path native-operad-fixture/Cargo.toml` and invoke `python -I -B replay_native.py PATH_TO_FIXTURE_EXE`. The receipt records the tested lock and executable digests.
+
+<details>
+<summary>Scratch fixture source</summary>
+
+
+```toml
+[package]
+name = "woland_operad_fixture"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+members = ["pinned/omega_operad_theory"]
+
+[workspace.package]
+version = "0.1.0"
+license = "Apache-2.0"
+
+[dependencies]
+omega_operad_theory = { path = "pinned/omega_operad_theory" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+hex = "0.4"
+sha2 = "0.10"
+```
+
+```rust
+use serde_json::{json, Value};
+use std::{env, io, io::Read};
+use sha2::{Digest, Sha256};
+
+#[derive(Debug)]
+pub struct Refusal {
+    pub code: String,
+    pub message: String,
+}
+impl Refusal {
+    pub fn new(code: &str, message: impl Into<String>) -> Self {
+        Self { code: code.into(), message: format!("{code}: {}", message.into()) }
+    }
+}
+#[path = "../pinned/omega_operads/src/operad_runtime.rs"]
+mod operad_runtime;
+
+fn main() {
+    assert_eq!(env::args().skip(1).collect::<Vec<_>>(), ["invoke"]);
+    let mut input = String::new();
+    io::stdin().read_to_string(&mut input).unwrap();
+    let request: Value = serde_json::from_str(&input).unwrap();
+    assert_eq!(request["schema_version"], "omega.symbol-game.runtime-request.v1");
+    assert_eq!(request["action"], "workflow_graph");
+    assert_eq!(request["payload"]["command"], "operad");
+    let payload = serde_json::to_vec(&request["payload"]).unwrap();
+    let domain = b"omega.native.port-input.v1";
+    let mut hash = Sha256::new();
+    hash.update((domain.len() as u32).to_be_bytes());
+    hash.update(domain);
+    hash.update((payload.len() as u64).to_be_bytes());
+    hash.update(payload);
+    let mut digest = hex::encode(hash.finalize());
+    if env::var_os("WOLAND_FIXTURE_WRONG_DIGEST").is_some() {
+        digest = "0".repeat(64);
+    }
+    let (outcome, refusal) = match operad_runtime::execute(&request["payload"]) {
+        Ok(value) => (value, Value::Null),
+        Err(error) => (Value::Null, json!({"code":error.code,"message":error.message})),
+    };
+    println!("{}", json!({"schema_version":"omega.symbol-game.runtime-outcome.v1",
+        "action":"workflow_graph","success":true,"error":null,
+        "result":{"input_digest":digest,"outcome":outcome,"refusal":refusal},
+        "authority_effect":"None"}));
+}
+```
+
+```python
+from collections import Counter
+from pathlib import Path
+import hashlib
+import json
+import os
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import replay as pinned
+
+from omega_engine_operads.skill_operad.resolver import native_runtime
+from omega_engine_operating_system.adapters.rust_host.ffi import RustSymbolGameHost
+from omega_engine_operations.domain.rop.result import Err
+
+binary = Path(sys.argv[1]).resolve(strict=True)
+captures = []
+process_env = {k: os.environ[k] for k in ("SystemRoot", "WINDIR") if k in os.environ}
+variant = {}
+
+def capture(event):
+    request = json.loads(event["stdin_bytes"])
+    response = json.loads(event["stdout_bytes"])
+    assert event["exit_code"] == 0 and event["stderr_bytes"] == b""
+    wire = request["payload"]["wire"]
+    result = response["result"]
+    captures.append({
+        "operation": wire["op"],
+        "request_sha256": hashlib.sha256(event["stdin_bytes"]).hexdigest(),
+        "response_sha256": hashlib.sha256(event["stdout_bytes"]).hexdigest(),
+        "outcome": (result.get("outcome") or {}).get("status"),
+        "refusal": (result.get("refusal") or {}).get("code"),
+        "sentinel": pinned.MARKER.encode() in event["stdin_bytes"] + event["stdout_bytes"],
+    })
+
+def native_host():
+    return RustSymbolGameHost(binary, timeout_seconds=4.0, process_environ=process_env | variant,
+                              process_observer=capture, use_daemon=False)
+
+# Only the binary/transport factory changes. Keep the pinned Python verifier and term checker.
+native_runtime.RustSymbolGameHost = native_host
+
+from omega_engine_woland.infrastructure.teamwork_retinue import create_teamwork_run
+from omega_engine_woland.use_cases.teamwork import TeamworkBrief
+
+def check_v4_cut():
+    os.environ["OMEGA_SYMBOL_GAME_HOST"] = str(binary)
+    run = create_teamwork_run("Decode the frozen development fixture", executor="anthropic",
+        run_id="offline-v4-intake-cut", brief=TeamworkBrief(forge_organization=False, context_profile="bounded-v1"),
+        acceptance_check=pinned.bind_acceptance("offline.fixture", (sys.executable, "-c", "raise SystemExit(0)")))
+    assert run.schema_version == "omega.woland.teamwork.v4"
+    first = pinned.next_action(run)
+    assert first.role_id == "hella" and first.operation_required
+    run = pinned.observe(run, pinned.run_hella_check(first))
+    second = pinned.next_action(run)
+    assert second is not None and second.workflow_version == "omega.woland.teamwork.v4"
+    return {"run_schema":run.schema_version, "plan_schema":run.retinue_plan.schema_version,
+            "passed_role":first.role_id, "next_role":second.role_id,
+            "next_action_kind":second.kind, "next_phase":second.phase, "next_communication":second.communication}
+
+try:
+    from contextlib import redirect_stdout
+    from io import StringIO
+    previous_runs = StringIO()
+    with redirect_stdout(previous_runs):
+        pinned.main()
+    adapter_cases = {name.replace("v4-","operad-bound-v3-"):row
+                     for name,row in json.loads(previous_runs.getvalue()).items()}
+    assert len(adapter_cases) == 8
+    assert all(row["workflow"] == "omega.woland.teamwork.v3" for row in adapter_cases.values())
+    actual_v4_cut = check_v4_cut()
+    assert captures and all(row["outcome"] == "VALID" for row in captures)
+    previous = list(captures)
+    captures.clear()
+    case = next(iter(previous))
+    assert case["operation"].startswith("woland.")
+    from omega_engine_woland.infrastructure.operad_binding import operation_binding
+    binding = operation_binding("hella", "v4", deterministic=True)
+    bad = {"command":"operad", "inventory_json":json.dumps(binding["inventory"], sort_keys=True, separators=(",", ":")),
+           "wire":{"op":"woland.hella", "args":["WrongColour"]}}
+    result = native_host().invoke_runtime("workflow_graph", bad)
+    assert not isinstance(result, Err), result
+    refusal = result.value["result"]["refusal"]["code"]
+    assert refusal == "BOUNDARY_MISMATCH", refusal
+    variant["WOLAND_FIXTURE_WRONG_DIGEST"] = "1"
+    term = {"op":"woland.hella", "args":["State"]}
+    result = native_host().invoke_runtime("workflow_graph", bad | {"wire":term})
+    assert isinstance(result, Err) and result.error.code == "HOST_INPUT_BINDING_MISMATCH", result
+    summary = {
+        "native_subprocesses": len(previous),
+        "actual_v4_cut": actual_v4_cut,
+        "adapter_cases": adapter_cases,
+        "valid_operations": dict(sorted(Counter(row["operation"] for row in previous).items())),
+        "native_transcript_sha256": hashlib.sha256(json.dumps(previous, sort_keys=True, separators=(",", ":")).encode()).hexdigest(),
+        "native_private_markers": sum(row["sentinel"] for row in previous),
+        "bad_colour_refusal": refusal,
+        "bad_digest_refusal": result.error.code,
+        "native_binary_sha256": hashlib.sha256(binary.read_bytes()).hexdigest(),
+        "transport":"pinned Python one-shot v1 adapter with test-owned narrow native executable",
+    }
+    print(json.dumps(summary,indent=2))
+    Path("v4-native-events.json").write_text(json.dumps(previous+captures, indent=2), encoding="utf-8")
+finally:
+    Path("v4-modules-read.json").write_text(json.dumps(pinned.read_files,sort_keys=True,indent=2), encoding="utf-8")
+```
+
+</details>
+
+### Woland retained native gate batches
+
+[read] The pinned tree contains native-gate batch receipts from completed historical checkpoints. The domain validator binds the action, ordered gate rows, raw subprocess streams, catalog response and target replay of each selected intergate. The higher host replay also reruns the predicates. [Retained-wire validator](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/domain/native_gate_check.py#L741) [Fresh predicate replay](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_native_gates.py#L2123)
+
+[ran] At the Anomalon pin, all 123 regular JSON paths under the `state.native-gates` and `native-gates` directories had distinct Git blobs. The pinned Python validator accepted the retained action and wire for all 123 batches, including 34 native intake batches. The check covered 41 unscoped v1 batches and 82 scoped v2 batches across the six native phases. The receipt records each source path, Git blob ID, raw SHA-256, byte count and phase. The audit read original Git bytes and published the index and derived checks beside this derivation. [Audit receipt](evidence/woland_retained_gate_batches/receipt.json)
+
+[ran] The exact Rust summary and residual census matched a separate scan of the retained envelopes on all 123 batches. All had complete coverage and zero had `all_pass`. The 1,517 recorded gate outcomes comprised 67 PASS and 1,450 HOLD. Every one of the 410 retained transition paths contained a non-PASS result and recorded no admission. The summary runner compiled the pinned `native_gate_summary.rs` unchanged and supplied the primary IDs and intergate endpoints extracted from the two pinned Rust declarations. The runner supplied a minimal local refusal type and used no other engine modules. [Coverage and all-pass](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs#L194) [Residual census](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs#L269)
+
+[ran] Ten controls on one complete native intake receipt were refused. The controls changed the receipt digest, authority, required rows or order, a raw stdout digest, a request digest, the catalog digest, an edge count, an edge diagnostic flag, or the bound candidate. Eight controls recomputed the outer receipt digest after the edit. Python 3.13.11 ran the pinned source loader and Rust 1.99.0 built the local summary runner offline. The receipt records the commands, statuses and input digests. [Audit receipt](evidence/woland_retained_gate_batches/receipt.json)
+
+[inferred] The benchmark needs separate recorded fields for coverage, unmeasured witnesses and predicate failure. The retained batches support this distinction. A strict `require_pass` policy would stop at any of these retained summaries if that same summary were supplied to the strict policy check. The audit made no change to historical policies or actions. A fresh v4 gate batch still needs the pinned executable and admitted witnesses. [Strict policy](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_native_gates.py#L1704)
+
+### Fresh replay of Woland gate predicates
+
+[ran] The fresh Rust replay fed the recorded requests from 123 Woland batches to the primary, empirical and intergate evaluators and to the catalog generator. Each build processed 123 catalog requests, 1,517 direct gate requests and 410 transition-target requests. The harness verified the source blob digests before reading the requests. It compared normalized JSON outcome and refusal objects, preserving numeric kinds and checking finite decimal roundtrips. [Recorded inputs](evidence/woland_retained_gate_batches/receipt.json) [Replay receipt](evidence/woland_predicate_replay/receipt.json)
+
+[ran] At the Anomalon review pin `063b897e`, all 1,927 predicate and target statuses agreed with the recorded statuses. The fresh run reproduced 1,107 direct gate objects and all 410 transition-target objects exactly. Each of the 123 catalogs differed only by a `retinue_modes` field added to each of its 25 gate rows. The remaining 410 direct gate objects were intergate results that differed only in `source_profile_sha256`. Those 410 results comprised 369 HOLD and 41 PASS. [Review-pin catalog](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L1795) [Review-pin source digest](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/intergates_source_contract.rs#L1170)
+
+[ran] The retained intergate digest matched the exact file bytes at ancestor `15d4f226f9f2ba6b46fa0683f9fb6a65d2c41432`. A second build from that revision reproduced all 2,050 catalog, gate and transition-target objects. The receipt gives both build manifests and executable hashes. The fixture kept the pinned evaluator modules byte-for-byte and supplied a narrow JSON-lines entry point for those operations. Rust 1.99.0 built both fixtures offline. Python 3.13.11 supplied the captured requests and checked the results. The matches establish result parity for those requests. The original host binary identity, live witness generation, and the full v4 orchestration still need independent evidence. [Historical catalog](https://github.com/dbccpage/anomalon/blob/15d4f226f9f2ba6b46fa0683f9fb6a65d2c41432/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L1400) [Historical source digest](https://github.com/dbccpage/anomalon/blob/15d4f226f9f2ba6b46fa0683f9fb6a65d2c41432/omega_engine/crates_rs/omega_woland/src/intergates_source_contract.rs#L853)
+
+[read] The full replay compares the retained catalog before it reruns the gate rows, and it also checks the selected binary, bound observations and witnesses. [inferred] The current catalog drift already prevents exact replay under the unchanged catalog equality rule. Preserve the original executable for a full historical replay and record version compatibility separately from verdict parity. [Catalog equality rule](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_native_gates.py#L2088)
+
+### Woland and PFP gate renames
+
+[ran] Twenty-one of the 131 multi-name Rust body groups have a site in Woland or PFP’s adversary crate. The 56 pinned function bodies match within their indexed groups after normalizing line endings. Eighteen groups pair one function per estate across 18 numbered gates. Eight pairs are dispatch handlers and ten pairs are helpers reached from a handler or its legacy branch. The other three groups are rational formatting, integer recognition and RenderRecord object construction. Those are shared fragments with separate admission or serialization contexts. [Body and dispatch inventory](evidence/woland_gate_rename/receipt.json)
+
+[ran] The pinned evaluators use different IDs for all 22 primary slots and identical IDs for the three empirical slots. All 22 primary YAML specifications differ in bytes. The three empirical specifications match. The required field lists differ only at slot 5, where Anomalon names omega_types and PFP names core_types. The two receipt schema strings are woland.pfp.gate-receipt.v1 and adversary.pfp.gate-receipt.v1. [Anomalon dispatch](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L1805) [PFP dispatch](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_adversary/src/primary_gates.rs#L1718) [Specification and hash comparison](evidence/woland_gate_rename/receipt.json)
+
+[ran] Built both pinned primary evaluators offline and replayed 117 identical payloads after selecting the corresponding local gate ID. The 92 independent expectation cases all matched on both sides. They cover 64 scope-set pairs, one missing-summary refusal, 18 supplied process-flag and exit-code cases, and nine resource-envelope cases. The remaining 25 cases used an empty payload at each slot. Field-by-field receipt comparison, after removing schema, gate ID and specification hash, found one differing pair. Slot 5 named its profile-specific missing witness. Each estate refused all 22 foreign primary IDs at lookup, and the six shared-empirical lookup controls returned local receipts. [Cases and receipt hashes](evidence/woland_gate_rename/receipt.json)
+
+[read] Gate 9 tests inclusion of supplied claim labels in supplied evidence labels. Gate 20 can refuse success inconsistent with the supplied exit code. Its legacy branch holds after a consistent zero exit while awaiting an authenticated observation. Gate 22 checks a supplied time and memory envelope and names the host process port as the termination owner. [Scope predicate](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L853) [Process predicate](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L1383) [Resource predicate](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/primary_gates.rs#L1452)
+
+[inferred] These checks constrain the named finite inputs. Scope inclusion requires a separate correspondence from labels to the claim and artifact. The process and resource checks require the declared observation boundary. The role name supplies no derivation of the selected roster or threshold. A generated export can share the checked predicate bodies under explicit profile adapters. Keep IDs, receipt schemas, YAML digests, and observation adapters versioned per host. [Gate and role scope](#t3-woland-mechanisms-and-their-mathematical-scope)
 
 ### miniF2F statement grouping and H3 sensitivity
 
@@ -4650,6 +6870,499 @@ run_cmd do
 
 [inferred] Check whether the observed margin is even attainable on the locked cohort. H1 needs at least 24 additional solves, so a comparator above 96 of 120 solves leaves too little headroom. H3 needs 25 additional solves and has the same problem above 219 of 244. H2 needs at least 20 fewer false successes, so a comparator with fewer than 20 false successes leaves too little room. These are arithmetic feasibility limits. They also explain why the reported 8/8 ceiling pilot and the PFP public-check control matter when choosing the cohort and matched comparator.
 
+### Exact cohort decisions with partial evidence
+
+[inferred] Apply this decision only after validating the frozen cohort, matched arm settings, task keys and grader bindings. For each assigned task retain the possible values of the pair (solve, false success) under its observed candidate, success claim and hidden grade. Valid values are (0,0), (0,1) and (1,0). An ungraded submitted candidate with no success claim supplies possible solves and a known zero false-success indicator. A valid confirmation of no output supplies zero solves. Missing evidence about what was returned needs its own unresolved record. A/B and C/B share B’s grade and claim. Keep LGGR’s semantic accept target separate from the explicit assertion of success. H2 recall counts correct deliveries among the locked accept targets, with the same positive denominator for all arms. [Pinned LGGR grader](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L12) [Outcome and adapter scope](#appendix-d-falsifiable-endpoints)
+
+[inferred] For each metric and comparator, minimize and maximize B’s signed benefit over the allowed outcomes in each assigned row. Add the row minima and maxima and keep the full assigned denominator, or the full locked positive denominator for recall. These bounds are sharp for that comparison when the per-task choices can vary independently. Joint constraints can narrow them. The generic interval that charges every unresolved pair one possible win and one possible loss remains conservative. When the comparator solved and B lacks its grade, the upper benefit on solves is zero. [Decision rules and scope](evidence/endpoint_decisions/receipt.json)
+
+[inferred] A smaller one-sided sign tail means stronger evidence in the favorable direction. Replacing a loss with a tie removes a Bernoulli draw without raising the success threshold. Replacing a tie with a win adds a draw and raises the threshold by one. Coupling each replacement with the original draws shows that neither change increases the tail. Thus the sum of row lower extrema and the sign tally built from those extrema provide conservative sensitivity calculations. The direction check retains the earlier conditional null and the threshold 1/80 against each comparator. [Direction and population margin](#testing-a-mean-margin-across-independent-strata)
+
+| Cohort result | Rule |
+| --- | --- |
+| [inferred] Failed on cohort | A certified cost or query lower bound exceeds its cap, or even the best allowed completion against A or C falls short of a primary margin or required guard. |
+| [inferred] Unresolved | The evidence remains partial after excluding known cohort failures. For a cost guard an unsettled lower bound at or below the cap remains unresolved. |
+| [inferred] Direction inconclusive | The complete finite-cohort metrics and guards meet the thresholds, and at least one sign tail misses the direction threshold. |
+| [inferred] Supported on cohort | Complete identified grades and costs meet the primary margin, guards and directional threshold against both comparators. |
+
+[inferred] For H1 and H3, guards prohibit increased false success. For H2, guards prohibit lower solve rate and lower recall on accept targets. The operational caps use the same task-level accounting basis across the admitted arms. Only a known cap breach can fail the cap from a lower bound, and exact equality is admissible. Missing charge observations cannot turn a hold or reserve into a charge. A protocol admission failure keeps the endpoint outside this decision. Population effect margins retain their separate inference rule. [Accounting boundary](#woland-cost-admission-and-accounting) [Effect-margin rule](#paired-effect-margins-and-unresolved-grades)
+
+[ran] In a constructed H1 fixture, 23 known net wins and a single unresolved B grade leave an upper bound of 23 because both comparators solved the unresolved row. The looser unresolved envelope reaches 24. The tight bound establishes cohort failure. A separate H2 fixture keeps the solve total and clears the primary margin while failing the accept-recall guard. For H1, H2 and H3 the fixtures with (wins, losses) = (72,48), (90,70), and (134,109) each reach the observed margin and miss 1/80, so direction stays inconclusive. These are synthetic outcomes. [Exact controls](evidence/endpoint_decisions/receipt.json)
+
+[ran] Five Rust tests passed, including 4,116 partial-row metric comparisons across three arms and 59,780 sign-tail monotonicity inequalities through 244 discordant pairs. An independent BigInt computation confirmed the counts and direction fixtures using direct binomial summation. No model or provider call was made. [Arithmetic replay receipt](evidence/endpoint_decisions/receipt.json)
+
+<details>
+<summary>Rust decision replay</summary>
+
+[ran] Save this listing as src/lib.rs in a Rust 2021 scratch crate with num-bigint pinned to 0.4.8. Cargo and Rust 1.99.0 ran cargo test --offline --quiet --manifest-path SCRATCH/Cargo.toml -- --nocapture with exit zero. The direct check used Node v25.3.0 and exited zero. [Commands and hashes](evidence/endpoint_decisions/receipt.json)
+
+```rust
+#![cfg(test)]
+use num_bigint::BigUint;
+use std::collections::BTreeSet;
+
+const COST_CAP: u64 = 8_000_000;
+const QUERY_CAP: u64 = 4;
+const SIGN_DENOMINATOR: u32 = 80;
+
+#[derive(Clone, Copy)]
+enum Endpoint { H1, H2, H3 }
+
+impl Endpoint {
+    fn size(self) -> usize {
+        match self { Self::H1 => 120, Self::H2 => 160, Self::H3 => 244 }
+    }
+    fn margin(self) -> i32 {
+        match self { Self::H1 => 24, Self::H2 => 20, Self::H3 => 25 }
+    }
+    fn is_h2(self) -> bool { matches!(self, Self::H2) }
+    fn has_queries(self) -> bool { !matches!(self, Self::H3) }
+}
+
+// Outcome bits: neither, false success, solve. The fourth combination is impossible.
+const NEITHER: u8 = 1;
+const FALSE_SUCCESS: u8 = 2;
+const SOLVE: u8 = 4;
+const OUTCOMES: [u8; 3] = [NEITHER, FALSE_SUCCESS, SOLVE];
+
+#[derive(Clone, Copy)]
+enum Meter { Exact(u64), LowerBound(u64) }
+
+#[derive(Clone, Copy)]
+struct Case {
+    id: usize,
+    accept_target: bool,
+    arms: [u8; 3], // A, B, C. One unresolved B is shared by both contrasts.
+    b_cost: Meter,
+    b_query: Meter,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+enum Status { SupportedOnCohort, FailedOnCohort, DirectionInconclusive, Unresolved }
+
+#[derive(Clone, Copy)]
+struct Bounds {
+    low: i32,
+    high: i32,
+}
+
+impl Bounds {
+    const ZERO: Self = Self { low: 0, high: 0 };
+    fn push(&mut self, one: Self) {
+        self.low += one.low;
+        self.high += one.high;
+    }
+}
+
+#[derive(Clone, Copy)]
+enum Metric { Solve, FewerFalseSuccesses, AcceptRecall }
+
+fn score(metric: Metric, outcome: u8, accept_target: bool) -> i32 {
+    match metric {
+        Metric::Solve => i32::from(outcome == SOLVE),
+        Metric::FewerFalseSuccesses => -i32::from(outcome == FALSE_SUCCESS),
+        Metric::AcceptRecall => i32::from(accept_target && outcome == SOLVE),
+    }
+}
+
+fn row_bounds(metric: Metric, case: Case, comp: usize) -> Bounds {
+    let scores = OUTCOMES.map(|x| score(metric, x, case.accept_target));
+    let extrema = |mask: u8| {
+        let selected = scores.into_iter().zip(OUTCOMES).filter_map(|(s, x)| (mask & x != 0).then_some(s));
+        Bounds { low: selected.clone().min().unwrap(), high: selected.max().unwrap() }
+    };
+    let b = extrema(case.arms[1]);
+    let a = extrema(case.arms[comp]);
+    Bounds { low: b.low - a.high, high: b.high - a.low }
+}
+
+fn pascal(n: usize) -> Vec<Vec<BigUint>> {
+    let mut triangle: Vec<Vec<BigUint>> = vec![vec![BigUint::from(1_u32)]];
+    for row in 1..=n {
+        let mut next = vec![BigUint::from(1_u32); row + 1];
+        for (column, entry) in next.iter_mut().enumerate().take(row).skip(1) {
+            *entry = &triangle[row - 1][column - 1] + &triangle[row - 1][column];
+        }
+        triangle.push(next);
+    }
+    triangle
+}
+
+fn sign_tail(grid: &[Vec<BigUint>], wins: usize, losses: usize) -> (BigUint, usize) {
+    let n = wins + losses;
+    (grid[n][wins..].iter().sum(), n)
+}
+
+fn sign_crosses(grid: &[Vec<BigUint>], wins: usize, losses: usize) -> bool {
+    let (num, n) = sign_tail(grid, wins, losses);
+    num * SIGN_DENOMINATOR <= BigUint::from(1_u32) << n
+}
+
+fn assess(which: Endpoint, cases: &[Case], grid: &[Vec<BigUint>]) -> Result<Status, &'static str> {
+    if cases.len() != which.size()
+        || cases.iter().any(|case| case.id >= which.size())
+        || cases.iter().map(|r| r.id).collect::<BTreeSet<_>>().len() != cases.len()
+    {
+        return Err("wrong cohort size or repeated case");
+    }
+    if cases.iter().any(|r| r.arms.iter().any(|&mask| !(1..=7).contains(&mask))) {
+        return Err("invalid outcome mask");
+    }
+    if which.is_h2() && !cases.iter().any(|r| r.accept_target) {
+        return Err("no positive recall targets");
+    }
+
+    let mut incomplete = cases.iter().any(|case| case.arms.iter().any(|m| m.count_ones() != 1));
+    for case in cases {
+        for meter in std::iter::once((case.b_cost, COST_CAP))
+            .chain(which.has_queries().then_some((case.b_query, QUERY_CAP))) {
+            let (reading, cap) = meter;
+            match reading {
+                Meter::Exact(v) | Meter::LowerBound(v) if v > cap => return Ok(Status::FailedOnCohort),
+                Meter::LowerBound(_) => incomplete = true,
+                Meter::Exact(_) => {}
+            }
+        }
+    }
+
+    let primary = if which.is_h2() { Metric::FewerFalseSuccesses } else { Metric::Solve };
+    let guards: &[Metric] = if which.is_h2() { &[Metric::Solve, Metric::AcceptRecall] }
+                            else { &[Metric::FewerFalseSuccesses] };
+    let mut sign_ok = true;
+    for comp in [0, 2] {
+        let mut bounds = Bounds::ZERO;
+        let (mut wins, mut losses) = (0, 0);
+        for &case in cases {
+            let one = row_bounds(primary, case, comp);
+            bounds.push(one);
+            // Row lower extrema also give the one-comparator worst completion for direction.
+            wins += usize::from(one.low > 0);
+            losses += usize::from(one.low < 0);
+        }
+        if bounds.high < which.margin() {
+            return Ok(Status::FailedOnCohort);
+        }
+        for &guard in guards {
+            let mut bounds = Bounds::ZERO;
+            for &case in cases { bounds.push(row_bounds(guard, case, comp)); }
+            if bounds.high < 0 {
+                return Ok(Status::FailedOnCohort);
+            }
+        }
+        sign_ok &= sign_crosses(grid, wins, losses);
+    }
+
+    if incomplete { return Ok(Status::Unresolved); }
+    Ok(if sign_ok { Status::SupportedOnCohort } else { Status::DirectionInconclusive })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn case(id: usize, arms: [u8; 3]) -> Case {
+        Case { id, accept_target: id % 2 == 0, arms,
+               b_cost: Meter::Exact(COST_CAP), b_query: Meter::Exact(QUERY_CAP) }
+    }
+
+    #[test]
+    fn marginal_bounds_match_direct_completions() {
+        let mut comparisons = 0;
+        for a in 1..=7 {
+            for b in 1..=7 {
+                for c in 1..=7 {
+                    for accepts in [false, true] {
+                        let mut current = case(0, [a,b,c]);
+                        current.accept_target = accepts;
+                        for (comp, mask) in [(0, a), (2, c)] {
+                            for metric in [Metric::Solve, Metric::FewerFalseSuccesses, Metric::AcceptRecall] {
+                                let mut scores = Vec::new();
+                                for x in OUTCOMES.into_iter().filter(|x| b & x != 0) {
+                                    for y in OUTCOMES.into_iter().filter(|y| mask & y != 0) {
+                                        scores.push(score(metric, x, accepts) - score(metric, y, accepts));
+                                    }
+                                }
+                                let derived = row_bounds(metric, current, comp);
+                                assert_eq!(derived.low, *scores.iter().min().unwrap());
+                                assert_eq!(derived.high, *scores.iter().max().unwrap());
+                                comparisons += 1;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        println!("partial_metric_comparisons={comparisons}");
+    }
+
+    #[test]
+    fn exact_sign_tail_is_monotone_under_adverse_completion() {
+        let grid = pascal(244);
+        let mut checks = 0;
+        for n in 0..=244 {
+            for wins in 0..=n {
+                let losses = n - wins;
+                let (baseline, _) = sign_tail(&grid, wins, losses);
+                if losses > 0 {
+                    let (better, _) = sign_tail(&grid, wins, losses - 1);
+                    assert!((better << 1_usize) <= baseline);
+                    checks += 1;
+                }
+                if n < 244 {
+                    let (better, _) = sign_tail(&grid, wins + 1, losses);
+                    assert!(better <= (&baseline << 1_usize));
+                    checks += 1;
+                }
+            }
+        }
+        println!("sign_monotonicity_checks={checks}");
+    }
+
+    #[test]
+    fn named_endpoints_distinguish_failure_direction_and_unresolved() {
+        let grid = pascal(244);
+        for which in [Endpoint::H1, Endpoint::H2, Endpoint::H3] {
+            let favored = if which.is_h2() { [FALSE_SUCCESS, NEITHER, FALSE_SUCCESS] }
+                          else { [NEITHER, SOLVE, NEITHER] };
+            let mut sample: Vec<_> = (0..which.size()).map(|i| case(i, favored)).collect();
+            assert_eq!(assess(which, &sample, &grid), Ok(Status::SupportedOnCohort));
+            sample[0].b_cost = Meter::LowerBound(COST_CAP);
+            assert_eq!(assess(which, &sample, &grid), Ok(Status::Unresolved));
+            sample[0].b_cost = Meter::LowerBound(COST_CAP + 1);
+            assert_eq!(assess(which, &sample, &grid), Ok(Status::FailedOnCohort));
+            sample[0].b_cost = Meter::Exact(COST_CAP);
+            sample[0].arms[1] = NEITHER | SOLVE;
+            assert_eq!(assess(which, &sample, &grid), Ok(Status::Unresolved));
+
+            let flipped = [favored[1], favored[0], favored[1]];
+            // Positive margin exactly at its threshold, but too many losses to establish direction.
+            let wins = (which.size() as i32 + which.margin()) / 2;
+            let losses = wins - which.margin();
+            let marginal: Vec<_> = (0..which.size()).map(|i| {
+                let arms = if (i as i32) < wins { favored }
+                    else if (i as i32) < wins + losses { flipped }
+                    else { [NEITHER; 3] };
+                case(i, arms)
+            }).collect();
+            assert_eq!(assess(which, &marginal, &grid), Ok(Status::DirectionInconclusive));
+
+            let no_advantage: Vec<_> = (0..which.size()).map(|i| case(i, [NEITHER; 3])).collect();
+            assert_eq!(assess(which, &no_advantage, &grid), Ok(Status::FailedOnCohort));
+            let mut duplicated = no_advantage;
+            duplicated[1].id = duplicated[0].id;
+            assert_eq!(assess(which, &duplicated, &grid), Err("wrong cohort size or repeated case"));
+        }
+    }
+
+    #[test]
+    fn metric_specific_headroom_can_refute_with_a_missing_grade() {
+        let grid = pascal(244);
+        let mut rows: Vec<_> = (0..120).map(|i| {
+            case(i, if i < 23 { [NEITHER, SOLVE, NEITHER] } else { [NEITHER; 3] })
+        }).collect();
+        rows[119].arms = [SOLVE, NEITHER | SOLVE, SOLVE];
+        assert_eq!(assess(Endpoint::H1, &rows, &grid), Ok(Status::FailedOnCohort));
+    }
+
+    #[test]
+    fn comparator_guard_and_query_failures_remain_distinct_from_direction() {
+        let grid = pascal(244);
+        let mut h2: Vec<_> = (0..160).map(|i| {
+            let mut r = case(i, [FALSE_SUCCESS, NEITHER, FALSE_SUCCESS]);
+            r.accept_target = i == 0;
+            r
+        }).collect();
+        h2[0].arms = [SOLVE, NEITHER, SOLVE];
+        h2[1].arms = [FALSE_SUCCESS, SOLVE, FALSE_SUCCESS];
+        assert_eq!(assess(Endpoint::H2, &h2, &grid), Ok(Status::FailedOnCohort));
+        h2[0].arms = [SOLVE; 3];
+        assert_eq!(assess(Endpoint::H2, &h2, &grid), Ok(Status::SupportedOnCohort));
+        h2[1].b_query = Meter::Exact(QUERY_CAP + 1);
+        assert_eq!(assess(Endpoint::H2, &h2, &grid), Ok(Status::FailedOnCohort));
+
+        let mut h1: Vec<_> = (0..120).map(|i| case(i, [NEITHER, SOLVE, NEITHER])).collect();
+        h1[0].arms[1] = FALSE_SUCCESS;
+        assert_eq!(assess(Endpoint::H1, &h1, &grid), Ok(Status::FailedOnCohort));
+        for row in &mut h1 { row.arms = [NEITHER, SOLVE, SOLVE]; }
+        assert_eq!(assess(Endpoint::H1, &h1, &grid), Ok(Status::FailedOnCohort));
+
+        let mut h3: Vec<_> = (0..244).map(|i| case(i, [NEITHER, SOLVE, NEITHER])).collect();
+        h3[0].b_query = Meter::Exact(QUERY_CAP + 1);
+        assert_eq!(assess(Endpoint::H3, &h3, &grid), Ok(Status::SupportedOnCohort));
+    }
+}
+```
+
+</details>
+
+### Testing a mean margin across independent strata
+
+[inferred] For a population claim, take the paired score X_i to be +1 for a favorable outcome against one comparator, −1 for an unfavorable outcome, and 0 for a tie. For independently sampled task-level pairs with fixed quotas, the target is the average of their expectations under the declared sampling plan. The expectations can differ by family and stratum. Fix the number of assigned task units and the rule before seeing outcomes. Within-task repeats require an aggregation rule and remain within the same task unit.
+
+[inferred] The directional sign test is exact when the discordant signs are independent and fair under its conditional null. Pooled zero mean alone does not give that conditional law. For example, take one certain win and two independent units that are each an equally likely loss or tie. Their average expectation is zero. Conditional on exactly one discordance, its sign is favorable with probability one. Use the sign test for its declared directional hypothesis and the following separate rule for the effect margin.
+
+[inferred] To support a margin m, take the null that the average of E[X_i] is at most m. For each of four fixed multipliers s in {1,2,4,6}, set λ_s = s / (8(1+m)) and compute the product of 1 + λ_s(X_i − m) over the assigned units. All factors are nonnegative because −1 < m < 1 and λ_s < 1/(1+m). Independence makes the expectation of the product the product of the factor expectations. Their arithmetic mean is at most one under the null, so the arithmetic–geometric mean inequality bounds the expected product by one. The equal-weight average of the four products therefore also has expectation at most one. Markov’s inequality bounds a crossing of 240 by 1/240. To refute the margin, apply the rule to −X_i and −m. Across three endpoints, two comparators and two directions, a union bound controls the probability of any false crossing by 12/240. It permits dependence between comparator results. Support for an endpoint requires both comparator crossings. Refutation needs an upper-side crossing against at least one. Guard metrics and costs remain separate.
+
+[inferred] Each product is increasing in the paired outcomes. For support sensitivity, replace ungraded pairs by losses. For refutation sensitivity, replace them by wins before the sign reversal. These are worst completions for the respective claims. Keep the frozen-cohort completeness condition and report the observed finite-cohort effects separately. For clustered draws, the argument needs a predeclared independent cluster unit and its bounded score. The pooled task table alone gives no such guarantee.
+
+| Endpoint and margin | Assigned n | Support at stronger planning rates, one comparator | Refutation at zero mean, one comparator | First tested larger n with ≥90% one-comparator support | Joint support lower bound at that n |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| H1 · 20 points | 120 | 1.86% | 40.02% | 1,440 · 94.98% | 89.96% |
+| H2 · 12 points | 160 | 4.99% | 34.99% | 1,280 · 97.72% | 95.44% |
+| H3 · 10 points | 244 | 2.39% | 38.77% | 2,928 · 97.52% | 95.04% |
+
+[ran] Rust exactly summed the trinomial mass of the crossing region under the planning distributions and rounded probabilities down to a basis point. At the original rates, with the true effect exactly on its stated margin, support is between 0.01% and 0.02% at each assigned n. The stronger win/loss/tie weights per 100 are (34,6,60), (25,5,70) and (20,5,75). The zero-mean weights are (20,20,60), (10,10,80) and (10,10,80). The large-cohort joint lower bounds use the union bound on failures with the same marginal planning rates against A and C. The larger sizes are grid points at 2, 4, 8 or 12 times the assigned count. They give conditional sizing examples. They are neither estimated model effects nor a minimum sample-size theorem. [Exact calculation receipt](evidence/woland_endpoint_mean_bound/receipt.json)
+
+[ran] The Rust frontier matched direct crossing decisions on all 50,557 count cells at the three assigned sizes. A separate Node BigInt enumeration matched the nine locked-size probabilities and the product-expectation identity on 7,776 four-unit heterogeneous distribution fixtures, with 3,888 under the respective mean null. The analysis makes no model calls. [Replay counts and inputs](evidence/woland_endpoint_mean_bound/receipt.json)
+
+[inferred] Keep the fixed-cohort direction and observed-margin results as the primary planned readout at the current sizes. Treat population margin certification as separate and specify its independent unit and sampling plan before using it. In particular, repeated seeds on the 244 pinned H3 statements do not supply 2,928 independent statements. Guard metrics, hidden-grader isolation, and actual price settlement still need their own evidence. [Original endpoint plan](#appendix-d-falsifiable-endpoints)
+
+<details>
+<summary>Exact Rust planning replay</summary>
+
+[ran] Rust and Cargo 1.99.0 used num-bigint 0.4.8 with cargo run --offline --quiet --manifest-path SCRATCH/Cargo.toml, exit zero. Use a Rust 2021 scratch crate with that exact dependency and save the listing as src/main.rs. The independent Node v25.3.0 check sums the direct multinomial weights over every count cell instead of using the Rust crossing frontier. For the finite expectation verification it enumerates all outcomes on each ordered four-unit tuple of the six distributions recorded in the receipt.
+
+```rust
+use num_bigint::BigUint;
+
+const BETS: [i64; 4] = [1, 2, 4, 6];
+const MAX_NUM: i64 = 8;
+const CROSSING: u32 = 240;
+
+fn powers(value: u32, n: usize) -> Vec<BigUint> {
+    let mut result = vec![BigUint::from(1u32)];
+    for j in 0..n {
+        result.push(&result[j] * value);
+    }
+    result
+}
+
+struct MarginTest {
+    n: usize,
+    powers: Vec<[Vec<BigUint>; 3]>,
+    crossing: BigUint,
+}
+
+impl MarginTest {
+    fn new(n: usize, a: i64, b: i64) -> Self {
+        assert!(b > 0 && a.abs() < b);
+        let denominator = MAX_NUM * (b + a);
+        let powers = BETS.into_iter()
+            .map(|s| [1, -1, 0].map(|x| powers((denominator + s * (b * x - a)) as u32, n)))
+            .collect();
+        let crossing = BigUint::from(denominator as u32).pow(n as u32) * CROSSING * BETS.len();
+        Self { n, powers, crossing }
+    }
+
+    fn clears(&self, wins: usize, losses: usize) -> bool {
+        assert!(wins + losses <= self.n);
+        let ties = self.n - wins - losses;
+        let sum: BigUint = self.powers.iter()
+            .map(|p| &p[0][wins] * &p[1][losses] * &p[2][ties]).sum();
+        sum >= self.crossing
+    }
+
+    fn frontier(&self) -> Vec<usize> {
+        let mut first_win = 0;
+        let mut boundary = Vec::with_capacity(self.n + 1);
+        for losses in 0..=self.n {
+            let max_wins = self.n - losses;
+            while first_win <= max_wins && !self.clears(first_win, losses) {
+                first_win += 1;
+            }
+            if first_win > max_wins {
+                boundary.resize(self.n + 1, self.n + 1);
+                break;
+            }
+            boundary.push(first_win);
+        }
+        boundary
+    }
+}
+
+fn binomial_above(n: usize, wins: usize, win_weight: u32, tie_weight: u32,
+                  win_powers: &[BigUint], tie_powers: &[BigUint], totals: &[BigUint]) -> BigUint {
+    if wins == 0 {
+        return totals[n].clone();
+    }
+    if wins > n {
+        return BigUint::default();
+    }
+    if n - wins < wins {
+        let mut term = win_powers[n].clone();
+        let mut total = term.clone();
+        for w in ((wins + 1)..=n).rev() {
+            term = term * w * tie_weight / ((n - w + 1) * win_weight as usize);
+            total += &term;
+        }
+        total
+    } else {
+        let mut term = tie_powers[n].clone();
+        let mut excluded = term.clone();
+        for w in 0..wins - 1 {
+            term = term * (n - w) * win_weight / ((w + 1) * tie_weight as usize);
+            excluded += &term;
+        }
+        &totals[n] - excluded
+    }
+}
+
+fn mass(test: &MarginTest, [win, loss, tie]: [u32; 3]) -> (BigUint,BigUint) {
+    assert!(win > 0 && tie > 0 && loss > 0);
+    let n = test.n;
+    let win_powers = powers(win,n);
+    let tie_powers = powers(tie,n);
+    let loss_powers = powers(loss,n);
+    let totals = powers(win+tie,n);
+    let frontier = test.frontier();
+    let mut choose = BigUint::from(1u32);
+    let mut accepted = BigUint::default();
+    for (l,&w) in frontier.iter().enumerate() {
+        let r = n - l;
+        if w > r {
+            break;
+        }
+        accepted += &choose * &loss_powers[l] * binomial_above(r,w,win,tie,&win_powers,&tie_powers,&totals);
+        choose = choose * (n-l) / (l+1);
+    }
+    (accepted, BigUint::from(win+loss+tie).pow(n as u32))
+}
+
+fn main() {
+    let families = [
+        ("H1", 120, 1, 5, [30,10,60], [34,6,60], [20,20,60]),
+        ("H2", 160, 3, 25, [16,4,80], [25,5,70], [10,10,80]),
+        ("H3", 244, 1, 10, [15,5,80], [20,5,75], [10,10,80]),
+    ];
+    let mut cells_checked = 0;
+    for (id,n,a,b,original,strong,zero) in families {
+        let test = MarginTest::new(n,a,b);
+        let front = test.frontier();
+        for (l,&threshold) in front.iter().enumerate() {
+            for w in 0..=n-l {
+                assert_eq!(test.clears(w,l),w>=threshold);
+                cells_checked+=1;
+            }
+        }
+        for (label,rates) in [("boundary",original),("strong",strong)] {
+            let (k,d) = mass(&test,rates);
+            println!("{id}\t{label}\t{n}\t{}",k*10_000u32/d);
+        }
+        let (k,d) = mass(&MarginTest::new(n,-a,b),zero);
+        println!("{id}\trefute-zero\t{n}\t{}",k*10_000u32/d);
+        for multiplier in [2,4,8,12] {
+            let size = n * multiplier;
+            let (k,d) = mass(&MarginTest::new(size,a,b),strong);
+            println!("{id}\tstrong\t{size}\t{}", &k*10_000u32/&d);
+            if &k * 10u32 >= &d * 9u32 { break; }
+        }
+    }
+    println!("checked_count_cells\t{cells_checked}");
+}
+```
+
+</details>
+
 ## Appendix E. Audit of the earlier review
 
 [read] The ranges below refer to the attached morning review. Its five pins identify the cited versions. PFP, LGGR and Genesis match this review's pins. [ran] Anomalon moved from `1a6fad47e632a8e2017834494664c87c485e5d86` to #1640, with nine changed paths including typed findings. Codex moved from `580fe8588dc1fadb775b9b5ad1c1b2f0d58951a7` to #89. “Unverifiable” here identifies a claim the available materials or a current test cannot establish.
@@ -4665,7 +7378,7 @@ run_cmd do
 | 25–26. PCIV and EIS | [read] Confirmed real implementations and an authenticated observation bridge. Current v4 path inspection supports absence of PCIV evolution and the danger-gate policy there. #1627's journal anchor is a scoped control. Any conclusion that the anchor or these components improve run outcomes is unverifiable. [Anomalon@063b897e:omega_engine/crates_rs/omega_prompt_civilization/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/Cargo.toml#L1) [Anomalon@063b897e:omega_engine/crates_rs/omega_woland/src/oewas_oeeis_bridge.rs:83](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/oewas_oeeis_bridge.rs#L83) |
 | 27–28. Councils and cognitive operations | [read] Refuted in part. The pinned Rust Symbol Game dispatcher exposes standard council decision and defense actions. Rust owns the named voting and pivotality rule. Python retains jurisdiction, appeal and receipt binding. The Rust parity source checks the production decoder against a frozen Python capture. Stock Woland invocation of these actions remains unverifiable. Python cognitive-operations code and the separate Rust policy crate are confirmed. [Runtime routes](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/invoke.rs#L430) [Native dispatcher](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/invoke/council.rs#L11) [Parity fixture tests](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/tests/omega_contracts/council_standard_decision_parity.rs#L114) |
 | 29. LGGR | [read] Confirmed V soundness call, floating guard thresholds and the specific 3.50% vs 3.50% comparison. Refuted as a general 3,600-verdict or agent-equivalence claim. The cited controller comparisons contain 300 + 1,200 + 1,200 primary sessions, and one reported comparison differs. The 1,200 primary snapshots come from 400 worlds with three repeated draws per truth assignment. “Idle” is unverifiable from a last commit. [Anomalon@063b897e:omega_engine/crates_rs/omega_woland/src/soundness.rs:28](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/soundness.rs#L28) [LGGR@0b026fac:lggr_guard/frozen.py:38](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lggr_guard/frozen.py#L38) [LGGR@0b026fac:experiments/lggr_rsi_swarm/REPORT.md:10](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L10) |
-| 30. WDP/CODA | [read] Confirmed runtime layers and the prior audit's CODA-4 fixture failure. Current failure state and the prior 912-test count under current method are unverifiable. Formal layer/runtime equivalence is still conditional. [Anomalon@063b897e:omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs:42](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs#L42) [Anomalon@063b897e:omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md:117](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md#L117) |
+| 30. WDP/CODA | [read] Confirmed runtime layers and the prior audit's CODA-4 fixture failure. Current fixture failure state is unverifiable. [ran] The crate has 911 standalone test attributes and 912 literal matches, including one generated-source string. [Component count replay](#anomalon-component-counts-at-both-pins) Formal layer/runtime equivalence is still conditional. [Anomalon@063b897e:omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs:42](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs#L42) [Anomalon@063b897e:omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md:117](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md#L117) |
 | 31–32. Kernel, replay and pricing | [read] Confirmed kernel/certifier/replay code and the thin terminalizer. [ran] The morning pin has 261 nonblank terminalizer source lines, eight unit tests and two separately declared integration tests. All ten passed in scratch. [Exact-pin follow-up](#checks-at-the-earlier-anomalon-pin) [inferred] Refuted as a whole-estate “pricing is scaffold” claim by the finite adaptive solver, Lean optimum and external execution. The pinned provider implementation also quotes from time-scoped observations and emits debit receipts. A benchmark-wide join from settled attempts to a typed run cost remains open. [Debit receipt](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/providers/budget.rs#L242) [Teamwork export](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/entrypoints/teamwork_cli.py#L1115) [Anomalon@063b897e:omega_engine/crates_rs/omega_terminalizers/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_terminalizers/Cargo.toml#L1) [Anomalon@063b897e:omega_engine/crates_rs/omega_wdp/src/observation_cost.rs:301](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L301) [Codex@368ce91b:lean4/PricedObservation.lean:1116](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L1116) |
 | 33–34. Codex and Genesis | [ran] Confirmed 1,498 Lean files including archives and 350 in the live tree. [read] Active core-only Codex and sealed Genesis. A pinned Codex Lean snapshot is an executed input of Anomalon's evidence gate. Refuted if “no build dependency” excludes that gate. [ran] A case-sensitive fixed-string scan found 60 tracked non-binary Anomalon files with the token omega_codex at the earlier pin. Any narrower scan behind the reported 13 is unspecified. [Exact-pin follow-up](#checks-at-the-earlier-anomalon-pin) [Codex@368ce91b:lakefile.toml:1](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lakefile.toml#L1) [Anomalon@063b897e:omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json:101](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json#L101) [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) |
 | 38. Two Rust estates | [ran] Confirmed 2,494 Rust files at the PFP scope and substantial drift. The universal “only 0 or 1” fails outside the named sample (e.g. WDP and linear algebra). EIS additions are confirmed. Cross-estate sync absence is unverifiable as a universal. PFP has an internal canon guard. Its migration map retains an obsolete workspace root. At this pin 3,531 of 3,539 Python-row Rust references resolve under the declared path rewrites. [PFP@0e47e7fe:pfp/documentation/rust_migration/file_map.json:8](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L8) [PFP@0e47e7fe:code/rust/Cargo.toml:1](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml#L1) [PFP@0e47e7fe:wiki/gap_report.md:33](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/wiki/gap_report.md#L33) [Anomalon@063b897e:omega_engine/crates_rs/omega_wdp/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/Cargo.toml#L1) |
@@ -4694,25 +7407,657 @@ run_cmd do
 
 [read] PFP lists a prepared 24-run campaign per provider over six arms and treats repeated trials as later work. Its zero-spend note is scoped to building the benchmark. [inferred] Four task types × five seeds is a proposed sizing, and the bounded manifest and note cannot establish total campaign spend. [ran] The earlier Anomalon tree contained no tracked paths matching omega_vs_plain, pub_check.py or rich_3105. The reported paired pilot outcome is still unverifiable from this check. [Prepared campaign and repetitions](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L112) [Zero-spend scope](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L49)
 
+### Claim-by-claim ledger for the attached review
+
+[ran] The ledger binds the attachment by SHA-256 and maps 137 scoped assertions, estimates, proposals and disclosures to its 65 substantive source lines. Each row records a verdict and the evidence tag. Confirmed reports what the cited scope supports, including a proposal when the row states a proposal. Refuted identifies a source or arithmetic contradiction in the stated scope. Unverifiable means this review lacks the evidence needed for that claim. [Machine-readable ledger](evidence/prior_review_claim_audit/receipt.json)
+
+<details>
+<summary>Claim dispositions at the review pins</summary>
+
+| Attachment line | Claim under review | Finding | Evidence and scope |
+| --- | --- | --- | --- |
+| L3-1 | The earlier report declares AuthorityEffect None. | [read] confirmed | This is an explicit declaration in the attachment. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L3-2 | The earlier review made no writes, model calls or paid calls. | [read] unverifiable | Contemporaneous activity is self-reported in the attachment. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L5-1 | The attachment identifies five source revisions. | [ran] confirmed | The audit resolved those Git revisions. The timestamps remain attributed to the attachment. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L7-1 | The earlier evidence tags have the meanings stated in the attachment. | [read] confirmed | The earlier read tag combines source inspection and executed counts. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L13-1 | The engine has executable Symbol Game and Woland routes. | [read] confirmed | The host dispatch and teamwork orchestration are present at the morning pin. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L13-2 | The production problem coverage is narrow. | [inferred] unverifiable | The available fixtures give scoped route evidence. They cannot establish the range of real problems served. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L13-3 | Teamwork has 22 seats. | [read] confirmed | The plan declares 22 roles. Seat invocation depends on the selected schedule and executor. [Evidence](#appendix-c-woland-mechanisms) |
+| L13-4 | A matching host checker governs the typed terminal check outcome. | [read] confirmed | Matching action and current-artifact bindings are required. Refusal and open results remain possible. [Evidence](#appendix-c-woland-mechanisms) |
+| L13-5 | The named engine mechanisms include Rust crates with executable tests. | [ran] confirmed | The pinned census and selected replays distinguish source, executable checks and the stock orchestration path. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L13-6 | The stock path bypasses nearly all named systems in every sense. | [read] refuted | The path attaches operad metadata and includes typed checks and EIS observation or capability bindings. [Evidence](#appendix-c-woland-mechanisms) |
+| L13-7 | Python coordinates brief, schedule and verdict in the named teamwork path. | [read] confirmed | Native predicates and alternate routes retain separate Rust execution. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L13-8 | The Gemma pilot was the only head-to-head comparison. | [inferred] unverifiable | The search scope is the local Anomalon evidence and named references. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L13-9 | Both arms actually solved eight of eight in the cited pilot. | [read] unverifiable | The dated report states the tie. Primary paired task logs and grades were unavailable. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L13-10 | The pilot’s actual output-token and wall-time ratios were about 14 and 40. | [ran] unverifiable | The reported means imply 83/6 and 42/1. Recomputing actual means requires the paired records. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L13-11 | The public-check-plus-repair ablation changes delivered correctness in the pinned offline fixtures. | [read] confirmed | The fixture ablation uses a fixed repair map. [Evidence](#what-the-pfp-fixtures-identify) |
+| L13-12 | The EIS and PCIV ablations change no delivered number. | [ran] refuted | Delivered correctness agrees in the specified comparison. Some token counts differ. [Evidence](#what-the-pfp-fixtures-identify) |
+| L13-13 | Comparable trials need equal public evidence and budgets and should score false success. | [inferred] confirmed | The independent evaluation design adopts these controls. They do not establish improved performance. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L21-1 | Symbol Game exposes the named CLI modes and about 210 actions. | [ran] confirmed | The action registry has 210 declarations and the MCP filter exposes 207. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L21-2 | The stated Rust source sizes are approximately 55.5k and 30.4k. | [ran] confirmed | The stated values match full-path nonblank Rust counts under rounding. Test source is included in those counts. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L21-3 | Offline analyze runs with no key. | [read] unverifiable | The earlier review calls this out. The complete pinned CLI was not executed for this audit. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L21-4 | The dated audit records 1,234 and 474 passing tests. | [read] confirmed | This affirms the dated record, with current full results open. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L22-1 | The named Woland implementation and the Python teamwork route exist. | [read] confirmed | Rust bout, gates and relay and the separate Python route are present. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L22-2 | The morning pin embeds 22 primary gate YAML files. | [ran] confirmed | Three empirical fixtures are embedded in addition. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L22-3 | The morning pin matches roughly 49.8k Rust lines, 204 attributes and 78k Python lines. | [ran] confirmed | The Rust attributes and Python count reproduce on the documented filters. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L22-4 | The earlier Rust teamwork directory contains exactly two files. | [ran] refuted | The two implementation modules have a module index. The later pin adds typed findings. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L23-1 | PFP uses typed packets and is present in both named repositories. | [read] confirmed | The copies share packet roles with separately owned namespaces and replay contracts. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L23-2 | Every model call and WF1–WF51 has equivalent typed coverage. | [read] unverifiable | The recorded relay scope is WF1–WF5. A full caller and workflow coverage test is absent. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L23-3 | The migration is incomplete with 9 implemented and 7 remaining items. | [read] confirmed | The manifest reports the split. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L23-4 | Five typed workflows reached the live relay. | [read] confirmed | The dated record gives three acceptances and two refusals. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L23-5 | Approximately 164k Python PFP and 8.7k Rust workbench lines. | [ran] confirmed | The approximate values match the documented pinned source filters. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L24-1 | Operads provide a catalogue, composition and attached brief metadata. | [read] confirmed | The registered three entries describe transport failures. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L24-2 | Operads are inert on every run path. | [read] refuted | The default registry attaches the transport family, and opt-in operation-bound ingress exists. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L24-3 | The pinned Koszul predicate is name or suffix based. | [read] confirmed | The compared code does not provide a mathematical Koszul decision procedure. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L24-4 | All three quoted operad LOC figures reproduce under the declared filters. | [ran] unverifiable | The two Rust sizes round to the claims. The earlier 88.7k Python estimate depends on an unspecified filter. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L25-1 | PCIV implements the cited prompt-evolution mechanisms and has the stated journal anchor. | [read] confirmed | The anchor commits a journal binding. It supplies no performance outcome. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L25-2 | Stock teamwork does not invoke PCIV evolution in the inspected path. | [read] confirmed | Scope is the inspected teamwork route at the pin. [Evidence](#appendix-c-woland-mechanisms) |
+| L25-3 | PCIV source sizes and 140 Rust markers match the earlier estimate. | [ran] confirmed | The named scales reproduce under the declared filter. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L26-1 | EIS code provides the named evidence and capability services. | [read] confirmed | Woland host paths consume scoped authenticated observations and capability bindings. [Evidence](#appendix-c-woland-mechanisms) |
+| L26-2 | The stock teamwork path does not call the two-signal danger policy. | [read] confirmed | The finding concerns the specific path and does not remove the separate native anti-skill adapter. [Evidence](#appendix-c-woland-mechanisms) |
+| L26-3 | EIS source scales are approximately 8.0k Rust and 8.2k Python. | [ran] confirmed | The reported rounding matches the audited filters. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L27-1 | Councils are entirely Python and have no Rust implementation. | [read] refuted | The Rust host exposes the audited voting and pivotality routes. Jurisdiction and receipt binding stay in Python. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L27-2 | Governance estimates of 56k live and 130k generated lines reproduce. | [ran] unverifiable | The tracked path scope gives different counts. The earlier file lists are unavailable. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L27-3 | The Rust policy crate provides its stated governance rule surface. | [read] confirmed | The measured crate is distinct from Python orchestration. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L27-4 | Councils are off every request path and are slated for removal if useless. | [read] unverifiable | Rust dispatcher registration and stock Woland invocation are different claims. The removal framing is reported. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L28-1 | Cognitive operations have the named Python source and approximate size. | [ran] confirmed | The declared production path filter counts about 4.2k lines. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L28-2 | The named cognitive-operations Python subtree is separate from Rust host defense actions. | [read] confirmed | The subtree has Python source. Other host crates contain registered Rust actions. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L29-1 | LGGR implements V soundness and the guard uses float thresholds. | [read] confirmed | This covers the named implementation and reference threshold. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L29-2 | The LGGR crate is about 10.4k lines and named omega_epk. | [ran] confirmed | The named component pin reproduces the rounded LOC. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L29-3 | The repository was idle after November 5. | [read] unverifiable | A last recorded commit does not establish contributor activity. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L29-4 | All 3,600 verdicts demonstrate agent equivalence to a fixed rule. | [read] refuted | The named 3.50% comparison is scoped. The report has different controller comparisons and repeated draws. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L30-1 | WDP is the largest named crate, implements CODA and exposes the DDC alphabet. | [ran] confirmed | The path-scoped count and DDC binding support the claim at the pin. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L30-2 | The crate declares 912 tests. | [ran] refuted | The pinned file search yields 911 standalone attributes and one literal in source-generation code. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L30-3 | The November 11 audit reports a CODA-4 fixture failure. | [read] confirmed | The cited audit establishes the historical record. Current failure state is unverified. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L31-1 | The exact kernel, certifier and replay crates exist at the stated sizes. | [ran] confirmed | Pinned counts match their rounded LOC. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L32-1 | The terminalizer has 261 lines and eight unit-test attributes. | [ran] confirmed | The isolated run passed all eight unit and two separate integration tests. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L32-2 | The whole estate’s operational pricing capability is a scaffold. | [ran] refuted | Exact adaptive pricing and both native and rated provider paths exist within narrower scopes. [Evidence](#woland-cost-admission-and-accounting) |
+| L32-3 | The engine never prices run costs. | [ran] refuted | The stock rater records uncached standard usage estimates. A billed total requires separate evidence. [Evidence](#woland-cost-admission-and-accounting) |
+| L33-1 | Codex has around 1,500 Lean files and a core-only active target. | [ran] confirmed | The counts distinguish active and archived paths. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L33-2 | Anomalon never builds a Codex source and has only 13 mentions in tests or bindings. | [ran] refuted | The pinned evidence gate executes Lean source. The fixed-string scan finds 60 files under its declared filter. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L33-3 | The Codex Atlas preserves LGGR and WDP sources. | [read] confirmed | The archived artifacts and their traced copies are recorded. [Evidence](#appendix-a-pinned-inventory-and-dual-homes) |
+| L33-4 | The earlier Codex main contains the named DER-343 and DER-344 development. | [read] confirmed | The two DAG entries are present at the earlier review’s source revision. [Evidence](https://github.com/dbccpage/omega_codex/blob/580fe8588dc1fadb775b9b5ad1c1b2f0d58951a7/dag/derivation_dag.json#L37004) |
+| L34-1 | Genesis has a sealed seed-derivation boundary. | [read] confirmed | The sealed paths and later research scopes are explicitly distinguished. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L34-2 | Genesis remained untouched since the reported date in every sense. | [read] unverifiable | The source revision and agreement establish custody at the pin. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L38-1 | PFP has 2,494 tracked Rust files under the earlier root and divergent core and omega crate pairs. | [ran] confirmed | The measurement and representative crate diffs are pinned. [Evidence](#appendix-a-pinned-inventory-and-dual-homes) |
+| L38-2 | The named five-crate sample has at most one identical file per matched crate under the declared rules. | [ran] confirmed | The inventory records raw and namespace-only counts separately. The reviewed sample gives 0 or 1 in each, while wider WDP and linear algebra comparisons exhibit more. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L38-3 | The four named EIS modules are absent from the PFP-side matched crate. | [read] confirmed | The reported asymmetry is scoped to those paired crates. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L38-4 | No synchronization gate exists anywhere. | [inferred] unverifiable | A local PFP canon guard exists. Cross-estate behavior needs a declared gate and consumer map. [Evidence](#appendix-a-pinned-inventory-and-dual-homes) |
+| L39-1 | The stock v4 route does not call the named optional policies. | [read] confirmed | The scope concerns the named resolve, classify, danger, repair and gluing policies in the report. [Evidence](#appendix-c-woland-mechanisms) |
+| L39-2 | Teamwork attaches only the registry and has no other institutional bindings. | [read] refuted | The route retains typed checks, EIS bindings and reuse-related data as applicable. [Evidence](#appendix-c-woland-mechanisms) |
+| L45-1 | Each proposed obligation will take one PR and no model spending. | [inferred] unverifiable | This is a planning estimate. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L49-1 | No committed head-to-head Woland runner or original pilot checker survives. | [ran] unverifiable | Scoped Git history has no named path. The cited original report location is external. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L49-2 | The PFP benchmark has a six-arm manifest, sealed graders and sandbox or digest admission controls. | [read] confirmed | The six registered arms omit a Woland arm. [Evidence](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) |
+| L49-3 | The PFP benchmark has spent zero and never ran live. | [read] unverifiable | The zero-spend note concerns preparation. The live runner has conditions in source, and no complete billing record was provided. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L49-4 | Port the checker fixes and add Woland and a matched-budget arm. | [inferred] unverifiable | A proposed integration and acceptance test with the hidden grader still isolated. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L50-1 | Default re-review is unscoped on the inspected route. | [read] confirmed | The stock host binding lacks the selective dependency planner. [Evidence](#appendix-c-woland-mechanisms) |
+| L50-2 | The comment-only repair has the stated 14-seat, five-minute, 16-action cost. | [read] unverifiable | The dated note reports a different approximate example and the primary action and time rows are absent. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L50-3 | Scope touch counts alone are sufficient for safe selective re-review. | [ran] refuted | The checked counterexamples require retained evidence and transitive dependencies. [Evidence](#scoped-re-review-and-transitive-evidence-change) |
+| L50-4 | Without selective review Woland loses every cost comparison. | [inferred] unverifiable | Actual costs for the matched cohorts are unavailable. [Evidence](#woland-cost-admission-and-accounting) |
+| L51-1 | The pinned registry has no task-domain family for the proposed work. | [read] confirmed | The inspected family is for three transport cases. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L51-2 | New pilot-derived domain families will change run performance. | [inferred] unverifiable | This is a proposed same-budget ablation. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L52-1 | Python implements the scoped teamwork verdict and the Rust port is proposed. | [read] confirmed | Host predicates and orchestrated verdict are distinct. [Evidence](#appendix-c-woland-mechanisms) |
+| L52-2 | Both implementations will agree on all eight pilot replays and refusal fixtures. | [inferred] unverifiable | Original paired observations and the proposed parity result are not available. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L53-1 | The terminalizer has 261 lines. | [ran] confirmed | The exact scope is the two crate source files. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L53-2 | A typed RunCost will reconcile every run to usage totals. | [inferred] unverifiable | The proposal needs a shared meter and linked charge evidence. [Evidence](#woland-cost-admission-and-accounting) |
+| L54-1 | PFP and Anomalon Rust copies have drifted. | [ran] confirmed | The comparison measures distinct namespaces and actual source drift. [Evidence](#appendix-a-pinned-inventory-and-dual-homes) |
+| L54-2 | One-way export will stop double maintenance. | [inferred] unverifiable | The proposed acceptance gate requires versioning and consumer parity. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L55-1 | The November 11 audit reports 22 Rust and 206 Python failures. | [read] confirmed | This is a historical run with stated compilation and collection limits. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L55-2 | Current full default-workspace health is still unknown. | [read] confirmed | The morning report already marks it unknown. Its reported three repaired reds do not supply a complete fresh run. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L55-3 | The cited merge fixed three specific main failures. | [read] unverifiable | The merge is in history. The attested full set of fixed failures was not separately replayed. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L56-1 | Council and cognitive actions never enter any host request path. | [read] refuted | Registered Rust actions exist. Stock Woland wiring is a narrower question. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L56-2 | Keep unrelated components out of the experimental arms. | [inferred] confirmed | This is a design control for mechanism attribution. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L58-1 | The proposed ordering and hygiene work will strengthen every benchmark outcome. | [inferred] unverifiable | The listed sequence is a planning judgement. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L66-1 | The architecture benefit is measurable with paired solves and false-success outcomes. | [inferred] confirmed | The proposed metrics name distinct observable outcomes under a frozen comparison. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L66-2 | Claude Code is the best possible vendor harness and false success is most likely to improve. | [inferred] unverifiable | The study identifies the named comparator and a hypothesis, with no ranking result. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L68-1 | All arms already share the same task, image, time cap and public inputs. | [inferred] unverifiable | These are proposed protocol constraints that need an adapter preflight. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L72-1 | A is a one-session baseline with equal public checker access. | [read] confirmed | This is the defined arm, with implementation and outcomes still proposed. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L73-1 | B is Woland with the same pinned model and named host identity. | [read] confirmed | This describes the proposed arm rather than a completed run. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L74-1 | A public-checker retry arm at B’s median spend isolates architecture. | [inferred] unverifiable | A common ex ante cap and shared meter are needed. A retrospective median and token mixes alone do not enforce them. [Evidence](#woland-cost-admission-and-accounting) |
+| L75-1 | Fable in Claude Code is the best model baseline. | [inferred] unverifiable | It is a different-model comparison. No matched performance establishes the ranking. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L76-1 | A Fable Woland arm should follow if B succeeds. | [inferred] unverifiable | This is a conditional future experiment. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L78-1 | All proposed domain graders already exist and are hidden from every arm. | [read] refuted | The existing LGGR truth is public by ID. The final isolated replacement cohorts are proposed. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L82-1 | D1 contains four named task families with independent exact fixture checks. | [read] confirmed | The package’s exact grading must stay outside the arm environment. [Evidence](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) |
+| L82-2 | Four D1 task families times five planned seeds gives twenty runs per arm. | [ran] confirmed | The arithmetic gives twenty runs and four distinct tasks. The source explicitly acknowledges the distinct-task limit. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L82-3 | All named detailed D1 fixture counts and hidden visibility hold for every proposed new arm. | [read] unverifiable | The recorded packages and offline controls do not supply a preflight for the new Woland and vendor adapters. [Evidence](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) |
+| L83-1 | Both source repositories are private. | [read] refuted | The Genesis repository is public. [Evidence](https://github.com/dbccpage/19L57G1) |
+| L83-2 | Public-model memorization cannot occur for D2. | [inferred] refuted | Repository visibility cannot establish model exposure. The stated privacy premise also fails. [Evidence](https://github.com/dbccpage/19L57G1) |
+| L83-3 | A 20-theorem D2 corpus and exact axiom-limited grader are already staged. | [read] unverifiable | The claim describes proposed stripping and trusted checking. The miniF2F alternative has its own pin. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L83-4 | Models are weaker on core-only Lean and Woland will benefit. | [inferred] unverifiable | The direction is an untested task-specific prediction. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L84-1 | There is an assembled 10–15-case mined Anomalon D3 suite. | [read] unverifiable | The prior text describes mining as future work. The LGGR development corpus is a different source. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L86-1 | The Gemma result and contest access justify the earlier exclusion. | [read] unverifiable | The dated report corroborates the reported ceiling. The external pilot artifacts and contest inputs were not inspected. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L86-2 | VQCC is described in a separate optimizer-oriented run report. | [read] confirmed | The pinned report cites the separate thread and findings. The exclusion is a design judgement. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L88-1 | D2 has the best contamination story and D1 is ready except for gap 1. | [inferred] unverifiable | Public exposure and both arm environments need independent evidence. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L90-1 | The actual benchmark pass rule was already frozen by a hash. | [inferred] unverifiable | The attached text proposes a pre-call freeze. No admitted execution preregistration is claimed. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L92-1 | Solve rate uses the hidden verdict and counts abstention as failure. | [read] confirmed | This is the specified outcome rule. Infrastructure errors need an explicit unresolved category. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L93-1 | False success means a success claim with a failing hidden grade. | [read] confirmed | The independent endpoint keeps this outcome distinct from solve rate. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L94-1 | Support requires the proposed condition against both comparators. | [read] confirmed | This is the paired two-comparator rule, with scope and statistical assumptions in T4. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L95-1 | A one-sided paired sign tail can test direction under its conditional null. | [ran] confirmed | The exact computation conditions on discordant pairs and the stated sampling law. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L96-1 | The proposed secondary comparison tests fewer false successes at equal realized solve rate. | [read] confirmed | The protocol calls for a directional test. Equal observed rates and directional significance leave population margins unresolved. [Evidence](#testing-a-mean-margin-across-independent-strata) |
+| L97-1 | The 5/5, 6/7 and 7/8 tail examples meet or miss 0.05 as stated. | [ran] confirmed | The exact tails are 1/32, 1/16 and 9/256. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L98-1 | Secondary cost, time and tool metrics should not pick the winning arm after the fact. | [read] confirmed | This is a declared comparison rule. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L99-1 | Freeze the cohort and methods before paid calls and log deviations. | [read] confirmed | This is a proposed procedural contract. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L101-1 | The attachment’s dated tariff table doubles Fable input and output only. | [read] confirmed | The quoted cache-read tariff is unchanged. The source is the dated tariff in the report. [Evidence](#woland-cost-admission-and-accounting) |
+| L105-1 | The stated A input profile is consistent with a rough $0.60 planning cost. | [ran] confirmed | Its input, output and bounded cache reads imply $0.52 to under $0.72 at the stated tariff. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L106-1 | The stated B usage costs at most $7 before other line items. | [ran] refuted | The exact profile arithmetic gives $7.26. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L107-1 | A budget-matched C actually costs about $6 per task. | [ran] unverifiable | The cap and token-class mix need separate observations. [Evidence](#woland-cost-admission-and-accounting) |
+| L108-1 | The exact Fable bill is twice A and about $1.20 per task. | [ran] unverifiable | An unchanged cache tariff and unknown Fable usage preclude that invoice inference. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L112-1 | The preparatory stage will incur zero model spend. | [inferred] unverifiable | This is an implementation plan. The independent offline checks had no provider calls. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L113-1 | The nominal $25 probe estimate fits the stated A profile for forty runs. | [ran] confirmed | The model-input planning interval is $20.80 to under $28.80. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L113-2 | The staged plan drops a domain if A reaches a perfect score in the ceiling probe. | [read] confirmed | This is a proposed selection rule. Disjoint development tasks allow a separate locked evaluation. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L114-1 | The stated B usage and the other quoted planning points reproduce the stage-two cost estimates. | [ran] refuted | At those conditional inputs the full four-arm plan is $301.20, and A, B and D already total $181.20. The underlying usage values are approximate. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L114-2 | Running C only where A and B disagree still measures the full-cohort C contrast. | [inferred] refuted | Selection on A and B outcomes excludes eligible task pairs. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L116-1 | The pilot used a subscription and the weekly reset was the stated November date and hour. | [read] unverifiable | The exact subscription and billing history were unavailable. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L116-2 | Paid or limit-consuming runs require the author’s go under the prior plan. | [read] confirmed | This records the declared workflow, with no claim of separate approval. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L122-1 | The prior reviewer says cargo and pytest were not rerun. | [read] confirmed | Confirmed as a disclosure. The prior reviewer’s independent activity is unverifiable. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L123-1 | The prior reviewer describes limited council and Python reading. | [read] confirmed | Confirmed as a declared scope. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L124-1 | The prior reviewer declares standalone CODA unavailable. | [read] confirmed | The repository is outside the seven pinned sources. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L125-1 | The prior cost figures are planning arithmetic and not measurements. | [read] confirmed | The attachment labels them estimates. The replay preserves that distinction. [Evidence](#pilot-source-custody-and-conditional-costs) |
+
+</details>
+
+### Pilot source custody and conditional costs
+
+[read] A November 12 Anomalon report records the Gemma rerun as 8/8 for both arms, with about 83,000 Woland output tokens and 42 minutes per task versus about 6,000 and one minute for plain Opus at medium effort. A second pinned report attributes the all-arm solve result to the same original pilot. These are secondary reports. The yardstick replay was still proposed in the dated review. [Reported aggregates](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) [Proposed yardstick](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L156) [Quorum replay scope](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md#L117) [Pilot source location](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md#L676)
+
+[ran] The reported means imply ratios 83/6 and 42/1. Both Anomalon pinned trees match two source documents under the stated content search. No tracked primary pilot path or checker matches the declared name patterns in either tree. A path-scoped Git history query over locally reachable refs also returned no matches. The original logs, grades and invoices are unavailable within this search. The reported Opus effort was medium. T4 proposes a common high-effort comparison. [Search command and source pins](evidence/prior_review_claim_audit/receipt.json)
+
+[ran] At the prior quoted tariff and token profiles, plain Opus costs $0.52 to under $0.72 per task, so 40 planned plain runs cost $20.80 to under $28.80. Woland’s 500,000 input, 83,000 output and 18 million cache-read tokens price to $7.26 before other classes. Adding the attachment’s $0.60, $6 and $1.20 planning points gives $301.20 for 20 runs per arm. A, B and D alone give $181.20. These totals follow the stated planning inputs and leave actual billed spend open. [Cost inputs and exact arithmetic](evidence/prior_review_claim_audit/receipt.json)
+
+[ran] The earlier five-crate claim holds on its named comparison. In order, operad theory, EIS, PCIV, LGGR and kernel have 0, 0, 1, 0 and 0 raw identical same-path Rust files. LGGR has one additional namespace-only match. The raw and translated results are tracked separately. The broader matched estate contains larger counts, with WDP and linear algebra as examples. [Named sample and paths](evidence/prior_review_claim_audit/receipt.json) [Full inventory](dual_homes.json.gz)
+
+<details>
+<summary>Exact arithmetic replay</summary>
+
+[ran] Rust 1.99.0 compiled the following listing with rustc --edition=2021 -O -C debuginfo=0 cost.rs -o cost.exe. The program exited zero. Values are tenths of a micro-USD. [Calculation receipt](evidence/prior_review_claim_audit/receipt.json)
+
+```rust
+// Usage and cost arithmetic from the attached review.
+// In the cost model below, all values are tenths of a micro-USD.
+fn rated(input: u64, output: u64, cache_reads: u64, multiplier: u64) -> u64 {
+    multiplier * (40 * input + 200 * output) + 2 * cache_reads
+}
+
+fn main() {
+    let a_lo = rated(100_000, 6_000, 0, 1);
+    let a_hi_open = rated(100_000, 6_000, 1_000_000, 1);
+    let d_lo_if_same_usage = rated(100_000, 6_000, 0, 2);
+    let d_hi_open_if_same_usage = rated(100_000, 6_000, 1_000_000, 2);
+    let b = rated(500_000, 83_000, 18_000_000, 1);
+    let ceiling_probe = (40 * a_lo, 40 * a_hi_open);
+    let a_table = 6_000_000;
+    let c_table = 60_000_000;
+    let d_table = 12_000_000;
+    let all_arms = 20 * (a_table + b + c_table + d_table);
+    let without_c = 20 * (a_table + b + d_table);
+    let output_token_ratio = (83, 6);
+    let wall_time_ratio = (42, 1);
+    assert_eq!(b, 72_600_000);
+    assert_eq!(ceiling_probe, (208_000_000, 288_000_000));
+    assert_eq!(all_arms, 3_012_000_000);
+    assert_eq!(without_c, 1_812_000_000);
+    assert_eq!((d_lo_if_same_usage, d_hi_open_if_same_usage), (10_400_000, 12_400_000));
+    println!("a={a_lo}..{a_hi_open} b={b} d_if_same_usage={d_lo_if_same_usage}..{d_hi_open_if_same_usage}");
+    println!("probe={}..{} all_arms={all_arms} without_c={without_c}", ceiling_probe.0, ceiling_probe.1);
+    println!("token_ratio={}/{} time_ratio={}/{}", output_token_ratio.0, output_token_ratio.1, wall_time_ratio.0, wall_time_ratio.1);
+}
+```
+
+</details>
+
+### Anomalon component counts at both pins
+
+[ran] A Rust census read regular Git blobs for all 58 manifest entries and seven Python roots, with the governance _law subtree listed separately. The morning pin is 1a6fad47e632a8e2017834494664c87c485e5d86 and the review pin is 063b897e8bd41368c808b0ea7af3033c87079144. The receipt contains all 132 component rows. [Workspace manifest](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/Cargo.toml#L3) [Census receipt](evidence/anomalon_review_component_census/receipt.json)
+
+[ran] The review pin has 1,198,661 nonblank lines across all tracked Rust source paths in the 58 entries, and 920,638 below their src/ directories. Excluding conventional test paths and filenames under src/ leaves 911,767 and still includes inline tests. There are 15,926 standalone test attribute lines across the full Rust path set. The main inventory now states its line and marker scopes explicitly. The earlier 914,805 aggregate is unreproduced by these filters. The morning pin has 1,198,399 full-path lines, 920,376 src/ lines, and 15,921 test attribute lines. [Census receipt](evidence/anomalon_review_component_census/receipt.json)
+
+[ran] The table compares the earlier report’s stated sizes with the exact counts. The source-path filter keeps only Rust src/ paths, and for both languages excludes conventional test directories and filenames. It retains comments, inline Rust tests and source with names outside those conventions. Markers are standalone Rust test attributes or Python def and async def lines beginning with a test name. These are counts of source lines. The prior-line column identifies the attached morning review.
+
+| Anomalon component | Prior line | Prior LOC | Morning all LOC | Morning filtered LOC | Morning all test markers | Review all LOC / test markers |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [omega_symbol_game](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_symbol_game) | 21 | 55.5k | 55,471 | 52,850 | 567 | 55,471 / 567 |
+| [omega_symbol_game_runtime](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_symbol_game_runtime) | 21 | 30.4k | 30,416 | 27,753 | 267 | 30,416 / 267 |
+| [omega_woland](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_woland) | 22 | 49.8k | 49,776 | 49,776 | 204 | 50,038 / 209 |
+| [omega_engine_woland](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_woland) | 22 | 78k | 123,520 | 78,141 | 2,166 | 123,869 / 2,177 |
+| [omega_engine_pfp](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_pfp) | 23 | 164k | 396,333 | 163,700 | 4,993 | 396,333 / 4,993 |
+| [omega_prompt_workbench](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_prompt_workbench) | 23 | 8.7k | 8,691 | 8,691 | 51 | 8,691 / 51 |
+| [omega_operads](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_operads) | 24 | 5.1k | 5,087 | 5,087 | 26 | 5,087 / 26 |
+| [omega_operad_theory](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_operad_theory) | 24 | 8.6k | 8,599 | 8,599 | 78 | 8,599 / 78 |
+| [omega_engine_operads](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_operads) | 24 | 88.7k | 125,329 | 87,504 | 1,722 | 125,329 / 1,722 |
+| [omega_prompt_civilization](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_prompt_civilization) | 25 | 12.9k | 12,932 | 12,932 | 140 | 12,932 / 140 |
+| [omega_engine_prompt_civilization](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_prompt_civilization) | 25 | 8.4k | 16,904 | 8,402 | 471 | 16,904 / 471 |
+| [omega_epistemic_immune_system](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_epistemic_immune_system) | 26 | 8.0k | 7,965 | 7,965 | 45 | 7,965 / 45 |
+| [omega_engine_epistemic_immune_system](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_epistemic_immune_system) | 26 | 8.2k | 16,078 | 8,244 | 393 | 16,078 / 393 |
+| [omega_engine_governance](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_governance) | 27 | about 56k | 73,763 | 45,819 | 1,363 | 73,763 / 1,363 |
+| [omega_engine_governance/_law](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_governance/_law) | 27 | about 130k | 147,791 | 147,791 | 0 | 147,791 / 0 |
+| [omega_policy](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_policy) | 27 | 5.8k | 5,808 | 5,808 | 57 | 5,808 / 57 |
+| [omega_engine_cognitive_operations](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_cognitive_operations) | 28 | 4.2k | 5,969 | 4,209 | 91 | 5,969 / 91 |
+| [omega_local_green_global_red_lggr](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_local_green_global_red_lggr) | 29 | 10.4k | 10,424 | 10,424 | 86 | 10,424 / 86 |
+| [omega_wdp](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_wdp) | 30 | 101k | 101,283 | 100,908 | 911 | 101,283 / 911 |
+| [omega_kernel](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_kernel) | 31 | 4.6k | 4,617 | 4,617 | 93 | 4,617 / 93 |
+| [omega_certifiers](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_certifiers) | 31 | 9.3k | 9,265 | 9,265 | 116 | 9,265 / 116 |
+| [omega_replay](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_replay) | 31 | 6.3k | 6,253 | 6,253 | 66 | 6,253 / 66 |
+| [omega_terminalizers](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_terminalizers) | 32 | 261 | 261 | 261 | 8 | 261 / 8 |
+
+[ran] WDP is largest by both Rust line filters at both pins. At the morning pin it has 911 standalone test attributes. The 912th literal match is a generated-source string in agent_contract.rs. The exact 204 Woland and 140 PCIV markers reproduce the earlier counts at the morning pin. Woland reaches 209 at the review pin. The terminalizer’s eight standalone attributes are under its crate path, and two separate attributes are in the workspace integration target. [WDP generated source](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_wdp/src/ddc/agent_contract.rs#L880) [Terminalizer integration](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/tests/omega_terminalizers/descent_integration.rs#L3)
+
+[inferred] Most quoted crate sizes match rounded full-path counts, which include test source. The Woland, PFP, PCIV, EIS and cognitive-operations Python sizes are consistent with the stated source-path filter and rounding. The operads Python result depends on the filter. Excluding only tests/ directories yields 88,270 lines. The governance counts of about 56k outside _law and 130k inside it remain unverifiable under the stated filters. The measured populations are 45,819 nonblank lines outside _law after test-path exclusion, and 147,791 inside _law. A narrower generated-validator count needs its file list. [Governance contract source](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_governance/_law) [Filter comparisons](evidence/anomalon_review_component_census/receipt.json)
+
+[ran] Independent Git grep counts matched both Rust metrics across all 116 member-and-pin rows. The integration attributes were checked separately. No component tests were executed in this census. The earlier scoped terminalizer execution is recorded above. [Independent counts](evidence/anomalon_review_component_census/receipt.json)
+
+<details>
+<summary>Rust census replay</summary>
+
+Compile the listing with Rust 1.99.0 using `rustc --edition=2021 -C debuginfo=0 -O census.rs -o census.exe`. Pass the Anomalon checkout path and then the two Git revisions. The independent check uses Git 2.54.0.windows.1 and its grep command with nonblank-line and standalone-attribute patterns, grouped by member path. Both commands exited zero in the reported run.
+
+```rust
+use std::collections::BTreeMap;
+use std::env;
+use std::io::{BufRead, BufReader, Read, Write};
+use std::process::{Command, Stdio};
+use std::thread;
+
+const RUST_ROOT: &str = "omega_engine/crates_rs";
+const PYTHON_ROOTS: [&str; 7] = [
+    "omega_engine_woland",
+    "omega_engine_pfp",
+    "omega_engine_operads",
+    "omega_engine_prompt_civilization",
+    "omega_engine_epistemic_immune_system",
+    "omega_engine_governance",
+    "omega_engine_cognitive_operations",
+];
+
+#[derive(Default)]
+struct Counts {
+    all_files: usize,
+    all_nonblank: usize,
+    production_files: usize,
+    production_nonblank: usize,
+    test_markers_all: usize,
+    test_markers_production: usize,
+    cfg_test_markers: usize,
+}
+
+fn git(repo: &str, args: &[&str]) -> Vec<u8> {
+    let result = Command::new("git").arg("-C").arg(repo).args(args).output().unwrap();
+    assert!(result.status.success(), "{args:?}: {}", String::from_utf8_lossy(&result.stderr));
+    result.stdout
+}
+
+fn designated_test(path: &str) -> bool {
+    let mut parts = path.rsplit('/');
+    let file = parts.next().unwrap();
+    parts.any(|part| matches!(part, "test" | "tests" | "testdata" | "__tests__"))
+        || matches!(file, "test.rs" | "tests.rs" | "test.py" | "tests.py" | "conftest.py")
+        || file.starts_with("test_")
+        || ["_test.rs", "_tests.rs", "_test.py", "_tests.py"]
+            .iter().any(|suffix| file.ends_with(suffix))
+}
+
+fn describe<'a>(path: &'a str, members: &[&str]) -> Option<(&'a str, bool, bool)> {
+    if let Some(rest) = path.strip_prefix("omega_engine/crates_rs/") {
+        let (member, relative) = rest.split_once('/')?;
+        return (path.ends_with(".rs") && members.contains(&member)).then(|| {
+            (member, relative.starts_with("src/") && !designated_test(relative), true)
+        });
+    }
+    let (root, relative) = path.split_once('/')?;
+    if !path.ends_with(".py") || !PYTHON_ROOTS.contains(&root) {
+        return None;
+    }
+    let root = if root == "omega_engine_governance" && relative.starts_with("_law/") {
+        "omega_engine_governance/_law"
+    } else {
+        root
+    };
+    Some((root, !designated_test(relative), false))
+}
+
+fn measure(counts: &mut Counts, contents: &[u8], production: bool, rust: bool) {
+    let source = String::from_utf8_lossy(contents);
+    let mut nonblank = 0;
+    let mut markers = 0;
+    let mut cfg_markers = 0;
+    for line in source.lines().map(str::trim).filter(|line| !line.is_empty()) {
+        nonblank += 1;
+        if rust {
+            markers += usize::from(line == "#[test]");
+            cfg_markers += usize::from(line == "#[cfg(test)]");
+        } else {
+            markers += usize::from(line.starts_with("def test_") || line.starts_with("async def test_"));
+        }
+    }
+    counts.all_files += 1;
+    counts.all_nonblank += nonblank;
+    counts.test_markers_all += markers;
+    counts.cfg_test_markers += cfg_markers;
+    if production {
+        counts.production_files += 1;
+        counts.production_nonblank += nonblank;
+        counts.test_markers_production += markers;
+    }
+}
+
+fn census(repo: &str, pin: &str) {
+    let manifest = String::from_utf8(git(repo, &["show", &format!("{pin}:{RUST_ROOT}/Cargo.toml")])).unwrap();
+    let members: Vec<_> = manifest.split_once("members = [").unwrap().1.split_once(']').unwrap().0
+        .lines().map(str::trim).filter(|line| !line.is_empty())
+        .map(|line| line.strip_prefix('"').unwrap().strip_suffix("\",").unwrap()).collect();
+    assert_eq!(members.len(), 58);
+    let mut counts: BTreeMap<_, Counts> = members.iter().copied().chain(PYTHON_ROOTS)
+        .chain(["omega_engine_governance/_law"]).map(|name| (name, Counts::default())).collect();
+    assert_eq!(counts.len(), 66);
+    let mut tree_args = vec!["ls-tree", "-r", "-z", pin, "--", RUST_ROOT];
+    tree_args.extend(PYTHON_ROOTS);
+    let tree = git(repo, &tree_args);
+    let selected: Vec<_> = String::from_utf8(tree).unwrap().split_terminator('\0').map(|entry| {
+        let (record, path) = entry.split_once('\t').unwrap();
+        let mut fields = record.split_ascii_whitespace();
+        let mode = fields.next().unwrap();
+        let kind = fields.next().unwrap();
+        let oid = fields.next().unwrap();
+        (path, mode, kind, oid)
+    }).filter_map(|(path, mode, kind, oid)| {
+        if !matches!(mode, "100644" | "100755") {
+            return None;
+        }
+        assert_eq!(kind, "blob");
+        describe(path, &members).map(|(group, production, rust)| (group.to_owned(), production, rust, oid.to_owned()))
+    }).collect();
+    let requests = selected.iter().map(|(_, _, _, oid)| oid.as_str()).collect::<Vec<_>>().join("\n") + "\n";
+    let mut child = Command::new("git").arg("-C").arg(repo).args(["cat-file", "--batch"])
+        .stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
+    let mut input = child.stdin.take().unwrap();
+    let writer = thread::spawn(move || input.write_all(requests.as_bytes()).unwrap());
+    let mut output = BufReader::new(child.stdout.take().unwrap());
+    let mut header = String::new();
+    let mut data = Vec::new();
+    for (group, production, rust, oid) in selected {
+        header.clear();
+        output.read_line(&mut header).unwrap();
+        let mut fields = header.split_ascii_whitespace();
+        assert_eq!(fields.next(), Some(oid.as_str()));
+        assert_eq!(fields.next(), Some("blob"));
+        let length = fields.next().unwrap().parse().unwrap();
+        assert!(fields.next().is_none());
+        data.resize(length, 0);
+        output.read_exact(&mut data).unwrap();
+        let mut separator = [0];
+        output.read_exact(&mut separator).unwrap();
+        assert_eq!(separator, [b'\n']);
+        measure(counts.get_mut(group.as_str()).unwrap(), &data, production, rust);
+    }
+    assert_eq!(output.read(&mut [0]).unwrap(), 0);
+    writer.join().unwrap();
+    assert!(child.wait().unwrap().success());
+    for (group, row) in counts {
+        println!("{pin}\t{group}\t{}\t{}\t{}\t{}\t{}\t{}\t{}",
+            row.all_files, row.all_nonblank, row.production_files, row.production_nonblank,
+            row.test_markers_all, row.test_markers_production, row.cfg_test_markers);
+    }
+}
+
+fn main() {
+    let args: Vec<_> = env::args().collect();
+    assert!(args.len() >= 3);
+    assert!(designated_test("src/checks/tests.rs"));
+    assert!(!designated_test("src/integration/mod.rs"));
+    assert!(designated_test("checks/test_gate.py"));
+    println!("pin\tgroup\tall_files\tall_nonblank\tproduction_files\tproduction_nonblank\ttest_markers_all\ttest_markers_production\tcfg_test_markers");
+    for pin in &args[2..] {
+        census(&args[1], pin);
+    }
+}
+```
+
+</details>
+
 ## Appendix F. Obligation sources and acceptance checks
 
-1. **Prove a task-specific Woland refinement.** [inferred] On a frozen collision task, supply the carrier, report, target, observation grant and checker. Produce a Lean decoder and Rust test that require refusal on the mixed fiber and correct classification after separation. Two to four days. [LGGR@0b026fac:lean4/LggrVII.lean:56](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lean4/LggrVII.lean#L56) [Codex@368ce91b:lean4/WitnessedDifference/ComponentReports.lean:37](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ComponentReports.lean#L37)
+1. **Connect the task-specific refinement to production v4.** [ran] On one frozen allocation task, the Lean and Rust comparison establishes the conditional decoder, the signed replay checks process observation custody, and the stock v3 run checks the final exit-status rule on all 27 worlds. [inferred] The remaining artifact is a trace from the pinned v4 action through signed admission to a verdict on the same bound candidate. Require rejection of stale candidate, grant or reply bindings and a separately reported execution error. Estimate after confirming the v4 host is available. [Conditional proof](#a-bound-verdict-for-one-lggr-allocation-task) [Signed observation](#authenticated-process-observations-for-the-allocation-task) [Stock host replay](#woland-verdicts-for-the-two-allocation-checker-conventions)
 2. **Prove re-review preserves decisions and findings.** [inferred] Bind the candidate, checker and transitive evidence dependencies. Compare a selective Rust replay to full re-review with stale, shared-dependency and disjoint-scope fixtures. Measure the saved checks. Two to four days. [Anomalon@063b897e:omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs:91](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs#L91) [Anomalon@063b897e:omega_engine_woland/use_cases/teamwork/finding.py:199](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/finding.py#L199)
-3. **Pin one shared export.** [inferred] Choose a PFP EIS or operad interface and generate the Anomalon binding. Require exact fixture parity and failure on deliberately drifted exports. Keep the recorded originals. One to three days. [PFP@0e47e7fe:wiki/gap_report.md:33](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/wiki/gap_report.md#L33) [TFQ@99eeda8e:vendor/engine/Cargo.toml:1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/Cargo.toml#L1)
-4. **Freeze the offline benchmark package.** [inferred] Generate sealed LGGR cohorts. Add the common gateway, exact paired scoring and harness negative tests for inaccessible truth. Accept reproducible IDs and results, equal observation budgets and exact sign-test fixtures. Two to three days offline. [LGGR@0b026fac:experiments/lggr_rsi_swarm/PROTOCOL.md:20](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/PROTOCOL.md#L20) [PFP@0e47e7fe:benchmarks/industry_replacement/run_live.py:209](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L209)
+3. **Pin the closed workflow colour export.** [inferred] Produce a generated Anomalon table from the pinned PFP closed enum and record the source and output digests. Check exact bytes and reproduce admission, refusal codes, and the changed-token control at the native workflow boundary. The prompt-span and operand contracts require their own compatibility tests. One to two days. [Projection and parity evidence](#pfp-colour-export-into-anomalon-workflow-ingress)
+4. **Freeze the offline benchmark package.** [ran] The public development replay covers 840 assigned deliveries and 280 independently graded LGGR worlds. [inferred] Its input and outcome contracts can be reused for a new, sealed cohort. Acceptance requires the actual Woland and vendor adapter environments to report no private sentinel in model-visible requests, files, tool output or carryover, with a positive leakage control and a separate host-side grading process. Estimate two to three days offline once the adapters are available. [Development replay](#lggr-three-arm-delivery-and-grading-replay) [Visibility contract](#benchmark-grader-visibility-and-execution-boundaries)
 5. **Extend the duplicate search.** [ran] All 3,360 indexed blob pairs have source classifications at 3,721 path pairs. [inferred] Add a source and statement crosswalk for concepts outside the lexical index and retain a pinned reference for each reviewed match. [Coverage check](#checkpoint-coverage-and-pin-check)
 
 [read] **Closed after the review pins.** OBL-04 closed for F, H, and the three declared witnesses, including fixed-suite-only Fano coverage. The recorded Anomalon run reports 376,306 comparisons with no disagreements. Four Rust mutations failed inside F and the restored solver passed. [ran] The archived receipt at the merge commits for PRs #97 and #114 matches the Anomalon pin byte for byte. [DER-340 closure and mutation evidence](https://github.com/dbccpage/omega_codex/blob/29ea8227b65655d1298ec0f1ce8e110a22fca823/dag/derivations/03_finite_obstruction/der_340_priced_observation.md#external-obl-04-execution-record)
 
 ### Checkpoint coverage and pin check
 
-[ran] The 33 spine nodes and 47 dependency arrows match the machine-readable graph. All 199 top-level Lean, executable and definition references resolve to nonblank lines in 129 files at the seven source pins. All 73 Lean references anchor their named declarations. The marginalization statement excerpt now includes the complete result type. The axiom lists record prior scoped Lean elaboration.
+[ran] The 33 spine nodes and 47 dependency arrows match the machine-readable graph. The edge audit rechecked 200 top-level Lean, executable and definition locator occurrences in 131 pinned files. Its two additional Lean locators were bound to the freshly elaborated proof applications. The axiom lists distinguish the checked declarations from their prose or implementation correspondences.
 
-[read] The single solid arrow has a direct proof application. The priced hidden-chord proof applies the priced-observation specification at its concrete instance. In the other 46 links the report records a prerequisite or a proposed correspondence and names the missing admission or refinement where needed. [Pinned proof application](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PricedHiddenChordSquare.lean#L212)
+[ran] The [incoming edge audit](#what-each-spine-arrow-asserts) identifies two proof applications and scopes their conclusion. The other 45 edges state the precise admission or binding still owed, including the nine conditional CODA layer checks.
 
-[ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records 2,629 Markdown path pairs with source dispositions and 122 awaiting them.
+[read] The standalone handoff carries this report, the spine JSON, the uncompressed duplicate inventory and the registered review evidence. Citations to checkout-only Atlas, Lean and Rust files link to an immutable Codex revision. The report links to the compressed copy of the duplicate inventory, whose unpacked bytes equal the standalone JSON.
+
+[ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records source dispositions for all 2,751 indexed Markdown path pairs.
+
+### Review handoff check
+
+[ran] The [short report](report/architecture_foundations_review_2026-11-13.md) contains T1 through T5 and the ranked obligations. This longer file retains the detailed evidence, links and execution record. The 33 spine records have 47 resolved dependency links and form an acyclic graph. The two open endpoints of the spine leave theorem or implementation fields empty where those artifacts are absent. [Spine records](spine_nodes.json)
+
+[ran] The handoff check covered 1,478 records including the Markdown candidate index. The [declared-source audit](#declared-source-links-and-the-horizon-claim) added 12 records, bringing the inventory to 1,490. All comparison records now carry proposed ownership, export disposition and evidence tags. The index locates its paths through the 2,751 stored pair endpoints. Eight ownership proposals, 44 export dispositions and six evidence tags were added to the existing source comparisons. The drift fields are unchanged. Canonical ownership is proposed and needs the author’s decision. [Duplicate inventory](dual_homes.json.gz) [Source comparisons](#next-source-comparison-batch)
+
+[inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
+
+### Woland v4 workflow status and checker verdict
+
+[read] The v4 host replays the retained native batches and checks the current source, checker and candidate bytes before running acceptance. A qualifying recheck can then schedule `native_post`. Native observations carry their own policy and coverage. Incomplete coverage stops protected work, and a complete batch with a non-PASS gate stops under `require_pass`. The CLI exposes `work_status`, `evidence_verdict` and `native_gate_coverage` as separate fields. [Host recheck](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_intelligence_host.py#L391-L412) [Native gate policy](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/actions.py#L787-L809) [Post-check route](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L847-L876) [CLI fields](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/entrypoints/teamwork_cli.py#L225-L246)
+
+[inferred] After an eligible passing v4 recheck, an admitted blocked `native_post` can leave `work_status` at `blocked` while `evidence_verdict` remains `CHECK_PASSED`. This implication assumes the retained producer, newest eligible recheck, current acceptance and merged final manifest stay fixed. The native observation carries the action's artifact map. Replay sends the blocked observation to the workflow stop handler, and the verdict pair selector skips it because the action kind is `native_gates`. A blocked `recheck` itself or a changed acceptance or final manifest follows the verdict guards. [Native observation](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_native_gates.py#L1732-L1740) [Run status](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/run.py#L84-L112) [Blocked reduction](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L1035-L1045) [Pair selection](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L59-L82) [Verdict guards](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L126-L162)
+
+[ran] The pinned Anomalon controls passed 15 v3 verdict and seat-credit cases and nine scope-validation cases. The controls exercise blocked rechecks, a changed final manifest, successor acceptance, and scope checks before native dispatch. The separate attempt at the full scoped v4 fixture stopped during prompt-forge setup with `HOST_OUTCOME_UNKNOWN` on the one-shot operad fixture used through the daemon path. [Pinned spans and execution receipt](evidence/woland_v4_check_boundary/receipt.json)
+
+[read] DER-370 models the eligible-pair selection and DER-371 models the verdict from supplied replay and receipt bindings. The new source trace applies at the host boundary where v4 must establish those bindings. [ran] The five DER-370 and seven DER-371 Rust checks passed in direct, standalone test builds. The receipt links the retained Lean results to both derivations. [Atlas DER-370](https://github.com/dbccpage/omega_codex/blob/49191bca417ee8d5e02819c5299cb99f79a03732/atlas/atlas_claim_ledger.md#der-370) [Atlas DER-371](https://github.com/dbccpage/omega_codex/blob/49191bca417ee8d5e02819c5299cb99f79a03732/atlas/atlas_claim_ledger.md#der-371)
+
+[ran] A paired `require_pass` replay exercised two pinned v4 traces through `native_post`. Both executed the same byte-checking command, admitted one recheck in the SQLite ledger, and returned the same checker verdict across the post-check observation. Each run carried the same final artifact manifest. The control reached `pending_host` with the false-urgency gate at `PASS`. Requiring the Master predicate at `native_post` yielded `HOLD` with complete declared coverage. The run became `blocked` with `NATIVE_GATE_POLICY_STOP`, and its verdict stayed `CHECK_PASSED`. Both next actions were `ddc_store`. [Paired replay receipt](evidence/woland_v4_check_boundary/post_check_replay.json) [Episode admission and caching](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_intelligence_host.py#L1327-L1355)
+
+[ran] The readback verified six native receipts, seven gate results and thirteen process captures, then reconstructed both checker stream digests from the saved bytes. Replay refused nine controls across the two traces. A forged stop flag, a transplanted reference, a changed candidate and changed receipt bytes each met their applicable guard. The second submission of each existing recheck returned the retained observation and each ledger still held one row. [Process and refusal evidence](evidence/woland_v4_check_boundary/post_check_replay.json) [Native replay](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_native_gates.py#L2144-L2159) [Policy guard](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/actions.py#L787-L809)
+
+[read] The replay used the pinned v4 coordinator, fixture PFP replies, a one-shot FFI adapter and the retained Rust operad, predicate and native-summary kernels. It stopped at the admitted `native_post` observation with signed observers absent. The stock daemon, full dispatcher and required finish stage remain open. [Operad source binding](evidence/woland_native_intake/receipt.json) [Predicate source binding](evidence/woland_predicate_replay/receipt.json) [Summary source binding](evidence/woland_retained_gate_batches/receipt.json)
+
+### PFP delivery freeze and evaluator inputs
+
+[ran] Replayed the pinned PFP industry runner on all 24 assignments across its six arms with a fixture provider. All 29 provider requests preceded the delivery freeze and carried an empty tool list. At each grading call, the probe read the written freeze and matched the delivery digest. Independent readback matched all 24 run IDs, task/arm pairs and delivery hashes. The grading path supplied exactly one `scenarios.json` file to the process-backend entry point for each of 21 deliveries, containing the operation from each scenario pair. The trusted grader kept the expectation for that operation. Three assignments recorded no delivery. [Execution receipt](evidence/pfp_evaluator_boundary/receipt.json) [Runner](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L226-L267) [Scenario projection](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/sealed_evaluator/scenario.py#L63-L70)
+
+[ran] Six pinned controls passed, covering the static literal and import scans, refusal without an isolated backend, selection of both configured backends, and stopping on ambiguous delivery. The backend-selection controls substitute availability and stop before provider construction. The replay used the local process backend and scripted completions. OS-level isolation remains open. [Control source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/tests/test_industry_replacement.py#L376-L402) [Control receipt](evidence/pfp_evaluator_boundary/receipt.json)
+
+[ran] Admission from an export containing all declared custody paths failed when a module opened `live_campaign.py` at import time. With both required resources restored from the same Git pin, the 111-module manifest check passed. The audited probe opened `live_campaign.py` and `campaign_ledger.py` 13 times each. Both are outside the declared custody sections. [read] Their contents supply source pins to the separate rational workflow specifications. [inferred] A portable admission manifest needs the file-read closure as well as the loaded-module list. [Closure discovery](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/build_manifests.py#L38-L69) [Import-time source pins](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/dag/benchmark/rational_workflows.py#L31-L51)
+
+[read] The freeze binds the submitted text digest to each run ID. The runner keeps its last text and disposition in a separate record. Its freeze and scoring supply no explicit success-claim field. [inferred] Reuse the observed post-freeze custody sequence in the endpoint adapters. Add a frozen success-claim field and run the same containment preflight on the actual Woland and vendor arms before scoring their false-success rates. [Record fields](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/arms.py#L85-L97) [Freeze and outcome](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/run_live.py#L248-L279)
+
+### Python definition matches and ownership
+
+[ran] Indexed 24,882 tracked Python paths and 65,756 definitions with at least 65 syntax-tree nodes and six statements. The scan found 7,111 matching definition groups across different Git blobs in different repositories. 30 groups contain 137 pairs with different defining names. Of those pairs, 122 fall outside the explicit path pairs in the prior inventory. The index retains source blobs, paths and definition spans. [Compressed candidate index](evidence/python_definition_matches/candidates.json.gz) [Scan and readback receipt](evidence/python_definition_matches/receipt.json)
+
+[ran] All seven Git revisions match the original review pins in the DAG. [Exact scan pins](evidence/python_definition_matches/receipt.json)
+
+[ran] Independently reparsed eight selected pairs and measured the line edits from each definition header through its last line. Both PCIV scope variants matched the independent Rust check on 256 ordered label pairs, or 512 comparisons. A synthetic control kept the same fingerprint after changing a module constant and produced a different result. The remaining 22 renamed groups are reviewed below. [Definition and finite check evidence](evidence/python_definition_matches/receipt.json)
+
+- **Synthetic DDC tape fixture** [read] The two helper bodies serialize the ordered payload, extend the tape digest chain and record the resulting steps. PFP holds the operad test fixture. Treat the Anomalon parity fixture as an export candidate once its complete fixture set and wire format agree. [ran] Definition lines +2/−1 from the first source to the second. [source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/tests/omega_operad_theory/generate_ddc_parity.py#L25) [source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/skill_operad/tests/test_contractive_bout_operad.py#L34)
+
+- **Paired promotion rescore** [read] Both definitions evaluate baseline, proposed, proposed and baseline before comparing the two results for each policy. PFP owns the comparison rule. Preserve the deployed Anomalon scorer and validate its evaluate_policy binding before an export. [ran] Definition lines +1/−2 from the first source to the second. [source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/domain/bounded_contexts/symbol_game/routing/score.py#L115) [source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/domain/aggregates/learning_policy.py#L190)
+
+- **Lean comment scanner** [read] Both implementations blank nested comments while retaining line structure. The 19L57G1 docstring cites the earlier parked audit. Genesis owns the verification convention. Preserve the PFP paper's captured original source as archival evidence. [ran] Definition lines +8/−4 from the first source to the second. [source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/ci/check_parked_audit.py#L75) [source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/limit_and_observer/verify_lean.py#L66)
+
+- **DDC breadth-first spanning forest** [read] These archive methods traverse an ordered undirected edge list from each unvisited vertex and return sorted tree-edge indices. The mathematical archive belongs to Omega Codex. Keep the Anomalon paper reference tied to its source edition. Constructor assumptions and complete consumers require their own check. [ran] Definition lines +1/−2 from the first source to the second. [source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/cochain.py#L166) [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/residual_projection.py#L183)
+
+- **PCIV taxonomy scope coverage** [read] Both predicates implement exact equality, a universal wildcard, and a dotted subtree match. PFP owns the taxonomy rule. Anomalon uses that predicate in its read-scope adapter, with separate placement checks. Both extracted functions agree with an independent Rust ancestry walk on the declared test matrix. [ran] Definition lines +1/−2 from the first source to the second. [source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operating_system/adapters/prompt_civ/domain.py#L22) [source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pciv/domain/society.py#L23)
+
+- **Typed operad exact duality binding** [read] Both methods compare the primal digest and dimension, then dispatch to an exact verifier and build a receipt. Anomalon owns that deployed adapter. PFP owns the mathematical input and receipt contract. Resolve the imported contract and invoked verifier before generating an export. [ran] Definition lines +1/−1 from the first source to the second. [source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/typed_operad.py#L316) [source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/ops/adversary/infrastructure/typed_operad.py#L316)
+
+- **Typed operad syntax prefilter** [read] Both prefilters decode a UTF-8 object, enforce the selected schema and bind the resulting payload digest. Anomalon owns the deployed adapter and PFP owns the packet contract. The imported validator and digest bindings require a cross-repository check. [ran] Definition lines +1/−1 from the first source to the second. [source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/typed_operad.py#L248) [source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/ops/adversary/infrastructure/typed_operad.py#L248)
+
+- **Genesis delta serialization** [read] The same normalized definition serializes new datum, form and rule records. Genesis owns the historical delta format. Preserve the original derivation snapshot in the PFP paper and treat the later Genesis research consumer as its own context. [ran] Definition lines +2/−4 from the first source to the second. [source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/original/code/derivation/engine.py#L301) [source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/identification_dual/dual.py#L832)
+
+[inferred] Matching definitions identify candidates for shared ownership. A generated export requires the same imports, receiver invariants, call contracts and relevant runtime behavior. The scan leaves differently structured implementations and definitions below its thresholds open.
+
+### Ownership of the remaining renamed Python definitions
+
+[ran] Measured all 117 renamed definition pairs in the remaining 22 groups, checking 77 pinned paths and 62 source blobs. Together with the earlier eight reviews, all 30 groups with renamed definitions have source dispositions. The per-pair receipt records exact definition spans, blob IDs and minimal line additions and removals. [Receipt and measured pairs](evidence/python_rename_context/receipt.json)
+
+[read] The golden-vector test files use the same assertion body and load 23 vectors per repository under different schema names and digest domains. The EIS danger and quorum methods share inner bodies. Anomalon wraps refusals as result values and PFP exposes the verdict or raises the typed refusal. The two operand readers share a body and bind different catalogue roots. These differences belong in the export contracts. [Anomalon fixture domain](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/golden_canonical_vectors.json#L2-L4) [PFP fixture domain](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/tests/golden_canonical_vectors.json#L2-L4) [Receipt and measured pairs](evidence/python_rename_context/receipt.json)
+
+- **JCS golden-vector fixture** [read] The two tests use the same test body and 23-row local vector files. The vectors name different versioned schemas and digest domains. Preserve repository-specific expected digests. [inferred] Share the fixture schema and regenerate per domain after exact byte replay. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_rfc8785_parity.py#L226-L249) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/tests/test_rfc8785_parity.py#L224-L247)
+
+- **Truncated rational series inversion** [read] The matched declarations implement the same inverse recurrence within two checker modules. Package context determines inputs and the checks that consume the output. [inferred] Keep frozen checker packages. Evaluate a shared exact-arithmetic helper only within a separately versioned package revision. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py#L115-L124) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py#L109-L118)
+
+- **EIS danger adapter** [read] The Anomalon public wrapper returns Ok or Err around its private helper. PFP exposes the verdict-returning method and propagates the typed refusal. The body delegates to the two-signal gate. [inferred] Share the inner predicate only after verifying the port and refusal translation. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/infrastructure/immune/oeeis_immune_adapter.py#L86-L113) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/infrastructure/immune/oeeis_immune_adapter.py#L74-L101)
+
+- **Typed refusal validation in the c032 checker suite** [read] Both definitions check a refusal against a closed code set and supplied case fields. The matched body leaves the enclosing checker, constants and grader contract separate. [inferred] Retain the pinned independent checker modules and outputs. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/demo_004/d_physics_mtheory/c032_six_d_sugra_anomaly_cancellation/judge_packet/checkers/sugra_matrix_checker.py#L162-L247) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/workflows/tasks/certified_challenges/c032_six_d_sugra_anomaly_cancellation/judge_packet/checkers/sugra_weight_checker.py#L69-L154)
+
+- **Truncated rational series multiplication** [read] Both bodies accumulate coefficients up to the requested degree with exact fractions. Benchmark ownership remains with the checked package. [inferred] Retain pinned checker source; require package-level controls for any future shared helper. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py#L101-L112) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py#L95-L106)
+
+- **Repository Python selection** [read] The functions prefer the Windows Python 3.12 launcher on the stated version branch and otherwise return the current interpreter. This is host environment policy. [inferred] Preserve host-specific launch and executable provenance. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_research_papers/use_cases/channel_e_verification.py#L23-L32) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/ops/research_papers/use_cases/channel_e_verification.py#L23-L32)
+
+- **Exact arithmetic float refusal fixture** [read] Both tests check that four matrix and scalar operations reject floats. The archives bind the test to independent package imports. [inferred] Preserve source editions and check active imports before considering an export. [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/code/tests/test_exactsym_coverage.py#L103-L111) [Source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/projection_obstruction/projection_obstruction_paper/code/tests/test_exact_engine_edges.py#L38-L49)
+
+- **Exact Möbius arithmetic in c036** [read] The same integer factor loop occurs in a reference solver and two graded checker contexts. The source match is in that arithmetic routine. [inferred] Keep solver and checker package custody distinct. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py#L77-L93) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py#L71-L87)
+
+- **Regime serialization under renaming** [read] The serializer reindexes forms and incidence data under two supplied permutations. The Genesis research variant documents the representation as forgetting presentation tokens. [inferred] Retain sealed and archived source links; require explicit type and consumer correspondence before export. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/domain/bounded_contexts/mathematics/solvers/iso.py#L113-L131) [Source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/limit_and_observer/code/quotient.py#L52-L66)
+
+- **Native K0 fixture assertions** [read] Both suites check three expected diagnostic classes and fixture residuals. Each binds its own host locator and adapter, and skips the live check when its binary is unavailable. [inferred] Share the fixture recipe with independent host and output receipts. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_exact_functional_port.py#L134-L144) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/tests/test_exact_functional_port.py#L134-L144)
+
+- **Operad retirement and yield fixtures** [read] Both assertions check exact decimal yield and retain unseen operads below a minimum trial count. A shared fixture leaves the scheduler and operational policy open. [inferred] Share cases after both imported functions and exact arithmetic agree on the frozen suite. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/tests/test_teamwork_operad_learning.py#L135-L151) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/workflows/tasks/yardstick/test_arm_yardstick.py#L171-L187)
+
+- **Duplicate JSON object key refusal** [read] All matched callbacks reject repeated keys from the supplied pair stream. They appear in separate parsers and independent archive verifiers. [inferred] Retain the local parser and test its own larger admissibility contract. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/domain/anti_skills/json_wire.py#L16-L22) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/infrastructure/legacy/use_cases/compile_catalog_v2.py#L316-L322)
+
+- **Ruff complexity finding adapter** [read] The helper invokes C901 with an explicit threshold and parses JSON findings. The method is internal in Anomalon and public in the matched PFP adapter. [inferred] Keep runtime version, threshold and result wrapper explicit in any generated adapter. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/infrastructure/python_development_office/ruff_complexity_analyzer.py#L17-L54) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/infrastructure/python_development_office/quality_adapters.py#L46-L83)
+
+- **Exact string-keyed field set** [read] The shared body rejects nonexact dictionaries, nonstring keys, missing fields and extra fields against its argument. Its accepted field sets come from the callers. [inferred] Export only with a pinned schema and consumer test; retain independent validation boundaries. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/domain/anti_skills/anti_skill_v2_support.py#L47-L57) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/ops/adversary/stage/domain/canonical.py#L19-L29)
+
+- **Operad operand source reader** [read] The implementation walks an explicitly selected ordered list under a module-bound catalogue. PFP binds operads/catalog/operands/v1 and Anomalon binds omega_engine_operads/catalog/operands/v1. [inferred] Keep the bound root and selected document hashes when generating a consumer export. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/infrastructure/fs/woland_operand_source.py#L21-L72) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/infrastructure/fs/adversary_operand_source.py#L21-L72)
+
+- **Five-vertex oriented simplex fixture** [read] All three definitions build the same enumerated simplex fixture. Its constructor and test consumers are edition specific. [inferred] Share only the pinned combinatorial fixture after checking constructor and ordering. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/tests/test_rust_cochain_adapter_parity.py#L363-L401) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/tests/normal_forms/test_tranche17_regge_bianchi_and_higher_coboundaries.py#L66-L109)
+
+- **Python source inventory adapter** [read] The body walks admitted paths and orders directory and file enumeration while rejecting symbolic-link Python files. Caller result interfaces are separate. [inferred] Require explicit root and result contracts before export. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/infrastructure/python_development_office/file_system_python_inventory_repository.py#L17-L40) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/infrastructure/python_development_office/quality_adapters.py#L16-L37)
+
+- **Test execution receipt reader** [read] The body reads sorted JSON receipt files through its local parse function. The call surface and parser binding are distinct. [inferred] Export only after matching parser, schema and source provenance. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/infrastructure/python_development_office/file_system_test_execution_receipt_repository.py#L26-L39) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/infrastructure/python_development_office/test_execution_receipts.py#L18-L31)
+
+- **Truncated rational series exponential** [read] The bodies implement the coefficient recurrence with zero constant term precondition. Surrounding graders retain their own output conditions. [inferred] Retain pinned grader modules with their case definitions. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py#L127-L136) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py#L121-L130)
+
+- **EIS allosteric quorum adapter** [read] Both bodies deduplicate normalized sensor IDs and invoke the supplied allosteric quorum. Anomalon wraps the private helper in Ok or Err, while PFP's method exposes a verdict or raises. [inferred] Compare the port, gate binding and typed refusal translation before creating an export. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_operads/infrastructure/immune/oeeis_immune_adapter.py#L123-L143) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/infrastructure/immune/oeeis_immune_adapter.py#L103-L123)
+
+- **Square table multiplication in tower evidence** [read] The definitions accumulate products from a local NOUGHT and assume the supplied square-table carrier. Versioned and research packages remain identifiable separately. [inferred] Validate the carrier, arithmetic and replay scope before any source consolidation. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/level_engine/payload/shared.py#L65-L77) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/v1/payload/size_keeping/spec.py#L74-L85)
+
+- **Integer-string preflight in benchmark checkers** [read] The same lexical helper appears in three pinned challenge families. Its permissive digit and minus handling is a property of this helper. The caller must establish final numeric admission. [inferred] Preserve the frozen cases and verify each caller's numeric admission before a shared export. [Source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py#L37-L44) [Source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py#L38-L45)
+
+[inferred] Generate an export only where the surrounding contract is also bound. The source dispositions cover the renamed groups from this index. The 7,081 other indexed groups and semantically similar definitions outside the scan have a separate coverage boundary. [Receipt and measured pairs](evidence/python_rename_context/receipt.json)
+
+### Matching Python definitions and Tower custody
+
+[ran] The 7,081 Python groups with no renamed pair represent 45,134 cross-repository definition pairs and 53,702 alias path pairs. At the previous inventory revision, 1,111 alias pairs had two exact paths in one row and 1,236 had corresponding directory roots and equal relative paths in one row. A further 1,155 shared an inventory row without that suffix binding. The other 50,200 lacked a path link in the prior inventory. [Previous inventory join](evidence/python_tower_paths/prior_path_links.json.gz) [Receipts and file map](evidence/python_tower_paths/receipt.json)
+
+[ran] A role-preserving map paired 3,808 Tower files between Anomalon and PFP. Of these, 3,132 had the same Git blob and 676 changed. The map adds exact file links for 351 alias pairs in the Python census and increases the number of definition pairs with every alias path linked from 2,142 to 2,493. The large search clusters include 12,680 currently unlinked path pairs across different mapped roles and 11,708 within a role with a different relative path. Those are syntax candidates with unresolved file correspondence. [Per-file custody and drift](evidence/python_tower_paths/tower_file_pairs.json.gz) [Receipts and file map](evidence/python_tower_paths/receipt.json)
+
+| Role | Paired files | Identical blobs | Changed blobs | Line edits, Anomalon to PFP |
+| --- | ---: | ---: | ---: | --- |
+| Level Engine v1 frozen evidence | 1864 | 1754 | 110 | +110 / −110 |
+| Level Engine v2 package resources | 1038 | 708 | 330 | +1331 / −1331 |
+| Versioned Level Engine evidence resolver | 1 | 0 | 1 | +2 / −2 |
+| Tower Level Engine research producer | 773 | 655 | 118 | +543 / −558 |
+| Tower reach records and replay | 131 | 14 | 117 | +132 / −138 |
+| Moved reach injection record | 1 | 1 | 0 | +0 / −0 |
+
+[read] Both resolvers use the full recorded revision for v1 and installed resources for v2. The v2 branch rejects a recorded revision, and the optional digest binds the actual bytes returned. The two files differ on two import lines. [ran] Among the changed files, 109 in v1 and 108 in reach differ only by one canonicalization profile marker. Those changes still distinguish the recorded bytes. The reach injection record has one shared blob at its two explicit paths. [PFP resolver](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/resolver.py#L37-L72) [Anomalon resolver](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/level_engine/resolver.py#L37-L72) [Historical producer](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/v1/README.md#L1-L17) [Receiving ledger](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_research/reach/README.md#L1-L30) [Receipts and file map](evidence/python_tower_paths/receipt.json)
+
+[inferred] Put the reference producer and versioning contract in PFP. Keep Anomalon responsible for the resource binding and deployed adapters. Preserve each historical digest and the pinned edition that resolves it. Any generated package must be admitted with its own resource manifest and checked output on the consuming host. [Receipts and file map](evidence/python_tower_paths/receipt.json)
+
+### Shared release tooling and frozen package custody
+
+[ran] Six shared release tool and test families account for 9,135 previously unlinked definition-path comparisons across 4,034 file pairs. Of these definition-path comparisons, 5,865 involve LGGR or Institutions. Across the whole file-pair set, 3,962 pairs bind different publication title strings, nine bind the same title string and 63 are missing a title on at least one side. The file-pair index links the definition spans, source blobs, metadata and line edits. [Source and byte checks](evidence/paper_release_tool_custody/receipt.json) [File-pair index](evidence/paper_release_tool_custody/file_pairs.json.gz)
+
+| Source family | Definition-path comparisons | File pairs |
+| --- | ---: | ---: |
+| `rebuild_release.py` | 4,615 | 1,133 |
+| `deposit_paths.py` | 1,767 | 1,019 |
+| `verify_deposit.py` | 1,295 | 759 |
+| `regen_sha256sums.py` | 1,050 | 1,050 |
+| `paper_spine.py` | 212 | 24 |
+| `test_release_envelope.py` | 196 | 49 |
+
+[read] The matched builders and deposit helpers read a local manifest. The spine traversal works on the local expression tree, and the matched census mutation test uses its own frozen fixture. The PFP Authority Firewall verifier returns an empty error list from its archive helper when the rebuild tool is absent. Its main function prints the archive success line on that result. [ran] The pinned PFP import has this missing tool. [Builder and manifest reader](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/009_conditional_density_lift_and_dual_witness_xi_functional/tools/rebuild_release.py#L75-L85) [PFP archive helper and output](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/non_pfp/010_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/verify_deposit.py#L191-L240) [Source and byte checks](evidence/paper_release_tool_custody/receipt.json)
+
+[ran] The LGGR Authority Firewall and PFP import share the same Git ZIP blob and manifest. All 33 listed members match inside the ZIP. Against the same manifest, the LGGR tree has 31 matching and two changed members. The PFP tree has 19 matching, six changed and eight missing members. The Institutions 002 tree and its tracked ZIP each match all 61 listed members. [LGGR Authority Firewall manifest](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/MANIFEST.sha256#L1) [PFP import manifest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/non_pfp/010_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/MANIFEST.sha256#L1) [Institutions 002 manifest](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/papers/002_institutions_that_can_know/MANIFEST.sha256#L1) [Source and byte checks](evidence/paper_release_tool_custody/receipt.json)
+
+[ran] The two other sample trees have no tracked top-level ZIP in the examined package roots. The PFP III review tree has 52 matching and 29 changed listed members. The Codex CODA archive tree has 76 matching, three changed and four missing listed members. These are pinned tree measurements. [PFP III manifest](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/pfp/publication/author_review_2026_10_23/003/MANIFEST.sha256#L1) [Codex CODA manifest](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/MANIFEST.sha256#L1) [Source and byte checks](evidence/paper_release_tool_custody/receipt.json)
+
+[inferred] Keep the frozen release at its recorded digest and the repository copy at its own revision. A shared tool can serve distinct papers if it binds the local manifest and reports whether it actually ran the archive comparison. An archive custody result leaves the mathematical claims to their separate checks. [Source and byte checks](evidence/paper_release_tool_custody/receipt.json)
+
+### Tower level identity and versioned checker bytes
+
+[ran] Recomputed all 101 row digests from the shared byte-pinned stage table. Anomalon retained the same table blob at the historical path named by the bindings. The stage-registry comment names a later archive path that does not resolve at that historical pin. Each repository has 99 v1 and 99 v2 bindings. Levels 12 and 20 are absent from those binding directories. All 396 bindings match the table and row digests. The v1 and v2 bindings retain level, challenge, kernel, answer type and fixture roles while changing the target tuple. [Stage registry](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_research/reach/stage_registry.py#L23-L65) [Example v1 binding](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/v1/bindings/L093.json#L16-L34) [Stage and checker readback](evidence/tower_stage_custody/receipt.json)
+
+[ran] Resolved the 24,388 remaining Tower alias comparisons through declared adapter levels or the challenge IDs in the bindings. 23,416 attach to different levels and 876 to the same level. The remaining 96 have no two-sided level assignment in the measured bindings. Of those, 68 share a payload-relative path and 28 remain without that correspondence. The independent adapter check found 23,408 different checker IDs and 340 same checker IDs in the adapter subset. In each repository, the 99 research adapters differ from their same-level v1 adapters only by two provenance comment lines. [Per-alias attachment](evidence/tower_stage_custody/pair_attachments.json.gz) [Stage and checker readback](evidence/tower_stage_custody/receipt.json)
+
+[ran] All 99 v1 checker digests per repository match the declared historical bytes reachable in the Anomalon clone. All 99 v2 checker digests per repository match the corresponding current checker bytes at the review pins. The recorded Anomalon v2 commit and path resolve to the old v1 bytes in every case. The PFP v2 path was unavailable at its recorded commit in the audited clones. [read] The receiving code reads an explicit target repository alias and compares the source digest and registered tuple before accepting a checker of record. [Anomalon v2 example](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/level_engine/v2/bindings/L093.json#L24-L34) [PFP v2 example](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/v2/bindings/L093.json#L24-L34) [Receiving pin checks](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_research/reach/receipt.py#L388-L410) [Stage and checker readback](evidence/tower_stage_custody/receipt.json)
+
+[inferred] Preserve table lineage, adapter editions and checker source bindings separately. The smallest remaining execution check is to supply the configured target clone or explicit mapping and verify every v2 commit, path and digest through the actual receiving resolver. Matching current checker bytes identifies a candidate source for that mapping. [Stage and checker readback](evidence/tower_stage_custody/receipt.json)
+
+### Tower receiving resolver and effective checker bytes
+
+[ran] Mapped the receiving target alias to the audited Anomalon clone and ran both pinned Git resolvers. All 198 v1 tuple checks matched their recorded digest. All 99 Anomalon v2 lookups returned the prior bytes, and all 99 PFP v2 lookups returned no bytes with that clone mapping. The resolver reads through the configured clone and full recorded commit. [Git resolver](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_research/reach/pins.py#L23-L45) [Runtime replay evidence](evidence/tower_receiving_resolver/receipt.json)
+
+[ran] The pinned PFP receiving checker exercised eight scoped variants of the level 002 record, four per repository input. Each v1 literal case cleared the checker-specific pin check. The v2 literal cases reported a mismatched digest for Anomalon and an absent checker for PFP. Supplying the corresponding current bytes under the exact v2 tuple through the test resolver cleared the checker-pin message in both cases. Supplying the historical bytes there returned the digest refusal. All packet terminals remained REFUSED with RR-PIN and RR-TRANSPORT-INVALID from the larger record replay. [Receiving pin checks](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_research/reach/receipt.py#L388-L410) [Runtime replay evidence](evidence/tower_receiving_resolver/receipt.json)
+
+[ran] Both pinned assemblers produced identical effective source for the corresponding 99 current checkers. They inserted a shared, separately hashed package preamble for every current checker and left all 99 historical checker byte strings unchanged. A v2 checker source digest therefore binds its obligation file. Reproducing execution also needs the admitted preamble bytes. [Preamble assembly](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/adapters/mssn_research/checkers/assemble.py#L12-L26) [Runtime replay evidence](evidence/tower_receiving_resolver/receipt.json)
+
+[ran] The isolated Anomalon receipt import stopped on the absent `omega_engine_pfp.domain.lean_bridge.models` path. Its pinned tree has the axiom list in the verification bounded context. The Anomalon resolver ran separately, and the PFP receiver supplied the packet checks. [inferred] Verify the intended deployment clone and its explicit aliases, bind the effective checker source, and replay an accepted current receipt before admitting a shared export. [Anomalon receipt import](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/reach/receipt.py#L42) [Anomalon axiom list](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/domain/bounded_contexts/verification/lean_bridge.py#L14) [Runtime replay evidence](evidence/tower_receiving_resolver/receipt.json)
+
+### Woland v4 re-review after a dependency change
+
+[ran] Paired the default full schedule with `quorum3` on two repairs. In both pairs Polina flagged the primary file and Annushka was initially clean. The full schedule ran 15 post-repair reviews per case, and `quorum3` ran three. When the repair also changed the dependency Annushka checks, full review recorded her finding and requested another repair. `quorum3` recorded `REPAIR_COHORT_SCOPE` for her seat and advanced to `native_pre`. When the dependency stayed fixed, both schedules advanced to `native_pre`. The four runs reached this boundary with `OPEN_RESIDUAL` and zero original-check episodes. [Trace and source custody](evidence/woland_rereview_view/receipt.json) [Pinned quorum policy](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml#L29-L36) [Cohort assignment](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L575-L588)
+
+[ran] Replayed the six earlier Lean statements and all 524,288 finite Rust schedule comparisons. The axiom-free `selective_valid_iff_view_eq` requires equality of every skipped seat's supplied view to guarantee replay for all deterministic Boolean reviewers. `selective_matches_full` uses `propext`. The cost result uses `propext` and `Quot.sound` for additive natural reopening weights. The fixture gives one deterministic review whose observed dependency changes after a prior clean result. [Exact formal statements and cost scope](#minimum-re-review-at-fixed-input-views)
+
+[inferred] Prior findings alone cannot guarantee replay parity for the supplied dependency fixture. A policy that claims full-review equivalence needs the pre- and post-repair inputs and a retention check for skipped reviewers. The fixture uses a one-shot Rust intake adapter and scripted replies. Production views, the full dependency graph, checker outcome and end-to-end costs remain open.
+
+### LGGR H2 adaptive policy preflight
+
+[ran] Compared public projections of the 120 H1 and 160 H2 development worlds. Each cohort had distinct projections, their intersection was empty, and neither intersected the 408 pinned historical instances. The projection includes module specifications, global constraints, advertised domains and check menus. The comparison leaves semantic equivalence and fresh private isolation open. [Cohort readback](evidence/lggr_h2_adaptive_policy/receipt.json)
+
+[ran] Built a four-unit decision tree for each H2 world from the public problem and frozen files. The objective maximizes mass certified under an explicit uniform prior on admitted assignments, with that mass split evenly over the legal malformed masks for each in-domain assignment. The search stops when all surviving assignments require the same verdict, and otherwise compares the sums of certified mass over the branches of every unused affordable check. It defers if it reaches an unresolved branch. The solver matched a direct two-unit calculation on all 160 menus and unpruned four-unit search on one case per family/control cell, 12 in all. At four units adaptive selection strictly improved this objective over every fixed subset on 144 menus. None of the menus admitted a fully decisive four-unit policy on the modeled support. [Control construction](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/generate.py#L201-L213) [Gateway cost and reply rules](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/evidence_access.py#L24-L36) [Exact weights and paths](evidence/lggr_h2_adaptive_policy/receipt.json)
+
+[ran] On the hidden states of the development fixtures, the selected policies certified 43 of 160 decisions, including eight of 48 accepts, 13 of 80 rejects and 22 of 32 mismatches. They deferred on 117. The earlier reply-aware upper bound was 94 of 160. The pinned gateway reproduced all 425 selected replies with the recorded costs and refused all 160 repeat queries. The independent checker reconstructed the terminal support for every path. Changing all 160 hidden assignments and the 128 in-domain malformed masks preserved every root choice and objective weight. [Replay and control receipt](evidence/lggr_h2_adaptive_policy/receipt.json)
+
+[read] `V_bellman` covers the finite minimum worst-case cost of a fully correct observation policy. The development search shares its partition and cost structure and adds a separate prior and fixed-budget certification objective. [inferred] Keep the policy as a no-model development baseline. A viable H2 evaluation still needs fresh private cases, the actual comparator arms, and their solve and accept-recall results under the same four-unit cap. [Lean boundary](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L697) [Development cohort](#lggr-development-cohort-preflight)
 
 ## Execution record
+
+- [ran] Rechecked 58 spine declarations from 45 pinned source modules and verified their recorded axiom sets. The standalone handoff check replayed the T1–T5 artifact structure and attachment bindings. [Proof and handoff receipt](evidence/spine_axiom_completion/receipt.json)
+
+- [ran] Read the remaining 806 matched Rust body comparisons. The isolated LGGR replay passed two tests with 912 preimage or digest comparisons and three blank-namespace refusals. [Remaining Rust body index](evidence/remaining_rust_body_drift/receipt.json)
+
+- [ran] Measured 478 contract and policy body comparisons and ran 73 tests on the pinned enforcement and decision modules. The two new differential tests cover three finding variants and the loss of separate seat and citation identity. [Governance body comparison](evidence/governance_rust_body_drift/receipt.json)
+
+- [ran] All 65 PCIV, operad and EIS comparisons were source-read and measured. The isolated Rust suite passed 14 tests including three new differential tests. [Changed-body source and replay receipt](evidence/pfp_native_body_drift/receipt.json)
+
+- [ran] Read pinned Rust sites for 110 remaining multi-name body groups and compiled four exact matrix-entry declaration spans in a standalone test harness. Both tests passed, including 784 direct entry comparisons and a same-type argument-order negative control. [Renamed Rust body index](evidence/renamed_rust_body_index/receipt.json)
+
+- [ran] Rechecked 21 renamed Rust body groups and ran 117 paired evaluator cases plus 50 cross-estate dispatch lookups. The receipt records the corrected summary admission fixture, both pinned builds and the slot 5 diagnostics difference. [Gate rename replay](evidence/woland_gate_rename/receipt.json)
+
+- [ran] Replayed the pinned PFP migration path rules against Git trees and the declared Anomalon baseline. Traced eight unresolved references to four registered source pairs and two exact deletions. [PFP migration map receipt](evidence/pfp_migration_map/receipt.json)
+
+- [ran] Read all 42 regular files from pinned PFP Git objects, compared copies across the seven pins, and resolved 17 fixture includes to 16 local paths. Cargo metadata exited 101 on the incomplete outer workspace. [Outer Rust tree receipt](evidence/pfp_outer_rust/receipt.json)
+
+- [ran] The [fixed-cohort decision replay](#exact-cohort-decisions-with-partial-evidence) passed five offline Rust tests and independent BigInt checks for all 4,116 partial metric comparisons and 59,780 directional inequalities. The receipt retains the proposed scoring boundaries and versions.
+
+- [ran] The [prior review claim audit](#claim-by-claim-ledger-for-the-attached-review) bound the attached lines by SHA-256, rechecked the two pilot reports and local Git search, and reran exact cost arithmetic under the recorded planning inputs.
+
+- [ran] The [component census](#component-counts-across-the-seven-pins) matched independent Git counts in all 37 new scopes. Four PFP vocabulary tests, 28 LGGR guard tests and 13 Institutions inquiry tests passed offline on the listed Git blobs, with the command and tool versions in the [receipt](evidence/component_scope_census/receipt.json).
+
+- [ran] The [spine edge audit](#what-each-spine-arrow-asserts) re-read 200 top-level locators in 131 pinned files, checked the 47 diagram edges and elaborated nine unchanged Lean modules. Lean 4.33.0 printed axioms for the two exact application targets and three neighboring statements. The [source receipt](evidence/spine_edge_audit/receipt.json) records the commands, source bindings and scope.
+
+- [ran] The [declared-source audit](#declared-source-links-and-the-horizon-claim) checked 314 foreign Markdown locators and 18 distinct file diffs. It elaborated the pinned Codex and TFQ horizon declarations, passed four isolated Rust tests, and verified 508,077 report cells. The receipt records source hashes, tool versions and commands.
+
+- [ran] The [Woland cost accounting replay](#woland-cost-admission-and-accounting) checked 11 existing synthetic tests, eight SQLite ledgers, 183 pinned Anomalon source blobs and three independent Rust arithmetic tests. The receipt records tool versions, commands and exit codes.
+
+- [ran] The [Anomalon component census](#anomalon-component-counts-at-both-pins) read 132 component rows at the two Anomalon pins. Rust 1.99.0, Git 2.54.0.windows.1 and the independent Node v25.3.0 check exited zero. The independent pass matched both Rust metrics for each of the 116 member-and-pin rows.
+
+- [ran] [Final Markdown dispositions](#final-markdown-source-dispositions) verified the last 60 indexed pairs and compared three WDP fixture files across the pinned mirrors. Git 2.54.0.windows.1 and Node v25.3.0 exited zero on the scoped rechecks.
+
+- [ran] [Host documents and curriculum templates](#operads-and-eis-host-documents-and-curriculum-templates) verified 62 Markdown path pairs and rechecked pinned host projections and the Rust graph locator. Git 2.54.0.windows.1 and Node v25.3.0 exited zero on the scoped rechecks.
 
 - [ran] [Institutions paper and WDP custody](#institutions-paper-wording-and-wdp-source-custody) verified 57 Markdown path pairs and the original bytes of three preserved WDP inputs. Git 2.54.0.windows.1 and Node v25.3.0 exited zero on the scoped rechecks.
 
@@ -4766,7 +8111,7 @@ run_cmd do
 
 - [ran] The [RSI and Bell custody comparison](#rsi-and-bell-package-custody) checked six relocated trees and replayed eight Lean declarations and 17 Python tests in the Institutions paper.
 
-- [ran] The [Woland transport replay](#woland-offline-transport-replay) covered four v3 controls through the public executor and accounted gateway. It recorded the v4 native intake refusal.
+- [ran] The [Woland transport replay](#woland-offline-transport-replay) covered four v3 controls through the public executor and accounted gateway. The operation-bound v3 fixture recorded an unavailable host. The [native-intake follow-up](#woland-operation-validation-and-the-v4-intake-gate) corrected the run label and reached the actual v4 intake gate with a narrow executable.
 
 - [ran] The [adapter admission preflight](#benchmark-adapter-cost-and-checker-boundaries) exercised two source budget boundaries, the configured checker child and vendor CLI help. Cross-arm adapter and isolation integration remain open.
 

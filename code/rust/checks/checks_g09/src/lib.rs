@@ -19,4 +19,6 @@ pub mod pyjson;
 pub mod register_m5;
 pub mod textscan;
 
+pub mod activation_density;
+
 pub mod activation_foc;

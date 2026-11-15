@@ -252,7 +252,7 @@ fn actual_lean_software_model_and_table_corruptions() {
 fn source_and_check_inputs_match_custody() {
     let root = repo_root();
     let custody: Value =
-        serde_json::from_slice(&fs::read(root.join(format!("{DIR}source_custody.json"))).unwrap())
+        serde_json::from_slice(&fs::read(root.join(format!("{DIR}integration_source_custody.json"))).unwrap())
             .unwrap();
     for item in custody["inputs"].as_array().unwrap() {
         let p = item["path"].as_str().unwrap();

@@ -1,0 +1,91 @@
+{
+  "schema": "omega_codex.lggr_f3_single_crossing_custody/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
+  "source_claim": "LGGR-PI-F3",
+  "published_leaf": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+  "inputs": [
+    {
+      "path": "lean4/WitnessedDifference/SingleCrossing.lean",
+      "sha256": "eb8e6f56bb8f7f2904adc90feab337ae6bf03c8eebacb6f0cf0765fe55eb8a2e"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/evidence/CrossingOracle.lean",
+      "sha256": "09749119076d1a18775cea59ef71de7f681bb8cf7144261d141914952d44cae3"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_single_crossing.rs",
+      "sha256": "174c803a61efc4e6454a45a5f0495ff8e79d7f909de12eb8564bab88aad6711e"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/evidence/comparison.tsv",
+      "sha256": "cdfce7c0d1247465a8e43b7a4978c7e5d9089173485c23dda716b0cd002fe715"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/evidence/lean.json",
+      "sha256": "36481c06e580dd26070add3c1136db258094e769f73aed84ba1011ee35a8fe58"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
+    }
+  ],
+  "source_reuse": "The complete SingleCrossing/alwaysPositiveDerivative block and three proof texts are unchanged after newline normalization, inside SourceInteger. The published file is untouched.",
+  "constructed_mean_value_instance": "The rational quadratic peak x*(1-x), with witness c=x+(y-x)/2 for every x<y; no existential selection axiom.",
+  "remaining": [
+    "Real host and compatibility with the paper derivative.",
+    "Mean-value existence for the intended curves from continuity/differentiability under an explicit analysis host.",
+    "Original floating-point activation_density_curve and 1001-point optimizer ports, including clipping, powers, endpoint and tie behavior; the rational quadratic is a theorem witness, not that source fixture.",
+    "Deriving the sign condition from primitive capability/defect assumptions is not claimed by the paper or this import."
+  ],
+  "complete_f3_import": false,
+  "lggr_deletion_eligible": false
+}

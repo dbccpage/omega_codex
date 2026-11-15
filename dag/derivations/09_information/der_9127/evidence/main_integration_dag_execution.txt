@@ -1,0 +1,28 @@
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `dev` profile [unoptimized] target(s) in 0.22s
+     Running `code\rust\target\debug\validate_derivation_dag.exe`
+{
+  "valid": true,
+  "schema_version": "1.0.0",
+  "total_nodes": 582,
+  "bucket_counts": {
+    "DERIVED": 490,
+    "OWED": 82,
+    "IMAGINED": 10
+  },
+  "total_edges": 1861,
+  "requires_admission_edges": 717,
+  "lean_modules_verified": 373,
+  "total_lean_theorems": 10068,
+  "rust_checks_executed": 0,
+  "rust_checks_with_skipped_tests": {},
+  "rust_checks_executed_without_skips": 0
+}

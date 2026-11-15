@@ -1,0 +1,2997 @@
+{
+  "evidence_tag": "ran",
+  "scope": "All retained changed-body entries where both paths identify PCIV, operads, operad theory or EIS in the pinned Rust index.",
+  "selected": {
+    "files": 57,
+    "file_pairs": 34,
+    "comparisons": 65,
+    "by_domain": {
+      "epistemic_immune_system": 11,
+      "operad_theory": 34,
+      "operads": 3,
+      "prompt_civilization": 17
+    },
+    "by_class": {
+      "admission": 5,
+      "numeric": 3,
+      "identity": 15,
+      "fixture": 34,
+      "binding": 5,
+      "dispatch": 1,
+      "refactor": 2
+    }
+  },
+  "indexed_total_file_pairs": 516,
+  "indexed_total_body_comparisons": 1349,
+  "index_digest": "9730e60745cd793dd34361cc82e24d616c5dbed2702ecce6f16391c53d6f5e27",
+  "source_method": "Read exact Git blobs by revision and path, recompute SHA-1 and SHA-256, locate the indexed named declaration and lexically balance braces through quoted text and comments. Source dispositions are at the function span. Direct edit counts use line longest common subsequence after CRLF normalization.",
+  "dispatch_selectors": {
+    "left_spellings": 28,
+    "right_spellings": 8,
+    "left_only_arms": [
+      [
+        "apply_mutation",
+        "forge_apply_mutation"
+      ],
+      [
+        "allocate_reserves",
+        "forge_allocate_reserves"
+      ],
+      [
+        "partition_fronts",
+        "fitness_partition_fronts"
+      ],
+      [
+        "reduce_selected_attempt_outcome",
+        "fitness_reduce_outcome"
+      ],
+      [
+        "calculate_shortest_hop_distance",
+        "immunity_hop_distance"
+      ],
+      [
+        "calculate_evaporation_weight",
+        "matching_evaporation_weight"
+      ],
+      [
+        "select_precedents",
+        "matching_select_precedents"
+      ],
+      [
+        "pareto_replaces",
+        "society_pareto_replaces"
+      ],
+      [
+        "is_migration_allowed",
+        "society_is_migration_allowed"
+      ],
+      [
+        "calculate_attenuation_weight",
+        "lamarckian_attenuation_weight"
+      ]
+    ],
+    "right_only_spellings": []
+  },
+  "colour_comparison": {
+    "repo": "proposal_fidelity_protocol_pfp",
+    "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "file": "code/rust/core_operad_canon/src/lib.rs",
+    "first_line": 171,
+    "blob": "833b874adf2034c0465637696fc8bfb35eb04d0c",
+    "sha256": "4032932f27c8e2997ec78d537caf9a370d6b7fb756f92f30c502176020d34714",
+    "in_same_order": [
+      "Audit",
+      "Code",
+      "Contract",
+      "Diagram",
+      "Ledger",
+      "Paper",
+      "Post",
+      "Proof",
+      "Receipt",
+      "State"
+    ]
+  },
+  "count_reconciliation": {
+    "matching_direct_measure": 64,
+    "changed_body": "stimulate",
+    "retained_measure": {
+      "lines_added": 26,
+      "lines_removed": 12
+    },
+    "full_body_measure": {
+      "lines_added": 27,
+      "lines_removed": 13
+    },
+    "confirmation": "git diff --no-index --numstat and --minimal --numstat both returned 27/13 and difference exit 1"
+  },
+  "replay": {
+    "compiled_pins": [
+      {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "ref": "omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+        "blob": "4787c4be2e568a89acc3b251b73197472dbbbe79",
+        "sha256": "1062ac6517fc666fa8d8320fc50e242bdcafc0f185024e90d2e573ea9e37f044",
+        "copied_as": "a_admission.rs"
+      },
+      {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "ref": "omega_engine/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+        "blob": "6fbb1773d8fba5f6b35a8dc057fa03871f73d138",
+        "sha256": "d0b6dc607c242bdb71b888c6b2a336f7c3f6c5ffd8bbbbfe7b40a7998a15a72b",
+        "copied_as": "a_family.rs"
+      },
+      {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "ref": "omega_engine/crates_rs/omega_types/src/ddc_op.rs",
+        "blob": "d0703247888b65b40a7fe1c799a66dc267f5a212",
+        "sha256": "fd852959ecdbb3f655d17d8b80e8503423fb966ff452efa5d8c7a26636daa71d",
+        "copied_as": "ddc_op.rs"
+      },
+      {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "ref": "omega_engine/crates_rs/omega_epistemic_immune_system/src/lib.rs",
+        "blob": "c48050706ad1771679a4b1a01db1d1bd603e1020",
+        "sha256": "c14f0c4350ce0dd5373891b338be11adb4884a0b43fcc775a41ba3c240c671f5",
+        "copied_as": null
+      },
+      {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "ref": "code/rust/core_epistemic_immune_system/src/admission.rs",
+        "blob": "ecc4e364498361bebf4e4b1b55b12abe7d90f257",
+        "sha256": "f3f2972aa1ab7bd1aafccbb89ac584883450b0af68d963f4e5355f3a68f256af",
+        "copied_as": "p_admission.rs"
+      },
+      {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "ref": "code/rust/core_prompt_civilization/src/prompt_family.rs",
+        "blob": "0761bca45f3c63753b79378e17f057bb90500277",
+        "sha256": "de795dc640772fe6699825cc18e149ca3fe9e8054f1d79f503906794dd680139",
+        "copied_as": "p_family.rs"
+      },
+      {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "ref": "code/rust/core_epistemic_immune_system/src/lib.rs",
+        "blob": "78555a414cf973ceb2504dba326e29795f42f551",
+        "sha256": "5d2d8676f2d0c8adde5b02ba1618a75b90477d4c1f0e7b1e7a39e0cdc7d6d27c",
+        "copied_as": null
+      }
+    ],
+    "tool": "Rust 1.99.0 and Cargo 1.99.0",
+    "command": "cargo test --offline --locked --quiet --target-dir SCRATCH_TARGET --manifest-path SCRATCH/probe/Cargo.toml -- --nocapture",
+    "exit_code": 0,
+    "initial_compile": {
+      "exit_code": 101,
+      "reason": "admission.rs references an authenticated dispatch outside the probe. The harness supplied a panic-only adapter for that excluded branch and retried."
+    },
+    "tests_passed": 14,
+    "new_differential_tests": 3,
+    "harness_boundary": "Copied two admission modules, two prompt family modules, and Anomalon’s declared DDC parser. Reused identical pinned Refusal definition. Authenticated dispatch and Unicode diagnostic stubs panic if reached. The fixtures call the typed request decoder and family validators directly.",
+    "eis_fixture": {
+      "candidate_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "producer_system": "synthetic-producer",
+      "source_manifest_digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "positive_fixture_digest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "negative_fixture_digest": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "controls": {
+        "unknown_key": "audit_note",
+        "values": [
+          null,
+          "fixture",
+          {
+            "fixture": 1
+          }
+        ],
+        "both_admit_clean": true,
+        "anomalon_refusal": "BAD_PAYLOAD",
+        "pfp_decoded_equals_clean": true,
+        "both_refuse_missing_candidate_digest": "MISSING_BINDING"
+      }
+    },
+    "prompt_fixture": {
+      "root_prompt_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "relation": "root",
+      "empty_reader_and_call_lists": true,
+      "step_endpoints": "the same root node ID computed by the pinned serializer",
+      "ddc_letter": "E",
+      "residual_before": "Open",
+      "residual_after": "Exact",
+      "verdict": "ACCEPT",
+      "checker_id": "synthetic-checker",
+      "cost_and_token_counts": 0,
+      "controls": {
+        "terminal": "Repaired",
+        "legacy_digest_equal": true,
+        "without_evidence_anomalon": "FAMILY_REPAIRED_UNEVIDENCED",
+        "without_evidence_pfp": "accepted",
+        "valid_shaped_link": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "valid_shaped_link_pfp": "FAMILY_WIRE_INVALID",
+        "valid_shaped_link_anomalon": "accepted",
+        "malformed_link_anomalon": "FAMILY_EVIDENCE",
+        "both_budget_exhausted": "accepted"
+      }
+    },
+    "output": "running 14 tests\r\n...........eis_common_clean=1 unknown_field_differentials=3 missing_binding_controls=1\r\n.pciv_shared_wire_decodes=1 terminal_differentials=1\r\n.pciv_link_shape_controls=2 budget_terminal_common=1\r\n.\r\ntest result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\r\n\r\n\r\nrunning 0 tests\r\n\r\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+    "scratch_sha256": {
+      "probe.rs": "2e7ffb7e762b8f6e410af4cd38593e677d177fcbb388794e95f5dac847a33475",
+      "probe/Cargo.toml": "43b1d46894bdba0f02b9f8465d22da63741ab399dcdb109cd15bed36dbbca3ec",
+      "probe/Cargo.lock": "60390730499960ffed1e4ecbc3511395a963cb7427c68fecac3483ae220ccaec",
+      "probe-output.txt": "45f04f35f027d465475587bc89bb6e91866e4104458ecf96cb78cbc8ad2f439c"
+    }
+  },
+  "rows": [
+    {
+      "file_pair_index": 90,
+      "file_file_indexes": [
+        564,
+        3722
+      ],
+      "domain": "epistemic_immune_system",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+        "blob": "4787c4be2e568a89acc3b251b73197472dbbbe79",
+        "source_sha256": "1062ac6517fc666fa8d8320fc50e242bdcafc0f185024e90d2e573ea9e37f044"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_epistemic_immune_system/src/admission.rs",
+        "blob": "ecc4e364498361bebf4e4b1b55b12abe7d90f257",
+        "source_sha256": "f3f2972aa1ab7bd1aafccbb89ac584883450b0af68d963f4e5355f3a68f256af"
+      },
+      "items": [
+        {
+          "name": "check_object_and_bindings",
+          "left": {
+            "head": "    fn check_object_and_bindings(value: &Value) -> Result<(), Refusal>",
+            "first_line": 99,
+            "last_line": 131,
+            "span_sha256": "10296aee4978b7f80053f99366bd7fdf306e462ad63b823d5ea6356854c04fb8",
+            "body_sha256": "e51265badb16b7434c5449948f3dddab2137a1dba876d8baa941fe9ee4bc1d0a"
+          },
+          "right": {
+            "head": "    fn check_object_and_bindings(value: &Value) -> Result<(), Refusal>",
+            "first_line": 96,
+            "last_line": 115,
+            "span_sha256": "43ba16b096ce3eb2327c8945be1e1ed01b96321be16340f9b04d12fc59ca89bb",
+            "body_sha256": "ba2044b31f7411f04475303ecb3f76577f82aa74d170bc20bd8c62eb8ab4de3d"
+          },
+          "indexed": {
+            "left_token_sha256": "58a7b887b4e724e0e851e2c5cecf899d7a3ce8709cd208e7091d805bdee7da1a",
+            "right_token_sha256": "1be99550b3f4a12f7587ae06fd2d2fb6a3d913c2fddbc33fd53abf3f95c1337c",
+            "lines_added": 0,
+            "lines_removed": 13
+          },
+          "direct_line_delta": {
+            "lines_added": 0,
+            "lines_removed": 13
+          },
+          "classification": "admission",
+          "source_assessment": "Anomalon rejects fields outside the bindings and envelope lists. PFP drops the undeclared field when constructing its typed request.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "truthy",
+          "left": {
+            "head": "fn truthy(value: &Value) -> bool",
+            "first_line": 229,
+            "last_line": 242,
+            "span_sha256": "c9b98228f51a839f8bdf204fe249b9c088ee36376a22d6a2a600ca6ae098fcf1",
+            "body_sha256": "a9cb2b7197499a2afee98b015c71eb09da6b9848cbb11044e5f78ad0c41b26c9"
+          },
+          "right": {
+            "head": "fn truthy(value: &Value) -> bool",
+            "first_line": 189,
+            "last_line": 201,
+            "span_sha256": "eb03781c3b5028cf67144d902bbe89f462df09b9366ed874ed682ffae9da6a07",
+            "body_sha256": "1cc78176bcd2f59c36bb006b01e3228514c6bba145afc8b932e7a57243069cfb"
+          },
+          "indexed": {
+            "left_token_sha256": "b07d84d615f30ef85e3c3ec8121d9ee6ff107907e5df123e69fc58bf51a44ab5",
+            "right_token_sha256": "0bd920ffcb6ed6471806c1072f92ba6baeaaa669f22a3012443be62498ca7c02",
+            "lines_added": 4,
+            "lines_removed": 5
+          },
+          "direct_line_delta": {
+            "lines_added": 4,
+            "lines_removed": 5
+          },
+          "classification": "numeric",
+          "source_assessment": "Anomalon inspects the decimal mantissa for a nonzero digit. PFP uses an exact BigInt parse for integers and f64 for other numbers.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "evidence_at_least_three",
+          "left": {
+            "head": "fn evidence_at_least_three(evidence: &Value, key: &str) -> Result<bool, Refusal>",
+            "first_line": 461,
+            "last_line": 476,
+            "span_sha256": "ae419303dffceebebb9607cbbfdea6b9fcc476d2d17f94e86061015ad0de646e",
+            "body_sha256": "1ae0746af018ae60846b3b1b9a11a3481e418812bd509c3a6266c2d496d66bdb"
+          },
+          "right": {
+            "head": "fn evidence_at_least_three(evidence: &Value, key: &str) -> Result<bool, Refusal>",
+            "first_line": 420,
+            "last_line": 435,
+            "span_sha256": "cefb822cb8eca394fb71597a60e26d8f11dd31b8542643be77aa584ed866ed81",
+            "body_sha256": "f98c0aef80d4591abd2810083d6c406b469726ee43bdb2c1c84023f2558beab9"
+          },
+          "indexed": {
+            "left_token_sha256": "5f4f0eb92e3fccf95bc77c82073e9ff098cd4e2ae630e2660e228251935aebaa",
+            "right_token_sha256": "e5ebd77712c162cd2a6d30832404cbb814be723e1afbc0104ca25833007ad970",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "numeric",
+          "source_assessment": "Anomalon compares decimal text with the threshold helper. PFP compares the f64 conversion to three.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 91,
+      "file_file_indexes": [
+        567,
+        3725
+      ],
+      "domain": "epistemic_immune_system",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+        "blob": "388d5818f9424c9568f8c117399dfc9e2c3274e2",
+        "source_sha256": "4c8ed96afafcc88ea0bd5fc122c57f788148a75f8d77f398ebbbf52dcb8a150f"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_epistemic_immune_system/src/authenticated.rs",
+        "blob": "5307752630b591ba60ecea0b584bf5d476c2ba1b",
+        "source_sha256": "de827d9c8753694ad44efad3b988fd35233fa859b420bd8f7d1869248500885a"
+      },
+      "items": [
+        {
+          "name": "is_observation_coherent",
+          "left": {
+            "head": "fn is_observation_coherent(\n    observation: &ObservationEvidence,\n    a: &Attestation,\n    expected: &Binding,\n    key: &TrustedKey,\n) -> bool",
+            "first_line": 285,
+            "last_line": 297,
+            "span_sha256": "e1d5c603858e34e6b670697b5faf96525f1eef922fc9239088c78e387d27a3d0",
+            "body_sha256": "6bea74221811ac2d0c004543f46ca4df792f0876ba4f244ad691e6e5e65f2aba"
+          },
+          "right": {
+            "head": "fn is_observation_coherent(\n    observation: &ObservationEvidence,\n    a: &Attestation,\n    expected: &Binding,\n    key: &TrustedKey,\n) -> bool",
+            "first_line": 285,
+            "last_line": 297,
+            "span_sha256": "65defabfe75bd654a7e82c59dea23cb33bc9385169fe1040a48077bc0e520a97",
+            "body_sha256": "3ad059c84b490ffc447802b6a39d15d181d0738febd255595b02c83244707285"
+          },
+          "indexed": {
+            "left_token_sha256": "279d5c83b2fe8b37c06cec1c0e739a748ea4434c29a79efd64a82fd0f2c5d586",
+            "right_token_sha256": "56dc72f01b756272f8271f8bb8a50bc9848ed4d51e6fc6bb4b44c20e9a33432d",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The authenticated observation schema literal changes from omega.eis to core.eis.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 92,
+      "file_file_indexes": [
+        571,
+        3726
+      ],
+      "domain": "epistemic_immune_system",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_epistemic_immune_system/src/clonal_selection.rs",
+        "blob": "f344745661178d041711cde5d4c145a1cc63a8f1",
+        "source_sha256": "1300ab7dce42ec02614146561c7594f8e099d195be5104a46f1edf23d0a8b1fb"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_epistemic_immune_system/src/clonal_selection.rs",
+        "blob": "a01a8c2e6e6a62ce7847f9edf4160467f1d144de",
+        "source_sha256": "4c1ca8e9fbe8db306e8ed1d49c289381d990362efdfd1b22d54663ecc7068bcc"
+      },
+      "items": [
+        {
+          "name": "from_json",
+          "left": {
+            "head": "    pub fn from_json(wire: &Value) -> Result<Self, Refusal>",
+            "first_line": 66,
+            "last_line": 105,
+            "span_sha256": "ddb40987d7c2a0ccf7148c6de72a28680e808cebc0f911228ce82ded77fdde13",
+            "body_sha256": "07b7149cb076bbd099c227321896e45fb944ba27d866adee2f30cceece307ef8"
+          },
+          "right": {
+            "head": "    pub fn from_json(wire: &Value) -> Result<Self, Refusal>",
+            "first_line": 52,
+            "last_line": 85,
+            "span_sha256": "2a13fceb4555fba55cb1e27d067d93919dbd44f55a77e8c091ec353eb04cb2f8",
+            "body_sha256": "9cb07cdfd93c2bbba4d0d159f1b805cbfcfa93bc074c111bacad0d28cec08ddb"
+          },
+          "indexed": {
+            "left_token_sha256": "9ea42bbada2448b9cddf60c406ae213ed47f1cd5301696a50d0dcd423145be8b",
+            "right_token_sha256": "250c69c52e09e1b9efbcfe3e80e6e1567d92a84152a88788dfdedbee2365d51e",
+            "lines_added": 10,
+            "lines_removed": 16
+          },
+          "direct_line_delta": {
+            "lines_added": 10,
+            "lines_removed": 16
+          },
+          "classification": "admission",
+          "source_assessment": "Anomalon rejects undeclared learned-rule fields and parses exact rational affinity. PFP admits finite nonnegative JSON numeric affinity through f64.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "stimulate",
+          "left": {
+            "head": "    pub fn stimulate(&self, boost: &Value, exact: bool) -> Result<Self, Refusal>",
+            "first_line": 131,
+            "last_line": 151,
+            "span_sha256": "3333dd2d807ed93e51f31fbcf8f0d6711a37bcfe063932d80429d3edee7de6c3",
+            "body_sha256": "82bf1e004664a9f0e676b16c4dd9f75033de52b5bcfa250161e10e8924dd7215"
+          },
+          "right": {
+            "head": "    pub fn stimulate(&self, boost: &Value, exact: bool) -> Result<Self, Refusal>",
+            "first_line": 111,
+            "last_line": 145,
+            "span_sha256": "a1381029337e1c40df381adef7d44c486678a615f3ec6450be11889c8ca8f91f",
+            "body_sha256": "8e99d00cf874f4694c111c6c687fce997825d056b8ff51612f1a67c03de05379"
+          },
+          "indexed": {
+            "left_token_sha256": "23a888526448420095d9fe33a8bf3026c1011be701af39aad55329a3a2ad2327",
+            "right_token_sha256": "8dae555bb9dddd495fafded2a47f8c6a5dfd519a5f477ce2924e8a6b3c595a1a",
+            "lines_added": 26,
+            "lines_removed": 12
+          },
+          "direct_line_delta": {
+            "lines_added": 27,
+            "lines_removed": 13
+          },
+          "classification": "numeric",
+          "source_assessment": "Anomalon parses both affinities as rationals and emits canonical text. PFP adds two parsed BigInts exactly and otherwise converts the admitted operands to f64.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 93,
+      "file_file_indexes": [
+        576,
+        3730
+      ],
+      "domain": "epistemic_immune_system",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_epistemic_immune_system/src/independence.rs",
+        "blob": "acb15abbce8d04aa470c0c4148b216c7650a6838",
+        "source_sha256": "7db0f54d2674cc46efd013fea86558944ba7c300d92bc2ad0dcea6e224fa303a"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_epistemic_immune_system/src/independence.rs",
+        "blob": "3317118e59c771640ad1d99550014370198c944c",
+        "source_sha256": "55ed8523e682321b612a0c30d71ab5ecb2aef25568e11369271b2c3ca266c061"
+      },
+      "items": [
+        {
+          "name": "validate_observer_identity",
+          "left": {
+            "head": "fn validate_observer_identity(observer: &str, detector_id: &str) -> Result<(), Refusal>",
+            "first_line": 254,
+            "last_line": 275,
+            "span_sha256": "cad076a2af12632eb676d7a23631443689be8c82a6a922a57b24c3c201e6c21b",
+            "body_sha256": "05a6e86fe73bb76c93ff48a1a5b3ae70efabc37cca07c8758adc4c691a517c98"
+          },
+          "right": {
+            "head": "fn validate_observer_identity(observer: &str, detector_id: &str) -> Result<(), Refusal>",
+            "first_line": 254,
+            "last_line": 275,
+            "span_sha256": "eb12381ee3c5a37574295aa391813d1a27ccc5ee612274ef12d606dd2370b37c",
+            "body_sha256": "47290be9accdf273fc564243a18f44e137102cec899010f714b10bfb4de28a81"
+          },
+          "indexed": {
+            "left_token_sha256": "610c24bfd8fb4347e48d60d8cdd6c5964fdf505662c90979fcd13e4b70782716",
+            "right_token_sha256": "0bd162d3802751e99415587b8bff9a8d7fea5f1248080bda8bf37c0f8e188165",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "admission",
+          "source_assessment": "Anomalon also refuses the derived_from_signal1 observer marker. PFP omits that marker from its forbidden list.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 167,
+      "file_file_indexes": [
+        1294,
+        4306
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operad_theory/src/kernel/canonical.rs",
+        "blob": "3797d53e3547f6699b08491555d0055c9015fd92",
+        "source_sha256": "ddb4d21bcb3e444954629ee1ba7b7ffac48496a18fcd97cb8fc61abfbda3998b"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/canonical.rs",
+        "blob": "9380d3c2c95dd4fb26b885d05eda351d3a1e7249",
+        "source_sha256": "db2c235951183ef42fda765aee798f55e10254f0e9061c6e34537c4f7eded6db"
+      },
+      "items": [
+        {
+          "name": "envelope_sorts_keys_and_omits_whitespace",
+          "left": {
+            "head": "    fn envelope_sorts_keys_and_omits_whitespace()",
+            "first_line": 225,
+            "last_line": 231,
+            "span_sha256": "9dfb4570383dc6a55ead8112ba6f37b99a5e76d5f7a22d78e5647537f22fd8d1",
+            "body_sha256": "95d9253d9f9d3f103beca873261eacbd69c1617d539b3410cffb2b05fedbcc04"
+          },
+          "right": {
+            "head": "    fn envelope_sorts_keys_and_omits_whitespace()",
+            "first_line": 225,
+            "last_line": 231,
+            "span_sha256": "5bba16776a067165f4db55243e60a7664d05e1c05362c5b8b566a9a24ebe1424",
+            "body_sha256": "0d719843cdd7316be38d4724602857eccbcbb216b30fca96a47137e7bde5c13a"
+          },
+          "indexed": {
+            "left_token_sha256": "0c73ca4ce2e27d23063483ad9d649492eff47623ada347e0a577cedf0af7aeeb",
+            "right_token_sha256": "7077ba8a762e14d5d88768d446f4c04b72c93b0bc99576e8b6757ca31b18b388",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The tests send core rather than omega domain or identifier strings while keeping the surrounding assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "canonical_bytes_sort_nested_maps_independent_of_serde_features",
+          "left": {
+            "head": "    fn canonical_bytes_sort_nested_maps_independent_of_serde_features()",
+            "first_line": 234,
+            "last_line": 273,
+            "span_sha256": "bbc4b5e1475ed825e2e415ea3a6598422a23e2df6e8902ec7a763da7577d5059",
+            "body_sha256": "1525f982076b8c8510582e76b466a0eb5ef7984735333920f077759e9fd56bfe"
+          },
+          "right": {
+            "head": "    fn canonical_bytes_sort_nested_maps_independent_of_serde_features()",
+            "first_line": 234,
+            "last_line": 273,
+            "span_sha256": "54bb1ed4968ac3dc71e25eb33ec57d4acc2433faa0a4d880c34b24cf547d45e4",
+            "body_sha256": "33b22261f40d012f9a53520b0ed795d0d7a35ab410840af4e9dfe77ff0e146e9"
+          },
+          "indexed": {
+            "left_token_sha256": "bb8af9451bc4cc5961738c60566d2323134d49c034de0ee9b8ae15740268563a",
+            "right_token_sha256": "eb4fff5877a8ee91f9fa3fa2d0107114925ea355fdd9c834c505faf6c4713157",
+            "lines_added": 7,
+            "lines_removed": 7
+          },
+          "direct_line_delta": {
+            "lines_added": 7,
+            "lines_removed": 7
+          },
+          "classification": "fixture",
+          "source_assessment": "The tests send core rather than omega domain or identifier strings while keeping the surrounding assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "identifier_grammar_matches_the_python_regex",
+          "left": {
+            "head": "    fn identifier_grammar_matches_the_python_regex()",
+            "first_line": 276,
+            "last_line": 286,
+            "span_sha256": "323c8e758f9ca790ab6ac0824b5ad9b7fae133d041dd71feb0c671603b4a9579",
+            "body_sha256": "01f520267ec4937c338976cc576cfc384a17beaff6f6a097d3ff5ed75daa30de"
+          },
+          "right": {
+            "head": "    fn identifier_grammar_matches_the_python_regex()",
+            "first_line": 276,
+            "last_line": 286,
+            "span_sha256": "d2dce1bad89596373bfad3783d4643f337b0f6a6a68c5b8f2590ef79931a6167",
+            "body_sha256": "e1dcdc8a01185b12f1d2fc0b3d155b52e60bb90adb9d2b2ac45d1fe11f49be8f"
+          },
+          "indexed": {
+            "left_token_sha256": "738c3e86b2e56dae42e9916864f6dac5bfc79346d0fcce8fb9648a3a2bd85928",
+            "right_token_sha256": "5dcf0223f9e4a8fcbe9fdb6f3292bdcad05f6832003e936480186b00e504ecf0",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The tests send core rather than omega domain or identifier strings while keeping the surrounding assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "floats_are_refused_because_python_refuses_them",
+          "left": {
+            "head": "    fn floats_are_refused_because_python_refuses_them()",
+            "first_line": 298,
+            "last_line": 306,
+            "span_sha256": "260930db9f4f04cbc9173f12f050a1e172e666fdb13353a0ca2dd9e542829ee4",
+            "body_sha256": "d2a1d5aa9f1d0fd4259e512a225daa5c8d0071de30f3a8e94c218e38c7779814"
+          },
+          "right": {
+            "head": "    fn floats_are_refused_because_python_refuses_them()",
+            "first_line": 298,
+            "last_line": 306,
+            "span_sha256": "7d26645834843538814a7dbeb4a53ce0122279de96ab92e795ae8460706b4c89",
+            "body_sha256": "064a8e1119de75afd84f6ce0e8b8fae1d31baa61867d32e703d7999bd2de81f7"
+          },
+          "indexed": {
+            "left_token_sha256": "45f4d6d921603ae8fd236cf4e9ee63a4aacf82dda9ab3d3636cf8f40c87dca49",
+            "right_token_sha256": "25d944438d5512479021dbeddb177087afeecd5cbffdd5939eb06674ad482cf6",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The tests send core rather than omega domain or identifier strings while keeping the surrounding assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "non_ascii_is_refused_rather_than_normalized_approximately",
+          "left": {
+            "head": "    fn non_ascii_is_refused_rather_than_normalized_approximately()",
+            "first_line": 309,
+            "last_line": 312,
+            "span_sha256": "65dc9c4a2da3844f31a96f957949959c972062292b7163a6e3dc39c2a96ec489",
+            "body_sha256": "25f4e73b23cdf908ddb0e72e7c289aa4d6d11f60ff6cbb0f5c1640e3f4faf9ce"
+          },
+          "right": {
+            "head": "    fn non_ascii_is_refused_rather_than_normalized_approximately()",
+            "first_line": 309,
+            "last_line": 312,
+            "span_sha256": "60f3cd8c69a41081a988d813a53084c6a544f4daf86469e1a19559b98c5d4b47",
+            "body_sha256": "72d192e1731ce73751e37c8b47cf01216f468d38ce321999e8bfab59845e1e3a"
+          },
+          "indexed": {
+            "left_token_sha256": "3068f1679af64ac3cec81f1e6c3104e2a87f639967fc5c2c21e0d18f06413b5a",
+            "right_token_sha256": "b9b68a364331938d1fb600682d9c9d5cbfb7c9b1d71f32df6f055c06a7e17a26",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The tests send core rather than omega domain or identifier strings while keeping the surrounding assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "identifiers_are_trimmed_before_hashing",
+          "left": {
+            "head": "    fn identifiers_are_trimmed_before_hashing()",
+            "first_line": 327,
+            "last_line": 331,
+            "span_sha256": "1d9e86362f46a4cbe9ecde0afc1d7d8056385c27c4d3ad4837bfdd543628e11a",
+            "body_sha256": "a3a885c7c2c8b939d845628dcd1af25ed14fca71583c75b9ded9c392a5434ce8"
+          },
+          "right": {
+            "head": "    fn identifiers_are_trimmed_before_hashing()",
+            "first_line": 327,
+            "last_line": 331,
+            "span_sha256": "00cfd9d6642183d0fac4512d432123cff80364f683f3fad64ec6a568130aa88e",
+            "body_sha256": "e5fc71b722bdac2d6852a56b7f7778e686d125696f4002ddbeed98ae001a2c7d"
+          },
+          "indexed": {
+            "left_token_sha256": "d68b1a8af500f46811dcf443df725857ba554cf21f80d6c116d22ccd8150b342",
+            "right_token_sha256": "ca671d799434766c7153b459c4d809f268a749680d76d3aae0e964779673c743",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The tests send core rather than omega domain or identifier strings while keeping the surrounding assertions.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 168,
+      "file_file_indexes": [
+        4306,
+        8579
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/canonical.rs",
+        "blob": "9380d3c2c95dd4fb26b885d05eda351d3a1e7249",
+        "source_sha256": "db2c235951183ef42fda765aee798f55e10254f0e9061c6e34537c4f7eded6db"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/engine_operad_theory/src/kernel/canonical.rs",
+        "blob": "688fdc0b91ec0848dd9fbeff11a3803c56b324c1",
+        "source_sha256": "f895cf4d8c2ef767a0e542f327ce5dd3a22156eea4748e39240d1cc081de859e"
+      },
+      "items": [
+        {
+          "name": "envelope_sorts_keys_and_omits_whitespace",
+          "left": {
+            "head": "    fn envelope_sorts_keys_and_omits_whitespace()",
+            "first_line": 225,
+            "last_line": 231,
+            "span_sha256": "5bba16776a067165f4db55243e60a7664d05e1c05362c5b8b566a9a24ebe1424",
+            "body_sha256": "0d719843cdd7316be38d4724602857eccbcbb216b30fca96a47137e7bde5c13a"
+          },
+          "right": {
+            "head": "    fn envelope_sorts_keys_and_omits_whitespace()",
+            "first_line": 225,
+            "last_line": 231,
+            "span_sha256": "9dfb4570383dc6a55ead8112ba6f37b99a5e76d5f7a22d78e5647537f22fd8d1",
+            "body_sha256": "95d9253d9f9d3f103beca873261eacbd69c1617d539b3410cffb2b05fedbcc04"
+          },
+          "indexed": {
+            "left_token_sha256": "7077ba8a762e14d5d88768d446f4c04b72c93b0bc99576e8b6757ca31b18b388",
+            "right_token_sha256": "0c73ca4ce2e27d23063483ad9d649492eff47623ada347e0a577cedf0af7aeeb",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor tests return to the omega domain and identifier spelling with the same assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "canonical_bytes_sort_nested_maps_independent_of_serde_features",
+          "left": {
+            "head": "    fn canonical_bytes_sort_nested_maps_independent_of_serde_features()",
+            "first_line": 234,
+            "last_line": 273,
+            "span_sha256": "54bb1ed4968ac3dc71e25eb33ec57d4acc2433faa0a4d880c34b24cf547d45e4",
+            "body_sha256": "33b22261f40d012f9a53520b0ed795d0d7a35ab410840af4e9dfe77ff0e146e9"
+          },
+          "right": {
+            "head": "    fn canonical_bytes_sort_nested_maps_independent_of_serde_features()",
+            "first_line": 234,
+            "last_line": 273,
+            "span_sha256": "bbc4b5e1475ed825e2e415ea3a6598422a23e2df6e8902ec7a763da7577d5059",
+            "body_sha256": "1525f982076b8c8510582e76b466a0eb5ef7984735333920f077759e9fd56bfe"
+          },
+          "indexed": {
+            "left_token_sha256": "eb4fff5877a8ee91f9fa3fa2d0107114925ea355fdd9c834c505faf6c4713157",
+            "right_token_sha256": "bb8af9451bc4cc5961738c60566d2323134d49c034de0ee9b8ae15740268563a",
+            "lines_added": 7,
+            "lines_removed": 7
+          },
+          "direct_line_delta": {
+            "lines_added": 7,
+            "lines_removed": 7
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor tests return to the omega domain and identifier spelling with the same assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "identifier_grammar_matches_the_python_regex",
+          "left": {
+            "head": "    fn identifier_grammar_matches_the_python_regex()",
+            "first_line": 276,
+            "last_line": 286,
+            "span_sha256": "d2dce1bad89596373bfad3783d4643f337b0f6a6a68c5b8f2590ef79931a6167",
+            "body_sha256": "e1dcdc8a01185b12f1d2fc0b3d155b52e60bb90adb9d2b2ac45d1fe11f49be8f"
+          },
+          "right": {
+            "head": "    fn identifier_grammar_matches_the_python_regex()",
+            "first_line": 276,
+            "last_line": 286,
+            "span_sha256": "323c8e758f9ca790ab6ac0824b5ad9b7fae133d041dd71feb0c671603b4a9579",
+            "body_sha256": "01f520267ec4937c338976cc576cfc384a17beaff6f6a097d3ff5ed75daa30de"
+          },
+          "indexed": {
+            "left_token_sha256": "5dcf0223f9e4a8fcbe9fdb6f3292bdcad05f6832003e936480186b00e504ecf0",
+            "right_token_sha256": "738c3e86b2e56dae42e9916864f6dac5bfc79346d0fcce8fb9648a3a2bd85928",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor tests return to the omega domain and identifier spelling with the same assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "floats_are_refused_because_python_refuses_them",
+          "left": {
+            "head": "    fn floats_are_refused_because_python_refuses_them()",
+            "first_line": 298,
+            "last_line": 306,
+            "span_sha256": "7d26645834843538814a7dbeb4a53ce0122279de96ab92e795ae8460706b4c89",
+            "body_sha256": "064a8e1119de75afd84f6ce0e8b8fae1d31baa61867d32e703d7999bd2de81f7"
+          },
+          "right": {
+            "head": "    fn floats_are_refused_because_python_refuses_them()",
+            "first_line": 298,
+            "last_line": 306,
+            "span_sha256": "260930db9f4f04cbc9173f12f050a1e172e666fdb13353a0ca2dd9e542829ee4",
+            "body_sha256": "d2a1d5aa9f1d0fd4259e512a225daa5c8d0071de30f3a8e94c218e38c7779814"
+          },
+          "indexed": {
+            "left_token_sha256": "25d944438d5512479021dbeddb177087afeecd5cbffdd5939eb06674ad482cf6",
+            "right_token_sha256": "45f4d6d921603ae8fd236cf4e9ee63a4aacf82dda9ab3d3636cf8f40c87dca49",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor tests return to the omega domain and identifier spelling with the same assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "non_ascii_is_refused_rather_than_normalized_approximately",
+          "left": {
+            "head": "    fn non_ascii_is_refused_rather_than_normalized_approximately()",
+            "first_line": 309,
+            "last_line": 312,
+            "span_sha256": "60f3cd8c69a41081a988d813a53084c6a544f4daf86469e1a19559b98c5d4b47",
+            "body_sha256": "72d192e1731ce73751e37c8b47cf01216f468d38ce321999e8bfab59845e1e3a"
+          },
+          "right": {
+            "head": "    fn non_ascii_is_refused_rather_than_normalized_approximately()",
+            "first_line": 309,
+            "last_line": 312,
+            "span_sha256": "65dc9c4a2da3844f31a96f957949959c972062292b7163a6e3dc39c2a96ec489",
+            "body_sha256": "25f4e73b23cdf908ddb0e72e7c289aa4d6d11f60ff6cbb0f5c1640e3f4faf9ce"
+          },
+          "indexed": {
+            "left_token_sha256": "b9b68a364331938d1fb600682d9c9d5cbfb7c9b1d71f32df6f055c06a7e17a26",
+            "right_token_sha256": "3068f1679af64ac3cec81f1e6c3104e2a87f639967fc5c2c21e0d18f06413b5a",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor tests return to the omega domain and identifier spelling with the same assertions.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "identifiers_are_trimmed_before_hashing",
+          "left": {
+            "head": "    fn identifiers_are_trimmed_before_hashing()",
+            "first_line": 327,
+            "last_line": 331,
+            "span_sha256": "00cfd9d6642183d0fac4512d432123cff80364f683f3fad64ec6a568130aa88e",
+            "body_sha256": "e5fc71b722bdac2d6852a56b7f7778e686d125696f4002ddbeed98ae001a2c7d"
+          },
+          "right": {
+            "head": "    fn identifiers_are_trimmed_before_hashing()",
+            "first_line": 327,
+            "last_line": 331,
+            "span_sha256": "1d9e86362f46a4cbe9ecde0afc1d7d8056385c27c4d3ad4837bfdd543628e11a",
+            "body_sha256": "a3a885c7c2c8b939d845628dcd1af25ed14fca71583c75b9ded9c392a5434ce8"
+          },
+          "indexed": {
+            "left_token_sha256": "ca671d799434766c7153b459c4d809f268a749680d76d3aae0e964779673c743",
+            "right_token_sha256": "d68b1a8af500f46811dcf443df725857ba554cf21f80d6c116d22ccd8150b342",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor tests return to the omega domain and identifier spelling with the same assertions.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 169,
+      "file_file_indexes": [
+        1295,
+        4307
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operad_theory/src/kernel/capability.rs",
+        "blob": "d459d9f58bd0ebb455b079fa8e19fab0341d0b57",
+        "source_sha256": "d4ae6803f6c63ef9da03d06a73abd1b4b54315fda99adf08f24dc36af5b71b35"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/capability.rs",
+        "blob": "8af76525df12e26e1ad7bc697b897420ca1e4165",
+        "source_sha256": "251ab7f0b4509e3eed5fc494af3be814d357a90b193704aa839a67b89861d235"
+      },
+      "items": [
+        {
+          "name": "canonical_id",
+          "left": {
+            "head": "    pub fn canonical_id(&self) -> Result<String, CanonicalError>",
+            "first_line": 96,
+            "last_line": 105,
+            "span_sha256": "2c2583b341a31ae53dacfe4678f7a35ca9b032047894477e9f90709a881171f6",
+            "body_sha256": "29880432a7ef37123169babe630ae531329e68e69697920b522e8f4a99ccea37"
+          },
+          "right": {
+            "head": "    pub fn canonical_id(&self) -> Result<String, CanonicalError>",
+            "first_line": 96,
+            "last_line": 105,
+            "span_sha256": "4e107440db66110caa941c7b861a3ffd85e8c66e8cafaa336b638ef71a7ff5c4",
+            "body_sha256": "0f5270a955efae7ce63174df5065f6bedce223780955c2635da6df6e5c866d2a"
+          },
+          "indexed": {
+            "left_token_sha256": "94a8c43980d47bd3d64e2c4d210cbdda1e22a0a09fa89d5ac8f2f349f16444ce",
+            "right_token_sha256": "67928de07f557f37ff662851a2698df61271ca3e19821bb6f5b11ec85783efb4",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The licensed-term hash domain changes from omega.oewas to core.oewas.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 170,
+      "file_file_indexes": [
+        4307,
+        8580
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/capability.rs",
+        "blob": "8af76525df12e26e1ad7bc697b897420ca1e4165",
+        "source_sha256": "251ab7f0b4509e3eed5fc494af3be814d357a90b193704aa839a67b89861d235"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/engine_operad_theory/src/kernel/capability.rs",
+        "blob": "4df11f8eb4e2d3d5a21cbc86745e6733d1933699",
+        "source_sha256": "bd36b15dabae994706448e276436d96b7a3533192e2d4bbd39d4cb67c4d1a9e6"
+      },
+      "items": [
+        {
+          "name": "canonical_id",
+          "left": {
+            "head": "    pub fn canonical_id(&self) -> Result<String, CanonicalError>",
+            "first_line": 96,
+            "last_line": 105,
+            "span_sha256": "4e107440db66110caa941c7b861a3ffd85e8c66e8cafaa336b638ef71a7ff5c4",
+            "body_sha256": "0f5270a955efae7ce63174df5065f6bedce223780955c2635da6df6e5c866d2a"
+          },
+          "right": {
+            "head": "    pub fn canonical_id(&self) -> Result<String, CanonicalError>",
+            "first_line": 96,
+            "last_line": 105,
+            "span_sha256": "2c2583b341a31ae53dacfe4678f7a35ca9b032047894477e9f90709a881171f6",
+            "body_sha256": "29880432a7ef37123169babe630ae531329e68e69697920b522e8f4a99ccea37"
+          },
+          "indexed": {
+            "left_token_sha256": "67928de07f557f37ff662851a2698df61271ca3e19821bb6f5b11ec85783efb4",
+            "right_token_sha256": "94a8c43980d47bd3d64e2c4d210cbdda1e22a0a09fa89d5ac8f2f349f16444ce",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The vendor licensed-term hash domain uses omega.oewas.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 171,
+      "file_file_indexes": [
+        1296,
+        4308
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operad_theory/src/kernel/cells.rs",
+        "blob": "fdd5b0f3f75d24e71014aa1e6185ea58ffea3bc7",
+        "source_sha256": "927c43e2c43e4a90408177735b0fd8314a6f43633aa11936ac9f50923057f627"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/cells.rs",
+        "blob": "563daea952541113b0bd966ee04d304e82c489d6",
+        "source_sha256": "5a17556a693a98b31c05347ef06dbf216a2915de8a1fab368211b45719e19ab4"
+      },
+      "items": [
+        {
+          "name": "pair_subject_digest",
+          "left": {
+            "head": "pub fn pair_subject_digest(\n    source: &NormalizedTerm,\n    target: &NormalizedTerm,\n    relation_id: &str,\n    scope_digest: &str,\n) -> Result<String, CanonicalError>",
+            "first_line": 61,
+            "last_line": 79,
+            "span_sha256": "5d935cc89608a102086901110bf4317735f8908afc14976bddf4e2c6e9592bec",
+            "body_sha256": "570a5785f1ab03ba1394f6206e2febe30e9f5898a423613b0e19b3c424f2f55d"
+          },
+          "right": {
+            "head": "pub fn pair_subject_digest(\n    source: &NormalizedTerm,\n    target: &NormalizedTerm,\n    relation_id: &str,\n    scope_digest: &str,\n) -> Result<String, CanonicalError>",
+            "first_line": 61,
+            "last_line": 79,
+            "span_sha256": "f6d5aa3a0339e2ded5275617d5ec953ee0a27942f85d8993aac7a0eac0b9fe2a",
+            "body_sha256": "941214e4ad9bf1243d5acf1b9bdd76cf9b7cbe19e35aa2347f5c16a367a68a6f"
+          },
+          "indexed": {
+            "left_token_sha256": "8a5917a2c4704134bb3484e522386077038e40a9294c03e2edec07866cf6f16e",
+            "right_token_sha256": "08bab34f4165ee57b7f61454e65586841dce233b8dc7d11867bd9b44185240a7",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The certified-pair subject and path constructor identifiers change their literal digest domains to core.oewas.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "horizontal_path_word",
+          "left": {
+            "head": "fn horizontal_path_word(h: &HorizontalPath2) -> Result<PathWord, CanonicalError>",
+            "first_line": 690,
+            "last_line": 701,
+            "span_sha256": "5349ec805fded545544e8a48633c3dd87c1859a6ef943c7a487b9b02ed900874",
+            "body_sha256": "6f87c08657f736e9c6120437faf52d340fa13b1b24ea5f8fa97128caffef400d"
+          },
+          "right": {
+            "head": "fn horizontal_path_word(h: &HorizontalPath2) -> Result<PathWord, CanonicalError>",
+            "first_line": 690,
+            "last_line": 701,
+            "span_sha256": "de9f9d12badefa8cbc4cab2d0bed0f68b16617b8b0a46b4a38173392e0a386d0",
+            "body_sha256": "5bb8f5b8ad278c63ad2eda3dd3cb2b1b4319c4a1f94713f8a870a6e523e05612"
+          },
+          "indexed": {
+            "left_token_sha256": "c79b486e351eac3d629a2dd8e1e11fc51e2511dde68a1d2144ec1f9044bd53bb",
+            "right_token_sha256": "4eacfeac20e8a556aea3c737ffa4e35a8397c9fc5b6bcbcb20cb1f55ecb5de42",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The certified-pair subject and path constructor identifiers change their literal digest domains to core.oewas.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "whisker_path_word",
+          "left": {
+            "head": "fn whisker_path_word(w: &WhiskerPath2) -> Result<PathWord, CanonicalError>",
+            "first_line": 703,
+            "last_line": 714,
+            "span_sha256": "6d759143983108e5dbfa8fe41d53572912f5b2f8c5eca43b5ac22404ee846a5e",
+            "body_sha256": "0d1cfaabda79b9d55ad82c25eb3bdd29aeb8c5ee24a05d2244893da96e4c2f43"
+          },
+          "right": {
+            "head": "fn whisker_path_word(w: &WhiskerPath2) -> Result<PathWord, CanonicalError>",
+            "first_line": 703,
+            "last_line": 714,
+            "span_sha256": "f6fde0630529ef6ad0382355732a9afdd0aaff33b6ff18b5af0228626b36221a",
+            "body_sha256": "c165d93ab69efa9bbf88a274a47498b9044bfbf83035a1d61a38e02fd312d9e8"
+          },
+          "indexed": {
+            "left_token_sha256": "f2f70766580a4a94c8b58517835ee9ed29c8f4f516d5f5b5d8a73696d3afaedb",
+            "right_token_sha256": "94f67a94286d00c96a94bdfbd00bcaec8e9da5b533e3deb1cf21bd70a1652afb",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The certified-pair subject and path constructor identifiers change their literal digest domains to core.oewas.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "canonical_path_id",
+          "left": {
+            "head": "fn canonical_path_id(path: &Path2) -> Result<String, CanonicalError>",
+            "first_line": 744,
+            "last_line": 779,
+            "span_sha256": "a8137f7b690f4ac184e8728964050b106f5927cf5ad53c717d9c3e61416ed841",
+            "body_sha256": "08f0c223bca5d197c9a5395ba3752023bdf779774cb2d7bf59b2705a6b9f9d7e"
+          },
+          "right": {
+            "head": "fn canonical_path_id(path: &Path2) -> Result<String, CanonicalError>",
+            "first_line": 744,
+            "last_line": 779,
+            "span_sha256": "007dc217a7c080d64a645a6e520aa344dbeceb9114713dc00256171139db43b3",
+            "body_sha256": "16bedda4b50d49657ace2d80e7966ad59c93be99d07d0ef87fe3c809c25152ca"
+          },
+          "indexed": {
+            "left_token_sha256": "6be7b0a35ca73cffe89cf77b1178815632aabae5b2a33c5965b56ba817cb3025",
+            "right_token_sha256": "9f378315a519cc802c07e857a6646fceecccf95bee01cd1fb5ee80f979472225",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "identity",
+          "source_assessment": "The certified-pair subject and path constructor identifiers change their literal digest domains to core.oewas.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 172,
+      "file_file_indexes": [
+        4308,
+        8581
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/cells.rs",
+        "blob": "563daea952541113b0bd966ee04d304e82c489d6",
+        "source_sha256": "5a17556a693a98b31c05347ef06dbf216a2915de8a1fab368211b45719e19ab4"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/engine_operad_theory/src/kernel/cells.rs",
+        "blob": "4261fdafcba72d7df9041077a90712541b2c1780",
+        "source_sha256": "be8beb64e14f017ee47a10746f3507f7ac94ecd4bfa9b7d828870b071b53b742"
+      },
+      "items": [
+        {
+          "name": "pair_subject_digest",
+          "left": {
+            "head": "pub fn pair_subject_digest(\n    source: &NormalizedTerm,\n    target: &NormalizedTerm,\n    relation_id: &str,\n    scope_digest: &str,\n) -> Result<String, CanonicalError>",
+            "first_line": 61,
+            "last_line": 79,
+            "span_sha256": "f6d5aa3a0339e2ded5275617d5ec953ee0a27942f85d8993aac7a0eac0b9fe2a",
+            "body_sha256": "941214e4ad9bf1243d5acf1b9bdd76cf9b7cbe19e35aa2347f5c16a367a68a6f"
+          },
+          "right": {
+            "head": "pub fn pair_subject_digest(\n    source: &NormalizedTerm,\n    target: &NormalizedTerm,\n    relation_id: &str,\n    scope_digest: &str,\n) -> Result<String, CanonicalError>",
+            "first_line": 61,
+            "last_line": 79,
+            "span_sha256": "5d935cc89608a102086901110bf4317735f8908afc14976bddf4e2c6e9592bec",
+            "body_sha256": "570a5785f1ab03ba1394f6206e2febe30e9f5898a423613b0e19b3c424f2f55d"
+          },
+          "indexed": {
+            "left_token_sha256": "08bab34f4165ee57b7f61454e65586841dce233b8dc7d11867bd9b44185240a7",
+            "right_token_sha256": "8a5917a2c4704134bb3484e522386077038e40a9294c03e2edec07866cf6f16e",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The vendor keeps omega.oewas digest domains for the pair subject, horizontal, whisker, inverse and reduced-word paths.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "horizontal_path_word",
+          "left": {
+            "head": "fn horizontal_path_word(h: &HorizontalPath2) -> Result<PathWord, CanonicalError>",
+            "first_line": 690,
+            "last_line": 701,
+            "span_sha256": "de9f9d12badefa8cbc4cab2d0bed0f68b16617b8b0a46b4a38173392e0a386d0",
+            "body_sha256": "5bb8f5b8ad278c63ad2eda3dd3cb2b1b4319c4a1f94713f8a870a6e523e05612"
+          },
+          "right": {
+            "head": "fn horizontal_path_word(h: &HorizontalPath2) -> Result<PathWord, CanonicalError>",
+            "first_line": 690,
+            "last_line": 701,
+            "span_sha256": "5349ec805fded545544e8a48633c3dd87c1859a6ef943c7a487b9b02ed900874",
+            "body_sha256": "6f87c08657f736e9c6120437faf52d340fa13b1b24ea5f8fa97128caffef400d"
+          },
+          "indexed": {
+            "left_token_sha256": "4eacfeac20e8a556aea3c737ffa4e35a8397c9fc5b6bcbcb20cb1f55ecb5de42",
+            "right_token_sha256": "c79b486e351eac3d629a2dd8e1e11fc51e2511dde68a1d2144ec1f9044bd53bb",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The vendor keeps omega.oewas digest domains for the pair subject, horizontal, whisker, inverse and reduced-word paths.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "whisker_path_word",
+          "left": {
+            "head": "fn whisker_path_word(w: &WhiskerPath2) -> Result<PathWord, CanonicalError>",
+            "first_line": 703,
+            "last_line": 714,
+            "span_sha256": "f6fde0630529ef6ad0382355732a9afdd0aaff33b6ff18b5af0228626b36221a",
+            "body_sha256": "c165d93ab69efa9bbf88a274a47498b9044bfbf83035a1d61a38e02fd312d9e8"
+          },
+          "right": {
+            "head": "fn whisker_path_word(w: &WhiskerPath2) -> Result<PathWord, CanonicalError>",
+            "first_line": 703,
+            "last_line": 714,
+            "span_sha256": "6d759143983108e5dbfa8fe41d53572912f5b2f8c5eca43b5ac22404ee846a5e",
+            "body_sha256": "0d1cfaabda79b9d55ad82c25eb3bdd29aeb8c5ee24a05d2244893da96e4c2f43"
+          },
+          "indexed": {
+            "left_token_sha256": "94f67a94286d00c96a94bdfbd00bcaec8e9da5b533e3deb1cf21bd70a1652afb",
+            "right_token_sha256": "f2f70766580a4a94c8b58517835ee9ed29c8f4f516d5f5b5d8a73696d3afaedb",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The vendor keeps omega.oewas digest domains for the pair subject, horizontal, whisker, inverse and reduced-word paths.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "canonical_path_id",
+          "left": {
+            "head": "fn canonical_path_id(path: &Path2) -> Result<String, CanonicalError>",
+            "first_line": 744,
+            "last_line": 779,
+            "span_sha256": "007dc217a7c080d64a645a6e520aa344dbeceb9114713dc00256171139db43b3",
+            "body_sha256": "16bedda4b50d49657ace2d80e7966ad59c93be99d07d0ef87fe3c809c25152ca"
+          },
+          "right": {
+            "head": "fn canonical_path_id(path: &Path2) -> Result<String, CanonicalError>",
+            "first_line": 744,
+            "last_line": 779,
+            "span_sha256": "a8137f7b690f4ac184e8728964050b106f5927cf5ad53c717d9c3e61416ed841",
+            "body_sha256": "08f0c223bca5d197c9a5395ba3752023bdf779774cb2d7bf59b2705a6b9f9d7e"
+          },
+          "indexed": {
+            "left_token_sha256": "9f378315a519cc802c07e857a6646fceecccf95bee01cd1fb5ee80f979472225",
+            "right_token_sha256": "6be7b0a35ca73cffe89cf77b1178815632aabae5b2a33c5965b56ba817cb3025",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "identity",
+          "source_assessment": "The vendor keeps omega.oewas digest domains for the pair subject, horizontal, whisker, inverse and reduced-word paths.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 173,
+      "file_file_indexes": [
+        1298,
+        4310
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operad_theory/src/kernel/model.rs",
+        "blob": "efe5f086e0cac9a11421cc726000ee583cf02c82",
+        "source_sha256": "a2071b39acceb089ee2f4223675bf4d57619304aa19735b8d8dde5320caf58d1"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/model.rs",
+        "blob": "1771f11a33370e075d937caa0ba04574e9d5b373",
+        "source_sha256": "8265e7c8e60ae61627d472964ec82308b27557b1970bbaad88fb3d59ec01bc50"
+      },
+      "items": [
+        {
+          "name": "spec_input",
+          "left": {
+            "head": "    fn spec_input<'a>() -> OperationSpecInput<'a>",
+            "first_line": 577,
+            "last_line": 591,
+            "span_sha256": "03d56f7308e96110e46f90244b8635c0ba34e8ef551ce928244819750ec97e41",
+            "body_sha256": "69c2d846d626dac1290d94c87f6601e461b21f68ae18ce40d1783aaca45bf82e"
+          },
+          "right": {
+            "head": "    fn spec_input<'a>() -> OperationSpecInput<'a>",
+            "first_line": 577,
+            "last_line": 591,
+            "span_sha256": "0240a650deba0dd1b86aa519c56e718273600fa94692854956a7eac9e62475c1",
+            "body_sha256": "b0f413fbcf34067adb7728ca296a99336c688dffa15d661b99187dba32dd6ecc"
+          },
+          "indexed": {
+            "left_token_sha256": "7798b076e6c72cb4bae67a1ba21b0a6ed6564a35c79217d5d7cc9b92c76e166d",
+            "right_token_sha256": "3b896dbe453596c09e654ef01a0e4794f2cdc4067e02a858853b616c4ed3416e",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The fixture changes its operation and skill references from woland to adversary and its comparison hash domain from omega to core.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "canonical_id_is_stable_and_domain_separated",
+          "left": {
+            "head": "    fn canonical_id_is_stable_and_domain_separated()",
+            "first_line": 663,
+            "last_line": 673,
+            "span_sha256": "3bc86608744d5dc6b68714e8e72263a12e0abc000e2c5a6e513b501dd4a4de7e",
+            "body_sha256": "496cd745eb7ee9d1c8f92cf06ab12c63e23cb95078317a0f83eebae402fe8d08"
+          },
+          "right": {
+            "head": "    fn canonical_id_is_stable_and_domain_separated()",
+            "first_line": 663,
+            "last_line": 673,
+            "span_sha256": "94ded1101b502ee60e02a0aa317e81a0808228d0fc1915b90067cf3aa1974024",
+            "body_sha256": "5d7da1d60f64356bab90d090f383d6253b976fbdc6a80caeb6b9c890c7f93bb8"
+          },
+          "indexed": {
+            "left_token_sha256": "9f9deee769bf7529e72653da19abb75c20ac3058ac176a00fddffc28ed3c40d3",
+            "right_token_sha256": "92fb92f9bb8109c29b4f3c51f517dfdcdc53d2d792cfd7b4dac4913e86843983",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The fixture changes its operation and skill references from woland to adversary and its comparison hash domain from omega to core.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 174,
+      "file_file_indexes": [
+        4310,
+        8583
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/model.rs",
+        "blob": "1771f11a33370e075d937caa0ba04574e9d5b373",
+        "source_sha256": "8265e7c8e60ae61627d472964ec82308b27557b1970bbaad88fb3d59ec01bc50"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/engine_operad_theory/src/kernel/model.rs",
+        "blob": "e7b3ffdc97e743f75d2f0ad34e96596212abe0ae",
+        "source_sha256": "589944c43b480bc5b3a3fae1dfb6f17d92ef21bb4c3aa70d6d9a7520bc804e6b"
+      },
+      "items": [
+        {
+          "name": "spec_input",
+          "left": {
+            "head": "    fn spec_input<'a>() -> OperationSpecInput<'a>",
+            "first_line": 577,
+            "last_line": 591,
+            "span_sha256": "0240a650deba0dd1b86aa519c56e718273600fa94692854956a7eac9e62475c1",
+            "body_sha256": "b0f413fbcf34067adb7728ca296a99336c688dffa15d661b99187dba32dd6ecc"
+          },
+          "right": {
+            "head": "    fn spec_input<'a>() -> OperationSpecInput<'a>",
+            "first_line": 577,
+            "last_line": 591,
+            "span_sha256": "03d56f7308e96110e46f90244b8635c0ba34e8ef551ce928244819750ec97e41",
+            "body_sha256": "69c2d846d626dac1290d94c87f6601e461b21f68ae18ce40d1783aaca45bf82e"
+          },
+          "indexed": {
+            "left_token_sha256": "3b896dbe453596c09e654ef01a0e4794f2cdc4067e02a858853b616c4ed3416e",
+            "right_token_sha256": "7798b076e6c72cb4bae67a1ba21b0a6ed6564a35c79217d5d7cc9b92c76e166d",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor fixture uses Woland operation and skill IDs and the omega colour hash domain.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "canonical_id_is_stable_and_domain_separated",
+          "left": {
+            "head": "    fn canonical_id_is_stable_and_domain_separated()",
+            "first_line": 663,
+            "last_line": 673,
+            "span_sha256": "94ded1101b502ee60e02a0aa317e81a0808228d0fc1915b90067cf3aa1974024",
+            "body_sha256": "5d7da1d60f64356bab90d090f383d6253b976fbdc6a80caeb6b9c890c7f93bb8"
+          },
+          "right": {
+            "head": "    fn canonical_id_is_stable_and_domain_separated()",
+            "first_line": 663,
+            "last_line": 673,
+            "span_sha256": "3bc86608744d5dc6b68714e8e72263a12e0abc000e2c5a6e513b501dd4a4de7e",
+            "body_sha256": "496cd745eb7ee9d1c8f92cf06ab12c63e23cb95078317a0f83eebae402fe8d08"
+          },
+          "indexed": {
+            "left_token_sha256": "92fb92f9bb8109c29b4f3c51f517dfdcdc53d2d792cfd7b4dac4913e86843983",
+            "right_token_sha256": "9f9deee769bf7529e72653da19abb75c20ac3058ac176a00fddffc28ed3c40d3",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor fixture uses Woland operation and skill IDs and the omega colour hash domain.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 175,
+      "file_file_indexes": [
+        1300,
+        4312
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operad_theory/src/kernel/observer.rs",
+        "blob": "35f7902c80e606f3b801b1eaa307cd6115a8838b",
+        "source_sha256": "609dc4760d1091d33744cff63b182321330303e7f2e6b5c541bf4df7badc15d4"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/observer.rs",
+        "blob": "81f7dd6ea4479dff05d11fe3f71270a84d6f410a",
+        "source_sha256": "7325979bd16ce6888eff4b8178c86b2fd8793fad5737fe3cf1a6eb391af42d8f"
+      },
+      "items": [
+        {
+          "name": "the_domain_separates_observers_from_other_records",
+          "left": {
+            "head": "    fn the_domain_separates_observers_from_other_records()",
+            "first_line": 385,
+            "last_line": 392,
+            "span_sha256": "8e3497b9f8368159d644fddf30f653d90b6698494bd775a205797adda25a2782",
+            "body_sha256": "97780fbc8d1660a419008200f34b65a285b9a4dab572cced039d30129b61d178"
+          },
+          "right": {
+            "head": "    fn the_domain_separates_observers_from_other_records()",
+            "first_line": 385,
+            "last_line": 392,
+            "span_sha256": "03f2f37f387ae6693df5c20438b8df6d02a65c78df41fdf97dede59643a5168a",
+            "body_sha256": "e9705e817deac18e55070909d2c168736ccd4098f2fbcbd2ab92677473a66e8e"
+          },
+          "indexed": {
+            "left_token_sha256": "c76ec0eb03cfcca3d0ed183ee0b88654033b9289c9969cee7382d09cd34e5dfd",
+            "right_token_sha256": "f136d48e92337e0531ef78d6c9dea8c07e45591b6e6725d7684910f92c16dc9b",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The observer versus colour separation test changes both domains from omega to core.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 176,
+      "file_file_indexes": [
+        4312,
+        8585
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/kernel/observer.rs",
+        "blob": "81f7dd6ea4479dff05d11fe3f71270a84d6f410a",
+        "source_sha256": "7325979bd16ce6888eff4b8178c86b2fd8793fad5737fe3cf1a6eb391af42d8f"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/engine_operad_theory/src/kernel/observer.rs",
+        "blob": "812f291b31e80ca3c320713d6c1049bf57ee74b9",
+        "source_sha256": "303e4928901fe72b703ed3bfc847f1dfd3e310d1abe4fad04c93efc0d7b9e8e9"
+      },
+      "items": [
+        {
+          "name": "the_domain_separates_observers_from_other_records",
+          "left": {
+            "head": "    fn the_domain_separates_observers_from_other_records()",
+            "first_line": 385,
+            "last_line": 392,
+            "span_sha256": "03f2f37f387ae6693df5c20438b8df6d02a65c78df41fdf97dede59643a5168a",
+            "body_sha256": "e9705e817deac18e55070909d2c168736ccd4098f2fbcbd2ab92677473a66e8e"
+          },
+          "right": {
+            "head": "    fn the_domain_separates_observers_from_other_records()",
+            "first_line": 385,
+            "last_line": 392,
+            "span_sha256": "8e3497b9f8368159d644fddf30f653d90b6698494bd775a205797adda25a2782",
+            "body_sha256": "97780fbc8d1660a419008200f34b65a285b9a4dab572cced039d30129b61d178"
+          },
+          "indexed": {
+            "left_token_sha256": "f136d48e92337e0531ef78d6c9dea8c07e45591b6e6725d7684910f92c16dc9b",
+            "right_token_sha256": "c76ec0eb03cfcca3d0ed183ee0b88654033b9289c9969cee7382d09cd34e5dfd",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor test uses omega observer and colour domains.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 177,
+      "file_file_indexes": [
+        1306,
+        4318
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operad_theory/src/python.rs",
+        "blob": "372355cd4b3b6e4c59bbed3edf9cb10eb6de6f88",
+        "source_sha256": "d2a72cd97e79075039cef86fdbb112b108504f142fca3deca5e2ef74a700fbed"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/python.rs",
+        "blob": "574bbe7e35b08270a3a56fad5d3850b2955124b3",
+        "source_sha256": "cd94f0c5b7fa8d60706f5c6d26a5467c3e057869dc51e58eafea6c82018a7cb7"
+      },
+      "items": [
+        {
+          "name": "package_info",
+          "left": {
+            "head": "pub fn package_info(py: Python<'_>) -> PyResult<Py<PyAny>>",
+            "first_line": 113,
+            "last_line": 132,
+            "span_sha256": "b2168cf246bbbfae74de0351a441b513bb94f618ac9d388daec29b5abc4c94b1",
+            "body_sha256": "6c4e3a8ea83fca4d87fca8e17d2ba41a240e6b8bd80a7db99717c30b11b3bf89"
+          },
+          "right": {
+            "head": "pub fn package_info(py: Python<'_>) -> PyResult<Py<PyAny>>",
+            "first_line": 113,
+            "last_line": 132,
+            "span_sha256": "5d26115314aa89b72227a8a76f25349f90769fa8c22ae0e259f9cc73200cdc0b",
+            "body_sha256": "79fe21a49a5a8a10a33305bbac82319a3cb77e30eb74c4a5ccef7585ae6bd378"
+          },
+          "indexed": {
+            "left_token_sha256": "095aaee70b90ad0481deb412634dd53956bde8769f5378781a71167d1487f5cb",
+            "right_token_sha256": "4b877513827d8b679d825e72fe08aeef15901d040cbf430d164b6d18edeb4e60",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "binding",
+          "source_assessment": "The package information returns the core package name.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 178,
+      "file_file_indexes": [
+        1306,
+        8591
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operad_theory/src/python.rs",
+        "blob": "372355cd4b3b6e4c59bbed3edf9cb10eb6de6f88",
+        "source_sha256": "d2a72cd97e79075039cef86fdbb112b108504f142fca3deca5e2ef74a700fbed"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/engine_operad_theory/src/python.rs",
+        "blob": "5c8542f878a55447caa95d9b3960f6c5836ce1d5",
+        "source_sha256": "bb9bc77e5f772fc81725fd462ee4079a7df2213d63417290daf04b2d78226c3b"
+      },
+      "items": [
+        {
+          "name": "package_info",
+          "left": {
+            "head": "pub fn package_info(py: Python<'_>) -> PyResult<Py<PyAny>>",
+            "first_line": 113,
+            "last_line": 132,
+            "span_sha256": "b2168cf246bbbfae74de0351a441b513bb94f618ac9d388daec29b5abc4c94b1",
+            "body_sha256": "6c4e3a8ea83fca4d87fca8e17d2ba41a240e6b8bd80a7db99717c30b11b3bf89"
+          },
+          "right": {
+            "head": "pub fn package_info(py: Python<'_>) -> PyResult<Py<PyAny>>",
+            "first_line": 113,
+            "last_line": 132,
+            "span_sha256": "9d6b13b60dd49566a0f6683b6b15cd54aff37006bfca670c6733bbee7a86e35c",
+            "body_sha256": "beb6e75fc228a466cef0408e49fdedd620b27c5cb23dc659e3ec157f286d0041"
+          },
+          "indexed": {
+            "left_token_sha256": "095aaee70b90ad0481deb412634dd53956bde8769f5378781a71167d1487f5cb",
+            "right_token_sha256": "0575857232a6976620561476f5dcf80ae6659f6084383bfa08f100884a2cf46d",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "binding",
+          "source_assessment": "The package information returns the engine package name.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 179,
+      "file_file_indexes": [
+        4318,
+        8591
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operad_theory/src/python.rs",
+        "blob": "574bbe7e35b08270a3a56fad5d3850b2955124b3",
+        "source_sha256": "cd94f0c5b7fa8d60706f5c6d26a5467c3e057869dc51e58eafea6c82018a7cb7"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/engine_operad_theory/src/python.rs",
+        "blob": "5c8542f878a55447caa95d9b3960f6c5836ce1d5",
+        "source_sha256": "bb9bc77e5f772fc81725fd462ee4079a7df2213d63417290daf04b2d78226c3b"
+      },
+      "items": [
+        {
+          "name": "package_info",
+          "left": {
+            "head": "pub fn package_info(py: Python<'_>) -> PyResult<Py<PyAny>>",
+            "first_line": 113,
+            "last_line": 132,
+            "span_sha256": "5d26115314aa89b72227a8a76f25349f90769fa8c22ae0e259f9cc73200cdc0b",
+            "body_sha256": "79fe21a49a5a8a10a33305bbac82319a3cb77e30eb74c4a5ccef7585ae6bd378"
+          },
+          "right": {
+            "head": "pub fn package_info(py: Python<'_>) -> PyResult<Py<PyAny>>",
+            "first_line": 113,
+            "last_line": 132,
+            "span_sha256": "9d6b13b60dd49566a0f6683b6b15cd54aff37006bfca670c6733bbee7a86e35c",
+            "body_sha256": "beb6e75fc228a466cef0408e49fdedd620b27c5cb23dc659e3ec157f286d0041"
+          },
+          "indexed": {
+            "left_token_sha256": "4b877513827d8b679d825e72fe08aeef15901d040cbf430d164b6d18edeb4e60",
+            "right_token_sha256": "0575857232a6976620561476f5dcf80ae6659f6084383bfa08f100884a2cf46d",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "binding",
+          "source_assessment": "The package information changes from core to engine.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 180,
+      "file_file_indexes": [
+        1313,
+        4324
+      ],
+      "domain": "operads",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operads/src/graph.rs",
+        "blob": "452783d4ed65db818b5907a9483d6b321500cec5",
+        "source_sha256": "5499e90e8464f51245ce8b482a3e1766c6911f1736e17dec7ae7c371407cadb2"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operads/src/graph.rs",
+        "blob": "6a4f614c759fe99691a662ffd0c5feb34526c2dc",
+        "source_sha256": "203f747ab3ec09d56f3336be8c84a4c29882fb6d0477db33e2080446a021096d"
+      },
+      "items": [
+        {
+          "name": "valid",
+          "left": {
+            "head": "    fn valid(&self) -> bool",
+            "first_line": 95,
+            "last_line": 107,
+            "span_sha256": "1340ee31a88c528b0b42946f9a592c5ae369336d1f460576485e81f90a67adb6",
+            "body_sha256": "64741f30d59572e3249fb0c818c28be641f300d893465316f1adb33832bdc6f2"
+          },
+          "right": {
+            "head": "    fn valid(&self) -> bool",
+            "first_line": 95,
+            "last_line": 104,
+            "span_sha256": "ad7bbdb91534eee0f10c98d3551142e7c296ce9d7d337c9f1c5b5be4169705db",
+            "body_sha256": "20fdf563a529de3d4aaae04d825f6e94534a1ff55e83f6cacb64b0b6263f905f"
+          },
+          "indexed": {
+            "left_token_sha256": "7f00d18839925dc6046c1966f30e9936b82b6cbfc6dcd53ffe2695fce9d740c3",
+            "right_token_sha256": "647ac3b567f4d8f31ae19e5bc14996e9087e3d695225f52d4df1ce4d1c0b1011",
+            "lines_added": 2,
+            "lines_removed": 5
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 5
+          },
+          "classification": "binding",
+          "source_assessment": "PFP reads the ten names from core_operad_canon. Anomalon uses an inline list of the same ten names.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 181,
+      "file_file_indexes": [
+        1318,
+        4328
+      ],
+      "domain": "operads",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_operads/src/operad_runtime.rs",
+        "blob": "25ad7fad6e2dbad4394e7f75ef7c73372619d934",
+        "source_sha256": "63da052ce5598333b8898c33fd49ac52e6ac1434683f874a9d4a7b1ebb105a5e"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_operads/src/operad_runtime.rs",
+        "blob": "9c64af27261a7b20105dc810f3efaaa9b6eada73",
+        "source_sha256": "ad5f50a87bece8040ca078fa4126774822a5439658a81f74ec0b2502560b8140"
+      },
+      "items": [
+        {
+          "name": "load_inventory",
+          "left": {
+            "head": "fn load_inventory(req: &Request) -> Result<(BTreeMap<String, Op>, Vec<Guard>), Refusal>",
+            "first_line": 263,
+            "last_line": 286,
+            "span_sha256": "cb4db2063931f6ed4f07ffdfb27edf0d73b24cb8d7d95b97539eafa7ced8d3c4",
+            "body_sha256": "74b316fe85287b4e7c2497711d2faa92b0a4a08d98fa47c58250e565d13ae0b8"
+          },
+          "right": {
+            "head": "fn load_inventory(req: &Request) -> Result<(BTreeMap<String, Op>, Vec<Guard>), Refusal>",
+            "first_line": 263,
+            "last_line": 286,
+            "span_sha256": "fca29dc3837e12e3c29a683bd7cc414dd911b47f4e66c550694fb0340eae0aca",
+            "body_sha256": "666c2b0bf601c566c5047cdb8f99ba519da10d3ad1c07987808423331bfcb317"
+          },
+          "indexed": {
+            "left_token_sha256": "9937a949dbea85fa948415d0361f76091656dbf1e84a846edb486d3abf7aa567",
+            "right_token_sha256": "05adec934968c72df6a6871380acc43cc49c7a72774a6ccf29faefb9c6b24c62",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The two admitted schema versions change from omega to core in the PFP decoder.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "request",
+          "left": {
+            "head": "    fn request() -> Value",
+            "first_line": 498,
+            "last_line": 505,
+            "span_sha256": "67e3b4db3c4a0c7d8810282a0e64a882adb4641b82217977eeb2d5925151dc7f",
+            "body_sha256": "a639be2636b9cfee4ffff701554629ba2db5766d06329615922b8ef4e996ecdf"
+          },
+          "right": {
+            "head": "    fn request() -> Value",
+            "first_line": 498,
+            "last_line": 505,
+            "span_sha256": "4bc7805d9daf6991db627420c6de5e5d3e5c87ec1b0e7b3bdf1a2720e33f9728",
+            "body_sha256": "5f99f2bbf4b98cda968f02999fe6abc150c99c05891c46f027d9952df77b77bb"
+          },
+          "indexed": {
+            "left_token_sha256": "0137bb301a970cfe1a0e6db458972e570f5be62b8465964c55356741d1e548c1",
+            "right_token_sha256": "4be90b90988fb8095e073310e3275ded2fe72f9fc47ab205aeb639bce42195cd",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The synthetic request uses the core inventory schema.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 196,
+      "file_file_indexes": [
+        1350,
+        4355
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_prompt_civilization/src/civilization.rs",
+        "blob": "d9da707bbe50d3ec4a6dd5f49c43a0b642af80a0",
+        "source_sha256": "665832f1c1630b455db4ae0fdd72417a2256f523added3a3f60ea7441cab49e7"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_prompt_civilization/src/civilization.rs",
+        "blob": "73403ca122abbce50a8c198d0e4400acf1808b27",
+        "source_sha256": "78768525be69d78dbe2b4d563280568c1c9206eae5f863ecead720a4cd75bdf7"
+      },
+      "items": [
+        {
+          "name": "execute",
+          "left": {
+            "head": "pub fn execute(payload: &Value) -> Result<Value, Refusal>",
+            "first_line": 261,
+            "last_line": 663,
+            "span_sha256": "aababb12a366f9c90462a3388c6bdbb83b08300d25e13eb1514fc3c71201e747",
+            "body_sha256": "23bbb8aafe159918294177e68a5d47233f45e56e3a06f5d4c491879076dede70"
+          },
+          "right": {
+            "head": "pub fn execute(payload: &Value) -> Result<Value, Refusal>",
+            "first_line": 154,
+            "last_line": 235,
+            "span_sha256": "1dd7f529526540df8cb39762d5fbc50bc2fec171d436e24ba836b15e32853045",
+            "body_sha256": "8701e0a8deb574914b6c3381422387c040e0f3f92130abb443d66bc276ca82b6"
+          },
+          "indexed": {
+            "left_token_sha256": "bdccdaa5b9e6bd7454cd72b452cc6cf4eb9f128ba468c837667304130e06d4a0",
+            "right_token_sha256": "a0a94b66256b2229e088b46db6b865143b8060848daca0c2e25d0862c3ad7b83",
+            "lines_added": 0,
+            "lines_removed": 321
+          },
+          "direct_line_delta": {
+            "lines_added": 0,
+            "lines_removed": 321
+          },
+          "classification": "dispatch",
+          "source_assessment": "The same-name PFP function lacks 20 literal selector spellings grouped into ten Anomalon arms. This compares this dispatcher, with routes elsewhere outside the check.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 197,
+      "file_file_indexes": [
+        1357,
+        4362
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_prompt_civilization/src/forge.rs",
+        "blob": "ca3c6e4fe5bf4dc8b6bc3728fe492dae8cccdbee",
+        "source_sha256": "c335588f2002f586534bfad60ea2d80025966b471bb2e4e91f00a25b42525561"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_prompt_civilization/src/forge.rs",
+        "blob": "3fba1d31b50df8705ab96632b28c3afc53d943cb",
+        "source_sha256": "3525036da193dd866d889490567b30d8582289e1d2ffd006523223baa65d49ea"
+      },
+      "items": [
+        {
+          "name": "organize_prompt",
+          "left": {
+            "head": "pub fn organize_prompt(payload: &Value) -> Result<Value, String>",
+            "first_line": 161,
+            "last_line": 191,
+            "span_sha256": "8ab649ba75a5767c7b28ce339a28139769403b1040fdf2fa9dc1c91a71e794dc",
+            "body_sha256": "e85329d3c4cf1bbbec30f4647e61eea98bb0914bad6ddbe8c57e7308adc94d28"
+          },
+          "right": {
+            "head": "pub fn organize_prompt(payload: &Value) -> Result<Value, String>",
+            "first_line": 161,
+            "last_line": 191,
+            "span_sha256": "4e51d4ea466de529e681f3e41fe327b24e40c7701128cc97bfe809415121e291",
+            "body_sha256": "8d24e30cc871e97f4b71a68bc22dd988bb8867fb04f097627769a9311b68773a"
+          },
+          "indexed": {
+            "left_token_sha256": "fbd30612e0771bc91ce6626740b8db9f65ddabbb2be5214ff05689448a959312",
+            "right_token_sha256": "02dd02727d3d15681068d97125f57a17e1210c55ece3a9a39187b96d26d37d61",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The emitted organize-prompt result changes from the omega to core schema.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "test_f_meta_01_future_epoch_requires_enactment",
+          "left": {
+            "head": "    fn test_f_meta_01_future_epoch_requires_enactment()",
+            "first_line": 596,
+            "last_line": 609,
+            "span_sha256": "4a4221f73c7e04023e380f64c91c3201c46db9af405e454319b0ccbfb2303122",
+            "body_sha256": "f796940a38c43821e16c5845a59fd592ecbe7520512d3aed2ca77e4f225c4789"
+          },
+          "right": {
+            "head": "    fn test_f_meta_01_future_epoch_requires_enactment()",
+            "first_line": 555,
+            "last_line": 568,
+            "span_sha256": "d60e1237a7adbf0d9bbf4c234ba4f78e649c02219c6c6b0c67fe5ca00bb52b78",
+            "body_sha256": "8d8ef3783f6a0130487068365ff2bdf7170a13ccfdffd0a796ddec8a28ee27ce"
+          },
+          "indexed": {
+            "left_token_sha256": "3a811822eb671ae3578615f9547e3637e99f416ace7cafe9ab9b32263113a260",
+            "right_token_sha256": "c25e93b6dec61c9856dd2310e520ee7eeab3209a5287b844fad141e5d08516cb",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The test checks the same future-epoch boundary while invoking a different return interface for register_proposal.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 198,
+      "file_file_indexes": [
+        1358,
+        4363
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+        "blob": "19bac6d6a75ac153ca88e41628540856c667cd44",
+        "source_sha256": "b0114c1134a1940ffcceb47b95287ada3c5598725f0a1b5b1c87c5cfae84f788"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_prompt_civilization/src/genealogy.rs",
+        "blob": "b3540a9413711f1bdf65dcb6fbcbb2692b9af199",
+        "source_sha256": "b37fda31e2c0858e58c0aa07f51e471a46a1d16abee10027d1d970d813f28d58"
+      },
+      "items": [
+        {
+          "name": "inheritance_witness_digest",
+          "left": {
+            "head": "pub fn inheritance_witness_digest(\n    parent_id: &str,\n    child_id: &str,\n    relationship: &InheritanceRelationship,\n) -> String",
+            "first_line": 69,
+            "last_line": 82,
+            "span_sha256": "0fcc0262c3d4324e21924be7457a8d129bba12d27d7e1f16ffb54563ee5c1d73",
+            "body_sha256": "c7213c1eb0fe1b6523c576cb85a7686abc9c2aeab11bcd9f12e39cf24f0eb8cb"
+          },
+          "right": {
+            "head": "pub fn inheritance_witness_digest(\n    parent_id: &str,\n    child_id: &str,\n    relationship: &InheritanceRelationship,\n) -> String",
+            "first_line": 69,
+            "last_line": 82,
+            "span_sha256": "2caa65ceae2e9cea7f90c3d365f9fb7ab3aa77ee16eaa862fe599bdccb29f76c",
+            "body_sha256": "86315ca433f6355227cff5f049740bc2ccf9d531e9832577f3b5f3f47e91a7cc"
+          },
+          "indexed": {
+            "left_token_sha256": "b2bbed4c656706da190a1f005f389e2812f58edfcda28c3abc7a1008a105dbd3",
+            "right_token_sha256": "60193195dee31e894af1ce99adff2dc4906008a5094cd0d54a4ac3a60a9c19ff",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The lineage edge digest uses a core rather than omega domain string.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 199,
+      "file_file_indexes": [
+        1368,
+        4373
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_prompt_civilization/src/immunity.rs",
+        "blob": "75981a6fbb190bf9bf6c77d628fcab398c6f137e",
+        "source_sha256": "64e42b669a599ad68d20062e9c324af9a39183cfef5ac602af05f064fe8af1ce"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_prompt_civilization/src/immunity.rs",
+        "blob": "f1f1d807be2a96eb4ed8eb15c841e0fca5f7c9af",
+        "source_sha256": "8001946336e19f9770040e7544294dfba80eb57b76f04155598aaf5e014592b0"
+      },
+      "items": [
+        {
+          "name": "test_f_immune_10_shortest_hop_distance",
+          "left": {
+            "head": "    fn test_f_immune_10_shortest_hop_distance()",
+            "first_line": 296,
+            "last_line": 326,
+            "span_sha256": "5407ba41372dbee6533379a8fbcbc8378d28f3bc75f2850b8c0d52fcfad4a180",
+            "body_sha256": "a35027a251c80049989a44fdaf86f9fc7166fe743d408f872141c75d55f4bd92"
+          },
+          "right": {
+            "head": "    fn test_f_immune_10_shortest_hop_distance()",
+            "first_line": 237,
+            "last_line": 257,
+            "span_sha256": "2e65a6fd8ea3906da73e7f571c7ffa268934971152fba81b025a74ac7b3bfc19",
+            "body_sha256": "de0a4283d3a1f20249c3a612a30159d75745b01b3acea967840f0554943827e4"
+          },
+          "indexed": {
+            "left_token_sha256": "f471007a52a6ad63386c0bc07194c90e11999d500acdde5cf6a57f9e166f3ced",
+            "right_token_sha256": "bbd85ad98f02a24c10994da8060f1915683008eb3fb09e08b79c8a0995f078b2",
+            "lines_added": 4,
+            "lines_removed": 14
+          },
+          "direct_line_delta": {
+            "lines_added": 4,
+            "lines_removed": 14
+          },
+          "classification": "fixture",
+          "source_assessment": "Anomalon supplies constructed inheritance witnesses. PFP supplies opaque witness labels to the graph fixture.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "test_f_immune_09_max_10_hops",
+          "left": {
+            "head": "    fn test_f_immune_09_max_10_hops()",
+            "first_line": 329,
+            "last_line": 350,
+            "span_sha256": "47050ec7c83a9535457431f6ecfe7db12da021072e643bc89c7e754115803c8a",
+            "body_sha256": "a3bd9346745d528e2150d541d52d3bef37e1ea39475c7c2657e4fe8c15a0d0a4"
+          },
+          "right": {
+            "head": "    fn test_f_immune_09_max_10_hops()",
+            "first_line": 260,
+            "last_line": 276,
+            "span_sha256": "19a1580bf0e1fe133226707ea60d9e9b972a0b871c29be8dbe4e286a9148d234",
+            "body_sha256": "6d8350bfed41c7516835f83a5a1e1e8b3f3265daa22897e22781c8c2361f712e"
+          },
+          "indexed": {
+            "left_token_sha256": "5bcc78ee1340d86d0670a297ba9860a3819e855dd2198b78dffd83d94eb5d07f",
+            "right_token_sha256": "527d69b95879cadf0144e8515d2548a04b374c0a96bf3b547e953546eb14b170",
+            "lines_added": 2,
+            "lines_removed": 7
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 7
+          },
+          "classification": "fixture",
+          "source_assessment": "Anomalon supplies constructed inheritance witnesses. PFP supplies opaque witness labels to the graph fixture.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 200,
+      "file_file_indexes": [
+        1374,
+        4379
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+        "blob": "04c4a8a4612a089810adf4353914ba2c527504a0",
+        "source_sha256": "d7565675784813b8c2701e18ad3634ea82a1591a1f6f318225dc7684e649fff7"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_prompt_civilization/src/pharmacy.rs",
+        "blob": "64d3fd769f218594a478a2eaecf8d7714a93188e",
+        "source_sha256": "0b80c58e82b814bc8c62018167e836c1402d8d987041648c2acf1841aec3d90a"
+      },
+      "items": [
+        {
+          "name": "scan_string_markers",
+          "left": {
+            "head": "fn scan_string_markers(\n    path: &str,\n    text: &str,\n    lower: &str,\n    unexplored_branches: usize,\n    findings: &mut Vec<Finding>,\n)",
+            "first_line": 515,
+            "last_line": 551,
+            "span_sha256": "b4048cbc1da4feeab4458168c1549729a5d1920bfcfeb750cabc2ced9fe272fa",
+            "body_sha256": "560aba66d490c02790c5d0da1b71119a9075945a079c924daef3937cfbf24bbc"
+          },
+          "right": {
+            "head": "fn scan_string_markers(\n    path: &str,\n    text: &str,\n    lower: &str,\n    unexplored_branches: usize,\n    findings: &mut Vec<Finding>,\n)",
+            "first_line": 515,
+            "last_line": 551,
+            "span_sha256": "bb1ad204f4dc3b6d64361d28b9a598d3147c8d56fa892b17b7820f0386dec2b4",
+            "body_sha256": "ce8e1e8b76fb67e74b87d13012d67a76a918cf65632af1db386359ca90bfe31d"
+          },
+          "indexed": {
+            "left_token_sha256": "5b0783b510f4d6753d0bf166a3141ddf481f41e8139ff01aa0a3aa87e1db8971",
+            "right_token_sha256": "8a8ab7e79800a23bccbd16970d384b2e4f8c3738cb60d2d1701379ed2c238243",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "refactor",
+          "source_assessment": "The membership test uses iterator equality instead of slice contains.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "host_replay_receipt_suppresses_semantic_laundering",
+          "left": {
+            "head": "    fn host_replay_receipt_suppresses_semantic_laundering()",
+            "first_line": 1274,
+            "last_line": 1293,
+            "span_sha256": "13330f94f1a68addc28df2c4abd2a64b153018819f86835f20dec24214d7f3df",
+            "body_sha256": "08dce6b232db8d9e0bca7d6270816180541c215d99e634679baeecab3b83eccf"
+          },
+          "right": {
+            "head": "    fn host_replay_receipt_suppresses_semantic_laundering()",
+            "first_line": 1274,
+            "last_line": 1293,
+            "span_sha256": "3dfa04dbe560986f269b63aa3a01a9994d7da534d914b461e90e906044f86fc6",
+            "body_sha256": "5cc60af1184494b11f2b749a56403665c603b0f495b74750cd85fedc666fbd55"
+          },
+          "indexed": {
+            "left_token_sha256": "cc21974bd7fce4fa5fcbffc4ad6a99e28990878db7db1b7916a10aa8a4cc216f",
+            "right_token_sha256": "9d998f2ca6401273fb26a22e99aa75d48b19b51c2fd926963609318b132c2deb",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The fixture switches its host signer from omega-host to core-host.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 201,
+      "file_file_indexes": [
+        1375,
+        4380
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+        "blob": "6fbb1773d8fba5f6b35a8dc057fa03871f73d138",
+        "source_sha256": "d0b6dc607c242bdb71b888c6b2a336f7c3f6c5ffd8bbbbfe7b40a7998a15a72b"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_prompt_civilization/src/prompt_family.rs",
+        "blob": "0761bca45f3c63753b79378e17f057bb90500277",
+        "source_sha256": "de795dc640772fe6699825cc18e149ca3fe9e8054f1d79f503906794dd680139"
+      },
+      "items": [
+        {
+          "name": "refuse",
+          "left": {
+            "head": "fn refuse(code: &str, message: impl Into<String>) -> Refusal",
+            "first_line": 19,
+            "last_line": 26,
+            "span_sha256": "44253fdf5c5541fc1b0893bc464986fe112626f9ebd815883544002909d02650",
+            "body_sha256": "a59949b6aa98623499cf4478b1781ee9b6bd48848b3ab50df7f155440ada3bb7"
+          },
+          "right": {
+            "head": "fn refuse(code: &str, message: impl Into<String>) -> Refusal",
+            "first_line": 19,
+            "last_line": 26,
+            "span_sha256": "7c78fbec3a8485c9e68c8aa3840b4be1fa60b9305a635674866782b453ce0613",
+            "body_sha256": "58adc53bfadc85d565b6a595899523a90d113f85b89e8106c40eda8a437555cf"
+          },
+          "indexed": {
+            "left_token_sha256": "583a250c3ea344de192716f3315e29e891a07cd5ac4e8f20b3aa7f91456a2db1",
+            "right_token_sha256": "6a4e5fcbad629f5c77c4d1ebd8af0979bab245fa27fa7b33ae6382933d1e428d",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "binding",
+          "source_assessment": "The reported refusal locus changes to adversary.domain.prompt_family.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "validate_repair_step",
+          "left": {
+            "head": "fn validate_repair_step(\n    step: &RepairStep,\n    nodes: &BTreeMap<String, &PromptNode>,\n    calls: &BTreeMap<String, &CallRecord>,\n) -> Result<(), Refusal>",
+            "first_line": 452,
+            "last_line": 496,
+            "span_sha256": "22cd3eae61a87f1ecbe42d932b1a090d2e43473c5513de5cadf2ad6df7380fd3",
+            "body_sha256": "8489dce33817ec12a7cc9ef1453725c47186c7d64db52173dfce65e3b943cbfe"
+          },
+          "right": {
+            "head": "fn validate_repair_step(\n    step: &RepairStep,\n    nodes: &BTreeMap<String, &PromptNode>,\n    calls: &BTreeMap<String, &CallRecord>,\n) -> Result<(), Refusal>",
+            "first_line": 387,
+            "last_line": 431,
+            "span_sha256": "3183ec1e533184f8ce2c2ad5f511645d6f75b80ca4c477821b2946024548ab8a",
+            "body_sha256": "65dce0a7d5e904d64613c2277d0cb80ff1356a85f3e227666f9c6dad662a2661"
+          },
+          "indexed": {
+            "left_token_sha256": "32d1c8f1fd15b3ea1737e7fa1d451d8326df40e197a4dd5670969e5067bfbce6",
+            "right_token_sha256": "f8bbbfd2b0764497b97503d182f146cd7efc54c9e4bcac6e72e961f3809e86bd",
+            "lines_added": 6,
+            "lines_removed": 6
+          },
+          "direct_line_delta": {
+            "lines_added": 6,
+            "lines_removed": 6
+          },
+          "classification": "admission",
+          "source_assessment": "PFP uses a local canonical DDC letter list. The Anomalon body calls the shared DDC parser and validates evidence and operad link shapes.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "validate_terminal",
+          "left": {
+            "head": "fn validate_terminal(family: &PromptFamily) -> Result<(), Refusal>",
+            "first_line": 498,
+            "last_line": 546,
+            "span_sha256": "a7f8d6c35a192f14942f6a8600e6c69d9aefcd0f39c7634fa5caa851b4616626",
+            "body_sha256": "d1e2476c1e61236434de89c05ceb3c1081bfad0fb709d71c4a894327e8fb3e27"
+          },
+          "right": {
+            "head": "fn validate_terminal(family: &PromptFamily) -> Result<(), Refusal>",
+            "first_line": 433,
+            "last_line": 473,
+            "span_sha256": "29d3e5994a81dcc40c2fb308a0bc339a9aaa46d5fbb75e5c1c501918f20555b4",
+            "body_sha256": "62f60bef24c4bf5cc70d97561df29c97e50d04442124b7f38e2c29b930a449c1"
+          },
+          "indexed": {
+            "left_token_sha256": "c19a92b90bb27e4add70c5f0234f1253cc664d31ab14a5484023bc5ac4cf8c7e",
+            "right_token_sha256": "90a2239863272529e53e3f85a4e5c938711a9f76f89416e1287c66f3f2d63f5b",
+            "lines_added": 0,
+            "lines_removed": 8
+          },
+          "direct_line_delta": {
+            "lines_added": 0,
+            "lines_removed": 8
+          },
+          "classification": "admission",
+          "source_assessment": "Anomalon requires a final evidence reference for Repaired. PFP retains the external ACCEPT and Exact residual check without that additional field.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 202,
+      "file_file_indexes": [
+        1378,
+        4383
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_prompt_civilization/src/record.rs",
+        "blob": "fa8e6cd07e30b4ab395ab3d4d855eb18ae0ae071",
+        "source_sha256": "b606721db5f74286192f2eda1f6cad0f6d94b7b686f469641722d5432bece769"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_prompt_civilization/src/record.rs",
+        "blob": "6e2ce48dbaedbb544ac2179ea19665b9ccc6d07a",
+        "source_sha256": "cd4fed5b19cb33b7ccb203ea66826c26b625b378bdc58f8ad1ee4d76a23477e7"
+      },
+      "items": [
+        {
+          "name": "compute_id",
+          "left": {
+            "head": "    pub fn compute_id(\n        source_packet_refs: &[PacketRefV1],\n        domain_model: &serde_json::Value,\n        parents: &[ParentLinkV1],\n        birth_custody: CustodyTier,\n        protected_spans: &[ProtectedSpanV1],\n    ) -> String",
+            "first_line": 83,
+            "last_line": 103,
+            "span_sha256": "e3e19f06944b5bd654bec45eef18145f8ff3322dba602857af1b4287875a40f5",
+            "body_sha256": "8149591c1dabe6ea1c7523ec710c07e0e96d27cc53ec5cccaa079a9210bda820"
+          },
+          "right": {
+            "head": "    pub fn compute_id(\n        source_packet_refs: &[PacketRefV1],\n        domain_model: &serde_json::Value,\n        parents: &[ParentLinkV1],\n        birth_custody: CustodyTier,\n        protected_spans: &[ProtectedSpanV1],\n    ) -> String",
+            "first_line": 81,
+            "last_line": 101,
+            "span_sha256": "392b4795450516f91fe355daabbabfa3035151dd1dfac1d58950eea6a39da6c0",
+            "body_sha256": "1807d6d67b9969d3f2534c8751e3cdbbc99db0e4d60d0aabcd3dfe6f57e0d9e2"
+          },
+          "indexed": {
+            "left_token_sha256": "2e4c43e5c726ecad08af9b959fbf970398e8845fadb76302240c3370675e6429",
+            "right_token_sha256": "59e9cdb837c8ba6d4c55dd43c030cc72f5f55c18cb79f9fcef462bb4ba0fd1a2",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "identity",
+          "source_assessment": "The genome ID preimage changes its literal prefix from omega-prompt-genome-v1 to core-prompt-genome-v1.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 203,
+      "file_file_indexes": [
+        1379,
+        4384
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/omega_prompt_civilization/src/society.rs",
+        "blob": "e2d7a13e33a395a58aac8edc95a2bbd5426b4845",
+        "source_sha256": "c0640ed60a3046cbc4644b0e5bb9757f41bfeef30865cea719f132d4ba4a3e43"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/core_prompt_civilization/src/society.rs",
+        "blob": "c8a85f1ed0760c5a6f0a814c2822c018bc5abdbc",
+        "source_sha256": "19cb9f880889242dbcfad28091f8ecb662e2f07b0d5ec7f95800c51cc1c86cef"
+      },
+      "items": [
+        {
+          "name": "test_bounded_migration_law",
+          "left": {
+            "head": "    fn test_bounded_migration_law()",
+            "first_line": 388,
+            "last_line": 414,
+            "span_sha256": "db8cafdff2996a596af2830221d413394990ca8832b4a0d2dc63b53310fa516a",
+            "body_sha256": "bf9ae8fb7e0f3687e851a257d3e56bf925913db37a2845ff4a85232711d7a683"
+          },
+          "right": {
+            "head": "    fn test_bounded_migration_law()",
+            "first_line": 388,
+            "last_line": 414,
+            "span_sha256": "d7bbbc08b60478f25352ce1d021c51dd845f1370930b185b9404e17cc3d04917",
+            "body_sha256": "2eaee4d6e67e2897cb8292b8a490a4d003e2f415dd9b93a94f4cc5e658406e8b"
+          },
+          "indexed": {
+            "left_token_sha256": "31129dcb3b2c09ee19ad8606da83a76068048187ced9f6dab8114128e182ca17",
+            "right_token_sha256": "484fe69153f6544aa37735a7ba2e52ed2d8b71bde2dad7af07389b5a491e7e4e",
+            "lines_added": 8,
+            "lines_removed": 8
+          },
+          "direct_line_delta": {
+            "lines_added": 8,
+            "lines_removed": 8
+          },
+          "classification": "fixture",
+          "source_assessment": "The tests rewrite domain-name and migration-policy fixture literals from omega to core.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "test_society_validation_and_canonical_digest",
+          "left": {
+            "head": "    fn test_society_validation_and_canonical_digest()",
+            "first_line": 417,
+            "last_line": 431,
+            "span_sha256": "12cb88c98b2c2d8f3159f075bd0f228c6dd436d0579674be6e84a813d107f74c",
+            "body_sha256": "12ca7c48207714178cb421788290fb82421772b3e103b97756ee1d98ceb0a31a"
+          },
+          "right": {
+            "head": "    fn test_society_validation_and_canonical_digest()",
+            "first_line": 417,
+            "last_line": 431,
+            "span_sha256": "62669397b265a7291e4a9d3693067db3337c99aab35de1ef41405d3d2350ab6d",
+            "body_sha256": "b3d6658cd20a5b97605f44865fe75ae713e09622a6f36d88e940ebf2f5074f51"
+          },
+          "indexed": {
+            "left_token_sha256": "021bff03994b3193c5f4812db2258650c5d32cca56cbb040287df82fdac1d739",
+            "right_token_sha256": "8a9631c50961bac4fc584202495c235517dba94f7cca80002a9daf4c90ffeeea",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The tests rewrite domain-name and migration-policy fixture literals from omega to core.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 426,
+      "file_file_indexes": [
+        2498,
+        5212
+      ],
+      "domain": "epistemic_immune_system",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/activation_use_case_parity.rs",
+        "blob": "0cdc2f7097748c0af8b9e58befd323dcac05685c",
+        "source_sha256": "3e1d999d5e5a8f99b14c3ee1a16de8a99a62e279961964f66896abf936359435"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/tests/core_epistemic_immune_system/activation_use_case_parity.rs",
+        "blob": "255cb87edb4a5340e1236f404e82f4ed06113d95",
+        "source_sha256": "902f55811419ea5cac4894a38b72db06d42456da2fb466417bf77e963d7f2d3c"
+      },
+      "items": [
+        {
+          "name": "run_guard_use_case_row",
+          "left": {
+            "head": "fn run_guard_use_case_row(input: &Value) -> Result<(Value, Value), Box<dyn std::error::Error>>",
+            "first_line": 71,
+            "last_line": 92,
+            "span_sha256": "0cde102a3d276e4dbe7a8e61d4ff1c3825062bbb368b73b79a8a5d126c0b32be",
+            "body_sha256": "03e98266d3fd672d3e50245a22113d2b9cd91ef63847a26aa849235e2c5bb63e"
+          },
+          "right": {
+            "head": "fn run_guard_use_case_row(input: &Value) -> Result<(Value, Value), Box<dyn std::error::Error>>",
+            "first_line": 71,
+            "last_line": 91,
+            "span_sha256": "4f10ec23e5cfe8f3c6f0b6a78ba6000fd4b86abe52256ba28e6a5f7fe299691d",
+            "body_sha256": "f48488c8e1768bd8f0fdd70d33e498b9adca39f74cc91f12a35dabc868635616"
+          },
+          "indexed": {
+            "left_token_sha256": "425cf29ced34506064c8b2e30ad18e13bcee46a604f29694f1411e290e62e4e6",
+            "right_token_sha256": "edcf5266523327100b0ef96403826260351b36970887f61ff2f0e72476f63c74",
+            "lines_added": 1,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 2
+          },
+          "classification": "refactor",
+          "source_assessment": "The returned call trace is constructed inline in PFP.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 427,
+      "file_file_indexes": [
+        2500,
+        5214
+      ],
+      "domain": "epistemic_immune_system",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/authenticated_custody.rs",
+        "blob": "0eda4f596e8964db7173c693cf7cbbe2ccc58716",
+        "source_sha256": "b742d4e539f1bfc636f19bf967df592be24e371cc6ef82d2ea2f8361e440d8be"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/tests/core_epistemic_immune_system/authenticated_custody.rs",
+        "blob": "a113a384e42e69a12c080ee69a4cd558024481d1",
+        "source_sha256": "3ea80673a7709debcb665e4aa2040ecb1e875c5c8e33beda728d1d3eafeb8a18"
+      },
+      "items": [
+        {
+          "name": "sign",
+          "left": {
+            "head": "fn sign(\n    key: &SigningKey,\n    binding: &Binding,\n    purpose: Purpose,\n    outcome: &str,\n    event_id: &str,\n    time: u64,\n    previous: Option<String>,\n) -> SignedEvidence",
+            "first_line": 35,
+            "last_line": 74,
+            "span_sha256": "d39fafa73fb0c0a4e4713a793bd38761d0779f8b3389c44f9effacbf14349ab1",
+            "body_sha256": "a3ffb91a771656ee748e0e27edd014e93fe5344e2edfa43a440ed93a335e1f34"
+          },
+          "right": {
+            "head": "fn sign(\n    key: &SigningKey,\n    binding: &Binding,\n    purpose: Purpose,\n    outcome: &str,\n    event_id: &str,\n    time: u64,\n    previous: Option<String>,\n) -> SignedEvidence",
+            "first_line": 35,
+            "last_line": 74,
+            "span_sha256": "9773dfc103a4bbf1118970f8bf6f155d3cfc509b6ce2056a4dda753aa5a6e734",
+            "body_sha256": "8ea50a374041dcc6d6390f524db115f1447932ed1afeb8253829a62581854665"
+          },
+          "indexed": {
+            "left_token_sha256": "a65f099718b3e37dd5a65c545630c5d74e80bada9c4161c8fb3bf6a45b214fee",
+            "right_token_sha256": "018fd2cad509fb31cd8f64681ffe52b7e567195a2549c124fd9a8987b0cdb5ba",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The signing and scope tests use core observation and adversary host scope identifiers in PFP.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "successful_process_observation_is_limited_to_its_explicit_scope",
+          "left": {
+            "head": "fn successful_process_observation_is_limited_to_its_explicit_scope()",
+            "first_line": 77,
+            "last_line": 132,
+            "span_sha256": "879d62c1b845d9f37b6ca81c8ef7e891b5608bf5f2bf309c0bd1175ec9c94498",
+            "body_sha256": "06b7c848af9602d99583e65f0e1814cf5ed1d10cf734caa9488d2ce82478ffb7"
+          },
+          "right": {
+            "head": "fn successful_process_observation_is_limited_to_its_explicit_scope()",
+            "first_line": 77,
+            "last_line": 132,
+            "span_sha256": "01e19908a2ee1e550560bdcabcbdee9b392f217120d1f239aaa07117435141a9",
+            "body_sha256": "23bf8ef2b953fa9d81c30889b1c2dcd40aeb21c0065d69e3cb6e9af7e906079f"
+          },
+          "indexed": {
+            "left_token_sha256": "fae5321f8e6565e04d26827ff5e982a9fdfee85872e87284d1847289d31085da",
+            "right_token_sha256": "37cd5590f16dc0229a9f6242217a84dfd09c71e34adb911e041764041bc567be",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "The signing and scope tests use core observation and adversary host scope identifiers in PFP.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "kernel_observation_does_not_widen_process_or_legacy_scopes",
+          "left": {
+            "head": "fn kernel_observation_does_not_widen_process_or_legacy_scopes()",
+            "first_line": 135,
+            "last_line": 171,
+            "span_sha256": "b9a02b4b61a21f9a509725c015a92d2f22fd91da656598b952e51ceff71ef190",
+            "body_sha256": "110076a03f7e6531cc221e5e31255dbaac543213e634071fd9550479377a94be"
+          },
+          "right": {
+            "head": "fn kernel_observation_does_not_widen_process_or_legacy_scopes()",
+            "first_line": 135,
+            "last_line": 171,
+            "span_sha256": "204bdb3385b1500b7ec6d52e6895ad7455480f7eac7fce2d04c4eb361338f08a",
+            "body_sha256": "3385329de2c265cfc2014ce3d9c9438af2ef548680deaedbf3f8ee4a4a2967a3"
+          },
+          "indexed": {
+            "left_token_sha256": "1ca0320c94f453160011d879d65092dca22bfec911d056becb003e57516b6368",
+            "right_token_sha256": "62d2ba32f482d40f86b073332affa6baa59a859b3442fc54d71a9260cdf9388c",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The signing and scope tests use core observation and adversary host scope identifiers in PFP.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 452,
+      "file_file_indexes": [
+        2698,
+        5336
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/tests/omega_operad_theory/canonical_parity.rs",
+        "blob": "55936fb3e0580ae824e2a3fbd3e9447f0db3bfcb",
+        "source_sha256": "e12aad5b81c1938182e47e7c8e0ecce90f6a88518d46a27c5733d97cde491bee"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/tests/core_operad_theory/canonical_parity.rs",
+        "blob": "42011710b83e1a4395c8f0551784e481d67eac63",
+        "source_sha256": "e92e198275aac5687ff1e880e7e0dd0273e362a6876c0a494a3e9ab4c44b1f71"
+      },
+      "items": [
+        {
+          "name": "fixture",
+          "left": {
+            "head": "fn fixture() -> Value",
+            "first_line": 24,
+            "last_line": 38,
+            "span_sha256": "cd22cee7c01aa194ab0973e3238cf09cc9da0f58de22846cf4e3c8bcedaaaaff",
+            "body_sha256": "dc100c1a0997d36ac5934b682f36cd74dc83cd5eb8837db3b9695feb28eff978"
+          },
+          "right": {
+            "head": "fn fixture() -> Value",
+            "first_line": 24,
+            "last_line": 38,
+            "span_sha256": "ffe1e70b9bd8c2cd412bac7103bfe413397758531eec38fa5707842fc1750f01",
+            "body_sha256": "015ccf490759894e370ec4af240adcb3a535153647e1ea1a82bfd521d34e6c18"
+          },
+          "indexed": {
+            "left_token_sha256": "516170ece5e36d86f20dbe81de85e0823388cb56cb56efe146b06afad1dd4542",
+            "right_token_sha256": "32a5fede25e479e25d67a5268e003cf360d1f1b26189ea3dd007482cee520617",
+            "lines_added": 3,
+            "lines_removed": 3
+          },
+          "direct_line_delta": {
+            "lines_added": 3,
+            "lines_removed": 3
+          },
+          "classification": "fixture",
+          "source_assessment": "The Rust test looks up its own relocated canonical parity fixture and prints a separate regeneration hint. Only the Rust source was read.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 453,
+      "file_file_indexes": [
+        2698,
+        9619
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/tests/omega_operad_theory/canonical_parity.rs",
+        "blob": "55936fb3e0580ae824e2a3fbd3e9447f0db3bfcb",
+        "source_sha256": "e12aad5b81c1938182e47e7c8e0ecce90f6a88518d46a27c5733d97cde491bee"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/tests/engine_operad_theory/canonical_parity.rs",
+        "blob": "352a54f1990e049e239b5298dbbe3b352fdd6293",
+        "source_sha256": "4d4c130cab1bc0181f06e31d1264e1931f9cdc442dcaf8e710b1e4b441283a2a"
+      },
+      "items": [
+        {
+          "name": "fixture",
+          "left": {
+            "head": "fn fixture() -> Value",
+            "first_line": 24,
+            "last_line": 38,
+            "span_sha256": "cd22cee7c01aa194ab0973e3238cf09cc9da0f58de22846cf4e3c8bcedaaaaff",
+            "body_sha256": "dc100c1a0997d36ac5934b682f36cd74dc83cd5eb8837db3b9695feb28eff978"
+          },
+          "right": {
+            "head": "fn fixture() -> Value",
+            "first_line": 24,
+            "last_line": 38,
+            "span_sha256": "4fe3423eebb564f86ac5a040739fb66c2070ac764ee272c31dbf94d785b85dcc",
+            "body_sha256": "217dddc9ef780b257f14e75e59371d07aa03899d231e9d8a4d4daa70390f63f2"
+          },
+          "indexed": {
+            "left_token_sha256": "516170ece5e36d86f20dbe81de85e0823388cb56cb56efe146b06afad1dd4542",
+            "right_token_sha256": "8b0edf88fef06457da2e6c56ebd18fec49e47a9aedff43948eb32fb7e7e6d349",
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "direct_line_delta": {
+            "lines_added": 2,
+            "lines_removed": 2
+          },
+          "classification": "fixture",
+          "source_assessment": "The vendor fixture loader uses the engine test folder and its own regeneration hint.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 454,
+      "file_file_indexes": [
+        5336,
+        9619
+      ],
+      "domain": "operad_theory",
+      "left": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/tests/core_operad_theory/canonical_parity.rs",
+        "blob": "42011710b83e1a4395c8f0551784e481d67eac63",
+        "source_sha256": "e92e198275aac5687ff1e880e7e0dd0273e362a6876c0a494a3e9ab4c44b1f71"
+      },
+      "right": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "file": "vendor/engine/tests/engine_operad_theory/canonical_parity.rs",
+        "blob": "352a54f1990e049e239b5298dbbe3b352fdd6293",
+        "source_sha256": "4d4c130cab1bc0181f06e31d1264e1931f9cdc442dcaf8e710b1e4b441283a2a"
+      },
+      "items": [
+        {
+          "name": "fixture",
+          "left": {
+            "head": "fn fixture() -> Value",
+            "first_line": 24,
+            "last_line": 38,
+            "span_sha256": "ffe1e70b9bd8c2cd412bac7103bfe413397758531eec38fa5707842fc1750f01",
+            "body_sha256": "015ccf490759894e370ec4af240adcb3a535153647e1ea1a82bfd521d34e6c18"
+          },
+          "right": {
+            "head": "fn fixture() -> Value",
+            "first_line": 24,
+            "last_line": 38,
+            "span_sha256": "4fe3423eebb564f86ac5a040739fb66c2070ac764ee272c31dbf94d785b85dcc",
+            "body_sha256": "217dddc9ef780b257f14e75e59371d07aa03899d231e9d8a4d4daa70390f63f2"
+          },
+          "indexed": {
+            "left_token_sha256": "32a5fede25e479e25d67a5268e003cf360d1f1b26189ea3dd007482cee520617",
+            "right_token_sha256": "8b0edf88fef06457da2e6c56ebd18fec49e47a9aedff43948eb32fb7e7e6d349",
+            "lines_added": 3,
+            "lines_removed": 3
+          },
+          "direct_line_delta": {
+            "lines_added": 3,
+            "lines_removed": 3
+          },
+          "classification": "fixture",
+          "source_assessment": "The PFP and vendor fixture lookup paths and regeneration hints differ.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 461,
+      "file_file_indexes": [
+        2734,
+        5366
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/tests/omega_prompt_civilization/prompt_ecology.rs",
+        "blob": "96af464c16455c582a4606a74df424fa99252b4c",
+        "source_sha256": "6b578ebffb317e84877829b77e6d1ac54916c3f48d9ce8803b7e2c662ad627d2"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/tests/core_prompt_civilization/prompt_ecology.rs",
+        "blob": "0261a83a603c2e9227b338849ecf60e72351e812",
+        "source_sha256": "bd0f81cb2f9ab56feb976f59e12fced57d5ae4d6baf4976f82b8783b1fbb481f"
+      },
+      "items": [
+        {
+          "name": "crossover_preserves_core_two_parents_and_ancestry_without_admission",
+          "left": {
+            "head": "fn crossover_preserves_core_two_parents_and_ancestry_without_admission()",
+            "first_line": 60,
+            "last_line": 99,
+            "span_sha256": "ab9e2183fac0f7b92ec1cde072021cc0add34200911eb338c7366084b48bbb4d",
+            "body_sha256": "44163612467c96f5f132b424899b22c3ab6113b106c373a5d826d537886a06cc"
+          },
+          "right": {
+            "head": "fn crossover_preserves_core_two_parents_and_ancestry_without_admission()",
+            "first_line": 54,
+            "last_line": 93,
+            "span_sha256": "4afcd1d2214a75b3b6aa79038e958681f9a78c8eed8d4f8e9d197b98fbdf96e6",
+            "body_sha256": "882f97fcbac49b1c5f70e74dd2a11844d70e6561bcd6197ef8720afbb54c2421"
+          },
+          "indexed": {
+            "left_token_sha256": "fcf1707bc2365c0d0aadc5bf8dc18ecd63cdd36dc1143b5a5d9f5f69717ef2d4",
+            "right_token_sha256": "52ce6330babc356d332cf302b018d61acf0d31c5a4ada3d3ef7b9a26405f5055",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "Anomalon passes a constructed inheritance witness. PFP passes an opaque string to each graph test.",
+          "evidence_tag": "read"
+        },
+        {
+          "name": "descendant_evaluation_requires_external_anchor_and_distinct_actors",
+          "left": {
+            "head": "fn descendant_evaluation_requires_external_anchor_and_distinct_actors()",
+            "first_line": 471,
+            "last_line": 506,
+            "span_sha256": "c4e939859bc70867b6f563cd1f27f7f9ff81ef56b2e5b3da3fcc2266ec6cb569",
+            "body_sha256": "140d9bd88ca73426bfe0dd373e0e91462df5116a5284e0ddda32d78ffdc49658"
+          },
+          "right": {
+            "head": "fn descendant_evaluation_requires_external_anchor_and_distinct_actors()",
+            "first_line": 465,
+            "last_line": 500,
+            "span_sha256": "6c5447137ae546ef780deacaa70555fbdde0eb2b5a63f35fc013f681c663d5d5",
+            "body_sha256": "2d68f538ec15999b1eaf76bc769072e9d306ceee1d40171aae1b6a9fa4b1d10d"
+          },
+          "indexed": {
+            "left_token_sha256": "50749b4248e3ed0045cac3786e39fafe4c2da62e86458ba30a26d29a31f9a047",
+            "right_token_sha256": "6e43e44756ca3bd8f24a5a35e165144eeb0e62cbe3ceadc10776134080ed8739",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "Anomalon passes a constructed inheritance witness. PFP passes an opaque string to each graph test.",
+          "evidence_tag": "read"
+        }
+      ]
+    },
+    {
+      "file_pair_index": 462,
+      "file_file_indexes": [
+        2735,
+        5367
+      ],
+      "domain": "prompt_civilization",
+      "left": {
+        "repo": "anomalon",
+        "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "file": "omega_engine/crates_rs/tests/omega_prompt_civilization/prompt_family_parity.rs",
+        "blob": "a917de0c0549b1018515b4837c09f54eac87a964",
+        "source_sha256": "b5037de80f3cdf36e5def3ce341177c29a7097fe5e6c3a20b64af6c9b8e3d389"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "file": "code/rust/tests/core_prompt_civilization/prompt_family_parity.rs",
+        "blob": "d574b2b3251ff56bb7892a0cede4beecf9b08106",
+        "source_sha256": "404b41c29a0a34290ad6f7f49ac98e5a31db6c85b771c7d7fc6cc22c75fad1dc"
+      },
+      "items": [
+        {
+          "name": "frozen_python_prompt_family_vectors",
+          "left": {
+            "head": "fn frozen_python_prompt_family_vectors()",
+            "first_line": 8,
+            "last_line": 42,
+            "span_sha256": "cb5cb14694f365a1b331efd23c5d2e03583093a1a9482428b65c0da4b600fcfe",
+            "body_sha256": "158e6b2927891d306e1c52dfd0797462cc1d27c62a81c5720b69d5b65480f6a8"
+          },
+          "right": {
+            "head": "fn frozen_python_prompt_family_vectors()",
+            "first_line": 7,
+            "last_line": 41,
+            "span_sha256": "612d2d09728997002058993c5f1e7720dbbde1300a7942d51f602b71a1170f41",
+            "body_sha256": "eeb7423a95bd2b872af58e5d93a3b78def035b01e580d35b0e3b0dc7dd938669"
+          },
+          "indexed": {
+            "left_token_sha256": "9e0b0c61668569870bdb984a3485a12f36642a86fd8b238309462a83a9db404d",
+            "right_token_sha256": "7a046d68fe2d2b8db3476515b464a3b2bb516f20d8e96efa2a2f7b3cc88a81f8",
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "direct_line_delta": {
+            "lines_added": 1,
+            "lines_removed": 1
+          },
+          "classification": "fixture",
+          "source_assessment": "Anomalon compares with an amended expected-value function. PFP compares with the frozen expected literal directly.",
+          "evidence_tag": "read"
+        }
+      ]
+    }
+  ]
+}

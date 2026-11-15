@@ -1,0 +1,5319 @@
+{
+  "schema": "omega_codex.lggr_h2_adaptive_policy.v1",
+  "task": "T4",
+  "evidence_tag": "ran",
+  "evidence_status": "VERIFIED_FINITE",
+  "authority_effect": "None",
+  "source_pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+  "review_base": "233f4756108d0717f3673192cf52739aa1f184e6",
+  "pinned_generator_and_gateway": [
+    {
+      "path": "experiments/lggr_rsi_swarm/generate.py",
+      "blob": "47489380aca7788bfbcf4d399673c222415ed0e2",
+      "sha256": "178ba461e417820e36d49df77f1edd2db82ce042e105868f3a1f4710608b8c70"
+    },
+    {
+      "path": "experiments/lggr_rsi_swarm/_path.py",
+      "blob": "cf7a1ff3a7d2c0c3e382c66f2ed1c66038db4274",
+      "sha256": "314f1ce130410d1140128339f1142e038ab646cf688086cafe427e2a541209cd"
+    },
+    {
+      "path": "experiments/lggr_rsi_swarm/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "code/operations/swarm/__init__.py",
+      "blob": "c683b0004b1cda3b6e83c93106e8bd82bff83c6d",
+      "sha256": "2180b46f9559af7cfa4560fe418199abf8f3d9d6ff8ae77fce5be748d47df60c"
+    },
+    {
+      "path": "code/operations/swarm/domain.py",
+      "blob": "6264eb0728d1c3ff5659510bdb2ed9a21b64fbae",
+      "sha256": "a871d50a88e54a8230bbd64a5c12cd79ea11a75d92742c3d1105eba8ce1dc005"
+    },
+    {
+      "path": "code/operations/swarm/grading.py",
+      "blob": "84cd83d1eb12567223d47f4d026069e336b4470f",
+      "sha256": "8e111a8e694d4b9ade6955b82b065f511479c62a7598de5d68ecb03adca74425"
+    },
+    {
+      "path": "code/operations/swarm/evidence_access.py",
+      "blob": "2fd004f0de4c55c6507127b83467fab011609e19",
+      "sha256": "57f997758446c9dee84c94198d30d285b3e7645b93b1d0d646ea4572a8479377"
+    },
+    {
+      "path": "code/operations/swarm/hashing.py",
+      "blob": "ff97dfb77f568deed6be5029c978e45cc9fa43ba",
+      "sha256": "c9ba2925dacc251e395ae89afeb3cd13697b5ed184b26b7b82ffb2f353def0a4"
+    }
+  ],
+  "input": {
+    "name": "expanded-selected.jsonl",
+    "sha256": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47",
+    "scope": "existing public development preflight, 280 selected cases"
+  },
+  "algorithm": {
+    "states": "Advertised assignments and all one-step-outside assignments for a parameter used in the global contract.",
+    "allowed_masks": "Up to two malformed informative checks inside the model. A one-step-outside assignment has only exact replies.",
+    "prior": "Equal mass per assignment, split equally over its allowed masks. Integer scale equals the number of masks per in-domain assignment.",
+    "objective": "Maximum certifiable mass. For each support, stop with full mass if all outcomes agree. Otherwise recurse over unused affordable checks and maximize the sum of certified branch masses.",
+    "tie_break": "Lower next-check price, then original menu order",
+    "fixed_comparison": "All affordable fixed subsets. Sum the masses of their homogeneous outcome classes.",
+    "hidden_read_boundary": "Tree selection uses only structured public inputs and frozen files. The playback supplies one selected reply at a time. Independent verification replays those choices through the pinned gateway.",
+    "budget": 4
+  },
+  "formal_boundary": {
+    "codex_pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "path": "lean4/PricedObservation.lean",
+    "theorem": "V_bellman",
+    "line": 697,
+    "source_sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
+    "relation": "Shared observation partition and nonnegative price structure. The Lean theorem concerns worst-case cost for full correctness. The fixed-budget certified-mass objective is the separate finite computation above."
+  },
+  "commands": [
+    {
+      "command": "rustc --edition 2021 -O -C debuginfo=0 -L dependency=<retained deps> --extern serde_json=<cached rlib> policy.rs -o policy.exe",
+      "tool": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "exit": 0,
+      "source_sha256": "abfd651ed8a79d00508b745790f12c4a7b7df1c71f9166d3af440b23530b2e6a",
+      "domain_prefix_sha256": "998b3027cf3769a1d6cb47ff90f2c47b650b61f8842fcd4723722f956a187c46"
+    },
+    {
+      "command": "policy.exe expanded-selected.jsonl",
+      "exit": 0,
+      "output_sha256": "7f234ffdcfdfec14f44e4428f1fc209cd9092d1546853d89c2d2ffe4755b65cf",
+      "direct_two_unit_cases": 160,
+      "unpruned_four_unit_cases": 12
+    },
+    {
+      "command": "Anomalon venv python.exe -I -B -c <gateway and terminal support verification>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "payload_sha256": "d27f0019bff29344248101ac48befb7f1db1cd64b170e4c942c0524128689a36"
+    },
+    {
+      "command": "Anomalon venv python.exe -I -B -c <legal hidden-state swaps>; policy.exe modified-hideout.jsonl",
+      "payload_sha256": "b5afd390c1de6278b7f48d045aa6b0be4bc70bc823b28743c2669150eee01ddb",
+      "exit": 0,
+      "mutated_input_sha256": "7ab9b2142ca7abe23db250109d26f1296c46a952e178b5afa877695fe01a670d",
+      "mutated_output_sha256": "432905f6ac49bb2419bcae5d832649edfa13775bc60a882f64d0e8efe7c9d77f"
+    }
+  ],
+  "replay": {
+    "by_target": {
+      "accept": {
+        "cases": 48,
+        "certified": 8,
+        "oracle_upper": 28
+      },
+      "model_mismatch": {
+        "cases": 32,
+        "certified": 22,
+        "oracle_upper": 32
+      },
+      "reject": {
+        "cases": 80,
+        "certified": 13,
+        "oracle_upper": 34
+      }
+    },
+    "counts": {
+      "adaptive_weight_advantage": 144,
+      "certified": 43,
+      "fully_decisive": 0,
+      "gateway_calls": 425,
+      "independent_terminal_support": 160,
+      "oracle_upper": 94,
+      "pinned_grades": 160,
+      "repeat_refusals": 160
+    },
+    "public_shape": {
+      "H1": 120,
+      "H1_H2_intersection": 0,
+      "H2": 160,
+      "historical_distinct": 408,
+      "historical_intersection": 0,
+      "historical_rows": 408
+    },
+    "python": "3.13.11"
+  },
+  "hidden_state_control": {
+    "assignments_changed": 160,
+    "malformed_masks_changed": 128,
+    "unchanged_roots_and_masses": 160,
+    "changed_observed_paths": 121
+  },
+  "decisions": [
+    {
+      "adaptive_weight": 12243,
+      "control": "clean",
+      "decision": "accept",
+      "family": "allocation",
+      "fixed_weight": 7920,
+      "four_unit_direct_checked": true,
+      "label": "allocation/H2/clean/2",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11367,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K11",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K12",
+          "reply": 29
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 714,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11367,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/6",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/10",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K11",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K11",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 205,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/18",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 23
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K12",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 723,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/25",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 8
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K13",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/26",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 25
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K13",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 205,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/27",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K14",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12711,
+      "control": "clean",
+      "decision": "reject",
+      "family": "allocation",
+      "fixed_weight": 8559,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K14",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 268,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3158,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2175,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/3",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K08",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 404,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/5",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11016,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/7",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 28
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 714,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12711,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 8559,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/8",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K13",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 723,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/9",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12810,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 9081,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/11",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 10
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 723,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3237,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2292,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/12",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 404,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3158,
+      "control": "clean",
+      "decision": "reject",
+      "family": "allocation",
+      "fixed_weight": 2175,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/13",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 268,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/14",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 9
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 268,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 13062,
+      "control": "clean",
+      "decision": "reject",
+      "family": "allocation",
+      "fixed_weight": 8676,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/15",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 11
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3345,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2259,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/16",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K14",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 407,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3152,
+      "control": "clean",
+      "decision": "reject",
+      "family": "allocation",
+      "fixed_weight": 2142,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/17",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K11",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 268,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3844,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2550,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/19",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K16",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 404,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "clean",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/clean/20",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 404,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": true,
+      "label": "allocation/H2/malformed/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 23
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/malformed/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 27
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 205,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/malformed/5",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 30
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K12",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 723,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/malformed/6",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 22
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K12",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "malformed",
+      "decision": "reject",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/malformed/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": null
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 234,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/malformed/2",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 25
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/malformed/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 404,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9897,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 6912,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/malformed/7",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K12",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3158,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "allocation",
+      "fixed_weight": 2175,
+      "four_unit_direct_checked": true,
+      "label": "allocation/H2/out_of_model/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 3
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 4,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12243,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "allocation",
+      "fixed_weight": 7920,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/out_of_model/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 30
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K05",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 18,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/out_of_model/2",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 24
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K09",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 404,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11016,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/out_of_model/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 9
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11016,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "allocation",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/out_of_model/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 14
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 18,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3589,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "allocation",
+      "fixed_weight": 2316,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/out_of_model/5",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 11
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 6,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 2913,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "allocation",
+      "fixed_weight": 2025,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/out_of_model/6",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 3
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 6,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3237,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "allocation",
+      "fixed_weight": 2292,
+      "four_unit_direct_checked": false,
+      "label": "allocation/H2/out_of_model/7",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K11",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 22
+        }
+      ],
+      "possible_pairs": 2889,
+      "root_query": "K11",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 404,
+      "total_weight": 5724,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12378,
+      "control": "clean",
+      "decision": "accept",
+      "family": "combined",
+      "fixed_weight": 8298,
+      "four_unit_direct_checked": true,
+      "label": "combined/H2/clean/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 10302,
+      "control": "clean",
+      "decision": "accept",
+      "family": "combined",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/5",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 474,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9828,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/7",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 21
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 474,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3753,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 2556,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/10",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K09",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 316,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3973,
+      "control": "clean",
+      "decision": "accept",
+      "family": "combined",
+      "fixed_weight": 2640,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/15",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K13",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 316,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11811,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7920,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/25",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12243,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7920,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/39",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 28
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K08",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3973,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 2640,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/44",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 27
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 476,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12333,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 8298,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/0",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K08",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 714,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11259,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/2",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 23
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 714,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3666,
+      "control": "clean",
+      "decision": "reject",
+      "family": "combined",
+      "fixed_weight": 2304,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 316,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3813,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 2682,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/4",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 24
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K09",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 479,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 4381,
+      "control": "clean",
+      "decision": "reject",
+      "family": "combined",
+      "fixed_weight": 3171,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/6",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 24
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 316,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11919,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7920,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/8",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11439,
+      "control": "clean",
+      "decision": "reject",
+      "family": "combined",
+      "fixed_weight": 8046,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/9",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9708,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7290,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/11",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K11",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K11",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1428,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3693,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 2430,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/12",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 241,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3732,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 2556,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/13",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 29
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 476,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 4381,
+      "control": "clean",
+      "decision": "reject",
+      "family": "combined",
+      "fixed_weight": 3171,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/14",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K05",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 948,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3732,
+      "control": "clean",
+      "decision": "reject",
+      "family": "combined",
+      "fixed_weight": 2556,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/16",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 316,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 13143,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 9513,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/17",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1437,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 4081,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 2640,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/18",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 476,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 9708,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7290,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/19",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 723,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11178,
+      "control": "clean",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/clean/20",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3973,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 2640,
+      "four_unit_direct_checked": true,
+      "label": "combined/H2/malformed/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 26
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K14",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 476,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11367,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/malformed/6",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K14",
+          "reply": 28
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 714,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12243,
+      "control": "malformed",
+      "decision": "accept",
+      "family": "combined",
+      "fixed_weight": 7920,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/malformed/8",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": null
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 25
+        },
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K14",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 234,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11259,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/malformed/9",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K11",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K11",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11079,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 7290,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/malformed/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 19
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 948,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 4117,
+      "control": "malformed",
+      "decision": "reject",
+      "family": "combined",
+      "fixed_weight": 2766,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/malformed/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": null
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K12",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 78,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11358,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 8046,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/malformed/2",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 25
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1437,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11259,
+      "control": "malformed",
+      "decision": "reject",
+      "family": "combined",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/malformed/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": null
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K09",
+      "spent": 3,
+      "target": "reject",
+      "terminal_states": 468,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3732,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "combined",
+      "fixed_weight": 2556,
+      "four_unit_direct_checked": true,
+      "label": "combined/H2/out_of_model/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K07",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 3
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 4,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 12333,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "combined",
+      "fixed_weight": 8298,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/out_of_model/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 3
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 12,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11079,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "combined",
+      "fixed_weight": 7290,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/out_of_model/2",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 3
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 18,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 11259,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "combined",
+      "fixed_weight": 7668,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/out_of_model/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 28
+        }
+      ],
+      "possible_pairs": 9882,
+      "root_query": "K05",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 18,
+      "total_weight": 19602,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3753,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "combined",
+      "fixed_weight": 2556,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/out_of_model/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 27
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 479,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 4126,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "combined",
+      "fixed_weight": 2766,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/out_of_model/5",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 30
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K08",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 6,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 4381,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "combined",
+      "fixed_weight": 3171,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/out_of_model/6",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K03",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K14",
+          "reply": 3
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 9,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 3973,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "combined",
+      "fixed_weight": 2640,
+      "four_unit_direct_checked": false,
+      "label": "combined/H2/out_of_model/7",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K11",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 28
+        }
+      ],
+      "possible_pairs": 3294,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 6,
+      "total_weight": 6534,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 19440,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 17424,
+      "four_unit_direct_checked": true,
+      "label": "interface/H2/clean/11",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K12",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 6666,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20472,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 18432,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/12",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K14",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K13",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 5808,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/15",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K12",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K16",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 634,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 19440,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 17424,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/19",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 5808,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/20",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 634,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 5808,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/24",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 634,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6740,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/33",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K11",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6808,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/34",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/0",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K13",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/1",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 18792,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 17424,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/2",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K14",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/3",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/5",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 5808,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/6",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K13",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 638,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/7",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/8",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/9",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7200,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 7200,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/10",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K09",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6784,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/13",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/14",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/16",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20160,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 18432,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/17",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7200,
+      "control": "clean",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 7200,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/clean/18",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20472,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 17424,
+      "four_unit_direct_checked": true,
+      "label": "interface/H2/malformed/2",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K10",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K13",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1902,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6808,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/malformed/6",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20472,
+      "control": "malformed",
+      "decision": "accept",
+      "family": "interface",
+      "fixed_weight": 18432,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/malformed/12",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": null
+        },
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K16",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 312,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20472,
+      "control": "malformed",
+      "decision": "accept",
+      "family": "interface",
+      "fixed_weight": 17424,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/malformed/15",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": null
+        },
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 10
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K05",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 624,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/malformed/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/malformed/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "malformed",
+      "decision": "reject",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/malformed/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": null
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1008,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21600,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 21600,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/malformed/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K05",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "interface",
+      "fixed_weight": 5808,
+      "four_unit_direct_checked": true,
+      "label": "interface/H2/out_of_model/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 3
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K14",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 8,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20220,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 18432,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/out_of_model/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20424,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "interface",
+      "fixed_weight": 18432,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/out_of_model/2",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 36,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20424,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "interface",
+      "fixed_weight": 18432,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/out_of_model/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K12",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K12",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 36,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20424,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 18432,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/out_of_model/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 17652,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 3333,
+      "total_weight": 45012,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6824,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "interface",
+      "fixed_weight": 5808,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/out_of_model/5",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 8,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6808,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/out_of_model/6",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 1111,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6740,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "interface",
+      "fixed_weight": 6144,
+      "four_unit_direct_checked": false,
+      "label": "interface/H2/out_of_model/7",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K12",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 5884,
+      "root_query": "K16",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 12,
+      "total_weight": 15004,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20241,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 19305,
+      "four_unit_direct_checked": true,
+      "label": "temporal/H2/clean/1",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 16
+        },
+        {
+          "cost": 2,
+          "id": "K14",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21483,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/2",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 16
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 22359,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/5",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 13
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K09",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 831,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21735,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/6",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6516,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 5949,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/9",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K13",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 717,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 22041,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/10",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K11",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20115,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 19305,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/18",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K03",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6249,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 5697,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/19",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 1443,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 23517,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 23517,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/0",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6468,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 5949,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/3",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K05",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1434,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 23517,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 23517,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/4",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 23517,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 23517,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/7",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 10
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7350,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 7011,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/8",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K04",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 9
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 964,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20241,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 19305,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/11",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 8
+        },
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6189,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 5697,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/12",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K11",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 717,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 22041,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/13",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K15",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20673,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 19305,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/14",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 11
+        },
+        {
+          "cost": 2,
+          "id": "K14",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21483,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/15",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K10",
+          "reply": 6
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K10",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 22041,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/16",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K11",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K11",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21762,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 21330,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/17",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 10
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K07",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7350,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 7011,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/20",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 476,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6564,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 5949,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/21",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K14",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 717,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 22041,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/22",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 13
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 23517,
+      "control": "clean",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 23517,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/clean/23",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 14
+        },
+        {
+          "cost": 2,
+          "id": "K16",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6468,
+      "control": "malformed",
+      "decision": "accept",
+      "family": "temporal",
+      "fixed_weight": 5949,
+      "four_unit_direct_checked": true,
+      "label": "temporal/H2/malformed/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K05",
+          "reply": null
+        },
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K15",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K05",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 48,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 21483,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/malformed/5",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 11
+        },
+        {
+          "cost": 2,
+          "id": "K14",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K09",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20673,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 19305,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/malformed/10",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K04",
+          "reply": 15
+        },
+        {
+          "cost": 2,
+          "id": "K13",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K04",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20673,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 19305,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/malformed/11",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 9
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "accept",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7350,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 7011,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/malformed/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K02",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K08",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 479,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 6642,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 5949,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/malformed/2",
+      "oracle_upper": false,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 1
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1443,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7350,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 7011,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/malformed/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K01",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 1434,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7350,
+      "control": "malformed",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 7011,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/malformed/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K14",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 12
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K09",
+      "spent": 4,
+      "target": "reject",
+      "terminal_states": 476,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 5949,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 5697,
+      "four_unit_direct_checked": true,
+      "label": "temporal/H2/out_of_model/0",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K06",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 834,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 18873,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "temporal",
+      "fixed_weight": 18495,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/out_of_model/1",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 2
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K01",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 27,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 20241,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "temporal",
+      "fixed_weight": 19305,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/out_of_model/2",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K09",
+          "reply": 13
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K09",
+      "spent": 2,
+      "target": "model_mismatch",
+      "terminal_states": 54,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7350,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "temporal",
+      "fixed_weight": 7011,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/out_of_model/3",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K06",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K07",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K06",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 18,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7350,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "temporal",
+      "fixed_weight": 7011,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/out_of_model/4",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K09",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K16",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K05",
+          "reply": 16
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K09",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 9,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 22041,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 20115,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/out_of_model/5",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K12",
+          "reply": 0
+        },
+        {
+          "cost": 2,
+          "id": "K01",
+          "reply": 0
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K12",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 7062,
+      "control": "out_of_model",
+      "decision": "model_mismatch",
+      "family": "temporal",
+      "fixed_weight": 5949,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/out_of_model/6",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 1,
+          "id": "K08",
+          "reply": 0
+        },
+        {
+          "cost": 1,
+          "id": "K12",
+          "reply": 1
+        },
+        {
+          "cost": 2,
+          "id": "K15",
+          "reply": 2
+        }
+      ],
+      "possible_pairs": 6615,
+      "root_query": "K08",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 18,
+      "total_weight": 16335,
+      "two_unit_direct_agrees": true
+    },
+    {
+      "adaptive_weight": 23517,
+      "control": "out_of_model",
+      "decision": "defer",
+      "family": "temporal",
+      "fixed_weight": 23517,
+      "four_unit_direct_checked": false,
+      "label": "temporal/H2/out_of_model/7",
+      "oracle_upper": true,
+      "path": [
+        {
+          "cost": 2,
+          "id": "K02",
+          "reply": 16
+        },
+        {
+          "cost": 2,
+          "id": "K03",
+          "reply": 1
+        }
+      ],
+      "possible_pairs": 22437,
+      "root_query": "K02",
+      "spent": 4,
+      "target": "model_mismatch",
+      "terminal_states": 2880,
+      "total_weight": 55485,
+      "two_unit_direct_agrees": true
+    }
+  ],
+  "remaining": [
+    "Fresh private evaluation cohorts and leakage checks on actual arm environments",
+    "Calibrated prior and comparator behavior",
+    "Solve and accept-recall guards and empirical false-success margin"
+  ]
+}

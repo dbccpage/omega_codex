@@ -1,0 +1,2077 @@
+{
+  "evidence_tag": "ran",
+  "scope": "Pinned source-custody inventory of every regular file in the outer PFP Rust tree. Source bindings are static. No legacy workspace built.",
+  "pins": {
+    "PFP": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "Anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "TFQ": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+    "LGGR": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "Institutions": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "Genesis": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "Omega Codex": "368ce91b501b69ef8a09bab567e964514fc33a51"
+  },
+  "outer_root": "ops/engine/crates_rs/",
+  "counts": {
+    "paths": 42,
+    "rust": 25,
+    "json": 16,
+    "cargo_manifests": 1,
+    "outer_members": 53,
+    "missing_outer_members": 53,
+    "active_members": 39,
+    "shared_member_names": 35,
+    "paths_with_other_identical_copies_at_the_seven_pins": 33,
+    "exact_within_code_rust": 33,
+    "named_path_pairs_pfp_exact": 30,
+    "named_path_pairs_pfp_changed": 4,
+    "fixture_includes": 17,
+    "mapped_fixture_paths": 16,
+    "exact_mapped_fixture_paths": 15
+  },
+  "manifest": {
+    "declared_members": [
+      "constants",
+      "core_atlas_reconciliation",
+      "core_biology",
+      "core_category_theory",
+      "core_certifiers",
+      "core_chemistry",
+      "core_combinatorics",
+      "core_contracts",
+      "core_economics",
+      "engines",
+      "core_epistemic_immune_system",
+      "core_local_green_global_red_lggr",
+      "core_finite_probability",
+      "core_functional",
+      "core_fusion_categories",
+      "core_general_relativity",
+      "core_higher_category_theory",
+      "core_holonomy",
+      "core_homology",
+      "core_homotopy_type_theory",
+      "core_id_run",
+      "core_intelligence",
+      "core_kernel",
+      "core_task_harness",
+      "core_lie_theory",
+      "core_lifts",
+      "core_linear_algebra",
+      "core_machine_learning",
+      "core_majorana",
+      "core_measurement",
+      "core_mub",
+      "core_number_theory",
+      "core_ooutwire_primitives",
+      "core_operad_theory",
+      "core_pipelines",
+      "core_policy",
+      "core_quantum_physics",
+      "core_replay",
+      "core_search",
+      "core_sheaf_theory",
+      "core_solvers",
+      "core_state",
+      "core_terminalizers",
+      "core_types",
+      "core_prompt_civilization",
+      "core_adversary",
+      "core_operads",
+      "core_symbol_game",
+      "core_symbol_game_runtime",
+      "auto_p",
+      "core_wdp",
+      "core_sandbox",
+      "tests"
+    ],
+    "missing_member_manifests": [
+      "constants",
+      "core_atlas_reconciliation",
+      "core_biology",
+      "core_category_theory",
+      "core_certifiers",
+      "core_chemistry",
+      "core_combinatorics",
+      "core_contracts",
+      "core_economics",
+      "engines",
+      "core_epistemic_immune_system",
+      "core_local_green_global_red_lggr",
+      "core_finite_probability",
+      "core_functional",
+      "core_fusion_categories",
+      "core_general_relativity",
+      "core_higher_category_theory",
+      "core_holonomy",
+      "core_homology",
+      "core_homotopy_type_theory",
+      "core_id_run",
+      "core_intelligence",
+      "core_kernel",
+      "core_task_harness",
+      "core_lie_theory",
+      "core_lifts",
+      "core_linear_algebra",
+      "core_machine_learning",
+      "core_majorana",
+      "core_measurement",
+      "core_mub",
+      "core_number_theory",
+      "core_ooutwire_primitives",
+      "core_operad_theory",
+      "core_pipelines",
+      "core_policy",
+      "core_quantum_physics",
+      "core_replay",
+      "core_search",
+      "core_sheaf_theory",
+      "core_solvers",
+      "core_state",
+      "core_terminalizers",
+      "core_types",
+      "core_prompt_civilization",
+      "core_adversary",
+      "core_operads",
+      "core_symbol_game",
+      "core_symbol_game_runtime",
+      "auto_p",
+      "core_wdp",
+      "core_sandbox",
+      "tests"
+    ],
+    "shared_member_names": [
+      "constants",
+      "core_category_theory",
+      "core_certifiers",
+      "core_combinatorics",
+      "core_contracts",
+      "engines",
+      "core_epistemic_immune_system",
+      "core_local_green_global_red_lggr",
+      "core_finite_probability",
+      "core_functional",
+      "core_fusion_categories",
+      "core_general_relativity",
+      "core_holonomy",
+      "core_homology",
+      "core_homotopy_type_theory",
+      "core_intelligence",
+      "core_kernel",
+      "core_lie_theory",
+      "core_linear_algebra",
+      "core_majorana",
+      "core_measurement",
+      "core_number_theory",
+      "core_ooutwire_primitives",
+      "core_operad_theory",
+      "core_pipelines",
+      "core_policy",
+      "core_quantum_physics",
+      "core_replay",
+      "core_solvers",
+      "core_types",
+      "core_prompt_civilization",
+      "core_adversary",
+      "core_operads",
+      "core_wdp",
+      "core_sandbox"
+    ],
+    "replay": {
+      "command": "cargo metadata --offline --no-deps --manifest-path pinned-tree/ops/engine/crates_rs/Cargo.toml",
+      "tool": "cargo 1.99.0 (5f94df478 2026-08-27)",
+      "exit_code": 101,
+      "stderr": "error: failed to load manifest for workspace member `PINNED_TREE\\ops\\engine\\crates_rs\\constants`\nreferenced by workspace at `PINNED_TREE\\ops\\engine\\crates_rs\\Cargo.toml`\n\nCaused by:\n  failed to read `PINNED_TREE\\ops\\engine\\crates_rs\\constants\\Cargo.toml`\n\nCaused by:\n  The system cannot find the path specified. (os error 3)",
+      "diagnostic_normalization": "Scratch root replaced by PINNED_TREE. Removed the user-directory canonicalization warning."
+    }
+  },
+  "commands": {
+    "inventory": "git ls-tree -rz PIN, git show PIN:PATH, Git blob SHA-1 and raw SHA-256",
+    "direct_reference_scan": "git grep -n -I -e ops/engine/crates_rs -e engine/crates_rs PIN -- code/rust",
+    "fixture_scan": "git grep -n -I -F -e BASENAME... PIN -- 'code/rust/*.rs'; resolve literal includes relative to the source file",
+    "pair_delta": "git diff --numstat PIN:OUTER_PATH PIN:ACTIVE_PATH"
+  },
+  "reference_scan": {
+    "matching_lines": 2653,
+    "line_scope": "Text lines under code/rust containing engine/crates_rs or ops/engine/crates_rs. Source-origin labels are among the matches.",
+    "literal_outer_file_resolutions": 0,
+    "matching_lines_with_path_or_include_macro": 0,
+    "limits": "Computed path references, consumers outside code/rust, and execution of registered targets were outside this scan."
+  },
+  "fixture_consumers": [
+    {
+      "source": "code/rust/core_adversary/src/council.rs",
+      "line": 445,
+      "operation": "include_str",
+      "compiled_path": "code/rust/core_adversary/src/council_layout_v1.json",
+      "compiled_blob": "14bee745f9da4ea1dad73acac615ded301850818",
+      "outer_path": "ops/engine/crates_rs/core_adversary/src/council_layout_v1.json",
+      "outer_blob": "14bee745f9da4ea1dad73acac615ded301850818",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/activation_parity.rs",
+      "line": 18,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_activation_v1.json",
+      "compiled_blob": "9c9e6bd00f9f2fe2ae7d13c05bac14d28cd43fdf",
+      "outer_path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_activation_v1.json",
+      "outer_blob": "9c9e6bd00f9f2fe2ae7d13c05bac14d28cd43fdf",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/activation_use_case_parity.rs",
+      "line": 96,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_guard_use_case_v1.json",
+      "compiled_blob": "7761e978a4266d51f5feee532634179828618915",
+      "outer_path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_guard_use_case_v1.json",
+      "outer_blob": "7761e978a4266d51f5feee532634179828618915",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/host_checks_parity.rs",
+      "line": 19,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_host_checks_v1.json",
+      "compiled_blob": "325518519b12cb944b80742508665dd07e61e4dd",
+      "outer_path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_host_checks_v1.json",
+      "outer_blob": "325518519b12cb944b80742508665dd07e61e4dd",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/independence_parity.rs",
+      "line": 56,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_independence_v1.json",
+      "compiled_blob": "f9cb9ebc11cb3a7306870a8aa58285a9a497a6e1",
+      "outer_path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_independence_v1.json",
+      "outer_blob": "f9cb9ebc11cb3a7306870a8aa58285a9a497a6e1",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/signal_gate_parity.rs",
+      "line": 48,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_signal_gate_v1.json",
+      "compiled_blob": "ea1a33dc12f0ebb9f0c50a6fe5562deb6f25fbe9",
+      "outer_path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_signal_gate_v1.json",
+      "outer_blob": "ea1a33dc12f0ebb9f0c50a6fe5562deb6f25fbe9",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_operads/immune_guards_parity.rs",
+      "line": 208,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_operads/fixtures/python_immune_guards_v1.json",
+      "compiled_blob": "93e48b55ff17d329eb91f17dd4438cdc7ff67b89",
+      "outer_path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_immune_guards_v1.json",
+      "outer_blob": "93e48b55ff17d329eb91f17dd4438cdc7ff67b89",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_operads/planar_parity.rs",
+      "line": 106,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_operads/fixtures/python_planar_v1.json",
+      "compiled_blob": "3de28df8a2439bc7b75ee780c1ebcfb84fed5599",
+      "outer_path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_planar_v1.json",
+      "outer_blob": "3de28df8a2439bc7b75ee780c1ebcfb84fed5599",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_operads/planar_parity.rs",
+      "line": 135,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_operads/fixtures/python_planar_v1.json",
+      "compiled_blob": "3de28df8a2439bc7b75ee780c1ebcfb84fed5599",
+      "outer_path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_planar_v1.json",
+      "outer_blob": "3de28df8a2439bc7b75ee780c1ebcfb84fed5599",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_operads/policy_parity.rs",
+      "line": 7,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_operads/fixtures/python_danger_policy_v1.json",
+      "compiled_blob": "0ca836dadd5138cdb30c3b973998f6cf71713e9a",
+      "outer_path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_danger_policy_v1.json",
+      "outer_blob": "0ca836dadd5138cdb30c3b973998f6cf71713e9a",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_operads/workflow_parity.rs",
+      "line": 10,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_operads/fixtures/python_workflow_v1.json",
+      "compiled_blob": "6126ec57338a507e589ecb9c7306dfdacc7ce25c",
+      "outer_path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_workflow_v1.json",
+      "outer_blob": "6126ec57338a507e589ecb9c7306dfdacc7ce25c",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_prompt_civilization/metabolism.rs",
+      "line": 6,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_prompt_civilization/fixtures/metabolism.json",
+      "compiled_blob": "40b7258d4f0d1af483a8c4e746111c11c4895fbc",
+      "outer_path": "ops/engine/crates_rs/tests/core_prompt_civilization/fixtures/metabolism.json",
+      "outer_blob": "40b7258d4f0d1af483a8c4e746111c11c4895fbc",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/core_prompt_civilization/pharmacy_overlap.rs",
+      "line": 8,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/core_prompt_civilization/fixtures/python_pharmacy_overlap_v1.json",
+      "compiled_blob": "da984155256ff73f02c546fbe63d6da306b828d1",
+      "outer_path": "ops/engine/crates_rs/tests/core_prompt_civilization/fixtures/python_pharmacy_overlap_v1.json",
+      "outer_blob": "da984155256ff73f02c546fbe63d6da306b828d1",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/pfp/invoke_contract.rs",
+      "line": 901,
+      "operation": "include_bytes",
+      "compiled_path": "code/rust/tests/pfp/fixtures/ddc_paper_demos.json",
+      "compiled_blob": "878ba5623e4a50bd4b320bdd716f5d68f3efe1c7",
+      "outer_path": "ops/engine/crates_rs/tests/core_symbol_game/fixtures/ddc_paper_demos.json",
+      "outer_blob": "878ba5623e4a50bd4b320bdd716f5d68f3efe1c7",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/pfp/qm_classical.rs",
+      "line": 5,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/pfp/data/qm_classical.json",
+      "compiled_blob": "5ebb41d613e47fa7de09082e3739eb10398f7996",
+      "outer_path": "ops/engine/crates_rs/tests/core_symbol_game/data/qm_classical.json",
+      "outer_blob": "5ebb41d613e47fa7de09082e3739eb10398f7996",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/pfp_runtime/cochain_tests.rs",
+      "line": 1048,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/pfp_runtime/fixtures/cochain_constructor_vectors.json",
+      "compiled_blob": "7e23c49e49956d2b7bcf0297de8b2f0d1367a712",
+      "outer_path": "ops/engine/crates_rs/tests/core_symbol_game_runtime/fixtures/cochain_constructor_vectors.json",
+      "outer_blob": "7e23c49e49956d2b7bcf0297de8b2f0d1367a712",
+      "identical": true
+    },
+    {
+      "source": "code/rust/tests/pfp_runtime/pfp_task_turn.rs",
+      "line": 28,
+      "operation": "include_str",
+      "compiled_path": "code/rust/tests/pfp_runtime/fixtures/pfp_task_turn_v1.json",
+      "compiled_blob": "56464c3ff6d9da7bafa7a7bf960554c3b6c4872f",
+      "outer_path": "ops/engine/crates_rs/tests/core_symbol_game_runtime/fixtures/pfp_task_turn_v1.json",
+      "outer_blob": "1200ffbd352e582a1c1aad36f48ffaf264ce9abc",
+      "identical": false
+    }
+  ],
+  "manifest_bindings": [
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/activation_parity.rs",
+      "manifest": "code/rust/core_epistemic_immune_system/Cargo.toml",
+      "line": 28
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/activation_use_case_parity.rs",
+      "manifest": "code/rust/core_epistemic_immune_system/Cargo.toml",
+      "line": 36
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/host_checks_parity.rs",
+      "manifest": "code/rust/core_epistemic_immune_system/Cargo.toml",
+      "line": 48
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/independence_parity.rs",
+      "manifest": "code/rust/core_epistemic_immune_system/Cargo.toml",
+      "line": 52
+    },
+    {
+      "source": "code/rust/tests/core_epistemic_immune_system/signal_gate_parity.rs",
+      "manifest": "code/rust/core_epistemic_immune_system/Cargo.toml",
+      "line": 64
+    },
+    {
+      "source": "code/rust/tests/core_operads/immune_guards_parity.rs",
+      "manifest": "code/rust/core_operads/Cargo.toml",
+      "line": 33
+    },
+    {
+      "source": "code/rust/tests/core_operads/planar_parity.rs",
+      "manifest": "code/rust/core_operads/Cargo.toml",
+      "line": 37
+    },
+    {
+      "source": "code/rust/tests/core_operads/policy_parity.rs",
+      "manifest": "code/rust/core_operads/Cargo.toml",
+      "line": 41
+    },
+    {
+      "source": "code/rust/tests/core_operads/workflow_parity.rs",
+      "manifest": "code/rust/core_operads/Cargo.toml",
+      "line": 53
+    },
+    {
+      "source": "code/rust/tests/core_prompt_civilization/metabolism.rs",
+      "manifest": "code/rust/core_prompt_civilization/Cargo.toml",
+      "line": 41
+    },
+    {
+      "source": "code/rust/tests/core_prompt_civilization/pharmacy_overlap.rs",
+      "manifest": "code/rust/core_prompt_civilization/Cargo.toml",
+      "line": 49
+    },
+    {
+      "source": "code/rust/tests/pfp/invoke_contract.rs",
+      "manifest": "code/rust/pfp/Cargo.toml",
+      "line": 110
+    },
+    {
+      "source": "code/rust/tests/pfp/qm_classical.rs",
+      "manifest": "code/rust/pfp/Cargo.toml",
+      "line": 162
+    },
+    {
+      "source": "code/rust/tests/pfp_runtime/cochain_tests.rs",
+      "manifest": "code/rust/pfp_runtime/Cargo.toml",
+      "line": 130
+    },
+    {
+      "source": "code/rust/tests/pfp_runtime/pfp_task_turn.rs",
+      "manifest": "code/rust/pfp_runtime/Cargo.toml",
+      "line": 86
+    }
+  ],
+  "selected_pfp_deltas": [
+    {
+      "source": "ops/engine/crates_rs/core_symbol_game_runtime/src/packets.rs",
+      "target": "code/rust/pfp_runtime/src/packets.rs",
+      "added": 0,
+      "removed": 0,
+      "delta": "Identical Git blob. Registered at pfp_runtime/src/lib.rs:78."
+    },
+    {
+      "source": "ops/engine/crates_rs/core_symbol_game_runtime/src/rewriting/peak.rs",
+      "target": "code/rust/pfp_runtime/src/rewriting/peak.rs",
+      "added": 2,
+      "removed": 2,
+      "delta": "Origin and claim ID comments only. Registered at pfp_runtime/src/rewriting/mod.rs:66."
+    },
+    {
+      "source": "ops/engine/crates_rs/core_types/src/authority.rs",
+      "target": "code/rust/core_types/src/authority.rs",
+      "added": 1,
+      "removed": 1,
+      "delta": "Documentation citation filename only."
+    },
+    {
+      "source": "ops/engine/crates_rs/tests/core_symbol_game_runtime/fixtures/pfp_task_turn_v1.json",
+      "target": "code/rust/tests/pfp_runtime/fixtures/pfp_task_turn_v1.json",
+      "added": 2,
+      "removed": 2,
+      "delta": "Both input_sha256 fields change."
+    }
+  ],
+  "turn_fixture_evidence": [
+    {
+      "path": "evidence/pfp_outer_rust/pfp_task_turn_outer_v1.json",
+      "source": "ops/engine/crates_rs/tests/core_symbol_game_runtime/fixtures/pfp_task_turn_v1.json",
+      "blob": "1200ffbd352e582a1c1aad36f48ffaf264ce9abc",
+      "sha256": "7b7d705974a6c97dcb2ff6d3afba15e8140f713d8089658c0fa3d0c1962d08b8"
+    },
+    {
+      "path": "evidence/pfp_outer_rust/pfp_task_turn_active_v1.json",
+      "source": "code/rust/tests/pfp_runtime/fixtures/pfp_task_turn_v1.json",
+      "blob": "56464c3ff6d9da7bafa7a7bf960554c3b6c4872f",
+      "sha256": "ff530314aa38ab6b452d6e435e7433315418b36301af40d6d47c6696ce92c363"
+    }
+  ],
+  "path_comparison_limits": [
+    "Identical paths are indexed by blob at the seven pins, including paths within PFP.",
+    "A TFQ vendor basename and an Anomalon crate-name mapping are candidate pairings. Different bytes alone do not establish semantic correspondence."
+  ],
+  "paths": [
+    {
+      "path": "ops/engine/crates_rs/Cargo.toml",
+      "blob": "8968004b9f389b5f85cc1a5ea8f170544f864891",
+      "sha256": "5a8dce4285fc0882d3a69451b078191e796e872149b6e244c72b1e7738cac23e",
+      "bytes": 1439,
+      "identical_paths": [],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/Cargo.toml",
+          "blob": "458103fa3ed4bff4c2b146db9f27374daa6f70eb",
+          "path_basis": "same relative path",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/Cargo.toml",
+          "blob": "f1158bf34581cdae4823cf9cb9e2d6685e864704",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "A PFP workspace counterpart exists with different bytes. Retain this outer version."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_adversary/src/council_layout_v1.json",
+      "blob": "14bee745f9da4ea1dad73acac615ded301850818",
+      "sha256": "7c10b1f5caafcfd8929860031f55481801388bb564e32dc7c2aef4b922299db7",
+      "bytes": 5323,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_adversary/src/council_layout_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_adversary/src/council_layout_v1.json",
+          "blob": "14bee745f9da4ea1dad73acac615ded301850818",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_woland/src/council_layout_v1.json",
+          "blob": "a79346b1f013c265f9e1b876c8d682dd0a5e8ebd",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_adversary/src/providers/anthropic/request.rs",
+      "blob": "e4feb3e21e6eb9941bdb5a8d12d5939564dbf2c2",
+      "sha256": "9e9468c11d66697b14dabb1dc7035a8415d630793c6ba8f15b9acaacb0e2476a",
+      "bytes": 17371,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_adversary/src/providers/anthropic/request.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_adversary/src/providers/anthropic/request.rs",
+          "blob": "e4feb3e21e6eb9941bdb5a8d12d5939564dbf2c2",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_woland/src/providers/anthropic/request.rs",
+          "blob": "6fe1e4a8a5b6eb292ac5b8646eff83245d027c5d",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_adversary/src/providers/anthropic/response.rs",
+      "blob": "c788504202c27542ad24d8516109ca6f056df78b",
+      "sha256": "33a887544566f1a793f1eb29a76694732eee7858728a235ec9f7723031b9bed2",
+      "bytes": 14840,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_adversary/src/providers/anthropic/response.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_adversary/src/providers/anthropic/response.rs",
+          "blob": "c788504202c27542ad24d8516109ca6f056df78b",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_woland/src/providers/anthropic/response.rs",
+          "blob": "0ffe3de28818076131763264b32d05edb791954d",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_wire_primitives/src/response.rs",
+          "blob": "acfe0fee09d3b31ebf28b70e08b6a5d1fb5684a0",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_adversary/src/providers/anthropic/transport.rs",
+      "blob": "c070eb0a5359d7ade5e0568985fba9c18d5ebf07",
+      "sha256": "eed5b65341f7916cf296caf5f6ff21c99fbf9fb93b38f3b377fd7b3314800e70",
+      "bytes": 15305,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_adversary/src/providers/anthropic/transport.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_adversary/src/providers/anthropic/transport.rs",
+          "blob": "c070eb0a5359d7ade5e0568985fba9c18d5ebf07",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "blob": "8c92fd41fd5dc77183e9dbc138439709c67668dc",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_wdp/src/coda/q/transport.rs",
+          "blob": "f311c528284b89ffab9c3ab56e2ed3dcdd2dfeca",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_epistemic_immune_system/src/authenticated.rs",
+      "blob": "5307752630b591ba60ecea0b584bf5d476c2ba1b",
+      "sha256": "de827d9c8753694ad44efad3b988fd35233fa859b420bd8f7d1869248500885a",
+      "bytes": 23538,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_epistemic_immune_system/src/authenticated.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_epistemic_immune_system/src/authenticated.rs",
+          "blob": "5307752630b591ba60ecea0b584bf5d476c2ba1b",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "blob": "388d5818f9424c9568f8c117399dfc9e2c3274e2",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_functional/src/phi4.rs",
+      "blob": "b21478039706c7b97896caf8f0ccf21a2ba4d559",
+      "sha256": "dbb096302ea26c19b5d78a7a986a78655cd52384fac2bc96864d0493de7f5237",
+      "bytes": 29865,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_functional/src/phi4.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_functional/src/phi4.rs",
+          "blob": "b21478039706c7b97896caf8f0ccf21a2ba4d559",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_functional/src/phi4.rs",
+          "blob": "73c60a88dba435a4cd4e7981841c3d0dbe1ad9d2",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_functional/src/phi4.rs",
+          "blob": "653f60e928f285bbdcea7ac54ef2ad5045f7fb4c",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_linear_algebra/src/linear_algebra/density.rs",
+      "blob": "7a22d1d2a16f5f240bc339e699001be1b573a74b",
+      "sha256": "7247f42973c286f985f61761b2bcd2dbf4d34b67d8227edc864f52ae6769dc8e",
+      "bytes": 34426,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_linear_algebra/src/linear_algebra/density.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_linear_algebra/src/linear_algebra/density.rs",
+          "blob": "7a22d1d2a16f5f240bc339e699001be1b573a74b",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_linear_algebra/src/linear_algebra/density.rs",
+          "blob": "58457a3c0222aa4488efecf26d4c9db2d1776ce2",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_runtime/src/quantum/density.rs",
+          "blob": "60568b99dfb37974aa61756a84d18bcdd7280b53",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/linear_algebra/src/linear_algebra/density.rs",
+          "blob": "972d547153d9c66f95527db0cc47ec167cbd2764",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_ooutwire_primitives/src/bin/genesis_replay.rs",
+      "blob": "e17e6c1fe2d63ec0d7c63231d928c2ba8ae44b97",
+      "sha256": "a0f380645556f34ad0b3a8b81f418609326b4586bff488eabe5ebe5b5a4ca309",
+      "bytes": 12450,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_ooutwire_primitives/src/bin/genesis_replay.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_ooutwire_primitives/src/bin/genesis_replay.rs",
+          "blob": "e17e6c1fe2d63ec0d7c63231d928c2ba8ae44b97",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_wire_primitives/src/bin/genesis_replay.rs",
+          "blob": "6756f13e6b9f432d30950352eaf9fd2be3e2fa9b",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_operad_theory/src/foundation/colour.rs",
+      "blob": "66d5f1c6e7b2b5c1071535f839839ce45249e9d7",
+      "sha256": "9c7f723d0c11c51290b414ef4d0f044fc50ec2c23b3154cb101418d541880d46",
+      "bytes": 4675,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_operad_theory/src/foundation/colour.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_operad_theory/src/foundation/colour.rs",
+          "blob": "66d5f1c6e7b2b5c1071535f839839ce45249e9d7",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_operad_theory/src/foundation/colour.rs",
+          "blob": "4dce114ca835cc5dd65e37e20c24937e45f47096",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_operad_theory/src/foundation/colour.rs",
+          "blob": "4c77d808d237d77a86fb972054bfe9d5c6c59ddc",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_operad_theory/src/foundation/planar_tree.rs",
+      "blob": "3ca916f5c206e0df26c5855cf6176d562ec0a047",
+      "sha256": "2babe9bcecf0c1bc4cfa8bf2e94c660c85f5d878122f91a113c1c7a69c1ab6c5",
+      "bytes": 6210,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_operad_theory/src/foundation/planar_tree.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_operad_theory/src/foundation/planar_tree.rs",
+          "blob": "3ca916f5c206e0df26c5855cf6176d562ec0a047",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_operad_theory/src/foundation/planar_tree.rs",
+          "blob": "91ed493c407c8ee78a77aaab264dcf25887c6f67",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_operad_theory/src/foundation/planar_tree.rs",
+          "blob": "950c524dde8379875a7f13dc9a56264e0689843b",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_operads/src/operad_runtime.rs",
+      "blob": "9c64af27261a7b20105dc810f3efaaa9b6eada73",
+      "sha256": "ad5f50a87bece8040ca078fa4126774822a5439658a81f74ec0b2502560b8140",
+      "bytes": 21179,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_operads/src/operad_runtime.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_operads/src/operad_runtime.rs",
+          "blob": "9c64af27261a7b20105dc810f3efaaa9b6eada73",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_operads/src/operad_runtime.rs",
+          "blob": "25ad7fad6e2dbad4394e7f75ef7c73372619d934",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_prompt_civilization/src/forge.rs",
+      "blob": "3fba1d31b50df8705ab96632b28c3afc53d943cb",
+      "sha256": "3525036da193dd866d889490567b30d8582289e1d2ffd006523223baa65d49ea",
+      "bytes": 21363,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_prompt_civilization/src/forge.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_prompt_civilization/src/forge.rs",
+          "blob": "3fba1d31b50df8705ab96632b28c3afc53d943cb",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "blob": "ca3c6e4fe5bf4dc8b6bc3728fe492dae8cccdbee",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_prompt_evolution/src/forge.rs",
+          "blob": "5b05f938f3433140688b6e5022ca5c28854809f5",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_prompt_civilization/src/pharmacy.rs",
+      "blob": "64d3fd769f218594a478a2eaecf8d7714a93188e",
+      "sha256": "0b80c58e82b814bc8c62018167e836c1402d8d987041648c2acf1841aec3d90a",
+      "bytes": 50296,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_prompt_civilization/src/pharmacy.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_prompt_civilization/src/pharmacy.rs",
+          "blob": "64d3fd769f218594a478a2eaecf8d7714a93188e",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "blob": "04c4a8a4612a089810adf4353914ba2c527504a0",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_prompt_evolution/src/pharmacy.rs",
+          "blob": "7977475779968a581c293e58f63a786a43d5210d",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_quantum_physics/src/density_matrix.rs",
+      "blob": "fc8986d6ce7f4f5d481fc055b2a0f03a2d63b537",
+      "sha256": "beaf3af4b0d0ed6567831f78675a45150e9b59e3c18d273fdea5cb13b90ab927",
+      "bytes": 46345,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_quantum_physics/src/density_matrix.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_quantum_physics/src/density_matrix.rs",
+          "blob": "fc8986d6ce7f4f5d481fc055b2a0f03a2d63b537",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_quantum_physics/src/density_matrix.rs",
+          "blob": "e5d37048d5b96925f58f2d1389cc9423d0673414",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_quantum_physics/src/density_matrix.rs",
+          "blob": "231c006f23e1c955ee8fe7410e32d55c0bb47a7e",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_runtime/src/quantum/density_matrix.rs",
+          "blob": "7b5c96468922152b056df8f6850cbe02cc7d2386",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_quantum_physics/src/exact_channel.rs",
+      "blob": "307f7528d6996d96c6927e9f6feb95678570945a",
+      "sha256": "00397b405d1f500064cfc956db0032bb1b7b7765db1c1aa4f0687d756f31c579",
+      "bytes": 67258,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_quantum_physics/src/exact_channel.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_quantum_physics/src/exact_channel.rs",
+          "blob": "307f7528d6996d96c6927e9f6feb95678570945a",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_quantum_physics/src/exact_channel.rs",
+          "blob": "4d217342f8c838f9c5b2d85ece3235afda5263d9",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_quantum_physics/src/exact_channel.rs",
+          "blob": "2f5eb8d58440b43bc5bbfa73c5bd25904d919288",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_quantum_physics/src/kraus_operators.rs",
+      "blob": "517ad659ac5c8615ea77686c47c1ab5fbde5b10e",
+      "sha256": "069c02fe1cf55a51fba53168c47785259c02eedb2b99f123cbb25eafc168d00d",
+      "bytes": 11043,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_quantum_physics/src/kraus_operators.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_quantum_physics/src/kraus_operators.rs",
+          "blob": "517ad659ac5c8615ea77686c47c1ab5fbde5b10e",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_quantum_physics/src/kraus_operators.rs",
+          "blob": "3b475ec7574fb079d0f224312f6e3a4acc8967a3",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_quantum_physics/src/kraus_operators.rs",
+          "blob": "501ad6e2beea5635171eb6c9d143fec06ba929b6",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_quantum_physics/src/quantum_channel.rs",
+      "blob": "59653dd191c067e8d501cc3cc265a19c27dfec52",
+      "sha256": "30d46627eed98de424f8bd4e9798d882658137b963b8f72e24d7f253f670c880",
+      "bytes": 20824,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_quantum_physics/src/quantum_channel.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_quantum_physics/src/quantum_channel.rs",
+          "blob": "59653dd191c067e8d501cc3cc265a19c27dfec52",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_quantum_physics/src/quantum_channel.rs",
+          "blob": "03d4a3e99915897b8986a127abad47ad3cbc75fc",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_quantum_physics/src/quantum_channel.rs",
+          "blob": "b9e3cd88876d8402baa7e85b2920eadb6f704377",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_runtime/src/quantum/quantum_channel.rs",
+          "blob": "3c9726f767daeed12821fceb8fa3b62b55ccd556",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_symbol_game/src/adversary_host.rs",
+      "blob": "40627d16411742aebd647899a5f1e4b2fd8f569c",
+      "sha256": "06361e9a266663893c96a9ef8d2ae46c5f9eb368b5b4fcbb29ba96843c7324d0",
+      "bytes": 93942,
+      "identical_paths": [],
+      "comparisons": [],
+      "disposition": "No same-path PFP workspace counterpart or identical PFP code/rust copy found by this comparison. Retain for lineage."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_symbol_game/src/anthropic_host.rs",
+      "blob": "7e40302e40d912a2403281b1c56c62e56c05007a",
+      "sha256": "a9b26759d6935a859f4166df3c06e76f2e8a5e5784464c33dca7dc9ef97f8683",
+      "bytes": 14763,
+      "identical_paths": [],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/anthropic_host.rs",
+          "blob": "df63751a952c9ab0528b26247eff1eee64367f2d",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "No same-path PFP workspace counterpart or identical PFP code/rust copy found by this comparison. Retain for lineage."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_symbol_game/src/coupled_relational_operad.rs",
+      "blob": "5902b6c8f15ddb845587e909083c2595084a45cc",
+      "sha256": "55984f4279bc9f285139b9143f2a51eab444cc19f435488ef86115792f561d84",
+      "bytes": 37018,
+      "identical_paths": [],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/coupled_relational_operad.rs",
+          "blob": "96595245c8246a4d0b01fd3b673a393f9e78feb3",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "No same-path PFP workspace counterpart or identical PFP code/rust copy found by this comparison. Retain for lineage."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_symbol_game/src/derivation_dag_witnesses.rs",
+      "blob": "832c83d70cecd964bcd3fcef88f1316a93d1d1b1",
+      "sha256": "60356af6897ca4e79d78caae06df79fca9fa3123db618d39e6b54fec1e25171f",
+      "bytes": 131949,
+      "identical_paths": [],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "blob": "f39075485876fd4576ebf60df5ec944fbe882c3d",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_quantum_physics/src/derivation_dag_witnesses.rs",
+          "blob": "35fd0634426de9a3101b34c22b841eed633da960",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "No same-path PFP workspace counterpart or identical PFP code/rust copy found by this comparison. Retain for lineage."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_symbol_game/src/lib.rs",
+      "blob": "52928bdf2fb98b82048ea5e7705478e69c5deee4",
+      "sha256": "67daeaf130462d4392f9978bd949a2b4ca51d2324af36a36d28e5c0e39313e66",
+      "bytes": 6048,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/pfp/src/lib.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/lib.rs",
+          "blob": "da673d51c9822fbfa9fd6b14f4f13d6e5149f80d",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/constants/src/lib.rs",
+          "blob": "40dace80a3161b9b84631706ae84ce7615c4fb7d",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_category_theory/src/lib.rs",
+          "blob": "29733160105c6bda2f85ed6fc96732aee0f0547c",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_certifiers/src/lib.rs",
+          "blob": "896f286e8593cae0b379a57d8c79eb489a55252a",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_combinatorics/src/lib.rs",
+          "blob": "d1c881ec67165ae58e4eccd72e9f557c46593ab3",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_contracts/src/lib.rs",
+          "blob": "8edb7cdb4fdeb0b0c26f0330a69527552eb31edf",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_finite_probability/src/lib.rs",
+          "blob": "f0466f078b4da6b2648a60b9a4a8302ec91c9008",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_functional/src/lib.rs",
+          "blob": "dc44895912733931074c1bcac3a90d4769f87777",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_fusion_categories/src/lib.rs",
+          "blob": "5f7b69874d17261aab15afdfd4620ce454bb72ab",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_general_relativity/src/lib.rs",
+          "blob": "de3fce4c9ccd5f7b0e632b48fec18a6b2a0c5ffc",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_higher_category_theory/src/lib.rs",
+          "blob": "958c04421945f81fc066e96bdd717c0102796a01",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_holonomy/src/lib.rs",
+          "blob": "5bd4fc56e6854c9c8c5cbfa989cac186218c58a8",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_homology/src/lib.rs",
+          "blob": "ef36a4ed3ea853ff4503616619e8b6d32e842fd5",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_homotopy_type_theory/src/lib.rs",
+          "blob": "4ba48c8b92d0216990fb9dd5576e1f297979068b",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_kernel/src/lib.rs",
+          "blob": "134bc7cf128b10378830974909b12d36f3a8af84",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_lie_theory/src/lib.rs",
+          "blob": "aaf3d23790eac4da6fbfc1458cbb085b7c993f73",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_lifts/src/lib.rs",
+          "blob": "8a7e7c731f4b41425bd008adc2f415787e0f34fe",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_local_green_global_red_lggr/src/lib.rs",
+          "blob": "e7415eaa1852e9461a052c2d7f934325326ffd02",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_majorana/src/lib.rs",
+          "blob": "559c3407cbdd1294f5ae9151879fdaf2bf23dd65",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_measurement/src/lib.rs",
+          "blob": "c8fd8df351fd266950d680ecaa861d04f58eb97d",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_number_theory/src/lib.rs",
+          "blob": "c11da4af27166fe190841f2c1b9b1cb8197d0ccf",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_operad_theory/src/lib.rs",
+          "blob": "dd84b2631f6c07ae29aee7775ff0191ebfb01a92",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_pipelines/src/lib.rs",
+          "blob": "965dd42c4aac30e0b1c7fcf201df42da7a32bdf6",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_policy/src/lib.rs",
+          "blob": "9d91a5a7c5fbe03f0901e7953d00fc7fda123068",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_prompt_evolution/src/lib.rs",
+          "blob": "c30f118654ff7ab4f786d85b52c64c09e51b7cf8",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_quantum_physics/src/lib.rs",
+          "blob": "0b10ee99b27d5a3ca1b0fccca838751896ed0a93",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_replay/src/lib.rs",
+          "blob": "2beb758c957b94b46dad2c64db595e8602060e22",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_runtime/src/lib.rs",
+          "blob": "6084ae9916374593c28bbf59c31c2649216714a3",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_sheaf_theory/src/lib.rs",
+          "blob": "3ec5b7b2fa3cf7a281f2980ad12f61bb53d21cd5",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_solvers/src/lib.rs",
+          "blob": "16ce1a37a9cdb0c6436af4e97ec8535ca5320f0b",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_state/src/lib.rs",
+          "blob": "37359eaa364ca17a382497d1b60a76cb1c2d3a79",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_symbol_host_runtime/src/lib.rs",
+          "blob": "73531ab23aa64af234d0972b42384b5e3304a9e1",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_types/src/lib.rs",
+          "blob": "2c86d4b122aae2bff92e14e224ca2ba593857b9c",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_wdp/src/lib.rs",
+          "blob": "a49fbc6402e4de24eb664ac7d1266acb4704ee1f",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_wire_primitives/src/lib.rs",
+          "blob": "5ba6861850177753d54bb0dca50cfb0a53f937e3",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/linear_algebra/src/lib.rs",
+          "blob": "b977c4db70ef0790691e17b5bd0b92ac3c7ac276",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_symbol_game_runtime/src/packets.rs",
+      "blob": "efe3e14e27f3f9016bdf2b0b790f032cbef60add",
+      "sha256": "2777fafe936e16a8c9459763bf60576af4275e9b32f345d2e7d28449dd3b6d32",
+      "bytes": 27986,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/pfp_runtime/src/packets.rs"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/packets.rs",
+          "blob": "e38ff80e5bbbf16ff7191aef646d4e5b3f04bf33",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "PFP",
+          "path": "code/rust/pfp_runtime/src/packets.rs",
+          "blob": "efe3e14e27f3f9016bdf2b0b790f032cbef60add",
+          "path_basis": "PFP-native runtime path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_symbol_host_runtime/src/packets.rs",
+          "blob": "878c34da8c0aded73e131006ba043f5fa0ad161e",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_symbol_game_runtime/src/rewriting/peak.rs",
+      "blob": "2f88ff8dbd07f3e9e3a30af4c22c4e557d1b841d",
+      "sha256": "c2648bcf43c5a64b2033dc0323eb0d318139c8d7c137643cf1dbf4f8ad4296a2",
+      "bytes": 29573,
+      "identical_paths": [],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/rewriting/peak.rs",
+          "blob": "f562f74d6727dcf3ed9cb77786994122e10b145c",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "PFP",
+          "path": "code/rust/pfp_runtime/src/rewriting/peak.rs",
+          "blob": "5286801320d04d4e5cc2bd62ca479bcfd12c6867",
+          "path_basis": "PFP-native runtime path",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_symbol_host_runtime/src/rewriting/peak.rs",
+          "blob": "8071fa3b16e783913b3fad8266586f5e1cf51a27",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "A PFP workspace counterpart exists with different bytes. Retain this outer version."
+    },
+    {
+      "path": "ops/engine/crates_rs/core_types/src/authority.rs",
+      "blob": "68b5eb5c65d54098cce29b5c40ffa13eb2171b8a",
+      "sha256": "860f5066137f5dc29c843851443341d0b88c33be07023aba9b6b9a6c23fc5ba1",
+      "bytes": 45749,
+      "identical_paths": [],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/core_types/src/authority.rs",
+          "blob": "adcae7a10a657a7b03779226846a26e751fccba6",
+          "path_basis": "same relative path",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/omega_types/src/authority.rs",
+          "blob": "56981315ac82518b674568047e7abd97eb20497f",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_types/src/authority.rs",
+          "blob": "80528b701b7bf72b965b964e5555317bf1f7afd8",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/engine_wdp/src/coda/q/authority.rs",
+          "blob": "9e17eb3c0256d72629685d4b821bbe4d59158381",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "A PFP workspace counterpart exists with different bytes. Retain this outer version."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_activation_v1.json",
+      "blob": "9c9e6bd00f9f2fe2ae7d13c05bac14d28cd43fdf",
+      "sha256": "b4be00790658cc52df0babe0efd7a9ad4551f0be8ce165eb5bda05953a9e8ea6",
+      "bytes": 69767,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_activation_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_activation_v1.json",
+          "blob": "9c9e6bd00f9f2fe2ae7d13c05bac14d28cd43fdf",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_activation_v1.json",
+          "blob": "a467636c517ff048b8da67fd282cd53ad3ae73d3",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_guard_use_case_v1.json",
+      "blob": "7761e978a4266d51f5feee532634179828618915",
+      "sha256": "16b879e8ea5de9b5600209b71bf0cc9ee507ab63ca4336d40767156650dd4258",
+      "bytes": 39731,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_guard_use_case_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_guard_use_case_v1.json",
+          "blob": "7761e978a4266d51f5feee532634179828618915",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_guard_use_case_v1.json",
+          "blob": "84878f3e277d832a7f7e853f3ef1065b6b2e6222",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_host_checks_v1.json",
+      "blob": "325518519b12cb944b80742508665dd07e61e4dd",
+      "sha256": "5725706b6181caa6383458bf40c17522c87113f64da7d78eaf466eb660b02b64",
+      "bytes": 14914,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_host_checks_v1.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_host_checks_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_host_checks_v1.json",
+          "blob": "325518519b12cb944b80742508665dd07e61e4dd",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_host_checks_v1.json",
+          "blob": "325518519b12cb944b80742508665dd07e61e4dd",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_independence_v1.json",
+      "blob": "f9cb9ebc11cb3a7306870a8aa58285a9a497a6e1",
+      "sha256": "152a97fd57d3fbd0fc43c9605ce0dc735912b14c16e6496c5ee7eedcd28ad672",
+      "bytes": 50154,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_independence_v1.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_independence_v1.json"
+        },
+        {
+          "repository": "Institutions",
+          "path": "papers/research/2026_10_23_rsi_review/eis_independence_vectors_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_independence_v1.json",
+          "blob": "f9cb9ebc11cb3a7306870a8aa58285a9a497a6e1",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_independence_v1.json",
+          "blob": "f9cb9ebc11cb3a7306870a8aa58285a9a497a6e1",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_epistemic_immune_system/fixtures/python_signal_gate_v1.json",
+      "blob": "ea1a33dc12f0ebb9f0c50a6fe5562deb6f25fbe9",
+      "sha256": "56b8e3aad251d98a44980231daba239558e83ff93718e273a260d3e8a5dc60ad",
+      "bytes": 117469,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_signal_gate_v1.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_signal_gate_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_epistemic_immune_system/fixtures/python_signal_gate_v1.json",
+          "blob": "ea1a33dc12f0ebb9f0c50a6fe5562deb6f25fbe9",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_signal_gate_v1.json",
+          "blob": "ea1a33dc12f0ebb9f0c50a6fe5562deb6f25fbe9",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_danger_policy_v1.json",
+      "blob": "0ca836dadd5138cdb30c3b973998f6cf71713e9a",
+      "sha256": "1a3db006eceb2954506dc2d9bfc3007b9a331db250202b6ccbace75d4ba48fea",
+      "bytes": 13021,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_operads/fixtures/python_danger_policy_v1.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_danger_policy_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_operads/fixtures/python_danger_policy_v1.json",
+          "blob": "0ca836dadd5138cdb30c3b973998f6cf71713e9a",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_danger_policy_v1.json",
+          "blob": "0ca836dadd5138cdb30c3b973998f6cf71713e9a",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_immune_guards_v1.json",
+      "blob": "93e48b55ff17d329eb91f17dd4438cdc7ff67b89",
+      "sha256": "9bb78959eaf9d849d50e7dd32ffac28e2199fbc8545d2e4dbed146668a282324",
+      "bytes": 647746,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_operads/fixtures/python_immune_guards_v1.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_immune_guards_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_operads/fixtures/python_immune_guards_v1.json",
+          "blob": "93e48b55ff17d329eb91f17dd4438cdc7ff67b89",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_immune_guards_v1.json",
+          "blob": "93e48b55ff17d329eb91f17dd4438cdc7ff67b89",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_planar_v1.json",
+      "blob": "3de28df8a2439bc7b75ee780c1ebcfb84fed5599",
+      "sha256": "cb3cf004d02c5ffa21a7ef0cb56be9cbfd4c1fec9317a24bb9563c976e60e02a",
+      "bytes": 144566,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_operads/fixtures/python_planar_v1.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_planar_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_operads/fixtures/python_planar_v1.json",
+          "blob": "3de28df8a2439bc7b75ee780c1ebcfb84fed5599",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_planar_v1.json",
+          "blob": "3de28df8a2439bc7b75ee780c1ebcfb84fed5599",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_operads/fixtures/python_workflow_v1.json",
+      "blob": "6126ec57338a507e589ecb9c7306dfdacc7ce25c",
+      "sha256": "ce399b4552810ab334927e8c1038ccd34a4b711b92bfa3c61795f4889869f5ba",
+      "bytes": 33249,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_operads/fixtures/python_workflow_v1.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_workflow_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_operads/fixtures/python_workflow_v1.json",
+          "blob": "6126ec57338a507e589ecb9c7306dfdacc7ce25c",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_workflow_v1.json",
+          "blob": "6126ec57338a507e589ecb9c7306dfdacc7ce25c",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_prompt_civilization/fixtures/metabolism.json",
+      "blob": "40b7258d4f0d1af483a8c4e746111c11c4895fbc",
+      "sha256": "0ff9138fc9a9f28460cd2aed07a197b0dc6aec4ed4a15412983ec81d05b0ed50",
+      "bytes": 25051,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_prompt_civilization/fixtures/metabolism.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_prompt_civilization/fixtures/metabolism.json"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/tests/engine_prompt_evolution/fixtures/metabolism.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_prompt_civilization/fixtures/metabolism.json",
+          "blob": "40b7258d4f0d1af483a8c4e746111c11c4895fbc",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_prompt_civilization/fixtures/metabolism.json",
+          "blob": "40b7258d4f0d1af483a8c4e746111c11c4895fbc",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/tests/engine_prompt_evolution/fixtures/metabolism.json",
+          "blob": "40b7258d4f0d1af483a8c4e746111c11c4895fbc",
+          "path_basis": "vendored basename candidate",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_prompt_civilization/fixtures/python_pharmacy_overlap_v1.json",
+      "blob": "da984155256ff73f02c546fbe63d6da306b828d1",
+      "sha256": "7394f34cd3ad5a923ac2c4f06ff49588d55c9af9f16601803b40742a42447f24",
+      "bytes": 26564,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_prompt_civilization/fixtures/python_pharmacy_overlap_v1.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/core_prompt_civilization/fixtures/python_pharmacy_overlap_v1.json",
+          "blob": "da984155256ff73f02c546fbe63d6da306b828d1",
+          "path_basis": "same relative path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_prompt_civilization/fixtures/python_pharmacy_overlap_v1.json",
+          "blob": "c2c37268708314421fc680ff487107210d4aa58c",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/tests/engine_prompt_evolution/fixtures/python_pharmacy_overlap_v1.json",
+          "blob": "c2c37268708314421fc680ff487107210d4aa58c",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_symbol_game/coupled_relational_operad.rs",
+      "blob": "e0e1195ce3d8973b87b712a845e0e1f1c60d3239",
+      "sha256": "295818cbade8ea2fd26f6f515049bc7c81c8e00e57ad30c9f2a1963978c4607b",
+      "bytes": 9092,
+      "identical_paths": [],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+          "blob": "8df3f92f7dc7751337292d857b0e59fff377fee3",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "No same-path PFP workspace counterpart or identical PFP code/rust copy found by this comparison. Retain for lineage."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_symbol_game/data/qm_classical.json",
+      "blob": "5ebb41d613e47fa7de09082e3739eb10398f7996",
+      "sha256": "8fe1c247b3e54bb40e5bb3126f629853f882a3f8a3adba5b2c95f563f5ea2bb5",
+      "bytes": 6935,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/pfp/data/qm_classical.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game/data/qm_classical.json",
+          "blob": "80cacda174ed9d5485bd938a5d6610e0b7981412",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_symbol_game/fixtures/ddc_paper_demos.json",
+      "blob": "878ba5623e4a50bd4b320bdd716f5d68f3efe1c7",
+      "sha256": "cbf3bb479f4b7cb06d415cc73545ac8ad251053b17de36a36532d1e4afe47d7c",
+      "bytes": 34004,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/pfp/fixtures/ddc_paper_demos.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game/fixtures/ddc_paper_demos.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game/retained/fixtures/ddc_paper_demos.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game/fixtures/ddc_paper_demos.json",
+          "blob": "878ba5623e4a50bd4b320bdd716f5d68f3efe1c7",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_symbol_game_runtime/fixtures/cochain_constructor_vectors.json",
+      "blob": "7e23c49e49956d2b7bcf0297de8b2f0d1367a712",
+      "sha256": "1f5d3826e5af028494943dec3cd2d554247e3e860e7ced8c52f67c9299f583d2",
+      "bytes": 2594,
+      "identical_paths": [
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/pfp_runtime/fixtures/cochain_constructor_vectors.json"
+        },
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game_runtime/fixtures/cochain_constructor_vectors.json"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/tests/engine_symbol_host_runtime/fixtures/cochain_constructor_vectors.json"
+        }
+      ],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game_runtime/fixtures/cochain_constructor_vectors.json",
+          "blob": "7e23c49e49956d2b7bcf0297de8b2f0d1367a712",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/pfp_runtime/fixtures/cochain_constructor_vectors.json",
+          "blob": "7e23c49e49956d2b7bcf0297de8b2f0d1367a712",
+          "path_basis": "PFP-native runtime test fixture path",
+          "comparison": "identical bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/tests/engine_symbol_host_runtime/fixtures/cochain_constructor_vectors.json",
+          "blob": "7e23c49e49956d2b7bcf0297de8b2f0d1367a712",
+          "path_basis": "vendored basename candidate",
+          "comparison": "identical bytes"
+        }
+      ],
+      "disposition": "Active PFP copy carries the same bytes. Retain outer bytes in source history."
+    },
+    {
+      "path": "ops/engine/crates_rs/tests/core_symbol_game_runtime/fixtures/pfp_task_turn_v1.json",
+      "blob": "1200ffbd352e582a1c1aad36f48ffaf264ce9abc",
+      "sha256": "7b7d705974a6c97dcb2ff6d3afba15e8140f713d8089658c0fa3d0c1962d08b8",
+      "bytes": 666,
+      "identical_paths": [],
+      "comparisons": [
+        {
+          "repository": "Anomalon",
+          "path": "omega_engine/crates_rs/tests/omega_symbol_game_runtime/fixtures/pfp_task_turn_v1.json",
+          "blob": "0854cf200e38f9a317a601732a8147290e15a60b",
+          "path_basis": "crate and test path with recorded namespace mapping",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "PFP",
+          "path": "code/rust/tests/pfp_runtime/fixtures/pfp_task_turn_v1.json",
+          "blob": "56464c3ff6d9da7bafa7a7bf960554c3b6c4872f",
+          "path_basis": "PFP-native runtime test fixture path",
+          "comparison": "different bytes"
+        },
+        {
+          "repository": "TFQ",
+          "path": "vendor/engine/tests/engine_symbol_host_runtime/fixtures/pfp_task_turn_v1.json",
+          "blob": "0854cf200e38f9a317a601732a8147290e15a60b",
+          "path_basis": "vendored basename candidate",
+          "comparison": "different bytes"
+        }
+      ],
+      "disposition": "The consuming source resolves a different pinned fixture. Preserve both revisions."
+    }
+  ]
+}

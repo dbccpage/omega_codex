@@ -96,8 +96,10 @@ pub fn check_node_id_references(text: &str, valid_ids: &HashSet<String>, context
 
 fn module_rel(module: &str) -> String {
     let path = module.replace('.', "/");
-    // The unnamed-structure replay builds these modules from the repository root.
-    if module.starts_with("research.unnamed_structure.") {
+    // Explicitly registered scoped modules live outside the default Lake roots.
+    if module.starts_with("research.unnamed_structure.")
+        || module == "dag.derivations.09_information.f2_interval_domain.IntervalDomain"
+    {
         format!("{path}.lean")
     } else {
         format!("lean4/{path}.lean")

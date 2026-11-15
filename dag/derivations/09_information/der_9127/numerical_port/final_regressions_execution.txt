@@ -1,0 +1,95 @@
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g07)
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 30.98s
+     Running tests\test_derivation_dag.rs (code\rust\target\debug\deps\test_derivation_dag-4c1232841d7393fa.exe)
+
+running 22 tests
+test missing_lean_module_fails_closed ... ok
+test derived_node_without_executable_artifacts_fails_closed ... ok
+test derived_without_s0_host_admission_fails_closed ... ok
+test missing_theorem_in_receipt_fails_closed ... ok
+test tfq_0609_conditional_short_time_bound_binding ... ok
+test three_digit_node_references_are_validated ... ok
+test missing_research_map_ref_fails_closed ... ok
+test derived_conditionally_without_bridge_provider_fails_closed ... ok
+test bucket_count_mismatch_fails_closed ... ok
+test dangling_node_id_reference_in_statement_fails_closed ... ok
+test removing_all_requires_admission_edges_fails_closed ... ok
+test removing_single_requires_admission_edge_with_compensating_edge_fails_closed ... ok
+test cycle_detection_fails_closed ... ok
+test wrong_existing_lean_file_fails_closed ... ok
+test canonical_dag_validates ... ok
+test missing_artifact_files_fail_closed ... ok
+test wrong_lean_module_fails_closed ... ok
+test unreferenced_theorem_in_module_fails_closed ... ok
+test unresolved_admission_identifier_fails_closed ... ok
+test self_loop_and_duplicate_edge_fail_closed ... ok
+test epistemic_ordering_violations_fail_closed ... ok
+test claim_hygiene_violations_fail_closed ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.52s
+
+     Running tests\test_test_gap_catalog.rs (code\rust\target\debug\deps\test_test_gap_catalog-7e23e65727374d07.exe)
+
+running 13 tests
+test artifacts_exist_and_non_empty ... ok
+test forbidden_term_scanner_matches_whole_words_only ... ok
+test systemic_vulnerabilities_coverage ... ok
+test key_vulnerabilities_populated ... ok
+test top_level_metadata ... ok
+test node_schema_completeness ... ok
+test adversary_critique_text_non_empty ... ok
+test all_gap_categories_contain_valid_items_or_execution_evidence ... ok
+test both_adversaries_represented_in_test_categories ... ok
+test covers_all_derivation_dag_nodes ... ok
+test census_summary_arithmetic_consistency ... ok
+test claim_hygiene_across_markdown_catalog ... ok
+test claim_hygiene_across_json_catalog ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.61s
+
+     Running tests\test_codex_spine.rs (code\rust\target\debug\deps\test_codex_spine-d7bb4bcafc77846c.exe)
+
+running 7 tests
+test test_assignment_to_a_missing_node_is_a_defect ... ok
+test test_seven_rungs_each_with_an_exit_test ... ok
+test test_spine_file_has_no_defects ... ok
+test test_every_node_id_named_in_a_rung_text_exists ... ok
+test test_page_is_current ... ok
+test test_unsorted_node_is_listed_not_refused ... ok
+test test_check_mode_passes ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests\test_dag_scope_counts.rs (code\rust\target\debug\deps\test_dag_scope_counts-fbbbfaa242032f4a.exe)
+
+running 5 tests
+test readme_conditional_list ... ok
+test buckets_block ... ok
+test readme_conditional_bridges ... ok
+test readme_summary ... ok
+test claim_hygiene_scope ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests\test_tripartite_correspondence_audit.rs (code\rust\target\debug\deps\test_tripartite_correspondence_audit-b8bff4f92ab9f549.exe)
+
+running 6 tests
+test conditional_nodes_exact_enumeration ... ok
+test schema_and_summary_totals ... ok
+test non_perfected_derived_baseline ... ok
+test perfected_nodes_have_all_facets_and_zero_bridge_dependencies ... ok
+test node_set_parity_with_dag ... ok
+test claim_hygiene_zero_forbidden_words ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+

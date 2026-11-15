@@ -1,0 +1,839 @@
+{
+  "schema": "omega_codex.python_definition_matches.v1",
+  "status": "VERIFIED_FINITE",
+  "task": "T1",
+  "evidence_tag": "ran",
+  "authority_effect": "None",
+  "review_base": "524a7dafa7d458e526e1e7c6e70c1306c896168d",
+  "scan_pins": {
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "pin_admission": "The published scan reads its seven revisions directly from the DAG checkpoint. A preliminary lookup used a mistyped institutions hash. The exact registered hash resolves locally and was used in this scan.",
+  "source_rule": "Regular tracked .py files at the scan pins. Python AST with type comments. Functions and methods with at least 65 AST nodes and six statements. Removed leading docstrings, defining name and source coordinates. Retained signatures, decorators, constants and referenced names. Matched across repositories in distinct Git source blobs.",
+  "scanned_path_count": 24882,
+  "scanned_definition_count": 65756,
+  "counts_by_repository": {
+    "19L57G1": {
+      "distinct_blobs": 1532,
+      "parse_failures": [],
+      "scanned_definitions": 7416,
+      "tracked_paths": 1551
+    },
+    "anomalon": {
+      "distinct_blobs": 11531,
+      "parse_failures": [],
+      "scanned_definitions": 22419,
+      "tracked_paths": 12472
+    },
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": {
+      "distinct_blobs": 200,
+      "parse_failures": [],
+      "scanned_definitions": 785,
+      "tracked_paths": 297
+    },
+    "local_green_global_red_lggr": {
+      "distinct_blobs": 307,
+      "parse_failures": [],
+      "scanned_definitions": 3045,
+      "tracked_paths": 359
+    },
+    "omega_codex": {
+      "distinct_blobs": 2200,
+      "parse_failures": [],
+      "scanned_definitions": 9043,
+      "tracked_paths": 2399
+    },
+    "proposal_fidelity_protocol_pfp": {
+      "distinct_blobs": 6368,
+      "parse_failures": [],
+      "scanned_definitions": 19530,
+      "tracked_paths": 7138
+    },
+    "theory_of_finite_quantum_mechanics": {
+      "distinct_blobs": 664,
+      "parse_failures": [],
+      "scanned_definitions": 3518,
+      "tracked_paths": 666
+    }
+  },
+  "counts": {
+    "groups": 7111,
+    "pairs": 45323,
+    "renamed_groups": 30,
+    "renamed_pairs": 137,
+    "renamed_pairs_outside_prior_path_rows": 122
+  },
+  "prior_inventory_comparison": "The pair count outside prior path rows covers renamed declarations for which the existing inventory has no row listing the pair of exact paths or directory prefixes. Existing concept-level coverage can be broader.",
+  "commands": [
+    {
+      "command": "Anomalon venv python.exe -I -B -c <Git cat-file batch and AST syntax census>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "payload_sha256": "1d00744edbf7baa69657c01906df48bf406e291af5e3b0e0badb0b1018272006"
+    },
+    {
+      "command": "Anomalon venv python.exe -I -B -c <eight syntax controls>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "payload_sha256": "92239eb014801a83194a1715d5ca0523ac1c9b882a8ef2380b8a80c436775813"
+    },
+    {
+      "command": "node difference.cjs",
+      "tool": "v25.3.0",
+      "exit": 0,
+      "source_sha256": "39174a7f608e26a847a20e926f8a42e962eef7a3c028ed4e2e2c894f0b6cc634"
+    },
+    {
+      "command": "git diff --no-index --numstat <selected source definition ranges>",
+      "tool": "git version 2.54.0.windows.1",
+      "expected_exit": 1,
+      "scope": "eight distinct text ranges"
+    },
+    {
+      "command": "rustc --edition 2021 -C debuginfo=0 scope_baseline.rs -o scope_baseline.exe",
+      "tool": "rustc 1.99.0",
+      "exit": 0
+    },
+    {
+      "command": "Anomalon venv python.exe -I -B -c <reparse selected source and run Rust scope baseline>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "payload_sha256": "6f3108466a57cc99baf6746066f51b51361e7ec7dcecb49dfa69e781d875037a"
+    }
+  ],
+  "controls": {
+    "controls": [
+      {
+        "case": "documentation_and_defining_name",
+        "same_definition_fingerprint": true
+      },
+      {
+        "case": "literal",
+        "same_definition_fingerprint": false
+      },
+      {
+        "case": "referenced_name",
+        "same_definition_fingerprint": false
+      },
+      {
+        "case": "argument_default",
+        "same_definition_fingerprint": false
+      },
+      {
+        "case": "decorator",
+        "same_definition_fingerprint": false
+      },
+      {
+        "case": "signature_annotation",
+        "same_definition_fingerprint": false
+      },
+      {
+        "case": "async_kind",
+        "same_definition_fingerprint": false
+      },
+      {
+        "case": "different_module_constant",
+        "same_definition_fingerprint": true
+      }
+    ],
+    "modified_module_constant_result": 517,
+    "original_result": 396
+  },
+  "source_replay": {
+    "groups_reparsed": [
+      "0088ea4e2b64d8e915c026a0968b52fda54ef1d3156adaf02e9a3b4fe9f99600",
+      "3c4483a9fbd95bcd9c19ac76bcd0d01e0da95ba7ec1616c1224a7b2912bda167",
+      "5d29c4f7e76b920f6f7c3110c1406fec430edc34afdedefd375fc3d501f334aa",
+      "7db2ad1cc44cbd439ba92410ef7e14e11fd7ad5d5deed7b016ef7d8524cbc9f2",
+      "90e895268caf6e6dd2e6722e0709365f6e6552e3bec26cc13166504e37176f6c",
+      "b6beb0309e451687fc91071df861e266a11b0bf0c6bc4bbcd874b8cd8d6570c7",
+      "c234558aaa04dcfdf3d94e1351d34d358e24f269d44bd3d8702f6b52184751f3",
+      "d1da58e4ab37337d32da87a6676d4e8f6f8e40e7d65ce67ef240258c04af98a5"
+    ],
+    "rust_source_sha256": "b404341a7ed9980b48875a0ea5c51409b7315085c0663450d2f0b154d2da5980",
+    "scope_definition_comparisons": 512,
+    "scope_labels": [
+      "",
+      "a",
+      "a.b",
+      "ab",
+      "a.",
+      "a..",
+      ".",
+      "..*",
+      "a.*",
+      "*",
+      "a.b.c",
+      "b",
+      "á",
+      "á.x",
+      "a.b.*",
+      ".*"
+    ],
+    "scope_result_rows": [
+      "1000000000000000",
+      "0100000000000000",
+      "0010000000000000",
+      "0001000000000000",
+      "0000100000000000",
+      "0000010000000000",
+      "0000001000000000",
+      "0000001100000000",
+      "0110110010100010",
+      "1111111111111111",
+      "0000000000100000",
+      "0000000000010000",
+      "0000000000001000",
+      "0000000000000100",
+      "0010000000100010",
+      "0000000000000001"
+    ],
+    "scope_truth_cells": 256
+  },
+  "reviewed": [
+    {
+      "sha256": "0088ea4e2b64d8e915c026a0968b52fda54ef1d3156adaf02e9a3b4fe9f99600",
+      "files": [
+        {
+          "ast_nodes": 143,
+          "blob": "7b0c314f612219cd0f14b541e55f7f7d1b0b0504",
+          "end": 45,
+          "paths": [
+            "omega_engine/crates_rs/tests/omega_operad_theory/generate_ddc_parity.py"
+          ],
+          "qualname": "_build_synthetic_tape",
+          "repo": "anomalon",
+          "start": 25,
+          "statements": 9,
+          "path": "omega_engine/crates_rs/tests/omega_operad_theory/generate_ddc_parity.py",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "source_sha256": "18044c8089d2523fbc997c5484624495df852f09a35fce0c552fbdd2e89a67a2"
+        },
+        {
+          "ast_nodes": 143,
+          "blob": "affcc225164ce68abe830c91ee4541a94d12315d",
+          "end": 55,
+          "paths": [
+            "operads/skill_operad/tests/test_contractive_bout_operad.py"
+          ],
+          "qualname": "_build_hash_chained_ddc_tape",
+          "repo": "proposal_fidelity_protocol_pfp",
+          "start": 34,
+          "statements": 9,
+          "path": "operads/skill_operad/tests/test_contractive_bout_operad.py",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "source_sha256": "2dd967fecdbe71ef86f648c727f15a79deee1c87737f93de3f2afe36c937ded7"
+        }
+      ],
+      "definition_line_diff": {
+        "added": 2,
+        "removed": 1
+      }
+    },
+    {
+      "sha256": "3c4483a9fbd95bcd9c19ac76bcd0d01e0da95ba7ec1616c1224a7b2912bda167",
+      "files": [
+        {
+          "ast_nodes": 126,
+          "blob": "91fad79d53e70ef87fcffd106882bb2ec8adce74",
+          "end": 130,
+          "paths": [
+            "omega_engine_pfp/domain/bounded_contexts/symbol_game/routing/score.py"
+          ],
+          "qualname": "paired_promotion_rescore",
+          "repo": "anomalon",
+          "start": 115,
+          "statements": 7,
+          "path": "omega_engine_pfp/domain/bounded_contexts/symbol_game/routing/score.py",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "source_sha256": "6c928c6656ca8443fa9d8b6732cd802209244708795deff2570f831cef11dcda"
+        },
+        {
+          "ast_nodes": 126,
+          "blob": "2b674e9c5321cd6405035146927c78e9b47accfa",
+          "end": 204,
+          "paths": [
+            "pfp/domain/aggregates/learning_policy.py"
+          ],
+          "qualname": "_paired_promotion_rescore",
+          "repo": "proposal_fidelity_protocol_pfp",
+          "start": 190,
+          "statements": 7,
+          "path": "pfp/domain/aggregates/learning_policy.py",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "source_sha256": "74d17dc28832bc7f7e94504d11c155b2c2bc0543f22984f70375b87f569b268d"
+        }
+      ],
+      "definition_line_diff": {
+        "added": 1,
+        "removed": 2
+      }
+    },
+    {
+      "sha256": "5d29c4f7e76b920f6f7c3110c1406fec430edc34afdedefd375fc3d501f334aa",
+      "files": [
+        {
+          "ast_nodes": 187,
+          "blob": "ebbc8ae0009865697875bf6698761b8d3cb0ca02",
+          "end": 109,
+          "paths": [
+            "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/ci/check_parked_audit.py"
+          ],
+          "qualname": "_strip_comments",
+          "repo": "proposal_fidelity_protocol_pfp",
+          "start": 75,
+          "statements": 28,
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/ci/check_parked_audit.py",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "source_sha256": "a232d688af4bff57b99cff079d894667e06001fa781aebd481b7b7ba6a4b62bf"
+        },
+        {
+          "ast_nodes": 187,
+          "blob": "c68af6ae0ca3d25a57f122c487ba2592facfdd18",
+          "end": 104,
+          "paths": [
+            "research/limit_and_observer/verify_lean.py"
+          ],
+          "qualname": "strip_lean_comments",
+          "repo": "19L57G1",
+          "start": 66,
+          "statements": 28,
+          "path": "research/limit_and_observer/verify_lean.py",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "source_sha256": "3cd15fad71f88b7d423189fc346a19cea709f9c06ff1edc6622d50631d9e2399"
+        }
+      ],
+      "definition_line_diff": {
+        "added": 8,
+        "removed": 4
+      }
+    },
+    {
+      "sha256": "7db2ad1cc44cbd439ba92410ef7e14e11fd7ad5d5deed7b016ef7d8524cbc9f2",
+      "files": [
+        {
+          "ast_nodes": 213,
+          "blob": "595f39888475c90057def705db4b4ff9f6620fca",
+          "end": 186,
+          "paths": [
+            "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/cochain.py"
+          ],
+          "qualname": "Complex.spanning_forest",
+          "repo": "anomalon",
+          "start": 166,
+          "statements": 19,
+          "path": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "source_sha256": "b1feb7dac81a2db402f8e3aa1dcbb79b27f6e50099e1bf08c452ef5c7e0a39ee"
+        },
+        {
+          "ast_nodes": 213,
+          "blob": "f46a6cd74f7967d8ba6f24997447d756b80c02f4",
+          "end": 202,
+          "paths": [
+            "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/residual_projection.py"
+          ],
+          "qualname": "GraphResidualProjector._spanning_forest",
+          "repo": "omega_codex",
+          "start": 183,
+          "statements": 19,
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/residual_projection.py",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "source_sha256": "2b5cfed1a5e1d57d7bde70469be650a6bec2fcbfe9aebe814252d9c5d8de88ec"
+        }
+      ],
+      "definition_line_diff": {
+        "added": 1,
+        "removed": 2
+      }
+    },
+    {
+      "sha256": "90e895268caf6e6dd2e6722e0709365f6e6552e3bec26cc13166504e37176f6c",
+      "files": [
+        {
+          "ast_nodes": 72,
+          "blob": "63e9f05fe636cbf6817fc9f24ea893b4a611a3ce",
+          "end": 29,
+          "paths": [
+            "omega_engine_operating_system/adapters/prompt_civ/domain.py"
+          ],
+          "qualname": "scope_covers",
+          "repo": "anomalon",
+          "start": 22,
+          "statements": 6,
+          "path": "omega_engine_operating_system/adapters/prompt_civ/domain.py",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "source_sha256": "f96d2241ee8fdaa3206df92a0023977e8f4efbaa9fd75185c764fb7eb725cb08"
+        },
+        {
+          "ast_nodes": 72,
+          "blob": "c1d29b01d70db655c6ed7a90e5b11cf4fe3cd4b6",
+          "end": 29,
+          "paths": [
+            "pciv/domain/society.py"
+          ],
+          "qualname": "_scope_covers",
+          "repo": "proposal_fidelity_protocol_pfp",
+          "start": 23,
+          "statements": 6,
+          "path": "pciv/domain/society.py",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "source_sha256": "d8bf5550794a29d93d2a97b55af6d7e6d23b107cd362333bc127d70615d0c962"
+        }
+      ],
+      "definition_line_diff": {
+        "added": 1,
+        "removed": 2
+      }
+    },
+    {
+      "sha256": "b6beb0309e451687fc91071df861e266a11b0bf0c6bc4bbcd874b8cd8d6570c7",
+      "files": [
+        {
+          "ast_nodes": 144,
+          "blob": "f0c8c0373fd62bfc10f7fc97efc1d1664b67adaf",
+          "end": 326,
+          "paths": [
+            "omega_engine_woland/infrastructure/typed_operad.py"
+          ],
+          "qualname": "TypedWolandOperad._margarita",
+          "repo": "anomalon",
+          "start": 316,
+          "statements": 8,
+          "path": "omega_engine_woland/infrastructure/typed_operad.py",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "source_sha256": "85917acfce2785ef2c0903c7be3d352746ddb2541918af44db5981c2809bdce7"
+        },
+        {
+          "ast_nodes": 144,
+          "blob": "50afab3424ed4c18e57deff4e9b0cfff668fa78e",
+          "end": 326,
+          "paths": [
+            "ops/adversary/infrastructure/typed_operad.py"
+          ],
+          "qualname": "TypedAdversaryOperad._primal_dual",
+          "repo": "proposal_fidelity_protocol_pfp",
+          "start": 316,
+          "statements": 8,
+          "path": "ops/adversary/infrastructure/typed_operad.py",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "source_sha256": "292cefc54aa21d20428f9617a028519d9e0bf49221ff897aee714f4f25a15208"
+        }
+      ],
+      "definition_line_diff": {
+        "added": 1,
+        "removed": 1
+      }
+    },
+    {
+      "sha256": "c234558aaa04dcfdf3d94e1351d34d358e24f269d44bd3d8702f6b52184751f3",
+      "files": [
+        {
+          "ast_nodes": 83,
+          "blob": "f0c8c0373fd62bfc10f7fc97efc1d1664b67adaf",
+          "end": 255,
+          "paths": [
+            "omega_engine_woland/infrastructure/typed_operad.py"
+          ],
+          "qualname": "TypedWolandOperad._hella",
+          "repo": "anomalon",
+          "start": 248,
+          "statements": 6,
+          "path": "omega_engine_woland/infrastructure/typed_operad.py",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "source_sha256": "85917acfce2785ef2c0903c7be3d352746ddb2541918af44db5981c2809bdce7"
+        },
+        {
+          "ast_nodes": 83,
+          "blob": "50afab3424ed4c18e57deff4e9b0cfff668fa78e",
+          "end": 255,
+          "paths": [
+            "ops/adversary/infrastructure/typed_operad.py"
+          ],
+          "qualname": "TypedAdversaryOperad._syntax_prefilter",
+          "repo": "proposal_fidelity_protocol_pfp",
+          "start": 248,
+          "statements": 6,
+          "path": "ops/adversary/infrastructure/typed_operad.py",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "source_sha256": "292cefc54aa21d20428f9617a028519d9e0bf49221ff897aee714f4f25a15208"
+        }
+      ],
+      "definition_line_diff": {
+        "added": 1,
+        "removed": 1
+      }
+    },
+    {
+      "sha256": "d1da58e4ab37337d32da87a6676d4e8f6f8e40e7d65ce67ef240258c04af98a5",
+      "files": [
+        {
+          "ast_nodes": 129,
+          "blob": "343290d82a7fcda91f3ff85751af7af99f9a0359",
+          "end": 314,
+          "paths": [
+            "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/original/code/derivation/engine.py",
+            "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g04/original/code/derivation/engine.py",
+            "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g07/pinned_python/code/derivation/engine.py"
+          ],
+          "qualname": "delta_json_items",
+          "repo": "proposal_fidelity_protocol_pfp",
+          "start": 301,
+          "statements": 10,
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/original/code/derivation/engine.py",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "source_sha256": "23803a3dcce2adf0dee623caba33791d41a25d2da3fdfd226da3cad2ee140b5e"
+        },
+        {
+          "ast_nodes": 129,
+          "blob": "0a7b7cad8eddd1e19c32d0edbe0b2e330a3e3ef0",
+          "end": 843,
+          "paths": [
+            "research/identification_dual/dual.py"
+          ],
+          "qualname": "delta_json",
+          "repo": "19L57G1",
+          "start": 832,
+          "statements": 10,
+          "path": "research/identification_dual/dual.py",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "source_sha256": "17c6d723fa32212530d59a209b66e6fa9c82761c74a2e5b7ed5eb8f30ebad95b"
+        }
+      ],
+      "definition_line_diff": {
+        "added": 2,
+        "removed": 4
+      }
+    }
+  ],
+  "inventory_additions": [
+    {
+      "concept": "Synthetic DDC tape fixture",
+      "paths": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/tests/omega_operad_theory/generate_ddc_parity.py",
+          "line": 25,
+          "function": "_build_synthetic_tape",
+          "blob": "7b0c314f612219cd0f14b541e55f7f7d1b0b0504"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "operads/skill_operad/tests/test_contractive_bout_operad.py",
+          "line": 34,
+          "function": "_build_hash_chained_ddc_tape",
+          "blob": "affcc225164ce68abe830c91ee4541a94d12315d"
+        }
+      ],
+      "relationship": "matching Python definition in distinct source blobs",
+      "classification": "measured",
+      "evidence_tag": "ran",
+      "drift": {
+        "normalized_syntax_sha256": "0088ea4e2b64d8e915c026a0968b52fda54ef1d3156adaf02e9a3b4fe9f99600",
+        "source_lines": [
+          21,
+          22
+        ],
+        "right_minus_left_line_diff": {
+          "added": 2,
+          "removed": 1
+        }
+      },
+      "proposed_owner": "proposal_fidelity_protocol_pfp",
+      "export_policy": "The two helper bodies serialize the ordered payload, extend the tape digest chain and record the resulting steps. PFP holds the operad test fixture. Treat the Anomalon parity fixture as an export candidate once its complete fixture set and wire format agree.",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+      "limit": "The matched declaration retains references to its own module, receiver and runtime dependencies."
+    },
+    {
+      "concept": "Paired promotion rescore",
+      "paths": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_pfp/domain/bounded_contexts/symbol_game/routing/score.py",
+          "line": 115,
+          "function": "paired_promotion_rescore",
+          "blob": "91fad79d53e70ef87fcffd106882bb2ec8adce74"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "pfp/domain/aggregates/learning_policy.py",
+          "line": 190,
+          "function": "_paired_promotion_rescore",
+          "blob": "2b674e9c5321cd6405035146927c78e9b47accfa"
+        }
+      ],
+      "relationship": "matching Python definition in distinct source blobs",
+      "classification": "measured",
+      "evidence_tag": "ran",
+      "drift": {
+        "normalized_syntax_sha256": "3c4483a9fbd95bcd9c19ac76bcd0d01e0da95ba7ec1616c1224a7b2912bda167",
+        "source_lines": [
+          16,
+          15
+        ],
+        "right_minus_left_line_diff": {
+          "added": 1,
+          "removed": 2
+        }
+      },
+      "proposed_owner": "proposal_fidelity_protocol_pfp",
+      "export_policy": "Both definitions evaluate baseline, proposed, proposed and baseline before comparing the two results for each policy. PFP owns the comparison rule. Preserve the deployed Anomalon scorer and validate its evaluate_policy binding before an export.",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+      "limit": "The matched declaration retains references to its own module, receiver and runtime dependencies."
+    },
+    {
+      "concept": "Lean comment scanner",
+      "paths": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/ci/check_parked_audit.py",
+          "line": 75,
+          "function": "_strip_comments",
+          "blob": "ebbc8ae0009865697875bf6698761b8d3cb0ca02"
+        },
+        {
+          "repo": "19L57G1",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/limit_and_observer/verify_lean.py",
+          "line": 66,
+          "function": "strip_lean_comments",
+          "blob": "c68af6ae0ca3d25a57f122c487ba2592facfdd18"
+        }
+      ],
+      "relationship": "matching Python definition in distinct source blobs",
+      "classification": "measured",
+      "evidence_tag": "ran",
+      "drift": {
+        "normalized_syntax_sha256": "5d29c4f7e76b920f6f7c3110c1406fec430edc34afdedefd375fc3d501f334aa",
+        "source_lines": [
+          35,
+          39
+        ],
+        "right_minus_left_line_diff": {
+          "added": 8,
+          "removed": 4
+        }
+      },
+      "proposed_owner": "19L57G1",
+      "export_policy": "Both implementations blank nested comments while retaining line structure. The 19L57G1 docstring cites the earlier parked audit. Genesis owns the verification convention. Preserve the PFP paper's captured original source as archival evidence.",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+      "limit": "The matched declaration retains references to its own module, receiver and runtime dependencies."
+    },
+    {
+      "concept": "DDC breadth-first spanning forest",
+      "paths": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "line": 166,
+          "function": "Complex.spanning_forest",
+          "blob": "595f39888475c90057def705db4b4ff9f6620fca"
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/residual_projection.py",
+          "line": 183,
+          "function": "GraphResidualProjector._spanning_forest",
+          "blob": "f46a6cd74f7967d8ba6f24997447d756b80c02f4"
+        }
+      ],
+      "relationship": "matching Python definition in distinct source blobs",
+      "classification": "measured",
+      "evidence_tag": "ran",
+      "drift": {
+        "normalized_syntax_sha256": "7db2ad1cc44cbd439ba92410ef7e14e11fd7ad5d5deed7b016ef7d8524cbc9f2",
+        "source_lines": [
+          21,
+          20
+        ],
+        "right_minus_left_line_diff": {
+          "added": 1,
+          "removed": 2
+        }
+      },
+      "proposed_owner": "omega_codex",
+      "export_policy": "These archive methods traverse an ordered undirected edge list from each unvisited vertex and return sorted tree-edge indices. The mathematical archive belongs to Omega Codex. Keep the Anomalon paper reference tied to its source edition. Constructor assumptions and complete consumers require their own check.",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+      "limit": "The matched declaration retains references to its own module, receiver and runtime dependencies."
+    },
+    {
+      "concept": "PCIV taxonomy scope coverage",
+      "paths": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_operating_system/adapters/prompt_civ/domain.py",
+          "line": 22,
+          "function": "scope_covers",
+          "blob": "63e9f05fe636cbf6817fc9f24ea893b4a611a3ce"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "pciv/domain/society.py",
+          "line": 23,
+          "function": "_scope_covers",
+          "blob": "c1d29b01d70db655c6ed7a90e5b11cf4fe3cd4b6"
+        }
+      ],
+      "relationship": "matching Python definition in distinct source blobs",
+      "classification": "measured",
+      "evidence_tag": "ran",
+      "drift": {
+        "normalized_syntax_sha256": "90e895268caf6e6dd2e6722e0709365f6e6552e3bec26cc13166504e37176f6c",
+        "source_lines": [
+          8,
+          7
+        ],
+        "right_minus_left_line_diff": {
+          "added": 1,
+          "removed": 2
+        }
+      },
+      "proposed_owner": "proposal_fidelity_protocol_pfp",
+      "export_policy": "Both predicates implement exact equality, a universal wildcard, and a dotted subtree match. PFP owns the taxonomy rule. Anomalon uses that predicate in its read-scope adapter, with separate placement checks. Both extracted functions agree with an independent Rust ancestry walk on the declared test matrix.",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+      "limit": "The matched declaration retains references to its own module, receiver and runtime dependencies."
+    },
+    {
+      "concept": "Typed operad exact duality binding",
+      "paths": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/typed_operad.py",
+          "line": 316,
+          "function": "TypedWolandOperad._margarita",
+          "blob": "f0c8c0373fd62bfc10f7fc97efc1d1664b67adaf"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "ops/adversary/infrastructure/typed_operad.py",
+          "line": 316,
+          "function": "TypedAdversaryOperad._primal_dual",
+          "blob": "50afab3424ed4c18e57deff4e9b0cfff668fa78e"
+        }
+      ],
+      "relationship": "matching Python definition in distinct source blobs",
+      "classification": "measured",
+      "evidence_tag": "ran",
+      "drift": {
+        "normalized_syntax_sha256": "b6beb0309e451687fc91071df861e266a11b0bf0c6bc4bbcd874b8cd8d6570c7",
+        "source_lines": [
+          11,
+          11
+        ],
+        "right_minus_left_line_diff": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "proposed_owner": "anomalon",
+      "export_policy": "Both methods compare the primal digest and dimension, then dispatch to an exact verifier and build a receipt. Anomalon owns that deployed adapter. PFP owns the mathematical input and receipt contract. Resolve the imported contract and invoked verifier before generating an export.",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+      "limit": "The matched declaration retains references to its own module, receiver and runtime dependencies."
+    },
+    {
+      "concept": "Typed operad syntax prefilter",
+      "paths": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_woland/infrastructure/typed_operad.py",
+          "line": 248,
+          "function": "TypedWolandOperad._hella",
+          "blob": "f0c8c0373fd62bfc10f7fc97efc1d1664b67adaf"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "ops/adversary/infrastructure/typed_operad.py",
+          "line": 248,
+          "function": "TypedAdversaryOperad._syntax_prefilter",
+          "blob": "50afab3424ed4c18e57deff4e9b0cfff668fa78e"
+        }
+      ],
+      "relationship": "matching Python definition in distinct source blobs",
+      "classification": "measured",
+      "evidence_tag": "ran",
+      "drift": {
+        "normalized_syntax_sha256": "c234558aaa04dcfdf3d94e1351d34d358e24f269d44bd3d8702f6b52184751f3",
+        "source_lines": [
+          8,
+          8
+        ],
+        "right_minus_left_line_diff": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "proposed_owner": "anomalon",
+      "export_policy": "Both prefilters decode a UTF-8 object, enforce the selected schema and bind the resulting payload digest. Anomalon owns the deployed adapter and PFP owns the packet contract. The imported validator and digest bindings require a cross-repository check.",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+      "limit": "The matched declaration retains references to its own module, receiver and runtime dependencies."
+    },
+    {
+      "concept": "Genesis delta serialization",
+      "paths": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/original/code/derivation/engine.py",
+          "line": 301,
+          "function": "delta_json_items",
+          "blob": "343290d82a7fcda91f3ff85751af7af99f9a0359"
+        },
+        {
+          "repo": "19L57G1",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/identification_dual/dual.py",
+          "line": 832,
+          "function": "delta_json",
+          "blob": "0a7b7cad8eddd1e19c32d0edbe0b2e330a3e3ef0"
+        }
+      ],
+      "relationship": "matching Python definition in distinct source blobs",
+      "classification": "measured",
+      "evidence_tag": "ran",
+      "drift": {
+        "normalized_syntax_sha256": "d1da58e4ab37337d32da87a6676d4e8f6f8e40e7d65ce67ef240258c04af98a5",
+        "source_lines": [
+          14,
+          12
+        ],
+        "right_minus_left_line_diff": {
+          "added": 2,
+          "removed": 4
+        }
+      },
+      "proposed_owner": "19L57G1",
+      "export_policy": "The same normalized definition serializes new datum, form and rule records. Genesis owns the historical delta format. Preserve the original derivation snapshot in the PFP paper and treat the later Genesis research consumer as its own context.",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+      "limit": "The matched declaration retains references to its own module, receiver and runtime dependencies."
+    }
+  ],
+  "prior_inventory_digest_readback": {
+    "registered_uncompressed_sha256": "31df7ff403f311e5bb2172ea0637596e5f81a12fc1b152ec44adb1919e3fa26c",
+    "actual_uncompressed_sha256": "e53e626de0a584d6d9e02042ddaefbcf5f1ac80fa37133917298995ea851f65a",
+    "compressed_sha256": "acaa8b17e4abf54442946ca48ea0121d5e714c0bb65c92c05bfa0b961f93eaae"
+  },
+  "index": {
+    "path": "evidence/python_definition_matches/candidates.json.gz",
+    "sha256": "65c94ef5e4f802ddf76278691ac8474e20ed7bd91bbf106459ba6616621a9329",
+    "uncompressed_sha256": "25ff3e9406acc087a180fca2493379382102c2f6c42aeba70bc5ff7283246e9c"
+  }
+}

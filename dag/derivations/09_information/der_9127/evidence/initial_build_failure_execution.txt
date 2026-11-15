@@ -1,0 +1,86 @@
+✖ [9/9] Building WitnessedDifference.SingleCrossing (6.6s)
+trace: .> LEAN_PATH=C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean c:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin\lean.exe C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\lean4\WitnessedDifference\SingleCrossing.lean -o C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\SingleCrossing.olean -i C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\SingleCrossing.ilean -c C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\SingleCrossing.c --setup C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\SingleCrossing.setup.json --json
+error: lean4/WitnessedDifference/SingleCrossing.lean:36:37: Ambiguous term
+  lt_of_le_of_lt
+Possible interpretations:
+  Preorder.lt_of_le_of_lt hx hxc : lo < c
+  
+error: build failed
+  Std.lt_of_le_of_lt hx hxc : lo < c
+error: lean4/WitnessedDifference/SingleCrossing.lean:36:61: Ambiguous term
+  lt_of_lt_of_le
+Possible interpretations:
+  Preorder.lt_of_lt_of_le hcy hy : c < hi
+  
+  Std.lt_of_lt_of_le hcy hy : c < hi
+error: lean4/WitnessedDifference/SingleCrossing.lean:44:21: Ambiguous term
+  lt_of_le_of_lt
+Possible interpretations:
+  Preorder.lt_of_le_of_lt hx hxc : lo < c
+  
+  Std.lt_of_le_of_lt hx hxc : lo < c
+error: lean4/WitnessedDifference/SingleCrossing.lean:44:45: Ambiguous term
+  lt_of_lt_of_le
+Possible interpretations:
+  Preorder.lt_of_lt_of_le hcy hy : c < star
+  
+  Std.lt_of_lt_of_le hcy hy : c < star
+error: lean4/WitnessedDifference/SingleCrossing.lean:54:21: Ambiguous term
+  lt_of_le_of_lt
+Possible interpretations:
+  Preorder.lt_of_le_of_lt hx hxc : star < c
+  
+  Std.lt_of_le_of_lt hx hxc : star < c
+error: lean4/WitnessedDifference/SingleCrossing.lean:54:45: Ambiguous term
+  lt_of_lt_of_le
+Possible interpretations:
+  Preorder.lt_of_lt_of_le hcy hy : c < hi
+  
+  Std.lt_of_lt_of_le hcy hy : c < hi
+error: lean4/WitnessedDifference/SingleCrossing.lean:59:8: Unknown identifier `sub_neg_iff.mp`
+error: lean4/WitnessedDifference/SingleCrossing.lean:88:10: Ambiguous term
+  le_of_lt
+Possible interpretations:
+  Preorder.le_of_lt (strict_maximum hm hd hs hlo hhi hx hy he) : f x ≤ f star
+  
+  Std.le_of_lt (strict_maximum hm hd hs hlo hhi hx hy he) : f x ≤ f star
+error: lean4/WitnessedDifference/SingleCrossing.lean:170:6: Ambiguous term
+  lt_trans
+Possible interpretations:
+  Preorder.lt_trans (add_lt_right x hx) ?m.64 : x + x < mid + mid
+  
+  Std.lt_trans (add_lt_right x hx) ?m.62 : x + x < mid + mid
+error: lean4/WitnessedDifference/SingleCrossing.lean:177:6: Ambiguous term
+  lt_trans
+Possible interpretations:
+  Preorder.lt_trans (add_lt_right mid hx) ?m.147 : mid + mid < x + x
+  
+  Std.lt_trans (add_lt_right mid hx) ?m.145 : mid + mid < x + x
+error: lean4/WitnessedDifference/SingleCrossing.lean:181:10: Unknown identifier `sub_neg_iff.mpr`
+error: lean4/WitnessedDifference/SingleCrossing.lean:186:26: Ambiguous term
+  le_of_lt
+Possible interpretations:
+  Preorder.le_of_lt mid_interior.left : 0 ≤ mid
+  
+  Std.le_of_lt mid_interior.left : 0 ≤ mid
+error: lean4/WitnessedDifference/SingleCrossing.lean:186:52: Ambiguous term
+  le_of_lt
+Possible interpretations:
+  Preorder.le_of_lt mid_interior.right : mid ≤ 1
+  
+  Std.le_of_lt mid_interior.right : mid ≤ 1
+error: lean4/WitnessedDifference/SingleCrossing.lean:191:26: Ambiguous term
+  le_of_lt
+Possible interpretations:
+  Preorder.le_of_lt mid_interior.left : 0 ≤ mid
+  
+  Std.le_of_lt mid_interior.left : 0 ≤ mid
+error: lean4/WitnessedDifference/SingleCrossing.lean:191:52: Ambiguous term
+  le_of_lt
+Possible interpretations:
+  Preorder.le_of_lt mid_interior.right : mid ≤ 1
+  
+  Std.le_of_lt mid_interior.right : mid ≤ 1
+error: Lean exited with code 1
+Some required targets logged failures:
+- WitnessedDifference.SingleCrossing

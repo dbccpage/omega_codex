@@ -1,0 +1,12 @@
+✖ [9/9] Building WitnessedDifference.SingleCrossing (1.9s)
+trace: .> LEAN_PATH=C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean c:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin\lean.exe C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\lean4\WitnessedDifference\SingleCrossing.lean -o C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\SingleCrossing.olean -i C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\SingleCrossing.ilean -c C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\SingleCrossing.c --setup C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\SingleCrossing.setup.json --json
+error: lean4/WitnessedDifference/SingleCrossing.lean:43:64: Unknown identifier `Preorder.le_trans`
+error: lean4/WitnessedDifference/SingleCrossing.lean:53:57: Unknown identifier `Preorder.le_trans`
+error: build failed
+error: lean4/WitnessedDifference/SingleCrossing.lean:69:55: Unknown identifier `Preorder.le_refl`
+error: lean4/WitnessedDifference/SingleCrossing.lean:70:41: Unknown identifier `Preorder.le_refl`
+error: lean4/WitnessedDifference/SingleCrossing.lean:89:15: Unknown identifier `Preorder.le_refl`
+error: lean4/WitnessedDifference/SingleCrossing.lean:184:15: Unknown identifier `neg_lt_zero_iff.mpr`
+error: Lean exited with code 1
+Some required targets logged failures:
+- WitnessedDifference.SingleCrossing
