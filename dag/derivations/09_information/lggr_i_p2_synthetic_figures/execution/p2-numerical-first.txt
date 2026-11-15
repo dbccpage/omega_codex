@@ -1,0 +1,14 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 4.16s
+     Running tests\test_lggr_synthetic_figures.rs (code\rust\target\debug\deps\test_lggr_synthetic_figures-edf2075307dddd86.exe)
+
+running 4 tests
+test fixture_invariants_and_negative_boundaries ... ok
+P2 keys=106 numbers=33305 exact_atoms=61 bit_differences=0 max_abs=0e0
+test all_original_tables_and_model_arrays ... ok
+test reference_custody_and_coverage_fail_closed ... ok
+semantic output controls rejected=106
+test each_output_rejects_a_semantic_change ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.17s
+

@@ -2283,6 +2283,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9128 · LGGR F4: common support, hard veto and conditional Gibbs normalization](atlas_claim_ledger.md#der-9128) | DERIVED | Outside models and analysis | Yes |
 | [OWE-205 · LGGR F4: real exponential realization of the Gibbs weight](atlas_claim_ledger.md#owe-205) | OWED | Outside models and analysis | Yes |
 | [DER-9129 · LGGR F5 companion: hard conjunction and weighted-vote error tradeoff](atlas_claim_ledger.md#der-9129) | DERIVED | Outside models and analysis | Yes |
+| [DER-9130 · LGGR I P2: synthetic figure and notebook reproduction with preserved originals](atlas_claim_ledger.md#der-9130) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2421,3 +2422,7 @@ analysis compatibility remain open.
 ## LGGR Volume I P1 instrumentation assessment
 
 P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_review/lggr_volume_i_p1/assessment.md) reuses the existing F1 protocol and current finite count proofs, records all eight missing evidence/Rust-check pairs, and distinguishes supplied Boolean verdicts from a justified benchmark evaluator split. No named P1 Lean theorem, benchmark adapter or performed experiment is imported. Published papers and deletion eligibility remain unchanged.
+
+## LGGR Volume I P2 synthetic figures
+
+[DER-9130](atlas_claim_ledger.md#der-9130) reproduces all four publication panels and eight notebook producers, with 37 code-cell mappings, exact source comparison, 15 reused Lean proofs and nine Rust SVG exports. It remains finite synthetic computation; the original paper, notebooks and figures are preserved. [Derivation and boundaries](../dag/derivations/09_information/der_9130_lggr_i_p2_synthetic_figures.md).

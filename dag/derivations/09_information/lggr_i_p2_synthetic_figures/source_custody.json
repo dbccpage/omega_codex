@@ -1,0 +1,179 @@
+{
+  "schema": "omega_codex.lggr_p2_source_custody/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "files": [
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "bytes": 48315,
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/generate_figures.py",
+      "bytes": 10588,
+      "sha256": "4f2592e670e885397d80a8917e8563d549f845b47138ac974153a3e59bd2ed2b"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/epk_nb.py",
+      "bytes": 1488,
+      "sha256": "ece39d6bb190b7059816708f43dc149899ed01a566a9a4eae4ec61ef8955853c"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "bytes": 5307,
+      "sha256": "499af69cc96c68d24c22568598a9bdf5944573dce0edcceda2e2eee5b50d27c8"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "bytes": 19922,
+      "sha256": "c2339432c14d82cea49ad161325143c6917319a8df6246fa6eb0f64ad87ff78f"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+      "bytes": 19461,
+      "sha256": "f0c00888b6c4ba841bcc08b001b33363a1e379e287d605345ae10322eca7333f"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "bytes": 21078,
+      "sha256": "8abbca22c45159c213d0554cbe5885a1e0e6e019c27f808a294aee6fd8fdabd3"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "bytes": 20212,
+      "sha256": "456495a7b97f491646767a65c814a79c909a982e50125ccf2840906a93119023"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "bytes": 18785,
+      "sha256": "5c778627850c29fce7e7052c19b59eb696c85d45d7f887088829ac38d476a3ed"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "bytes": 5906,
+      "sha256": "d7104af6c55bae4eaee3158a308d90392dfda35ca2045e9345daf9834ecd5a02"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "bytes": 12578,
+      "sha256": "7ab01a155b15552c6ee2d955452efe39c8db671de43ac9d5345e608054cc3bf8"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
+      "bytes": 55477,
+      "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
+      "bytes": 647458,
+      "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
+      "bytes": 55477,
+      "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
+      "bytes": 647458,
+      "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/original_arrays.bin",
+      "bytes": 286024,
+      "sha256": "303e5a7bf33f59f86596805b74c9b621d013e9da48aa2f2667c7695988c4605c"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/original_execution.json",
+      "bytes": 201970,
+      "sha256": "1cea863cb3d8696a04033d1237349d63d580e725c012405a9ace3d1692735674"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_00_how_to_read_this_series_0.svg",
+      "bytes": 27437,
+      "sha256": "98f5daf25543c7a4214a587be5ed63862c1feaa4ad7bf582245fe6207fcd27ae"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_01_the_five_trace_phone_test_0.svg",
+      "bytes": 53673,
+      "sha256": "4f37120b04d21e3b76cb45902413913519e58fdfdbb77a2405ddc50d41e07ca0"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_02_the_evaluator_defect_trichotomy_0.svg",
+      "bytes": 154745,
+      "sha256": "4795cc28498ecc4fbe8c5a4ed0972f67f340d1a8a0ec2d68551fd34804409258"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_03_boundary_slices_and_composition_0.svg",
+      "bytes": 48435,
+      "sha256": "ade2ed84d40a1fc7d5aebe78e2748e9d0e8239148b1b20b6454a9e9cecafaed0"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_04_why_green_evaluators_can_lie_0.svg",
+      "bytes": 58061,
+      "sha256": "f71f21cf6149a2773cc39af6284275f47c06e2ecaf2486bcdaede0ddeacabbf2"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_05_cancellation_and_poe_vs_moe_0.svg",
+      "bytes": 97782,
+      "sha256": "ce55d7ecac7adf8376622dbb4ee0790674fafc2a8e7c96d735c76daa4c5660a8"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_06_reviewer_reference_verification_0.svg",
+      "bytes": 24778,
+      "sha256": "98e1838a63389f32b6e0181f2f0eece6feb7d927d1f6debc068b1bb1d9c29b3f"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_07_llm_and_agentic_pipelines_0.svg",
+      "bytes": 37378,
+      "sha256": "2c1357bfbae7bf1182cc76f5ae11fccb00219c8e88798173c0ff36cac735c510"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/reference_publication.svg",
+      "bytes": 194409,
+      "sha256": "11f82f0fec8a1b175f2037a1e15f9c15de535cddce312a4ef1c91f53cde326de"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/publication_replay/figure_1_lggr_diagnostics.pdf",
+      "bytes": 55731,
+      "sha256": "88db6c5a29385d045856856f54b9a857c90cc643f4a638ce0304efdb04c18cb7"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/publication_replay/figure_1_lggr_diagnostics.png",
+      "bytes": 647458,
+      "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/publication_replay/figure_lggr_phase_boundary.pdf",
+      "bytes": 55731,
+      "sha256": "88db6c5a29385d045856856f54b9a857c90cc643f4a638ce0304efdb04c18cb7"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/publication_replay/figure_lggr_phase_boundary.png",
+      "bytes": 647458,
+      "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a"
+    }
+  ],
+  "source_execution": {
+    "driver_sha256": "cb32939701cdf1100fc9690bc396e3979a1e88decc14535ce3b7d9b65e78eda3",
+    "driver_scope": "Read-only instrumentation of unchanged original generator and notebook cells. stdout, final namespaces and plotted artist inputs captured. Additional SVG rendering failures are retained separately.",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.4.2",
+    "matplotlib": "3.10.8",
+    "pandas": "2.3.3",
+    "headless": true,
+    "code_cells": 37,
+    "all_code_cells_passed": true,
+    "figures_rendered": 9,
+    "render_errors": [],
+    "new_active_implementation": "Rust only; no Python runtime required to verify or regenerate the imported figures/data."
+  },
+  "publication_replay": {
+    "png_matches_published_bytes": true,
+    "pdf_matches_published_bytes": false,
+    "pdf_original_sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838",
+    "pdf_replay_sha256": "88db6c5a29385d045856856f54b9a857c90cc643f4a638ce0304efdb04c18cb7",
+    "difference": "The PDF content stream and file size differ; no byte-equivalence claim. Original PDF is preserved unchanged. The original publication PNG replay is byte-identical.",
+    "original_aliases_unchanged": true
+  },
+  "lggr_deletion_eligible": false
+}

@@ -1,0 +1,176 @@
+{
+  "schema": "omega_codex.lggr_p2_execution_manifest/1",
+  "records": [
+    {
+      "path": "compressed_log_manifest.json",
+      "bytes": 1107,
+      "sha256": "600c0bccb0a73b94ffdce92c1fc030bbfc691f3ebc1b4e0ae4765fec33a7d2c3"
+    },
+    {
+      "path": "p2-capture-first.txt",
+      "bytes": 139,
+      "sha256": "de5518a953bac2580126a2cd3658058a8ba751c14210e1d2c87afb9339fea6f3"
+    },
+    {
+      "path": "p2-complete-check-first.txt",
+      "bytes": 19237,
+      "sha256": "f046633522cffc8c21557ca1eab1b64762ef2403e573f94dfb9228daf25f2fbd"
+    },
+    {
+      "path": "p2-complete-check-fourth.txt",
+      "bytes": 19361,
+      "sha256": "9e55d6e9bd106bc65dbbdb978acd448ae223ecb2fb0b22a3728144877998392b"
+    },
+    {
+      "path": "p2-complete-check-second.txt",
+      "bytes": 19301,
+      "sha256": "634ac3069572e7a4a6a6f8a432f2a1c72ce0cc9081269b9c7f21426f8bce49a4"
+    },
+    {
+      "path": "p2-complete-check-third.txt.gz",
+      "bytes": 100035,
+      "sha256": "218909bebb37360691f5b4530a4a083db0edc5e29b652db7db7aa9e3d5ac9581"
+    },
+    {
+      "path": "p2-gate-atlas-generate-first.txt",
+      "bytes": 1488,
+      "sha256": "f59dd846cc904053aa70b311777e5e1140ba52f7494be4ab98dddf599a0546b0"
+    },
+    {
+      "path": "p2-gate-atlas-generate.txt",
+      "bytes": 1226,
+      "sha256": "35de1647d7e18cc9f1be0f342b90887e5326cc38a380fe35c1368e032c3680ba"
+    },
+    {
+      "path": "p2-gate-atlas.txt",
+      "bytes": 1242,
+      "sha256": "59339fa3381d9c025776f4c743b1182ba2b58558fcb96e4340839ec7baa4eab9"
+    },
+    {
+      "path": "p2-gate-audit.txt",
+      "bytes": 2518,
+      "sha256": "5ad6b9229d6ef71a65c96ac1a6032943ff42c755f04742e5cd3506411e76c01e"
+    },
+    {
+      "path": "p2-gate-catalog-launcher-first.txt",
+      "bytes": 1096,
+      "sha256": "32c32f126a9793b720033ee0b16fcd50588c169bb334aa5eff607f2b0c5f4d4f"
+    },
+    {
+      "path": "p2-gate-catalog.txt",
+      "bytes": 2816,
+      "sha256": "22370eb6262a3f649260613370848d157a1cb141b1818dc56676d2b3603d5912"
+    },
+    {
+      "path": "p2-gate-dag-first.txt",
+      "bytes": 2226,
+      "sha256": "abe342843345d69641516fc8a786335df7177021472d46cebf4d8104d242781f"
+    },
+    {
+      "path": "p2-gate-dag.txt",
+      "bytes": 2444,
+      "sha256": "12da2ac9c9384eb83c25936b71d8711839f8d9ee1de41453bd014d987507f8f6"
+    },
+    {
+      "path": "p2-gate-fisher-compile.txt",
+      "bytes": 2500,
+      "sha256": "ea6b050ab7d3712d5404b1c9df3ce4f1d30aa51b6f12e67942026e9ea6edbae1"
+    },
+    {
+      "path": "p2-gate-regressions-fifth.txt",
+      "bytes": 8770,
+      "sha256": "5d66cc98a33f47ceaf89aaba461e7a321822ef35db2ee4a03b44e056a9b3bca9"
+    },
+    {
+      "path": "p2-gate-regressions-first.txt",
+      "bytes": 6018,
+      "sha256": "7f0d762b14f489269397eeba61116a94ba6e7f7aadc5a8fc86c7784729273f42"
+    },
+    {
+      "path": "p2-gate-regressions-fourth.txt",
+      "bytes": 33026,
+      "sha256": "63c2f184b9d854472e439e025b6acff2194f9bfb7db1d201f992503062b11cb2"
+    },
+    {
+      "path": "p2-gate-regressions-second.txt",
+      "bytes": 4782,
+      "sha256": "264409e45b2c44534a0b7df9db8200649ec396f4645a7a803e6a692a13cd3da4"
+    },
+    {
+      "path": "p2-gate-regressions-third.txt",
+      "bytes": 18286,
+      "sha256": "9ed1c46b40efdd6d15cdeda348ef4257e5b9383387fd2064afbae48ba7dc3a92"
+    },
+    {
+      "path": "p2-gate-rust-build-launcher-first.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "p2-gate-rust-build.txt",
+      "bytes": 2898,
+      "sha256": "1d0b2f67e071632e09c57434b42c0f8a15a3e10ca3def4ca00a3810d4fd97836"
+    },
+    {
+      "path": "p2-gate-scope-audit-first.txt",
+      "bytes": 4830,
+      "sha256": "b7f736557eb35e3e6f6d09e722adf44ab6ae08e3ffd8a1c037af6fd01067cea7"
+    },
+    {
+      "path": "p2-gate-scope-audit-second.txt",
+      "bytes": 5068,
+      "sha256": "5fec2bcfe0231dbd2bd808bbe42c64003e0254e32fbef2c061a66becd7de1009"
+    },
+    {
+      "path": "p2-gate-scope-audit.txt",
+      "bytes": 3054,
+      "sha256": "a34f177d9a121b083ae0e4bcc8d0cb814a0ab3e959de50d70ee7c2de0e8600db"
+    },
+    {
+      "path": "p2-gate-spine.txt",
+      "bytes": 1076,
+      "sha256": "8d1870f7770943459f909c3a41b4ab278392951b1773c33da2a074f4ef3fd9fb"
+    },
+    {
+      "path": "p2-lean-first.txt",
+      "bytes": 16698,
+      "sha256": "3e0c919c155da29cbbdba973fb0be53acdeb06518d6e778f342e5d2f79b39438"
+    },
+    {
+      "path": "p2-numerical-first.txt",
+      "bytes": 751,
+      "sha256": "be5e8718ca8976b946dcc513132c477aa4eae15029822f2dddda61ee8c56fce9"
+    },
+    {
+      "path": "p2-numerical-fourth.txt",
+      "bytes": 1730,
+      "sha256": "bad129bcd4bc74ebf779dd0d1dc032bb8ed41e839a6676958e227c2c338ea978"
+    },
+    {
+      "path": "p2-numerical-second.txt",
+      "bytes": 1149,
+      "sha256": "f7cf45ae23588d0ad1b08c0aa396a8dc5a85bf1744b4d7be5ec54d651b576c75"
+    },
+    {
+      "path": "p2-numerical-third.txt",
+      "bytes": 1596,
+      "sha256": "d926991a04ff2d4f576ae831c89ecffd069d891e5aba7273c0c1a2d9b95ee063"
+    },
+    {
+      "path": "p2-render-final.txt",
+      "bytes": 3746,
+      "sha256": "20dfe51893795f63ea175b36016d798efe8aa102143fed5ec3a5cf862b034ce2"
+    },
+    {
+      "path": "p2-render-first.txt",
+      "bytes": 3811,
+      "sha256": "d1e28f9f1f5d36339e942652bd6d444ac02937a75d7b2deb4c760f92cfc1aa02"
+    },
+    {
+      "path": "p2-render-second.txt",
+      "bytes": 3811,
+      "sha256": "9632138185ae8d636864c86b290a1c77b1caa20b2df43fd682ba40c96d031155"
+    }
+  ],
+  "failed_attempts_retained": true
+}

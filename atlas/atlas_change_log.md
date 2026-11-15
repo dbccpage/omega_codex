@@ -502,3 +502,7 @@ Added [DER-9129](atlas_claim_ledger.md#der-9129): reused finite sum/scaling and 
 ### 2026-11-14 — P1 instrumentation assessment
 
 [P1](atlas_claim_ledger.md#lggr-volume-i-p1-instrumentation-assessment) is matched to current remote main and the existing F1 protocol, with eight explicit missing evidence/Rust-check pairs. It remains EMPIRICAL_OPEN; no derived node or experiment result is added and no LGGR deletion is enabled.
+
+## LGGR Volume I P2 synthetic reproduction
+
+Registered DER-9130 as a finite Rust-verified fixture with 15 reused Lean proofs, complete producer/cell inventory, original reference capture, canonical numerical exports and nine deterministic SVG views. Original publication artifacts remain unchanged; different PDF replay bytes are disclosed. No empirical or continuous-analytic claim is added, and LGGR deletion remains disabled.

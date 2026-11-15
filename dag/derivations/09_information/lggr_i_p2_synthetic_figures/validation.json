@@ -1,0 +1,221 @@
+{
+  "schema": "omega_codex.lggr_p2_validation/1",
+  "source_claim": "LGGR-PI-P2",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main": "58aa45962e5264e775331ad79a5df28dd221219a",
+  "branch": "codex/lggr-p2-synthetic-figures",
+  "base_branch": "codex/lggr-p1-instrumentation-assessment",
+  "base_commit": "e46b5b3b372a6ece4ced05965ebcce66faf7a102",
+  "status": "SCOPED_AND_REQUIRED_GATES_PASSED",
+  "scoped": {
+    "tests": 8,
+    "passed": 8,
+    "ignored": 0,
+    "named_outputs": 185,
+    "numeric_values": 35948,
+    "exact_nonnumeric_atoms": 107,
+    "float_bit_differences": 0,
+    "maximum_absolute_difference": 0,
+    "output_mutations_rejected": 185,
+    "lean_rows": 14,
+    "lean_row_controls_rejected": 16,
+    "capture_controls_rejected": 7,
+    "render_controls": 9,
+    "source_capture_files": 30,
+    "notebooks": 8,
+    "code_cells": 37,
+    "figures": 9,
+    "lean_proofs_reused": 15,
+    "lean_modules_built": 10,
+    "axiom_output": [
+      "'WitnessedDifference.LggrIFiveTrace.B2_exact_rates' does not depend on any axioms",
+      "'WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrIFullResidual.pointwise_four_term' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero' does not depend on any axioms",
+      "'WitnessedDifference.LggrIMetricDefinitions.E1_ngd_pgd_zdr_partition' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrIMetricDefinitions.E1_rate_definitions' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrICountGap.E2_count_gap_eq_delta_sum' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrILocalDashboard.E3_local_pass_count_does_not_determine_global' does not depend on any axioms",
+      "'WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel' does not depend on any axioms",
+      "'WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.ProductOfExperts.normalized_total' depends on axioms: [propext]",
+      "'WitnessedDifference.ProductOfExperts.normalized_hard_veto' depends on axioms: [propext]",
+      "'WitnessedDifference.ProductOfExperts.disjoint_support_refused' depends on axioms: [propext, Quot.sound]"
+    ],
+    "execution": "execution/p2-complete-check-fourth.txt"
+  },
+  "gate_policy": {
+    "rust_workspace_build": "required; code/rust changed",
+    "fisher_test_compilation": "required; checks_g09 changed",
+    "full_lake_build": "not path-triggered: no lean4/, lakefile, toolchain or manifest changes; actual scoped build of ten modules performed",
+    "autop_s1_s2_s3_s4": "not path-triggered; no watched product paths changed",
+    "full_workspace_test_suite": "not run; relevant scoped and repository regression tests used",
+    "runner": "local-gate was unavailable; direct required commands were executed with --offline --locked and CARGO_BUILD_JOBS=1"
+  },
+  "review": {
+    "reviewer": "implementation author",
+    "independent": false,
+    "repairs": [
+      "Restored original absolute residual and 1e-12 normalization epsilon; added a nonzero regression.",
+      "Corrected image-array JSON pointer and exact integer bar representation.",
+      "Required passing baselines before mutation controls.",
+      "Replaced lossy JSON float reparse equality with exact canonical-byte comparison; original numeric comparison still has zero bit differences.",
+      "Repaired figure legends/ticks/arrows and verified served final bytes before visual inspection.",
+      "Added the spine assignment and updated fixed DAG/audit counts and the critique-table hash for the one new node; mutation assertions remain intact.",
+      "Retained the computed-fixture NON_PERFECTED audit classification; scoped Lean reuse is not a new theorem of floating computation or rendering."
+    ],
+    "retained_failed_attempts": [
+      "execution/p2-numerical-second.txt",
+      "execution/p2-numerical-third.txt",
+      "execution/p2-complete-check-third.txt.gz",
+      "execution/p2-gate-rust-build-launcher-first.txt",
+      "execution/p2-gate-dag-first.txt",
+      "execution/p2-gate-atlas-generate-first.txt",
+      "execution/p2-gate-regressions-first.txt",
+      "execution/p2-gate-regressions-second.txt",
+      "execution/p2-gate-regressions-third.txt",
+      "execution/p2-gate-regressions-fourth.txt",
+      "execution/p2-gate-regressions-fifth.txt",
+      "execution/p2-gate-catalog-launcher-first.txt",
+      "execution/p2-gate-scope-audit-first.txt",
+      "execution/p2-gate-scope-audit-second.txt"
+    ],
+    "visual_review": "visual_review.json",
+    "author_review": "author_review.json"
+  },
+  "scope_limits": [
+    "Finite synthetic fixtures only.",
+    "Grid maxima do not establish a continuous optimum.",
+    "The imposed voting curve is not the F5 vote theorem.",
+    "The replay PDF differs from the unchanged published PDF.",
+    "P3 API completion, interactive widget replacement and real exponential realization are separate."
+  ],
+  "complete_remote_p2_import": false,
+  "full_volume_i_import": false,
+  "lggr_deletion_eligible": false,
+  "verified_at": "2026-11-15T03:26:22.234Z",
+  "omega_pre_publication_remote_main": "cd70d38d21a186f01206cd780baf7a773c29bcf8",
+  "toolchain": {
+    "lean": "Lean 4.33.0 d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "rustc": "1.99.0 b940084d7",
+    "cargo": "1.99.0 5f94df478",
+    "platform": "Windows x86_64"
+  },
+  "gates": [
+    {
+      "name": "rust-build",
+      "result": "PASS",
+      "execution": "execution/p2-gate-rust-build.txt",
+      "sha256": "1d0b2f67e071632e09c57434b42c0f8a15a3e10ca3def4ca00a3810d4fd97836"
+    },
+    {
+      "name": "fisher-compile",
+      "result": "PASS",
+      "execution": "execution/p2-gate-fisher-compile.txt",
+      "sha256": "ea6b050ab7d3712d5404b1c9df3ce4f1d30aa51b6f12e67942026e9ea6edbae1"
+    },
+    {
+      "name": "dag",
+      "result": "PASS",
+      "execution": "execution/p2-gate-dag.txt",
+      "sha256": "12da2ac9c9384eb83c25936b71d8711839f8d9ee1de41453bd014d987507f8f6"
+    },
+    {
+      "name": "audit",
+      "result": "PASS",
+      "execution": "execution/p2-gate-audit.txt",
+      "sha256": "5ad6b9229d6ef71a65c96ac1a6032943ff42c755f04742e5cd3506411e76c01e"
+    },
+    {
+      "name": "catalog",
+      "result": "PASS",
+      "execution": "execution/p2-gate-catalog.txt",
+      "sha256": "22370eb6262a3f649260613370848d157a1cb141b1818dc56676d2b3603d5912"
+    },
+    {
+      "name": "spine",
+      "result": "PASS",
+      "execution": "execution/p2-gate-spine.txt",
+      "sha256": "8d1870f7770943459f909c3a41b4ab278392951b1773c33da2a074f4ef3fd9fb"
+    },
+    {
+      "name": "atlas-generate",
+      "result": "PASS",
+      "execution": "execution/p2-gate-atlas-generate.txt",
+      "sha256": "35de1647d7e18cc9f1be0f342b90887e5326cc38a380fe35c1368e032c3680ba"
+    },
+    {
+      "name": "atlas",
+      "result": "PASS",
+      "execution": "execution/p2-gate-atlas.txt",
+      "sha256": "59339fa3381d9c025776f4c743b1182ba2b58558fcb96e4340839ec7baa4eab9"
+    },
+    {
+      "name": "scope-audit",
+      "result": "PASS",
+      "execution": "execution/p2-gate-scope-audit.txt",
+      "sha256": "a34f177d9a121b083ae0e4bcc8d0cb814a0ab3e959de50d70ee7c2de0e8600db"
+    },
+    {
+      "name": "repository_regressions",
+      "result": "PASS_AFTER_REPAIRS",
+      "unique_tests_passed": 246,
+      "failed_final": 0,
+      "ignored": 0,
+      "targets": [
+        {
+          "names": [
+            "test_adversarial_dag_stress",
+            "test_build_dag",
+            "test_dag_mutations",
+            "test_e2e_wdp_suite",
+            "test_derivation_dag"
+          ],
+          "passed": 204,
+          "execution": "execution/p2-gate-regressions-fourth.txt",
+          "note": "These five targets passed; the later catalog target in this attempt failed and was repaired."
+        },
+        {
+          "names": [
+            "wdp_adversarial_critiques",
+            "test_test_gap_catalog",
+            "test_codex_spine"
+          ],
+          "passed": 31,
+          "execution": "execution/p2-gate-regressions-fifth.txt",
+          "note": "These three targets passed; the later prose-count target failed and was repaired."
+        },
+        {
+          "names": [
+            "test_dag_scope_counts",
+            "test_tripartite_correspondence_audit"
+          ],
+          "passed": 11,
+          "execution": "execution/p2-gate-scope-audit.txt"
+        }
+      ]
+    }
+  ],
+  "audit_classification": {
+    "status": "NON_PERFECTED",
+    "meaning": "No new Lean theorem is attached to this Rust computed-fixture node; its reuse package executes existing proofs. Generic catalog execution evidence does not consume this scoped receipt."
+  },
+  "execution_commands": {
+    "rust_workspace": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+    "fisher_compilation": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+    "p2": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_synthetic_figures -- --nocapture --test-threads=1",
+    "export": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --bin reproduce_lggr_synthetic_figures -- --output NEW_DIRECTORY"
+  },
+  "test_sources": [
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs",
+      "sha256": "5c96fc120f6e70eb0b971fbaa6f964140fe92699e21a4b2b2f064362f87cb842"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures//P2Oracle.lean",
+      "sha256": "6bedafb8fc64fd62de0496c9b83bb497daff681b48e84d4b0db13b286ef49ac8"
+    }
+  ]
+}

@@ -26,3 +26,7 @@ pub mod activation_foc;
 pub mod product_of_experts;
 
 pub mod expert_aggregation;
+
+pub mod lggr_synthetic_figures;
+
+pub mod lggr_synthetic_render;
