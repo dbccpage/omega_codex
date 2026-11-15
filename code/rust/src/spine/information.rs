@@ -10,6 +10,7 @@ pub mod recovery_two_moves;
 pub mod pair_scalars;
 pub mod source_coding;
 pub mod decoder_minimax;
+pub mod lggr_minimax;
 pub mod adaptive_query_budget;
 pub mod phase_multiplicity;
 pub mod representative_calibration;

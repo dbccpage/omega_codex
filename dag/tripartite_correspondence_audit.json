@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 601 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 473 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 120 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 603 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 475 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 120 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 473 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 252 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 475 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 253 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 601,
-    "perfected_count": 473,
+    "total_nodes": 603,
+    "perfected_count": 475,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 120,
     "bucket_counts": {
-      "DERIVED": 508,
+      "DERIVED": 510,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 504,
+      "lean_verified": 506,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 496,
+      "checks_present": 498,
       "checks_missing": 105,
       "gated_nodes": 192,
       "gated_execution_verified": 47,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 252,
-      "prose_documented": 601,
+      "rust_mechanized": 253,
+      "prose_documented": 603,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 493
+      "nodes_with_ungated_checks": 495
     },
-    "lean_formalized_total_theorems": 10185,
-    "lean_formalized_total_modules": 380,
-    "unique_rust_checks": 315,
-    "nodes_with_rust_checks_count": 496,
+    "lean_formalized_total_theorems": 10204,
+    "lean_formalized_total_modules": 382,
+    "unique_rust_checks": 317,
+    "nodes_with_rust_checks_count": 498,
     "rust_verified": true,
-    "rust_files_present": 808,
-    "rust_mechanized_nodes_count": 252
+    "rust_files_present": 817,
+    "rust_mechanized_nodes_count": 253
   },
   "perfected_nodes": [
     "DER-52",
@@ -525,7 +525,9 @@
     "DER-383",
     "DER-384",
     "DER-9129",
-    "DER-9133"
+    "DER-9133",
+    "DER-9134",
+    "DER-9135"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -5342,11 +5344,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+            "code/rust/tests/presentation/observers.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -5357,7 +5360,8 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+            "code/rust/tests/presentation/observers.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -11524,10 +11528,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/presentation/observers.rs",
             "code/rust/tests/spine/succession.rs"
           ],
           "all_scripts_exist": true,
@@ -11539,11 +11544,13 @@
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/tests/presentation/observers.rs",
             "code/rust/tests/spine/succession.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
+              "code/rust/src/presentation/observers/behavioral.rs",
               "code/rust/src/spine/succession/finite_distinction.rs"
             ]
           }
@@ -48200,11 +48207,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs",
-            "code/rust/tests/spine/information.rs"
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -48230,6 +48238,21 @@
               "skipped": 0,
               "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
               "tests_run": 2
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs",
+              "commit": "d1bd840bf4783e4adbf7c1390da0fc5502652499",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_minimax_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
             }
           ],
           "ungated_checks": [
@@ -48239,17 +48262,25 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/spine/information/decoder_minimax.rs"
+              "code/rust/src/spine/information/decoder_minimax.rs",
+              "code/rust/src/spine/information/lggr_minimax.rs"
             ]
           }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 10,
           "doc_files": [
             "docs/research_map.md",
             "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
-            "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md"
+            "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md",
+            "dag/derivations/09_information/lggr_minimax_recovery/README.md",
+            "dag/derivations/09_information/lggr_minimax_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_minimax_recovery/source_custody.json",
+            "dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean",
+            "dag/derivations/09_information/lggr_minimax_recovery/SourceBridge.lean",
+            "dag/derivations/09_information/lggr_minimax_recovery/Oracle.lean",
+            "dag/derivations/09_information/lggr_minimax_recovery/inputs.json"
           ],
           "research_map_refs": [
             "N14",
@@ -62023,6 +62054,177 @@
       "admissions_and_bridges": {
         "unpriced_inputs_or_admissions": [
           "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9134",
+      "code": "ACTOR-REPORT-PRICED-INSPECTION",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Actor report, priced inspection, and permission",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ActorReport",
+          "source_file": "lean4/WitnessedDifference/ActorReport.lean",
+          "receipt_file": "dag/derivations/integration/lean_receipts/wdp_actor_report_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "report_has_no_decoder",
+            "report_requires_ask",
+            "inspect_once_solves",
+            "inspect_once_cost",
+            "correct_plan_pays_for_inspection",
+            "inspect_once_is_optimal",
+            "dispatch_iff_granted",
+            "resolved_action_has_no_permission_decoder"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/src/bin/check_actor_report.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/src/bin/check_actor_report.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "atlas/atlas_claim_ledger.md",
+            "dag/derivations/integration/der_9134_actor_report_observation.md",
+            "dag/derivations/integration/der_9134/actor_report_run.json"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9135",
+      "code": "ACTION-SET-BELLMAN-CERTIFICATE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Common-action Bellman certificate and Rust replay",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.CommonActionBellman",
+          "source_file": "lean4/WitnessedDifference/CommonActionBellman.lean",
+          "receipt_file": "dag/derivations/09_information/lean_receipts/common_action_bellman_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "worst_fits",
+            "read_value_fits",
+            "exact_rows_checked",
+            "any_plan_bounds_row",
+            "checked_row_constructs_plan",
+            "checked_row_iff_budget",
+            "checked_row_exact_minimum",
+            "checked_row_none_iff",
+            "bellman_certificate",
+            "ThreeWay.table_exact",
+            "ThreeWay.minimum_one"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g06/src/acquisition_minimax.rs",
+              "code/rust/der117_bridge/src/main.rs",
+              "code/rust/der117_bridge/build.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "atlas/atlas_claim_ledger.md",
+            "dag/derivations/09_information/der_9135_common_action_bellman.md",
+            "dag/derivations/09_information/der_9135/rust_replay.json"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []

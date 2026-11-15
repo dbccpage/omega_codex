@@ -1,0 +1,28 @@
+dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean:14:2: error: No goals to be solved
+dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean:48:4: error: unsolved goals
+case pos
+a : Rat
+qs : List Rat
+d : Int
+hd : 0 < d
+n : Int
+ha : a * Q.ofInt d = Q.ofInt n
+k : Int
+hk : 0 < k
+encode : Rat → Int
+hencode : ∀ (q : Rat), q ∈ qs → q * Q.ofInt k = Q.ofInt (encode q)
+q : Rat
+hq : q ∈ a :: qs
+he : q = a
+⊢ Q.ofInt (n * k) = Q.ofInt (if True then n * k else encode a * d)
+dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean:48:20: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LggrMinimaxRecovery.rational_scale' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.finite_common_scale' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrMinimaxRecovery.integer_pair_floor' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.integer_optimum_is_ceiling' depends on axioms: [propext, Quot.sound]
