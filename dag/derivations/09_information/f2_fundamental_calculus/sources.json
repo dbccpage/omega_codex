@@ -96,5 +96,6 @@
   "complete_f2_import": false,
   "lggr_deletion_eligible": false,
   "real_host_constructed": false,
-  "completion_constructed": false
+  "completion_constructed": false,
+  "integrated_base_commit": "763ced20af01ada5e7c3a9604e3a8d52e731e46f"
 }

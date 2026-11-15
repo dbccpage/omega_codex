@@ -8,7 +8,10 @@ real host or complete the original real-valued F2 import.
 
 ## Source and reconstruction
 
-Omega base: `bc63c8707b54d93cf05c54ca6444547be3dc56e3` (merged PR #184).
+Construction base: `bc63c8707b54d93cf05c54ca6444547be3dc56e3` (merged PR #184).
+Integrated base: `763ced20af01ada5e7c3a9604e3a8d52e731e46f` (through PR #175).
+All pre-existing inputs in the FTC source manifest are byte-identical across
+these bases. The rebase preserves the newly merged F2/F3 work and its evidence.
 The F2 source question remains LGGR I section 7.1, archived upstream revision
 `5a132051a6ca5f44eed0d3e72c964d524b04208f`. That source concerns capability and
 defect curves, their score `C(x)(1-D(x))`, and a necessary interior optimum
@@ -26,12 +29,12 @@ imports: this slice derives the required scalar identities directly in the
 existing field interface. No legacy files or evidence are changed.
 
 [sources.json](sources.json) binds the raw bytes of the proofs, oracle, Rust
-checker, recorded outputs, transitive repository imports, pinned toolchain and
+checker, recorded outputs, transitive repository Lean imports, pinned toolchain and
 comparison sources. No new DER node or default Lake root is registered. The
-registered census stays at 592 nodes, 375 modules and 10,087 theorems; the 70
+registered census stays at 594 nodes, 376 modules and 10,107 theorems; the 70
 scoped theorems below are additional and explicitly checked by their own target.
-This slice observes 773 Rust source files, including its one new test target.
-The preserved tripartite audit still records its earlier 772-file snapshot;
+This integrated slice observes 777 Rust source files, including its one new test target.
+The preserved tripartite audit still records its earlier 776-file snapshot;
 neither that audit nor its regression expectations are refreshed here. The
 new count is not a fresh tripartite execution audit or a perfection finding.
 
@@ -171,6 +174,13 @@ after successful replay; it is not enabled for validation and does not refresh
 the source manifest automatically. See [validation.json](validation.json) for
 actual results, checked source hashes and limitations.
 
+Recorded on the integrated base: all 17 enabled F2 tests and 247 graph
+regressions passed, both registered F2 receipts verified, and the Rust workspace
+build, 435-job Lake build, Fisher test compilation, DAG validation and Atlas
+check passed. The 787 comparison rows agreed; all 15 source variants and 20
+corrupted tables were rejected. This is a local, scoped verification, not a
+full workspace test sweep or independent review.
+
 ## Remaining gaps and stop boundary
 
 - A real carrier satisfying the existing decidable ordered-field interface,
@@ -181,7 +191,10 @@ actual results, checked source hashes and limitations.
   arbitrary tagged Riemann sums, unbounded domains and measure integration
   are outside this uniform local-control slice.
 - Optimum existence, sufficiency, uniqueness, F3/single crossing and empirical
-  identification of capability/defect curves remain separate.
+  identification of capability/defect curves remain separate. The merged F3
+  work is not extended here. The F2 reconciliation record also retains the
+  unported original numerical helper fixture and its strict tolerance behavior;
+  this FTC slice does not close that gap.
 - DAG/default-library registration and independent authored review of these
   new statements are not performed here. Existing historical registration
   audit limits are unchanged. `complete_f2_import` and

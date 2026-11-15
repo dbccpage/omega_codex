@@ -1,0 +1,60 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 1.72s
+     Running tests\test_f2_calculus.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_f2_calculus-ad7b44579464fb33.exe)
+
+running 5 tests
+test anchors ... ok
+test compiling_originals_and_false_variants ... ok
+test exact_controls ... ok
+test executable_lean_agreement_and_corruptions ... ok
+test source_custody_and_claim_ceiling ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 56.47s
+
+     Running tests\test_f2_fundamental_calculus.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_f2_fundamental_calculus-96bc3a07ad67e00f.exe)
+
+running 5 tests
+test exact_controls ... ok
+test executable_agreement_and_corruptions ... 787 exact Lean/Rust rows agreed; all 20 corruptions rejected
+ok
+test proof_receipt ... 70 theorem types and axiom sets checked; only propext and Quot.sound allowed
+ok
+test source_custody_and_anchors ... ok
+test statement_mutations ... rejected source variant: increment_sign
+rejected source variant: frozen_model_sign
+rejected source variant: nonzero_empty_sum
+rejected source variant: missing_tail
+rejected source variant: defect_sign
+rejected source variant: zero_modulus_radius
+rejected source variant: no_variation_control
+rejected source variant: no_remainder_control
+rejected source variant: uncertified_completion
+rejected source variant: noncofinal_schedule
+rejected source variant: ftc_endpoint_sign
+rejected source variant: inverse_derivative_sign
+rejected source variant: peak_remainder_sign
+rejected source variant: jump_differentiable
+rejected source variant: mesh_minimum
+ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 211.35s
+
+     Running tests\test_f2_interval_domain.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_f2_interval_domain-803a17c9336d68f5.exe)
+
+running 5 tests
+test exact_controls ... ok
+test executable_agreement_and_corruptions ... ok
+test proof_receipt ... ok
+test source_custody_and_anchors ... ok
+test statement_mutations ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 48.72s
+
+     Running tests\test_f2_registration.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_f2_registration-c77114a9f78fbe6e.exe)
+
+running 2 tests
+test registered_types_and_axioms_replay ... ok
+test registration_custody_and_graph_binding ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.27s
+

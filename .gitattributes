@@ -153,3 +153,4 @@ dag/derivations/09_information/f2_reconciliation/*_execution.txt -text whitespac
 
 # Preserve the scoped FTC proof, executable oracle and fresh evidence bytes.
 dag/derivations/09_information/f2_fundamental_calculus/** -text
+dag/derivations/09_information/f2_fundamental_calculus/execution/*.txt whitespace=cr-at-eol,-blank-at-eof
